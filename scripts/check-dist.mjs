@@ -18,6 +18,8 @@
 // 10. robots.txt names the sitemap and carries a Content-Signal line.
 // 11. Data files: data/contests.json lists every contest page, each with its own JSON file.
 // 12. Prose ledger: every unit of the site's own prose is in reviews/prose-ledger.json.
+// 13. Old addresses (data/moved.json): each is no page of its own and sends the reader to a page
+//     that exists, in HTML and in its Markdown twin.
 // Header and page text: the header links the first page of each sidebar group (deadlines,
 //     subjects, archive) in order; the page notes link the Markdown twin, llms.txt and
 //     index.json; no text in <main> is about the site or the page; every footnote links a listed source (scripts/check-page-text.mjs).
@@ -31,7 +33,7 @@ import { Readability } from '@mozilla/readability';
 import TurndownService from 'turndown';
 import { SITE, LOCALES, LLMS_NOTES, DATA_PATH, localeOf, htmlPath, mdPath, llmsPath, withBase } from '../src/lib/site.mjs';
 import { bundlePath } from '../src/lib/llms.mjs';
-import { readPages } from '../src/lib/content-index.mjs';
+import { readPages, readMoved } from '../src/lib/content-index.mjs';
 import { checkFound } from './check-found.mjs';
 import { checkHeaderAndOutputs, checkSelfReference, checkOpening, checkFootnotes } from './check-page-text.mjs';
 import { checkProse } from './prose-review.mjs';
@@ -87,7 +89,8 @@ function htmlFiles(dir) {
 				: []
 	);
 }
-const expectedHtml = new Set(pages.map((p) => (htmlPath(p.id) + 'index.html').slice(1)));
+const moved = readMoved();
+const expectedHtml = new Set([...pages, ...moved].map((p) => (htmlPath(p.id) + 'index.html').slice(1)));
 for (const file of htmlFiles(DIST)) {
 	if (file !== '404.html' && !expectedHtml.has(file)) fail(file, 'HTML page without a content entry');
 }
@@ -293,6 +296,26 @@ checkFound(DIST, pages, fail, { mayShareDescription: (page) => kindOf(page) === 
 // 12. Prose ledger: every unit of the site's own prose has been read against
 //     scripts/prose-rubric.md and is recorded in reviews/prose-ledger.json (scripts/prose-review.mjs).
 await checkProse(fail, DIST);
+
+// 13. Old addresses of pages that now live elsewhere.
+const pageIds = new Set(pages.map((p) => p.id));
+for (const { id, to } of moved) {
+	const where = `/${id}/`;
+	const toUrl = SITE + htmlPath(to);
+	const twin = SITE + mdPath(to);
+	if (pageIds.has(id)) fail(where, 'is in data/moved.json and is a page as well');
+	if (!pageIds.has(to)) fail(where, `sends the reader to ${htmlPath(to)}, which is not a page`);
+	const file = (htmlPath(id) + 'index.html').slice(1);
+	if (!existsSync(join(DIST, file)) || !existsSync(join(DIST, mdPath(id).slice(1)))) {
+		fail(where, 'old address has no page or no Markdown twin');
+		continue;
+	}
+	const doc = new JSDOM(read(file)).window.document;
+	if (doc.querySelector('link[rel="canonical"]')?.getAttribute('href') !== toUrl) fail(where, 'canonical is not the new address');
+	if (doc.querySelector('meta[http-equiv="refresh"]')?.getAttribute('content') !== `0; url=${toUrl}`) fail(where, 'does not send a browser to the new address');
+	if (!doc.querySelector(`body a[href="${toUrl}"]`) || !doc.querySelector(`body a[href="${twin}"]`)) fail(where, 'no link to the new address and its twin');
+	if (!read(mdPath(id).slice(1)).includes(`<${toUrl}>`)) fail(mdPath(id), 'does not name the new address');
+}
 
 if (failures.length) {
 	console.error(`FAIL: ${failures.filter((f) => !f.startsWith('    ')).length} problem(s) in ${pages.length} pages\n`);

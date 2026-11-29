@@ -1,0 +1,34 @@
+---
+// Old addresses of pages that now live elsewhere: a contest whose record took another id
+// or merged into another, a deadline month moved into the archive (data/moved.json).
+// GitHub Pages has no redirects, so each keeps a page that sends a browser on and tells
+// any other reader where the page is now. Not in the sitemap (src/lib/sitemap.mjs).
+import { readMoved } from '../../lib/content-index.mjs';
+import { SITE, htmlPath, mdPath } from '../../lib/site.mjs';
+
+export function getStaticPaths() {
+	return readMoved().map((page) => ({ params: { folder: page.id.split('/')[0], old: page.id.split('/')[1] }, props: { page } }));
+}
+const { page } = Astro.props;
+const to = SITE + htmlPath(page.to);
+const twin = SITE + mdPath(page.to);
+---
+
+<!doctype html>
+<html lang="zh-TW">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>{`本頁已搬到 ${to}`}</title>
+		<link rel="canonical" href={to} />
+		<meta http-equiv="refresh" content={`0; url=${to}`} />
+		<!-- Keeps the part after # (a heading of the page), which the refresh above drops. -->
+		<script is:inline define:vars={{ to }}>location.replace(to + location.hash);</script>
+	</head>
+	<body>
+		<main>
+			<p>本頁已搬到 <a href={to}>{to}</a></p>
+			<p>Markdown：<a href={twin}>{twin}</a></p>
+		</main>
+	</body>
+</html>

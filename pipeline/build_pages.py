@@ -9,6 +9,12 @@ Writes, replacing what was there:
   src/content/docs/subjects/<slug>.md       open contests by subject
   src/content/docs/archive/<yyyy-mm>.md     closed contests (the contest pages keep their address)
   public/data/contests.json, public/data/contests/<id>.json
+  data/moved.json                        old addresses of pages that now live elsewhere
+
+A page that is gone keeps its address when it lives on elsewhere (update_moved): a contest whose
+record took another id or merged into another, or a deadline month moved into the archive.
+src/pages/[folder]/[old].astro writes a page there that sends the reader on. A page with no
+successor (its record lost its page or left the catalogue) is gone: a 404 is the right answer.
 
 A record with an error is left out and named on stderr; the exit code is then 1.
 A record whose key facts are not checked gets no page: it is in contests.json only.
@@ -30,11 +36,14 @@ from urllib.parse import urlparse
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from validate import ROOT, Cache, check, entry_deadline, passed  # noqa: E402
+import candidates as cq  # noqa: E402
 
 SITE = os.environ.get("SITE_URL", "https://yuanaruru.com/tw-hs-contests").rstrip("/")
 DOCS = ROOT / "src/content/docs"
 DATA_OUT = ROOT / "public/data"
 DATA_URL = f"{SITE}/data/contests.json"
+MOVED = ROOT / "data/moved.json"
+PAGE_DIRS = ("contests", "deadlines", "subjects", "archive")
 TODAY = os.environ.get("BUILD_DATE") or datetime.now(timezone(timedelta(hours=8))).date().isoformat()
 INDEX_CAVEAT = "截止日指新參賽者報名的最後一天，以臺灣時間計。"
 ARCHIVE_CAVEAT = "下一屆的日期以主辦單位的公告為準。"
@@ -325,6 +334,59 @@ def home_page(records, months, subjects, archive) -> str:
     return frontmatter(fields, [{"title": "所有比賽的完整資料", "url": DATA_URL}]) + "\n" + "\n".join(body) + "\n"
 
 
+def page_links(text: str) -> set:
+    """The source links in a written page's frontmatter, in the form used for matching."""
+    head = text.split("\n---\n", 1)[0]
+    return {cq.same_url(json.loads(u)) for u in re.findall(r"^    url: (.+)$", head, re.M)}
+
+
+def successor(path: str, text: str, written: set, queue) -> str | None:
+    """Where a page that is gone now lives, or None.
+
+    A contest page: the candidates that share a link with it name the record they now read into.
+    Exactly one record other than its own, with a page, is its successor (a renamed or merged
+    record); its own id, several, or none mean no successor. A deadline month: its archive month."""
+    folder, name = path.split("/", 1)
+    if folder == "deadlines":
+        return f"archive/{name}" if f"archive/{name}" in written else None
+    if folder != "contests":
+        return None
+    links = page_links(text)
+    records = {c.get("record") for c in queue if {cq.same_url(u["url"]) for u in c["urls"]} & links}
+    records.discard(None)
+    if name in records:
+        return None
+    pages = {f"contests/{r}" for r in records} & written
+    return pages.pop() if len(records) == 1 and len(pages) == 1 else None
+
+
+def update_moved(before: dict, written: set) -> dict:
+    """Record in data/moved.json the pages that are gone and live on elsewhere. Returns the old
+    addresses that get a page now, each with the page it sends the reader to.
+
+    `moves` keeps every move as found, so that a page whose new address loses its own page for a
+    while gets its redirect back when that page returns; an old address that is a page again
+    leaves it. `live` is what the build writes: moves of moves followed to a page that exists."""
+    data = json.loads(MOVED.read_text(encoding="utf-8")) if MOVED.exists() else {}
+    moves = data.get("moves", {})
+    queue = cq.load()
+    for path, text in before.items():
+        if path not in written and (to := successor(path, text, written, queue)):
+            moves[path] = to
+    moves = {old: to for old, to in moves.items() if old not in written}
+    live = {}
+    for old, to in moves.items():
+        seen = {old}
+        while to not in written and to in moves and to not in seen:
+            seen.add(to)
+            to = moves[to]
+        if to in written:
+            live[old] = to
+    data = {"moves": dict(sorted(moves.items())), "live": dict(sorted(live.items()))}
+    MOVED.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    return live
+
+
 def write(path: Path, text: str):
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(text, encoding="utf-8")
@@ -350,7 +412,9 @@ def main():
     if not records:
         sys.exit("no record passed the checks; nothing written")
 
-    for folder in ("contests", "deadlines", "subjects", "archive"):
+    # The pages of the last run, to keep the addresses of those that live on elsewhere (update_moved).
+    before = {f"{folder}/{p.stem}": p.read_text(encoding="utf-8") for folder in PAGE_DIRS for p in (DOCS / folder).glob("*.md")}
+    for folder in PAGE_DIRS:
         shutil.rmtree(DOCS / folder, ignore_errors=True)
     shutil.rmtree(DATA_OUT, ignore_errors=True)
 
@@ -403,8 +467,11 @@ def main():
         {"site": SITE, "generated": TODAY, "timezone": "Asia/Taipei", "count": len(public), "contests": public},
         ensure_ascii=False, indent=2) + "\n")
 
+    written = {f"{folder}/{p.stem}" for folder in PAGE_DIRS for p in (DOCS / folder).glob("*.md")}
+    moved = update_moved(before, written)
+
     print(f"{len(paged)} contest pages ({len(records) - len(paged)} records without a page), {len(months)} deadline pages, "
-          f"{len(subjects)} subject pages, {len(archive)} archive pages written")
+          f"{len(subjects)} subject pages, {len(archive)} archive pages written; {len(moved)} old addresses kept")
     for name, errors in rejected:
         print(f"left out: {name}: {errors[0]}", file=sys.stderr)
     sys.exit(1 if rejected else 0)

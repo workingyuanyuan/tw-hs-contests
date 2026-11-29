@@ -26,3 +26,14 @@ export function readPages() {
 		.filter((page) => !page.data.draft)
 		.sort((a, b) => a.id.localeCompare(b.id));
 }
+
+/**
+ * Old addresses of pages that now live elsewhere (`live` in data/moved.json, written by
+ * pipeline/build_pages.py), as `{ id, to }`: old page id and the id of its page now.
+ * Read from the site's folder, where every command runs: in a build this module is bundled
+ * into another folder, so a path relative to it finds nothing.
+ */
+export function readMoved() {
+	const map = JSON.parse(readFileSync(join(process.cwd(), 'data/moved.json'), 'utf8')).live;
+	return Object.entries(map).map(([id, to]) => ({ id, to }));
+}
