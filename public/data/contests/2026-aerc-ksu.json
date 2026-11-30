@@ -146,14 +146,15 @@
     }
   ],
   "verification": {
-    "last_verified": "2026-11-26",
+    "last_verified": "2026-11-30",
     "method": "single",
     "unread": [
       "2026 第38屆 AERC 亞洲機器人運動競技大賽-競賽辦法(260909)修定版.pdf",
       "比賽辦法檔案下載 PDF"
     ],
-    "note": null,
+    "note": "第二次讀取沒有確認：截止日、分組、推薦",
     "readers": [
+      "claude-opus-5-5",
       "claude-opus-5-5"
     ]
   },

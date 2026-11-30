@@ -3,7 +3,7 @@
   "id": "2026-phyedu-science-measurement",
   "title": "2026 第四屆全國科學量測競賽",
   "edition": "第四屆",
-  "summary": "高中職學生 3 至 4 人組隊，限時設計物理量測實驗，分析數據與不確定度後口頭報告。",
+  "summary": "高中職學生 3 至 4 人組隊，在現場限時完成物理量測實驗並口頭報告結果。",
   "organizers": [
     {
       "name": "中華民國物理教育學會",
@@ -20,46 +20,6 @@
     {
       "name": "東海大學",
       "role": "指導"
-    },
-    {
-      "name": "普通型高級中等學校物理學科中心",
-      "role": "協辦"
-    },
-    {
-      "name": "國立臺灣科學教育館",
-      "role": "協辦"
-    },
-    {
-      "name": "國立高雄大學科學教育中心",
-      "role": "協辦"
-    },
-    {
-      "name": "清華大學",
-      "role": "協辦"
-    },
-    {
-      "name": "成功大學",
-      "role": "協辦"
-    },
-    {
-      "name": "嘉義高工",
-      "role": "協辦"
-    },
-    {
-      "name": "南科實中",
-      "role": "協辦"
-    },
-    {
-      "name": "宜蘭高中",
-      "role": "協辦"
-    },
-    {
-      "name": "台東高中",
-      "role": "協辦"
-    },
-    {
-      "name": "四維高中",
-      "role": "協辦"
     }
   ],
   "categories": [
@@ -112,14 +72,28 @@
     {
       "kind": "other",
       "label": "區域賽報名名單公告",
-      "date": "2026-11-23",
+      "date": "2026-11-26",
       "time": null,
-      "original": "115.11.23",
+      "original": "115.11.26",
       "basis": "quote",
       "evidence": [
         {
           "url": "https://www.phyedu.tw/2026%E7%AC%AC%E5%9B%9B%E5%B1%86%E5%85%A8%E5%9C%8B%E7%A7%91%E5%AD%B8%E9%87%8F%E6%B8%AC%E7%AB%B6%E8%B3%BD",
-          "quote": "【公告】區域賽報名名單 公告日115.11.23"
+          "quote": "【公告】區域賽報名名單 公告日115.11.26"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "區域賽報名名單更正截止",
+      "date": "2026-11-29",
+      "time": null,
+      "original": "11月29日",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.phyedu.tw/2026%E7%AC%AC%E5%9B%9B%E5%B1%86%E5%85%A8%E5%9C%8B%E7%A7%91%E5%AD%B8%E9%87%8F%E6%B8%AC%E7%AB%B6%E8%B3%BD",
+          "quote": "有問題者請於11月29日前電郵反應"
         }
       ]
     },
@@ -128,7 +102,7 @@
       "label": "區域賽行前通知公告",
       "date": "2026-12-03",
       "time": null,
-      "original": "115年12月3日(四)前",
+      "original": "115年12月3日(四)",
       "basis": "quote",
       "evidence": [
         {
@@ -153,7 +127,7 @@
     },
     {
       "kind": "shortlist_announcement",
-      "label": "進入全國決賽隊伍公布",
+      "label": "公布進入決賽隊伍",
       "date": "2026-12-07",
       "time": null,
       "original": "12月7日",
@@ -161,13 +135,13 @@
       "evidence": [
         {
           "url": "http://www.wlsh.tyc.edu.tw/app/index.php?Action=downloadfile&file=WVhSMFlXTm9Mekk1TDNCMFlWODJNRGsxT1Y4ME56azRORGN6WHpFNE5UUXpMbkJrWmc9PQ==&fname=14GGRPQKYW44TXYXIG04USMOZSB4GGMK20UWOKYS002500B5A0A4A0DGFHOOFCSWUS54WWMPDGVWNKXTYWSWUWXS34RKB1GCVXYTB5RORONK34B4ECSWYWB0SSPOXX05JCNONOHGXSKOHGXSRKQK0035JDGDQP21SSUS30VWQOA4CD50US5421JHB004IC10KOOKGDICWSICWSNPZTVX30CCUWB4MOB4PKDCUS50GC4001YTEDTWSX24DC30VXLKB0UW40MKIHXTLKTS34DCCD54USHGPKSW",
-          "quote": "（七）取各區域賽各組前1/5隊伍(或前兩名)進入決賽(於12月7日公布;以決賽不超過30組"
+          "quote": "取各區域賽各組前1/5隊伍(或前兩名)進入決賽(於12月7日公布;以決賽不超過30組為原則但可低於30組)"
         }
       ]
     },
     {
       "kind": "registration_deadline",
-      "label": "進入決賽隊伍之決賽報名截止",
+      "label": "晉級隊伍決賽報名截止",
       "date": "2026-12-13",
       "time": null,
       "original": "12月13日(日)",
@@ -181,10 +155,10 @@
     },
     {
       "kind": "other",
-      "label": "全國決賽行前通知公告",
+      "label": "決賽行前通知公告",
       "date": "2026-12-17",
       "time": null,
-      "original": "115年12月17日(四) 前",
+      "original": "115年12月17日(四)",
       "basis": "quote",
       "evidence": [
         {
@@ -211,12 +185,12 @@
   "deliverables": [
     {
       "stage": "區域賽",
-      "what": "以主辦單位現場提供之器材限時完成量測實驗，製作簡報或海報，進行 3 分鐘口說報告與 4 分鐘評審詰問",
+      "what": "以主辦單位現場提供的器材設計實驗、取得數據並估計不確定度，製作簡報或海報，3 分鐘口說報告及 4 分鐘評審詰問",
       "how": "onsite"
     },
     {
       "stage": "全國決賽",
-      "what": "同區域賽形式：現場實驗量測、製作簡報或海報、3 分鐘口說報告與 4 分鐘評審詰問",
+      "what": "同區域賽方式，於東海大學現場實驗並簡報、接受評審詰問",
       "how": "onsite"
     }
   ],
@@ -227,21 +201,25 @@
     "evidence": [
       {
         "url": "http://www.wlsh.tyc.edu.tw/app/index.php?Action=downloadfile&file=WVhSMFlXTm9Mekk1TDNCMFlWODJNRGsxT1Y4ME56azRORGN6WHpFNE5UUXpMbkJrWmc9PQ==&fname=14GGRPQKYW44TXYXIG04USMOZSB4GGMK20UWOKYS002500B5A0A4A0DGFHOOFCSWUS54WWMPDGVWNKXTYWSWUWXS34RKB1GCVXYTB5RORONK34B4ECSWYWB0SSPOXX05JCNONOHGXSKOHGXSRKQK0035JDGDQP21SSUS30VWQOA4CD50US5421JHB004IC10KOOKGDICWSICWSNPZTVX30CCUWB4MOB4PKDCUS50GC4001YTEDTWSX24DC30VXLKB0UW40MKIHXTLKTS34DCCD54USHGPKSW",
+        "quote": "（二）主辦單位將於競賽當天現場提供競賽題目。"
+      },
+      {
+        "url": "http://www.wlsh.tyc.edu.tw/app/index.php?Action=downloadfile&file=WVhSMFlXTm9Mekk1TDNCMFlWODJNRGsxT1Y4ME56azRORGN6WHpFNE5UUXpMbkJrWmc9PQ==&fname=14GGRPQKYW44TXYXIG04USMOZSB4GGMK20UWOKYS002500B5A0A4A0DGFHOOFCSWUS54WWMPDGVWNKXTYWSWUWXS34RKB1GCVXYTB5RORONK34B4ECSWYWB0SSPOXX05JCNONOHGXSKOHGXSRKQK0035JDGDQP21SSUS30VWQOA4CD50US5421JHB004IC10KOOKGDICWSICWSNPZTVX30CCUWB4MOB4PKDCUS50GC4001YTEDTWSX24DC30VXLKB0UW40MKIHXTLKTS34DCCD54USHGPKSW",
         "quote": "區域賽：115年12月6日(日) 08:30~17:00。於各分區。"
       },
       {
         "url": "http://www.wlsh.tyc.edu.tw/app/index.php?Action=downloadfile&file=WVhSMFlXTm9Mekk1TDNCMFlWODJNRGsxT1Y4ME56azRORGN6WHpFNE5UUXpMbkJrWmc9PQ==&fname=14GGRPQKYW44TXYXIG04USMOZSB4GGMK20UWOKYS002500B5A0A4A0DGFHOOFCSWUS54WWMPDGVWNKXTYWSWUWXS34RKB1GCVXYTB5RORONK34B4ECSWYWB0SSPOXX05JCNONOHGXSKOHGXSRKQK0035JDGDQP21SSUS30VWQOA4CD50US5421JHB004IC10KOOKGDICWSICWSNPZTVX30CCUWB4MOB4PKDCUS50GC4001YTEDTWSX24DC30VXLKB0UW40MKIHXTLKTS34DCCD54USHGPKSW",
-        "quote": "東海大學（台中市西屯區台灣大道四段1727號）"
+        "quote": "決賽：115年12月20日(日) 08:30~17:00。"
       },
       {
         "url": "http://www.wlsh.tyc.edu.tw/app/index.php?Action=downloadfile&file=WVhSMFlXTm9Mekk1TDNCMFlWODJNRGsxT1Y4ME56azRORGN6WHpFNE5UUXpMbkJrWmc9PQ==&fname=14GGRPQKYW44TXYXIG04USMOZSB4GGMK20UWOKYS002500B5A0A4A0DGFHOOFCSWUS54WWMPDGVWNKXTYWSWUWXS34RKB1GCVXYTB5RORONK34B4ECSWYWB0SSPOXX05JCNONOHGXSKOHGXSRKQK0035JDGDQP21SSUS30VWQOA4CD50US5421JHB004IC10KOOKGDICWSICWSNPZTVX30CCUWB4MOB4PKDCUS50GC4001YTEDTWSX24DC30VXLKB0UW40MKIHXTLKTS34DCCD54USHGPKSW",
-        "quote": "（二）主辦單位將於競賽當天現場提供競賽題目。"
+        "quote": "東海大學（台中市西屯區台灣大道四段1727號）"
       }
     ]
   },
   "fee": {
     "value": "required",
-    "amount": "區域賽、全國決賽各 300 元/人（提供午餐便當；低收入戶學生全程參與者退回報名費）",
+    "amount": "區域賽 300 元/人、全國決賽 300 元/人（含午餐便當；低收入戶學生全程參與者退回報名費）",
     "basis": "quote",
     "evidence": [
       {
@@ -255,20 +233,16 @@
     ]
   },
   "prizes": {
-    "text": "區域賽與全國決賽各組頒前三名及佳作一名，另由評審會議決定「最佳科學量測獎」及「最佳不確定度估計獎」若干隊；全程完成者核發參賽證書，獎狀以下載連結提供，視經費提供獎金或獎品。",
+    "text": "區域賽與全國決賽各頒各組前三名及佳作一名，另由評審會議決定「最佳科學量測獎」及「最佳不確定度估計獎」若干隊；視經費提供獎金或獎品；全程完成者核發參賽證書，指導教師頒感謝狀。",
     "basis": "quote",
     "evidence": [
       {
         "url": "http://www.wlsh.tyc.edu.tw/app/index.php?Action=downloadfile&file=WVhSMFlXTm9Mekk1TDNCMFlWODJNRGsxT1Y4ME56azRORGN6WHpFNE5UUXpMbkJrWmc9PQ==&fname=14GGRPQKYW44TXYXIG04USMOZSB4GGMK20UWOKYS002500B5A0A4A0DGFHOOFCSWUS54WWMPDGVWNKXTYWSWUWXS34RKB1GCVXYTB5RORONK34B4ECSWYWB0SSPOXX05JCNONOHGXSKOHGXSRKQK0035JDGDQP21SSUS30VWQOA4CD50US5421JHB004IC10KOOKGDICWSICWSNPZTVX30CCUWB4MOB4PKDCUS50GC4001YTEDTWSX24DC30VXLKB0UW40MKIHXTLKTS34DCCD54USHGPKSW",
-        "quote": "依成績頒予區域賽各組前三名及佳作一名（得視情況調整或從缺），並由評審"
+        "quote": "依成績頒予區域賽各組前三名及佳作一名（得視情況調整或從缺），並由評審會議決定「最佳科學量測獎」及「最佳不確定度估計獎」若干隊伍（得視情況從缺）。"
       },
       {
         "url": "http://www.wlsh.tyc.edu.tw/app/index.php?Action=downloadfile&file=WVhSMFlXTm9Mekk1TDNCMFlWODJNRGsxT1Y4ME56azRORGN6WHpFNE5UUXpMbkJrWmc9PQ==&fname=14GGRPQKYW44TXYXIG04USMOZSB4GGMK20UWOKYS002500B5A0A4A0DGFHOOFCSWUS54WWMPDGVWNKXTYWSWUWXS34RKB1GCVXYTB5RORONK34B4ECSWYWB0SSPOXX05JCNONOHGXSKOHGXSRKQK0035JDGDQP21SSUS30VWQOA4CD50US5421JHB004IC10KOOKGDICWSICWSNPZTVX30CCUWB4MOB4PKDCUS50GC4001YTEDTWSX24DC30VXLKB0UW40MKIHXTLKTS34DCCD54USHGPKSW",
-        "quote": "會議決定「最佳科學量測獎」及「最佳不確定度估計獎」若干隊伍（得視情況"
-      },
-      {
-        "url": "http://www.wlsh.tyc.edu.tw/app/index.php?Action=downloadfile&file=WVhSMFlXTm9Mekk1TDNCMFlWODJNRGsxT1Y4ME56azRORGN6WHpFNE5UUXpMbkJrWmc9PQ==&fname=14GGRPQKYW44TXYXIG04USMOZSB4GGMK20UWOKYS002500B5A0A4A0DGFHOOFCSWUS54WWMPDGVWNKXTYWSWUWXS34RKB1GCVXYTB5RORONK34B4ECSWYWB0SSPOXX05JCNONOHGXSKOHGXSRKQK0035JDGDQP21SSUS30VWQOA4CD50US5421JHB004IC10KOOKGDICWSICWSNPZTVX30CCUWB4MOB4PKDCUS50GC4001YTEDTWSX24DC30VXLKB0UW40MKIHXTLKTS34DCCD54USHGPKSW",
-        "quote": "全程完成競賽之隊員均核發全國決賽參賽證書。"
+        "quote": "依成績頒予決賽各組前三名及佳作一名（得視情況調整或從缺）"
       },
       {
         "url": "http://www.wlsh.tyc.edu.tw/app/index.php?Action=downloadfile&file=WVhSMFlXTm9Mekk1TDNCMFlWODJNRGsxT1Y4ME56azRORGN6WHpFNE5UUXpMbkJrWmc9PQ==&fname=14GGRPQKYW44TXYXIG04USMOZSB4GGMK20UWOKYS002500B5A0A4A0DGFHOOFCSWUS54WWMPDGVWNKXTYWSWUWXS34RKB1GCVXYTB5RORONK34B4ECSWYWB0SSPOXX05JCNONOHGXSKOHGXSRKQK0035JDGDQP21SSUS30VWQOA4CD50US5421JHB004IC10KOOKGDICWSICWSNPZTVX30CCUWB4MOB4PKDCUS50GC4001YTEDTWSX24DC30VXLKB0UW40MKIHXTLKTS34DCCD54USHGPKSW",
@@ -276,7 +250,11 @@
       },
       {
         "url": "http://www.wlsh.tyc.edu.tw/app/index.php?Action=downloadfile&file=WVhSMFlXTm9Mekk1TDNCMFlWODJNRGsxT1Y4ME56azRORGN6WHpFNE5UUXpMbkJrWmc9PQ==&fname=14GGRPQKYW44TXYXIG04USMOZSB4GGMK20UWOKYS002500B5A0A4A0DGFHOOFCSWUS54WWMPDGVWNKXTYWSWUWXS34RKB1GCVXYTB5RORONK34B4ECSWYWB0SSPOXX05JCNONOHGXSKOHGXSRKQK0035JDGDQP21SSUS30VWQOA4CD50US5421JHB004IC10KOOKGDICWSICWSNPZTVX30CCUWB4MOB4PKDCUS50GC4001YTEDTWSX24DC30VXLKB0UW40MKIHXTLKTS34DCCD54USHGPKSW",
-        "quote": "（五）參賽證明、獎狀、感謝狀等，賽後提供下載連結於競賽官網，不另行印製紙本。"
+        "quote": "全程完成競賽之隊員均核發全國決賽參賽證書。"
+      },
+      {
+        "url": "http://www.wlsh.tyc.edu.tw/app/index.php?Action=downloadfile&file=WVhSMFlXTm9Mekk1TDNCMFlWODJNRGsxT1Y4ME56azRORGN6WHpFNE5UUXpMbkJrWmc9PQ==&fname=14GGRPQKYW44TXYXIG04USMOZSB4GGMK20UWOKYS002500B5A0A4A0DGFHOOFCSWUS54WWMPDGVWNKXTYWSWUWXS34RKB1GCVXYTB5RORONK34B4ECSWYWB0SSPOXX05JCNONOHGXSKOHGXSRKQK0035JDGDQP21SSUS30VWQOA4CD50US5421JHB004IC10KOOKGDICWSICWSNPZTVX30CCUWB4MOB4PKDCUS50GC4001YTEDTWSX24DC30VXLKB0UW40MKIHXTLKTS34DCCD54USHGPKSW",
+        "quote": "（三）指導區域賽及決賽之教師頒發感謝狀以資表揚；唯競賽後不得增列指導教師。"
       }
     ]
   },
@@ -294,11 +272,7 @@
     "official": "https://www.phyedu.tw/2026%E7%AC%AC%E5%9B%9B%E5%B1%86%E5%85%A8%E5%9C%8B%E7%A7%91%E5%AD%B8%E9%87%8F%E6%B8%AC%E7%AB%B6%E8%B3%BD",
     "rules": [
       {
-        "title": "競賽辦法（PDF）",
-        "url": "http://www.wlsh.tyc.edu.tw/app/index.php?Action=downloadfile&file=WVhSMFlXTm9Mekk1TDNCMFlWODJNRGsxT1Y4ME56azRORGN6WHpFNE5UUXpMbkJrWmc9PQ==&fname=14GGRPQKYW44TXYXIG04USMOZSB4GGMK20UWOKYS002500B5A0A4A0DGFHOOFCSWUS54WWMPDGVWNKXTYWSWUWXS34RKB1GCVXYTB5RORONK34B4ECSWYWB0SSPOXX05JCNONOHGXSKOHGXSRKQK0035JDGDQP21SSUS30VWQOA4CD50US5421JHB004IC10KOOKGDICWSICWSNPZTVX30CCUWB4MOB4PKDCUS50GC4001YTEDTWSX24DC30VXLKB0UW40MKIHXTLKTS34DCCD54USHGPKSW"
-      },
-      {
-        "title": "競賽辦法（Google 雲端硬碟）",
+        "title": "2026 第四屆全國科學量測競賽 競賽辦法（PDF）",
         "url": "https://drive.google.com/file/d/1aRiRWrNogqNfKqaszNuVaZdbJ1_dDNPc/view?usp=sharing"
       }
     ],
@@ -306,19 +280,25 @@
   },
   "found_via": [
     {
+      "name": "www.wlsh.tyc.edu.tw",
+      "url": "http://www.wlsh.tyc.edu.tw/app/index.php?Action=downloadfile&file=WVhSMFlXTm9Mekk1TDNCMFlWODJNRGsxT1Y4ME56azRORGN6WHpFNE5UUXpMbkJrWmc9PQ==&fname=14GGRPQKYW44TXYXIG04USMOZSB4GGMK20UWOKYS002500B5A0A4A0DGFHOOFCSWUS54WWMPDGVWNKXTYWSWUWXS34RKB1GCVXYTB5RORONK34B4ECSWYWB0SSPOXX05JCNONOHGXSKOHGXSRKQK0035JDGDQP21SSUS30VWQOA4CD50US5421JHB004IC10KOOKGDICWSICWSNPZTVX30CCUWB4MOB4PKDCUS50GC4001YTEDTWSX24DC30VXLKB0UW40MKIHXTLKTS34DCCD54USHGPKSW"
+    },
+    {
       "name": "武陵高中 校外競賽",
       "url": "http://www.wlsh.tyc.edu.tw/p/406-1000-43679,r83.php?Lang=zh-tw"
     }
   ],
   "verification": {
-    "last_verified": "2026-11-26",
+    "last_verified": "2026-11-30",
     "method": "single",
-    "unread": [],
+    "unread": [
+      "「2026 第四屆全國科學量測競賽」海報.jpg"
+    ],
     "note": null,
     "readers": [
       "claude-opus-5-5"
     ]
   },
   "first_seen": "2026-11-20",
-  "updated": "2026-11-24"
+  "updated": "2026-11-30"
 }

@@ -172,16 +172,9 @@
     ]
   },
   "ai_policy": {
-    "value": "not_mentioned",
-    "basis": "absent",
-    "evidence": [
-      {
-        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/85/pta_225905_7293096_47533.pdf"
-      },
-      {
-        "url": "https://trpec.com.tw/view-reg.php?id=44"
-      }
-    ]
+    "value": "unknown",
+    "basis": "unread",
+    "evidence": []
   },
   "links": {
     "official": "https://trpec.com.tw/view-reg.php?id=44",
@@ -204,18 +197,19 @@
     }
   ],
   "verification": {
-    "last_verified": "2026-11-26",
-    "method": "single",
+    "last_verified": "2026-11-30",
+    "method": "dual",
     "unread": [],
-    "note": null,
+    "note": "兩次讀取不一致，未列出：AI 規定：not_mentioned 對 banned",
     "readers": [
+      "claude-opus-5-5",
       "claude-opus-5-5"
     ]
   },
   "first_seen": "2026-11-24",
   "updated": "2026-11-26",
   "conflict": "生物達爾文盃簡章第八點寫國中組競賽時間為上午9:00至11:00、共計120分鐘，第十三點競賽日程表則寫國中組09：00～10：30（90分鐘）。",
-  "level": "checked",
+  "level": "verified",
   "url": "https://yuanaruru.com/tw-hs-contests/contests/2027-trpec-biology-darwin-cup/",
   "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2027-trpec-biology-darwin-cup.md"
 }

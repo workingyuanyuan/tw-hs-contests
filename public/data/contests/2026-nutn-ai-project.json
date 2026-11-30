@@ -3,7 +3,7 @@
   "id": "2026-nutn-ai-project",
   "title": "2026 全國 AI 專題創意競賽",
   "edition": "2026",
-  "summary": "高中職或大專學生 2 至 6 人組隊報名 AI 等專題，繳交作品說明書與影片連結，入圍者到場決賽展示。",
+  "summary": "2 至 6 名高中職或大專學生組隊，運用 AI 等技術開發專題作品或 AI 微電影參賽。",
   "organizers": [
     {
       "name": "國立臺南大學",
@@ -71,19 +71,19 @@
     },
     {
       "kind": "registration_deadline",
-      "label": "報名截止（含切結書、作品說明書、影片連結文件）",
+      "label": "報名截止（線上報名及資料檢核）",
       "date": "2026-12-01",
       "time": "23:59",
-      "original": "115/12/01 23：59：59 截止",
+      "original": "115 年 12 月 1 日（二）23:59",
       "basis": "quote",
       "evidence": [
         {
           "url": "https://phpweb4.nutn.edu.tw/ilt/wordpress/?page_id=4308",
-          "quote": "115/09/01 ~ 115/12/01 23：59：59 截止"
+          "quote": "報名截止時間為115 年 12 月 1 日（二）23:59。"
         },
         {
           "url": "https://phpweb4.nutn.edu.tw/ilt/wordpress/?page_id=4308",
-          "quote": "~報名截止：115 年 12 月 01 日 23：59~"
+          "quote": "115/09/01 ~ 115/12/01 23：59：59 截止"
         }
       ]
     },
@@ -115,13 +115,13 @@
       "evidence": [
         {
           "url": "https://phpweb4.nutn.edu.tw/ilt/wordpress/?page_id=4308",
-          "quote": "決賽 115/12/19（星期六） 現場展示 與評選"
+          "quote": "115/12/19（星期六）"
         }
       ]
     },
     {
       "kind": "result_announcement",
-      "label": "頒獎典禮（公布得獎名單與頒發獎金）",
+      "label": "頒獎典禮，公布得獎名單",
       "date": "2026-12-19",
       "time": null,
       "original": "115/12/19（星期六）",
@@ -129,7 +129,11 @@
       "evidence": [
         {
           "url": "https://phpweb4.nutn.edu.tw/ilt/wordpress/?page_id=4308",
-          "quote": "頒獎典禮 115/12/19（星期六） 公布得獎名單與頒發獎金"
+          "quote": "115/12/19（星期六）"
+        },
+        {
+          "url": "https://phpweb4.nutn.edu.tw/ilt/wordpress/?page_id=4308",
+          "quote": "公布得獎名單與頒發獎金"
         }
       ]
     }
@@ -137,7 +141,7 @@
   "deliverables": [
     {
       "stage": "報名",
-      "what": "Google 表單報名資料、參賽切結書、學生證正反面（AI 職能培力組另附在訓證明書或結訓證書）、作品說明書、影片連結文件（影片 2 至 3 分鐘）",
+      "what": "Google 表單基本資料，並上傳參賽切結書、學生證正反面（AI 職能培力組另附在訓或結訓證明）、作品說明書及影片連結文件；影片 2 至 3 分鐘",
       "how": "online"
     },
     {
@@ -146,8 +150,8 @@
       "how": "online"
     },
     {
-      "stage": "決賽",
-      "what": "現場展示與評選，至少 1 名參賽學員到場報告",
+      "stage": "決賽（通過初賽者）",
+      "what": "現場展示與現場報告，至少 1 名參賽學員到場",
       "how": "onsite"
     }
   ],
@@ -180,7 +184,7 @@
     ]
   },
   "prizes": {
-    "text": "全部類別總獎金達 450,000 元，設高中職組獎項；AI 微電影另設最佳人氣獎 1 名，頒給指定期間按讚數最高之作品。",
+    "text": "總獎金達 450,000 元，於頒獎典禮頒發；AI 微電影另設最佳人氣獎 1 名，依影片按讚數評定，不列入競賽總成績。通過初審進入複審的作品可獲紙本參賽證明。",
     "basis": "quote",
     "evidence": [
       {
@@ -189,11 +193,15 @@
       },
       {
         "url": "https://phpweb4.nutn.edu.tw/ilt/wordpress/?page_id=4308",
-        "quote": "大會專題類 一般專題類 企業命題類 高中職組"
+        "quote": "指定期間截止時，按讚數最高之作品，頒發「最佳人氣獎」乙名。"
       },
       {
         "url": "https://phpweb4.nutn.edu.tw/ilt/wordpress/?page_id=4308",
-        "quote": "指定期間截止時，按讚數最高之作品，頒發「最佳人氣獎」乙名。"
+        "quote": "「最佳人氣獎」為獨立獎項，不列入競賽總成績計算。"
+      },
+      {
+        "url": "https://phpweb4.nutn.edu.tw/ilt/wordpress/?page_id=4308",
+        "quote": "參賽作品須通過初審並進入複審階段，始符合參賽證明核發資格。"
       }
     ]
   },
@@ -223,13 +231,17 @@
         "url": "https://phpweb4.nutn.edu.tw/ilt/wordpress/wp-content/uploads/2026/08/ooo組組別-ooo組組名-ooo組長-切結書1150817.docx"
       },
       {
-        "title": "參賽資格列表（大專校院科系附表）",
+        "title": "參賽資格列表（附表：正面表列）",
         "url": "https://phpweb4.nutn.edu.tw/ilt/wordpress/wp-content/uploads/2026/10/附表V1：正面表列.pdf"
       }
     ],
     "registration": "https://docs.google.com/forms/d/e/1FAIpQLSe4S__rnMaEcB2nBBSPE604yTeCG_-TJHzAb33X1J2oUo6cAg/viewform"
   },
   "found_via": [
+    {
+      "name": "phpweb4.nutn.edu.tw",
+      "url": "https://phpweb4.nutn.edu.tw/ilt/wordpress/wp-content/uploads/2026/08/ooo組組別-ooo組組名-ooo組長-切結書1150817.docx"
+    },
     {
       "name": "docs.google.com",
       "url": "https://docs.google.com/forms/d/e/1FAIpQLSe4S__rnMaEcB2nBBSPE604yTeCG_-TJHzAb33X1J2oUo6cAg/viewform"
@@ -240,14 +252,16 @@
     }
   ],
   "verification": {
-    "last_verified": "2026-11-26",
+    "last_verified": "2026-11-30",
     "method": "dual",
     "unread": [
-      "競賽獎勵各組獎金表（網頁以 JavaScript 動態生成）",
-      "各類別評審標準",
-      "企業命題各題說明頁",
-      "作品說明書範本",
-      "影片連結文件"
+      "作品說明書格式範本",
+      "影片連結文件",
+      "學生證正反面文件",
+      "在訓證明書（AI職能培力組）",
+      "各類別評分標準及競賽獎金表（網頁動態內容）",
+      "企業命題頁面",
+      "Quantum AI 體驗應用組競賽辦法及評分標準"
     ],
     "note": null,
     "readers": [
@@ -255,9 +269,9 @@
       "claude-opus-5-5"
     ]
   },
-  "conflict": "競賽頁「競賽資格」寫高中職組不分競賽類別、所有參賽作品統一評選；同頁常見問題第 4 題寫 AI 微電影不另依高中職、大專院校或科系背景細分參賽組別。",
   "first_seen": "2026-11-20",
-  "updated": "2026-11-24",
+  "updated": "2026-11-30",
+  "conflict": "2026 競賽頁「競賽資格」寫高中職組不分競賽類別、所有參賽作品統一評選，同頁 FAQ 則寫 AI 微電影不另依高中職、大專院校細分參賽組別。報名截止時間在同頁公告與競賽時程寫作 115 年 12 月 1 日 23:59，報名區塊則寫作 24：00。",
   "level": "verified",
   "url": "https://yuanaruru.com/tw-hs-contests/contests/2026-nutn-ai-project/",
   "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2026-nutn-ai-project.md"

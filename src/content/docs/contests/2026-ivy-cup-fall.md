@@ -3,7 +3,7 @@ title: "IVY CUP常春藤大學聯盟國際口語大賽"
 description: "國小至高中職學生以英語口語表達參賽，提交才藝表演或學術能力展示等英語口說作品。"
 appliesTo: "2026 秋季賽 這一屆"
 caveat: "報名已於 2026-11-18 23:59 截止。"
-lastVerified: 2026-11-26
+lastVerified: 2026-11-30
 kind: "contest"
 deadline: "2026-11-18"
 sources:

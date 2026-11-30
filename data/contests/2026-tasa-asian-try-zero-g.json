@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "id": "2026-tasa-asian-try-zero-g",
-  "title": "2027 國際太空站(ISS)零重力實驗提案比賽（Asian Try Zero-G 2027）",
+  "title": "2027 國際太空站(ISS)零重力實驗提案比賽",
   "edition": "2027",
-  "summary": "研究所含以下在籍學生 1 至 5 人組隊，以英文撰寫 Kibo 艙零重力實驗提案並於初選口頭簡報。",
+  "summary": "臺灣各級學校學生個人或 2 至 5 人團隊，提出可在國際太空站希望號艙內進行的零重力物理實驗提案。",
   "organizers": [
     {
       "name": "國家太空中心",
@@ -49,20 +49,28 @@
         "quote": "臺灣在籍學生，個人或團隊(2-5 位)參加"
       },
       {
-        "url": "https://drive.google.com/file/d/14H9bY7e-nKoQ3VsKvEM4HexxzvvocJy9/view?usp=sharing",
-        "quote": "線上報名：https://docs.google.com/forms/u/2/d/e/1FAIpQLSc5_qpSE8UPChL59j-"
+        "url": "https://atzg2027.ncku.edu.tw/",
+        "quote": "參賽資格: 各級學校學生、研究所(含)以下 ，可為個人或團隊(2-5人)報名參加"
+      },
+      {
+        "url": "https://humans-in-space.jaxa.jp/en/biz-lab/news/item/006119/guidelines_en.pdf",
+        "quote": "All applications will be evaluated fairly and equally, regardless of whether they are submitted by an individual or a team, and regardless of the applicants' age."
       }
     ]
   },
   "dates": [
     {
       "kind": "registration_deadline",
-      "label": "報名截止",
+      "label": "線上報名截止",
       "date": "2026-11-30",
       "time": null,
-      "original": "即日起至2026年11月30日",
+      "original": "即日起至2026 年11 月30 日（一）",
       "basis": "quote",
       "evidence": [
+        {
+          "url": "https://drive.google.com/file/d/14H9bY7e-nKoQ3VsKvEM4HexxzvvocJy9/view?usp=sharing",
+          "quote": "報名時間 \n即日起至2026 年11 月30 日（一）"
+        },
         {
           "url": "https://atzg2027.ncku.edu.tw/",
           "quote": "報名時間: 即日起至2026年11月30日"
@@ -74,18 +82,26 @@
       "label": "實驗提案檔案繳交截止",
       "date": "2026-12-07",
       "time": null,
-      "original": "即日起至2026年12月7日",
+      "original": "即日起至2026 年12 月7 日（一）",
       "basis": "quote",
       "evidence": [
         {
+          "url": "https://drive.google.com/file/d/14H9bY7e-nKoQ3VsKvEM4HexxzvvocJy9/view?usp=sharing",
+          "quote": "實驗提案檔案繳交時間 \n即日起至2026 年12 月7 日（一）"
+        },
+        {
           "url": "https://atzg2027.ncku.edu.tw/",
           "quote": "實驗提案檔案繳交時間: 即日起至2026年12月7日"
+        },
+        {
+          "url": "https://atzg2027.ncku.edu.tw/提案須知",
+          "quote": "2026年12月7日前繳交，檔案上傳連結"
         }
       ]
     },
     {
       "kind": "final_event",
-      "label": "臺灣初選（口頭報告）",
+      "label": "臺灣初選口頭報告",
       "date": "2026-12-20",
       "time": null,
       "original": "2026年12月20日",
@@ -94,6 +110,10 @@
         {
           "url": "https://atzg2027.ncku.edu.tw/",
           "quote": "初選時間:2026年12月20日"
+        },
+        {
+          "url": "https://drive.google.com/file/d/14H9bY7e-nKoQ3VsKvEM4HexxzvvocJy9/view?usp=sharing",
+          "quote": "2026 年12 月20 日（日）"
         }
       ]
     },
@@ -108,25 +128,62 @@
         {
           "url": "https://atzg2027.ncku.edu.tw/提案須知",
           "quote": "公告日期：2027年1月下旬(如有變更，將不另行通知）"
+        },
+        {
+          "url": "https://atzg2027.ncku.edu.tw/",
+          "quote": "最終評選結果預計於2027年一月底前公布"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "在國際太空站進行實驗",
+      "date": null,
+      "time": null,
+      "original": "2027年9月",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://atzg2027.ncku.edu.tw/提案須知",
+          "quote": "2027年9月：在太空站進行實驗(日期待定）"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "總結會議與頒獎典禮",
+      "date": null,
+      "time": null,
+      "original": "2027年12月",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://atzg2027.ncku.edu.tw/提案須知",
+          "quote": "2027年12月：總結會議與頒獎典禮"
         }
       ]
     }
   ],
   "deliverables": [
     {
+      "stage": "報名",
+      "what": "線上報名表",
+      "how": "online"
+    },
+    {
       "stage": "提案繳交",
-      "what": "英文實驗提案文件（含申請人資訊、主題名稱、約 200 字摘要、假設與科學基礎、所需物品、步驟及預估時間，可選附照片與補充影片）",
+      "what": "英文實驗提案文件（申請人資訊、主題名稱、約 200 字摘要、假設與理論、所需物品、各步驟與預估時間），可附影片與圖表",
       "how": "online"
     },
     {
       "stage": "臺灣初選",
-      "what": "3 至 5 分鐘英文口頭簡報（含實驗動機、設計思路、操作流程與預期結果）",
+      "what": "以英文進行 3 至 5 分鐘口頭簡報，說明實驗動機、設計思路與操作流程",
       "how": "onsite"
     }
   ],
   "attendance": {
     "value": "all",
-    "where": "國立成功大學成功校區大格致廳",
+    "where": "成功大學光復校區管理學院地下一樓演講廳",
     "basis": "quote",
     "evidence": [
       {
@@ -135,7 +192,7 @@
       },
       {
         "url": "https://atzg2027.ncku.edu.tw/",
-        "quote": "初選地點: 國立成功大學大格致廳"
+        "quote": "初選地點: 成功大學光復校區管理學院地下一樓演講廳"
       }
     ]
   },
@@ -145,18 +202,18 @@
     "basis": "absent",
     "evidence": [
       {
-        "url": "https://atzg2027.ncku.edu.tw/"
+        "url": "https://atzg2027.ncku.edu.tw/提案須知"
       },
       {
         "url": "https://drive.google.com/file/d/14H9bY7e-nKoQ3VsKvEM4HexxzvvocJy9/view?usp=sharing"
       },
       {
-        "url": "https://atzg2027.ncku.edu.tw/提案須知"
+        "url": "https://atzg2027.ncku.edu.tw/"
       }
     ]
   },
   "prizes": {
-    "text": "台灣初選：第一名 2 萬元、第二名 1 萬 2 千元、第三名 8 千元、佳作 5-10 組各 2 千元及獎狀、三聯科技感知未來獎 2 名各 5 千元；參與口頭簡報者獲頒參賽證明。獲 JAXA 複選錄取者補助赴日本筑波太空中心經費（個人最高 25,000 元、團隊最高 100,000 元）。",
+    "text": "臺灣初選：第一名 2 萬元、第二名 1 萬 2 千元、第三名 8 千元，佳作 5 至 10 組每組 2 千元，並發獎狀；另設三聯科技感知未來獎 2 隊各 5,000 元。參與口頭簡報的隊伍獲參賽證明。初選前三名代表臺灣送交 JAXA 評選，獲選者補助前往日本筑波太空中心（個人最高 25,000 元，團隊最高 100,000 元）。",
     "basis": "quote",
     "evidence": [
       {
@@ -165,7 +222,15 @@
       },
       {
         "url": "https://atzg2027.ncku.edu.tw/",
-        "quote": "獲選的個人或團隊將獲得經費補助(包含經濟艙機票、實際競賽日支膳宿費為限，個人最高25,000元，團隊最高100,000元），前往日本筑波太空中心參與實驗活動"
+        "quote": "此外，參與口頭簡報的隊伍將可獲得太空中心頒發參賽證明。"
+      },
+      {
+        "url": "https://atzg2027.ncku.edu.tw/",
+        "quote": "專家評審團將根據提案的創新性、可行性與科學價值，選出三個最佳實驗構想，這些優勝提案將代表台灣送交JAXA由亞太地區所有參與機構進行最終評選。"
+      },
+      {
+        "url": "https://drive.google.com/file/d/14H9bY7e-nKoQ3VsKvEM4HexxzvvocJy9/view?usp=sharing",
+        "quote": "補助獲選的個人或團隊 (個人最高25,000 元，團隊最高100,000 元），前往日本筑波太空中心參與實驗活動。"
       }
     ]
   },
@@ -174,12 +239,12 @@
     "basis": "quote",
     "evidence": [
       {
-        "url": "https://atzg2027.ncku.edu.tw/",
-        "quote": "[注意]使用預錄影片者可使用AI潤稿，但不可使用AI影像或語音代替報告"
+        "url": "https://atzg2027.ncku.edu.tw/提案須知",
+        "quote": "請用英文撰寫實驗提案(可使用AI、ChatGPT或google translate等工具)"
       },
       {
-        "url": "https://atzg2027.ncku.edu.tw/提案須知",
-        "quote": "請用英文撰寫實驗提案(可使用AI、ChatGPT或google translate等工具)，該提案若通過初選將進行國際審查。"
+        "url": "https://atzg2027.ncku.edu.tw/",
+        "quote": "[注意]使用預錄影片者可使用AI潤稿，但不可使用AI影像或語音代替報告"
       }
     ]
   },
@@ -187,7 +252,7 @@
     "official": "https://atzg2027.ncku.edu.tw/",
     "rules": [
       {
-        "title": "2027 國際太空站(ISS)零重力實驗提案比賽簡章",
+        "title": "活動簡章（PDF）",
         "url": "https://drive.google.com/file/d/14H9bY7e-nKoQ3VsKvEM4HexxzvvocJy9/view?usp=sharing"
       },
       {
@@ -195,13 +260,17 @@
         "url": "https://atzg2027.ncku.edu.tw/提案須知"
       },
       {
-        "title": "官方指南 (JAXA)",
+        "title": "JAXA Application Guidelines（英文）",
         "url": "https://humans-in-space.jaxa.jp/en/biz-lab/news/item/006119/guidelines_en.pdf"
       }
     ],
     "registration": "https://docs.google.com/forms/u/2/d/e/1FAIpQLSc5_qpSE8UPChL59j-LPjyJL5vSFiu1H74TWkjJuKqUsrMK1w/viewform?usp=dialog"
   },
   "found_via": [
+    {
+      "name": "atzg2027.ncku.edu.tw",
+      "url": "https://atzg2027.ncku.edu.tw/提案須知"
+    },
     {
       "name": "atzg2027.ncku.edu.tw",
       "url": "https://atzg2027.ncku.edu.tw/"
@@ -212,19 +281,22 @@
     }
   ],
   "verification": {
-    "last_verified": "2026-11-26",
+    "last_verified": "2026-11-30",
     "method": "dual",
     "unread": [
-      "官方指南 (guidelines_en.pdf)",
-      "可用物品清單 (attachment-2_available-items.pdf)",
-      "提案文件與範本"
+      "提案文件（提案模板）",
+      "提案範本（Attachment-4 Proposal Sample）",
+      "可用物品清單（Attachment-2 Available Items）",
+      "影片清單",
+      "歷屆實驗報告"
     ],
     "note": null,
     "readers": [
-      "gemini-4-hydrogen-medium",
-      "gpt-6.1-sol"
+      "claude-opus-5-5",
+      "claude-opus-5-5"
     ]
   },
   "first_seen": "2026-11-20",
-  "updated": "2026-11-21"
+  "updated": "2026-11-30",
+  "conflict": "初選地點：活動簡章 PDF 寫「成功大學 成功校區 大格致廳」，活動網站首頁寫「成功大學光復校區管理學院地下一樓演講廳」。提案須知頁的時程寫「2027年2月：JAXA複選」，同頁複選結果公告日期則寫「2027年1月下旬」。"
 }

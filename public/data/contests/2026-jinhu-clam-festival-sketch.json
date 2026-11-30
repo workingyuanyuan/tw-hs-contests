@@ -1,41 +1,105 @@
 {
   "schema": 1,
   "id": "2026-jinhu-clam-festival-sketch",
-  "title": "2026金湖海灘花蛤季寫生比賽-金湖之美",
+  "title": "2026「金湖海灘花蛤季寫生比賽-金湖之美」",
   "edition": "2026",
-  "summary": "參賽者參加金湖海灘花蛤季寫生比賽「金湖之美」，繳交完成的寫生畫作。",
+  "summary": "社會人士與幼稚園至大專學生以金湖鎮風采、美景為主題，在金湖鎮各地寫生並交一件畫作。",
   "organizers": [
     {
       "name": "金湖鎮公所",
       "role": "主辦"
+    },
+    {
+      "name": "國立金門大學",
+      "role": "協辦"
+    },
+    {
+      "name": "國立金門高中",
+      "role": "協辦"
+    },
+    {
+      "name": "國立金門農工職校",
+      "role": "協辦"
+    },
+    {
+      "name": "金門地區各國中、小學",
+      "role": "協辦"
     }
   ],
   "categories": [
     "美術"
   ],
   "eligibility": {
-    "levels": [],
-    "division": "unknown",
-    "regions": [],
-    "nomination": "unknown",
-    "team_min": null,
-    "team_max": null,
+    "levels": [
+      "國小",
+      "國中",
+      "高中",
+      "高職",
+      "大專",
+      "社會人士"
+    ],
+    "division": "separate",
+    "regions": [
+      "全國"
+    ],
+    "nomination": "none",
+    "team_min": 1,
+    "team_max": 1,
     "teacher": "unknown",
-    "basis": "unread",
-    "evidence": []
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://drive.google.com/file/d/16O1igEk9H5dCDxE0falABoFcAro_UQ8M/view?usp=sharing",
+        "quote": "參加對象：社會人士，以及大專院校、高中職、國中小學、幼稚園在學學生。"
+      },
+      {
+        "url": "https://drive.google.com/file/d/16O1igEk9H5dCDxE0falABoFcAro_UQ8M/view?usp=sharing",
+        "quote": "組別：分為社會組（含大專院校）、高中職、國中組、國小組（高年級、中年級、低年級）、幼幼組。"
+      },
+      {
+        "url": "https://drive.google.com/file/d/16O1igEk9H5dCDxE0falABoFcAro_UQ8M/view?usp=sharing",
+        "quote": "前言：以金湖鎮任意風采、美景為主題，歡迎全國的朋友一起來金湖鎮觀光遊憩，參加寫生比賽，紀錄金湖特色之美。"
+      },
+      {
+        "url": "https://drive.google.com/file/d/16O1igEk9H5dCDxE0falABoFcAro_UQ8M/view?usp=sharing",
+        "quote": "件數：每人限參加一件(入選發現重複者，由承辦單位刪除)。"
+      },
+      {
+        "url": "https://drive.google.com/file/d/16O1igEk9H5dCDxE0falABoFcAro_UQ8M/view?usp=sharing",
+        "quote": "請參賽選手到金湖鎮公所服務台報名、向各校老師領取比賽畫紙或自備相同規格大小圖畫紙(四開)"
+      }
+    ]
   },
   "dates": [
     {
       "kind": "submission_deadline",
-      "label": "作品送交截止",
+      "label": "收件截止（交件即完成報名）",
       "date": "2026-09-30",
       "time": "17:30",
-      "original": "115 年9月30日（星期三）下午17:30",
+      "original": "115年6月1日至9月30日截止收件；115 年9月30日（星期三）下午17:30前送交",
       "basis": "quote",
       "evidence": [
         {
+          "url": "https://drive.google.com/file/d/16O1igEk9H5dCDxE0falABoFcAro_UQ8M/view?usp=sharing",
+          "quote": "比賽時間為115年6月1日至9月30日截止收件"
+        },
+        {
           "url": "https://www.kmsh.km.edu.tw/ischool/public/news_view/show.php?nid=22055",
-          "quote": "(一)截止時間：請於115 年9月30日（星期三）下午17:30前送交。"
+          "quote": "截止時間：請於115 年9月30日（星期三）下午17:30前送交。"
+        }
+      ]
+    },
+    {
+      "kind": "result_announcement",
+      "label": "得獎名單公布（金湖鎮公所網站及金門日報）",
+      "date": "2026-10-28",
+      "time": null,
+      "original": "115年10月28日前",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://drive.google.com/file/d/16O1igEk9H5dCDxE0falABoFcAro_UQ8M/view?usp=sharing",
+          "quote": "得獎名單於115年10月28日前公布至本所網站kinhu.kinmen.gov.tw及金門日報"
         }
       ]
     }
@@ -43,51 +107,92 @@
   "deliverables": [
     {
       "stage": "交件",
-      "what": "畫作，畫紙背面以正楷填寫個人資料；可由學校統一收集轉交、自行送至金湖鎮公所服務台或郵寄",
+      "what": "四開圖畫紙（約54公分×39公分）畫作，畫具自備、畫材不拘、不得裱裝，背面右下角以正楷填寫個人資料；可交回公所服務台、由學校轉交或郵寄",
       "how": "mail"
     }
   ],
   "attendance": {
-    "value": "unknown",
-    "where": null,
-    "basis": "absent",
+    "value": "all",
+    "where": "金門縣金湖鎮轄區各地（收件期間內自行寫生）",
+    "basis": "quote",
     "evidence": [
       {
-        "url": "https://www.kmsh.km.edu.tw/ischool/public/news_view/show.php?nid=22055"
+        "url": "https://drive.google.com/file/d/16O1igEk9H5dCDxE0falABoFcAro_UQ8M/view?usp=sharing",
+        "quote": "比賽時間為115年6月1日至9月30日截止收件，假金湖鎮轄區各地舉行"
       }
     ]
   },
   "fee": {
-    "value": "unknown",
+    "value": "none",
     "amount": null,
     "basis": "absent",
     "evidence": [
       {
-        "url": "https://www.kmsh.km.edu.tw/ischool/public/news_view/show.php?nid=22055"
+        "url": "https://kinhu.kinmen.gov.tw/News_Content.aspx?n=8C69BD049D1F3B09&sms=A2C62D68901B977C&s=72A76380FD373BA5"
+      },
+      {
+        "url": "https://drive.google.com/file/d/16O1igEk9H5dCDxE0falABoFcAro_UQ8M/view?usp=sharing"
       }
     ]
   },
   "prizes": {
-    "text": null,
-    "basis": "absent",
+    "text": "各組優勝頒獎狀及獎金。社會組第一名 5,000 元、第二名 3,000 元、第三名 2,000 元；高中組 4,000、2,000、1,000 元；國中組 3,000、2,000、1,500 元；國小高年級 3,000、2,000、1,500 元，中年級 2,000、1,500、1,000 元，低年級 1,500、1,200、1,000 元；以上佳作若干名各 500 元。幼幼組 1,200、1,000、800 元，佳作若干名各 400 元。",
+    "basis": "quote",
     "evidence": [
       {
-        "url": "https://www.kmsh.km.edu.tw/ischool/public/news_view/show.php?nid=22055"
+        "url": "https://drive.google.com/file/d/16O1igEk9H5dCDxE0falABoFcAro_UQ8M/view?usp=sharing",
+        "quote": "獎勵：各組評比優勝選手由主辦單位頒發獎狀及獎金。"
+      },
+      {
+        "url": "https://drive.google.com/file/d/16O1igEk9H5dCDxE0falABoFcAro_UQ8M/view?usp=sharing",
+        "quote": "社會組第一名獎金5,000元、第二名獎金3,000元、第三名獎金2,000元、佳作若干名獎金各500元。"
+      },
+      {
+        "url": "https://drive.google.com/file/d/16O1igEk9H5dCDxE0falABoFcAro_UQ8M/view?usp=sharing",
+        "quote": "高中組第一名獎金4,000元、第二名獎金2,000元、第三名獎金1,000元、佳作若干名獎金各500元。"
+      },
+      {
+        "url": "https://drive.google.com/file/d/16O1igEk9H5dCDxE0falABoFcAro_UQ8M/view?usp=sharing",
+        "quote": "國中組第一名3,000元、第二名2,000元、第三名1,500元，佳作若干各500元。"
+      },
+      {
+        "url": "https://drive.google.com/file/d/16O1igEk9H5dCDxE0falABoFcAro_UQ8M/view?usp=sharing",
+        "quote": "（高年級第一名獎金3,000元、第二名獎金2,000元、第三名獎金1,500元，佳作若干獎金各500元整）"
+      },
+      {
+        "url": "https://drive.google.com/file/d/16O1igEk9H5dCDxE0falABoFcAro_UQ8M/view?usp=sharing",
+        "quote": "（中年級第一名獎金2,000元、第二名獎金1,500元、第三名獎金1,000，佳作若干獎金各500元整）"
+      },
+      {
+        "url": "https://drive.google.com/file/d/16O1igEk9H5dCDxE0falABoFcAro_UQ8M/view?usp=sharing",
+        "quote": "（低年級第一名獎金1,500元、第二名獎金1,200元、第三名獎金1,000元，佳作若干獎金各500元整）"
+      },
+      {
+        "url": "https://drive.google.com/file/d/16O1igEk9H5dCDxE0falABoFcAro_UQ8M/view?usp=sharing",
+        "quote": "(幼幼組第一名1,200元、第二名1,000、第三名800元，佳作若干各400元整)"
       }
     ]
   },
   "ai_policy": {
-    "value": "unknown",
+    "value": "not_mentioned",
     "basis": "absent",
     "evidence": [
       {
-        "url": "https://www.kmsh.km.edu.tw/ischool/public/news_view/show.php?nid=22055"
+        "url": "https://kinhu.kinmen.gov.tw/News_Content.aspx?n=8C69BD049D1F3B09&sms=A2C62D68901B977C&s=72A76380FD373BA5"
+      },
+      {
+        "url": "https://drive.google.com/file/d/16O1igEk9H5dCDxE0falABoFcAro_UQ8M/view?usp=sharing"
       }
     ]
   },
   "links": {
-    "official": null,
-    "rules": [],
+    "official": "https://kinhu.kinmen.gov.tw/News_Content.aspx?n=8C69BD049D1F3B09&sms=A2C62D68901B977C&s=72A76380FD373BA5",
+    "rules": [
+      {
+        "title": "活動辦法（簡章）",
+        "url": "https://drive.google.com/file/d/16O1igEk9H5dCDxE0falABoFcAro_UQ8M/view?usp=sharing"
+      }
+    ],
     "registration": null
   },
   "found_via": [
@@ -97,7 +202,7 @@
     }
   ],
   "verification": {
-    "last_verified": "2026-11-26",
+    "last_verified": "2026-11-30",
     "method": "single",
     "unread": [],
     "note": null,
@@ -106,8 +211,8 @@
     ]
   },
   "first_seen": "2026-11-24",
-  "updated": "2026-11-26",
-  "level": "unverified",
-  "url": null,
-  "markdown": null
+  "updated": "2026-11-30",
+  "level": "checked",
+  "url": "https://yuanaruru.com/tw-hs-contests/contests/2026-jinhu-clam-festival-sketch/",
+  "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2026-jinhu-clam-festival-sketch.md"
 }

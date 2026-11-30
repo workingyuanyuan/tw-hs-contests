@@ -3,10 +3,10 @@
   "id": "2026-national-student-dance",
   "title": "115學年度全國學生舞蹈比賽",
   "edition": "115 學年度",
-  "summary": "學生團隊參加各縣市初賽與全國決賽，在決賽現場演出舞蹈作品。",
+  "summary": "學生參賽團隊在比賽現場演出舞蹈作品，評定成績。",
   "organizers": [
     {
-      "name": "教育部 師資培育及藝術教育司",
+      "name": "教育部師資培育及藝術教育司",
       "role": "指導"
     },
     {
@@ -27,26 +27,40 @@
     "regions": [
       "全國"
     ],
-    "nomination": "school",
+    "nomination": "unknown",
     "team_min": null,
     "team_max": null,
     "teacher": "unknown",
     "basis": "quote",
     "evidence": [
       {
-        "url": "https://www.kmsh.km.edu.tw/ischool/public/news_view/show.php?nid=22773",
-        "quote": "線上列印紙本報名表（含參賽者名冊）1式2份，加蓋學校戳章，於115年12月3日前持1份向本府報名"
+        "url": "http://studentdance.perdc.ntnu.edu.tw/",
+        "quote": "指導單位：教育部 師資培育及藝術教育司  主辦單位：國立臺灣師範大學體育室  承辦單位：各縣市政府教育局處"
       },
       {
         "url": "http://studentdance.perdc.ntnu.edu.tw/",
-        "quote": "承辦單位：各縣市政府教育局處"
+        "quote": "•初賽相關問題請諮詢:各縣市教育局(處)承辦人員"
       }
     ]
   },
   "dates": [
     {
+      "kind": "other",
+      "label": "校內報名表件送交學務處訓育組截止（發布公告學校之學生）",
+      "date": "2026-11-27",
+      "time": "17:00",
+      "original": "115年11月27日(星期五)下午5時前",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.kmsh.km.edu.tw/ischool/public/news_view/show.php?nid=22773",
+          "quote": "備註：請要報名本項比賽的同學，將報名表件於115年11月27日(星期五)下午5時前，送至學務處訓育組，以利完成報名手續，逾時不候。"
+        }
+      ]
+    },
+    {
       "kind": "registration_deadline",
-      "label": "金門縣參賽隊伍決賽報名截止",
+      "label": "決賽報名截止（線上登錄並向縣府送紙本報名表）",
       "date": "2026-12-03",
       "time": null,
       "original": "115年12月3日",
@@ -55,12 +69,16 @@
         {
           "url": "https://www.kmsh.km.edu.tw/ischool/public/news_view/show.php?nid=22773",
           "quote": "旨案報名開放時間自即日起至115年12月3日止"
+        },
+        {
+          "url": "https://www.kmsh.km.edu.tw/ischool/public/news_view/show.php?nid=22773",
+          "quote": "加蓋學校戳章，於115年12月3日前持1份向本府報名，另1份請攜帶至決賽現場進行報到及檢錄。"
         }
       ]
     },
     {
       "kind": "other",
-      "label": "決賽道具修改截止",
+      "label": "決賽道具線上修改截止",
       "date": "2026-12-20",
       "time": null,
       "original": "115年12月20日",
@@ -68,7 +86,7 @@
       "evidence": [
         {
           "url": "https://www.kmsh.km.edu.tw/ischool/public/news_view/show.php?nid=22773",
-          "quote": "各參賽團隊可自行上網修改，截止日期為115年12月20日，逾期恕不受理任何道具變更。"
+          "quote": "決賽道具修改期限自各縣市完成送出決賽報名後起算，各參賽團隊可自行上網修改，截止日期為115年12月20日，逾期恕不受理任何道具變更。"
         }
       ]
     }
@@ -76,12 +94,12 @@
   "deliverables": [
     {
       "stage": "決賽報名",
-      "what": "在報名系統登錄報名資料，列印紙本報名表（含參賽者名冊）1式2份並加蓋學校戳章",
+      "what": "在全國學生舞蹈比賽資訊網登錄報名資料，列印紙本報名表（含參賽者名冊）1式2份加蓋學校戳章，1份送縣府",
       "how": "online"
     },
     {
       "stage": "決賽",
-      "what": "現場報到、檢錄並演出舞蹈",
+      "what": "攜帶另1份紙本報名表到決賽現場報到及檢錄，現場演出",
       "how": "onsite"
     }
   ],
@@ -132,17 +150,16 @@
     }
   ],
   "verification": {
-    "last_verified": "2026-11-26",
-    "method": "dual",
+    "last_verified": "2026-11-30",
+    "method": "single",
     "unread": [
       "115學年度全國學生舞蹈比賽實施要點"
     ],
     "note": null,
     "readers": [
-      "claude-opus-5-5",
       "claude-opus-5-5"
     ]
   },
   "first_seen": "2026-11-24",
-  "updated": "2026-11-24"
+  "updated": "2026-11-30"
 }

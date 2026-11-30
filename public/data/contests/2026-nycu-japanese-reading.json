@@ -1,0 +1,215 @@
+{
+  "schema": 1,
+  "id": "2026-nycu-japanese-reading",
+  "title": "2026年國立陽明交通大學日語朗讀比賽",
+  "edition": "2026 第十七屆",
+  "summary": "非日語母語的學生或社會人士，以日語朗讀自選的日本文學作品，分預賽與決賽評分。",
+  "organizers": [
+    {
+      "name": "國立陽明交通大學語言教學與研究中心",
+      "role": "主辦"
+    },
+    {
+      "name": "Team Takenoko",
+      "role": "承辦"
+    },
+    {
+      "name": "台灣交通大學校友總會",
+      "role": "協辦"
+    },
+    {
+      "name": "臺灣日本關係協會",
+      "role": "指導"
+    }
+  ],
+  "categories": [
+    "外語"
+  ],
+  "eligibility": {
+    "levels": [
+      "高中",
+      "高職",
+      "大專",
+      "社會人士"
+    ],
+    "division": "mixed",
+    "regions": [
+      "全國"
+    ],
+    "nomination": "none",
+    "team_min": null,
+    "team_max": null,
+    "teacher": "unknown",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.ccsh.ptc.edu.tw/data.php?id=18880&tpl=5",
+        "quote": "二、實施對象：對日文有興趣的學生或社會人士。"
+      },
+      {
+        "url": "https://nycutakenoko.github.io/",
+        "quote": "限非日語母語者。具日本國籍、曾就讀日本小學以上學校兩年以上、曾就讀日僑學校兩年以上，或雙親任一為日本國籍者不可報名。"
+      },
+      {
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27703/%E3%80%8C2026%E5%B9%B4%E5%9C%8B%E7%AB%8B%E9%99%BD%E6%98%8E%E4%BA%A4%E9%80%9A%E5%A4%A7%E5%AD%B8%E6%97%A5%E8%AA%9E%E6%9C%97%E8%AE%80%E6%AF%94%E8%B3%BD%E3%80%8D%E5%85%AC%E6%96%87.pdf",
+        "quote": "正本：各公私立大專校院、各公私立高級中學"
+      },
+      {
+        "url": "https://nycutakenoko.github.io/",
+        "quote": "前往校外人士報名表單"
+      }
+    ]
+  },
+  "dates": [
+    {
+      "kind": "registration_deadline",
+      "label": "報名截止（或人數額滿為止）",
+      "date": "2026-09-20",
+      "time": null,
+      "original": "即日起至9月20日或人數額滿為止",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.ccsh.ptc.edu.tw/data.php?id=18880&tpl=5",
+          "quote": "三、報名時間：即日起至9月20日或人數額滿為止。"
+        }
+      ]
+    },
+    {
+      "kind": "final_event",
+      "label": "預賽與決賽（11:00 開始報到）",
+      "date": "2026-10-03",
+      "time": "11:00",
+      "original": "115年10月3日(六)",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.ccsh.ptc.edu.tw/data.php?id=18880&tpl=5",
+          "quote": "四、競賽時程及地點：115年10月3日(六) 國立陽明交通大學新竹光復校區綜合一館地下一樓。"
+        },
+        {
+          "url": "https://nycutakenoko.github.io/",
+          "quote": "A：10 月 3 日上午 11:00 於綜合一館 AB103 開始報到。"
+        }
+      ]
+    }
+  ],
+  "deliverables": [
+    {
+      "stage": "報名",
+      "what": "填寫報名表單並登記預賽與決賽的朗讀題目（題目可於比賽當天更換）",
+      "how": "online"
+    },
+    {
+      "stage": "預賽",
+      "what": "朗讀自選題目，可攜帶有筆記的稿件上台，不需背誦",
+      "how": "onsite"
+    },
+    {
+      "stage": "決賽（預賽選出者）",
+      "what": "朗讀自選的決賽題目",
+      "how": "onsite"
+    }
+  ],
+  "attendance": {
+    "value": "all",
+    "where": "國立陽明交通大學新竹光復校區綜合一館 B1 AB103",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://nycutakenoko.github.io/",
+        "quote": "比賽採預賽與決賽制，各會場預賽選出部分選手進入決賽。預賽與決賽題目均由參賽者自行選擇，並於報名時登記。"
+      },
+      {
+        "url": "https://nycutakenoko.github.io/",
+        "quote": "綜合一館 B1，教室 AB103"
+      }
+    ]
+  },
+  "fee": {
+    "value": "none",
+    "amount": null,
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://nycutakenoko.github.io/",
+        "quote": "免費參加，不收取報名費。"
+      }
+    ]
+  },
+  "prizes": {
+    "text": "預定獎項：第一名、第二名、第三名各 1 位，佳作 5 位，臺風優異獎 3 位，會場特別獎 4 位。",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://nycutakenoko.github.io/",
+        "quote": "第一名 1 位、第二名 1 位、第三名 1 位、佳作 5 位、臺風優異獎 3 位、會場特別獎 4 位。"
+      }
+    ]
+  },
+  "ai_policy": {
+    "value": "not_mentioned",
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://nycutakenoko.github.io/"
+      },
+      {
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27703/%E3%80%8C2026%E5%B9%B4%E5%9C%8B%E7%AB%8B%E9%99%BD%E6%98%8E%E4%BA%A4%E9%80%9A%E5%A4%A7%E5%AD%B8%E6%97%A5%E8%AA%9E%E6%9C%97%E8%AE%80%E6%AF%94%E8%B3%BD%E3%80%8D%E5%85%AC%E6%96%87.pdf"
+      }
+    ]
+  },
+  "links": {
+    "official": "https://nycutakenoko.github.io/",
+    "rules": [
+      {
+        "title": "比賽海報",
+        "url": "https://www.ccsh.ptc.edu.tw/images/file/data18880/0b59bbb71a2b356e24b156c221e20a00.pdf"
+      },
+      {
+        "title": "比賽公文",
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27703/%E3%80%8C2026%E5%B9%B4%E5%9C%8B%E7%AB%8B%E9%99%BD%E6%98%8E%E4%BA%A4%E9%80%9A%E5%A4%A7%E5%AD%B8%E6%97%A5%E8%AA%9E%E6%9C%97%E8%AE%80%E6%AF%94%E8%B3%BD%E3%80%8D%E5%85%AC%E6%96%87.pdf"
+      },
+      {
+        "title": "比賽題目",
+        "url": "https://docs.google.com/document/d/1P2Epgh6fZEYzFTQ3iFBEgSeZC4U6dSGJ/edit?usp=sharing&ouid=111108860031969784264&rtpof=true&sd=true"
+      }
+    ],
+    "registration": "https://forms.gle/baMLxwpMdKU8hM7h9"
+  },
+  "found_via": [
+    {
+      "name": "潮州高中 學生課外活動",
+      "url": "https://www.ccsh.ptc.edu.tw/data.php?id=18880&tpl=5"
+    },
+    {
+      "name": "成功高中 活動競賽",
+      "url": "https://www.cksh.tp.edu.tw/news/%e3%80%90%e8%bd%89%e7%9f%a5%e3%80%91%e3%80%8c2026%e5%b9%b4%e5%9c%8b%e7%ab%8b%e9%99%bd%e6%98%8e%e4%ba%a4%e9%80%9a%e5%a4%a7%e5%ad%b8%e6%97%a5%e8%aa%9e%e6%9c%97%e8%ae%80%e6%af%94%e8%b3%bd%e3%80%8d/"
+    },
+    {
+      "name": "臺南女中 學生競賽",
+      "url": "https://www.tngs.tn.edu.tw/2026/08/25/%e3%80%8c2026%e5%b9%b4%e5%9c%8b%e7%ab%8b%e9%99%bd%e6%98%8e%e4%ba%a4%e9%80%9a%e5%a4%a7%e5%ad%b8%e6%97%a5%e8%aa%9e%e6%9c%97%e8%ae%80%e6%af%94%e8%b3%bd%e3%80%8d%e5%85%ac%e5%91%8a/"
+    },
+    {
+      "name": "苗栗高中 學生校外營隊、活動、比賽",
+      "url": "https://www.mlsh.mlc.edu.tw/ischool/public/news_view/show.php?nid=27703"
+    }
+  ],
+  "verification": {
+    "last_verified": "2026-11-30",
+    "method": "single",
+    "unread": [
+      "比賽題目（Google 文件）",
+      "活動手冊"
+    ],
+    "note": null,
+    "readers": [
+      "claude-opus-5-5"
+    ]
+  },
+  "first_seen": "2026-11-24",
+  "updated": "2026-11-30",
+  "level": "checked",
+  "url": "https://yuanaruru.com/tw-hs-contests/contests/2026-nycu-japanese-reading/",
+  "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2026-nycu-japanese-reading.md"
+}

@@ -3,16 +3,8 @@
   "id": "2026-genai-algorithm-cert",
   "title": "115年度生成式AI演算法認證暨競賽",
   "edition": "115 年度",
-  "summary": "全國高中職學生就生成式 AI 演算法原理接受電腦化測驗，合格者再參加實機操作競賽。",
+  "summary": "高中職學生應考生成式 AI 演算法的學科認證，合格者再參加實作競賽。",
   "organizers": [
-    {
-      "name": "中華民國資訊聯盟",
-      "role": "主辦"
-    },
-    {
-      "name": "財團法人中華民國電腦技能基金會",
-      "role": "承辦"
-    },
     {
       "name": "教育部",
       "role": "指導"
@@ -20,6 +12,14 @@
     {
       "name": "數發部數產署",
       "role": "指導"
+    },
+    {
+      "name": "中華民國資訊聯盟",
+      "role": "主辦"
+    },
+    {
+      "name": "財團法人中華民國電腦技能基金會",
+      "role": "承辦"
     },
     {
       "name": "誠士資訊",
@@ -64,30 +64,26 @@
       "label": "L1 認證報名截止",
       "date": "2026-11-10",
       "time": null,
-      "original": "115年10月1日至11月10日",
+      "original": "11月10日(二)",
       "basis": "quote",
       "evidence": [
         {
-          "url": "https://www.csghs.tp.edu.tw/news/%e4%b8%ad%e8%8f%af%e6%b0%91%e5%9c%8b%e8%b3%87%e8%a8%8a%e8%81%af%e7%9b%9f%e5%8d%94%e9%80%b2%e6%9c%83%e8%be%a6%e7%90%86%e3%80%8c115%e5%b9%b4%e5%ba%a6%e7%94%9f%e6%88%90%e5%bc%8fai%e6%bc%94%e7%ae%97/",
-          "quote": "L1認證報名期間為115年10月1日至11月10日，並於11月20日前於各校辦理認證；"
+          "url": "https://www.ltivs.ilc.edu.tw/app/index.php?Action=downloadfile&file=azlzQTZQWHFOVVRoMU9vOUdZQkZrbUFxQk9FMjVwN1BRbHJPWjc4dHNySDlraUZRUm15SXdiUXFnd2J1eHpML0pVeHVZWTd0L1VQcE4xOTVVSWYyUWlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=T0NvT3VTVkNpOTNVbG83dWp3RXk1U2xVSCtJVFlYQTZaUEp4QUhIMVpCaz0=",
+          "quote": "旨揭活動於10月1日(四)至11月10日(二)開放報名L1 認證"
         }
       ]
     },
     {
       "kind": "other",
-      "label": "各校辦理 L1 認證截止",
+      "label": "各校 L1 認證測驗截止",
       "date": "2026-11-20",
       "time": null,
-      "original": "11月20日(五)前",
+      "original": "11月20日(五)",
       "basis": "quote",
       "evidence": [
         {
           "url": "https://www.ltivs.ilc.edu.tw/app/index.php?Action=downloadfile&file=azlzQTZQWHFOVVRoMU9vOUdZQkZrbUFxQk9FMjVwN1BRbHJPWjc4dHNySDlraUZRUm15SXdiUXFnd2J1eHpML0pVeHVZWTd0L1VQcE4xOTVVSWYyUWlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=T0NvT3VTVkNpOTNVbG83dWp3RXk1U2xVSCtJVFlYQTZaUEp4QUhIMVpCaz0=",
           "quote": "並於11月20日(五)前於各校舉辦L1認證。"
-        },
-        {
-          "url": "https://www.csghs.tp.edu.tw/news/%e4%b8%ad%e8%8f%af%e6%b0%91%e5%9c%8b%e8%b3%87%e8%a8%8a%e8%81%af%e7%9b%9f%e5%8d%94%e9%80%b2%e6%9c%83%e8%be%a6%e7%90%86%e3%80%8c115%e5%b9%b4%e5%ba%a6%e7%94%9f%e6%88%90%e5%bc%8fai%e6%bc%94%e7%ae%97/",
-          "quote": "L1認證報名期間為115年10月1日至11月10日，並於11月20日前於各校辦理認證；"
         }
       ]
     },
@@ -96,21 +92,21 @@
       "label": "L1 合格者報名 L2 認證暨競賽截止",
       "date": "2026-11-30",
       "time": null,
-      "original": "11月30日前",
+      "original": "11月30日",
       "basis": "quote",
       "evidence": [
         {
-          "url": "https://www.csghs.tp.edu.tw/news/%e4%b8%ad%e8%8f%af%e6%b0%91%e5%9c%8b%e8%b3%87%e8%a8%8a%e8%81%af%e7%9b%9f%e5%8d%94%e9%80%b2%e6%9c%83%e8%be%a6%e7%90%86%e3%80%8c115%e5%b9%b4%e5%ba%a6%e7%94%9f%e6%88%90%e5%bc%8fai%e6%bc%94%e7%ae%97/",
-          "quote": "L1合格者須於11月30日前報名L2認證暨競賽，實機競賽訂於12月20日（星期日）於臺北市舉行。"
+          "url": "https://www.ltivs.ilc.edu.tw/app/index.php?Action=downloadfile&file=azlzQTZQWHFOVVRoMU9vOUdZQkZrbUFxQk9FMjVwN1BRbHJPWjc4dHNySDlraUZRUm15SXdiUXFnd2J1eHpML0pVeHVZWTd0L1VQcE4xOTVVSWYyUWlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=T0NvT3VTVkNpOTNVbG83dWp3RXk1U2xVSCtJVFlYQTZaUEp4QUhIMVpCaz0=",
+          "quote": "L1合格者於11月30日前報名L2認證暨競賽"
         }
       ]
     },
     {
       "kind": "final_event",
-      "label": "L2 實機競賽",
+      "label": "L2 認證暨實作競賽",
       "date": "2026-12-20",
       "time": "13:30",
-      "original": "115/12/20 (日) 13:30~15:30",
+      "original": "115/12/20 (日)",
       "basis": "quote",
       "evidence": [
         {
@@ -128,7 +124,7 @@
       "label": "頒獎典禮",
       "date": "2026-12-20",
       "time": "16:30",
-      "original": "115/12/20 (日) 16:30~17:00",
+      "original": "115/12/20 (日)",
       "basis": "quote",
       "evidence": [
         {
@@ -144,19 +140,19 @@
   ],
   "deliverables": [
     {
-      "stage": "L1 認證",
+      "stage": "L1 資格認證",
       "what": "電腦化學科測驗（單選題），70 分合格",
       "how": "onsite"
     },
     {
-      "stage": "L2 認證暨競賽（L1 合格者）",
+      "stage": "L2 認證暨實作競賽（L1 合格者）",
       "what": "電腦術科競賽（操作題）120 分鐘，70 分合格",
       "how": "onsite"
     }
   ],
   "attendance": {
     "value": "all",
-    "where": "L1 於各校就校考試；L2 於國立台北科技大學 隆玉科技大樓",
+    "where": "L1 在各自學校就校考試；L2 在國立台北科技大學隆玉科技大樓",
     "basis": "quote",
     "evidence": [
       {
@@ -166,6 +162,10 @@
       {
         "url": "https://reurl.cc/omV4d3",
         "quote": "國立台北科技大學 隆玉科技大樓"
+      },
+      {
+        "url": "https://www.ltivs.ilc.edu.tw/app/index.php?Action=downloadfile&file=azlzQTZQWHFOVVRoMU9vOUdZQkZrbUFxQk9FMjVwN1BRbHJPWjc4dHNySDlraUZRUm15SXdiUXFnd2J1eHpML0pVeHVZWTd0L1VQcE4xOTVVSWYyUWlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=T0NvT3VTVkNpOTNVbG83dWp3RXk1U2xVSCtJVFlYQTZaUEp4QUhIMVpCaz0=",
+        "quote": "實機競賽於12月20日(日)於台北辦理。"
       }
     ]
   },
@@ -181,7 +181,7 @@
     ]
   },
   "prizes": {
-    "text": "L1 與 L2 通過者（70 分合格）核發電子合格證書，考後一個月核發；L2 競賽當日舉行頒獎典禮。",
+    "text": "L1、L2 通過者皆核發電子合格證書（考後一個月），L2 競賽當日舉行頒獎典禮。",
     "basis": "quote",
     "evidence": [
       {
@@ -204,20 +204,22 @@
     "evidence": [
       {
         "url": "https://reurl.cc/omV4d3"
+      },
+      {
+        "url": "https://www.ltivs.ilc.edu.tw/app/index.php?Action=downloadfile&file=azlzQTZQWHFOVVRoMU9vOUdZQkZrbUFxQk9FMjVwN1BRbHJPWjc4dHNySDlraUZRUm15SXdiUXFnd2J1eHpML0pVeHVZWTd0L1VQcE4xOTVVSWYyUWlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=T0NvT3VTVkNpOTNVbG83dWp3RXk1U2xVSCtJVFlYQTZaUEp4QUhIMVpCaz0="
       }
     ]
   },
   "links": {
     "official": "https://isaroc.org/%e7%94%9f%e6%88%90%e5%bc%8f-ai-%e6%bc%94%e7%ae%97%e6%b3%95%e7%ab%b6%e8%b3%bd/",
-    "rules": [
-      {
-        "title": "中華民國資訊聯盟協進會函（115年11月4日）",
-        "url": "https://www.ltivs.ilc.edu.tw/app/index.php?Action=downloadfile&file=azlzQTZQWHFOVVRoMU9vOUdZQkZrbUFxQk9FMjVwN1BRbHJPWjc4dHNySDlraUZRUm15SXdiUXFnd2J1eHpML0pVeHVZWTd0L1VQcE4xOTVVSWYyUWlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=T0NvT3VTVkNpOTNVbG83dWp3RXk1U2xVSCtJVFlYQTZaUEp4QUhIMVpCaz0="
-      }
-    ],
+    "rules": [],
     "registration": "https://reurl.cc/omV4d3"
   },
   "found_via": [
+    {
+      "name": "isaroc.org",
+      "url": "https://isaroc.org/%e7%94%9f%e6%88%90%e5%bc%8f-ai-%e6%bc%94%e7%ae%97%e6%b3%95%e7%ab%b6%e8%b3%bd/"
+    },
     {
       "name": "新竹高商 消息公佈欄",
       "url": "https://www.hccvs.hc.edu.tw/ischool/public/news_view/show.php?nid=26676"
@@ -256,11 +258,9 @@
     }
   ],
   "verification": {
-    "last_verified": "2026-11-26",
+    "last_verified": "2026-11-30",
     "method": "dual",
-    "unread": [
-      "L2 電腦術科競賽例題下載"
-    ],
+    "unread": [],
     "note": null,
     "readers": [
       "claude-opus-5-5",
@@ -268,8 +268,8 @@
     ]
   },
   "first_seen": "2026-11-24",
-  "updated": "2026-11-25",
-  "conflict": "中華民國資訊聯盟協進會 115年11月4日函寫 L1 合格者須於11月30日前報名L2認證暨競賽；活動網站的認證說明表則寫 L2 競賽符合資格者無需另外報名。",
+  "updated": "2026-11-30",
+  "conflict": "活動網站（https://reurl.cc/omV4d3）的表格寫 L2 競賽「符合資格者無需另外報名」，中華民國資訊聯盟協進會 115 年 11 月 4 日函則寫 L1 合格者於 11 月 30 日前報名 L2 認證暨競賽。",
   "level": "verified",
   "url": "https://yuanaruru.com/tw-hs-contests/contests/2026-genai-algorithm-cert/",
   "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2026-genai-algorithm-cert.md"

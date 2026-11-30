@@ -185,18 +185,9 @@
     ]
   },
   "ai_policy": {
-    "value": "banned",
-    "basis": "quote",
-    "evidence": [
-      {
-        "url": "https://www.cksh.tp.edu.tw/wp-content/uploads/doc/cg214/2027 第3屆跨越盃數學競賽簡章.pdf",
-        "quote": "本競賽為閉卷測驗，不得查閱書籍、講義、網路資料或任何電子資訊。"
-      },
-      {
-        "url": "https://www.cksh.tp.edu.tw/wp-content/uploads/doc/cg214/2027 第3屆跨越盃數學競賽簡章.pdf",
-        "quote": "考生不得使用第二螢幕或其他電子輔助設備。"
-      }
-    ]
+    "value": "unknown",
+    "basis": "unread",
+    "evidence": []
   },
   "links": {
     "official": "https://trpec.com.tw/",
@@ -215,11 +206,12 @@
     }
   ],
   "verification": {
-    "last_verified": "2026-11-26",
-    "method": "single",
+    "last_verified": "2026-11-30",
+    "method": "dual",
     "unread": [],
-    "note": null,
+    "note": "兩次讀取不一致，未列出：AI 規定：banned 對 not_mentioned",
     "readers": [
+      "claude-opus-5-5",
       "claude-opus-5-5"
     ]
   },

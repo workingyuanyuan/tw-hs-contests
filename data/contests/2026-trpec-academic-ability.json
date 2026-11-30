@@ -1,0 +1,233 @@
+{
+  "schema": 1,
+  "id": "2026-trpec-academic-ability",
+  "title": "2026全國高中學術能力檢定賽",
+  "edition": "2026",
+  "summary": "高中生（含重考生）個人應考仿學科能力測驗題型的學科測驗，分自然組與社會組。",
+  "organizers": [
+    {
+      "name": "臺灣探究與實作教育學會",
+      "role": "主辦"
+    }
+  ],
+  "categories": [
+    "數學",
+    "自然科學",
+    "社會人文"
+  ],
+  "eligibility": {
+    "levels": [
+      "高中"
+    ],
+    "division": "hs_only",
+    "regions": [
+      "全國"
+    ],
+    "nomination": "none",
+    "team_min": 1,
+    "team_max": 1,
+    "teacher": "none",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27597/2026%E5%85%A8%E5%9C%8B%E9%AB%98%E4%B8%AD%E5%AD%B8%E8%A1%93%E8%83%BD%E5%8A%9B%E6%AA%A2%E5%AE%9A%E8%B3%BD%E9%A1%8C%E5%9E%8B.pdf",
+        "quote": "四、參賽對象：高中生（含重考生）"
+      },
+      {
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27597/2026%E5%85%A8%E5%9C%8B%E9%AB%98%E4%B8%AD%E5%AD%B8%E8%A1%93%E8%83%BD%E5%8A%9B%E6%AA%A2%E5%AE%9A%E8%B3%BD%E9%A1%8C%E5%9E%8B.pdf",
+        "quote": "（報名個人資訊請填寫考生姓名，勿填寫家長、 指導老師姓名）"
+      },
+      {
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27597/2026%E5%85%A8%E5%9C%8B%E9%AB%98%E4%B8%AD%E5%AD%B8%E8%A1%93%E8%83%BD%E5%8A%9B%E6%AA%A2%E5%AE%9A%E8%B3%BD%E9%A1%8C%E5%9E%8B.pdf",
+        "quote": "(三)參賽者不得將參賽資格逕行讓予他人，限報名考生本人參賽。"
+      },
+      {
+        "url": "https://dlsh.tc.edu.tw/p/406-1068-622460,r2145.php?Lang=zh-tw",
+        "quote": "五、 本活動係由學生自由報名參加，不影響學校正常教學與行政作業"
+      }
+    ]
+  },
+  "dates": [
+    {
+      "kind": "registration_deadline",
+      "label": "網路報名及繳交報名費截止",
+      "date": "2026-11-15",
+      "time": null,
+      "original": "115 年11 月15 日(日)",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27597/2026%E5%85%A8%E5%9C%8B%E9%AB%98%E4%B8%AD%E5%AD%B8%E8%A1%93%E8%83%BD%E5%8A%9B%E6%AA%A2%E5%AE%9A%E8%B3%BD%E9%A1%8C%E5%9E%8B.pdf",
+          "quote": "二、報名日期：即日起～115 年11 月15 日(日)"
+        },
+        {
+          "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27597/2026%E5%85%A8%E5%9C%8B%E9%AB%98%E4%B8%AD%E5%AD%B8%E8%A1%93%E8%83%BD%E5%8A%9B%E6%AA%A2%E5%AE%9A%E8%B3%BD%E9%A1%8C%E5%9E%8B.pdf",
+          "quote": "(一)須於115 年11 月15 日(五)晚上12 點前，完成網路報名及繳交 報名費即得參賽資格。"
+        }
+      ]
+    },
+    {
+      "kind": "final_event",
+      "label": "線上監考競賽",
+      "date": "2026-11-22",
+      "time": null,
+      "original": "115 年11 月22 日（日）",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27597/2026%E5%85%A8%E5%9C%8B%E9%AB%98%E4%B8%AD%E5%AD%B8%E8%A1%93%E8%83%BD%E5%8A%9B%E6%AA%A2%E5%AE%9A%E8%B3%BD%E9%A1%8C%E5%9E%8B.pdf",
+          "quote": "三、競賽日期：115 年11 月22 日（日）"
+        }
+      ]
+    },
+    {
+      "kind": "result_announcement",
+      "label": "競賽官網公布前 10 位獲獎名單",
+      "date": "2026-12-04",
+      "time": null,
+      "original": "115/12/4(五)",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27597/2026%E5%85%A8%E5%9C%8B%E9%AB%98%E4%B8%AD%E5%AD%B8%E8%A1%93%E8%83%BD%E5%8A%9B%E6%AA%A2%E5%AE%9A%E8%B3%BD%E9%A1%8C%E5%9E%8B.pdf",
+          "quote": "1. 將在115/12/4(五)於競賽官網公布前10 位獲獎名單。"
+        }
+      ]
+    }
+  ],
+  "deliverables": [
+    {
+      "stage": "競賽（線上監考，閉卷）",
+      "what": "國文、英文、數學 A 或 B 各 90 分鐘，再加自然（自然組）或社會（社會組）90 分鐘，範圍為學測全範圍",
+      "how": "online"
+    }
+  ],
+  "attendance": {
+    "value": "all",
+    "where": "線上監考（全程開啟攝影機）",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27597/2026%E5%85%A8%E5%9C%8B%E9%AB%98%E4%B8%AD%E5%AD%B8%E8%A1%93%E8%83%BD%E5%8A%9B%E6%AA%A2%E5%AE%9A%E8%B3%BD%E9%A1%8C%E5%9E%8B.pdf",
+        "quote": "2. 本競賽採線上監考機制進行，考生應試設備須具備攝影機及穩定網路功能，並須配合全程監考規範。"
+      },
+      {
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27597/2026%E5%85%A8%E5%9C%8B%E9%AB%98%E4%B8%AD%E5%AD%B8%E8%A1%93%E8%83%BD%E5%8A%9B%E6%AA%A2%E5%AE%9A%E8%B3%BD%E9%A1%8C%E5%9E%8B.pdf",
+        "quote": "2. 應試期間須全程開啟攝影機。"
+      }
+    ]
+  },
+  "fee": {
+    "value": "required",
+    "amount": "380 元／人",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27597/2026%E5%85%A8%E5%9C%8B%E9%AB%98%E4%B8%AD%E5%AD%B8%E8%A1%93%E8%83%BD%E5%8A%9B%E6%AA%A2%E5%AE%9A%E8%B3%BD%E9%A1%8C%E5%9E%8B.pdf",
+        "quote": "六、報名費用：380 元／人"
+      },
+      {
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27597/2026%E5%85%A8%E5%9C%8B%E9%AB%98%E4%B8%AD%E5%AD%B8%E8%A1%93%E8%83%BD%E5%8A%9B%E6%AA%A2%E5%AE%9A%E8%B3%BD%E9%A1%8C%E5%9E%8B.pdf",
+        "quote": "4.報名完成之後，如改變心意或是當日因故無法參加考試，不予退費。"
+      }
+    ]
+  },
+  "prizes": {
+    "text": "依總人數比例頒發：金牌獎前 5%、銀牌獎前 5.01~10%、銅牌獎前 10.01~20%、優選前 20.01~30%，各獎狀 1 張；學識卓越獎擇優若干，獎狀 1 張；未得以上獎項者發參賽證書。另提供個人成績單、五標、各科級分及 PR 值。",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27597/2026%E5%85%A8%E5%9C%8B%E9%AB%98%E4%B8%AD%E5%AD%B8%E8%A1%93%E8%83%BD%E5%8A%9B%E6%AA%A2%E5%AE%9A%E8%B3%BD%E9%A1%8C%E5%9E%8B.pdf",
+        "quote": "金牌獎：總人數前5%，獎狀1 張。"
+      },
+      {
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27597/2026%E5%85%A8%E5%9C%8B%E9%AB%98%E4%B8%AD%E5%AD%B8%E8%A1%93%E8%83%BD%E5%8A%9B%E6%AA%A2%E5%AE%9A%E8%B3%BD%E9%A1%8C%E5%9E%8B.pdf",
+        "quote": "銀牌獎：總人數前 5.01~10%，獎狀1 張。"
+      },
+      {
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27597/2026%E5%85%A8%E5%9C%8B%E9%AB%98%E4%B8%AD%E5%AD%B8%E8%A1%93%E8%83%BD%E5%8A%9B%E6%AA%A2%E5%AE%9A%E8%B3%BD%E9%A1%8C%E5%9E%8B.pdf",
+        "quote": "銅牌獎：總人數前10.01~20%，獎狀1 張。"
+      },
+      {
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27597/2026%E5%85%A8%E5%9C%8B%E9%AB%98%E4%B8%AD%E5%AD%B8%E8%A1%93%E8%83%BD%E5%8A%9B%E6%AA%A2%E5%AE%9A%E8%B3%BD%E9%A1%8C%E5%9E%8B.pdf",
+        "quote": "優 選：總人數前20.01~30%，獎狀1 張。"
+      },
+      {
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27597/2026%E5%85%A8%E5%9C%8B%E9%AB%98%E4%B8%AD%E5%AD%B8%E8%A1%93%E8%83%BD%E5%8A%9B%E6%AA%A2%E5%AE%9A%E8%B3%BD%E9%A1%8C%E5%9E%8B.pdf",
+        "quote": "學識卓越獎：擇優若干，獎狀1 張。"
+      },
+      {
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27597/2026%E5%85%A8%E5%9C%8B%E9%AB%98%E4%B8%AD%E5%AD%B8%E8%A1%93%E8%83%BD%E5%8A%9B%E6%AA%A2%E5%AE%9A%E8%B3%BD%E9%A1%8C%E5%9E%8B.pdf",
+        "quote": "參賽證書：未得以上獎項者。"
+      },
+      {
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27597/2026%E5%85%A8%E5%9C%8B%E9%AB%98%E4%B8%AD%E5%AD%B8%E8%A1%93%E8%83%BD%E5%8A%9B%E6%AA%A2%E5%AE%9A%E8%B3%BD%E9%A1%8C%E5%9E%8B.pdf",
+        "quote": "2.提供個人成績單、整體五標、各科級分、PR 值"
+      }
+    ]
+  },
+  "ai_policy": {
+    "value": "banned",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27597/2026%E5%85%A8%E5%9C%8B%E9%AB%98%E4%B8%AD%E5%AD%B8%E8%A1%93%E8%83%BD%E5%8A%9B%E6%AA%A2%E5%AE%9A%E8%B3%BD%E9%A1%8C%E5%9E%8B.pdf",
+        "quote": "1. 本競賽為閉卷測驗，不得查閱書籍、講義、網路資料或任何電子資 訊。"
+      },
+      {
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27597/2026%E5%85%A8%E5%9C%8B%E9%AB%98%E4%B8%AD%E5%AD%B8%E8%A1%93%E8%83%BD%E5%8A%9B%E6%AA%A2%E5%AE%9A%E8%B3%BD%E9%A1%8C%E5%9E%8B.pdf",
+        "quote": "3. 考生不得使用第二螢幕或其他電子輔助設備。"
+      }
+    ]
+  },
+  "links": {
+    "official": "https://trpec.com.tw/",
+    "rules": [
+      {
+        "title": "簡章（學科能力測驗題型）",
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27597/2026%E5%85%A8%E5%9C%8B%E9%AB%98%E4%B8%AD%E5%AD%B8%E8%A1%93%E8%83%BD%E5%8A%9B%E6%AA%A2%E5%AE%9A%E8%B3%BD%E9%A1%8C%E5%9E%8B.pdf"
+      },
+      {
+        "title": "主辦單位公文",
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27597/2026%E5%85%A8%E5%9C%8B%E9%AB%98%E4%B8%AD%E5%AD%B8%E8%A1%93%E8%83%BD%E5%8A%9B%E6%AA%A2%E5%AE%9A%E8%B3%BD%E5%85%AC%E6%96%87.pdf"
+      }
+    ],
+    "registration": "http://trpec.com.tw"
+  },
+  "found_via": [
+    {
+      "name": "大里高中 校外活動與競賽",
+      "url": "https://dlsh.tc.edu.tw/p/406-1068-622460,r2145.php?Lang=zh-tw"
+    },
+    {
+      "name": "成功高中 活動競賽",
+      "url": "https://www.cksh.tp.edu.tw/news/%e3%80%90%e8%bd%89%e7%9f%a5%e3%80%91%e8%87%ba%e7%81%a3%e6%8e%a2%e7%a9%b6%e8%88%87%e5%af%a6%e4%bd%9c%e6%95%99%e8%82%b2%e5%ad%b8%e6%9c%83%e8%be%a6%e7%90%86%e3%80%8c2026%e5%85%a8%e5%9c%8b%e9%ab%98/"
+    },
+    {
+      "name": "潮州高中 學生課外活動",
+      "url": "https://www.ccsh.ptc.edu.tw/data.php?id=18800&tpl=5"
+    },
+    {
+      "name": "苗栗高中 學生校外營隊、活動、比賽",
+      "url": "https://www.mlsh.mlc.edu.tw/ischool/public/news_view/show.php?nid=27597"
+    },
+    {
+      "name": "大里高中 校外活動與競賽",
+      "url": "https://dlsh.tc.edu.tw/p/406-1068-622460,r2145.php"
+    }
+  ],
+  "verification": {
+    "last_verified": "2026-11-30",
+    "method": "single",
+    "unread": [
+      "獎狀及參賽證書樣式圖",
+      "學會官網報名頁"
+    ],
+    "note": null,
+    "readers": [
+      "claude-opus-5-5"
+    ]
+  },
+  "first_seen": "2026-11-24",
+  "updated": "2026-11-30"
+}

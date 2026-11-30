@@ -1,0 +1,156 @@
+{
+  "schema": 1,
+  "id": "2026-cgust-nail-art",
+  "title": "2026全國技專校院美甲彩繪實務靜態作品暨生成式AI-美甲藝術造型平面設計線上競賽",
+  "edition": "2026",
+  "summary": "技專校院及高中職在校生以「台灣特產水果」為題，創作手繪美甲甲片或AI美甲平面設計。",
+  "organizers": [
+    {
+      "name": "長庚科技大學化妝品應用系",
+      "role": "主辦"
+    },
+    {
+      "name": "高等教育深耕計畫",
+      "role": "主辦"
+    },
+    {
+      "name": "亞洲色彩國際企業有限公司",
+      "role": "協辦"
+    },
+    {
+      "name": "社團法人中華國際彩繪藝術協會",
+      "role": "協辦"
+    },
+    {
+      "name": "化妝品應用系系學會",
+      "role": "協辦"
+    }
+  ],
+  "categories": [
+    "技藝與技能",
+    "設計",
+    "資訊與 AI"
+  ],
+  "eligibility": {
+    "levels": [
+      "高中",
+      "高職",
+      "大專"
+    ],
+    "division": "separate",
+    "regions": [
+      "全國"
+    ],
+    "nomination": "none",
+    "team_min": null,
+    "team_max": null,
+    "teacher": "unknown",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.mlaivs.mlc.edu.tw/ischool/public/news_view/show.php?nid=26205",
+        "quote": "四、參加對象：全國技專校院、高中職，限在校生、不限科系、不限年級，皆可報名參加。"
+      },
+      {
+        "url": "https://www.mlaivs.mlc.edu.tw/ischool/public/news_view/show.php?nid=26205",
+        "quote": "五、競賽項目：手繪甲片競賽–主題「台灣特產水果」靜態作品組(高中組、大專組)、AI美甲平面設計競賽–主題「台灣特產水果」靜態作品組(不分組)。"
+      },
+      {
+        "url": "https://www.mlaivs.mlc.edu.tw/ischool/public/news_view/show.php?nid=26205",
+        "quote": "(一)線上報名日期：115年9月1日(星期二)至11月13日(星期五)截止收件，一律採網路報名。"
+      }
+    ]
+  },
+  "dates": [
+    {
+      "kind": "registration_deadline",
+      "label": "線上報名截止收件",
+      "date": "2026-11-13",
+      "time": null,
+      "original": "115年9月1日(星期二)至11月13日(星期五)截止收件",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.mlaivs.mlc.edu.tw/ischool/public/news_view/show.php?nid=26205",
+          "quote": "(一)線上報名日期：115年9月1日(星期二)至11月13日(星期五)截止收件，一律採網路報名。"
+        }
+      ]
+    },
+    {
+      "kind": "result_announcement",
+      "label": "公布得獎名單",
+      "date": "2026-11-26",
+      "time": null,
+      "original": "115年11月26日(星期四)",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.mlaivs.mlc.edu.tw/ischool/public/news_view/show.php?nid=26205",
+          "quote": "六、公布得獎名單時間：115年11月26日(星期四)。"
+        },
+        {
+          "url": "https://cgustnnpc.wixsite.com/cgust2026",
+          "quote": "*獲獎名單:2026年11月26日(已公告於競賽簡介區，請點擊查看)"
+        }
+      ]
+    }
+  ],
+  "deliverables": [
+    {
+      "stage": "手繪甲片競賽（高中組、大專組）",
+      "what": "手繪甲片靜態作品",
+      "how": "unknown"
+    },
+    {
+      "stage": "AI美甲平面設計競賽（不分組）",
+      "what": "AI生成美甲平面設計靜態作品",
+      "how": "online"
+    }
+  ],
+  "attendance": {
+    "value": "unknown",
+    "where": null,
+    "basis": "unread",
+    "evidence": []
+  },
+  "fee": {
+    "value": "unknown",
+    "amount": null,
+    "basis": "unread",
+    "evidence": []
+  },
+  "prizes": {
+    "text": null,
+    "basis": "unread",
+    "evidence": []
+  },
+  "ai_policy": {
+    "value": "unknown",
+    "basis": "unread",
+    "evidence": []
+  },
+  "links": {
+    "official": "https://cgustnnpc.wixsite.com/cgust2026",
+    "rules": [],
+    "registration": null
+  },
+  "found_via": [
+    {
+      "name": "苗栗農工 處室公告",
+      "url": "https://www.mlaivs.mlc.edu.tw/ischool/public/news_view/show.php?nid=26205"
+    }
+  ],
+  "verification": {
+    "last_verified": "2026-11-30",
+    "method": "single",
+    "unread": [
+      "競賽活動簡章"
+    ],
+    "note": null,
+    "readers": [
+      "claude-opus-5-5"
+    ]
+  },
+  "first_seen": "2026-11-24",
+  "updated": "2026-11-30"
+}

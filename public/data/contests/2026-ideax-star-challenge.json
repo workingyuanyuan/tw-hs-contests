@@ -3,7 +3,7 @@
   "id": "2026-ideax-star-challenge",
   "title": "IdeaX創星季•創新挑戰賽",
   "edition": "2026",
-  "summary": "不限資格，1 至 5 人可於線上提出生活痛點或針對痛點撰寫解方企劃投件，經模擬募資與評審決選角逐獎金與點數。",
+  "summary": "不限身分者個人或 1 至 5 人組隊，提出生活痛點或創新解方企劃，經大眾模擬募資與專家評選。",
   "organizers": [
     {
       "name": "IdeaX 創點子",
@@ -11,8 +11,7 @@
     }
   ],
   "categories": [
-    "創業與企劃",
-    "商管與行銷"
+    "創業與企劃"
   ],
   "eligibility": {
     "levels": [
@@ -31,7 +30,7 @@
     "nomination": "none",
     "team_min": 1,
     "team_max": 5,
-    "teacher": "none",
+    "teacher": "unknown",
     "basis": "quote",
     "evidence": [
       {
@@ -44,14 +43,14 @@
       },
       {
         "url": "https://bhuntr.com/tw/competitions/62pw1n23s7cqzlwu94",
-        "quote": "三、需登入 IdeaX 用戶帳號：所有參賽者須完成註冊並登入 IdeaX 創點子平台帳號，方能啟動競賽權限、提交提案、發布痛點與操作創星幣。"
+        "quote": "一、註冊與登入：註冊為 IdeaX 創點子用戶帳號並完成登入，系統即自動配發 100,000 創星幣模擬額度。"
       }
     ]
   },
   "dates": [
     {
-      "kind": "other",
-      "label": "痛點徵件與提痛點報名截止",
+      "kind": "submission_deadline",
+      "label": "痛點徵件截止（提痛點者須於此前完成報名）",
       "date": "2026-11-13",
       "time": "16:30",
       "original": "10/24 00:00 – 11/13 16:30",
@@ -60,6 +59,24 @@
         {
           "url": "https://bhuntr.com/tw/competitions/62pw1n23s7cqzlwu94",
           "quote": "一、第一階段 • 痛點徵件（10/24 00:00 – 11/13 16:30）"
+        },
+        {
+          "url": "https://bhuntr.com/tw/competitions/62pw1n23s7cqzlwu94",
+          "quote": "( 欲提痛點之參與者請於 11/13 16:30 痛點徵件截止前完成報名 )"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "預先提案階段結束",
+      "date": "2026-11-15",
+      "time": "16:30",
+      "original": "11/14 10:00 – 11/15 16:30",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://bhuntr.com/tw/competitions/62pw1n23s7cqzlwu94",
+          "quote": "二、第二階段 • 預先提案（11/14 10:00 – 11/15 16:30）"
         }
       ]
     },
@@ -73,13 +90,13 @@
       "evidence": [
         {
           "url": "https://bhuntr.com/tw/competitions/62pw1n23s7cqzlwu94",
-          "quote": "報名時段 : 10/17 00:00 ~ 12/04 16:30 ( 欲提痛點之參與者請於 11/13 16:30 痛點徵件截止前完成報名 )"
+          "quote": "報名時段 : 10/17 00:00 ~ 12/04 16:30"
         }
       ]
     },
     {
       "kind": "submission_deadline",
-      "label": "模擬募資與提案截止",
+      "label": "解方提案收件與模擬募資截止",
       "date": "2026-12-04",
       "time": "16:30",
       "original": "11/16 10:00 – 12/04 16:30",
@@ -92,8 +109,8 @@
       ]
     },
     {
-      "kind": "final_event",
-      "label": "決選審查",
+      "kind": "other",
+      "label": "評審團決選審查結束",
       "date": "2026-12-11",
       "time": null,
       "original": "12/05 – 12/11",
@@ -107,7 +124,7 @@
     },
     {
       "kind": "result_announcement",
-      "label": "公布結果",
+      "label": "公布得獎榜單（此日前）",
       "date": "2026-12-16",
       "time": null,
       "original": "12/16 前公布",
@@ -122,23 +139,24 @@
   ],
   "deliverables": [
     {
-      "stage": "第一階段（痛點徵件）",
-      "what": "生活或產業待解決的痛點（線上提交）",
+      "stage": "第一階段痛點徵件",
+      "what": "日常生活或產業中遇到的痛點，不必附解法，須過審",
       "how": "online"
     },
     {
-      "stage": "第二階段（提案）",
-      "what": "針對痛點的解方企劃（線上投件，提案資料無特定規範，決審檢視完整企劃與 BP 簡報）",
+      "stage": "第二階段提案",
+      "what": "針對痛點庫中一個痛點的解方企劃（產品、軟體、商業模式、永續服務等），格式不限；決審檢視完整企劃與 BP 簡報",
       "how": "online"
     }
   ],
   "attendance": {
     "value": "none",
     "where": null,
-    "basis": "absent",
+    "basis": "quote",
     "evidence": [
       {
-        "url": "https://bhuntr.com/tw/competitions/62pw1n23s7cqzlwu94"
+        "url": "https://bhuntr.com/tw/competitions/62pw1n23s7cqzlwu94",
+        "quote": "由專家評審團 (名單暫不公開以維持公正) 進行審查，此階段參賽者無須動作僅需靜待結果。"
       }
     ]
   },
@@ -153,24 +171,32 @@
     ]
   },
   "prizes": {
-    "text": "冠軍總價值 NT$30,000（現金 NT$20,000＋8,000 點平台點數＋榮譽徽章）；亞軍總價值 NT$10,000（現金 NT$6,000＋3,200 點＋徽章）；季軍總價值 NT$5,000（現金 NT$3,000＋1,600 點＋徽章）。痛點提出過審送 200 點；痛點被前 10 名採用最高享價值 NT$1,500 好禮；推薦過審每案 300 點。",
+    "text": "解方企劃決審：冠軍總價值 NT$30,000（現金 NT$20,000＋8,000 點平台點數＋徽章），亞軍總價值 NT$10,000（現金 NT$6,000＋3,200 點＋徽章），季軍總價值 NT$5,000（現金 NT$3,000＋1,600 點＋徽章）。痛點過審送 200 點平台點數（價值 $250）；痛點被前十名得獎提案採用者另得價值 NT$1,500 或 $500 好禮；每推薦 1 案過審得 300 點。",
     "basis": "quote",
     "evidence": [
       {
         "url": "https://bhuntr.com/tw/competitions/62pw1n23s7cqzlwu94",
-        "quote": "冠軍（First Prize）：總價值 NT$30,000（NT$20,000 現金 ＋ 8,000 點平台點數，點數效期 180 日 ＋ IdeaX 官方「創之星」最高榮譽徽章）。"
+        "quote": "• 冠軍（First Prize）：總價值 NT$30,000（NT$20,000 現金 ＋ 8,000 點平台點數，點數效期 180 日 ＋ IdeaX 官方「創之星」最高榮譽徽章）。"
       },
       {
         "url": "https://bhuntr.com/tw/competitions/62pw1n23s7cqzlwu94",
-        "quote": "亞軍（Second Prize）：總價值 NT$10,000（NT$6,000 現金 ＋ 3,200 點平台點數，點數效期 180 日 ＋ IdeaX 官方「創之星」榮譽徽章）。"
+        "quote": "• 亞軍（Second Prize）：總價值 NT$10,000（NT$6,000 現金 ＋ 3,200 點平台點數，點數效期 180 日 ＋ IdeaX 官方「創之星」榮譽徽章）。"
       },
       {
         "url": "https://bhuntr.com/tw/competitions/62pw1n23s7cqzlwu94",
-        "quote": "季軍（Third Prize）：總價值 NT$5,000（NT$3,000 現金 ＋ 1,600 點平台點數，點數效期 180 日 ＋ IdeaX 官方「創之星」榮譽徽章）。"
+        "quote": "• 季軍（Third Prize）：總價值 NT$5,000（NT$3,000 現金 ＋ 1,600 點平台點數，點數效期 180 日 ＋ IdeaX 官方「創之星」榮譽徽章）。"
       },
       {
         "url": "https://bhuntr.com/tw/competitions/62pw1n23s7cqzlwu94",
         "quote": "二、痛點提出獎（人人有獎）：成功提出生活或產業切身痛點（需過審），即送 200 點 IdeaX 創點子平台點數（價值 $250，效期 60 日）。"
+      },
+      {
+        "url": "https://bhuntr.com/tw/competitions/62pw1n23s7cqzlwu94",
+        "quote": "三、痛點採用好禮：若前十名得獎提案採用了第一階段的痛點，原痛點提出者另享成果回饋：前 1~3 名採用享價值 NT$1,500 等值好禮（含 1,200 點提問金）；前 4~10 名採用享價值 $500 好禮（含 400 點提問金，效期 60 日）。"
+      },
+      {
+        "url": "https://bhuntr.com/tw/competitions/62pw1n23s7cqzlwu94",
+        "quote": "四、推廣大使推薦獎勵：每成功推薦 1 案審核通過，推薦人享 300 點（價值 $400）IdeaX 平台點數（效期 60 日，多推多得無上限）。"
       }
     ]
   },
@@ -187,7 +213,7 @@
     "official": "https://www.ideax.tw/challenge",
     "rules": [
       {
-        "title": "活動辦法（創星季官網）",
+        "title": "活動辦法",
         "url": "https://www.ideax.tw/challenge/rules"
       }
     ],
@@ -195,25 +221,29 @@
   },
   "found_via": [
     {
+      "name": "bhuntr.com",
+      "url": "https://bhuntr.com/tw/competitions/hn08gq19dmlqm8ce1v?utm_source=bhuntr&utm_medium=PROMO_wall&utm_campaign=hn08gq19dmlqm8ce1v"
+    },
+    {
       "name": "獎金獵人刊登頁",
       "url": "https://bhuntr.com/tw/competitions/62pw1n23s7cqzlwu94"
     }
   ],
   "verification": {
-    "last_verified": "2026-11-26",
-    "method": "disputed",
+    "last_verified": "2026-11-30",
+    "method": "dual",
     "unread": [
-      "創星季賽事官網（動態載入頁面未完全顯示）"
+      "IdeaX 創星季競賽官網活動辦法頁（只載入網站導覽，未見辦法內容）"
     ],
-    "note": "兩次讀取的關鍵事實不一致：截止日：['2026-12-04'] 對 ['2026-11-13', '2026-12-04']",
+    "note": null,
     "readers": [
-      "gemini-4-hydrogen-medium",
-      "gpt-6.1-sol"
+      "claude-opus-5-5",
+      "claude-opus-5-5"
     ]
   },
   "first_seen": "2026-11-20",
-  "updated": "2026-11-20",
-  "level": "unverified",
-  "url": null,
-  "markdown": null
+  "updated": "2026-11-30",
+  "level": "verified",
+  "url": "https://yuanaruru.com/tw-hs-contests/contests/2026-ideax-star-challenge/",
+  "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2026-ideax-star-challenge.md"
 }

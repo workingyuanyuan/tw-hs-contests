@@ -3,7 +3,7 @@ title: "2026我是接班人全國高中職創新提案競賽"
 description: "高中職與五專一至三年級學生組隊，就合作企業提出的經營問題提出創新解決方案。"
 appliesTo: "2026 這一屆"
 caveat: "報名已於 2026-11-17 23:59 截止。"
-lastVerified: 2026-11-26
+lastVerified: 2026-11-30
 kind: "contest"
 deadline: "2026-11-17"
 sources:

@@ -3,7 +3,7 @@
   "id": "2026-chtiia-creative-entrepreneurship",
   "title": "2026全國大專院校暨高中職創意創新創業管理個案專題競賽",
   "edition": "2026",
-  "summary": "大專院校暨高中職學生與指導老師組隊，以創意創新創業管理個案撰寫專題提案報告參賽。",
+  "summary": "大專院校暨高中職學生 2 至 6 人組隊，由指導老師帶領，撰寫創意創新創業管理個案專題報告參賽。",
   "organizers": [
     {
       "name": "中華人文科技創新國際學會",
@@ -40,14 +40,14 @@
       },
       {
         "url": "https://sites.google.com/site/ciipcertificate/2026全國大專院校暨高中職創意創新創業管理個案專題競賽",
-        "quote": "競賽結束後，以隊為單位，競賽取學生團隊前三名及佳作數名，予以每隊完整參與決賽同學、指導老師："
+        "quote": "競賽結束後，以隊為單位，競賽取學生團隊前三名及佳作數名"
       }
     ]
   },
   "dates": [
     {
       "kind": "registration_deadline",
-      "label": "網路報名及繳交資料截止",
+      "label": "網路報名及上傳報名繳交資料截止",
       "date": "2026-12-25",
       "time": null,
       "original": "2026 年 12 月 25 日(星期五)",
@@ -61,7 +61,7 @@
     },
     {
       "kind": "result_announcement",
-      "label": "公布審查結果及得獎名單",
+      "label": "公布審查結果並公告得獎名單",
       "date": "2026-12-29",
       "time": null,
       "original": "2026 年 12 月 29 日(星期二)",
@@ -69,7 +69,7 @@
       "evidence": [
         {
           "url": "https://sites.google.com/site/ciipcertificate/2026全國大專院校暨高中職創意創新創業管理個案專題競賽",
-          "quote": "3.2026 年 12 月 29 日(星期二)於學會網頁公布審查結果(https://sites.google.com/site/ciipcertificate/)並公告得獎名單，請參賽者自行上網查詢。"
+          "quote": "3.2026 年 12 月 29 日(星期二)於學會網頁公布審查結果"
         }
       ]
     }
@@ -77,12 +77,17 @@
   "deliverables": [
     {
       "stage": "報名",
-      "what": "網路報名表，及參賽組別全員親筆簽名的著作授權同意書掃描檔",
+      "what": "BeClass 線上報名表",
       "how": "online"
     },
     {
       "stage": "報名",
-      "what": "創意創新與創業提案報告，至少 10 頁，依附件二大綱與格式，Word 與 PDF 檔各一份",
+      "what": "著作授權同意書（附件一，全員親筆簽名後掃描上傳）",
+      "how": "online"
+    },
+    {
+      "stage": "書面審查",
+      "what": "創意創新與創業提案報告，依附件二大綱與格式，至少 10 頁，Word 與 PDF 電子檔各一份，以 email 繳交",
       "how": "online"
     }
   ],
@@ -97,13 +102,13 @@
       },
       {
         "url": "https://sites.google.com/site/ciipcertificate/2026全國大專院校暨高中職創意創新創業管理個案專題競賽",
-        "quote": "競賽結束後，以隊為單位，競賽取學生團隊前三名及佳作數名，予以每隊完整參與決賽同學、指導老師："
+        "quote": "資料符合規定才可參加競賽、經入圍組別得以繼續進入決賽。"
       }
     ]
   },
   "fee": {
     "value": "required",
-    "amount": "報名費 1千元",
+    "amount": "1千元",
     "basis": "quote",
     "evidence": [
       {
@@ -113,7 +118,7 @@
     ]
   },
   "prizes": {
-    "text": "學生團隊第一名獎金 3 千元、第二名 2 千元、第三名 1 千元，皆附團體獎狀；佳作數名頒團體獎狀。主辦單位得增加並列前三名，並列者僅有獎狀。",
+    "text": "學生團隊取前三名及佳作數名：第一名團體獎狀與獎金 3 千元、第二名團體獎狀與獎金 2 千元、第三名團體獎狀與獎金 1 千元，佳作頒團體獎狀；主辦單位得增加並列前三名，並列者只有獎狀，沒有獎金。",
     "basis": "quote",
     "evidence": [
       {
@@ -157,7 +162,7 @@
     "official": "https://sites.google.com/site/ciipcertificate/2026全國大專院校暨高中職創意創新創業管理個案專題競賽",
     "rules": [
       {
-        "title": "附件（著作授權同意書、提案內容參考大綱與稿件格式）",
+        "title": "附件（參賽注意事項、著作授權同意書、提案大綱與格式）",
         "url": "https://www.beclass.com/share/202609/1001890050391fmf_0.docx"
       }
     ],
@@ -186,7 +191,7 @@
     }
   ],
   "verification": {
-    "last_verified": "2026-11-26",
+    "last_verified": "2026-11-30",
     "method": "dual",
     "unread": [],
     "note": null,
@@ -196,5 +201,6 @@
     ]
   },
   "first_seen": "2026-11-20",
-  "updated": "2026-11-26"
+  "updated": "2026-11-30",
+  "conflict": "BeClass 報名頁所附的 docx 附件，著作授權同意書與參考大綱寫「2025全國大專院校暨高中職創意創新創業管理個案專題競賽」、授權日期中華民國 114 年；協作平台競賽頁所載的同一附件寫 2026 年與 115 年。"
 }

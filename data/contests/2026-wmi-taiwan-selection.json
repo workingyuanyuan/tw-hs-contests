@@ -311,13 +311,14 @@
     }
   ],
   "verification": {
-    "last_verified": "2026-11-26",
-    "method": "single",
+    "last_verified": "2026-11-30",
+    "method": "dual",
     "unread": [
       "團體報名模板 excel"
     ],
     "note": null,
     "readers": [
+      "claude-opus-5-5",
       "claude-opus-5-5"
     ]
   },

@@ -1,0 +1,442 @@
+{
+  "schema": 1,
+  "id": "2026-innoserve-awards",
+  "title": "2026第31屆大專校院資訊應用服務創新競賽",
+  "edition": "第31屆",
+  "summary": "高中職、五專與大專校院學生組隊，開發 ICT、AI、資安或教育開放資料等創新資訊應用系統參賽。",
+  "organizers": [
+    {
+      "name": "數位發展部",
+      "role": "指導"
+    },
+    {
+      "name": "教育部",
+      "role": "指導"
+    },
+    {
+      "name": "數位發展部數位產業署",
+      "role": "主辦"
+    },
+    {
+      "name": "教育部資訊及科技教育司",
+      "role": "主辦"
+    },
+    {
+      "name": "中華民國資訊管理學會",
+      "role": "主辦"
+    },
+    {
+      "name": "勞動部",
+      "role": "主辦"
+    },
+    {
+      "name": "數位發展部資料創新司",
+      "role": "主辦"
+    },
+    {
+      "name": "經濟部商業發展署",
+      "role": "主辦"
+    },
+    {
+      "name": "交通部觀光署",
+      "role": "主辦"
+    },
+    {
+      "name": "臺北市政府資訊局",
+      "role": "主辦"
+    },
+    {
+      "name": "聯新國際醫院",
+      "role": "協辦"
+    },
+    {
+      "name": "叡揚資訊股份有限公司",
+      "role": "協辦"
+    },
+    {
+      "name": "美商超微半導體股份有限公司台灣分公司",
+      "role": "協辦"
+    },
+    {
+      "name": "邁達特數位股份有限公司",
+      "role": "協辦"
+    },
+    {
+      "name": "台灣微軟股份有限公司",
+      "role": "協辦"
+    },
+    {
+      "name": "新加坡商鈦坦科技",
+      "role": "協辦"
+    },
+    {
+      "name": "國家資通安全研究院",
+      "role": "協辦"
+    },
+    {
+      "name": "中華民國資訊經理人協會",
+      "role": "協辦"
+    },
+    {
+      "name": "宏碁資訊服務股份有限公司",
+      "role": "協辦"
+    },
+    {
+      "name": "國立臺灣大學計算機及資訊網路中心",
+      "role": "協辦"
+    },
+    {
+      "name": "台北市電腦公會",
+      "role": "承辦"
+    }
+  ],
+  "categories": [
+    "資訊與 AI"
+  ],
+  "eligibility": {
+    "levels": [
+      "高中",
+      "高職",
+      "五專",
+      "大專"
+    ],
+    "division": "separate",
+    "regions": [
+      "全國"
+    ],
+    "nomination": "none",
+    "team_min": null,
+    "team_max": 8,
+    "teacher": "required",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27614/a115004854_1.pdf",
+        "quote": "各級公、私立高中(職)學校(含五專一~三年級)之在學學生為限，每隊學生不超過8人。另需有1-2名學校指導老師。"
+      },
+      {
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27614/a115004854_1.pdf",
+        "quote": "凡大專校院(含大專生、碩博士生)、高中高職之在學學生都可參加。"
+      },
+      {
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27614/a115004854_1.pdf",
+        "quote": "每隊最多只能報名2類，每一類別最多只能報名1組。"
+      },
+      {
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27614/a115004854_1.pdf",
+        "quote": "線上報名-報名網址：https://innoserve.tca.org.tw"
+      }
+    ]
+  },
+  "dates": [
+    {
+      "kind": "other",
+      "label": "線上說明會",
+      "date": "2026-06-30",
+      "time": null,
+      "original": "115 年 6 月 30 日(二)",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.pshs.ntct.edu.tw/ischool/public/news_view/show.php?nid=32838",
+          "quote": "將於 115 年 6 月 30 日(二)辦理「2026 第 31 屆大專校院資訊應用服務創新競賽」線上說明會。"
+        }
+      ]
+    },
+    {
+      "kind": "registration_deadline",
+      "label": "線上報名與上傳報名文件、作品介紹影片截止（系統下午 4 時關閉）",
+      "date": "2026-10-05",
+      "time": "16:00",
+      "original": "115年10月5日(一)4:00pm",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27614/a115004854_1.pdf",
+          "quote": "報名日期(線上)：115年8月3日(一)9:00am 開放報名至115年10月5日(一)4:00pm 截止，請於截止日下午3時59分59秒前(報名系統將於下午4時關閉)完成報名。"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "初賽評選期間結束",
+      "date": "2026-10-23",
+      "time": null,
+      "original": "115年10月13日(二)～115年10月23日(五)",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27614/a115004854_1.pdf",
+          "quote": "初賽日期：115年10月13日(二)～115年10月23日(五)"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "國際交流-英文組臺灣區複賽（英文簡報）",
+      "date": "2026-10-23",
+      "time": null,
+      "original": "115年10月23日(五)",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27614/a115004854_1.pdf",
+          "quote": "國際交流-英文組臺灣區複賽日期：115年10月23日(五)英文簡報"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "決賽分組名單公告，寄送報到 QR Code 給入圍決賽隊伍",
+      "date": "2026-11-02",
+      "time": null,
+      "original": "11/2(一)",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://innoserve.tca.org.tw/News/Details/33",
+          "quote": "也於11/2(一)將報到QR Code及相關通知給各入圍決賽隊伍"
+        },
+        {
+          "url": "https://innoserve.tca.org.tw/News/Details/33",
+          "quote": "2026年11月02日"
+        }
+      ]
+    },
+    {
+      "kind": "final_event",
+      "label": "決賽（當日公布得獎隊伍）",
+      "date": "2026-11-07",
+      "time": "08:00",
+      "original": "115年11月7日(六) 8:00am-5:00pm",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27614/a115004854_1.pdf",
+          "quote": "決賽日期：115年11月7日(六) 8:00am-5:00pm"
+        },
+        {
+          "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27614/a115004854_1.pdf",
+          "quote": "通過初賽之參賽隊伍於現場說明與系統展示、問題詢答，於當日公布得獎隊伍。"
+        }
+      ]
+    },
+    {
+      "kind": "result_announcement",
+      "label": "教育開放資料組-好點子獎勵得獎公告",
+      "date": "2026-11-07",
+      "time": null,
+      "original": "11/7(六)",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27614/a115004854_1.pdf",
+          "quote": "將於決賽11/7(六)公告於競賽網站-最新消息"
+        }
+      ]
+    },
+    {
+      "kind": "result_announcement",
+      "label": "得獎名單公告於競賽網站榮譽榜",
+      "date": "2026-11-09",
+      "time": null,
+      "original": "2026年11月09日",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://innoserve.tca.org.tw/News/Details/36",
+          "quote": "2026年11月09日"
+        },
+        {
+          "url": "https://innoserve.tca.org.tw/News/Details/36",
+          "quote": "詳細得獎名單已公佈於「榮譽榜」https://innoserve.tca.org.tw/award.aspx"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "得獎團隊確認組員、指導老師資料與寄送地址截止",
+      "date": "2026-11-16",
+      "time": "15:00",
+      "original": "11/10(二)~11/16(一)15:00",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://innoserve.tca.org.tw/News/Details/36",
+          "quote": "於11/10(二)~11/16(一)15:00前於競賽網站 (競賽報名→參賽團隊專區)，登入組員1的帳號&密碼，確認團隊各組員及指導老師資料、電子信箱、寄送地址(發送冠軍帽之用，請務必確認)。"
+        }
+      ]
+    }
+  ],
+  "deliverables": [
+    {
+      "stage": "報名（初賽評選）",
+      "what": "系統概述文件（Word，標楷體 14 字型，5 頁內，4MB 內；報名兩組需兩份）",
+      "how": "online"
+    },
+    {
+      "stage": "報名（初賽評選）",
+      "what": "3 分鐘作品介紹影片（上傳 YouTube 設為不公開，填入網址）",
+      "how": "online"
+    },
+    {
+      "stage": "報名",
+      "what": "全體成員親筆簽名之參賽切結書暨個資告知/肖像同意書、學生證正反面影本（PDF）及團體照（JPG）",
+      "how": "online"
+    },
+    {
+      "stage": "報名（教育開放資料組-好點子獎勵，自由參加）",
+      "what": "好點子說明書（PDF，3 頁內，無須實作）",
+      "how": "online"
+    },
+    {
+      "stage": "決賽",
+      "what": "現場說明與系統展示約 6 分鐘、問題詢答約 7 分鐘；報名 2 類者簡報兩次",
+      "how": "onsite"
+    }
+  ],
+  "attendance": {
+    "value": "finalists",
+    "where": "國立臺灣大學綜合體育館（臺北市羅斯福路四段一號）",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27614/a115004854_1.pdf",
+        "quote": "決賽：通過初賽之參賽隊伍於現場說明與系統展示、問題詢答。"
+      },
+      {
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27614/a115004854_1.pdf",
+        "quote": "決賽活動地點：國立臺灣大學綜合體育館（臺北市羅斯福路四段一號）"
+      }
+    ]
+  },
+  "fee": {
+    "value": "none",
+    "amount": null,
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27614/a115004854_1.pdf"
+      }
+    ]
+  },
+  "prizes": {
+    "text": "高中高職組：第一名 20,000 元、第二名 10,000 元、第三名 5,000 元、佳作 2 名獎狀，得獎者獲中英文獎狀；入圍決賽並全程參賽者獲入圍證明，通過資格審者獲參賽證明。最佳人氣獎 5 名各 3,000 元（1 隊為高中高職組）。指定專題類資安應用組、資安技術組、教育開放資料組、教育AI 組各設第一名 50,000 元、第二名 30,000 元、第三名 10,000 元與獎盃、佳作 3 名各 5,000 元，資安兩組另設資安潛力獎 5,000 元保留予高中高職團隊，教育開放資料組與教育AI 組佳作至少一名保留高中高職團隊；教育開放資料組-好點子獎勵 1-3 隊各 3,000 元。叡揚智慧場域創新應用組第一名 60,000 元、第二名 40,000 元、第三名 20,000 元（指導老師群另得 30,000、20,000、10,000 元）及創新應用、技術卓越、產品貢獻獎各 6,000 元、台風穩健獎 2,000 元。",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27614/a115004854_1.pdf",
+        "quote": "第一名(1名)：新臺幣20,000元 第二名(1名)：新臺幣10,000元 第三名(1名)：新臺幣5,000元 佳 作(2名)：獎狀乙只"
+      },
+      {
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27614/a115004854_1.pdf",
+        "quote": "入圍決賽並全程參賽的團隊，指導老師及該團隊學生成員皆可得到入圍證明乙只。"
+      },
+      {
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27614/a115004854_1.pdf",
+        "quote": "通過資格審的指導老師及該隊學生成員皆可得到參賽證明乙只。"
+      },
+      {
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27614/a115004854_1.pdf",
+        "quote": "最佳人氣獎(5名)：新臺幣3,000元"
+      },
+      {
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27614/a115004854_1.pdf",
+        "quote": "最佳人氣獎1隊為高中高職組，4隊為大專校院團隊"
+      },
+      {
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27614/a115004854_1.pdf",
+        "quote": "第一名(1名)：新臺幣50,000元、獎狀及獎盃乙座"
+      },
+      {
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27614/a115004854_1.pdf",
+        "quote": "佳 作(3名)：新臺幣5,000元及獎狀"
+      },
+      {
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27614/a115004854_1.pdf",
+        "quote": "資安潛力獎(1名)：新臺幣5,000元及獎狀 (資安潛力獎保留予高中高職團隊獲獎，若無得從缺。)"
+      },
+      {
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27614/a115004854_1.pdf",
+        "quote": "佳 作(3名)：新臺幣5,000元(佳作其中至少一名保留高中高職團隊獲獎，若無得從缺。)"
+      },
+      {
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27614/a115004854_1.pdf",
+        "quote": "教育開放資料組-好點子獎勵(1-3名)： 新臺幣3,000元"
+      },
+      {
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27614/a115004854_1.pdf",
+        "quote": "第一名(1名)：新臺幣 60,000元，指導老師群：新台幣30,000元"
+      },
+      {
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27614/a115004854_1.pdf",
+        "quote": "第二名(1名)：新臺幣 40,000元，指導老師群：新台幣20,000元"
+      },
+      {
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27614/a115004854_1.pdf",
+        "quote": "第三名(1名)：新臺幣 20,000元，指導老師群：新台幣10,000元"
+      },
+      {
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27614/a115004854_1.pdf",
+        "quote": "創新應用獎(1名)：新臺幣 6,000元 技術卓越獎(1名)：新臺幣 6,000元 產品貢獻獎(1名)：新臺幣 6,000元 台風穩健獎(1名)：新臺幣 2,000元"
+      }
+    ]
+  },
+  "ai_policy": {
+    "value": "restricted",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27614/a115004854_1.pdf",
+        "quote": "不得使用來源自中國或中資的開源模型(如DeepSeek 等)、介接工具(如API、MCP等）進行AI 訓練及應用推論等使用行為。"
+      },
+      {
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27614/a115004854_1.pdf",
+        "quote": "*競賽作品如有使用生成式AI，請陳述競賽作品與生成式AI 之關聯性，使用生成式AI 產出之內容為何?"
+      }
+    ]
+  },
+  "links": {
+    "official": "https://innoserve.tca.org.tw/",
+    "rules": [
+      {
+        "title": "2026第31屆大專校院資訊應用服務創新競賽須知-高中高職（PDF）",
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27614/a115004854_1.pdf"
+      }
+    ],
+    "registration": "https://innoserveawards.tca.org.tw/RegistrationLogin.aspx"
+  },
+  "found_via": [
+    {
+      "name": "暨大附中 學生研習與競賽活動",
+      "url": "https://www.pshs.ntct.edu.tw/ischool/public/news_view/show.php?nid=33436"
+    },
+    {
+      "name": "苗栗農工 處室公告",
+      "url": "https://www.mlaivs.mlc.edu.tw/ischool/public/news_view/show.php?nid=26082"
+    },
+    {
+      "name": "苗栗高中 學生校外營隊、活動、比賽",
+      "url": "https://www.mlsh.mlc.edu.tw/ischool/public/news_view/show.php?nid=27614"
+    },
+    {
+      "name": "金門高中 最新消息",
+      "url": "https://www.kmsh.km.edu.tw/ischool/public/news_view/show.php?nid=21856"
+    },
+    {
+      "name": "暨大附中 學生研習與競賽活動",
+      "url": "https://www.pshs.ntct.edu.tw/ischool/public/news_view/show.php?nid=32838"
+    }
+  ],
+  "verification": {
+    "last_verified": "2026-11-30",
+    "method": "single",
+    "unread": [],
+    "note": null,
+    "readers": [
+      "claude-opus-5-5"
+    ]
+  },
+  "first_seen": "2026-11-24",
+  "updated": "2026-11-30"
+}

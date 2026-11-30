@@ -1,9 +1,9 @@
 ---
 title: "類別：數學"
 description: "數學類的比賽 4 則，最早在 2026-12-01 截止。"
-appliesTo: "資料更新至 2026-11-26"
+appliesTo: "資料更新至 2026-11-30"
 caveat: "截止日指新參賽者報名的最後一天，以臺灣時間計。"
-lastVerified: 2026-11-26
+lastVerified: 2026-11-30
 kind: "index"
 sidebar:
   label: "數學"

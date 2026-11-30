@@ -1,17 +1,17 @@
 {
   "schema": 1,
   "id": "2026-shs-small-thesis",
-  "title": "115學年度全國高級中等學校小論文寫作比賽",
+  "title": "全國高級中等學校小論文寫作比賽",
   "edition": "115 學年度",
-  "summary": "全國高中職學生個人或至多 3 人小組，擇 21 類主題之一以中文或英文撰寫小論文參賽。",
+  "summary": "高中職學生個人或 3 人內小組，就 21 類主題擇一以中文或英文撰寫小論文參賽。",
   "organizers": [
     {
       "name": "教育部國民及學前教育署",
-      "role": "指導"
+      "role": "主辦"
     },
     {
       "name": "全國高級中等學校圖書館輔導團（國立中興高級中學）",
-      "role": "主辦"
+      "role": "承辦"
     },
     {
       "name": "國立中興大學附屬高級中學",
@@ -20,8 +20,8 @@
   ],
   "categories": [
     "語文與寫作",
-    "自然科學",
-    "社會人文"
+    "社會人文",
+    "自然科學"
   ],
   "eligibility": {
     "levels": [
@@ -35,12 +35,12 @@
     "nomination": "school",
     "team_min": 1,
     "team_max": 3,
-    "teacher": "required",
+    "teacher": "unknown",
     "basis": "quote",
     "evidence": [
       {
         "url": "https://www.nknush.kh.edu.tw/wp-content/uploads/sites/129/2026/07/來文附件_A09030000E_1155403205_senddoc2_Attach2.pdf",
-        "quote": "全國高級中等學校在學學生（含高級中等教育階段非學校型態實驗教育學生， 註冊事宜請洽全國高級中等學校圖書館輔導團）。"
+        "quote": "全國高級中等學校在學學生（含高級中等教育階段非學校型態實驗教育學生，註冊事宜請洽全國高級中等學校圖書館輔導團）。"
       },
       {
         "url": "https://www.nknush.kh.edu.tw/wp-content/uploads/sites/129/2026/07/來文附件_A09030000E_1155403205_senddoc2_Attach2.pdf",
@@ -48,11 +48,11 @@
       },
       {
         "url": "https://www.nknush.kh.edu.tw/wp-content/uploads/sites/129/2026/07/來文附件_A09030000E_1155403205_senddoc2_Attach2.pdf",
-        "quote": "參賽學校應先辦理校內初賽，再擇優作品參加投稿，投稿至中學生網站之作品須由學生簽立「切結書」（如附件2）才能參賽，未簽立者由原學校刪除作品。"
+        "quote": "參賽學校應先辦理校內初賽，再擇優作品參加投稿"
       },
       {
         "url": "https://www.nknush.kh.edu.tw/wp-content/uploads/sites/129/2026/07/來文附件_A09030000E_1155403205_senddoc2_Attach2.pdf",
-        "quote": "參賽學校於校內初選階段應透過指導教師與學生討論之方式，確認文章內容並無由AI工具生成。"
+        "quote": "本比賽採校內初選及全國賽二階段進行："
       }
     ]
   },
@@ -62,12 +62,26 @@
       "label": "第一學期投稿截止",
       "date": "2026-10-15",
       "time": "12:00",
-      "original": "115年10月15日中午12時",
+      "original": "115年9月1日（星期二）起至10月15日（星期四）中午12時止",
       "basis": "quote",
       "evidence": [
         {
           "url": "https://www.nknush.kh.edu.tw/wp-content/uploads/sites/129/2026/07/來文附件_A09030000E_1155403205_senddoc2_Attach2.pdf",
           "quote": "第一學期自115年9月1日（星期二）起至10月15日（星期四）中午12時止。"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "第一學期參賽學校校內初選截止",
+      "date": "2026-10-20",
+      "time": null,
+      "original": "115-10-16 至 115-10-20",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.nknush.kh.edu.tw/wp-content/uploads/sites/129/2026/07/來文附件_A09030000E_1155403205_senddoc2_Attach2.pdf",
+          "quote": "第一學期 115-10-16 至 115-10-20"
         }
       ]
     },
@@ -81,7 +95,7 @@
       "evidence": [
         {
           "url": "https://www.nknush.kh.edu.tw/wp-content/uploads/sites/129/2026/07/來文附件_A09030000E_1155403205_senddoc2_Attach2.pdf",
-          "quote": "115-11-26前"
+          "quote": "第一學期 115-11-26前"
         },
         {
           "url": "https://www.hccvs.hc.edu.tw/ischool/public/news_view/show.php?nid=25989",
@@ -90,11 +104,39 @@
       ]
     },
     {
+      "kind": "other",
+      "label": "第一學期淘汰作品申復申請截止（由參賽學校提出）",
+      "date": "2026-12-09",
+      "time": null,
+      "original": "115-12-09前",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.nknush.kh.edu.tw/wp-content/uploads/sites/129/2026/07/來文附件_A09030000E_1155403205_senddoc2_Attach2.pdf",
+          "quote": "第一學期 115-12-09前"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "第一學期獎狀列印及寄送（預計）",
+      "date": "2026-12-26",
+      "time": null,
+      "original": "預計 115-12-26 前",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.nknush.kh.edu.tw/wp-content/uploads/sites/129/2026/07/來文附件_A09030000E_1155403205_senddoc2_Attach2.pdf",
+          "quote": "預計 115-12-26 前"
+        }
+      ]
+    },
+    {
       "kind": "submission_deadline",
       "label": "第二學期投稿截止",
       "date": "2027-03-15",
       "time": "12:00",
-      "original": "116年3月15日中午12時",
+      "original": "116年2月1日（星期一）起至3月15日（星期一）中午12時止",
       "basis": "quote",
       "evidence": [
         {
@@ -104,33 +146,75 @@
       ]
     },
     {
-      "kind": "result_announcement",
-      "label": "第二學期公布得獎名單",
-      "date": "2027-04-26",
+      "kind": "other",
+      "label": "第二學期參賽學校校內初選截止",
+      "date": "2027-03-20",
       "time": null,
-      "original": "116-04-26前",
+      "original": "116-03-14至 116-03-20",
       "basis": "quote",
       "evidence": [
         {
           "url": "https://www.nknush.kh.edu.tw/wp-content/uploads/sites/129/2026/07/來文附件_A09030000E_1155403205_senddoc2_Attach2.pdf",
-          "quote": "116-04-26 前"
+          "quote": "第二學期 116-03-14至 116-03-20"
+        }
+      ]
+    },
+    {
+      "kind": "result_announcement",
+      "label": "第二學期公布得獎名單",
+      "date": "2027-04-26",
+      "time": null,
+      "original": "116-04-26 前",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.nknush.kh.edu.tw/wp-content/uploads/sites/129/2026/07/來文附件_A09030000E_1155403205_senddoc2_Attach2.pdf",
+          "quote": "第二學期 116-04-26 前"
         },
         {
           "url": "https://www.hccvs.hc.edu.tw/ischool/public/news_view/show.php?nid=25989",
           "quote": "２、第2學期：116年4月26日前。"
         }
       ]
+    },
+    {
+      "kind": "other",
+      "label": "第二學期淘汰作品申復申請截止（由參賽學校提出）",
+      "date": "2027-05-09",
+      "time": null,
+      "original": "116-05-09前",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.nknush.kh.edu.tw/wp-content/uploads/sites/129/2026/07/來文附件_A09030000E_1155403205_senddoc2_Attach2.pdf",
+          "quote": "第二學期 116-05-09前"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "第二學期獎狀列印及寄送（預計）",
+      "date": "2027-05-26",
+      "time": null,
+      "original": "預計 116-05-26 前",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.nknush.kh.edu.tw/wp-content/uploads/sites/129/2026/07/來文附件_A09030000E_1155403205_senddoc2_Attach2.pdf",
+          "quote": "預計 116-05-26 前"
+        }
+      ]
     }
   ],
   "deliverables": [
     {
-      "stage": "投稿（第一學期或第二學期）",
-      "what": "A4 直式 4 至 10 頁 PDF 檔，不含封面，含圖檔不超過 5MB，依前言至參考文獻六大架構撰寫",
+      "stage": "投稿（每學期一梯次，每人每次限 1 篇）",
+      "what": "A4 直式 4 至 10 頁 PDF 小論文，無封面，含圖檔 5MB 內，依六大架構撰寫，參考文獻至少 3 篇",
       "how": "online"
     },
     {
-      "stage": "投稿時",
-      "what": "作品切結書，每篇（組）一張，交學校留存",
+      "stage": "投稿",
+      "what": "一篇（組）一張切結書，交由學校留存",
       "how": "unknown"
     }
   ],
@@ -164,7 +248,7 @@
       },
       {
         "url": "https://www.nknush.kh.edu.tw/wp-content/uploads/sites/129/2026/07/來文附件_A09030000E_1155403205_senddoc2_Attach2.pdf",
-        "quote": "總得獎率不超過50%，各獎項依每梯次之分數分布，得獎比例由輔導團依特優<優等<甲等之原則訂定之。"
+        "quote": "總得獎率不超過50%"
       }
     ]
   },
@@ -179,7 +263,7 @@
     ]
   },
   "links": {
-    "official": "https://www.shs.edu.tw/",
+    "official": "https://www.shs.edu.tw/Customer/Information/EssayIndex",
     "rules": [
       {
         "title": "115學年度全國高級中等學校小論文寫作比賽實施計畫",
@@ -189,6 +273,10 @@
     "registration": "https://www.shs.edu.tw/"
   },
   "found_via": [
+    {
+      "name": "www.nknush.kh.edu.tw",
+      "url": "https://www.nknush.kh.edu.tw/wp-content/uploads/sites/129/2026/07/來文附件_A09030000E_1155403205_senddoc2_Attach2.pdf"
+    },
     {
       "name": "金門高中 最新消息",
       "url": "https://www.kmsh.km.edu.tw/ischool/public/news_view/show.php?nid=22156"
@@ -211,20 +299,21 @@
     }
   ],
   "verification": {
-    "last_verified": "2026-11-26",
-    "method": "dual",
+    "last_verified": "2026-11-30",
+    "method": "disputed",
     "unread": [
-      "中學生網站常見問題／如何投稿"
+      "中學生網站常見問題「如何投稿」"
     ],
-    "note": null,
+    "note": "兩次讀取的關鍵事實不一致：截止日：2027-03-15 對 2026-10-15",
     "readers": [
       "claude-opus-5-5",
       "claude-opus-5-5"
     ]
   },
   "first_seen": "2026-11-24",
-  "updated": "2026-11-26",
-  "level": "verified",
-  "url": "https://yuanaruru.com/tw-hs-contests/contests/2026-shs-small-thesis/",
-  "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2026-shs-small-thesis.md"
+  "updated": "2026-11-30",
+  "conflict": "實施計畫列教育部國民及學前教育署為指導單位、全國高級中等學校圖書館輔導團為執行單位；中學生網站頁尾列前者為主辦單位、後者為承辦單位。",
+  "level": "unverified",
+  "url": null,
+  "markdown": null
 }

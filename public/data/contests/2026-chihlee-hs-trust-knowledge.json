@@ -1,0 +1,232 @@
+{
+  "schema": 1,
+  "id": "2026-chihlee-hs-trust-knowledge",
+  "title": "2026第五屆全國高中職信託知識競賽",
+  "edition": "第五屆",
+  "summary": "高中職學生 3 人一組，就信託法、信託業法與信託基礎實務作答知識測驗。",
+  "organizers": [
+    {
+      "name": "致理科技大學財務金融系",
+      "role": "主辦"
+    }
+  ],
+  "categories": [
+    "商管與行銷"
+  ],
+  "eligibility": {
+    "levels": [
+      "高中",
+      "高職"
+    ],
+    "division": "hs_only",
+    "regions": [
+      "全國"
+    ],
+    "nomination": "none",
+    "team_min": 3,
+    "team_max": 3,
+    "teacher": "unknown",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://trust-edu.tw/high/",
+        "quote": "全國高中職學生組隊參加，區分為高中組與高職組，3人一組，可跨校組隊，但不能高中生與高職生組混合組隊。"
+      },
+      {
+        "url": "https://www.hccvs.hc.edu.tw/ischool/public/news_view/show.php?nid=26245",
+        "quote": "（二）報名方式：一律線上報名，詳情請參閱附件海報或本競賽網址 https://trust-edu.tw/high/"
+      }
+    ]
+  },
+  "dates": [
+    {
+      "kind": "registration_deadline",
+      "label": "報名截止",
+      "date": "2026-10-09",
+      "time": null,
+      "original": "即日起至115年10月9日",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.hccvs.hc.edu.tw/ischool/public/news_view/show.php?nid=26245",
+          "quote": "（一）報名日期：即日起至115年10月9日。"
+        },
+        {
+          "url": "https://trust-edu.tw/high/",
+          "quote": "✔即日起至民國115年10月09日"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "初賽（線上測驗）",
+      "date": "2026-10-18",
+      "time": null,
+      "original": "115年10月18日（日）",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.hccvs.hc.edu.tw/ischool/public/news_view/show.php?nid=26245",
+          "quote": "（三）初賽日期：115年10月18日（日）。"
+        },
+        {
+          "url": "https://trust-edu.tw/high/",
+          "quote": "✔時程：1. 高職組：13:30-14:00；2. 高中組：14:30-15:00"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "正式決賽名單隊伍報名決賽截止",
+      "date": "2026-10-20",
+      "time": null,
+      "original": "10/20前",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://trust-edu.tw/high/",
+          "quote": "若有正式決賽名單中的隊伍\"未在10/20前報名決賽\"者，則由備取名單依序遞補。"
+        }
+      ]
+    },
+    {
+      "kind": "final_event",
+      "label": "決賽",
+      "date": "2026-10-28",
+      "time": null,
+      "original": "115年10月28日（三）",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.hccvs.hc.edu.tw/ischool/public/news_view/show.php?nid=26245",
+          "quote": "（四）決賽日期：115年10月28日（三）。"
+        }
+      ]
+    }
+  ],
+  "deliverables": [
+    {
+      "stage": "初賽",
+      "what": "每組以同一帳號登入測驗平台作答，依正確性與答題速度評分",
+      "how": "online"
+    },
+    {
+      "stage": "決賽（高中組、高職組各 15 隊）",
+      "what": "公開現場作答，每組自備兩個能連網的裝置、以兩個帳號作答，取最佳成績",
+      "how": "onsite"
+    }
+  ],
+  "attendance": {
+    "value": "finalists",
+    "where": "致理科技大學綜合教學大樓8樓國際會議廳",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.hccvs.hc.edu.tw/ischool/public/news_view/show.php?nid=26245",
+        "quote": "初賽採網路線上測驗，依據正確性與答題速度綜合評分，高中組與高職組各錄取15隊進入實體決賽。"
+      },
+      {
+        "url": "https://trust-edu.tw/high/",
+        "quote": "競賽地點為致理科技大學綜合教學大樓8樓國際會議廳。"
+      }
+    ]
+  },
+  "fee": {
+    "value": "none",
+    "amount": null,
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://trust-edu.tw/high/"
+      },
+      {
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27604/%E3%80%8C2026%E7%AC%AC%E4%BA%94%E5%B1%86%E5%85%A8%E5%9C%8B%E9%AB%98%E4%B8%AD%E8%81%B7%E4%BF%A1%E8%A8%97%E7%9F%A5%E8%AD%98%E7%AB%B6%E8%B3%BD%E3%80%8D.pdf"
+      },
+      {
+        "url": "https://www.pshs.ntct.edu.tw/ischool/news/attached/33362/%E8%87%B4%E7%90%86%E7%A7%91%E5%A4%A72026%E7%AC%AC%E4%BA%94%E5%B1%86%E5%85%A8%E5%9C%8B%E9%AB%98%E4%B8%AD%E8%81%B7%E4%BF%A1%E8%A8%97%E7%9F%A5%E8%AD%98%E7%AB%B6%E8%B3%BD.png"
+      }
+    ]
+  },
+  "prizes": {
+    "text": "高中組、高職組分別頒發：第一名獎金 6,000 元、第二名 5,000 元、第三名 4,000 元、第四至十名（優等）2,000 元、第十一至十五名（佳作）1,000 元；每組前三名另頒指導老師獎金 2,000 元。",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.pshs.ntct.edu.tw/ischool/news/attached/33362/%E8%87%B4%E7%90%86%E7%A7%91%E5%A4%A72026%E7%AC%AC%E4%BA%94%E5%B1%86%E5%85%A8%E5%9C%8B%E9%AB%98%E4%B8%AD%E8%81%B7%E4%BF%A1%E8%A8%97%E7%9F%A5%E8%AD%98%E7%AB%B6%E8%B3%BD.png",
+        "quote": "第一名\n獎金6000元\n(決賽地點:致理科技大學)\n第二名\n獎金5000元\n第三名\n獎金4000元\n第四~十名 (優等)\n獎金2000元\n第十一至第十五名 (佳作)\n獎金1000元"
+      },
+      {
+        "url": "https://www.pshs.ntct.edu.tw/ischool/news/attached/33362/%E8%87%B4%E7%90%86%E7%A7%91%E5%A4%A72026%E7%AC%AC%E4%BA%94%E5%B1%86%E5%85%A8%E5%9C%8B%E9%AB%98%E4%B8%AD%E8%81%B7%E4%BF%A1%E8%A8%97%E7%9F%A5%E8%AD%98%E7%AB%B6%E8%B3%BD.png",
+        "quote": "每組前三名另頒發指導老師獎金2000元"
+      }
+    ]
+  },
+  "ai_policy": {
+    "value": "not_mentioned",
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://trust-edu.tw/high/"
+      },
+      {
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27604/%E3%80%8C2026%E7%AC%AC%E4%BA%94%E5%B1%86%E5%85%A8%E5%9C%8B%E9%AB%98%E4%B8%AD%E8%81%B7%E4%BF%A1%E8%A8%97%E7%9F%A5%E8%AD%98%E7%AB%B6%E8%B3%BD%E3%80%8D.pdf"
+      },
+      {
+        "url": "https://www.pshs.ntct.edu.tw/ischool/news/attached/33362/%E8%87%B4%E7%90%86%E7%A7%91%E5%A4%A72026%E7%AC%AC%E4%BA%94%E5%B1%86%E5%85%A8%E5%9C%8B%E9%AB%98%E4%B8%AD%E8%81%B7%E4%BF%A1%E8%A8%97%E7%9F%A5%E8%AD%98%E7%AB%B6%E8%B3%BD.png"
+      }
+    ]
+  },
+  "links": {
+    "official": "https://trust-edu.tw/high/",
+    "rules": [
+      {
+        "title": "致理科技大學公文",
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27604/%E3%80%8C2026%E7%AC%AC%E4%BA%94%E5%B1%86%E5%85%A8%E5%9C%8B%E9%AB%98%E4%B8%AD%E8%81%B7%E4%BF%A1%E8%A8%97%E7%9F%A5%E8%AD%98%E7%AB%B6%E8%B3%BD%E3%80%8D.pdf"
+      },
+      {
+        "title": "競賽海報",
+        "url": "https://www.pshs.ntct.edu.tw/ischool/news/attached/33362/%E8%87%B4%E7%90%86%E7%A7%91%E5%A4%A72026%E7%AC%AC%E4%BA%94%E5%B1%86%E5%85%A8%E5%9C%8B%E9%AB%98%E4%B8%AD%E8%81%B7%E4%BF%A1%E8%A8%97%E7%9F%A5%E8%AD%98%E7%AB%B6%E8%B3%BD.png"
+      }
+    ],
+    "registration": "https://forms.gle/r3Ai8Y2WagWSdiuV6"
+  },
+  "found_via": [
+    {
+      "name": "新竹高商 消息公佈欄",
+      "url": "https://www.hccvs.hc.edu.tw/ischool/public/news_view/show.php?nid=26245"
+    },
+    {
+      "name": "大同高中 學生競賽活動",
+      "url": "https://www.ttsh.tp.edu.tw/news/%e8%87%b4%e7%90%86%e5%ad%b8%e6%a0%a1%e8%b2%a1%e5%9c%98%e6%b3%95%e4%ba%ba%e8%87%b4%e7%90%86%e7%a7%91%e6%8a%80%e5%a4%a7%e5%ad%b8%e8%b2%a1%e5%8b%99%e9%87%91%e8%9e%8d%e7%b3%bb%e8%88%89%e8%be%a6%e3%80%8c20/"
+    },
+    {
+      "name": "暨大附中 學生研習與競賽活動",
+      "url": "https://www.pshs.ntct.edu.tw/ischool/public/news_view/show.php?nid=33362"
+    },
+    {
+      "name": "苗栗高中 學生校外營隊、活動、比賽",
+      "url": "https://www.mlsh.mlc.edu.tw/ischool/public/news_view/show.php?nid=27604"
+    },
+    {
+      "name": "南港高工 重要資訊",
+      "url": "https://www.nkhs.tp.edu.tw/ischool/public/news_view/show.php?nid=34293"
+    }
+  ],
+  "verification": {
+    "last_verified": "2026-11-30",
+    "method": "single",
+    "unread": [
+      "官網「競賽獎勵」段落內容",
+      "官網「2026年決賽時程」"
+    ],
+    "note": null,
+    "readers": [
+      "claude-opus-5-5"
+    ]
+  },
+  "first_seen": "2026-11-24",
+  "updated": "2026-11-30",
+  "level": "checked",
+  "url": "https://yuanaruru.com/tw-hs-contests/contests/2026-chihlee-hs-trust-knowledge/",
+  "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2026-chihlee-hs-trust-knowledge.md"
+}

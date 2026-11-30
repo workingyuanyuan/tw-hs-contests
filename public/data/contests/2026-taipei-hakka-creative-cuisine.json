@@ -1,0 +1,235 @@
+{
+  "schema": 1,
+  "id": "2026-taipei-hakka-creative-cuisine",
+  "title": "2026 臺北客家美食節—客家創意美食邀請賽",
+  "edition": "2026",
+  "summary": "臺北市高中職學生以個人名義參賽，現場烹製客家料理，經評審評分與民眾試吃投票決定名次。",
+  "organizers": [
+    {
+      "name": "臺北市政府",
+      "role": "指導"
+    },
+    {
+      "name": "臺北市政府客家事務委員會",
+      "role": "主辦"
+    },
+    {
+      "name": "威利傳播有限公司",
+      "role": "承辦"
+    }
+  ],
+  "categories": [
+    "餐旅"
+  ],
+  "eligibility": {
+    "levels": [
+      "高中",
+      "高職"
+    ],
+    "division": "hs_only",
+    "regions": [
+      "臺北市"
+    ],
+    "nomination": "none",
+    "team_min": 1,
+    "team_max": 1,
+    "teacher": "optional",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.cksh.tp.edu.tw/wp-content/uploads/doc/cg225/2026臺北客家美食節.pdf",
+        "quote": "以北市境內高中職在學學生為邀請對象，並以學生個人名義報名，並得由1 名帶隊老師陪同參加(未強制)，惟帶隊老師不可加入參賽或實際協助"
+      },
+      {
+        "url": "https://www.cksh.tp.edu.tw/wp-content/uploads/doc/cg225/2026臺北客家美食節.pdf",
+        "quote": "本賽制為邀請制(以北市高中職學校在學學生為主要邀請對象)"
+      }
+    ]
+  },
+  "dates": [
+    {
+      "kind": "registration_deadline",
+      "label": "報名截止",
+      "date": "2026-09-10",
+      "time": null,
+      "original": "9 月10 日(四)",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.cksh.tp.edu.tw/wp-content/uploads/doc/cg225/2026臺北客家美食節.pdf",
+          "quote": "自2026 年8 月15 日(六)起至9 月10 日(四)止接受參賽選手報名"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "初賽",
+      "date": "2026-09-19",
+      "time": "08:00",
+      "original": "2026 年 9 月 19 日（六）",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.cksh.tp.edu.tw/wp-content/uploads/doc/cg225/2026臺北客家美食節.pdf",
+          "quote": "時間：2026 年 9 月 19 日（六）"
+        },
+        {
+          "url": "https://www.cksh.tp.edu.tw/wp-content/uploads/doc/cg225/2026臺北客家美食節.pdf",
+          "quote": "請參賽者於上午8:00至初賽地點報到"
+        }
+      ]
+    },
+    {
+      "kind": "shortlist_announcement",
+      "label": "公佈晉級決賽名單（初賽當日）",
+      "date": "2026-09-19",
+      "time": "15:50",
+      "original": "2026 年 9 月 19 日（六）",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.cksh.tp.edu.tw/wp-content/uploads/doc/cg225/2026臺北客家美食節.pdf",
+          "quote": "時間：2026 年 9 月 19 日（六）"
+        },
+        {
+          "url": "https://www.cksh.tp.edu.tw/wp-content/uploads/doc/cg225/2026臺北客家美食節.pdf",
+          "quote": "15:50-16:00 公佈晉級決賽名單"
+        }
+      ]
+    },
+    {
+      "kind": "final_event",
+      "label": "決賽與頒獎典禮",
+      "date": "2026-10-25",
+      "time": "09:00",
+      "original": "2026 年10 月25 日(日) 9:00 佈場",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.cksh.tp.edu.tw/wp-content/uploads/doc/cg225/2026臺北客家美食節.pdf",
+          "quote": "時間：2026 年10 月25 日(日) 9:00 佈場，11:00 開放民眾評選"
+        }
+      ]
+    }
+  ],
+  "deliverables": [
+    {
+      "stage": "報名",
+      "what": "報名表（含就讀學校、帶隊老師、食物過敏源與自備器材註記及參賽切結聲明）",
+      "how": "unknown"
+    },
+    {
+      "stage": "初賽",
+      "what": "90 分鐘內現場製作「客家炒粄條」與「玩轉醬缸」2 道指定菜色，含擺盤與環境清理，並作 3 分鐘作品說明",
+      "how": "onsite"
+    },
+    {
+      "stage": "決賽（6 組）",
+      "what": "以初賽 2 道菜色擇 1 道，現場完成最後裝飾/覆熱，發放 200 份供民眾試吃投票",
+      "how": "onsite"
+    }
+  ],
+  "attendance": {
+    "value": "all",
+    "where": "初賽：開平餐飲學校主廚之家 4 樓中餐教室；決賽：中正紀念堂兩廳院藝文廣場",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.cksh.tp.edu.tw/wp-content/uploads/doc/cg225/2026臺北客家美食節.pdf",
+        "quote": "地點：開平餐飲學校-主廚之家4 樓-中餐教室"
+      },
+      {
+        "url": "https://www.cksh.tp.edu.tw/wp-content/uploads/doc/cg225/2026臺北客家美食節.pdf",
+        "quote": "現場 90 分鐘料理實作，由專業評審團選出 6 組晉級決賽"
+      },
+      {
+        "url": "https://www.cksh.tp.edu.tw/wp-content/uploads/doc/cg225/2026臺北客家美食節.pdf",
+        "quote": "地點：中正紀念堂兩廳院藝文廣場"
+      }
+    ]
+  },
+  "fee": {
+    "value": "none",
+    "amount": null,
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://www.cksh.tp.edu.tw/wp-content/uploads/doc/cg225/2026臺北客家美食節.pdf"
+      },
+      {
+        "url": "https://www.cksh.tp.edu.tw/news/%e3%80%90%e8%bd%89%e7%9f%a5%e3%80%91-%e8%87%ba%e5%8c%97%e5%b8%82%e6%94%bf%e5%ba%9c%e5%ae%a2%e5%ae%b6%e4%ba%8b%e5%8b%99%e5%a7%94%e5%93%a1%e6%9c%83%e3%80%8c2026%e8%87%ba%e5%8c%97%e5%ae%a2%e5%ae%b6/"
+      },
+      {
+        "url": "https://www.ttsh.tp.edu.tw/news/%e3%80%8c2026%e8%87%ba%e5%8c%97%e5%ae%a2%e5%ae%b6%e7%be%8e%e9%a3%9f%e7%af%80-%e5%ae%a2%e5%ae%b6%e5%89%b5%e6%84%8f%e7%be%8e%e9%a3%9f%e9%82%80%e8%ab%8b%e8%b3%bd%e3%80%8d%ef%bc%88%e9%9d%92%e5%b9%b4/"
+      }
+    ]
+  },
+  "prizes": {
+    "text": "決賽第一名 1 名獎金新臺幣 5 萬元、第二名 1 名 3 萬元、第三名 1 名 2 萬元，皆附獎座及獎狀。",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.cksh.tp.edu.tw/wp-content/uploads/doc/cg225/2026臺北客家美食節.pdf",
+        "quote": "第一名（1 名）：獎金 新臺幣5 萬元整 + 獎座及獎狀"
+      },
+      {
+        "url": "https://www.cksh.tp.edu.tw/wp-content/uploads/doc/cg225/2026臺北客家美食節.pdf",
+        "quote": "第二名（1 名）：獎金 新臺幣3 萬元整 + 獎座及獎狀"
+      },
+      {
+        "url": "https://www.cksh.tp.edu.tw/wp-content/uploads/doc/cg225/2026臺北客家美食節.pdf",
+        "quote": "第三名（1 名）：獎金 新臺幣2 萬元整 + 獎座及獎狀"
+      }
+    ]
+  },
+  "ai_policy": {
+    "value": "not_mentioned",
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://www.cksh.tp.edu.tw/wp-content/uploads/doc/cg225/2026臺北客家美食節.pdf"
+      },
+      {
+        "url": "https://www.cksh.tp.edu.tw/news/%e3%80%90%e8%bd%89%e7%9f%a5%e3%80%91-%e8%87%ba%e5%8c%97%e5%b8%82%e6%94%bf%e5%ba%9c%e5%ae%a2%e5%ae%b6%e4%ba%8b%e5%8b%99%e5%a7%94%e5%93%a1%e6%9c%83%e3%80%8c2026%e8%87%ba%e5%8c%97%e5%ae%a2%e5%ae%b6/"
+      },
+      {
+        "url": "https://www.ttsh.tp.edu.tw/news/%e3%80%8c2026%e8%87%ba%e5%8c%97%e5%ae%a2%e5%ae%b6%e7%be%8e%e9%a3%9f%e7%af%80-%e5%ae%a2%e5%ae%b6%e5%89%b5%e6%84%8f%e7%be%8e%e9%a3%9f%e9%82%80%e8%ab%8b%e8%b3%bd%e3%80%8d%ef%bc%88%e9%9d%92%e5%b9%b4/"
+      }
+    ]
+  },
+  "links": {
+    "official": null,
+    "rules": [
+      {
+        "title": "青年組報名簡章（PDF）",
+        "url": "https://www.cksh.tp.edu.tw/wp-content/uploads/doc/cg225/2026臺北客家美食節.pdf"
+      }
+    ],
+    "registration": null
+  },
+  "found_via": [
+    {
+      "name": "成功高中 活動競賽",
+      "url": "https://www.cksh.tp.edu.tw/news/%e3%80%90%e8%bd%89%e7%9f%a5%e3%80%91-%e8%87%ba%e5%8c%97%e5%b8%82%e6%94%bf%e5%ba%9c%e5%ae%a2%e5%ae%b6%e4%ba%8b%e5%8b%99%e5%a7%94%e5%93%a1%e6%9c%83%e3%80%8c2026%e8%87%ba%e5%8c%97%e5%ae%a2%e5%ae%b6/"
+    },
+    {
+      "name": "大同高中 學生競賽活動",
+      "url": "https://www.ttsh.tp.edu.tw/news/%e3%80%8c2026%e8%87%ba%e5%8c%97%e5%ae%a2%e5%ae%b6%e7%be%8e%e9%a3%9f%e7%af%80-%e5%ae%a2%e5%ae%b6%e5%89%b5%e6%84%8f%e7%be%8e%e9%a3%9f%e9%82%80%e8%ab%8b%e8%b3%bd%e3%80%8d%ef%bc%88%e9%9d%92%e5%b9%b4/"
+    }
+  ],
+  "verification": {
+    "last_verified": "2026-11-30",
+    "method": "single",
+    "unread": [],
+    "note": null,
+    "readers": [
+      "claude-opus-5-5"
+    ]
+  },
+  "first_seen": "2026-11-24",
+  "updated": "2026-11-30",
+  "conflict": "臺北市立成功高級中學與臺北市立大同高級中學轉知的公告寫決賽為115年10月25日（星期六），報名簡章寫2026 年10 月25 日(日)；兩者日期相同，星期不同。",
+  "level": "checked",
+  "url": "https://yuanaruru.com/tw-hs-contests/contests/2026-taipei-hakka-creative-cuisine/",
+  "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2026-taipei-hakka-creative-cuisine.md"
+}
