@@ -46,6 +46,8 @@ export const hastFootnotes = defineHastPlugin({
 			} else if (node.tagName === 'h2' && p.id === 'footnote-label') {
 				ctx.removeNode(node);
 			} else if (node.tagName === 'a' && 'dataFootnoteBackref' in p) {
+				// A note that several marks cite keeps one back-link, to the first mark.
+				if (node.children?.some((c) => c.tagName === 'sup')) return ctx.removeNode(node);
 				ctx.setProperty(node, 'ariaLabel', `${back} ${String(p.href).replace(/^#user-content-fnref-/, '')}`);
 				ctx.setField(node, 'children', []);
 			}

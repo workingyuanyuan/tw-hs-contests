@@ -105,4 +105,15 @@ export function checkFootnotes(doc, id, fail, sources) {
 		const cites = [...li.querySelectorAll('a[href]')].some((a) => sources.some((s) => a.getAttribute('href').startsWith(s)));
 		if (!cites) fail(id, `footnote ${noteId.replace(/^user-content-fn-/, '')} links no document in sources: ${li.textContent.trim().slice(0, 60)}`);
 	}
+	// One note per source: every fact from it cites that note, so a video is listed once, whatever its timestamps.
+	const noteOf = new Map();
+	for (const [noteId, li] of notes) {
+		for (const a of li.querySelectorAll('a[href]:not([data-footnote-backref])')) {
+			const href = a.getAttribute('href');
+			const docUrl = href.replace(/#.*$/, '').replace(/([?&])t=[^&]*&?/, '$1').replace(/[?&]$/, '');
+			const other = noteOf.get(docUrl);
+			if (other && other !== noteId) fail(id, `footnotes ${other.replace(/^user-content-fn-/, '')} and ${noteId.replace(/^user-content-fn-/, '')} link the same source; cite one note: ${docUrl}`);
+			noteOf.set(docUrl, other ?? noteId);
+		}
+	}
 }
