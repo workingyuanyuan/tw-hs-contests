@@ -82,5 +82,5 @@ A source marked `partial` or `failed` in a run is fixed in its entry in `data/so
 | --- | --- |
 | `data/contests/<id>.json`, `data/schema/` | One contest edition each; the definition of a record |
 | `data/sources.json`, `data/discovered.json`, `data/candidates.json` | The sources; every announcement found; the queue of contests to read |
-| `data/same-contests.json`, `data/stale/`, `data/runs/` | Pairs judged one edition or not; records that failed the checks (no page); the run summaries |
+| `data/same-contests.json`, `data/merged-readings.json`, `data/stale/`, `data/runs/` | Pairs judged one edition or not; the documents of readings merged into a record; records that failed the checks (no page); the run summaries |
 | `src/lib/site.mjs` | Site URL and sub-path, URL rules, `llms.txt` notes, labels |

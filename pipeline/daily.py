@@ -39,7 +39,8 @@ finish
 4. Add the round to data/runs/<date>.json and say whether another round has work.
 
 reread
-Queue records to be read again under their ids, from all their documents: for wording a reader
+Queue records to be read again under their ids, from all their documents (and those of the readings
+merged into them, data/merged-readings.json): for wording a reader
 wrote (the summary, a deliverable, the prizes) that the prose review flagged. The next prepare
 gives each a first reading before any other; the new reading replaces the record, and its second
 reading starts over. A record already queued is left as it is.
@@ -49,8 +50,9 @@ what the catalogue includes have changed: it gets a first reading again.
 same, distinct
 Record a judgement on a `[duplicate?]` pair in data/same-contests.json. same: the records are one
 contest edition (venues of one contest included); the first id names the fuller reading, whose content
-the merged record keeps under the id seen first; the merge runs at once and the pages are written
-again. distinct: two contests, or two tracks, divisions or stages of one with their own entry, or two
+the merged record keeps under the id seen first; the documents of the others are kept in
+data/merged-readings.json and given to later readings of the record; the merge runs at once and the
+pages are written again. distinct: two contests, or two tracks, divisions or stages of one with their own entry, or two
 editions; the pair is not listed again.
 
 Nothing here commits or publishes; scripts/publish-daily.sh does that.
@@ -119,17 +121,18 @@ def recheck():
             diffs = [("checks", errors[0])]
         result["changed"].append(rec["id"])
         change = r["change"] or up.short("checks " + diffs[0][1])
-        cand = next((c for c in queue if c.get("record") == rec["id"]), None)
+        cand = extract.reading_candidate(queue, rec["id"])
         if cand and cand.get("change") == change and cand["status"] in ("failed", "given_up", "new", "search"):
             continue  # the same change, already queued or given up after failed readings
-        # every document of the record, and the links that announce the change, so that the readers see them
-        docs = (cq.record_urls(rec) | set(up.sources(rec))) - {f["url"] for f in rec["found_via"]}
-        urls = [{"url": u, "role": "rules", "name": ""} for u in [*r["targets"], *sorted(docs - set(r["targets"]))]]
-        urls += [{"url": f["url"], "role": "announcement", "name": f["name"]} for f in rec["found_via"] if f["url"]]
+        if any(c is not cand and c.get("record") == rec["id"] and c["status"] in ("new", "failed", "search") for c in queue):
+            continue  # another candidate reads it again already, and sees the change: one reading per round
+        # every document of the record, the links that announce the change first, so that the readers see them
+        urls = extract.reading_urls(rec, first=r["targets"])
         if not cand:
             cand = {"key": cq.next_key(queue), "title": rec["title"], "deadline": None, "urls": urls,
                     "seen_in": "recheck", "first_seen": rec["first_seen"], "last_seen": TODAY, "attempts": 0}
             queue.append(cand)
+        cand.pop("joined", None)  # it reads the record's own documents now
         cand.update(status="new", record=rec["id"], attempts=0, change=change, urls=urls, note=REASONS[diffs[0][0]])
     cq.save(queue)
     up.save_baselines(renewed, keep={rec["id"] for _, rec in records})
@@ -149,16 +152,15 @@ def set_aside_failing(queue):
         target.parent.mkdir(parents=True, exist_ok=True)
         shutil.move(path, target)
         stale.append({"id": path.stem, "error": errors[0]})
-        cand = next((c for c in queue if c.get("record") == rec["id"]), None)
-        if cand and cand["status"] in ("new", "failed", "search", "given_up"):
+        if any(c.get("record") == rec["id"] and c["status"] in ("new", "failed", "search", "given_up") for c in queue):
             continue
-        docs = (cq.record_urls(rec) | set(up.sources(rec))) - {f["url"] for f in rec["found_via"]}
-        urls = [{"url": u, "role": "rules", "name": ""} for u in sorted(docs)]
-        urls += [{"url": f["url"], "role": "announcement", "name": f["name"]} for f in rec["found_via"] if f["url"]]
+        cand = extract.reading_candidate(queue, rec["id"])
+        urls = extract.reading_urls(rec)
         if not cand:
             cand = {"key": cq.next_key(queue), "title": rec["title"], "deadline": None, "seen_in": "set aside",
                     "first_seen": rec["first_seen"], "last_seen": TODAY, "record": rec["id"]}
             queue.append(cand)
+        cand.pop("joined", None)
         cand.update(status="new", attempts=0, urls=urls, note="不符檢查而暫不刊登，重新讀取")
     return stale
 
@@ -339,8 +341,9 @@ def reread(args):
     for rid in args.ids:
         skipped = next((c for c in queue if c["key"] == rid), None)
         if skipped:  # a candidate key
-            if skipped["status"] != "skipped":
-                print(f"{rid}: {skipped['status']}, not skipped; reread a record by its id")
+            if skipped["status"] != "skipped" or skipped.get("joined"):
+                print(f"{rid}: {skipped['status']}{', joined ' + skipped['record'] if skipped.get('joined') else ''}, "
+                      "not skipped; reread a record by its id")
                 continue
             skipped.pop("need", None)
             skipped.update(status="new", attempts=0, note="重新讀取：收錄範圍已修訂")
@@ -351,14 +354,12 @@ def reread(args):
             print(f"{rid}: no such record in data/contests/")
             continue
         rec = json.loads(path.read_text(encoding="utf-8"))
-        # the last candidate of the record, the one its second reading uses (extract.second_todo)
-        cand = next((c for c in reversed(queue) if c.get("record") == rid), None)
+        # the candidate its second reading uses as well (extract.second_todo)
+        cand = extract.reading_candidate(queue, rid)
         if any(c.get("record") == rid and c["status"] in ("new", "failed", "search") for c in queue):
             print(f"{rid}: already queued")
             continue
-        docs = (cq.record_urls(rec) | set(up.sources(rec))) - {f["url"] for f in rec["found_via"]}
-        urls = [{"url": u, "role": "rules", "name": ""} for u in sorted(docs)]
-        urls += [{"url": f["url"], "role": "announcement", "name": f["name"]} for f in rec["found_via"] if f["url"]]
+        urls = extract.reading_urls(rec)
         if not cand:
             cand = {"key": cq.next_key(queue), "title": rec["title"], "deadline": None, "urls": urls,
                     "seen_in": "reread", "first_seen": rec["first_seen"], "last_seen": TODAY, "attempts": 0}

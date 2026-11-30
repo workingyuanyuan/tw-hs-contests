@@ -9,6 +9,8 @@ texts (an image or a scanned PDF as its OCR text, with the original file beside 
 pipeline/brief.md, the schema, an example record and check.py. The agent that runs the task reads only that folder and writes out.json (and
 its model's name in model.txt); it never fetches and never sees another reading of the contest.
 `finish_first` and `finish_second` judge out.json with pipeline/validate.py and settle the result.
+A reading of a record that other readings were merged into (merge_duplicates) is also given the
+documents those readings rested on (data/merged-readings.json), after the links are followed.
 
 A contest is read twice, each time in a fresh context, at the first and at a later round:
   first reading passes the checks                    -> record, method "single" (level checked)
@@ -29,6 +31,7 @@ RETRY_DAYS, while it may still be open.
 import json
 import re
 import unicodedata
+from itertools import zip_longest
 import shutil
 import sys
 import urllib.parse
@@ -49,6 +52,7 @@ TODAY = cq.TODAY
 MAX_DOCS = 12
 HOPS = 2  # links followed from the candidate's own documents, then from the documents they led to
 LAST_HOP = 3  # documents kept for the last hop: an announcement with many annexes leaves room for the rules its organizer's page links
+MERGED_DOCS = 8  # documents of readings merged into the record, beyond MAX_DOCS: each reading's first, then each one's second, ...
 RETRY_DAYS = 7
 DOC_WORDS = re.compile(r"簡章|辦法|須知|規則|規章|要點|實施計畫|計畫書|附件|切結書|聲明書|同意書|常見問答|常見問題|"
                        r"官網|官方網站|活動網站|競賽網站|比賽網站|活動網頁|詳見|點此|(?i:FAQ|Q&A)")
@@ -148,9 +152,12 @@ def printed_urls(text: str, links: list) -> list:
     return found
 
 
-def gather(cand, extra=()):
+def gather(cand, extra=(), merged=()):
     """Fetch the candidate's links, then the links in them most likely to be its rules, HOPS deep,
-    best first at each hop. Returns ([doc], [problem])."""
+    best first at each hop. Then, outside MAX_DOCS so that they leave the hops their room, up to
+    MERGED_DOCS documents of the readings merged into the record (`merged`: one list of urls per
+    reading, its rules first), taken in turn from each, without following their links. Returns
+    ([doc], [problem]); a doc from `merged` has "merged": True."""
     order = {"rules": 0, "registration": 1, "announcement": 2}
     urls = [u["url"] for u in sorted(cand["urls"], key=lambda u: order.get(u["role"], 3))]
     urls = [u for u in urls if not any(bad in u for bad in NOT_DOCS)] + list(extra)
@@ -182,6 +189,19 @@ def gather(cand, extra=()):
             if url not in seen:
                 later += add(url)
         found = later if hop + 1 < HOPS else []
+    have = {cq.same_url(u) for u in seen}
+    taken = 0
+    for url in (u for turn in zip_longest(*merged) for u in turn if u):
+        if taken >= MERGED_DOCS:
+            break
+        if cq.same_url(url) in have or any(bad in url for bad in NOT_DOCS):
+            continue
+        have.add(cq.same_url(url))
+        before = len(docs)
+        add(url)
+        if len(docs) > before:
+            docs[-1]["merged"] = True
+            taken += 1
     return docs, problems
 
 
@@ -193,8 +213,13 @@ def offer(doc) -> list:
 def write_task(folder: Path, cand, reading: int, record=None):
     """Fetch the candidate's documents and write its task folder. Returns None, or why no folder was written."""
     need = (cand.get("second") or {}).get("need") if reading == 2 else cand.get("need")
-    docs, problems = gather(cand, extra=need or ())
-    if not docs:
+    merged = merged_inputs(record) if record else []
+    edition_of = {}
+    for e in merged:
+        for u in e["docs"]:
+            edition_of.setdefault(u, e.get("edition") or "unknown")
+    docs, problems = gather(cand, extra=need or (), merged=[e["docs"] for e in merged])
+    if all(d.get("merged") for d in docs):  # merged readings' documents alone do not make a reading of the record
         return "no document could be fetched: " + "; ".join(problems)[:200]
     shutil.rmtree(folder, ignore_errors=True)
     (folder / "docs").mkdir(parents=True)
@@ -213,6 +238,9 @@ def write_task(folder: Path, cand, reading: int, record=None):
         line = f"- `{name}`: {d['url']} ({d['kind']}, {len(d['text'])} characters, {len(d['links'])} links)"
         if d.get("pages_unread"):
             line += f"; {d['pages_unread']} scanned pages were not read, so this document is incomplete"
+        if d.get("merged"):
+            line += (f"; a document of another reading merged into this record (a venue's or an announcement's; "
+                     f"edition read then: {edition_of.get(d['url'], 'unknown')})")
         if d.get("file") and (CACHE / d["file"]).exists():
             original = f"docs/{i:02d}{Path(d['file']).suffix}"
             shutil.copy(CACHE / d["file"], folder / original)
@@ -225,7 +253,13 @@ def write_task(folder: Path, cand, reading: int, record=None):
     shutil.copy(PIPELINE / "check_out.py", folder / "check.py")
     offered = sorted({l["url"] for d in docs for l in offer(d)})
     task = {"kind": "read", "key": cand["key"], "reading": reading, "record": record, "asked": bool(need),
-            "docs": [d["url"] for d in docs], "offered": offered}
+            "docs": [d["url"] for d in docs], "offered": offered,
+            "merged": [d["url"] for d in docs if d.get("merged")]}
+    if task["merged"]:
+        path = next((p for p in (CONTESTS / f"{record}.json", ROOT / "data/stale" / f"{record}.json") if p.exists()), None)
+        if path:
+            old = json.loads(path.read_text(encoding="utf-8"))
+            task["record_edition"] = {"edition": old.get("edition"), "title": old.get("title")}
     (folder / "task.json").write_text(json.dumps(task, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     return None
 
@@ -258,6 +292,12 @@ def reading_shape(data, task):
     foreign = sorted(set(cited) - supplied)
     if supplied and foreign:
         return "record", [f"evidence cites a document that is not in docs/: {foreign[0]}"]
+    # the documents merged into the record are of its edition: a reading of another edition cites none
+    of = task.get("record_edition")
+    strings = all(isinstance(data.get(k), (str, type(None))) for k in ("edition", "title"))  # else the schema check says so
+    if of and strings and set(cited) & set(task.get("merged") or ()) and not same_edition(of, data):
+        return "record", [f"this record is of another edition than {of['edition']!r}: its evidence may not cite a "
+                          "document that task.md marks as of another reading merged into the record"]
     return "record", []
 
 
@@ -557,6 +597,64 @@ def save_judged(judged: dict):
     JUDGED.write_text(json.dumps(judged, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
 
+# The documents of readings whose content a merge dropped, written by merge_duplicates:
+# {"<kept id>": [{"id": "<reading's id>", "title", "edition", "merged": "<date>", "docs": [url, ...]}]}.
+# The merge (a judgement in data/same-contests.json, or the same title and edition) makes them
+# documents of the kept record's edition; later readings of that record are given them (gather).
+MERGED = ROOT / "data/merged-readings.json"
+
+
+def load_merged() -> dict:
+    return json.loads(MERGED.read_text(encoding="utf-8")) if MERGED.exists() else {}
+
+
+def save_merged(merged: dict):
+    MERGED.write_text(json.dumps(dict(sorted(merged.items())), ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+
+
+def reading_docs(rec) -> list:
+    """The documents a reading rested on, its rules first: rules, official page, the documents its
+    evidence quotes, registration. Not the announcements it was found through, unless it names them."""
+    links = rec["links"]
+    urls = [*(l["url"] for l in links.get("rules") or []), links.get("official"), *up.sources(rec), links.get("registration")]
+    return list(dict.fromkeys(u for u in urls if u))
+
+
+def merged_inputs(rid) -> list:
+    """The entries of data/merged-readings.json of record `rid`, oldest merge first: their docs are
+    what gather adds to a reading of it. Empty for a record never merged. A reading whose edition differs for certain
+    from the record's (editions_differ) is left out."""
+    entries = load_merged().get(rid) or []
+    path = next((p for p in (CONTESTS / f"{rid}.json", ROOT / "data/stale" / f"{rid}.json") if p.exists()), None)
+    if path:
+        rec = json.loads(path.read_text(encoding="utf-8"))
+        entries = [e for e in entries if not editions_differ(rec, e)]
+    return entries
+
+
+def reading_urls(rec, first=()) -> list:
+    """A candidate's urls for reading `rec` again: its documents as rules (`first` before the rest),
+    then the announcements it was found through, each once."""
+    announced = {f["url"] for f in rec["found_via"] if f["url"]}
+    docs = (cq.record_urls(rec) | set(up.sources(rec))) - announced
+    lead = [u for u in dict.fromkeys(first) if u not in announced]
+    urls = [{"url": u, "role": "rules", "name": ""} for u in [*lead, *sorted(docs - set(lead))]]
+    seen = set()
+    for f in rec["found_via"]:
+        if f["url"] and f["url"] not in seen:
+            seen.add(f["url"])
+            urls.append({"url": f["url"], "role": "announcement", "name": f["name"]})
+    return urls
+
+
+def reading_candidate(queue, rid):
+    """The candidate that reads record `rid`, the one second_todo gives its second reading: the last
+    that names it and did not only join it; else the last that names it (the caller drops its
+    `joined`), else None."""
+    named = [c for c in queue if c.get("record") == rid]
+    return next((c for c in reversed(named) if not c.get("joined")), named[-1] if named else None)
+
+
 def editions_differ(a, b) -> bool:
     """Two editions for certain: two ordinals that differ, or two sets of years with none shared (in the
     edition and the title)."""
@@ -576,8 +674,11 @@ def merge_duplicates(queue) -> list:
     with its baselines; the other ids are removed and their candidates name the id kept. Judgements
     join through each other (A with B and A with C: B with C, when A is gone) and stay after their
     merge: a later reading written under a removed id is merged again. A judgement never joins records
-    whose editions differ for certain (editions_differ). The queue is saved before any record changes, so a run stopped halfway finds the same group
-    again. Returns lines for the log."""
+    whose editions differ for certain (editions_differ). The documents of each reading whose content
+    is dropped are kept in data/merged-readings.json under the id kept (merged_inputs), with those
+    the members held there already; its candidates only joined the record (second_todo), and one
+    still waiting to be read (it would read the content dropped) is done. The queue and that file are saved before any
+    record changes, so a run stopped halfway finds the same group again. Returns lines for the log."""
     recs = [json.loads(p.read_text(encoding="utf-8")) for p in sorted(CONTESTS.glob("*.json"))]
     recs.sort(key=lambda r: (r.get("first_seen") or "", bool(re.search(r"-\d+$", r["id"])), r.get("updated") or "", r["id"]))
     groups = []
@@ -609,12 +710,8 @@ def merge_duplicates(queue) -> list:
     if not groups:
         return lines
     gone = {r["id"]: g[0]["id"] for g in groups for r in g[1:]}
-    for c in queue:
-        if c.get("record") in gone:
-            c["record"] = gone[c["record"]]
-    cq.save(queue)
-    baselines = (up.load_manifest() or {}).get("records") or {}
-    entries = {}
+    merged = load_merged()
+    plans = []
     for g in groups:
         cid = g[0]["id"]
         judged = any(g is j for j in judged_groups)
@@ -623,6 +720,52 @@ def merge_duplicates(queue) -> list:
             or min(g, key=lambda r: (METHOD_RANK.get(r["verification"].get("method"), 2),
                                      -int((r.get("updated") or "0").replace("-", "") or 0), r["id"] != cid))
         rec = dict(best, id=cid, first_seen=min(r["first_seen"] for r in g))
+        # the readings merged into the members before, then the members whose content is dropped. A
+        # reading is its id and its documents: the kept id's own earlier reading, or a later one under a
+        # removed id, is another reading than the one under that id now. One whose documents are those
+        # of the content kept adds nothing.
+        kept = [e for r in g for e in merged.pop(r["id"], [])]
+        kept += [{"id": r["id"], "updated": r.get("updated"), "title": r["title"], "edition": r.get("edition"),
+                  "merged": TODAY, "docs": reading_docs(r)} for r in g if r is not best]
+        mine = reading_docs(best)
+        kept = list({(e["id"], tuple(e["docs"])): e for e in kept if e["docs"] != mine}.values())
+        if kept:
+            merged[cid] = kept
+        dropped = {r["id"] for r in g if r is not best}
+        changes = []  # a change the re-check found in a dropped reading's documents: the record kept is read again
+        for c in queue:
+            if c.get("record") not in dropped:
+                continue
+            # Its documents are now a merged reading of the record, not the record's own (second_todo).
+            # A reading still waiting (a re-check, a reread, a retry of what was given up) was of the
+            # content dropped; the record kept is read with that reading's documents anyway.
+            c["joined"] = True
+            if c["status"] in ("new", "failed", "search", "given_up"):
+                if c["status"] != "given_up" and c.get("change"):
+                    changes.append(c)
+                c.pop("need", None)
+                c.update(status="done", note=f"merged into {cid}; its documents are read with it")
+        plans.append((g, cid, best, rec, changes))
+    for c in queue:
+        if c.get("record") in gone:
+            c["record"] = gone[c["record"]]
+    for g, cid, best, rec, changes in plans:
+        if not changes or any(c.get("record") == cid and c["status"] in ("new", "failed", "search") for c in queue):
+            continue
+        cand = reading_candidate(queue, cid)
+        if not cand:
+            cand = {"key": cq.next_key(queue), "title": rec["title"], "deadline": None, "seen_in": "recheck",
+                    "first_seen": rec["first_seen"], "last_seen": TODAY, "record": cid}
+            queue.append(cand)
+        cand.pop("joined", None)
+        cand.pop("need", None)
+        cand.update(status="new", attempts=0, urls=reading_urls(rec), change=changes[0]["change"],
+                    note=changes[0].get("note"))
+    cq.save(queue)
+    save_merged(merged)
+    baselines = (up.load_manifest() or {}).get("records") or {}
+    entries = {}
+    for g, cid, best, rec, _ in plans:
         (CONTESTS / f"{cid}.json").write_text(json.dumps(rec, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         if best["id"] in baselines:
             entries[cid] = baselines[best["id"]]
@@ -772,8 +915,8 @@ def first_todo(queue, limit: int) -> list:
 def second_todo(queue, limit: int) -> list:
     """(candidate, record id) of open records read once, soonest deadline first, at most `limit`.
     A record with no candidate (read before the queue existed) gets one."""
-    # a candidate that only joined a record (extract.place) does not read it: its documents are another's
-    by_record = {c["record"]: c for c in queue if c.get("record") and not c.get("joined")}
+    # a candidate that only joined a record (place, merge_duplicates) does not read it: its documents are another's
+    by_record = {c["record"]: c for c in queue if c.get("record") and not c.get("joined")}  # reading_candidate
     pending = {c["record"] for c in queue if c.get("record") and c["status"] in ("new", "failed", "search")}
     todo = []
     for path in sorted(CONTESTS.glob("*.json")):
