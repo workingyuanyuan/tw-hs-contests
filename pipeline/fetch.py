@@ -62,12 +62,25 @@ class FetchError(Exception):
 
 
 class Html(HTMLParser):
+    """Text and links of an HTML page. `base` is the address the page was served from, after
+    redirects; the page's first <base href> replaces it, as in a browser."""
+
     def __init__(self, base):
         super().__init__(convert_charrefs=True)
-        self.base, self.parts, self.skip = base, [], 0
+        self.base, self.parts, self.skip, self._based = base, [], 0, False
         self.links, self._href, self._anchor = [], None, []
 
     def handle_starttag(self, tag, attrs):
+        if tag == "base" and not self._based:  # inside <head>, which is skipped for its text
+            href = (dict(attrs).get("href") or "").strip()
+            if href:
+                self._based = True
+                try:
+                    joined = urljoin(self.base, href)
+                    urlparse(joined)
+                    self.base = joined
+                except ValueError:  # a malformed base is ignored, as a browser does
+                    pass
         if tag in SKIP:
             self.skip += 1
             return
@@ -145,6 +158,8 @@ def unique_links(links):
 
 
 def from_html(html: str, base: str):
+    """(text, links) of an HTML page. `base` must be the address after redirects: a page served from
+    /Pulima/index.aspx after a request for / links to /Pulima/x.aspx when it writes "x.aspx"."""
     parser = Html(base)
     parser.feed(html)
     return tidy("".join(parser.parts)), unique_links(parser.links)
@@ -198,8 +213,9 @@ def drive_folder(html: str, url: str):
     return text, links
 
 
-def bhuntr(html: str, url: str):
-    """Text of a bhuntr.com contest page from its JSON-LD Event; links from the HTML."""
+def bhuntr(html: str, url: str, base: str | None = None):
+    """Text of a bhuntr.com contest page from its JSON-LD Event; links from the HTML. `base`: the
+    address the HTML was served from, after redirects (default: url)."""
     import html as htmllib  # noqa: PLC0415
 
     for block in re.findall(r'<script[^>]*application/ld\+json[^>]*>(.*?)</script>', html, re.S):
@@ -215,7 +231,7 @@ def bhuntr(html: str, url: str):
                 try:  # the attachment links are drawn by JavaScript
                     _, links = browser_text(url)
                 except Exception:  # noqa: BLE001
-                    _, links = from_html(html, url)
+                    _, links = from_html(html, base or url)
                 return tidy(item.get("name", "") + "\n" + desc), links
     return None
 
@@ -239,6 +255,14 @@ def source_of(url: str):
 
 def http_get(url: str, data: bytes | None = None):
     """GET the url, or POST `data` (form-encoded) to it. Returns (body, content type, status)."""
+    return http_fetch(url, data)[:3]
+
+
+def http_fetch(url: str, data: bytes | None = None):
+    """As http_get, and the address the answer came from after redirects, against which the
+    relative links of an HTML answer resolve. Returns (body, content type, status, final URL); the
+    final URL is `url` as given when there was no redirect, so its links keep their form."""
+    asked = url
     # Links on school sites often hold spaces and Chinese characters unescaped.
     url = urllib.parse.quote(url, safe=":/?#[]@!$&'()*+,;=%~")
     req = urllib.request.Request(url, data=data, headers={"User-Agent": UA, "Accept-Language": "zh-TW,zh;q=0.9"})
@@ -250,9 +274,11 @@ def http_get(url: str, data: bytes | None = None):
         _last_request[host] = time.monotonic()
     try:
         with urllib.request.urlopen(req, timeout=40) as resp:
-            return resp.read(), resp.headers.get("Content-Type", ""), resp.status
+            final = resp.geturl()
+            return resp.read(), resp.headers.get("Content-Type", ""), resp.status, asked if final == url else final
     except urllib.error.HTTPError as e:
-        return e.read(), e.headers.get("Content-Type", ""), e.code
+        final = e.geturl() or url
+        return e.read(), e.headers.get("Content-Type", ""), e.code, asked if final == url else final
 
 
 def chromium() -> str | None:
@@ -270,7 +296,9 @@ def browser_text(url: str, scrolls: int = 0):
 
     The page is loaded, then given up to 20 s to fall network-idle: pages that keep a connection open
     (Wix, chat widgets) never do, and are read after the wait. A link with no text of its own (an image
-    link) takes the text of another link to the same address, else its title, aria-label or image alt."""
+    link) takes the text of another link to the same address, else its title, aria-label or image alt.
+    Links are read from `a.href`, which the browser resolves against the page's final address (after
+    redirects) and its <base href>."""
     from playwright.sync_api import TimeoutError as PlaywrightTimeout  # noqa: PLC0415
     from playwright.sync_api import sync_playwright  # noqa: PLC0415
 
@@ -333,14 +361,14 @@ def read_raw(url: str):
     if host in BROWSER_HOSTS:
         text, links = browser_text(url)
         return text.encode("utf-8"), text, links, {"kind": "html-rendered"}
-    body, ctype, status = http_get(target)
+    body, ctype, status, final = http_fetch(target)
     if how == "download" and b"<html" in body[:2000].lower():
         # Drive asks to confirm the download of a file it cannot scan.
         m = re.search(rb'name="confirm" value="([^"]+)"', body) or re.search(rb"confirm=([0-9A-Za-z_-]+)", body)
         uuid = re.search(rb'name="uuid" value="([^"]+)"', body)
         if m:
             extra = f"&confirm={m.group(1).decode()}" + (f"&uuid={uuid.group(1).decode()}" if uuid else "")
-            body, ctype, status = http_get(f"https://drive.usercontent.google.com/download?id={parse_qs(urlparse(target).query)['id'][0]}&export=download{extra}")
+            body, ctype, status, final = http_fetch(f"https://drive.usercontent.google.com/download?id={parse_qs(urlparse(target).query)['id'][0]}&export=download{extra}")
     if status >= 400 and how == "auto" and "html" in ctype:
         try:
             text, links = browser_text(url)
@@ -367,15 +395,18 @@ def read_raw(url: str):
     if body[:8] == b"\xd0\xcf\x11\xe0\xa1\xb1\x1a\xe1":
         return body, "", [], {"kind": "old-office"}
     html = decode(body, ctype)
+    # Relative links resolve against the address the page came from after redirects, not the one
+    # asked for. An export or download address is not one a reader clicks; its links keep the url.
+    base = final if how == "auto" else url
     if how == "folder":
         text, links = drive_folder(html, url)
         return body, text, links, {"kind": "drive-folder"}
     if host.endswith("bhuntr.com"):
-        found = bhuntr(html, url)
+        found = bhuntr(html, url, base)
         if found:
             return body, found[0], found[1], {"kind": "html-jsonld"}
     if "html" in ctype or "<html" in html[:3000].lower():
-        text, links = from_html(html, url)
+        text, links = from_html(html, base)
         if len(text) < MIN_TEXT and how == "auto":
             text, links = browser_text(url)
             return text.encode("utf-8"), text, links, {"kind": "html-rendered"}

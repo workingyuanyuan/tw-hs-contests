@@ -49,6 +49,7 @@ The daily report, and any other program, reads the catalogue's data and writes n
 ## Verified pitfalls
 
 - Links on school sites hold spaces and Chinese characters unescaped; `fetch.py` escapes them before the request.
+- A page reached through redirects writes its links relative to where it landed (http://www.pulima.com.tw/ lands on /Pulima/index.aspx): `fetch.py` resolves them against the address after redirects, or the page's first `<base href>`, never the address asked for (`tests/pipeline/test_link_base.py`).
 - bhuntr.com pages of closed contests return 404; such a candidate fails and is given up after two tries.
 - Inline tags split sentences in the extracted text ("作品須 至少使用 2 類不同 的"). Quotes are compared with all whitespace removed, so copy the sentence as it reads.
 - A date followed by a time ("2026/11/27 23:59") must be matched before whitespace is removed, or the day runs into the hour.
