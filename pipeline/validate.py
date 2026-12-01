@@ -108,11 +108,29 @@ class Cache:
         return self.texts[url]
 
 
+# English month names, written capitalised or in capitals ("may" is also a verb)
+MONTH_NAMES = ("January|Jan", "February|Feb", "March|Mar", "April|Apr", "May", "June|Jun", "July|Jul",
+               "August|Aug", "September|Sept|Sep", "October|Oct", "November|Nov", "December|Dec")
+
+
 def date_in_quote(iso: str, quote: str) -> str:
-    """'ok', 'no-year' or 'missing': do the month and day (and year) of iso appear in quote?"""
+    """'ok', 'no-year' or 'missing': do the month and day (and year) of iso appear in quote?
+
+    Month and day may be numeric (11/16, 11-16, 11 月 16 日) or English in either order
+    (16 November, 16th of Nov., November 16, Sept 3rd), either end of a range included
+    (November 1–16, 1–16 November)."""
     y, m, d = (int(x) for x in iso.split("-"))
     q = re.sub(r"\s+", " ", cjk_canon(quote).translate(WIDE_DIGITS))  # 「11 月９日」
-    md = re.search(rf"(?<!\d)0?{m}\s*[/\-.月]\s*0?{d}(?!\d)", q)
+    names = "|".join(n for short in MONTH_NAMES[m - 1].split("|") for n in (short, short.upper()))
+    name = rf"(?<![A-Za-z])(?:{names})(?![A-Za-z])\.?"
+    sfx = r"(?:st|nd|rd|th|ST|ND|RD|TH)?"
+    day = rf"(?<![\d:$])0?{d}{sfx}"  # not the minutes of a time or an amount ("11:30", "$30")
+    rng = rf"\s*[-–—]\s*\d{{1,2}}{sfx}"
+    md = (re.search(rf"(?<!\d)0?{m}\s*[/\-.月]\s*0?{d}(?!\d)", q)
+          # the month is not followed by a day of its own ("Round 1 October 15")
+          or re.search(rf"{day}(?!\d)(?:{rng})?[\s\-.]*(?:of\s+)?{name}(?![\s,\-]*\d{{1,2}}{sfx}(?![\d:.]))", q)
+          # not the hour of a time that follows the month ("November 11:59")
+          or re.search(rf"{name}[\s\-,]*(?:\d{{1,2}}{sfx}\s*[-–—]\s*)?{day}(?![\dA-Za-z]|[.:]\d)", q))
     if not md:
         return "missing"
     if re.search(rf"(?<!\d)({y}|{y - 1911})(?!\d)", q):

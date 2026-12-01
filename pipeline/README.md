@@ -33,7 +33,7 @@ A queued candidate is read in a task folder (`pipeline/extract.py`):
 
 ## Writing the pages
 
-`pnpm pages` runs `pipeline/build_pages.py`. It checks every record (schema, file name, every quote present in the cached text of its document with whitespace ignored, every date present in its quote, at least one link), leaves out a record with an error and exits with 1. It replaces `src/content/docs/index.md`, `contests/`, `deadlines/`, `subjects/`, `archive/` and `public/data/`. Quotes stay in the data files; pages do not show them. Do not edit those by hand; change the record or the generator.
+`pnpm pages` runs `pipeline/build_pages.py`. It checks every record (schema, file name, every quote present in the cached text of its document with whitespace ignored, every date present in its quote, numeric or with an English month name (`date_in_quote`; `tests/pipeline/test_date_in_quote.py`), at least one link), leaves out a record with an error and exits with 1. It replaces `src/content/docs/index.md`, `contests/`, `deadlines/`, `subjects/`, `archive/` and `public/data/`. Quotes stay in the data files; pages do not show them. Do not edit those by hand; change the record or the generator.
 
 `pipeline/validate.py` runs the same checks alone: `uv run -q --isolated --with jsonschema python -I pipeline/validate.py`.
 
