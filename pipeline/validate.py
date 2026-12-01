@@ -112,25 +112,52 @@ class Cache:
 MONTH_NAMES = ("January|Jan", "February|Feb", "March|Mar", "April|Apr", "May", "June|Jun", "July|Jul",
                "August|Aug", "September|Sept|Sep", "October|Oct", "November|Nov", "December|Dec")
 
+# Dashes that separate the numbers of a date or the ends of a range: ASCII hyphen-minus and the
+# look-alikes some pages write instead ("2026‑11‑26" with U+2011, which NFKC leaves as U+2010):
+# hyphen, non-breaking hyphen, figure dash, en dash, em dash, minus sign, full-width hyphen-minus
+DASH = "\\-\u2010\u2011\u2012\u2013\u2014\u2212\uff0d"
+
+# Chinese numerals before 年, 月, 日 or 號 (七月一日, 十一月三十日, 民國一一五年, 一百一十五年)
+ZH_DIGITS = {c: i for i, c in enumerate("〇一二三四五六七八九")} | {"零": 0, "兩": 2}
+ZH_UNITS = {"十": 10, "廿": 20, "卅": 30, "百": 100, "千": 1000}
+ZH_NUMBER = re.compile(rf"[{''.join(ZH_DIGITS)}{''.join(ZH_UNITS)}]+(?=\s*[年月日號])")
+
+
+def zh_number(text: str) -> int:
+    """A Chinese numeral as a number: without units digit by digit (一一五, 二〇二六), else by its
+    units (一百一十五, 十一, 三十, 廿一)."""
+    if not any(c in ZH_UNITS for c in text):
+        return int("".join(str(ZH_DIGITS[c]) for c in text))
+    total = digit = 0
+    for c in text:
+        if c in ZH_DIGITS:
+            digit = ZH_DIGITS[c]
+        elif c in "廿卅":  # twenty, thirty: a tens digit of their own
+            total, digit = total + ZH_UNITS[c], 0
+        else:
+            total, digit = total + (digit or 1) * ZH_UNITS[c], 0
+    return total + digit
+
 
 def date_in_quote(iso: str, quote: str) -> str:
     """'ok', 'no-year' or 'missing': do the month and day (and year) of iso appear in quote?
 
-    Month and day may be numeric (11/16, 11-16, 11 月 16 日) or English in either order
-    (16 November, 16th of Nov., November 16, Sept 3rd), either end of a range included
-    (November 1–16, 1–16 November)."""
+    Month and day may be numeric (11/16, 11-16 or 11‑16 with any dash in DASH, 11 月 16 日), in
+    Chinese numerals (十一月十六日, 民國一一五年) or English in either order (16 November,
+    16th of Nov., November 16, Sept 3rd), either end of a range included (November 1–16, 1–16 November)."""
     y, m, d = (int(x) for x in iso.split("-"))
     q = re.sub(r"\s+", " ", cjk_canon(quote).translate(WIDE_DIGITS))  # 「11 月９日」
+    q = ZH_NUMBER.sub(lambda n: str(zh_number(n.group(0))), q)  # 「十一月三十日」 → 「11月30日」
     names = "|".join(n for short in MONTH_NAMES[m - 1].split("|") for n in (short, short.upper()))
     name = rf"(?<![A-Za-z])(?:{names})(?![A-Za-z])\.?"
     sfx = r"(?:st|nd|rd|th|ST|ND|RD|TH)?"
     day = rf"(?<![\d:$])0?{d}{sfx}"  # not the minutes of a time or an amount ("11:30", "$30")
-    rng = rf"\s*[-–—]\s*\d{{1,2}}{sfx}"
-    md = (re.search(rf"(?<!\d)0?{m}\s*[/\-.月]\s*0?{d}(?!\d)", q)
+    rng = rf"\s*[{DASH}]\s*\d{{1,2}}{sfx}"
+    md = (re.search(rf"(?<!\d)0?{m}\s*[/{DASH}.月]\s*0?{d}(?!\d)", q)
           # the month is not followed by a day of its own ("Round 1 October 15")
-          or re.search(rf"{day}(?!\d)(?:{rng})?[\s\-.]*(?:of\s+)?{name}(?![\s,\-]*\d{{1,2}}{sfx}(?![\d:.]))", q)
+          or re.search(rf"{day}(?!\d)(?:{rng})?[\s{DASH}.]*(?:of\s+)?{name}(?![\s,{DASH}]*\d{{1,2}}{sfx}(?![\d:.]))", q)
           # not the hour of a time that follows the month ("November 11:59")
-          or re.search(rf"{name}[\s\-,]*(?:\d{{1,2}}{sfx}\s*[-–—]\s*)?{day}(?![\dA-Za-z]|[.:]\d)", q))
+          or re.search(rf"{name}[\s{DASH},]*(?:\d{{1,2}}{sfx}\s*[{DASH}]\s*)?{day}(?![\dA-Za-z]|[.:]\d)", q))
     if not md:
         return "missing"
     if re.search(rf"(?<!\d)({y}|{y - 1911})(?!\d)", q):

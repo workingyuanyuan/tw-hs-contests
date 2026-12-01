@@ -1,9 +1,12 @@
-"""The date check finds a record's date in its quote, numeric or with an English month name.
+"""The date check finds a record's date in its quote: numeric with any dash, in Chinese numerals or
+with an English month name.
 
 Run: uv run -q --isolated --with jsonschema python -I tests/pipeline/test_date_in_quote.py
 
 A reading of 2026-aiaa-region-vii-student-conference (first task c0574-1, 2026-12-01) set its abstract,
-paper and registration deadlines to null because the check knew numeric months only.
+paper and registration deadlines to null because the check knew numeric months only. Readings on
+2026-12-01 set dates to null for the same reason where a page wrote U+2011 between the numbers
+(2027-pulima-art-award, 2026-taoyuan-yige-parade) or Chinese numerals (2026-cpra-global-couplet-2).
 Prints OK, or fails with an AssertionError.
 """
 import sys
@@ -46,6 +49,33 @@ CASES = [
     ("2026-09-03", "Sept 3rd 2026", "ok"),
     ("2026-09-03", "3 Sept. 2026", "ok"),
     ("2026-09-03", "Sep 3, 2026", "ok"),
+    # hyphen look-alikes between the numbers (bhuntr pages write U+2011)
+    ("2027-03-05", "報名期間2027‑01‑05 10:00 ～ 2027‑03‑05 17:00", "ok"),
+    ("2027-01-05", "報名期間2027‑01‑05 10:00 ～ 2027‑03‑05 17:00", "ok"),
+    ("2027-06-11", "彩排116‑06‑11", "ok"),
+    ("2026-11-26", "2026‐11‐26", "ok"),
+    ("2026-11-26", "2026‒11‒26", "ok"),
+    ("2026-11-26", "2026–11–26", "ok"),
+    ("2026-11-26", "2026−11−26", "ok"),
+    ("2026-11-26", "2026－11－26", "ok"),
+    ("2026-11-16", "16‑Nov‑2026", "ok"),
+    ("2026-11-16", "Registration: November 1‑16, 2026", "ok"),
+    ("2026-11-26", "2026‑11‑27", "missing"),
+    # Chinese numerals
+    ("2026-07-01", "第二場於七月一日公告題目", "no-year"),
+    ("2026-11-30", "十一月三十日截止收件", "no-year"),
+    ("2026-12-31", "同年十二月三十一日公布決審成績", "no-year"),
+    ("2026-11-30", "民國一一五年十一月三十日截止", "ok"),
+    ("2026-11-30", "一百一十五年十一月三十日截止", "ok"),
+    ("2026-11-30", "二〇二六年十一月三十日", "ok"),
+    ("2026-11-30", "二零二六年十一月三十號", "ok"),
+    ("2026-10-10", "十月十日", "no-year"),
+    ("2026-11-21", "十一月廿一日", "no-year"),
+    ("2026-11-30", "115年十一月三十日", "ok"),
+    ("2026-11-30", "十一月二十日截止", "missing"),
+    ("2026-11-03", "十一月三十日截止", "missing"),
+    ("2026-01-11", "十一月一日", "missing"),
+    ("2026-11-01", "十一月一日", "no-year"),
     # negative: another day, another month, a year or an hour taken for the day
     ("2026-11-16", "Registration closes 6 November 2026", "missing"),
     ("2026-11-16", "Registration closes 16 October 2026", "missing"),
