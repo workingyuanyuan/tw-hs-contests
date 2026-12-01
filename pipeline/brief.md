@@ -9,7 +9,7 @@ You are one of two readers who work independently. A script checks your work, so
 - `docs/NN.links.txt`: the links found in that document.
 - `docs/NN.jpg`, `.png`, `.gif` or `.pdf`, beside a document whose kind ends in `-ocr` (an image or a scanned PDF): the original file. Its `docs/NN.txt` holds text read from it by OCR, which can misread characters and digits. If you can view the file, compare each value you take from the OCR text with it, and leave out a value the OCR text gets wrong. Quotes are still copied from `docs/NN.txt`.
 - `schema.json`: the definition of a record. Read the descriptions of the fields.
-- `example.json`: a correct record of another contest.
+- `example.json`: a correct record of another contest. It is left out when there is none to give.
 - `check.py`: run `python3 check.py` after writing `out.json`. It runs the same checks as the publishing script and prints every error.
 
 ## What to write
@@ -48,7 +48,7 @@ Do not browse the web. Do not change any file except `out.json`, `model.txt` and
 - `summary`: one sentence of at most 70 characters: who does what and hands in what. It opens the contest's page, and `deliverables` is listed under it: name the work in general terms (its kind and subject), and leave the stages, forms and the way it is handed in (online, by post, on site) to `deliverables`, so that no deliverable says only what the summary says.
 - `title`: the official name without the organizer in front. `organizers`: each with role `主辦`, `承辦`, `協辦` or `指導`.
 - `categories`: one to three values from the list in the schema.
-- `id`: the edition's year, a hyphen, then a short ASCII key of lower-case letters, digits and hyphens, for example `2026-thu-smart-sustainability`. The year is the year of the registration deadline.
+- `id`: the edition's year, a hyphen, then a short ASCII key of lower-case letters, digits and hyphens, for example `2026-xyz-robot-design`. The year is the year of the registration deadline.
 - `links.official`: the organizer's own page for this contest, when it is among the documents or their links. `links.rules`: rule documents (PDF and the like) with a short title. `links.registration`: the registration address when a document gives it.
 - `verification.unread`: the names of documents that the rules refer to and that you could not read (a form, an annex, an image without text). `verification.note`: `null`.
 - `conflict`: when the organizer's documents contradict each other on a fact, say so in one or two sentences, naming each document and the value it gives. Write about the documents only, never about the record, the page or the site (not 「本紀錄採……」, 「本頁採……」 or 「本站……」); the page itself shows the value the record follows. Otherwise leave the field out.

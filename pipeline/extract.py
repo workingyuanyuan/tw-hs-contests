@@ -210,6 +210,55 @@ def offer(doc) -> list:
     return doc["links"][:150] + doc.get("printed", [])
 
 
+# Fixed copies of records of unrelated, closed contests (a live record can be set aside). A task folder gets
+# the first that is not of the task's contest, and none when each is: a reader shown a reading of its own
+# contest is not independent.
+EXAMPLES = ("example.json", "example-2.json")
+
+
+def link_key(url: str) -> str:
+    """same_url of the decoded address without its query: one page linked as 「…/%e6%99%ba…」 or 「…/智慧…?lang=zh」."""
+    return cq.same_url(urllib.parse.unquote(url).split("?")[0].split("#")[0])
+
+
+def of_contest(example, ids, titles, urls) -> bool:
+    """Whether the example record is of the task's contest, this edition or another: an id of the same key
+    (the year aside), a shared link, or a title that shares most of its bigrams (「…技術研討會暨專題競賽」 and
+    「…技術論文暨專題競賽」)."""
+    key = lambda rid: re.sub(r"^\d{4}-", "", rid or "")
+    if key(example["id"]) in {key(i) for i in ids if i}:
+        return True
+    if {link_key(u) for u in urls} & {link_key(u) for u in cq.record_urls(example)}:
+        return True
+    mine = title_core(example["title"])
+    for title in titles:
+        theirs = title_core(title or "")
+        least = min(len(mine), len(theirs))  # 「全國高中職專題競賽」 leaves one bigram, 「專題」: too few to tell
+        if least >= 4 and len(mine & theirs) >= 0.6 * least:
+            return True
+    return False
+
+
+def record_title(rid):
+    paths = (CONTESTS / f"{rid}.json", ROOT / "data/stale" / f"{rid}.json") if rid else ()
+    path = next((p for p in paths if p.exists()), None)
+    return json.loads(path.read_text(encoding="utf-8")).get("title") if path else None
+
+
+def pick_example(cand, record, merged, docs):
+    """The first of EXAMPLES that is not of the task's contest, or None. The contest is known by the record
+    and every reading merged into it, of any edition (`merged`: their ids, titles, documents), the candidate's
+    title and links, and the documents in the folder with the links they hold."""
+    ids = [record, *(e.get("id") for e in merged)]
+    titles = [cand.get("title"), record_title(record), *(e.get("title") for e in merged)]
+    urls = [u["url"] for u in cand.get("urls", [])] + [u for e in merged for u in e["docs"]] \
+        + [d["url"] for d in docs] + [l["url"] for d in docs for l in offer(d)]
+    for name in EXAMPLES:
+        if not of_contest(json.loads((PIPELINE / name).read_text(encoding="utf-8")), ids, titles, urls):
+            return PIPELINE / name
+    return None
+
+
 def write_task(folder: Path, cand, reading: int, record=None):
     """Fetch the candidate's documents and write its task folder. Returns None, or why no folder was written."""
     need = (cand.get("second") or {}).get("need") if reading == 2 else cand.get("need")
@@ -249,7 +298,11 @@ def write_task(folder: Path, cand, reading: int, record=None):
     (folder / "task.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
     shutil.copy(PIPELINE / "brief.md", folder / "brief.md")
     shutil.copy(ROOT / "data/schema/contest.schema.json", folder / "schema.json")
-    shutil.copy(PIPELINE / "example.json", folder / "example.json")  # a fixed copy: a live record can be set aside
+    example = pick_example(cand, record, (load_merged().get(record) or []) if record else [], docs)
+    if example:
+        shutil.copy(example, folder / "example.json")
+    else:  # a contest of every example: say so, so that it is added to EXAMPLES; the reading goes on without one
+        print(f"[{cand['key']}] no example record: each of {', '.join(EXAMPLES)} is of this contest", flush=True)
     shutil.copy(PIPELINE / "check_out.py", folder / "check.py")
     offered = sorted({l["url"] for d in docs for l in offer(d)})
     task = {"kind": "read", "key": cand["key"], "reading": reading, "record": record, "asked": bool(need),
