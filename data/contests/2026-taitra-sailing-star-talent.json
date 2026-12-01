@@ -1,0 +1,236 @@
+{
+  "schema": 1,
+  "id": "2026-taitra-sailing-star-talent",
+  "title": "「揚帆之星」校園才藝大賽",
+  "edition": "2026",
+  "summary": "大專校院及高中職學生的校隊或社團，以舞蹈、樂團等才藝表演參賽。",
+  "organizers": [
+    {
+      "name": "財團法人中華民國對外貿易發展協會",
+      "role": "主辦"
+    }
+  ],
+  "categories": [
+    "表演藝術",
+    "音樂"
+  ],
+  "eligibility": {
+    "levels": [
+      "高中",
+      "高職",
+      "大專"
+    ],
+    "division": "mixed",
+    "regions": [
+      "全國"
+    ],
+    "nomination": "none",
+    "team_min": 1,
+    "team_max": null,
+    "teacher": "unknown",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=PqRgHhS0EUyV5v_TW8xS0J5-pPFeSK5Ck2Fz--DM_xdUMldZMExESlhFOVVLT0pSOFhIOFQ0RjhYMy4u",
+        "quote": "本競賽提供全國大專校院及高中職學生校隊與社團發揮所長之舞台，並以獎金挹注社團發展與學生活動運作。"
+      },
+      {
+        "url": "https://bhuntr.com/tw/competitions/x65do3vgsexnjvlggn",
+        "quote": "全國大專校院在學學生所組成之校隊、學生社團或跨社團團隊；個人代表社團參賽亦可。"
+      },
+      {
+        "url": "https://bhuntr.com/tw/competitions/x65do3vgsexnjvlggn",
+        "quote": "決賽上台人數以 30人 為上限，超過者請於報名時先洽主辦單位。"
+      }
+    ]
+  },
+  "dates": [
+    {
+      "kind": "registration_deadline",
+      "label": "線上報名及影片連結填寫截止",
+      "date": "2026-12-13",
+      "time": "23:59",
+      "original": "12/13（日）23:59",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://bhuntr.com/tw/competitions/x65do3vgsexnjvlggn",
+          "quote": "線上報名及影音徵件 公告日～12/13（日）23:59 填寫報名表單並完成影片上傳"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "初選評選結束",
+      "date": "2026-12-22",
+      "time": null,
+      "original": "12/14（一）～12/22（二）",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://bhuntr.com/tw/competitions/x65do3vgsexnjvlggn",
+          "quote": "初選評選 12/14（一）～12/22（二） 評審團審查階段"
+        }
+      ]
+    },
+    {
+      "kind": "shortlist_announcement",
+      "label": "入圍公告，以 Email／電話通知入圍及備取團隊",
+      "date": "2026-12-25",
+      "time": null,
+      "original": "12/25（五）前",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://bhuntr.com/tw/competitions/x65do3vgsexnjvlggn",
+          "quote": "入圍公告 12/25（五）前 以 Email／電話通知入圍及備取團隊"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "入圍團隊繳交決賽同意書等資料截止",
+      "date": "2027-01-08",
+      "time": null,
+      "original": "2027/1/8（五）前",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://bhuntr.com/tw/competitions/x65do3vgsexnjvlggn",
+          "quote": "入圍資料繳交 2027/1/8（五）前 決賽同意書、法定代理人同意書（未成年）、音樂檔、舞台需求表、肖像權同意書(新聞稿)"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "入圍團隊決賽彩排",
+      "date": "2027-01-28",
+      "time": null,
+      "original": "2027/1/28（四）下午",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://bhuntr.com/tw/competitions/x65do3vgsexnjvlggn",
+          "quote": "決賽彩排 2027/1/28（四）下午 南港展覽館 2 館，時段另行通知"
+        }
+      ]
+    },
+    {
+      "kind": "final_event",
+      "label": "決賽現場演出",
+      "date": "2027-01-29",
+      "time": null,
+      "original": "2027/1/29（五）晚間",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://bhuntr.com/tw/competitions/x65do3vgsexnjvlggn",
+          "quote": "決賽 2027/1/29（五）晚間 本會年終交流餐會舞台現場演出"
+        }
+      ]
+    }
+  ],
+  "deliverables": [
+    {
+      "stage": "初賽",
+      "what": "1 分 30 秒至 3 分鐘的團隊真實演出影片（MP4、1080p 以上），上傳雲端或 YT 頻道後於報名表單填寫連結，並附每位參賽者簽署的影片使用授權書",
+      "how": "online"
+    },
+    {
+      "stage": "入圍資料繳交",
+      "what": "決賽同意書、法定代理人同意書（未成年）、音樂檔、舞台需求表、肖像權同意書",
+      "how": "unknown"
+    },
+    {
+      "stage": "決賽",
+      "what": "3 至 5 分鐘現場表演，內容須與初賽影片一致",
+      "how": "onsite"
+    }
+  ],
+  "attendance": {
+    "value": "finalists",
+    "where": "臺北市南港展覽館 2 館 7 樓",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://bhuntr.com/tw/competitions/x65do3vgsexnjvlggn",
+        "quote": "入圍團隊於2027年1月29日(五)本會年終交流餐會舞台（臺北市南港展覽館 2 館 7 樓）依序進行現場演出。"
+      }
+    ]
+  },
+  "fee": {
+    "value": "none",
+    "amount": null,
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://bhuntr.com/tw/competitions/x65do3vgsexnjvlggn"
+      },
+      {
+        "url": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=PqRgHhS0EUyV5v_TW8xS0J5-pPFeSK5Ck2Fz--DM_xdUMldZMExESlhFOVVLT0pSOFhIOFQ0RjhYMy4u"
+      }
+    ]
+  },
+  "prizes": {
+    "text": "冠軍 1 隊 30,000 元、亞軍 1 隊 25,000 元、季軍 1 隊 20,000 元，皆附獎狀；決賽如錄取 4 隊，第 4 名頒發殿軍 10,000 元與獎狀。獎金原則撥付至得獎團隊所屬學校指定帳戶，作為社團發展經費。",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://bhuntr.com/tw/competitions/x65do3vgsexnjvlggn",
+        "quote": "冠軍 1 隊 30,000 元＋獎狀 亞軍 1 隊 25,000 元＋獎狀 季軍 1 隊 20,000 元＋獎狀"
+      },
+      {
+        "url": "https://bhuntr.com/tw/competitions/x65do3vgsexnjvlggn",
+        "quote": "決賽如錄取 4 隊，第 4 名頒發「殿軍」10,000 元＋獎狀。"
+      },
+      {
+        "url": "https://bhuntr.com/tw/competitions/x65do3vgsexnjvlggn",
+        "quote": "獎金原則撥付至得獎團隊所屬學校指定帳戶，由學校開立收據，作為社團發展經費"
+      }
+    ]
+  },
+  "ai_policy": {
+    "value": "not_mentioned",
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://bhuntr.com/tw/competitions/x65do3vgsexnjvlggn"
+      },
+      {
+        "url": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=PqRgHhS0EUyV5v_TW8xS0J5-pPFeSK5Ck2Fz--DM_xdUMldZMExESlhFOVVLT0pSOFhIOFQ0RjhYMy4u"
+      }
+    ]
+  },
+  "links": {
+    "official": null,
+    "rules": [
+      {
+        "title": "活動辦法（PDF）",
+        "url": "https://taitraebs-my.sharepoint.com/:b:/g/personal/lillianchen_taitra_org_tw/IQCNq0ryHMCARpskzS9J2ltqAUwllkd4EE5rA4FRsJazrKM?e=iOaDmg"
+      }
+    ],
+    "registration": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=PqRgHhS0EUyV5v_TW8xS0J5-pPFeSK5Ck2Fz--DM_xdUMldZMExESlhFOVVLT0pSOFhIOFQ0RjhYMy4u"
+  },
+  "found_via": [
+    {
+      "name": "獎金獵人 競賽平台",
+      "url": "https://bhuntr.com/tw/competitions/x65do3vgsexnjvlggn"
+    }
+  ],
+  "verification": {
+    "last_verified": "2026-12-01",
+    "method": "dual",
+    "unread": [
+      "活動辦法.pdf",
+      "影片使用授權書（附件）"
+    ],
+    "note": null,
+    "readers": [
+      "claude-opus-5-5",
+      "claude-opus-5-5"
+    ]
+  },
+  "first_seen": "2026-12-01",
+  "updated": "2026-12-01",
+  "conflict": "獎金獵人競賽頁的參賽資格寫「全國大專校院在學學生」組成之團隊；主辦單位的線上報名表單則寫本競賽提供「全國大專校院及高中職學生」校隊與社團舞台。"
+}

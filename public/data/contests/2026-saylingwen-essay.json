@@ -1,0 +1,358 @@
+{
+  "schema": 1,
+  "id": "2026-saylingwen-essay",
+  "title": "115年中小學作文比賽",
+  "edition": "115 年",
+  "summary": "國小三年級至高中職學生經學校遴選，依指定題目親筆寫作散文參賽。",
+  "organizers": [
+    {
+      "name": "財團法人溫世仁文教基金會",
+      "role": "主辦"
+    },
+    {
+      "name": "教育部國民及學前教育署",
+      "role": "指導"
+    },
+    {
+      "name": "各直轄市政府教育局及各縣市政府",
+      "role": "協辦"
+    },
+    {
+      "name": "臺北市大安區建安國民小學",
+      "role": "承辦"
+    },
+    {
+      "name": "新竹市立建功高級中學",
+      "role": "承辦"
+    },
+    {
+      "name": "臺中市潭子區僑忠國民小學",
+      "role": "承辦"
+    },
+    {
+      "name": "嘉義市西區興嘉國民小學",
+      "role": "承辦"
+    },
+    {
+      "name": "高雄市鳳山區鳳山國民小學",
+      "role": "承辦"
+    },
+    {
+      "name": "宜蘭縣宜蘭市光復國民小學",
+      "role": "承辦"
+    },
+    {
+      "name": "花蓮縣花蓮市明廉國民小學",
+      "role": "承辦"
+    },
+    {
+      "name": "臺東縣臺東市光明國民小學",
+      "role": "承辦"
+    },
+    {
+      "name": "澎湖縣馬公市文光國民小學",
+      "role": "承辦"
+    },
+    {
+      "name": "金門縣金城鎮中正國民小學",
+      "role": "承辦"
+    },
+    {
+      "name": "連江縣立中正國民中小學",
+      "role": "承辦"
+    }
+  ],
+  "categories": [
+    "語文與寫作"
+  ],
+  "eligibility": {
+    "levels": [
+      "國小",
+      "國中",
+      "高中",
+      "高職"
+    ],
+    "division": "separate",
+    "regions": [
+      "全國"
+    ],
+    "nomination": "school",
+    "team_min": 1,
+    "team_max": 1,
+    "teacher": "unknown",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/62/pta_209935_3360281_65611.pdf",
+        "quote": "(一)資格：就讀公私立高中職與國中、國小之在籍學生(不含國小一、二年級學生，亦不含補校學生、進修學校學生、五專前三年學生)。"
+      },
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/62/pta_209935_3360281_65611.pdf",
+        "quote": "4.高中職組(十、十一、十二年級學生)。"
+      },
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/62/pta_209935_3360281_65611.pdf",
+        "quote": "1.由各參賽學校自訂辦法辦理校內初賽，遴選優秀學生作品參加地區複賽。"
+      },
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/62/pta_209935_3360281_65611.pdf",
+        "quote": "以各參賽學校為單位進行線上報名(恕不受理個人報名)。"
+      },
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/62/pta_209935_3360281_65611.pdf",
+        "quote": "(1)完成學生個人基本資料輸入，取得作品編號後"
+      }
+    ]
+  },
+  "dates": [
+    {
+      "kind": "other",
+      "label": "各校自行辦理校內初賽",
+      "date": "2026-02-28",
+      "time": null,
+      "original": "115.2.28(五)前",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/62/pta_209935_3360281_65611.pdf",
+          "quote": "各校自行辦理初賽 115.2.28(五)前"
+        }
+      ]
+    },
+    {
+      "kind": "registration_deadline",
+      "label": "複賽報名、作品上傳與用印報名清冊上傳截止（由學校報名）",
+      "date": "2026-03-25",
+      "time": null,
+      "original": "自115 年3 月2 日(星期一)起至115 年3 月25 日(星期三)止",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/62/pta_209935_3360281_65611.pdf",
+          "quote": "3.複賽報名日期：自115 年3 月2 日(星期一)起至115 年3 月25 日(星期三)止，以各參賽學校為單位進行線上報名(恕不受理個人報名)。"
+        }
+      ]
+    },
+    {
+      "kind": "shortlist_announcement",
+      "label": "公布決賽入圍名單",
+      "date": "2026-04-13",
+      "time": null,
+      "original": "115 年4 月13 日(星期一)",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/62/pta_209935_3360281_65611.pdf",
+          "quote": "7.成績公布： (1)公布日期：115 年4 月13 日(星期一)。"
+        }
+      ]
+    },
+    {
+      "kind": "registration_deadline",
+      "label": "決賽報名與用印報名清冊上傳截止（複賽入圍者，由學校報名）",
+      "date": "2026-05-06",
+      "time": null,
+      "original": "自115 年4 月15 日(星期三)起至115 年5 月6 日(星期三)止",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/62/pta_209935_3360281_65611.pdf",
+          "quote": "2.決賽報名日期：自115 年4 月15 日(星期三)起至115 年5 月6 日(星期三)止"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "開放於活動網站列印決賽參賽證",
+      "date": "2026-05-25",
+      "time": null,
+      "original": "115 年5 月25 日(星期一)起",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/62/pta_209935_3360281_65611.pdf",
+          "quote": "各參賽學校可於115 年5 月25 日(星期一)起至活動網站自行列印「參賽證」"
+        }
+      ]
+    },
+    {
+      "kind": "final_event",
+      "label": "決賽現場寫作（10:10 前報到，寫作 90 分鐘）",
+      "date": "2026-05-30",
+      "time": "10:30",
+      "original": "115 年5 月30 日 (星期六) 10：30 - 12：00",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/62/pta_209935_3360281_65611.pdf",
+          "quote": "115 年5 月30 日 (星期六) 10：10 前 10：30 - 12：00 (90 分鐘)"
+        }
+      ]
+    },
+    {
+      "kind": "result_announcement",
+      "label": "公布決賽獲獎名單",
+      "date": "2026-06-12",
+      "time": null,
+      "original": "115 年6 月12 日(星期五)",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/62/pta_209935_3360281_65611.pdf",
+          "quote": "11.獎項公布： (1)公布日期：115 年6 月12 日(星期五)。"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "線上欣賞特優、優等獲獎作品",
+      "date": "2026-07-06",
+      "time": null,
+      "original": "115.7.6(一)",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/62/pta_209935_3360281_65611.pdf",
+          "quote": "※線上欣賞特優、優等獲獎作品 115.7.6(一)"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "頒獎典禮（特優、優等學生獲邀出席）",
+      "date": "2026-07-11",
+      "time": null,
+      "original": "115 年7 月11 日(星期六)上午",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/62/pta_209935_3360281_65611.pdf",
+          "quote": "(一)頒獎典禮：訂於115 年7 月11 日(星期六)上午舉辦頒獎典禮"
+        }
+      ]
+    }
+  ],
+  "deliverables": [
+    {
+      "stage": "校內初賽",
+      "what": "依各校自訂辦法參加校內初賽，每校各組至多選送 15 篇作品參加複賽",
+      "how": "unknown"
+    },
+    {
+      "stage": "複賽",
+      "what": "高中職組以題目「AI 的省思」寫約 1,500 字散文，用活動網站稿紙直式直書、以正體字親筆書寫，由學校掃描上傳",
+      "how": "online"
+    },
+    {
+      "stage": "決賽（複賽入圍者）",
+      "what": "於分區決賽地點以主辦單位提供之稿紙現場親筆寫作 90 分鐘，題目於現場公布",
+      "how": "onsite"
+    }
+  ],
+  "attendance": {
+    "value": "finalists",
+    "where": "各區決賽地點學校（高中職組依就讀學校所在縣市分區）",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/62/pta_209935_3360281_65611.pdf",
+        "quote": "4.決賽採現場親筆寫作方式辦理。"
+      },
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/62/pta_209935_3360281_65611.pdf",
+        "quote": "(2)高中職組：取得決賽資格的高中職組學生依各參賽學校所在縣市(如上述分區)，至該區的決賽地點學校參與寫作比賽。"
+      }
+    ]
+  },
+  "fee": {
+    "value": "none",
+    "amount": null,
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/62/pta_209935_3360281_65611.pdf"
+      },
+      {
+        "url": "https://www.chsh.chc.edu.tw/p/406-1009-185041,r70.php?Lang=zh-tw"
+      }
+    ]
+  },
+  "prizes": {
+    "text": "高中職組個人獎：特優 5 名各 12,000 元、優等 8 名各 7,000 元、甲等 15 名各 3,000 元、佳作 15 名各 1,500 元，皆發獎狀，入選若干名無獎金；特優、優等之指導老師另發獎狀（名額得依參賽人數及作品水準調整）。國小中、高年級組及國中組另有名額。團體獎：高中職組積分前 3 名學校各得獎勵金新臺幣 10 萬元及獎座。",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/62/pta_209935_3360281_65611.pdf",
+        "quote": "特優 6 7 8 5 12,000 元 發給得獎學生 及指導老師獎 狀乙幀。"
+      },
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/62/pta_209935_3360281_65611.pdf",
+        "quote": "優等 10 15 15 8 7,000 元"
+      },
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/62/pta_209935_3360281_65611.pdf",
+        "quote": "甲等 20 25 25 15 3,000 元 發給得獎學生 獎狀乙幀。"
+      },
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/62/pta_209935_3360281_65611.pdf",
+        "quote": "佳作 20 25 25 15 1,500 元"
+      },
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/62/pta_209935_3360281_65611.pdf",
+        "quote": "入選 若干名 若干名 若干名 若干名 無"
+      },
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/62/pta_209935_3360281_65611.pdf",
+        "quote": "※以上名額得依參賽人數及作品水準進行調整。"
+      },
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/62/pta_209935_3360281_65611.pdf",
+        "quote": "頒給上述合計積分較高之前3 名學校，各得獎勵金新臺幣10 萬元，用於獎助學校作為推廣閱讀與強化寫作力之用；另發給獲獎學校各得獎座乙座"
+      }
+    ]
+  },
+  "ai_policy": {
+    "value": "not_mentioned",
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/62/pta_209935_3360281_65611.pdf"
+      }
+    ]
+  },
+  "links": {
+    "official": "https://write.saylingwen.org",
+    "rules": [
+      {
+        "title": "115年中小學作文比賽實施計畫",
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/62/pta_209935_3360281_65611.pdf"
+      }
+    ],
+    "registration": "https://write.saylingwen.org"
+  },
+  "found_via": [
+    {
+      "name": "彰化高中 競賽公告",
+      "url": "https://www.chsh.chc.edu.tw/p/406-1009-185041,r70.php?Lang=zh-tw"
+    },
+    {
+      "name": "彰化高中 競賽公告",
+      "url": "https://www.chsh.chc.edu.tw/p/406-1009-185041,r70.php"
+    }
+  ],
+  "verification": {
+    "last_verified": "2026-12-01",
+    "method": "dual",
+    "unread": [],
+    "note": null,
+    "readers": [
+      "claude-opus-5-5",
+      "claude-opus-5-5"
+    ]
+  },
+  "first_seen": "2026-11-24",
+  "updated": "2026-12-01",
+  "level": "verified",
+  "url": "https://yuanaruru.com/tw-hs-contests/contests/2026-saylingwen-essay/",
+  "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2026-saylingwen-essay.md"
+}

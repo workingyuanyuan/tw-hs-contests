@@ -1,0 +1,236 @@
+{
+  "schema": 1,
+  "id": "2026-amc-math",
+  "title": "2026 澳洲AMC 數學分級能力測驗",
+  "edition": "2026",
+  "summary": "國小至高中學生依就讀年級分級報考，作答一份數學能力測驗試卷。",
+  "organizers": [
+    {
+      "name": "澳洲數學信託基金會（Australian Mathematics Trust）",
+      "role": "主辦"
+    },
+    {
+      "name": "學習成就測驗協會",
+      "role": "承辦"
+    },
+    {
+      "name": "財團法人九九文教基金會",
+      "role": "承辦"
+    }
+  ],
+  "categories": [
+    "數學"
+  ],
+  "eligibility": {
+    "levels": [
+      "國小",
+      "國中",
+      "高中",
+      "高職"
+    ],
+    "division": "mixed",
+    "regions": [
+      "全國"
+    ],
+    "nomination": "none",
+    "team_min": 1,
+    "team_max": 1,
+    "teacher": "unknown",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://drive.google.com/file/d/1y2rPyc2xzjF1XCBsXcJxbT6lgfl3Iyxe/view?usp=sharing",
+        "quote": "報考資格：以報名時（6 月份）就讀之年級為主；可越級，不可降級"
+      },
+      {
+        "url": "https://drive.google.com/file/d/1y2rPyc2xzjF1XCBsXcJxbT6lgfl3Iyxe/view?usp=sharing",
+        "quote": "(一) M 級(Middle Primary Division)：適合國小[3、4 年級](含)以下在學學生"
+      },
+      {
+        "url": "https://drive.google.com/file/d/1y2rPyc2xzjF1XCBsXcJxbT6lgfl3Iyxe/view?usp=sharing",
+        "quote": "(四) I 級(Intermediate Division)：適合國三、高一[9、10 年級](含)以下在學學生"
+      },
+      {
+        "url": "https://drive.google.com/file/d/1y2rPyc2xzjF1XCBsXcJxbT6lgfl3Iyxe/view?usp=sharing",
+        "quote": "(五) S 級(Senior Division)：適合高二、高三[11、12 年級](含)以下在學學生"
+      },
+      {
+        "url": "https://drive.google.com/file/d/1y2rPyc2xzjF1XCBsXcJxbT6lgfl3Iyxe/view?usp=sharing",
+        "quote": "報名方式：分（一）團體報名 及（二）個別報名二種方式。"
+      },
+      {
+        "url": "https://drive.google.com/file/d/1y2rPyc2xzjF1XCBsXcJxbT6lgfl3Iyxe/view?usp=sharing",
+        "quote": "線上報名 → 列印繳費單 → 繳費(繳費期限至6 月17 日) → 完成報名"
+      }
+    ]
+  },
+  "dates": [
+    {
+      "kind": "registration_deadline",
+      "label": "報名截止",
+      "date": "2026-06-12",
+      "time": null,
+      "original": "2026 年5 月29 日(五) ～ 6 月12 日(五)",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://drive.google.com/file/d/1y2rPyc2xzjF1XCBsXcJxbT6lgfl3Iyxe/view?usp=sharing",
+          "quote": "報名日期：2026 年5 月29 日(五) ～ 6 月12 日(五)"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "報名費繳費截止",
+      "date": "2026-06-17",
+      "time": null,
+      "original": "6 月17 日(三)",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://drive.google.com/file/d/1y2rPyc2xzjF1XCBsXcJxbT6lgfl3Iyxe/view?usp=sharing",
+          "quote": "繳費方式：繳費期限至6 月17 日(三)"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "開放上網查詢試場、准考號碼及應考須知",
+      "date": "2026-07-28",
+      "time": null,
+      "original": "2026 年7 月28 日(二)以後",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://drive.google.com/file/d/1y2rPyc2xzjF1XCBsXcJxbT6lgfl3Iyxe/view?usp=sharing",
+          "quote": "請所有考生務必於2026 年7 月28 日(二)以後，自行上網( https://www.gemt.org.tw )查詢試場、准考號碼及應考須知等相關資訊"
+        }
+      ]
+    },
+    {
+      "kind": "final_event",
+      "label": "測驗（18:15 前進場）",
+      "date": "2026-08-04",
+      "time": "18:15",
+      "original": "2026 年8 月4 日(二)18：15",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://drive.google.com/file/d/1y2rPyc2xzjF1XCBsXcJxbT6lgfl3Iyxe/view?usp=sharing",
+          "quote": "測驗日期為2026 年8 月4 日(二)18：15"
+        },
+        {
+          "url": "https://drive.google.com/file/d/1y2rPyc2xzjF1XCBsXcJxbT6lgfl3Iyxe/view?usp=sharing",
+          "quote": "所有參加測驗之學生，應於18：15 預備時間以前進場"
+        }
+      ]
+    }
+  ],
+  "deliverables": [
+    {
+      "stage": "測驗",
+      "what": "30 題（25 題單選、5 題選填，滿分 135 分），中英文雙語試卷；M、U 級 60 分鐘，J、I、S 級 75 分鐘",
+      "how": "onsite"
+    }
+  ],
+  "attendance": {
+    "value": "all",
+    "where": "臺北松山家商、桃園中壢家商、新竹新竹高中、臺中臺中一中、嘉義輔仁中學、臺南胡揚數學、高雄高雄中學；團報 80 人以上可申請自設考場",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://drive.google.com/file/d/1y2rPyc2xzjF1XCBsXcJxbT6lgfl3Iyxe/view?usp=sharing",
+        "quote": "測驗地區：報名時請選擇受測地區，除特殊原因外恕不接受更改"
+      },
+      {
+        "url": "https://drive.google.com/file/d/1y2rPyc2xzjF1XCBsXcJxbT6lgfl3Iyxe/view?usp=sharing",
+        "quote": "臺北：松山家商 \n桃園：中壢家商 \n新竹：新竹高中 \n臺中：臺中一中 \n嘉義：輔仁中學 \n臺南：胡揚數學 \n高雄：高雄中學"
+      },
+      {
+        "url": "https://drive.google.com/file/d/1y2rPyc2xzjF1XCBsXcJxbT6lgfl3Iyxe/view?usp=sharing",
+        "quote": "為鼓勵學校或團體單位自設考場，報名人數達80 人以上即可向本會申請。"
+      }
+    ]
+  },
+  "fee": {
+    "value": "required",
+    "amount": "每名 750 元；已參加 2026 全球數學大聯盟（國小TMT&AML）者報名 M、U 或 J 級每名 650 元；(中)低收入戶學生 200 名免收報名費",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://drive.google.com/file/d/1y2rPyc2xzjF1XCBsXcJxbT6lgfl3Iyxe/view?usp=sharing",
+        "quote": "報名費用：每名750 元"
+      },
+      {
+        "url": "https://drive.google.com/file/d/1y2rPyc2xzjF1XCBsXcJxbT6lgfl3Iyxe/view?usp=sharing",
+        "quote": "［已參加九九基金會所舉辦之2026 全球數學大聯盟（國小TMT&AML）者，報名M、U 或J 級，\n優惠為每名650 元］"
+      },
+      {
+        "url": "https://drive.google.com/file/d/1y2rPyc2xzjF1XCBsXcJxbT6lgfl3Iyxe/view?usp=sharing",
+        "quote": "本會提供200 位(中)低收入戶學生免收報名費參加本次測驗"
+      }
+    ]
+  },
+  "prizes": {
+    "text": "依報名級別所分之年級按成績排序敘獎，給獎標準以澳方交寄之實際獎勵為準；每位考生皆獲中文參加證書及中、英文成績單各一份。",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://drive.google.com/file/d/1y2rPyc2xzjF1XCBsXcJxbT6lgfl3Iyxe/view?usp=sharing",
+        "quote": "獎勵方式：成績排序按報名級別所分之年級敘獎。"
+      },
+      {
+        "url": "https://drive.google.com/file/d/1y2rPyc2xzjF1XCBsXcJxbT6lgfl3Iyxe/view?usp=sharing",
+        "quote": "每位參加測驗之考生皆可獲得中文參加證書（Certificate）及中、英文成績單各乙份"
+      },
+      {
+        "url": "https://drive.google.com/file/d/1y2rPyc2xzjF1XCBsXcJxbT6lgfl3Iyxe/view?usp=sharing",
+        "quote": "給獎標準以澳方交寄之實際獎勵為準"
+      }
+    ]
+  },
+  "ai_policy": {
+    "value": "not_mentioned",
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://www.tlsh.ylc.edu.tw/2026/05/22/63166/"
+      },
+      {
+        "url": "https://drive.google.com/file/d/1y2rPyc2xzjF1XCBsXcJxbT6lgfl3Iyxe/view?usp=sharing"
+      }
+    ]
+  },
+  "links": {
+    "official": null,
+    "rules": [
+      {
+        "title": "2026 澳洲AMC 數學分級能力測驗活動簡章",
+        "url": "https://drive.google.com/file/d/1y2rPyc2xzjF1XCBsXcJxbT6lgfl3Iyxe/view?usp=sharing"
+      }
+    ],
+    "registration": "https://signup.gemt.org.tw/AUMC/"
+  },
+  "found_via": [
+    {
+      "name": "斗六高中 營隊研習競賽",
+      "url": "https://www.tlsh.ylc.edu.tw/2026/05/22/63166/"
+    }
+  ],
+  "verification": {
+    "last_verified": "2026-12-01",
+    "method": "single",
+    "unread": [
+      "2026 澳洲AMC 團體報名電子檔"
+    ],
+    "note": null,
+    "readers": [
+      "claude-opus-5-5"
+    ]
+  },
+  "first_seen": "2026-11-24",
+  "updated": "2026-12-01",
+  "level": "checked",
+  "url": "https://yuanaruru.com/tw-hs-contests/contests/2026-amc-math/",
+  "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2026-amc-math.md"
+}

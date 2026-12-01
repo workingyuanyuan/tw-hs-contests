@@ -3,7 +3,7 @@
   "id": "2027-moenv-efdesign",
   "title": "2026-2027環境關懷友善設計競賽",
   "edition": "2026-2027",
-  "summary": "具中華民國國籍者個人或組隊提交環境關懷友善設計看板，決審入圍者須製作模型與說明影片並現場簡報。",
+  "summary": "具中華民國國籍者以個人或團隊提出回應淨零與永續的環境關懷友善設計作品，分概念與產品設計組評選。",
   "organizers": [
     {
       "name": "環境部",
@@ -44,7 +44,7 @@
       },
       {
         "url": "https://efdesign.tw/rules",
-        "quote": "本競賽分為「概念設計組」及「產品設計組」，詳細說明如下："
+        "quote": "參賽者可以個人或組隊參賽，參賽件數不限。"
       },
       {
         "url": "https://efdesign.tw/rules",
@@ -55,7 +55,7 @@
   "dates": [
     {
       "kind": "registration_deadline",
-      "label": "報名及參賽作品繳件截止日",
+      "label": "報名截止",
       "date": "2027-01-15",
       "time": "12:00",
       "original": "116年1月15日（星期五）中午12時止",
@@ -64,6 +64,24 @@
         {
           "url": "https://efdesign.tw/rules",
           "quote": "116年1月15日（星期五）中午12時止"
+        },
+        {
+          "url": "https://efdesign.tw/",
+          "quote": "2027.01.15 中午12:00截止收件"
+        }
+      ]
+    },
+    {
+      "kind": "submission_deadline",
+      "label": "初審作品繳件截止",
+      "date": "2027-01-15",
+      "time": "12:00",
+      "original": "116年1月15日（星期五）中午12時止",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://efdesign.tw/rules",
+          "quote": "初審收件截止日至 116年1月15日（星期五）中午12時止。"
         }
       ]
     },
@@ -76,6 +94,10 @@
       "basis": "quote",
       "evidence": [
         {
+          "url": "https://efdesign.tw/",
+          "quote": "116.02.26 (五)\n決審入圍名單公布"
+        },
+        {
           "url": "https://efdesign.tw/rules",
           "quote": "116年2月26日（星期五）"
         }
@@ -83,26 +105,30 @@
     },
     {
       "kind": "other",
-      "label": "環境設計大師班",
+      "label": "決審入圍者環境設計大師班",
       "date": "2027-03-06",
       "time": null,
       "original": "116年3月6日（星期六）",
       "basis": "quote",
       "evidence": [
         {
-          "url": "https://efdesign.tw/rules",
-          "quote": "116年3月6日（星期六）"
+          "url": "https://efdesign.tw/",
+          "quote": "116.03.06 (六)\n環境設計大師班"
         }
       ]
     },
     {
       "kind": "submission_deadline",
-      "label": "〈決審〉第一階段繳件截止",
+      "label": "決審入圍者第一階段繳件截止",
       "date": "2027-04-29",
       "time": "12:00",
       "original": "116年4月29日（星期四）中午12時止",
       "basis": "quote",
       "evidence": [
+        {
+          "url": "https://efdesign.tw/",
+          "quote": "116.04.29 (四) 中午12:00\n〈決審〉第一階段繳件"
+        },
         {
           "url": "https://efdesign.tw/rules",
           "quote": "116年4月29日（星期四）中午12時止"
@@ -111,29 +137,29 @@
     },
     {
       "kind": "final_event",
-      "label": "〈決審〉第二階段作品提報",
+      "label": "決審第二階段作品提報",
       "date": "2027-05-08",
       "time": null,
       "original": "116年5月8日（星期六）",
       "basis": "quote",
       "evidence": [
         {
-          "url": "https://efdesign.tw/rules",
-          "quote": "116年5月8日（星期六）"
+          "url": "https://efdesign.tw/",
+          "quote": "116.05.08 (六)\n〈決審〉第二階段作品提報"
         }
       ]
     },
     {
       "kind": "result_announcement",
-      "label": "頒獎典禮暨產業媒合會（正式公布得獎作品）",
+      "label": "頒獎典禮暨產業媒合會（預計）",
       "date": "2027-06-18",
       "time": null,
       "original": "預計116年6月18日（星期五）",
       "basis": "quote",
       "evidence": [
         {
-          "url": "https://efdesign.tw/rules",
-          "quote": "預計116年6月18日（星期五）"
+          "url": "https://efdesign.tw/",
+          "quote": "預計 116.06.18 (五)\n頒獎典禮暨產業媒合會"
         }
       ]
     }
@@ -141,17 +167,22 @@
   "deliverables": [
     {
       "stage": "初審",
-      "what": "A2 橫式展示看板（至多 3 張，含設計圖面及設計說明；初審入圍者須繳交 300 dpi JPG 影像檔）",
+      "what": "A2 橫式展示看板至多 3 張（設計圖面與設計說明），並填寫著作授權同意書與 AI 使用揭露申明書",
       "how": "online"
     },
     {
+      "stage": "初審入圍",
+      "what": "設計看板 jpg 影像檔（300 dpi）",
+      "how": "unknown"
+    },
+    {
       "stage": "決審第一階段",
-      "what": "A2 橫式展示看板 2 張（AI 檔及 300 dpi JPG/PNG 檔）、設計特點說明影片（MP4、90–150 秒、1080p 以上）及簡報",
+      "what": "A2 看板 2 張（AI 檔及 JPG/PNG 檔）、90–150 秒 mp4 設計特點說明影片與簡報",
       "how": "online"
     },
     {
       "stage": "決審第二階段",
-      "what": "500mm×500mm×500mm 範圍內實際比例模型/原型，及現場口頭簡報 7 分鐘（評審提問 6 分鐘）",
+      "what": "500mm 見方內的模型/原型，現場口頭簡報 7 分鐘、評審提問 6 分鐘",
       "how": "onsite"
     }
   ],
@@ -162,11 +193,11 @@
     "evidence": [
       {
         "url": "https://efdesign.tw/rules",
-        "quote": "決審入圍者各團隊必須出席環境設計大師班之輔導活動（至少一位出席），由業師提供設計精進之意見，未出席者視同放棄決賽資格。"
+        "quote": "入圍者須提供作品看板、模型並親赴現場口頭簡報。"
       },
       {
         "url": "https://efdesign.tw/rules",
-        "quote": "入圍者須親赴決審評審會場說明設計概念，說明時間以７分鐘為限，評審另提問６分鐘。"
+        "quote": "決審入圍者各團隊必須出席環境設計大師班之輔導活動（至少一位出席），由業師提供設計精進之意見，未出席者視同放棄決賽資格。"
       }
     ]
   },
@@ -182,7 +213,7 @@
     ]
   },
   "prizes": {
-    "text": "概念設計組與產品設計組各設第1名1名獎金10萬元、第2名1名5萬元、第3名1名3萬元（皆附獎座/獎狀）；概念設計組另設佳作5名各1萬元及獎狀；另設「AI 運用」、「資源循環」與「氣候韌性或調適」等特別獎5名各2萬元及獎座/獎狀；入圍者提供入圍證書，決審每件補助模型製作等費用（概念設計組1萬元、產品設計組5,000元）。",
+    "text": "概念設計組：第 1 名 10 萬元、第 2 名 5 萬元、第 3 名 3 萬元（獎座/獎狀），佳作 5 名各 1 萬元（獎狀）；產品設計組前 3 名同等獎金；特別獎 5 名各 2 萬元（獎座/獎狀）。獎金含稅，入圍作品發入圍證書。",
     "basis": "quote",
     "evidence": [
       {
@@ -195,7 +226,11 @@
       },
       {
         "url": "https://efdesign.tw/rules",
-        "quote": "而概念設計組每件補助新臺幣1萬元、產品設計組每件補助新臺幣5,000元決賽參加之設計、海報、模型製作及減碳、減塑效益評估費用"
+        "quote": "獎金新臺幣 2萬元整（含稅），獎座/獎狀一紙"
+      },
+      {
+        "url": "https://efdesign.tw/rules",
+        "quote": "※ 入圍作品將提供作品「入圍證書」。"
       }
     ]
   },
@@ -205,7 +240,7 @@
     "evidence": [
       {
         "url": "https://efdesign.tw/rules",
-        "quote": "鼓勵參賽團隊可運用AI技術（例如生成式AI、機器學習、語音/影像/情緒識別、自然語言處理等技術），惟作品之核心創意、設計理念、整體規劃及最終成果仍應由參賽者自主完成"
+        "quote": "同時，鼓勵參賽團隊可運用AI技術（例如生成式AI、機器學習、語音/影像/情緒識別、自然語言處理等技術），惟作品之核心創意、設計理念、整體規劃及最終成果仍應由參賽者自主完成，並對作品內容負完全責任。"
       },
       {
         "url": "https://efdesign.tw/rules",
@@ -217,36 +252,42 @@
     "official": "https://efdesign.tw/",
     "rules": [
       {
-        "title": "競賽辦法",
-        "url": "https://efdesign.tw/rules"
+        "title": "參賽簡章（PDF）",
+        "url": "https://efdesign.tw/docs/2026-2027環境關懷友善設計競賽簡章.pdf"
       },
       {
-        "title": "2026-2027 環境關懷友善設計競賽簡章 (PDF)",
-        "url": "https://efdesign.tw/docs/2026-2027環境關懷友善設計競賽簡章.pdf"
+        "title": "競賽辦法",
+        "url": "https://efdesign.tw/rules"
       }
     ],
-    "registration": "https://efdesign.tw/submit"
+    "registration": "https://efdesign.tw/register"
   },
   "found_via": [
+    {
+      "name": "efdesign.tw",
+      "url": "https://efdesign.tw/"
+    },
     {
       "name": "efdesign.tw",
       "url": "https://efdesign.tw/rules"
     }
   ],
   "verification": {
-    "last_verified": "2026-11-30",
+    "last_verified": "2026-12-01",
     "method": "dual",
     "unread": [
-      "2026-2027 環境關懷友善設計競賽 參賽簡章 (PDF)"
+      "著作授權同意書",
+      "AI 使用揭露申明書",
+      "參賽聲明同意書"
     ],
     "note": null,
     "readers": [
-      "gemini-4-hydrogen-medium",
+      "claude-opus-5-5",
       "claude-opus-5-5"
     ]
   },
   "first_seen": "2026-11-20",
-  "updated": "2026-11-20",
+  "updated": "2026-12-01",
   "level": "verified",
   "url": "https://yuanaruru.com/tw-hs-contests/contests/2027-moenv-efdesign/",
   "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2027-moenv-efdesign.md"

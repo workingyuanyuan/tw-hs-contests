@@ -3,7 +3,7 @@ title: "第四屆《善念點亮台灣》影片暨繪畫創作大賽"
 description: "個人或團體以「善念接力・讓世界改變」為題，創作記錄善行的影片或描繪善良的繪畫。"
 appliesTo: "第四屆 這一屆"
 caveat: "高中職學生與大專生或社會人士同組評比。"
-lastVerified: 2026-11-30
+lastVerified: 2026-12-01
 kind: "contest"
 deadline: "2027-03-31"
 sources:

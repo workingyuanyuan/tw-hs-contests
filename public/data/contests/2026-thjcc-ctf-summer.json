@@ -1,0 +1,206 @@
+{
+  "schema": 1,
+  "id": "2026-thjcc-ctf-summer",
+  "title": "第三屆夏季臺灣高中職聯合資安競賽 THJCC CTF 3rd Summer Edition",
+  "edition": "第三屆夏季（2026）",
+  "summary": "高中職學生參加線上 Jeopardy 賽制資安競賽（CTF），在限定時間內解資安題目爭取名次。",
+  "organizers": [
+    {
+      "name": "SCINT 北臺灣學生資訊社群",
+      "role": "主辦"
+    },
+    {
+      "name": "SCIST 南臺灣學生資訊社群",
+      "role": "主辦"
+    },
+    {
+      "name": "SCAICT 中部高中電資社團聯合會議",
+      "role": "主辦"
+    },
+    {
+      "name": "社團法人台灣駭客協會",
+      "role": "協辦"
+    },
+    {
+      "name": "財團法人開放文化基金會",
+      "role": "協辦"
+    }
+  ],
+  "categories": [
+    "資訊與 AI"
+  ],
+  "eligibility": {
+    "levels": [
+      "高中",
+      "高職"
+    ],
+    "division": "unknown",
+    "regions": [
+      "全國"
+    ],
+    "nomination": "none",
+    "team_min": null,
+    "team_max": null,
+    "teacher": "unknown",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://thjcc.org/2026-summer/",
+        "quote": "THJCC CTF 是一場專為臺灣高中職生打造的資安競賽"
+      },
+      {
+        "url": "https://thjcc.org/2026-summer/",
+        "quote": "僅符合資格之高中職學生可獲獎金及獎品，所有參賽者均會收到參賽證書。"
+      },
+      {
+        "url": "https://thjcc.org/2026-summer/",
+        "quote": "同時提供全臺學生互相學習、切磋與交流的平台。"
+      },
+      {
+        "url": "https://www.kmsh.km.edu.tw/ischool/public/news_view/show.php?nid=21803",
+        "quote": "（三）報名網址：https://form.thjcc.org"
+      }
+    ]
+  },
+  "dates": [
+    {
+      "kind": "final_event",
+      "label": "比賽開始（線上）",
+      "date": "2026-08-15",
+      "time": "08:00",
+      "original": "2026/08/15 08:00",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://thjcc.org/2026-summer/",
+          "quote": "2026/08/15 08:00 ~ 2026/08/16 20:00"
+        },
+        {
+          "url": "https://www.kmsh.km.edu.tw/ischool/public/news_view/show.php?nid=21803",
+          "quote": "（一）活動日期：115 年 8 月 15 日（六）至 115 年 8 月16 日（日）"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "比賽結束",
+      "date": "2026-08-16",
+      "time": "20:00",
+      "original": "2026/08/16 20:00",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://thjcc.org/2026-summer/",
+          "quote": "2026/08/15 08:00 ~ 2026/08/16 20:00"
+        }
+      ]
+    }
+  ],
+  "deliverables": [
+    {
+      "stage": "比賽（2026/08/15 08:00 至 08/16 20:00）",
+      "what": "Web、Reverse、Crypto、Pwn、Misc 各類題目的解題",
+      "how": "online"
+    },
+    {
+      "stage": "潛力獎評選",
+      "what": "Write-up（學習心得、技術細節與分析）",
+      "how": "unknown"
+    }
+  ],
+  "attendance": {
+    "value": "unknown",
+    "where": "線上",
+    "basis": "unread",
+    "evidence": []
+  },
+  "fee": {
+    "value": "unknown",
+    "amount": null,
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://thjcc.org/2026-summer/"
+      },
+      {
+        "url": "https://www.kmsh.km.edu.tw/ischool/public/news_view/show.php?nid=21803"
+      }
+    ]
+  },
+  "prizes": {
+    "text": "冠軍 3,000 元、HITCON 2026 門票一張及 THJCC 悠遊卡；亞軍 2,000 元及悠遊卡；季軍 1,000 元及悠遊卡；殿軍 800 元及悠遊卡；第五名 Discord Nitro 一個月及悠遊卡；第六至十名 Discord Nitro 一個月；潛力獎 2 位各 500 元（依 Write-up 評分）。獎金及獎品限符合資格之高中職學生，所有參賽者均獲參賽證書。",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://thjcc.org/2026-summer/",
+        "quote": "參仟元 + HITCON 2026 門票乙張 + THJCC 悠遊卡乙張"
+      },
+      {
+        "url": "https://thjcc.org/2026-summer/",
+        "quote": "貳仟元 + THJCC 悠遊卡乙張"
+      },
+      {
+        "url": "https://thjcc.org/2026-summer/",
+        "quote": "壹仟元 + THJCC 悠遊卡乙張"
+      },
+      {
+        "url": "https://thjcc.org/2026-summer/",
+        "quote": "捌佰元 + THJCC 悠遊卡乙張"
+      },
+      {
+        "url": "https://thjcc.org/2026-summer/",
+        "quote": "Discord Nitro 乙個月 + THJCC 悠遊卡乙張"
+      },
+      {
+        "url": "https://thjcc.org/2026-summer/",
+        "quote": "第六名到第十名"
+      },
+      {
+        "url": "https://thjcc.org/2026-summer/",
+        "quote": "潛力獎（兩位）：伍佰元（依據 Write-up 評分，選出兩位學習心得、技術細節與分析最出色的參賽者）"
+      },
+      {
+        "url": "https://thjcc.org/2026-summer/",
+        "quote": "僅符合資格之高中職學生可獲獎金及獎品，所有參賽者均會收到參賽證書。"
+      }
+    ]
+  },
+  "ai_policy": {
+    "value": "unknown",
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://thjcc.org/2026-summer/"
+      },
+      {
+        "url": "https://www.kmsh.km.edu.tw/ischool/public/news_view/show.php?nid=21803"
+      }
+    ]
+  },
+  "links": {
+    "official": "https://thjcc.org/2026-summer/",
+    "rules": [],
+    "registration": "https://form.thjcc.org/"
+  },
+  "found_via": [
+    {
+      "name": "金門高中 最新消息",
+      "url": "https://www.kmsh.km.edu.tw/ischool/public/news_view/show.php?nid=21803"
+    }
+  ],
+  "verification": {
+    "last_verified": "2026-12-01",
+    "method": "dual",
+    "unread": [],
+    "note": "兩次讀取不一致，未列出：到場：all 對 none",
+    "readers": [
+      "claude-opus-5-5",
+      "claude-opus-5-5"
+    ]
+  },
+  "first_seen": "2026-11-24",
+  "updated": "2026-12-01",
+  "level": "unverified",
+  "url": null,
+  "markdown": null
+}

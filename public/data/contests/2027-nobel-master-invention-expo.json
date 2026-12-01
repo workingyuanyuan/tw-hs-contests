@@ -1,0 +1,239 @@
+{
+  "schema": 1,
+  "id": "2027-nobel-master-invention-expo",
+  "title": "2027諾貝爾大師國際發明展",
+  "edition": "2027",
+  "summary": "學生或師生團隊以發明構想、研究成果或創意作品參展，由國內外學者專家評審。",
+  "organizers": [
+    {
+      "name": "諾貝爾國際發明協會",
+      "role": "主辦"
+    },
+    {
+      "name": "台灣愛迪生創意科技股份有限公司",
+      "role": "承辦"
+    },
+    {
+      "name": "大爆發創意投資有限公司",
+      "role": "承辦"
+    },
+    {
+      "name": "國立臺灣師範大學",
+      "role": "協辦"
+    },
+    {
+      "name": "輔英科技大學",
+      "role": "協辦"
+    },
+    {
+      "name": "臺北市私立中山小學",
+      "role": "協辦"
+    },
+    {
+      "name": "臺中市立惠文高級中學",
+      "role": "協辦"
+    },
+    {
+      "name": "愛因斯坦實驗教育集團",
+      "role": "協辦"
+    },
+    {
+      "name": "瑞典北歐創新中心",
+      "role": "協辦"
+    },
+    {
+      "name": "台灣校園人工智慧教育協會",
+      "role": "協辦"
+    },
+    {
+      "name": "福華大飯店",
+      "role": "協辦"
+    },
+    {
+      "name": "涵碧樓大飯店股份有限公司",
+      "role": "協辦"
+    },
+    {
+      "name": "澳門新方盛集團",
+      "role": "協辦"
+    },
+    {
+      "name": "台科大圖書股份有限公司",
+      "role": "協辦"
+    },
+    {
+      "name": "洪園博物館",
+      "role": "協辦"
+    }
+  ],
+  "categories": [
+    "工程與製造",
+    "自然科學"
+  ],
+  "eligibility": {
+    "levels": [],
+    "division": "unknown",
+    "regions": [
+      "全國"
+    ],
+    "nomination": "none",
+    "team_min": null,
+    "team_max": null,
+    "teacher": "unknown",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.pshs.ntct.edu.tw/ischool/news/attached/34189/SCAN20261127103347.pdf",
+        "quote": "鼓勵具備科學研究、創意發明、科技應用或跨領域作品之學生及師生團隊參與"
+      },
+      {
+        "url": "https://www.pshs.ntct.edu.tw/ischool/news/attached/34189/SCAN20261127103347.pdf",
+        "quote": "有意報名之學生、家長及指導教師，可至網站查詢活動內容、參賽資格及報名資訊，並依網站公告辦理。"
+      }
+    ]
+  },
+  "dates": [
+    {
+      "kind": "registration_deadline",
+      "label": "線上報名截止",
+      "date": "2027-02-15",
+      "time": "18:00",
+      "original": "報名截止2027.2.15 18:00",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.pshs.ntct.edu.tw/ischool/news/attached/34189/SCAN20261127103347.pdf",
+          "quote": "報名截止2027.2.15 18:00"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "布展",
+      "date": "2027-03-08",
+      "time": "14:00",
+      "original": "3.8（週一）14:00起",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.pshs.ntct.edu.tw/ischool/news/attached/34189/SCAN20261127103347.pdf",
+          "quote": "3.8（週一）14:00起"
+        },
+        {
+          "url": "https://www.pshs.ntct.edu.tw/ischool/news/attached/34189/SCAN20261127103347.pdf",
+          "quote": "本會預定於2027年3月8日至3月11日於新竹縣體育館（新竹縣竹北市福興東路一段197號）舉辦「諾貝爾大師國際發明展」"
+        }
+      ]
+    },
+    {
+      "kind": "final_event",
+      "label": "發明展展出（3 月 9 日至 3 月 11 日）",
+      "date": "2027-03-09",
+      "time": "09:00",
+      "original": "3.9-3.11（週二至週四）09:00-17:00",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.pshs.ntct.edu.tw/ischool/news/attached/34189/SCAN20261127103347.pdf",
+          "quote": "3.9-3.11（週二至週四）09:00-17:00"
+        }
+      ]
+    }
+  ],
+  "deliverables": [
+    {
+      "stage": "報名",
+      "what": "在諾貝爾國際發明協會網站線上報名",
+      "how": "online"
+    },
+    {
+      "stage": "展出",
+      "what": "在新竹縣體育館（竹北巨蛋）布展，展出發明作品",
+      "how": "onsite"
+    }
+  ],
+  "attendance": {
+    "value": "all",
+    "where": "新竹縣體育館（竹北巨蛋），新竹縣竹北市福興東路一段197號",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.pshs.ntct.edu.tw/ischool/news/attached/34189/SCAN20261127103347.pdf",
+        "quote": "本會預定於2027年3月8日至3月11日於新竹縣體育館（新竹縣竹北市福興東路一段197號）舉辦「諾貝爾大師國際發明展」"
+      },
+      {
+        "url": "https://www.pshs.ntct.edu.tw/ischool/news/attached/34189/SCAN20261127103347.pdf",
+        "quote": "本次活動提供學生展示發明構想、研究成果及創意作品之交流平台"
+      }
+    ]
+  },
+  "fee": {
+    "value": "unknown",
+    "amount": null,
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.pshs.ntct.edu.tw/ischool/news/attached/34189/SCAN20261127103347.pdf",
+        "quote": "活動相關資訊及報名方式，請參閱諾貝爾國際發明協會官方網站"
+      }
+    ]
+  },
+  "prizes": {
+    "text": "國內外學者、校長及各領域專家評審，諾貝爾獎得主 Randy W. Schekman 到場頒發重要獎項。",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.pshs.ntct.edu.tw/ischool/news/attached/34189/SCAN20261127103347.pdf",
+        "quote": "規劃邀請國內外學者、校長及各領域專家參與評審與交流，並規劃邀請諾貝爾獎得主參與頒獎"
+      },
+      {
+        "url": "https://www.pshs.ntct.edu.tw/ischool/news/attached/34189/SCAN20261127103347.pdf",
+        "quote": "展期間，諾貝爾獎得主將親臨現場頒發重要獎項"
+      }
+    ]
+  },
+  "ai_policy": {
+    "value": "unknown",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.pshs.ntct.edu.tw/ischool/news/attached/34189/SCAN20261127103347.pdf",
+        "quote": "活動相關資訊及報名方式，請參閱諾貝爾國際發明協會官方網站"
+      }
+    ]
+  },
+  "links": {
+    "official": "https://www.nobelinvention.com/",
+    "rules": [],
+    "registration": null
+  },
+  "found_via": [
+    {
+      "name": "暨大附中 學生研習與競賽活動",
+      "url": "https://www.pshs.ntct.edu.tw/ischool/public/news_view/show.php?nid=34189"
+    },
+    {
+      "name": "大里高中 校外活動與競賽",
+      "url": "https://dlsh.tc.edu.tw/p/406-1068-654349,r2145.php"
+    }
+  ],
+  "verification": {
+    "last_verified": "2026-12-01",
+    "method": "single",
+    "unread": [
+      "諾貝爾國際發明協會官方網站的參賽資格及報名資訊",
+      "2027參展商手冊（PDF）",
+      "活動計畫書"
+    ],
+    "note": "第二次讀取沒有確認：參賽對象",
+    "readers": [
+      "claude-opus-5-5",
+      "claude-opus-5-5"
+    ]
+  },
+  "first_seen": "2026-11-30",
+  "updated": "2026-12-01",
+  "level": "checked",
+  "url": "https://yuanaruru.com/tw-hs-contests/contests/2027-nobel-master-invention-expo/",
+  "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2027-nobel-master-invention-expo.md"
+}

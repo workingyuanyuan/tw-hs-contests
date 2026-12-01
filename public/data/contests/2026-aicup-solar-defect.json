@@ -2,16 +2,20 @@
   "schema": 1,
   "id": "2026-aicup-solar-defect",
   "title": "結合少樣本學習、資料生成與多模態視覺語言模型（VLM）之太陽能板瑕疵檢測與根因分析比賽",
-  "edition": "2026",
-  "summary": "在學學生及社會人士組隊開發太陽能板瑕疵定位與根因分析 AI 模型，線上提交預測結果，指定隊伍須繳交模型文件與程式碼。",
+  "edition": "AI CUP 2026 秋季賽",
+  "summary": "高中職以上學生與社會人士組隊，以 AI 模型偵測太陽能板影像瑕疵位置並生成根因說明。",
   "organizers": [
-    {
-      "name": "AI CUP 競賽主辦團隊",
-      "role": "主辦"
-    },
     {
       "name": "教育部資訊及科技教育司",
       "role": "指導"
+    },
+    {
+      "name": "教育部人工智慧競賽與標註資料蒐集計畫辦公室",
+      "role": "主辦"
+    },
+    {
+      "name": "國立陽明交通大學智慧科學暨綠能學院",
+      "role": "協辦"
     }
   ],
   "categories": [
@@ -46,6 +50,10 @@
       {
         "url": "https://www.aidea-web.tw/topic/3c8ec48b-0dff-4b14-9b5e-d91bbb98c699",
         "quote": "全隊均為學生者列為學生組；隊伍中如有任一非學生身分成員，列為社會人士組。"
+      },
+      {
+        "url": "https://www.aidea-web.tw/topic/3c8ec48b-0dff-4b14-9b5e-d91bbb98c699",
+        "quote": "※本議題預計透過 AI CUP 報名系統 報名；"
       }
     ]
   },
@@ -61,25 +69,29 @@
         {
           "url": "https://www.aidea-web.tw/topic/3c8ec48b-0dff-4b14-9b5e-d91bbb98c699",
           "quote": "延長報名截止時間：即日起至 11 月 30 日（一）23:59:59 止"
+        },
+        {
+          "url": "https://www.aidea-web.tw/topic/3c8ec48b-0dff-4b14-9b5e-d91bbb98c699",
+          "quote": "2026/11/02 【公告】報名截止時間延長通知"
         }
       ]
     },
     {
       "kind": "submission_deadline",
-      "label": "結果提交截止",
+      "label": "Testing set 預測結果提交截止",
       "date": "2026-12-04",
       "time": "23:59",
-      "original": "2026/09/30–2026/12/04 23:59:59",
+      "original": "2026/12/04 23:59:59",
       "basis": "quote",
       "evidence": [
         {
           "url": "https://www.aidea-web.tw/topic/3c8ec48b-0dff-4b14-9b5e-d91bbb98c699",
-          "quote": "2026/12/04 23:59:59 結果提交"
+          "quote": "2026/09/30–2026/12/04 23:59:59 結果提交"
         }
       ]
     },
     {
-      "kind": "other",
+      "kind": "shortlist_announcement",
       "label": "公布 Private Leaderboard",
       "date": "2026-12-09",
       "time": null,
@@ -94,15 +106,15 @@
     },
     {
       "kind": "submission_deadline",
-      "label": "報告與程式碼上傳截止（指定隊伍）",
+      "label": "指定隊伍報告與程式碼上傳截止",
       "date": "2026-12-16",
       "time": "23:59",
-      "original": "2026/12/09 00:00:00–2026/12/16 23:59:59",
+      "original": "2026/12/16 23:59:59",
       "basis": "quote",
       "evidence": [
         {
           "url": "https://www.aidea-web.tw/topic/3c8ec48b-0dff-4b14-9b5e-d91bbb98c699",
-          "quote": "2026/12/16 23:59:59 報告與程式碼上傳期間"
+          "quote": "2026/12/09 00:00:00–2026/12/16 23:59:59 報告與程式碼上傳期間"
         }
       ]
     },
@@ -119,31 +131,17 @@
           "quote": "2027/01/13 公布最終名次"
         }
       ]
-    },
-    {
-      "kind": "other",
-      "label": "頒獎典禮（暫定）",
-      "date": null,
-      "time": null,
-      "original": "2027年3月",
-      "basis": "quote",
-      "evidence": [
-        {
-          "url": "https://www.aidea-web.tw/topic/3c8ec48b-0dff-4b14-9b5e-d91bbb98c699",
-          "quote": "2027年3月 頒獎典禮(暫定)"
-        }
-      ]
     }
   ],
   "deliverables": [
     {
       "stage": "結果提交",
-      "what": "Testing set 預測結果（瑕疵位置多邊形區域及瑕疵根因文字說明），每日曆日最多提交 3 次",
+      "what": "Testing set 預測結果（瑕疵多邊形區域與根因文字說明），每隊每日最多 3 次",
       "how": "online"
     },
     {
       "stage": "文件審查（指定隊伍）",
-      "what": "預測模型說明文件及完整程式碼（含資料前處理、訓練與推論程式、模型權重、參數設定與執行環境，及額外訓練資料說明）",
+      "what": "預測模型說明文件與完整程式碼（資料前處理、訓練及推論程式、模型權重、參數設定與執行環境），及額外使用之資料與資源",
       "how": "online"
     }
   ],
@@ -168,16 +166,32 @@
     ]
   },
   "prizes": {
-    "text": "總獎勵規模暫定新臺幣 300,000 元（限全隊均具中華民國在學學生身分隊伍）：第一名 1 名 100,000 元、第二名 1 名 50,000 元、第三名 1 名 30,000 元、優等 2 名各 15,000 元、佳作 5 名各 8,000 元、評審特別獎 1 名價值 50,000 元國網 GPU 運算資源；前 15 名學生隊伍獲頒教育部獎狀，前 25% 且高於 Baseline 隊伍（含社會人士組）獲頒主辦單位獎狀。",
+    "text": "第一名 1 名新臺幣 100,000 元、第二名 1 名 50,000 元、第三名 1 名 30,000 元、優等 2 名 15,000 元、佳作 5 名 8,000 元、評審特別獎 1 名價值 50,000 元之國網 GPU 運算資源，限全隊均為學生之隊伍；最終排名前 15 名之學生隊伍獲教育部獎狀；前 25% 且高於 Baseline 之隊伍（含社會人士組）得獲主辦單位獎狀。",
     "basis": "quote",
     "evidence": [
       {
         "url": "https://www.aidea-web.tw/topic/3c8ec48b-0dff-4b14-9b5e-d91bbb98c699",
-        "quote": "競賽總獎勵規模暫定為新臺幣300,000元（含國網 GPU 運算資源）；實際名額、形式及金額以正式公告與評審委員會決議為準。"
+        "quote": "第一名 1名 新臺幣100,000元"
       },
       {
         "url": "https://www.aidea-web.tw/topic/3c8ec48b-0dff-4b14-9b5e-d91bbb98c699",
-        "quote": "第一名 1名 新臺幣100,000元"
+        "quote": "第二名 1名 新臺幣50,000元"
+      },
+      {
+        "url": "https://www.aidea-web.tw/topic/3c8ec48b-0dff-4b14-9b5e-d91bbb98c699",
+        "quote": "第三名 1名 新臺幣30,000元"
+      },
+      {
+        "url": "https://www.aidea-web.tw/topic/3c8ec48b-0dff-4b14-9b5e-d91bbb98c699",
+        "quote": "優等 2名 新臺幣15,000元"
+      },
+      {
+        "url": "https://www.aidea-web.tw/topic/3c8ec48b-0dff-4b14-9b5e-d91bbb98c699",
+        "quote": "佳作 5名 新臺幣8,000元"
+      },
+      {
+        "url": "https://www.aidea-web.tw/topic/3c8ec48b-0dff-4b14-9b5e-d91bbb98c699",
+        "quote": "評審特別獎 1名 提供價值新臺幣50,000元之國網 GPU 運算資源"
       },
       {
         "url": "https://www.aidea-web.tw/topic/3c8ec48b-0dff-4b14-9b5e-d91bbb98c699",
@@ -186,6 +200,10 @@
       {
         "url": "https://www.aidea-web.tw/topic/3c8ec48b-0dff-4b14-9b5e-d91bbb98c699",
         "quote": "名次位於前 25% 且成績高於 Baseline 之隊伍（含社會人士組），得獲頒主辦單位發給之獎狀。"
+      },
+      {
+        "url": "https://www.aidea-web.tw/topic/3c8ec48b-0dff-4b14-9b5e-d91bbb98c699",
+        "quote": "本競賽獎金及其他實質獎勵（含國網 GPU 運算資源）之敘獎資格，以報名時全隊均具中華民國在學學生身分者為限，並須於領獎時檢附證明。"
       }
     ]
   },
@@ -195,7 +213,7 @@
     "evidence": [
       {
         "url": "https://www.aidea-web.tw/topic/3c8ec48b-0dff-4b14-9b5e-d91bbb98c699",
-        "quote": "本競賽以主辦單位提供之太陽能板可見光與紅外線影像資料集為基礎，要求參賽隊伍開發可同時執行瑕疵定位及根因文字分析之人工智慧系統。"
+        "quote": "要求參賽隊伍開發可同時執行瑕疵定位及根因文字分析之人工智慧系統。"
       }
     ]
   },
@@ -206,28 +224,24 @@
   },
   "found_via": [
     {
-      "name": "AIdea 議題頁",
-      "url": "https://www.aidea-web.tw/topic/3c8ec48b-0dff-4b14-9b5e-d91bbb98c699"
-    },
-    {
-      "name": "AI CUP 2026 競賽頁",
-      "url": "https://www.aicup.tw/ai-cup-2026-competition"
+      "name": "AI CUP",
+      "url": "https://www.aicup.tw/post/ai-cup-2026-%E7%A7%8B%E5%AD%A3%E8%B3%BD%E7%AB%B6%E8%B3%BD%E4%B8%BB%E9%A1%8C%E6%90%B6%E5%85%88%E5%85%AC%E9%96%8B%EF%BC%81"
     }
   ],
   "verification": {
-    "last_verified": "2026-11-30",
-    "method": "dual",
-    "unread": [],
+    "last_verified": "2026-12-01",
+    "method": "single",
+    "unread": [
+      "官方 evaluation kit（評測程式）"
+    ],
     "note": null,
     "readers": [
-      "gemini-4-hydrogen-medium",
-      "gpt-6.1-sol"
+      "claude-opus-5-5"
     ]
   },
   "first_seen": "2026-11-20",
-  "updated": "2026-11-21",
-  "conflict": "活動時間表仍列報名期間至 2026/11/16 23:59:59，惟 2026/11/02 延長通知公告及頁面頂端均載明延長至 11 月 30 日 23:59:59。",
-  "level": "verified",
+  "updated": "2026-12-01",
+  "level": "checked",
   "url": "https://yuanaruru.com/tw-hs-contests/contests/2026-aicup-solar-defect/",
   "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2026-aicup-solar-defect.md"
 }

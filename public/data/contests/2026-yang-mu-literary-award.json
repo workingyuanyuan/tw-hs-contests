@@ -1,0 +1,270 @@
+{
+  "schema": 1,
+  "id": "2026-yang-mu-literary-award",
+  "title": "第十三屆楊牧文學獎",
+  "edition": "第十三屆",
+  "summary": "國高中生寫現代詩或評論楊牧詩作，45 歲以下國民投詩作，大專教師與碩博士生投楊牧研究論著。",
+  "organizers": [
+    {
+      "name": "楊牧文學講座基金",
+      "role": "主辦"
+    },
+    {
+      "name": "楊牧文學研究中心",
+      "role": "主辦"
+    },
+    {
+      "name": "國立東華大學人文社會科學學院",
+      "role": "指導"
+    }
+  ],
+  "categories": [
+    "語文與寫作"
+  ],
+  "eligibility": {
+    "levels": [
+      "國中",
+      "高中",
+      "大專",
+      "社會人士"
+    ],
+    "division": "mixed",
+    "regions": [
+      "全國"
+    ],
+    "nomination": "none",
+    "team_min": null,
+    "team_max": null,
+    "teacher": "unknown",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.hgsh.hc.edu.tw/view-doc/28/第十三屆楊牧文學獎.pdf",
+        "quote": "15 歲（含）到 18 歲（含）之中華民國國民，且為就學中之國民中學、高級中學學生。"
+      },
+      {
+        "url": "https://www.hgsh.hc.edu.tw/view-doc/28/第十三屆楊牧文學獎.pdf",
+        "quote": "45 歲（含）以下之中華民國國民，或於臺灣地區大專院校就學中之學生。"
+      },
+      {
+        "url": "https://www.hgsh.hc.edu.tw/view-doc/28/第十三屆楊牧文學獎.pdf",
+        "quote": "1. 任職於臺灣各大專院校之專兼任教師。"
+      },
+      {
+        "url": "https://www.hgsh.hc.edu.tw/view-doc/28/第十三屆楊牧文學獎.pdf",
+        "quote": "2. 就讀於臺灣各大學文史哲科系之碩博士生。"
+      },
+      {
+        "url": "https://www.hgsh.hc.edu.tw/view-doc/28/第十三屆楊牧文學獎.pdf",
+        "quote": "自行投稿：尚未出版之現代詩作品 40-80 首為主。"
+      }
+    ]
+  },
+  "dates": [
+    {
+      "kind": "submission_deadline",
+      "label": "徵件截止（線上報名及紙本郵寄，郵戳為憑）",
+      "date": "2026-10-30",
+      "time": null,
+      "original": "115年10月30日（星期五）",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.mlaivs.mlc.edu.tw/ischool/public/news_view/show.php?nid=25937",
+          "quote": "三、本案徵文收件截止日為115年10月30日（星期五）止。"
+        },
+        {
+          "url": "https://www.hgsh.hc.edu.tw/view-doc/28/第十三屆楊牧文學獎.pdf",
+          "quote": "徵獎於 10月 30 日截止，隔年 2 月底公告、3月中旬頒獎。"
+        }
+      ]
+    },
+    {
+      "kind": "result_announcement",
+      "label": "公告得獎名單",
+      "date": null,
+      "time": null,
+      "original": "隔年 2 月底",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.hgsh.hc.edu.tw/view-doc/28/第十三屆楊牧文學獎.pdf",
+          "quote": "徵獎於 10月 30 日截止，隔年 2 月底公告、3月中旬頒獎。"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "頒獎",
+      "date": null,
+      "time": null,
+      "original": "3月中旬",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.hgsh.hc.edu.tw/view-doc/28/第十三屆楊牧文學獎.pdf",
+          "quote": "徵獎於 10月 30 日截止，隔年 2 月底公告、3月中旬頒獎。"
+        }
+      ]
+    }
+  ],
+  "deliverables": [
+    {
+      "stage": "青春組─詩創作（線上報名）",
+      "what": "尚未出版及發表之現代詩 2 首（兩首合計 60 行內）的 word 及未鎖碼 PDF 檔，與簽填之報名表、身分證件黏貼表、切結書合併掃描檔，以電子郵件寄送",
+      "how": "online"
+    },
+    {
+      "stage": "青春組─詩評論（線上報名）",
+      "what": "評論楊牧詩作（詩集或單篇）之未出版、發表單篇評論，3,000 字內，word 及未鎖碼 PDF 檔與報名表件掃描檔，以電子郵件寄送",
+      "how": "online"
+    },
+    {
+      "stage": "青春組（紙本郵寄）",
+      "what": "應選資料（報名表、貼有身分證及加蓋 115-1 學期註冊章學生證影本之黏貼表、切結書）及作品一式四份",
+      "how": "mail"
+    },
+    {
+      "stage": "楊牧詩獎（線上報名）",
+      "what": "現代詩作品 40-80 首（自行投稿限未出版；專家推薦可為 2024-2025 年已出版詩集）的 word 及未鎖碼 PDF 檔與報名表件掃描檔",
+      "how": "online"
+    },
+    {
+      "stage": "楊牧詩獎（紙本郵寄）",
+      "what": "應選資料及作品一式四份",
+      "how": "mail"
+    },
+    {
+      "stage": "楊牧研究論著獎（線上報名）",
+      "what": "2024-10-01 至 2026-10-30 發表、出版之楊牧學相關期刊論文、專書或通過口試之碩博士論文的 word 及未鎖碼 PDF 檔與報名表件掃描檔",
+      "how": "online"
+    },
+    {
+      "stage": "楊牧研究論著獎（紙本郵寄）",
+      "what": "應選資料及作品一式三份",
+      "how": "mail"
+    }
+  ],
+  "attendance": {
+    "value": "none",
+    "where": null,
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://www.hgsh.hc.edu.tw/view-doc/28/第十三屆楊牧文學獎.pdf"
+      }
+    ]
+  },
+  "fee": {
+    "value": "none",
+    "amount": null,
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://www.hgsh.hc.edu.tw/view-doc/28/第十三屆楊牧文學獎.pdf"
+      }
+    ]
+  },
+  "prizes": {
+    "text": "楊牧詩獎 1～3 名，每名 200,000 元（含稅）及獎章；楊牧研究論著獎教師組專書 1 名 50,000 元、期刊及專章 2 名各 20,000 元，學生組博士論文 1 名 50,000 元、碩士論文 2 名各 25,000 元，皆附獎牌；青春組詩創作獎、詩評論獎各以 3 名為原則，每名 15,000 元（含稅）及獎牌。各獎項得從缺或增補。",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.hgsh.hc.edu.tw/view-doc/28/第十三屆楊牧文學獎.pdf",
+        "quote": "獎額 1～3 名，每名新台幣 200,000元整(含稅)。"
+      },
+      {
+        "url": "https://www.hgsh.hc.edu.tw/view-doc/28/第十三屆楊牧文學獎.pdf",
+        "quote": "經評審議決後頒發獎金新台幣200,000 元整、獎章乙枚。"
+      },
+      {
+        "url": "https://www.hgsh.hc.edu.tw/view-doc/28/第十三屆楊牧文學獎.pdf",
+        "quote": "(1) 專書一名，每名獎金新台幣 50,000 元整、獎牌乙座。"
+      },
+      {
+        "url": "https://www.hgsh.hc.edu.tw/view-doc/28/第十三屆楊牧文學獎.pdf",
+        "quote": "(2) 期刊及專章二名，每名新台幣 20,000 元整、獎牌乙座。"
+      },
+      {
+        "url": "https://www.hgsh.hc.edu.tw/view-doc/28/第十三屆楊牧文學獎.pdf",
+        "quote": "(3) 博士論文一名，每名獎金新台幣 50,000 元整、獎牌乙座。"
+      },
+      {
+        "url": "https://www.hgsh.hc.edu.tw/view-doc/28/第十三屆楊牧文學獎.pdf",
+        "quote": "(4) 碩士論文二名，每名獎金新台幣 25,000 元整、獎牌乙座。"
+      },
+      {
+        "url": "https://www.hgsh.hc.edu.tw/view-doc/28/第十三屆楊牧文學獎.pdf",
+        "quote": "以 3 名為原則。每名新台幣 15,000 元整(含稅)。"
+      },
+      {
+        "url": "https://www.hgsh.hc.edu.tw/view-doc/28/第十三屆楊牧文學獎.pdf",
+        "quote": "自參賽作品中挑選優秀之詩作三名，經評審議決後頒發獎金新台幣 15,000 元整、獎牌乙座。"
+      },
+      {
+        "url": "https://www.hgsh.hc.edu.tw/view-doc/28/第十三屆楊牧文學獎.pdf",
+        "quote": "(五)以上獎項得經甄審委員會決議從缺或增補。"
+      }
+    ]
+  },
+  "ai_policy": {
+    "value": "restricted",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.hgsh.hc.edu.tw/view-doc/28/第十三屆楊牧文學獎.pdf",
+        "quote": "嚴禁使用AI工具進行投稿文本之生成、改寫或潤飾。"
+      },
+      {
+        "url": "https://www.hgsh.hc.edu.tw/view-doc/28/第十三屆楊牧文學獎.pdf",
+        "quote": "凡於創作過程中參考或輔助使用AI工具者，參賽者得於投稿時主動揭露其人機共作之範疇與方式，由主辦單位與評審委員會綜合評定。"
+      }
+    ]
+  },
+  "links": {
+    "official": "https://yangmulibrary.com.tw/events.php",
+    "rules": [
+      {
+        "title": "第十三屆楊牧文學獎施行辦法及簡章（PDF）",
+        "url": "https://www.hgsh.hc.edu.tw/view-doc/28/第十三屆楊牧文學獎.pdf"
+      }
+    ],
+    "registration": null
+  },
+  "found_via": [
+    {
+      "name": "苗栗高中 學生校外營隊、活動、比賽",
+      "url": "https://www.mlsh.mlc.edu.tw/ischool/public/news_view/show.php?nid=27540"
+    },
+    {
+      "name": "新竹高商 消息公佈欄",
+      "url": "https://www.hccvs.hc.edu.tw/ischool/public/news_view/show.php?nid=26064"
+    },
+    {
+      "name": "苗栗農工 處室公告",
+      "url": "https://www.mlaivs.mlc.edu.tw/ischool/public/news_view/show.php?nid=25937"
+    },
+    {
+      "name": "新竹女中 活動研習",
+      "url": "https://www.hgsh.hc.edu.tw/news/%e7%ac%ac%e5%8d%81%e4%b8%89%e5%b1%86%e6%a5%8a%e7%89%a7%e6%96%87%e5%ad%b8%e7%8d%8e/"
+    }
+  ],
+  "verification": {
+    "last_verified": "2026-12-01",
+    "method": "single",
+    "unread": [
+      "報名表",
+      "身分證件黏貼表",
+      "切結書"
+    ],
+    "note": null,
+    "readers": [
+      "claude-opus-5-5"
+    ]
+  },
+  "first_seen": "2026-11-24",
+  "updated": "2026-12-01",
+  "level": "checked",
+  "url": "https://yuanaruru.com/tw-hs-contests/contests/2026-yang-mu-literary-award/",
+  "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2026-yang-mu-literary-award.md"
+}

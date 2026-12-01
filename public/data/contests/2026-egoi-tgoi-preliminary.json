@@ -1,0 +1,256 @@
+{
+  "schema": 1,
+  "id": "2026-egoi-tgoi-preliminary",
+  "title": "2027年歐洲女子資訊奧林匹亞競賽選訓營初選",
+  "edition": "2027",
+  "summary": "符合資格的女學生參加 C++ 程式設計上機測驗，爭取 EGOI 選訓營名額。",
+  "organizers": [
+    {
+      "name": "教育部",
+      "role": "指導"
+    },
+    {
+      "name": "國立臺灣師範大學資訊工程學系",
+      "role": "承辦"
+    }
+  ],
+  "categories": [
+    "資訊與 AI"
+  ],
+  "eligibility": {
+    "levels": [
+      "國小",
+      "國中",
+      "高中",
+      "高職"
+    ],
+    "division": "mixed",
+    "regions": [
+      "全國"
+    ],
+    "nomination": "school",
+    "team_min": 1,
+    "team_max": 1,
+    "teacher": "unknown",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://dlsh.tc.edu.tw/p/406-1068-654106,r2145.php",
+        "quote": "參加初選及選訓營者，須具有我國國籍，且為我國高級中等以下教育階段之生理性別女性學生，並符合當年度歐洲女子資訊奧林匹亞競賽參賽資格，包括就學及年齡等規定。"
+      },
+      {
+        "url": "https://dlsh.tc.edu.tw/p/406-1068-654106,r2145.php",
+        "quote": "報名參加初選者須符合下列條件之一，APCS程式設計實作題達二級分或曾參加115學年度「普通型高級中等學校資訊學科能力競賽」全國決賽，並提供相關證明文件。"
+      },
+      {
+        "url": "https://dlsh.tc.edu.tw/p/406-1068-654106,r2145.php",
+        "quote": "學生應由就讀學校於各學科選訓計畫規定期間內，向承辦大學或機構報名。"
+      },
+      {
+        "url": "https://tpmso.k12ea.gov.tw/toi/index.php/2026/11/24/9818/",
+        "quote": "初選錄取以25名為原則，高一(含9年級以下)、高二、高三各年級最多先取前四名，其餘名額再依總成績擇優錄取。"
+      }
+    ]
+  },
+  "dates": [
+    {
+      "kind": "registration_deadline",
+      "label": "初選報名截止",
+      "date": "2026-12-23",
+      "time": "18:00",
+      "original": "2026年12月1日(星期二) 至 2026年12月23日(星期三)18:00止",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://tpmso.k12ea.gov.tw/toi/index.php/2026/11/24/9818/",
+          "quote": "三、報名期間：2026年12月1日(星期二) 至 2026年12月23日(星期三)18:00止"
+        },
+        {
+          "url": "https://dlsh.tc.edu.tw/p/406-1068-654106,r2145.php",
+          "quote": "報名期間自2026年12月1日（星期二）至2026年12月23日（星期三），逾期不予受理。"
+        }
+      ]
+    },
+    {
+      "kind": "final_event",
+      "label": "初選上機實測",
+      "date": "2027-01-09",
+      "time": "14:00",
+      "original": "2027年1月9日(星期六) 上機實測 14:00~17:00",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://tpmso.k12ea.gov.tw/toi/index.php/2026/11/24/9818/",
+          "quote": "四、初選日期：2027年1月9日(星期六)"
+        },
+        {
+          "url": "https://tpmso.k12ea.gov.tw/toi/index.php/2026/11/24/9818/",
+          "quote": "上機實測 14:00~17:00"
+        }
+      ]
+    }
+  ],
+  "deliverables": [
+    {
+      "stage": "報名",
+      "what": "經金鑰加密的學生報名表，以及 APCS 成績證明或資訊學科能力競賽全國決賽參與證明",
+      "how": "online"
+    },
+    {
+      "stage": "初選",
+      "what": "3 小時程式設計上機實測，限用 C++",
+      "how": "onsite"
+    }
+  ],
+  "attendance": {
+    "value": "all",
+    "where": "國立臺灣師範大學、國立彰化師範大學進德校區、國立高雄大學（三考區擇一）",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://tpmso.k12ea.gov.tw/toi/index.php/2026/11/24/9818/",
+        "quote": "北部：國立臺灣師範大學 (考區代碼 TP)"
+      },
+      {
+        "url": "https://tpmso.k12ea.gov.tw/toi/index.php/2026/11/24/9818/",
+        "quote": "中部：國立彰化師範大學進德校區 (考區代碼 CH)"
+      },
+      {
+        "url": "https://tpmso.k12ea.gov.tw/toi/index.php/2026/11/24/9818/",
+        "quote": "南部：國立高雄大學 (考區代碼 KH)"
+      }
+    ]
+  },
+  "fee": {
+    "value": "none",
+    "amount": null,
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://dlsh.tc.edu.tw/p/406-1068-654106,r2145.php"
+      },
+      {
+        "url": "https://tpmso.k12ea.gov.tw/toi/index.php/2026/11/24/9818/"
+      },
+      {
+        "url": "https://www.fg.tp.edu.tw/view-doc/26/TGOI初選報名流程.pdf"
+      }
+    ]
+  },
+  "prizes": {
+    "text": "初選錄取以 25 名為原則，進入選訓營；高一（含 9 年級以下）、高二、高三各年級最多先取前四名，其餘名額依總成績擇優錄取。學生另收到成績證明。",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://tpmso.k12ea.gov.tw/toi/index.php/2026/11/24/9818/",
+        "quote": "初選錄取以25名為原則，高一(含9年級以下)、高二、高三各年級最多先取前四名，其餘名額再依總成績擇優錄取。"
+      },
+      {
+        "url": "https://tpmso.k12ea.gov.tw/toi/index.php/2026/11/24/9818/",
+        "quote": "透過辦理初選，遴選具潛力的學生參與後續培訓，以選拔出優秀選手代表我國參加EGOI。"
+      },
+      {
+        "url": "https://www.fg.tp.edu.tw/view-doc/26/TGOI初選報名流程.pdf",
+        "quote": "用來寄發通知單及成績證明給學生"
+      }
+    ]
+  },
+  "ai_policy": {
+    "value": "not_mentioned",
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://dlsh.tc.edu.tw/p/406-1068-654106,r2145.php"
+      },
+      {
+        "url": "https://tpmso.k12ea.gov.tw/toi/index.php/2026/11/24/9818/"
+      },
+      {
+        "url": "https://www.fg.tp.edu.tw/view-doc/26/TGOI初選報名流程.pdf"
+      }
+    ]
+  },
+  "links": {
+    "official": "https://tpmso.k12ea.gov.tw/toi/index.php/2026/11/24/9818/",
+    "rules": [
+      {
+        "title": "TGOI初選報名流程說明",
+        "url": "https://tpmso.k12ea.gov.tw/toi/wp-content/uploads/2026/11/TGOI初選報名說明_1151120.pdf"
+      },
+      {
+        "title": "EGOI代表隊遴選作業要點",
+        "url": "https://tpmso.k12ea.gov.tw/toi/index.php/egoi/"
+      }
+    ],
+    "registration": null
+  },
+  "found_via": [
+    {
+      "name": "新竹高商 消息公佈欄",
+      "url": "https://www.hccvs.hc.edu.tw/ischool/public/news_view/show.php?nid=26796"
+    },
+    {
+      "name": "大里高中 校外活動與競賽",
+      "url": "https://dlsh.tc.edu.tw/p/406-1068-654106,r2145.php"
+    },
+    {
+      "name": "南投高中 最新消息",
+      "url": "https://www.ntsh.ntct.edu.tw/ischool/public/news_view/show.php?nid=23504"
+    },
+    {
+      "name": "大安高工 競賽資訊",
+      "url": "https://www.taivs.tp.edu.tw/content?a=T0RESVRYcFpNMDFVUlhwTmVrRTkwa0ZSUEZ6YTY1RWUwc0dWaW50ZWx5"
+    },
+    {
+      "name": "錦和高中 學生競賽",
+      "url": "https://www.jhsh.ntpc.edu.tw/p/406-1000-21457,r51.php?Lang=zh-tw"
+    },
+    {
+      "name": "大同高中 學生競賽活動",
+      "url": "https://www.ttsh.tp.edu.tw/news/%e3%80%8c2027%e5%b9%b4%e6%ad%90%e6%b4%b2%e5%a5%b3%e5%ad%90%e8%b3%87%e8%a8%8a%e5%a5%a7%e6%9e%97%e5%8c%b9%e4%ba%9e%e7%ab%b6%e8%b3%bd%e9%81%b8%e8%a8%93%e7%87%9f%e3%80%8d%e5%88%9d%e9%81%b8/"
+    },
+    {
+      "name": "斗六高中 營隊研習競賽",
+      "url": "https://www.tlsh.ylc.edu.tw/2026/12/01/69645/"
+    },
+    {
+      "name": "北一女中 最新消息",
+      "url": "https://www.fg.tp.edu.tw/news/%e3%80%90%e7%ab%b6%e8%b3%bd%e8%a8%8a%e6%81%af%e3%80%912027%e5%b9%b4%e6%ad%90%e6%b4%b2%e5%a5%b3%e5%ad%90%e8%b3%87%e8%a8%8a%e5%a5%a7%e6%9e%97%e5%8c%b9%e4%ba%9e%e7%ab%b6%e8%b3%bd%e9%81%b8%e8%a8%93/"
+    },
+    {
+      "name": "高雄高工 競賽公告",
+      "url": "https://www.ksvs.kh.edu.tw/v4/cpsub/article.php?id=12805"
+    },
+    {
+      "name": "暨大附中 學生研習與競賽活動",
+      "url": "https://www.pshs.ntct.edu.tw/ischool/public/news_view/show.php?nid=34202"
+    },
+    {
+      "name": "臺南女中 學生競賽",
+      "url": "https://www.tngs.tn.edu.tw/2026/11/30/2027%e5%b9%b4%e6%ad%90%e6%b4%b2%e5%a5%b3%e5%ad%90%e8%b3%87%e8%a8%8a%e5%a5%a7%e6%9e%97%e5%8c%b9%e4%ba%9e%e7%ab%b6%e8%b3%bd%e9%81%b8%e8%a8%93%e7%87%9f/"
+    },
+    {
+      "name": "新竹女中 活動研習",
+      "url": "https://www.hgsh.hc.edu.tw/news/2027%e5%b9%b4%e6%ad%90%e6%b4%b2%e5%a5%b3%e5%ad%90%e8%b3%87%e8%a8%8a%e5%a5%a7%e6%9e%97%e5%8c%b9%e4%ba%9e%e7%ab%b6%e8%b3%bdegoi%e5%88%9d%e9%81%b8-%e6%a0%a1%e5%85%a7%e5%9c%98%e9%ab%94%e5%a0%b1%e5%90%8d/"
+    }
+  ],
+  "verification": {
+    "last_verified": "2026-12-01",
+    "method": "dual",
+    "unread": [
+      "歐洲女子資訊奧林匹亞競賽國家代表隊遴選作業要點",
+      "聯絡人註冊表",
+      "學生報名表"
+    ],
+    "note": null,
+    "readers": [
+      "claude-opus-5-5",
+      "claude-opus-5-5"
+    ]
+  },
+  "first_seen": "2026-11-30",
+  "updated": "2026-12-01",
+  "level": "verified",
+  "url": "https://yuanaruru.com/tw-hs-contests/contests/2026-egoi-tgoi-preliminary/",
+  "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2026-egoi-tgoi-preliminary.md"
+}

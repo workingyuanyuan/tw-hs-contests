@@ -1,0 +1,128 @@
+{
+  "schema": 1,
+  "id": "2026-naer-stv-campus-microfilm",
+  "title": "115年度愛學網「教師創意教案」、「校園微電影」競賽",
+  "edition": "115年度",
+  "summary": "5 至 12 年級學生以社會情緒學習為主題，創作校園微電影參賽。",
+  "organizers": [
+    {
+      "name": "國教院",
+      "role": "主辦"
+    }
+  ],
+  "categories": [
+    "影音"
+  ],
+  "eligibility": {
+    "levels": [
+      "國小",
+      "國中",
+      "高中",
+      "高職"
+    ],
+    "division": "separate",
+    "regions": [
+      "全國"
+    ],
+    "nomination": "unknown",
+    "team_min": null,
+    "team_max": null,
+    "teacher": "unknown",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.tlsh.ylc.edu.tw/2026/02/12/60323/",
+        "quote": "１、參賽對象：為5-12年級學生。"
+      },
+      {
+        "url": "https://www.tlsh.ylc.edu.tw/2026/02/12/60323/",
+        "quote": "(２)高中組（10-12年級學生）。"
+      }
+    ]
+  },
+  "dates": [
+    {
+      "kind": "submission_deadline",
+      "label": "線上報名及上傳作品截止（預計）",
+      "date": "2026-08-31",
+      "time": null,
+      "original": "115年8月31日",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.tlsh.ylc.edu.tw/2026/02/12/60323/",
+          "quote": "本系列競賽活動採線上報名及上傳作品方式辦理，預計開放收件期間為115年6月15日起至115年8月31日止"
+        }
+      ]
+    }
+  ],
+  "deliverables": [
+    {
+      "stage": "收件",
+      "what": "微電影作品，以真實校園情境進行故事化表達",
+      "how": "online"
+    }
+  ],
+  "attendance": {
+    "value": "unknown",
+    "where": null,
+    "basis": "unread",
+    "evidence": []
+  },
+  "fee": {
+    "value": "unknown",
+    "amount": null,
+    "basis": "unread",
+    "evidence": []
+  },
+  "prizes": {
+    "text": "校園微電影（商品禮券）：特優 1 名 1 萬 5,000 元、優等 1 名 1 萬元、甲等 6,000 元 1 名、佳作 10 名各 3,000 元；線上投票最高票者獲最佳人氣獎（各組 1 名，共 2 名）。",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.tlsh.ylc.edu.tw/2026/02/12/60323/",
+        "quote": "４、獎額：特優1萬5,000元(1名)、優等1萬元(1名)、甲等6,000元(1名)、佳作3,000元(10名)。"
+      },
+      {
+        "url": "https://www.tlsh.ylc.edu.tw/2026/02/12/60323/",
+        "quote": "５、最佳人氣獎：經由線上投票，最高票者獲最佳人氣獎（各組1名，共2名）。"
+      },
+      {
+        "url": "https://www.tlsh.ylc.edu.tw/2026/02/12/60323/",
+        "quote": "特優新臺幣（商品禮券，下同）4萬元（1名）"
+      }
+    ]
+  },
+  "ai_policy": {
+    "value": "unknown",
+    "basis": "unread",
+    "evidence": []
+  },
+  "links": {
+    "official": null,
+    "rules": [],
+    "registration": null
+  },
+  "found_via": [
+    {
+      "name": "斗六高中 營隊研習競賽",
+      "url": "https://www.tlsh.ylc.edu.tw/2026/02/12/60323/"
+    }
+  ],
+  "verification": {
+    "last_verified": "2026-12-01",
+    "method": "single",
+    "unread": [
+      "愛學網首頁公告之競賽訊息"
+    ],
+    "note": null,
+    "readers": [
+      "claude-opus-5-5"
+    ]
+  },
+  "first_seen": "2026-11-24",
+  "updated": "2026-12-01",
+  "level": "checked",
+  "url": "https://yuanaruru.com/tw-hs-contests/contests/2026-naer-stv-campus-microfilm/",
+  "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2026-naer-stv-campus-microfilm.md"
+}

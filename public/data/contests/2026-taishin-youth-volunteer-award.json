@@ -1,0 +1,233 @@
+{
+  "schema": 1,
+  "id": "2026-taishin-youth-volunteer-award",
+  "title": "台新青少年志工菁英獎",
+  "edition": "第27屆",
+  "summary": "國中、高中職、五專學生或學生社團以參與社會服務、公益活動的事蹟參選志工獎項。",
+  "organizers": [
+    {
+      "name": "台新青少年基金會",
+      "role": "主辦"
+    },
+    {
+      "name": "中華民國童軍文教基金會",
+      "role": "主辦"
+    },
+    {
+      "name": "教育部",
+      "role": "指導"
+    },
+    {
+      "name": "衛生福利部",
+      "role": "指導"
+    },
+    {
+      "name": "各縣市政府",
+      "role": "指導"
+    }
+  ],
+  "categories": [
+    "社會人文"
+  ],
+  "eligibility": {
+    "levels": [
+      "國中",
+      "高中",
+      "高職",
+      "五專"
+    ],
+    "division": "mixed",
+    "regions": [
+      "全國"
+    ],
+    "nomination": "none",
+    "team_min": null,
+    "team_max": null,
+    "teacher": "unknown",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.taishinyouth.org.tw/download/2026_Method.pdf",
+        "quote": "居住在臺灣且目前就讀於國內各級立案之國中、高中/職、五專或已向政府立案之同階段實驗教育學校1 至3 年級之在學學生。"
+      },
+      {
+        "url": "https://www.taishinyouth.org.tw/download/2026_Method.pdf",
+        "quote": "社團成員以國中、高中/職、五專或已向政府立案之同階段實驗教育學校1 至3 年級之在學學生為限。"
+      },
+      {
+        "url": "https://www.taishinyouth.org.tw/apply2.php",
+        "quote": "同一社團請由1名代表報名社團獎，惟該社團成員仍可個別報名個人獎項。"
+      },
+      {
+        "url": "https://www.taishinyouth.org.tw/download/2026_Method.pdf",
+        "quote": "為響應永續愛地球，本活動全面無紙化，採取線上報名方式，不需再寄回報名表。"
+      }
+    ]
+  },
+  "dates": [
+    {
+      "kind": "registration_deadline",
+      "label": "線上報名截止",
+      "date": "2026-10-31",
+      "time": "24:00",
+      "original": "2026 年9 月1 日至2026 年10 月31 日24:00止",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.taishinyouth.org.tw/download/2026_Method.pdf",
+          "quote": "報名期間：2026 年9 月1 日至2026 年10 月31 日24:00止。"
+        },
+        {
+          "url": "https://www.taishinyouth.org.tw/2026apply",
+          "quote": "（線上報名時間至10月31日24:00止）"
+        }
+      ]
+    },
+    {
+      "kind": "result_announcement",
+      "label": "獎項公佈（2027 年 1 月下旬）",
+      "date": null,
+      "time": null,
+      "original": "2027 年1 月下旬",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.taishinyouth.org.tw/download/2026_Method.pdf",
+          "quote": "獎項公佈：2027 年1 月下旬(以實際公佈時間為準)。"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "表揚典禮（2027 年 3 月，臺北市）",
+      "date": null,
+      "time": null,
+      "original": "2027 年3 月",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.taishinyouth.org.tw/download/2026_Method.pdf",
+          "quote": "表揚典禮：2027 年3 月於臺北市舉辦(實際地點及日期將另行通知)。"
+        }
+      ]
+    }
+  ],
+  "deliverables": [
+    {
+      "stage": "報名",
+      "what": "個人或社團的報名文件，載明服務事蹟",
+      "how": "online"
+    },
+    {
+      "stage": "第二階段複審（個人志工菁英獎）",
+      "what": "線上視訊面談",
+      "how": "online"
+    }
+  ],
+  "attendance": {
+    "value": "finalists",
+    "where": "線上視訊面談",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.taishinyouth.org.tw/download/2026_Method.pdf",
+        "quote": "2.二階段複審：第一階段區域評審及第二階段線上視訊面談。"
+      }
+    ]
+  },
+  "fee": {
+    "value": "none",
+    "amount": null,
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://www.taishinyouth.org.tw/download/2026_Method.pdf"
+      },
+      {
+        "url": "https://www.taishinyouth.org.tw/apply2.php"
+      },
+      {
+        "url": "https://www.taishinyouth.org.tw/2026apply"
+      }
+    ]
+  },
+  "prizes": {
+    "text": "個人：服務獎（名額不等）獎狀；奉獻獎 120 名，獎狀、獎章；傑出志工獎 20 名、全國菁英獎 8-9 名、親善大使獎 1-2 名（由全國菁英獎中選拔），主辦單位分別捐贈 1 萬、2 萬、5 萬元予得主指定之立案公益團體/機構，並頒獎狀、獎章及受邀參與次年度三天兩夜交流活動暨表揚典禮。社團：社團服務獎（名額不等）獎狀；社團影響力獎 3 名，主辦單位捐贈 2 萬元予得獎社團並頒榮譽獎座。",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.taishinyouth.org.tw/download/2026_Method.pdf",
+        "quote": "奉獻獎 \n獎狀乙紙、獎章乙個。 \n120 名"
+      },
+      {
+        "url": "https://www.taishinyouth.org.tw/download/2026_Method.pdf",
+        "quote": "主辦單位捐贈1 萬元予其指定\n之立案登記公益團體/機構。"
+      },
+      {
+        "url": "https://www.taishinyouth.org.tw/download/2026_Method.pdf",
+        "quote": "受邀參與次年度三天兩夜交流\n活動資格暨表揚典禮。"
+      },
+      {
+        "url": "https://www.taishinyouth.org.tw/download/2026_Method.pdf",
+        "quote": "主辦單位捐贈2 萬元予其指定\n之立案登記公益團體/機構。"
+      },
+      {
+        "url": "https://www.taishinyouth.org.tw/download/2026_Method.pdf",
+        "quote": "1.主辦單位捐贈5 萬元予其指定之\n立案登記公益團體/機構。"
+      },
+      {
+        "url": "https://www.taishinyouth.org.tw/download/2026_Method.pdf",
+        "quote": "1.主辦單位捐贈2 萬元予得獎社\n團。 \n2.頒發榮譽獎座乙座。 \n3 名"
+      }
+    ]
+  },
+  "ai_policy": {
+    "value": "not_mentioned",
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://www.taishinyouth.org.tw/download/2026_Method.pdf"
+      },
+      {
+        "url": "https://www.taishinyouth.org.tw/apply2.php"
+      },
+      {
+        "url": "https://www.taishinyouth.org.tw/2026apply"
+      }
+    ]
+  },
+  "links": {
+    "official": "https://www.taishinyouth.org.tw/2026apply",
+    "rules": [
+      {
+        "title": "第27屆台新青少年志工菁英獎選拔辦法",
+        "url": "https://www.taishinyouth.org.tw/download/2026_Method.pdf"
+      },
+      {
+        "title": "報名辦法",
+        "url": "https://www.taishinyouth.org.tw/apply2.php"
+      }
+    ],
+    "registration": "https://www.taishinyouth.org.tw/2026apply"
+  },
+  "found_via": [
+    {
+      "name": "大里高中 校外活動與競賽",
+      "url": "https://dlsh.tc.edu.tw/p/406-1068-627683,r2145.php"
+    }
+  ],
+  "verification": {
+    "last_verified": "2026-12-01",
+    "method": "single",
+    "unread": [],
+    "note": null,
+    "readers": [
+      "claude-opus-5-5"
+    ]
+  },
+  "first_seen": "2026-11-25",
+  "updated": "2026-12-01",
+  "level": "checked",
+  "url": "https://yuanaruru.com/tw-hs-contests/contests/2026-taishin-youth-volunteer-award/",
+  "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2026-taishin-youth-volunteer-award.md"
+}

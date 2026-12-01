@@ -1,0 +1,184 @@
+{
+  "schema": 1,
+  "id": "2026-egoi-tw-selection-prelim",
+  "title": "2026年歐洲女子資訊奧林匹亞競賽選訓營初選",
+  "edition": "2026",
+  "summary": "高級中等以下女學生以程式設計解題，爭取進入歐洲女子資訊奧林匹亞競賽選訓決賽營。",
+  "organizers": [
+    {
+      "name": "國立臺灣師範大學",
+      "role": "主辦"
+    }
+  ],
+  "categories": [
+    "資訊與 AI"
+  ],
+  "eligibility": {
+    "levels": [
+      "國小",
+      "國中",
+      "高中",
+      "高職"
+    ],
+    "division": "mixed",
+    "regions": [
+      "全國"
+    ],
+    "nomination": "none",
+    "team_min": null,
+    "team_max": null,
+    "teacher": "unknown",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.chsh.chc.edu.tw/p/406-1009-185459,r70.php?Lang=zh-tw",
+        "quote": "具我國國籍、目前就讀我國高級中等以下教育階段之生理性別女性學生，並符合當年度EGOI參賽資格。"
+      },
+      {
+        "url": "https://www.chsh.chc.edu.tw/p/406-1009-185459,r70.php?Lang=zh-tw",
+        "quote": "APCS程式設計實作題成績達二級分以上"
+      },
+      {
+        "url": "https://www.chsh.chc.edu.tw/p/406-1009-185459,r70.php?Lang=zh-tw",
+        "quote": "114學年度全國資訊學科能力競賽決賽參賽者"
+      },
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/92/pta_210425_1885381_41972.pdf",
+        "quote": "先依年級分別錄取，高一（含9 年級以下）、高二、高三各年級最多先取前四名"
+      },
+      {
+        "url": "https://www.chsh.chc.edu.tw/p/406-1009-185459,r70.php?Lang=zh-tw",
+        "quote": "符合資格者請至教務處設備組報名。"
+      }
+    ]
+  },
+  "dates": [
+    {
+      "kind": "registration_deadline",
+      "label": "國立彰化高級中學學生校內報名截止",
+      "date": "2026-01-08",
+      "time": "12:00",
+      "original": "2026年1月8日(四)12:00截止",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.chsh.chc.edu.tw/p/406-1009-185459,r70.php?Lang=zh-tw",
+          "quote": "一、校內報名期間：2026年1月8日(四)12:00截止"
+        }
+      ]
+    },
+    {
+      "kind": "final_event",
+      "label": "初選上機實測",
+      "date": "2026-01-24",
+      "time": "14:00",
+      "original": "2026年1月24日(星期六)",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.chsh.chc.edu.tw/p/406-1009-185459,r70.php?Lang=zh-tw",
+          "quote": "初選日期：2026年1月24日(星期六)"
+        },
+        {
+          "url": "https://www.chsh.chc.edu.tw/p/406-1009-185459,r70.php?Lang=zh-tw",
+          "quote": "上機實測 14:00~17:00"
+        }
+      ]
+    }
+  ],
+  "deliverables": [
+    {
+      "stage": "初選",
+      "what": "「程式設計實作」上機實測，14:00~17:00",
+      "how": "onsite"
+    }
+  ],
+  "attendance": {
+    "value": "all",
+    "where": null,
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/92/pta_210425_1885381_41972.pdf",
+        "quote": "測驗科目為「程式設計實作」，採取上機實測。"
+      },
+      {
+        "url": "https://www.chsh.chc.edu.tw/p/406-1009-185459,r70.php?Lang=zh-tw",
+        "quote": "報到時間 13:15~13:45"
+      }
+    ]
+  },
+  "fee": {
+    "value": "unknown",
+    "amount": null,
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://www.chsh.chc.edu.tw/p/406-1009-185459,r70.php?Lang=zh-tw"
+      },
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/92/pta_210425_1885381_41972.pdf"
+      }
+    ]
+  },
+  "prizes": {
+    "text": "初選以 25 名為原則擇優錄取進入選訓決賽營；經複選、決選錄取前四名為歐洲女子資訊奧林匹亞競賽國家代表隊選手。",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/92/pta_210425_1885381_41972.pdf",
+        "quote": "初選錄取25 名為原則"
+      },
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/92/pta_210425_1885381_41972.pdf",
+        "quote": "決選錄取前四名為代表隊選手。"
+      }
+    ]
+  },
+  "ai_policy": {
+    "value": "not_mentioned",
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://www.chsh.chc.edu.tw/p/406-1009-185459,r70.php?Lang=zh-tw"
+      },
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/92/pta_210425_1885381_41972.pdf"
+      }
+    ]
+  },
+  "links": {
+    "official": null,
+    "rules": [
+      {
+        "title": "歐洲女子資訊奧林匹亞競賽國家代表隊遴選作業要點",
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/92/pta_210425_1885381_41972.pdf"
+      }
+    ],
+    "registration": null
+  },
+  "found_via": [
+    {
+      "name": "彰化高中 競賽公告",
+      "url": "https://www.chsh.chc.edu.tw/p/406-1009-185459,r70.php?Lang=zh-tw"
+    },
+    {
+      "name": "彰化高中 競賽公告",
+      "url": "https://www.chsh.chc.edu.tw/p/406-1009-185459,r70.php"
+    }
+  ],
+  "verification": {
+    "last_verified": "2026-12-01",
+    "method": "single",
+    "unread": [
+      "教育部遴選學生參加國際數理學科奧林匹亞競賽作業要點",
+      "教育部遴選學生參加國際數理學科奧林匹亞競賽培訓公約"
+    ],
+    "note": null,
+    "readers": [
+      "claude-opus-5-5"
+    ]
+  },
+  "first_seen": "2026-11-24",
+  "updated": "2026-12-01"
+}

@@ -1,0 +1,275 @@
+{
+  "schema": 1,
+  "id": "2026-panasonic-greenlife-design",
+  "title": "2026綠色生活創意設計大賽",
+  "edition": "第十一屆",
+  "summary": "高中職與大專學生組隊，就綠色永續商品、2030年居住空間或氫能與多元綠能應用提出創意設計。",
+  "organizers": [
+    {
+      "name": "台灣Panasonic集團",
+      "role": "主辦"
+    },
+    {
+      "name": "崑山科技大學",
+      "role": "承辦"
+    },
+    {
+      "name": "文化部文化資產局",
+      "role": "協辦"
+    },
+    {
+      "name": "社團法人亞太ESG行動聯盟",
+      "role": "協辦"
+    }
+  ],
+  "categories": [
+    "設計",
+    "農業與環境",
+    "工程與製造"
+  ],
+  "eligibility": {
+    "levels": [
+      "高中",
+      "高職",
+      "大專"
+    ],
+    "division": "separate",
+    "regions": [
+      "全國"
+    ],
+    "nomination": "none",
+    "team_min": null,
+    "team_max": 6,
+    "teacher": "optional",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://greenlife.ksu.edu.tw/2026",
+        "quote": "全國高中職校、大專院校之在校生(含碩士、博士)"
+      },
+      {
+        "url": "https://greenlife.ksu.edu.tw/2026",
+        "quote": "首先是「綠色永續創意商品設計組」，分為大專校院組和高中職校組。"
+      },
+      {
+        "url": "https://greenlife.ksu.edu.tw/attach/2026.pdf",
+        "quote": "均可組隊(每組最多6人)參加，指導老師最多4人。"
+      },
+      {
+        "url": "https://greenlife.ksu.edu.tw/attach/2026.pdf",
+        "quote": "參賽隊伍必須先至「第十一屆2026綠色生活創意設計大賽」網站下載競賽簡章"
+      }
+    ]
+  },
+  "dates": [
+    {
+      "kind": "registration_deadline",
+      "label": "線上報名及企劃書上傳截止（延長後）",
+      "date": "2026-10-23",
+      "time": "23:59",
+      "original": "10月23日（星期五）23:59止",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://greenlife.ksu.edu.tw/2026",
+          "quote": "即日起至2026年10月19日（星期一）23:59止(延長至10月23日（星期五）23:59止)"
+        }
+      ]
+    },
+    {
+      "kind": "shortlist_announcement",
+      "label": "入圍決賽名單公告",
+      "date": "2026-11-20",
+      "time": null,
+      "original": "11月20日(五)",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://greenlife.ksu.edu.tw/2026",
+          "quote": "入圍決賽名單公告 11月20日(五)"
+        }
+      ]
+    },
+    {
+      "kind": "submission_deadline",
+      "label": "決賽隊伍繳交海報電子檔及決賽作品說明影片",
+      "date": "2026-11-26",
+      "time": null,
+      "original": "11月26日(四)",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://greenlife.ksu.edu.tw/2026",
+          "quote": "決賽隊伍繳交「海報」電子檔及「決賽作品說明影片」 11月26日(四)"
+        }
+      ]
+    },
+    {
+      "kind": "final_event",
+      "label": "決賽",
+      "date": "2026-12-04",
+      "time": "10:00",
+      "original": "115 年12 月04 日(星期五)上午09:00 報到，10:00 開始",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://greenlife.ksu.edu.tw/attach/2026.pdf",
+          "quote": "決賽時間：115 年12 月04 日(星期五)上午09:00 報到，10:00 開始"
+        }
+      ]
+    },
+    {
+      "kind": "result_announcement",
+      "label": "頒獎典禮並公布得獎名單",
+      "date": "2026-12-04",
+      "time": "14:30",
+      "original": "115 年12 月04 日(星期五)下午14:00 報到，14:30 開始",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://greenlife.ksu.edu.tw/attach/2026.pdf",
+          "quote": "頒獎時間：115 年12 月04 日(星期五)下午14:00 報到，14:30 開始"
+        },
+        {
+          "url": "https://greenlife.ksu.edu.tw/2026",
+          "quote": "決賽及頒獎典禮 12月04日(五) 採評審逐一審查各組作品方式進行，當日公告得獎名單並頒獎。"
+        }
+      ]
+    }
+  ],
+  "deliverables": [
+    {
+      "stage": "初賽",
+      "what": "報名表、智慧財產權聲明書、學生證正反面影本與20頁內企劃書，合併為兩個PDF檔（10MB以下）",
+      "how": "online"
+    },
+    {
+      "stage": "決賽（入圍隊伍）",
+      "what": "海報電子檔與決賽作品說明影片",
+      "how": "unknown"
+    },
+    {
+      "stage": "決賽",
+      "what": "現場展示實體作品，解說5分鐘、評審問答5分鐘",
+      "how": "onsite"
+    }
+  ],
+  "attendance": {
+    "value": "finalists",
+    "where": "文化部文化資產園區-原臺中酒廠藝文展覽館（臺中市南區復興路三段362號）",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://greenlife.ksu.edu.tw/attach/2026.pdf",
+        "quote": "決賽地點：文化部文化資產園區-原臺中酒廠藝文展覽館"
+      },
+      {
+        "url": "https://greenlife.ksu.edu.tw/attach/2026.pdf",
+        "quote": "決賽評審方式為逐一審查各隊作品並進行現場報告，參賽隊伍解說時間為5分鐘，評審現場發問及回答5分鐘，每隊時間共10分鐘。"
+      }
+    ]
+  },
+  "fee": {
+    "value": "none",
+    "amount": null,
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://greenlife.ksu.edu.tw/attach/2026.pdf",
+        "quote": "本競賽免收報名費用。"
+      },
+      {
+        "url": "https://greenlife.ksu.edu.tw/2026",
+        "quote": "活動費用 無須費用"
+      }
+    ]
+  },
+  "prizes": {
+    "text": "綠色永續創意商品設計組大專校院組、2030年居住空間設計組、氫能與多元綠能創新應用組各頒金獎1隊200,000元、銀獎1隊70,000元、銅獎1隊50,000元、佳作7隊各5,000元；綠色永續創意商品設計組高中職校組頒金獎1隊50,000元、銀獎1隊20,000元、銅獎1隊10,000元、佳作7隊各3,000元；得獎者每人獎狀，金銀銅獎另有獎盃。另設年度最佳學校獎與最佳指導老師獎。",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://greenlife.ksu.edu.tw/attach/2026.pdf",
+        "quote": "金獎1隊，獎金200,000元整，金獎獎狀每人乙紙及獎盃一座。"
+      },
+      {
+        "url": "https://greenlife.ksu.edu.tw/attach/2026.pdf",
+        "quote": "佳作7隊，每隊獎金5,000元整，佳作獎狀每人乙紙。"
+      },
+      {
+        "url": "https://greenlife.ksu.edu.tw/attach/2026.pdf",
+        "quote": "金獎1隊，獎金50,000元整，金獎獎狀每人乙紙及獎盃一座。"
+      },
+      {
+        "url": "https://greenlife.ksu.edu.tw/attach/2026.pdf",
+        "quote": "銀獎1隊，獎金 20,000元整，銀獎獎狀每人乙紙及獎盃一座。"
+      },
+      {
+        "url": "https://greenlife.ksu.edu.tw/attach/2026.pdf",
+        "quote": "銅獎1隊，獎金 10,000元整，銅獎獎狀每人乙紙及獎盃一座。"
+      },
+      {
+        "url": "https://greenlife.ksu.edu.tw/attach/2026.pdf",
+        "quote": "佳作7隊，每隊獎金3,000元整，佳作獎狀每人乙紙。"
+      },
+      {
+        "url": "https://greenlife.ksu.edu.tw/attach/2026.pdf",
+        "quote": "年度最佳學校獎1名，各類得獎作品最高積分學校，金獎盃乙座及獎狀乙"
+      },
+      {
+        "url": "https://greenlife.ksu.edu.tw/attach/2026.pdf",
+        "quote": "最佳指導老師獎1位，各類得獎作品之指導老師最高總積分，金獎盃乙座"
+      }
+    ]
+  },
+  "ai_policy": {
+    "value": "not_mentioned",
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://greenlife.ksu.edu.tw/attach/2026.pdf"
+      },
+      {
+        "url": "https://greenlife.ksu.edu.tw/2026"
+      },
+      {
+        "url": "https://greenlife.ksu.edu.tw/attach/1-4.docx"
+      }
+    ]
+  },
+  "links": {
+    "official": "https://greenlife.ksu.edu.tw/2026",
+    "rules": [
+      {
+        "title": "競賽簡章",
+        "url": "https://greenlife.ksu.edu.tw/attach/2026.pdf"
+      },
+      {
+        "title": "附件一至四（報名表、智慧財產權聲明書、學生證影本、企劃書格式）",
+        "url": "https://greenlife.ksu.edu.tw/attach/1-4.docx"
+      }
+    ],
+    "registration": "https://greenlife.ksu.edu.tw/application/registration"
+  },
+  "found_via": [
+    {
+      "name": "苗栗農工 處室公告",
+      "url": "https://www.mlaivs.mlc.edu.tw/ischool/public/news_view/show.php?nid=25861"
+    }
+  ],
+  "verification": {
+    "last_verified": "2026-12-01",
+    "method": "single",
+    "unread": [],
+    "note": null,
+    "readers": [
+      "claude-opus-5-5"
+    ]
+  },
+  "first_seen": "2026-11-24",
+  "updated": "2026-12-01",
+  "conflict": "競賽網站的比賽時程寫入圍決賽名單11月20日公告、決賽隊伍11月26日繳交海報電子檔及決賽作品說明影片，報名延長至10月23日；競賽簡章寫報名至10月19日、入圍名單11月13日公告、海報電子檔11月20日繳交。簡章的參賽資格寫在台灣就讀之大專學生(含碩博生)，競賽網站的活動對象則為全國高中職校、大專院校之在校生。",
+  "level": "checked",
+  "url": "https://yuanaruru.com/tw-hs-contests/contests/2026-panasonic-greenlife-design/",
+  "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2026-panasonic-greenlife-design.md"
+}

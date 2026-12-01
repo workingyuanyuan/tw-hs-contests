@@ -1,0 +1,261 @@
+{
+  "schema": 1,
+  "id": "2026-taipei-student-art",
+  "title": "臺北市115學年度學生美術比賽暨展覽",
+  "edition": "115 學年度",
+  "summary": "臺北市國小至高中職學生以西畫、水墨畫、書法、版畫、平面設計或漫畫作品參賽。",
+  "organizers": [
+    {
+      "name": "臺北市政府教育局",
+      "role": "主辦"
+    },
+    {
+      "name": "臺北市立明倫高級中學",
+      "role": "承辦"
+    },
+    {
+      "name": "臺北市立松山高級商業家事職業學校",
+      "role": "承辦"
+    },
+    {
+      "name": "臺北市文山區萬芳國民小學",
+      "role": "承辦"
+    },
+    {
+      "name": "臺北市立金華國民中學",
+      "role": "承辦"
+    },
+    {
+      "name": "臺北市立古亭國民中學",
+      "role": "承辦"
+    }
+  ],
+  "categories": [
+    "美術",
+    "設計"
+  ],
+  "eligibility": {
+    "levels": [
+      "國小",
+      "國中",
+      "高中",
+      "高職",
+      "五專"
+    ],
+    "division": "separate",
+    "regions": [
+      "臺北市"
+    ],
+    "nomination": "school",
+    "team_min": 1,
+    "team_max": 1,
+    "teacher": "optional",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.ttsh.tp.edu.tw/view-doc/20/臺北市115學年度學生美術比賽暨展覽實施計畫.pdf",
+        "quote": "就讀臺北市公私立國小、國中、高中（職）（含五專一至三年級）等在學之限齡學生及高級中等以下教育階段非學校型態實驗教育之學生均得參加。"
+      },
+      {
+        "url": "https://www.ttsh.tp.edu.tw/view-doc/20/臺北市115學年度學生美術比賽暨展覽實施計畫.pdf",
+        "quote": "高中（職）組（包括公、私立高中職日夜間部與進修學校學生、完全中學高中部學生及五專前三年學生"
+      },
+      {
+        "url": "https://www.ttsh.tp.edu.tw/view-doc/20/臺北市115學年度學生美術比賽暨展覽實施計畫.pdf",
+        "quote": "本比賽以學校為單位統一報名，採先網路登記，再現場收件方式辦理"
+      },
+      {
+        "url": "https://www.ttsh.tp.edu.tw/view-doc/20/臺北市115學年度學生美術比賽暨展覽實施計畫.pdf",
+        "quote": "參賽作品應為學生之個人創作"
+      },
+      {
+        "url": "https://www.ttsh.tp.edu.tw/view-doc/20/臺北市115學年度學生美術比賽暨展覽實施計畫.pdf",
+        "quote": "若無校內指導老師，則填「無」"
+      }
+    ]
+  },
+  "dates": [
+    {
+      "kind": "submission_deadline",
+      "label": "未取得學籍之高中職非學校型態實驗教育學生個別報名繳件截止",
+      "date": "2026-09-09",
+      "time": "16:00",
+      "original": "115年9月9日（星期三）下午 4 時前",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.ttsh.tp.edu.tw/view-doc/20/臺北市115學年度學生美術比賽暨展覽實施計畫.pdf",
+          "quote": "請於115年9月9日（星期三）下午 4 時前，自行繳件至明倫高中，由學校初審通過後，始能於網站登錄以個別方式報名。"
+        }
+      ]
+    },
+    {
+      "kind": "registration_deadline",
+      "label": "學校網路登記報名截止",
+      "date": "2026-09-21",
+      "time": "18:00",
+      "original": "9 月 21 日（星期一）下午 6 時止",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.ttsh.tp.edu.tw/view-doc/20/臺北市115學年度學生美術比賽暨展覽實施計畫.pdf",
+          "quote": "網路登記報名日期：自 115 年 9 月 9日（星期三）上午 8 時 30 分起至 9 月 21 日（星期一）下午 6 時止"
+        }
+      ]
+    },
+    {
+      "kind": "submission_deadline",
+      "label": "學校現場送件截止",
+      "date": "2026-09-30",
+      "time": "15:00",
+      "original": "115 年 9 月 30日(星期三)上午 9 時至下午 3 時止",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.ttsh.tp.edu.tw/view-doc/20/臺北市115學年度學生美術比賽暨展覽實施計畫.pdf",
+          "quote": "現場收件日期：115 年 9 月 30日(星期三)上午 9 時至下午 3 時止"
+        }
+      ]
+    },
+    {
+      "kind": "result_announcement",
+      "label": "公布評選結果",
+      "date": "2026-10-08",
+      "time": null,
+      "original": "115年 10 月 8 日（四）",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.ttsh.tp.edu.tw/view-doc/20/臺北市115學年度學生美術比賽暨展覽實施計畫.pdf",
+          "quote": "115年 10 月 8 日（四） 公布學生美術比賽評選結果"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "書法類取得全國決賽代表權者現場書寫",
+      "date": "2026-10-15",
+      "time": null,
+      "original": "115 年 10 月 15 日（星期四）",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.ttsh.tp.edu.tw/view-doc/20/臺北市115學年度學生美術比賽暨展覽實施計畫.pdf",
+          "quote": "應參加於 115 年 10 月 15 日（星期四）假臺北市立建國高級中學舉行之現場書寫"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "全國學生美術比賽頒獎典禮（全國特優者）",
+      "date": "2027-01-09",
+      "time": null,
+      "original": "116年 1 月 9 日（星期六）",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.ttsh.tp.edu.tw/view-doc/20/臺北市115學年度學生美術比賽暨展覽實施計畫.pdf",
+          "quote": "全國學生美術比賽決賽頒獎典禮暫訂於 116年 1 月 9 日（星期六）假國立臺灣藝術教育館南海劇場或指定地點舉行"
+        }
+      ]
+    }
+  ],
+  "deliverables": [
+    {
+      "stage": "初賽",
+      "what": "依各類組規格完成的作品；高中（職）組除書法類外另附 100~200 字作品介紹",
+      "how": "onsite"
+    },
+    {
+      "stage": "書法類全國決賽代表",
+      "what": "120 分鐘現場書寫作品，自選 1 張參加決選",
+      "how": "onsite"
+    }
+  ],
+  "attendance": {
+    "value": "finalists",
+    "where": "臺北市立建國高級中學（書法類現場書寫）",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.ttsh.tp.edu.tw/view-doc/20/臺北市115學年度學生美術比賽暨展覽實施計畫.pdf",
+        "quote": "取得決賽代表權同學，需依承辦單位通知於115年10月15日(星期四)參加現場書寫"
+      },
+      {
+        "url": "https://www.ttsh.tp.edu.tw/view-doc/20/臺北市115學年度學生美術比賽暨展覽實施計畫.pdf",
+        "quote": "初賽評審委員對於參賽作品有疑義，得要求參賽者至現場作畫。"
+      }
+    ]
+  },
+  "fee": {
+    "value": "none",
+    "amount": null,
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://www.ttsh.tp.edu.tw/view-doc/20/臺北市115學年度學生美術比賽暨展覽實施計畫.pdf"
+      }
+    ]
+  },
+  "prizes": {
+    "text": "各區各組別錄取第 1 名 1 件、第 2 名 2 件、第 3 名 3 件及佳作若干名，佳作以上由主辦單位頒發獎狀；前 6 名代表參加全國決賽。",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.ttsh.tp.edu.tw/view-doc/20/臺北市115學年度學生美術比賽暨展覽實施計畫.pdf",
+        "quote": "每區經初賽評審，每組別擇優錄取前 6 名（第 1 名壹件，第 2 名貳件，第 3 名叁件），佳作若干名。"
+      },
+      {
+        "url": "https://www.ttsh.tp.edu.tw/view-doc/20/臺北市115學年度學生美術比賽暨展覽實施計畫.pdf",
+        "quote": "各類組錄取之前 6 名（第 1 名壹件，第 2 名貳件，第 3 名叁件）代表參加全國決賽。"
+      },
+      {
+        "url": "https://www.ttsh.tp.edu.tw/view-doc/20/臺北市115學年度學生美術比賽暨展覽實施計畫.pdf",
+        "quote": "獲本市各組入選佳作（含）以上作品者，由主辦單位頒發獎狀。"
+      }
+    ]
+  },
+  "ai_policy": {
+    "value": "banned",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.ttsh.tp.edu.tw/view-doc/20/臺北市115學年度學生美術比賽暨展覽實施計畫.pdf",
+        "quote": "非著作權保護之著作（如 AI 人工智慧生成作品）不得參賽。"
+      }
+    ]
+  },
+  "links": {
+    "official": "https://www.tpcityart.tp.edu.tw/",
+    "rules": [
+      {
+        "title": "臺北市115學年度學生美術比賽暨展覽實施計畫",
+        "url": "https://www.ttsh.tp.edu.tw/view-doc/20/臺北市115學年度學生美術比賽暨展覽實施計畫.pdf"
+      }
+    ],
+    "registration": "https://www.tpcityart.tp.edu.tw/"
+  },
+  "found_via": [
+    {
+      "name": "大同高中 學生競賽活動",
+      "url": "https://www.ttsh.tp.edu.tw/news/%e8%87%ba%e5%8c%97%e5%b8%82115%e5%ad%b8%e5%b9%b4%e5%ba%a6%e5%ad%b8%e7%94%9f%e7%be%8e%e8%a1%93%e6%af%94%e8%b3%bd%e6%9a%a8%e5%b1%95%e8%a6%bd%e5%af%a6%e6%96%bd%e8%a8%88%e7%95%ab/"
+    }
+  ],
+  "verification": {
+    "last_verified": "2026-12-01",
+    "method": "single",
+    "unread": [
+      "115 學年度全國學生美術比賽實施要點"
+    ],
+    "note": null,
+    "readers": [
+      "claude-opus-5-5"
+    ]
+  },
+  "first_seen": "2026-11-24",
+  "updated": "2026-12-01",
+  "conflict": "實施計畫第柒點寫網路登記報名自 115 年 9 月 9 日起，同一計畫的賽務工作期程表寫自 115 年 9 月 11 日起；兩處截止時間均為 9 月 21 日下午 6 時。",
+  "level": "checked",
+  "url": "https://yuanaruru.com/tw-hs-contests/contests/2026-taipei-student-art/",
+  "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2026-taipei-student-art.md"
+}

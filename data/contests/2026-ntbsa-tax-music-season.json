@@ -1,0 +1,233 @@
+{
+  "schema": 1,
+  "id": "2026-ntbsa-tax-music-season",
+  "title": "稅嗨音樂季 e起FUN唱趣",
+  "edition": "115 年",
+  "summary": "南區國稅局轄內學生與民眾以租稅主題原創歌曲錄製演唱影片，由網站會員票選人氣獎。",
+  "organizers": [
+    {
+      "name": "財政部南區國稅局",
+      "role": "主辦"
+    },
+    {
+      "name": "財政部南區國稅局新化稽徵所",
+      "role": "承辦"
+    }
+  ],
+  "categories": [
+    "音樂",
+    "影音"
+  ],
+  "eligibility": {
+    "levels": [
+      "國小",
+      "國中",
+      "高中",
+      "高職",
+      "五專",
+      "大專",
+      "社會人士"
+    ],
+    "division": "mixed",
+    "regions": [
+      "臺南市",
+      "嘉義縣",
+      "嘉義市",
+      "屏東縣",
+      "台東縣",
+      "澎湖縣"
+    ],
+    "nomination": "none",
+    "team_min": 1,
+    "team_max": null,
+    "teacher": "unknown",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://taxshow.ntbsa.gov.tw/posts/about",
+        "quote": "財政部南區國稅局轄內之學生及一般民眾。"
+      },
+      {
+        "url": "https://taxshow.ntbsa.gov.tw/posts/about",
+        "quote": "〔選擇身分〕A.學生(就讀學校)；B.社會人士"
+      },
+      {
+        "url": "https://taxshow.ntbsa.gov.tw/posts/about",
+        "quote": "〔學校或設籍縣市〕(限臺南市、嘉義縣、嘉義市、屏東縣、台東縣、澎湖縣)。"
+      },
+      {
+        "url": "https://taxshow.ntbsa.gov.tw/posts/about",
+        "quote": "原創歌曲演唱(奏)影片，可組團隊參加(人數不限)，唯須推派1人報名活動網站會員並上傳創作歌曲影片"
+      }
+    ]
+  },
+  "dates": [
+    {
+      "kind": "submission_deadline",
+      "label": "創作歌曲徵件（投稿）截止",
+      "date": "2026-11-16",
+      "time": "17:00",
+      "original": "115年11月16日下午5時止",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://taxshow.ntbsa.gov.tw/posts/about",
+          "quote": "(1)徵件期間：115年10月6日至115年11月16日下午5時止。(徵件時間結束，影片上傳功能即停止)"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "人氣獎投票截止",
+      "date": "2026-11-30",
+      "time": "17:00",
+      "original": "115年11月30日下午5時止",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://taxshow.ntbsa.gov.tw/posts/about",
+          "quote": "投票期間：115年10月6日至115年11月30日下午5時止(投票時間結束，投票功能即停止)。"
+        }
+      ]
+    },
+    {
+      "kind": "result_announcement",
+      "label": "人氣獎得獎公告",
+      "date": "2026-12-04",
+      "time": null,
+      "original": "115年12月4日前",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://taxshow.ntbsa.gov.tw/posts/about",
+          "quote": "由主(承)辦機關審視參加資格無誤後，115年12月4日前於活動網站【最新消息】網頁正式公告。"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "頒獎典禮",
+      "date": "2026-12-09",
+      "time": "15:00",
+      "original": "115年12月9日下午3時",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://taxshow.ntbsa.gov.tw/posts/about",
+          "quote": "(3)領獎辦法：115年12月9日下午3時於南臺科技大學頒獎(活動舞台位置將公告於活動網站【最新消息】)"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "未出席頒獎典禮之得獎者簽領截止",
+      "date": "2026-12-24",
+      "time": "17:00",
+      "original": "115年12月24日下午5時前",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://taxshow.ntbsa.gov.tw/posts/about",
+          "quote": "當日不克參加頒獎儀式者，請於115年12月24日下午5時前，持身分證明至承辦機關"
+        }
+      ]
+    }
+  ],
+  "deliverables": [
+    {
+      "stage": "投稿",
+      "what": "1~3 分鐘原創歌曲演唱（奏）影片（建議橫式 16:9，解析度不低於 1920x1080，320MB 以內；片頭標註歌曲名稱、詞曲創作人、演出者、影片製作人）",
+      "how": "online"
+    },
+    {
+      "stage": "投稿",
+      "what": "歌曲名稱與租稅宣導金句、創作者作品切結與授權同意書；未滿 18 歲另附法定代理人同意書",
+      "how": "online"
+    }
+  ],
+  "attendance": {
+    "value": "none",
+    "where": null,
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://taxshow.ntbsa.gov.tw/posts/about"
+      },
+      {
+        "url": "https://bhuntr.com/tw/competitions/o7trp9ra685n457ki7"
+      }
+    ]
+  },
+  "fee": {
+    "value": "none",
+    "amount": null,
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://taxshow.ntbsa.gov.tw/posts/about"
+      },
+      {
+        "url": "https://bhuntr.com/tw/competitions/o7trp9ra685n457ki7"
+      }
+    ]
+  },
+  "prizes": {
+    "text": "網站會員投票得票最高前 3 名獲人氣獎：第一名獎金 10,000 元、第二名 8,000 元、第三名 6,000 元；同票者均分該名次獎金。",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://taxshow.ntbsa.gov.tw/posts/about",
+        "quote": "得票最高前3名獲得人氣獎，第一名獎金10,000元；第二名獎金8,000；第3名獎金6,000元"
+      },
+      {
+        "url": "https://bhuntr.com/tw/competitions/o7trp9ra685n457ki7",
+        "quote": "同票狀況獎金均分。"
+      }
+    ]
+  },
+  "ai_policy": {
+    "value": "allowed",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://taxshow.ntbsa.gov.tw/posts/about",
+        "quote": "參加者以自行創作之原創歌曲錄製演唱(奏)影片(AI製作亦可)，上傳活動網站參加投票"
+      },
+      {
+        "url": "https://taxshow.ntbsa.gov.tw/posts/about",
+        "quote": "若為AI生成，請註明由\"生成平臺名稱\"AI生成。"
+      }
+    ]
+  },
+  "links": {
+    "official": "https://taxshow.ntbsa.gov.tw/",
+    "rules": [
+      {
+        "title": "活動辦法",
+        "url": "https://taxshow.ntbsa.gov.tw/posts/about"
+      }
+    ],
+    "registration": "https://taxshow.ntbsa.gov.tw/userlogin"
+  },
+  "found_via": [
+    {
+      "name": "獎金獵人 競賽平台",
+      "url": "https://bhuntr.com/tw/competitions/o7trp9ra685n457ki7"
+    }
+  ],
+  "verification": {
+    "last_verified": "2026-12-01",
+    "method": "single",
+    "unread": [
+      "創作者作品切結與授權同意書暨個資蒐集告知暨同意書.pdf",
+      "法定代理人同意書.pdf",
+      "115年「稅嗨音樂季_e起FUN唱趣」網站_租稅金句.pdf"
+    ],
+    "note": null,
+    "readers": [
+      "claude-opus-5-5"
+    ]
+  },
+  "first_seen": "2026-11-24",
+  "updated": "2026-12-01"
+}

@@ -1,0 +1,394 @@
+{
+  "schema": 1,
+  "id": "2026-royal-leeds-music",
+  "title": "皇家里茲盃國際音樂大賽",
+  "edition": "2026",
+  "summary": "學生與社會人士依年齡與樂器分組，演奏自選曲一首，由五位評審評分排名。",
+  "organizers": [
+    {
+      "name": "皇家里茲音樂國際有限公司",
+      "role": "主辦"
+    }
+  ],
+  "categories": [
+    "音樂"
+  ],
+  "eligibility": {
+    "levels": [
+      "國小",
+      "國中",
+      "高中",
+      "高職",
+      "五專",
+      "大專",
+      "社會人士"
+    ],
+    "division": "separate",
+    "regions": [
+      "全國"
+    ],
+    "nomination": "none",
+    "team_min": 1,
+    "team_max": 16,
+    "teacher": "optional",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://cdn.bountyhunter.co/file-presign/72064ced-af8e-4f32-b7c2-d589b1e5d2b4.pdf?dl=2026%E7%9A%87%E5%AE%B6%E9%87%8C%E8%8C%B2%E5%AF%A6%E9%AB%94%E7%B0%A1%E7%AB%A0.pdf",
+        "quote": "凡喜愛音樂之學生和社會人士，不限國籍，皆可自由報名參加。"
+      },
+      {
+        "url": "https://cdn.bountyhunter.co/file-presign/72064ced-af8e-4f32-b7c2-d589b1e5d2b4.pdf?dl=2026%E7%9A%87%E5%AE%B6%E9%87%8C%E8%8C%B2%E5%AF%A6%E9%AB%94%E7%B0%A1%E7%AB%A0.pdf",
+        "quote": "少年組：限高中學生"
+      },
+      {
+        "url": "https://cdn.bountyhunter.co/file-presign/72064ced-af8e-4f32-b7c2-d589b1e5d2b4.pdf?dl=2026%E7%9A%87%E5%AE%B6%E9%87%8C%E8%8C%B2%E5%AF%A6%E9%AB%94%E7%B0%A1%E7%AB%A0.pdf",
+        "quote": "五專及七年一貫制大學一、二、三年級之學生應報名高中組"
+      },
+      {
+        "url": "https://cdn.bountyhunter.co/file-presign/72064ced-af8e-4f32-b7c2-d589b1e5d2b4.pdf?dl=2026%E7%9A%87%E5%AE%B6%E9%87%8C%E8%8C%B2%E5%AF%A6%E9%AB%94%E7%B0%A1%E7%AB%A0.pdf",
+        "quote": "13~16人/＄12000元 含獎盃4座。"
+      },
+      {
+        "url": "https://cdn.bountyhunter.co/file-presign/72064ced-af8e-4f32-b7c2-d589b1e5d2b4.pdf?dl=2026%E7%9A%87%E5%AE%B6%E9%87%8C%E8%8C%B2%E5%AF%A6%E9%AB%94%E7%B0%A1%E7%AB%A0.pdf",
+        "quote": "得獎者前三名之指導老師由大會頒發獎盃一座,指導老師以一名為限。"
+      }
+    ]
+  },
+  "dates": [
+    {
+      "kind": "registration_deadline",
+      "label": "大台中地區實體比賽報名截止",
+      "date": "2026-01-11",
+      "time": null,
+      "original": "115/01/11",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://cdn.bountyhunter.co/file-presign/72064ced-af8e-4f32-b7c2-d589b1e5d2b4.pdf?dl=2026%E7%9A%87%E5%AE%B6%E9%87%8C%E8%8C%B2%E5%AF%A6%E9%AB%94%E7%B0%A1%E7%AB%A0.pdf",
+          "quote": "大台中地區 115/01/25 即日起至 115/01/11"
+        }
+      ]
+    },
+    {
+      "kind": "registration_deadline",
+      "label": "大新竹地區實體比賽報名截止",
+      "date": "2026-01-17",
+      "time": null,
+      "original": "115/01/17",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://cdn.bountyhunter.co/file-presign/72064ced-af8e-4f32-b7c2-d589b1e5d2b4.pdf?dl=2026%E7%9A%87%E5%AE%B6%E9%87%8C%E8%8C%B2%E5%AF%A6%E9%AB%94%E7%B0%A1%E7%AB%A0.pdf",
+          "quote": "大新竹地區 115/01/31、 02/01 即日起至 115/01/17"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "大台中地區實體比賽",
+      "date": "2026-01-25",
+      "time": null,
+      "original": "115/01/25",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://cdn.bountyhunter.co/file-presign/72064ced-af8e-4f32-b7c2-d589b1e5d2b4.pdf?dl=2026%E7%9A%87%E5%AE%B6%E9%87%8C%E8%8C%B2%E5%AF%A6%E9%AB%94%E7%B0%A1%E7%AB%A0.pdf",
+          "quote": "大台中地區 115/01/25 即日起至 115/01/11"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "大新竹地區實體比賽首日（共兩日）",
+      "date": "2026-01-31",
+      "time": null,
+      "original": "115/01/31、 02/01",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://cdn.bountyhunter.co/file-presign/72064ced-af8e-4f32-b7c2-d589b1e5d2b4.pdf?dl=2026%E7%9A%87%E5%AE%B6%E9%87%8C%E8%8C%B2%E5%AF%A6%E9%AB%94%E7%B0%A1%E7%AB%A0.pdf",
+          "quote": "大新竹地區 115/01/31、 02/01 即日起至 115/01/17"
+        }
+      ]
+    },
+    {
+      "kind": "registration_deadline",
+      "label": "大新竹地區實體比賽報名截止",
+      "date": "2026-05-02",
+      "time": null,
+      "original": "115/05/02",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://cdn.bountyhunter.co/file-presign/72064ced-af8e-4f32-b7c2-d589b1e5d2b4.pdf?dl=2026%E7%9A%87%E5%AE%B6%E9%87%8C%E8%8C%B2%E5%AF%A6%E9%AB%94%E7%B0%A1%E7%AB%A0.pdf",
+          "quote": "大新竹地區 115/05/16、17 即日起至 115/05/02"
+        }
+      ]
+    },
+    {
+      "kind": "registration_deadline",
+      "label": "大台中地區實體比賽報名截止",
+      "date": "2026-05-10",
+      "time": null,
+      "original": "115/05/10",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://cdn.bountyhunter.co/file-presign/72064ced-af8e-4f32-b7c2-d589b1e5d2b4.pdf?dl=2026%E7%9A%87%E5%AE%B6%E9%87%8C%E8%8C%B2%E5%AF%A6%E9%AB%94%E7%B0%A1%E7%AB%A0.pdf",
+          "quote": "大台中地區 115/05/24 即日起至115/05/10"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "大新竹地區實體比賽首日（共兩日）",
+      "date": "2026-05-16",
+      "time": null,
+      "original": "115/05/16、17",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://cdn.bountyhunter.co/file-presign/72064ced-af8e-4f32-b7c2-d589b1e5d2b4.pdf?dl=2026%E7%9A%87%E5%AE%B6%E9%87%8C%E8%8C%B2%E5%AF%A6%E9%AB%94%E7%B0%A1%E7%AB%A0.pdf",
+          "quote": "大新竹地區 115/05/16、17 即日起至 115/05/02"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "大台中地區實體比賽",
+      "date": "2026-05-24",
+      "time": null,
+      "original": "115/05/24",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://cdn.bountyhunter.co/file-presign/72064ced-af8e-4f32-b7c2-d589b1e5d2b4.pdf?dl=2026%E7%9A%87%E5%AE%B6%E9%87%8C%E8%8C%B2%E5%AF%A6%E9%AB%94%E7%B0%A1%E7%AB%A0.pdf",
+          "quote": "大台中地區 115/05/24 即日起至115/05/10"
+        }
+      ]
+    },
+    {
+      "kind": "registration_deadline",
+      "label": "雲嘉南地區實體比賽報名截止",
+      "date": "2026-07-01",
+      "time": null,
+      "original": "115/07/01",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://cdn.bountyhunter.co/file-presign/72064ced-af8e-4f32-b7c2-d589b1e5d2b4.pdf?dl=2026%E7%9A%87%E5%AE%B6%E9%87%8C%E8%8C%B2%E5%AF%A6%E9%AB%94%E7%B0%A1%E7%AB%A0.pdf",
+          "quote": "雲嘉南地區 115/07/12 即日起至115/07/01"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "雲嘉南地區實體比賽",
+      "date": "2026-07-12",
+      "time": null,
+      "original": "115/07/12",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://cdn.bountyhunter.co/file-presign/72064ced-af8e-4f32-b7c2-d589b1e5d2b4.pdf?dl=2026%E7%9A%87%E5%AE%B6%E9%87%8C%E8%8C%B2%E5%AF%A6%E9%AB%94%E7%B0%A1%E7%AB%A0.pdf",
+          "quote": "雲嘉南地區 115/07/12 即日起至115/07/01"
+        }
+      ]
+    },
+    {
+      "kind": "registration_deadline",
+      "label": "大台中地區實體比賽報名截止",
+      "date": "2026-09-01",
+      "time": null,
+      "original": "115/09/01",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://cdn.bountyhunter.co/file-presign/72064ced-af8e-4f32-b7c2-d589b1e5d2b4.pdf?dl=2026%E7%9A%87%E5%AE%B6%E9%87%8C%E8%8C%B2%E5%AF%A6%E9%AB%94%E7%B0%A1%E7%AB%A0.pdf",
+          "quote": "大台中地區 115/09/13 即日起至115/09/01"
+        }
+      ]
+    },
+    {
+      "kind": "registration_deadline",
+      "label": "大新竹地區實體比賽報名截止",
+      "date": "2026-09-06",
+      "time": null,
+      "original": "115/09/06",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://cdn.bountyhunter.co/file-presign/72064ced-af8e-4f32-b7c2-d589b1e5d2b4.pdf?dl=2026%E7%9A%87%E5%AE%B6%E9%87%8C%E8%8C%B2%E5%AF%A6%E9%AB%94%E7%B0%A1%E7%AB%A0.pdf",
+          "quote": "大新竹地區 115/09/20 即日起至115/09/06"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "大台中地區實體比賽",
+      "date": "2026-09-13",
+      "time": null,
+      "original": "115/09/13",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://cdn.bountyhunter.co/file-presign/72064ced-af8e-4f32-b7c2-d589b1e5d2b4.pdf?dl=2026%E7%9A%87%E5%AE%B6%E9%87%8C%E8%8C%B2%E5%AF%A6%E9%AB%94%E7%B0%A1%E7%AB%A0.pdf",
+          "quote": "大台中地區 115/09/13 即日起至115/09/01"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "大新竹地區實體比賽",
+      "date": "2026-09-20",
+      "time": null,
+      "original": "115/09/20",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://cdn.bountyhunter.co/file-presign/72064ced-af8e-4f32-b7c2-d589b1e5d2b4.pdf?dl=2026%E7%9A%87%E5%AE%B6%E9%87%8C%E8%8C%B2%E5%AF%A6%E9%AB%94%E7%B0%A1%E7%AB%A0.pdf",
+          "quote": "大新竹地區 115/09/20 即日起至115/09/06"
+        }
+      ]
+    },
+    {
+      "kind": "registration_deadline",
+      "label": "大台北地區實體比賽報名截止",
+      "date": "2026-10-03",
+      "time": null,
+      "original": "115/10/03",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://cdn.bountyhunter.co/file-presign/72064ced-af8e-4f32-b7c2-d589b1e5d2b4.pdf?dl=2026%E7%9A%87%E5%AE%B6%E9%87%8C%E8%8C%B2%E5%AF%A6%E9%AB%94%E7%B0%A1%E7%AB%A0.pdf",
+          "quote": "大台北地區 115/10/17、18 即日起至115/10/03"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "大台北地區實體比賽首日（共兩日）",
+      "date": "2026-10-17",
+      "time": null,
+      "original": "115/10/17、18",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://cdn.bountyhunter.co/file-presign/72064ced-af8e-4f32-b7c2-d589b1e5d2b4.pdf?dl=2026%E7%9A%87%E5%AE%B6%E9%87%8C%E8%8C%B2%E5%AF%A6%E9%AB%94%E7%B0%A1%E7%AB%A0.pdf",
+          "quote": "大台北地區 115/10/17、18 即日起至115/10/03"
+        }
+      ]
+    }
+  ],
+  "deliverables": [
+    {
+      "stage": "報名",
+      "what": "線上報名表單（填寫曲目與組別）並匯款報名費，於官方 Line 回覆匯款後五碼",
+      "how": "online"
+    },
+    {
+      "stage": "實體賽",
+      "what": "背譜演奏自選曲一首：入門組 2 分鐘、專業組與菁英組 3 分鐘、協奏曲一樂章全曲",
+      "how": "onsite"
+    },
+    {
+      "stage": "線上視頻賽",
+      "what": "依規定錄製的演奏影片，上傳至報名表單",
+      "how": "online"
+    }
+  ],
+  "attendance": {
+    "value": "none",
+    "where": null,
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://bhuntr.com/tw/competitions/5ax9qxzua503s1hl0s",
+        "quote": "參賽者可選擇實體賽或線上賽，提供靈活的比賽方式 。"
+      },
+      {
+        "url": "https://cdn.bountyhunter.co/file-presign/72064ced-af8e-4f32-b7c2-d589b1e5d2b4.pdf?dl=2026%E7%9A%87%E5%AE%B6%E9%87%8C%E8%8C%B2%E5%AF%A6%E9%AB%94%E7%B0%A1%E7%AB%A0.pdf",
+        "quote": "皇家里茲盃另有 線上視頻賽，只需將依規定錄製好的影片上傳至報名表單即可參賽！"
+      }
+    ]
+  },
+  "fee": {
+    "value": "required",
+    "amount": "個人組 2,800 元、四手聯彈 4,200 元、協奏曲 6,000 元；重奏團體 1～6 人 6,000 元、7～12 人 9,000 元、13～16 人 12,000 元",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://cdn.bountyhunter.co/file-presign/72064ced-af8e-4f32-b7c2-d589b1e5d2b4.pdf?dl=2026%E7%9A%87%E5%AE%B6%E9%87%8C%E8%8C%B2%E5%AF%A6%E9%AB%94%E7%B0%A1%E7%AB%A0.pdf",
+        "quote": "報名費用 個人組$2800元、四手聯彈$4200元、協奏曲（限器樂＋鋼琴或音樂協奏）6000元、"
+      },
+      {
+        "url": "https://cdn.bountyhunter.co/file-presign/72064ced-af8e-4f32-b7c2-d589b1e5d2b4.pdf?dl=2026%E7%9A%87%E5%AE%B6%E9%87%8C%E8%8C%B2%E5%AF%A6%E9%AB%94%E7%B0%A1%E7%AB%A0.pdf",
+        "quote": "1~6人/$6000元 含獎盃2座,"
+      },
+      {
+        "url": "https://cdn.bountyhunter.co/file-presign/72064ced-af8e-4f32-b7c2-d589b1e5d2b4.pdf?dl=2026%E7%9A%87%E5%AE%B6%E9%87%8C%E8%8C%B2%E5%AF%A6%E9%AB%94%E7%B0%A1%E7%AB%A0.pdf",
+        "quote": "7~12人/＄9000元 含獎盃3座, 13~16人/＄12000元 含獎盃4座。"
+      }
+    ]
+  },
+  "prizes": {
+    "text": "入門各組前三名、專業與音樂班菁英各組前五名頒發獎盃一座及獎狀一只，其餘參賽者頒發優勝獎狀；得獎者前三名之指導老師（限一名）獲獎盃一座。成績 85 分以上者由主辦單位推薦送影片參加香港國際音樂大賽。",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://cdn.bountyhunter.co/file-presign/72064ced-af8e-4f32-b7c2-d589b1e5d2b4.pdf?dl=2026%E7%9A%87%E5%AE%B6%E9%87%8C%E8%8C%B2%E5%AF%A6%E9%AB%94%E7%B0%A1%E7%AB%A0.pdf",
+        "quote": "2.入門各組前三名頒發獎盃一座及獎狀一只；專業與音樂班精英組前五名頒發獎盃一座及獎狀一只，其餘參賽 頒發優勝獎狀一只。"
+      },
+      {
+        "url": "https://cdn.bountyhunter.co/file-presign/72064ced-af8e-4f32-b7c2-d589b1e5d2b4.pdf?dl=2026%E7%9A%87%E5%AE%B6%E9%87%8C%E8%8C%B2%E5%AF%A6%E9%AB%94%E7%B0%A1%E7%AB%A0.pdf",
+        "quote": "得獎者前三名之指導老師由大會頒發獎盃一座,指導老師以一名為限。"
+      },
+      {
+        "url": "https://cdn.bountyhunter.co/file-presign/72064ced-af8e-4f32-b7c2-d589b1e5d2b4.pdf?dl=2026%E7%9A%87%E5%AE%B6%E9%87%8C%E8%8C%B2%E5%AF%A6%E9%AB%94%E7%B0%A1%E7%AB%A0.pdf",
+        "quote": "7.皇家里茲盃國際音樂大賽 實體/線上 比賽成績優異者(85分以上),本會將推薦並免費送參賽者視頻至香港參加香港國際音樂大賽!"
+      }
+    ]
+  },
+  "ai_policy": {
+    "value": "not_mentioned",
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://bhuntr.com/tw/competitions/5ax9qxzua503s1hl0s"
+      },
+      {
+        "url": "https://cdn.bountyhunter.co/file-presign/72064ced-af8e-4f32-b7c2-d589b1e5d2b4.pdf?dl=2026%E7%9A%87%E5%AE%B6%E9%87%8C%E8%8C%B2%E5%AF%A6%E9%AB%94%E7%B0%A1%E7%AB%A0.pdf"
+      }
+    ]
+  },
+  "links": {
+    "official": null,
+    "rules": [
+      {
+        "title": "2026 皇家里茲盃國際音樂大賽實體比賽簡章（PDF）",
+        "url": "https://cdn.bountyhunter.co/file-presign/72064ced-af8e-4f32-b7c2-d589b1e5d2b4.pdf?dl=2026%E7%9A%87%E5%AE%B6%E9%87%8C%E8%8C%B2%E5%AF%A6%E9%AB%94%E7%B0%A1%E7%AB%A0.pdf"
+      }
+    ],
+    "registration": "https://forms.gle/FcbR9VwFa8vcBMLK7"
+  },
+  "found_via": [
+    {
+      "name": "獎金獵人 競賽平台",
+      "url": "https://bhuntr.com/tw/competitions/5ax9qxzua503s1hl0s"
+    }
+  ],
+  "verification": {
+    "last_verified": "2026-12-01",
+    "method": "single",
+    "unread": [
+      "線上視頻賽簡章與報名表單"
+    ],
+    "note": null,
+    "readers": [
+      "claude-opus-5-5"
+    ]
+  },
+  "first_seen": "2026-11-24",
+  "updated": "2026-12-01"
+}

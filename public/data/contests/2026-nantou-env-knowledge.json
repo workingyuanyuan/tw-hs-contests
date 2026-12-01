@@ -1,0 +1,334 @@
+{
+  "schema": 1,
+  "id": "2026-nantou-env-knowledge",
+  "title": "115年環境知識競賽南投縣初賽暨全國決賽",
+  "edition": "115 年",
+  "summary": "南投縣國小至高中職學生與社會人士個人作答環境知識選擇題，爭取名次與全國決賽資格。",
+  "organizers": [
+    {
+      "name": "南投縣政府環境保護局",
+      "role": "主辦"
+    },
+    {
+      "name": "南投縣政府教育處",
+      "role": "主辦"
+    },
+    {
+      "name": "亞太環境科技股份有限公司",
+      "role": "承辦"
+    },
+    {
+      "name": "環境部",
+      "role": "指導"
+    },
+    {
+      "name": "教育部",
+      "role": "指導"
+    }
+  ],
+  "categories": [
+    "農業與環境"
+  ],
+  "eligibility": {
+    "levels": [
+      "國小",
+      "國中",
+      "高中",
+      "高職",
+      "五專",
+      "社會人士"
+    ],
+    "division": "separate",
+    "regions": [
+      "南投縣"
+    ],
+    "nomination": "school",
+    "team_min": 1,
+    "team_max": 1,
+    "teacher": "optional",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.pshs.ntct.edu.tw/ischool/news/attached/32850/1150003574_1.pdf",
+        "quote": "國小組、國中組、高中（職）組之參賽選手依就讀學校所在縣（市）報名，社會組之參賽選手僅能選擇一縣（市）報名"
+      },
+      {
+        "url": "https://www.pshs.ntct.edu.tw/ischool/news/attached/32850/1150003574_1.pdf",
+        "quote": "115 學年度（8 月以後）高級中學及高級職業以上學校在學學生（含五專1-3 年級學生）"
+      },
+      {
+        "url": "https://www.pshs.ntct.edu.tw/ischool/news/attached/32850/1150003574_1.pdf",
+        "quote": "年滿18 歲以上之中華民國國民"
+      },
+      {
+        "url": "https://www.pshs.ntct.edu.tw/ischool/news/attached/32850/1150003574_1.pdf",
+        "quote": "每校最多報名5 位，如需開放增加名額，請逕洽本活動小組，主辦單位保留調整報名限額之權利。"
+      },
+      {
+        "url": "https://www.pshs.ntct.edu.tw/ischool/news/attached/32850/1150003574_1.pdf",
+        "quote": "國小組、國中組、高中（職）組：建議由各校指派1 名教師為聯繫窗口， 並由各校聯絡窗口統一報名，以利主辦單位聯絡競賽事項。"
+      },
+      {
+        "url": "https://www.pshs.ntct.edu.tw/ischool/news/attached/32850/1150003574_1.pdf",
+        "quote": "參賽者以舉牌方式答題，答錯者立即淘汰，至產生前5 名之名次為止。"
+      }
+    ]
+  },
+  "dates": [
+    {
+      "kind": "registration_deadline",
+      "label": "南投縣初賽網路報名截止",
+      "date": "2026-09-07",
+      "time": null,
+      "original": "自115 年6 月1 日 (一) 至9 月7 日 (一) 期間開放網路報名",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.pshs.ntct.edu.tw/ischool/news/attached/32850/1150003574_1.pdf",
+          "quote": "自115 年6 月1 日 (一) 至9 月7 日 (一) 期間開放網路報名"
+        }
+      ]
+    },
+    {
+      "kind": "final_event",
+      "label": "南投縣初賽（國小組、社會組上午報到）",
+      "date": "2026-09-19",
+      "time": "08:20",
+      "original": "115 年 09 月 19 日(星期六)",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.pshs.ntct.edu.tw/ischool/news/attached/32850/1150003574_1.pdf",
+          "quote": "時間：115 年 09 月 19 日(星期六)"
+        },
+        {
+          "url": "https://www.pshs.ntct.edu.tw/ischool/news/attached/32850/1150003574_1.pdf",
+          "quote": "上午由國小組及社會組進行報到、競賽及頒獎"
+        },
+        {
+          "url": "https://www.pshs.ntct.edu.tw/ischool/news/attached/32850/1150003574_1.pdf",
+          "quote": "08:20-09:00 報到/進入會場"
+        }
+      ]
+    },
+    {
+      "kind": "final_event",
+      "label": "南投縣初賽（國中組、高中（職）組下午報到）",
+      "date": "2026-09-19",
+      "time": "13:00",
+      "original": "115 年 09 月 19 日(星期六)",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.pshs.ntct.edu.tw/ischool/news/attached/32850/1150003574_1.pdf",
+          "quote": "時間：115 年 09 月 19 日(星期六)"
+        },
+        {
+          "url": "https://www.pshs.ntct.edu.tw/ischool/news/attached/32850/1150003574_1.pdf",
+          "quote": "下午則由國中組及高中（職）組進行報到、競賽及頒獎"
+        },
+        {
+          "url": "https://www.pshs.ntct.edu.tw/ischool/news/attached/32850/1150003574_1.pdf",
+          "quote": "13:00-13:40 報到/進入會場"
+        }
+      ]
+    },
+    {
+      "kind": "registration_deadline",
+      "label": "各組前五名全國決賽報名及上傳獎金領取據截止",
+      "date": "2026-10-20",
+      "time": null,
+      "original": "115 年10 月20 日（星期二）",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.pshs.ntct.edu.tw/ischool/news/attached/32850/1150003574_1.pdf",
+          "quote": "各組別前五名代表本縣參加全國決賽之參賽者，應於115 年10 月20 日（星期二）前完成決賽報名，並上傳已填妥之獎金領取據電子檔"
+        }
+      ]
+    },
+    {
+      "kind": "final_event",
+      "label": "全國決賽（各組前五名）",
+      "date": "2026-11-14",
+      "time": null,
+      "original": "115 年 11 月14 日(星期六)",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.pshs.ntct.edu.tw/ischool/news/attached/32850/1150003574_1.pdf",
+          "quote": "時間：115 年 11 月14 日(星期六)"
+        }
+      ]
+    }
+  ],
+  "deliverables": [
+    {
+      "stage": "南投縣初賽淘汰賽",
+      "what": "65 題 4 選 1 選擇題，以答案卡劃卡作答",
+      "how": "onsite"
+    },
+    {
+      "stage": "南投縣初賽驟死賽（淘汰賽前 50%）",
+      "what": "4 選 1 選擇題舉牌作答，答錯即淘汰，至產生前 5 名",
+      "how": "onsite"
+    },
+    {
+      "stage": "全國決賽報名（各組前五名）",
+      "what": "完成決賽報名並上傳填妥的獎金領取據電子檔",
+      "how": "online"
+    },
+    {
+      "stage": "全國決賽（各組前五名）",
+      "what": "依環境部公告之議程參賽",
+      "how": "onsite"
+    }
+  ],
+  "attendance": {
+    "value": "all",
+    "where": "國立暨南國際大學學生活動中心八角廳、階梯教室（初賽）；國立高雄科技大學第一校區（全國決賽）",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.pshs.ntct.edu.tw/ischool/news/attached/32850/1150003574_1.pdf",
+        "quote": "地點：國立暨南國際大學-學生活動中心八角廳、階梯教室"
+      },
+      {
+        "url": "https://www.pshs.ntct.edu.tw/ischool/news/attached/32850/1150003574_1.pdf",
+        "quote": "地點：國立高雄科技大學第一校區"
+      },
+      {
+        "url": "https://www.pshs.ntct.edu.tw/ischool/news/attached/32850/1150003574_1.pdf",
+        "quote": "恕不接受現場報名"
+      }
+    ]
+  },
+  "fee": {
+    "value": "none",
+    "amount": null,
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://www.pshs.ntct.edu.tw/ischool/public/news_view/show.php?nid=32850"
+      },
+      {
+        "url": "https://www.pshs.ntct.edu.tw/ischool/news/attached/32850/1150003574.pdf"
+      },
+      {
+        "url": "https://www.pshs.ntct.edu.tw/ischool/news/attached/32850/1150003574_1.pdf"
+      },
+      {
+        "url": "https://www.pshs.ntct.edu.tw/ischool/news/attached/32850/1150003574_2.jpg"
+      }
+    ]
+  },
+  "prizes": {
+    "text": "南投縣初賽各組：第 1 至 5 名獎狀及新台幣 8,000、6,000、4,000、3,000、2,000 元等值獎品，優勝 5 名 1,000 元、優等 10 名 500 元等值獎品並附獎狀；進入驟死賽者 200 元、報名參賽者 100 元等值獎品（擇優頒發）。全國決賽國小、國中、高中（職）組第 1 至 5 名現金 20,000、16,000、12,000、8,000、4,000 元，社會組 30,000、24,000、18,000、12,000、6,000 元，參加驟死賽者 1,600 元、參加獎 800 元，皆附獎狀。",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.pshs.ntct.edu.tw/ischool/news/attached/32850/1150003574_1.pdf",
+        "quote": "獎狀一紙及新台幣8,000 元等值獎品乙份"
+      },
+      {
+        "url": "https://www.pshs.ntct.edu.tw/ischool/news/attached/32850/1150003574_1.pdf",
+        "quote": "獎狀一紙及新台幣2,000 元等值獎品乙份"
+      },
+      {
+        "url": "https://www.pshs.ntct.edu.tw/ischool/news/attached/32850/1150003574_1.pdf",
+        "quote": "獎狀一紙及新台幣1,000 元等值獎品乙份"
+      },
+      {
+        "url": "https://www.pshs.ntct.edu.tw/ischool/news/attached/32850/1150003574_1.pdf",
+        "quote": "獎狀一紙及新台幣500 元等值獎品乙份"
+      },
+      {
+        "url": "https://www.pshs.ntct.edu.tw/ischool/news/attached/32850/1150003574_1.pdf",
+        "quote": "取得進入第二階段「驟死賽」選手，頒給新台幣200 元等值獎品乙份。"
+      },
+      {
+        "url": "https://www.pshs.ntct.edu.tw/ischool/news/attached/32850/1150003574_1.pdf",
+        "quote": "凡報名參賽者(含帶隊老師)皆可獲得新台幣100 元等值獎品乙份。"
+      },
+      {
+        "url": "https://www.pshs.ntct.edu.tw/ischool/news/attached/32850/1150003574_1.pdf",
+        "quote": "以上等值獎品同一參賽者擇優頒發。"
+      },
+      {
+        "url": "https://www.pshs.ntct.edu.tw/ischool/news/attached/32850/1150003574_1.pdf",
+        "quote": "獎狀1 紙、現金20,000 元"
+      },
+      {
+        "url": "https://www.pshs.ntct.edu.tw/ischool/news/attached/32850/1150003574_1.pdf",
+        "quote": "獎狀1 紙、現金4,000 元"
+      },
+      {
+        "url": "https://www.pshs.ntct.edu.tw/ischool/news/attached/32850/1150003574_1.pdf",
+        "quote": "獎狀1 紙、現金新台幣(下同) 30,000 元"
+      },
+      {
+        "url": "https://www.pshs.ntct.edu.tw/ischool/news/attached/32850/1150003574_1.pdf",
+        "quote": "獎狀1 紙、現金6,000 元"
+      },
+      {
+        "url": "https://www.pshs.ntct.edu.tw/ischool/news/attached/32850/1150003574_1.pdf",
+        "quote": "獎狀1 紙、現金1,600 元"
+      },
+      {
+        "url": "https://www.pshs.ntct.edu.tw/ischool/news/attached/32850/1150003574_1.pdf",
+        "quote": "獎狀1 紙、現金800 元"
+      }
+    ]
+  },
+  "ai_policy": {
+    "value": "banned",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.pshs.ntct.edu.tw/ischool/news/attached/32850/1150003574_1.pdf",
+        "quote": "平板電腦、AI 眼鏡、智慧型手錶、呼叫器、鬧鐘、收音機、MP3、MP4 等多媒體播放器材，或其他足以影響競賽公平性之設備，不得於競賽過程中使用"
+      }
+    ]
+  },
+  "links": {
+    "official": "https://www.moenveec.com.tw/",
+    "rules": [
+      {
+        "title": "115年環境知識競賽南投縣初賽暨全國決賽實施計畫",
+        "url": "https://www.pshs.ntct.edu.tw/ischool/news/attached/32850/1150003574_1.pdf"
+      },
+      {
+        "title": "南投縣政府環境保護局函",
+        "url": "https://www.pshs.ntct.edu.tw/ischool/news/attached/32850/1150003574.pdf"
+      },
+      {
+        "title": "競賽海報",
+        "url": "https://www.pshs.ntct.edu.tw/ischool/news/attached/32850/1150003574_2.jpg"
+      }
+    ],
+    "registration": "https://www.moenveec.com.tw"
+  },
+  "found_via": [
+    {
+      "name": "暨大附中 學生研習與競賽活動",
+      "url": "https://www.pshs.ntct.edu.tw/ischool/public/news_view/show.php?nid=32850"
+    }
+  ],
+  "verification": {
+    "last_verified": "2026-12-01",
+    "method": "single",
+    "unread": [
+      "115 年環境知識競賽決賽活動網站（全國決賽議程及相關事項）"
+    ],
+    "note": null,
+    "readers": [
+      "claude-opus-5-5"
+    ]
+  },
+  "first_seen": "2026-11-24",
+  "updated": "2026-12-01",
+  "conflict": "實施計畫列指導單位為環境部、教育部，海報列指導單位為環境部、南投縣政府。",
+  "level": "checked",
+  "url": "https://yuanaruru.com/tw-hs-contests/contests/2026-nantou-env-knowledge/",
+  "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2026-nantou-env-knowledge.md"
+}

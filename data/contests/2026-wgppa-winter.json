@@ -1,0 +1,208 @@
+{
+  "schema": 1,
+  "id": "2026-wgppa-winter",
+  "title": "World Grand Prix Photography Awards",
+  "edition": "2026 Winter Season",
+  "summary": "18 歲以上攝影者選擇參賽類別，每件投稿一張攝影作品，依評分獲頒白金、金、銀獎。",
+  "organizers": [
+    {
+      "name": "World Classical Music LTD",
+      "role": "主辦"
+    }
+  ],
+  "categories": [
+    "影音"
+  ],
+  "eligibility": {
+    "levels": [
+      "高中",
+      "高職",
+      "大專",
+      "社會人士"
+    ],
+    "division": "mixed",
+    "regions": [
+      "全國"
+    ],
+    "nomination": "none",
+    "team_min": 1,
+    "team_max": null,
+    "teacher": "unknown",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.wgppa.com/about",
+        "quote": "The World Grand Prix Photography Awards invites photographers from around the globe, aged 18 and above, to share their unique perspectives."
+      },
+      {
+        "url": "https://www.wgppa.com/about",
+        "quote": "Open to professionals, enthusiasts, and students, this award provides a stage to showcase your creative vision."
+      },
+      {
+        "url": "https://www.wgppa.com/about",
+        "quote": "Absolutely! Team submissions are allowed—just specify the main contact person in the registration form."
+      },
+      {
+        "url": "https://www.wgppa.com/terms",
+        "quote": "Applications from candidates who are under the age of 18 must be filled and submitted by a parent or legal guardian."
+      }
+    ]
+  },
+  "dates": [
+    {
+      "kind": "registration_deadline",
+      "label": "報名投稿截止",
+      "date": "2026-12-15",
+      "time": null,
+      "original": "15th December 2026",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.wgppa.com/apply",
+          "quote": "Application Deadline: 15th December 2026"
+        }
+      ]
+    },
+    {
+      "kind": "result_announcement",
+      "label": "公布結果",
+      "date": "2027-01-10",
+      "time": null,
+      "original": "10th January 2027",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.wgppa.com/apply",
+          "quote": "Results Publication: 10th January 2027"
+        }
+      ]
+    }
+  ],
+  "deliverables": [
+    {
+      "stage": "報名投稿",
+      "what": "報名表與一張攝影作品（JPG，最長邊至少 1000px、5MB 以內），可附作品說明；每件限一個類別",
+      "how": "online"
+    }
+  ],
+  "attendance": {
+    "value": "none",
+    "where": null,
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://www.wgppa.com/apply"
+      },
+      {
+        "url": "https://www.wgppa.com/terms"
+      },
+      {
+        "url": "https://www.wgppa.com/about"
+      }
+    ]
+  },
+  "fee": {
+    "value": "required",
+    "amount": "每件作品每個類別 £15",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.wgppa.com/apply",
+        "quote": "Entry Fee for this Season: £15"
+      },
+      {
+        "url": "https://www.wgppa.com/about",
+        "quote": "Each submission costs £15 per image."
+      },
+      {
+        "url": "https://www.wgppa.com/about",
+        "quote": "Yes, you can submit the same photo to multiple categories. However, each category requires a separate entry fee."
+      }
+    ]
+  },
+  "prizes": {
+    "text": "各類別依平均分數頒發白金獎（90–100 分）、金獎（80–89 分）、銀獎（70–79 分），各級得獎人數不限，得獎者獲電子證書與電子徽章，作品展示於得獎專頁；白金獎與金獎另有 WODACC《Global Influential Times》文字專訪。平均未達 70 分者獲參賽電子證書。無獎金。",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.wgppa.com/about",
+        "quote": "Platinum Award Winner (90-100 points)"
+      },
+      {
+        "url": "https://www.wgppa.com/about",
+        "quote": "Gold Award Winner (80-89 points)"
+      },
+      {
+        "url": "https://www.wgppa.com/about",
+        "quote": "Silver Award Winner (70 - 79 points)"
+      },
+      {
+        "url": "https://www.wgppa.com/about",
+        "quote": "There can be multiple winners in the same level."
+      },
+      {
+        "url": "https://www.wgppa.com/about",
+        "quote": "The World Grand Prix Photography Award E-certificate"
+      },
+      {
+        "url": "https://www.wgppa.com/about",
+        "quote": "The World Grand Prix Photography Award E-badge"
+      },
+      {
+        "url": "https://www.wgppa.com/about",
+        "quote": "Platinum & Gold Winners - Text Interview features on WODACC website - Global Influential Times"
+      },
+      {
+        "url": "https://www.wgppa.com/about",
+        "quote": "Entries with an average score below 70 will receive only an e-certificate of participation."
+      },
+      {
+        "url": "https://www.wgppa.com/about",
+        "quote": "Rather than offering cash prizes to a limited few, we invest in expanding the competition’s reach and prestige"
+      }
+    ]
+  },
+  "ai_policy": {
+    "value": "allowed",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.wgppa.com/apply",
+        "quote": "E01 AI-Generated Photography"
+      }
+    ]
+  },
+  "links": {
+    "official": "https://www.wgppa.com",
+    "rules": [
+      {
+        "title": "About（參賽方式、獎項、類別、FAQ）",
+        "url": "https://www.wgppa.com/about"
+      },
+      {
+        "title": "Terms & Conditions",
+        "url": "https://www.wgppa.com/terms"
+      }
+    ],
+    "registration": "https://www.wgppa.com/apply"
+  },
+  "found_via": [
+    {
+      "name": "獎金獵人 競賽平台",
+      "url": "https://bhuntr.com/tw/competitions/wjr739hkqjnkvb8has"
+    }
+  ],
+  "verification": {
+    "last_verified": "2026-12-01",
+    "method": "dual",
+    "unread": [],
+    "note": null,
+    "readers": [
+      "claude-opus-5-5",
+      "claude-opus-5-5"
+    ]
+  },
+  "first_seen": "2026-11-24",
+  "updated": "2026-12-01",
+  "conflict": "官網 About 頁寫參賽者須年滿 18 歲，Terms & Conditions 則規定未滿 18 歲者由家長或法定監護人填寫報名；官網 Apply 與 About 頁寫每件報名費 £15，獎金獵人刊登頁寫 £10。"
+}

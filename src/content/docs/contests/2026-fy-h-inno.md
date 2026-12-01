@@ -3,7 +3,7 @@ title: "H-Inno 2026 全國健康關懷、智慧創新專題競賽"
 description: "大專及高中職學生 5 人內組隊，以健康關懷、智慧創新為主題提出專題成果。"
 appliesTo: "2026 這一屆"
 caveat: "報名已於 2026-11-26 截止。"
-lastVerified: 2026-11-30
+lastVerified: 2026-12-01
 kind: "contest"
 deadline: "2026-11-26"
 sources:

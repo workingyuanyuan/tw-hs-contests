@@ -1,0 +1,224 @@
+{
+  "schema": 1,
+  "id": "2026-ntsec-science-demo",
+  "title": "5th.尬科學-科學演示擂台賽",
+  "edition": "2026年第七屆臺灣科學節",
+  "summary": "小學三年級到高中學生個人或組隊，設計並表演一段科學演示。",
+  "organizers": [
+    {
+      "name": "國立臺灣科學教育館",
+      "role": "主辦"
+    }
+  ],
+  "categories": [
+    "自然科學",
+    "表演藝術"
+  ],
+  "eligibility": {
+    "levels": [
+      "國小",
+      "國中",
+      "高中"
+    ],
+    "division": "mixed",
+    "regions": [
+      "全國"
+    ],
+    "nomination": "none",
+    "team_min": 1,
+    "team_max": 3,
+    "teacher": "required",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.beclass.com/rid=30526b06a179818b7201",
+        "quote": "參賽對象：對科學有興趣、對表演有熱忱的小學三到六年級、國中、高中生，可個人報名，也可組隊報名，每組至多以3人為限，每組一位指導教師（不限學校教師）。"
+      },
+      {
+        "url": "https://www.beclass.com/rid=30526b06a179818b7201",
+        "quote": "本活動補助入選決賽之參賽隊伍交通費，凡設籍在臺灣非臺北市及新北市之隊伍，參賽者、指導教師可申請支領交通費（實報實銷），由指導老師代表簽領。"
+      }
+    ]
+  },
+  "dates": [
+    {
+      "kind": "registration_deadline",
+      "label": "報名及初選影片繳交截止",
+      "date": "2026-10-18",
+      "time": "23:59",
+      "original": "自公布日起至10月18日 23:59前",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.beclass.com/rid=30526b06a179818b7201",
+          "quote": "自公布日起至10月18日 23:59前"
+        },
+        {
+          "url": "https://www.beclass.com/rid=30526b06a179818b7201",
+          "quote": "報名繳件期限：2026-10-18"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "初賽評選",
+      "date": "2026-10-28",
+      "time": "17:00",
+      "original": "115/10/28(三)17:00-17:45",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.ntsec.gov.tw/article/detail.aspx?a=6165",
+          "quote": "初賽評選於115/10/28(三)17:00-17:45進行，由館內代表主持、三位館外專家教授進行評分及討論"
+        }
+      ]
+    },
+    {
+      "kind": "shortlist_announcement",
+      "label": "公布入圍名單",
+      "date": "2026-10-31",
+      "time": "10:00",
+      "original": "10月31日10:00",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.beclass.com/rid=30526b06a179818b7201",
+          "quote": "10月31日10:00"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "入選隊伍回復決賽參加意願截止",
+      "date": "2026-11-02",
+      "time": "12:00",
+      "original": "115/11/2(一)12:00前",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.ntsec.gov.tw/article/detail.aspx?a=6165",
+          "quote": "入選隊伍於收到入選通知信後，請於115/11/2(一)12:00前回復決賽參加意願。"
+        }
+      ]
+    },
+    {
+      "kind": "final_event",
+      "label": "決賽",
+      "date": "2026-11-08",
+      "time": "10:00",
+      "original": "115年11月8日(日) 10:00-15:00",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.ntsec.gov.tw/article/detail.aspx?a=6165",
+          "quote": "(一) 日期：115年11月8日(日) 10:00-15:00"
+        },
+        {
+          "url": "https://www.beclass.com/rid=30526b06a179818b7201",
+          "quote": "11月8日10:00-15:00"
+        }
+      ]
+    }
+  ],
+  "deliverables": [
+    {
+      "stage": "初選",
+      "what": "科學演示影片（MP4，檔名為演示題目-參賽團隊名稱），上傳雲端後提供連結",
+      "how": "online"
+    },
+    {
+      "stage": "決賽（入選隊伍）",
+      "what": "在科教館舞台現場演出科學演示",
+      "how": "onsite"
+    }
+  ],
+  "attendance": {
+    "value": "finalists",
+    "where": "國立臺灣科學教育館 5F 極大極小展區（臺北市士林區士商路189號）",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.beclass.com/rid=30526b06a179818b7201",
+        "quote": "入選的參與團隊將能在第七屆臺灣科學節期間於國立臺灣科學教育館的舞台演出並舉行決賽！"
+      },
+      {
+        "url": "https://www.ntsec.gov.tw/article/detail.aspx?a=6165",
+        "quote": "比賽場地：5F極大極小展區（111081臺北市士林區士商路189號）。"
+      }
+    ]
+  },
+  "fee": {
+    "value": "none",
+    "amount": null,
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.beclass.com/rid=30526b06a179818b7201",
+        "quote": "報名繳件期限：2026-10-18競賽 免費活動"
+      }
+    ]
+  },
+  "prizes": {
+    "text": "第一名 1 組，獎金 6,000 元；第二名 2 組，獎金 3,600 元；第三名 3 組，獎金 2,000 元；佳作 6~9 組，獎金 1,000 元；以上皆附獎狀。最佳指導教師 3 名，獎金 1,000 元及獎狀；最佳人氣獎 1 組，獎狀及獎品。",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.beclass.com/rid=30526b06a179818b7201",
+        "quote": "第一名1組，獎金6,000元，獎狀乙紙"
+      },
+      {
+        "url": "https://www.beclass.com/rid=30526b06a179818b7201",
+        "quote": "第二名2組，獎金3,600元，獎狀乙紙"
+      },
+      {
+        "url": "https://www.beclass.com/rid=30526b06a179818b7201",
+        "quote": "第三名3組，獎金2,000元，獎狀乙紙"
+      },
+      {
+        "url": "https://www.beclass.com/rid=30526b06a179818b7201",
+        "quote": "佳 作6~9組，獎金1,000元，獎狀乙紙(依實際入選數核定)"
+      },
+      {
+        "url": "https://www.beclass.com/rid=30526b06a179818b7201",
+        "quote": "最佳指導教師三名，獎金1,000元，獎狀乙紙"
+      },
+      {
+        "url": "https://www.beclass.com/rid=30526b06a179818b7201",
+        "quote": "最佳人氣獎1組，獎狀乙紙，獎品乙份"
+      }
+    ]
+  },
+  "ai_policy": {
+    "value": "unknown",
+    "basis": "unread",
+    "evidence": []
+  },
+  "links": {
+    "official": "https://www.ntsec.gov.tw/article/detail.aspx?a=6165",
+    "rules": [],
+    "registration": "https://www.beclass.com/rid=30526b06a179818b7201"
+  },
+  "found_via": [
+    {
+      "name": "武陵高中 校外競賽",
+      "url": "http://www.wlsh.tyc.edu.tw/p/406-1000-42525,r83.php?Lang=zh-tw"
+    }
+  ],
+  "verification": {
+    "last_verified": "2026-12-01",
+    "method": "single",
+    "unread": [
+      "報名簡章（含科學演示安全守則）",
+      "決賽說明"
+    ],
+    "note": null,
+    "readers": [
+      "claude-opus-5-5"
+    ]
+  },
+  "first_seen": "2026-11-24",
+  "updated": "2026-12-01",
+  "level": "checked",
+  "url": "https://yuanaruru.com/tw-hs-contests/contests/2026-ntsec-science-demo/",
+  "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2026-ntsec-science-demo.md"
+}

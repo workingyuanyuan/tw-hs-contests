@@ -1,0 +1,220 @@
+{
+  "schema": 1,
+  "id": "2026-lions-zhonghai-calligraphy",
+  "title": "第一屆仲海獅子盃全國書法比賽",
+  "edition": "第一屆",
+  "summary": "國小學生至社會人士依身分及學籍分六組，每人以一件親筆書寫的書法作品參賽。",
+  "organizers": [
+    {
+      "name": "國際獅子會 300A1 區",
+      "role": "主辦"
+    },
+    {
+      "name": "社團法人台灣家長教育聯盟",
+      "role": "協辦"
+    }
+  ],
+  "categories": [
+    "美術"
+  ],
+  "eligibility": {
+    "levels": [
+      "國小",
+      "國中",
+      "高中",
+      "高職",
+      "大專",
+      "社會人士"
+    ],
+    "division": "separate",
+    "regions": [
+      "全國"
+    ],
+    "nomination": "none",
+    "team_min": 1,
+    "team_max": 1,
+    "teacher": "unknown",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.cyc.edu.tw/modules/tadnews/index.php?op=tufdl&files_sn=83234&fn=第一屆仲海獅子盃全國書法比賽辦法.pdf",
+        "quote": "凡對書法有興趣者，依身分及學籍報名；每人限參加一組、限送一件作品。"
+      },
+      {
+        "url": "https://www.cyc.edu.tw/modules/tadnews/index.php?op=tufdl&files_sn=83234&fn=第一屆仲海獅子盃全國書法比賽辦法.pdf",
+        "quote": "高中、高職在學學生"
+      },
+      {
+        "url": "https://www.cyc.edu.tw/modules/tadnews/index.php?op=tufdl&files_sn=83234&fn=第一屆仲海獅子盃全國書法比賽辦法.pdf",
+        "quote": "大專校院及研究所在學學生"
+      },
+      {
+        "url": "https://www.cyc.edu.tw/modules/tadnews/index.php?op=tufdl&files_sn=83234&fn=第一屆仲海獅子盃全國書法比賽辦法.pdf",
+        "quote": "3. 填妥本辦法附件報名表，簽署同意事項後隨作品一同寄送。未成年參賽者另由法定代理人簽署。"
+      }
+    ]
+  },
+  "dates": [
+    {
+      "kind": "submission_deadline",
+      "label": "初賽作品郵寄收件截止（郵戳為憑）",
+      "date": "2026-11-26",
+      "time": null,
+      "original": "2026 年 11 月 26 日（星期四）",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.cyc.edu.tw/modules/tadnews/index.php?op=tufdl&files_sn=83234&fn=第一屆仲海獅子盃全國書法比賽辦法.pdf",
+          "quote": "1. 收件期間：即日起至 2026 年 11 月 26 日（星期四）止，以郵戳為憑，作品一律郵寄。"
+        }
+      ]
+    },
+    {
+      "kind": "final_event",
+      "label": "決賽（初賽入選者現場書寫）",
+      "date": "2026-12-20",
+      "time": null,
+      "original": "2026 年 12 月 20 日（星期日）",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.cyc.edu.tw/modules/tadnews/index.php?op=tufdl&files_sn=83234&fn=第一屆仲海獅子盃全國書法比賽辦法.pdf",
+          "quote": "日期：2026 年 12 月 20 日（星期日） 地點：臺北市松山國小活動中心"
+        }
+      ]
+    },
+    {
+      "kind": "result_announcement",
+      "label": "決賽當日公布得獎名單",
+      "date": "2026-12-20",
+      "time": null,
+      "original": "2026 年 12 月 20 日（星期日）",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.cyc.edu.tw/modules/tadnews/index.php?op=tufdl&files_sn=83234&fn=第一屆仲海獅子盃全國書法比賽辦法.pdf",
+          "quote": "日期：2026 年 12 月 20 日（星期日） 地點：臺北市松山國小活動中心"
+        },
+        {
+          "url": "https://www.cyc.edu.tw/modules/tadnews/index.php?op=tufdl&files_sn=83234&fn=第一屆仲海獅子盃全國書法比賽辦法.pdf",
+          "quote": "評審完成後，於決賽當日公布得獎名單。"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "頒獎典禮",
+      "date": "2027-01-13",
+      "time": null,
+      "original": "2027 年 1 月 13 日",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.cyc.edu.tw/modules/tadnews/index.php?op=tufdl&files_sn=83234&fn=第一屆仲海獅子盃全國書法比賽辦法.pdf",
+          "quote": "頒獎：2027 年 1 月 13 日，國立中正紀念堂第二展廳，典禮時間另行通知。"
+        }
+      ]
+    }
+  ],
+  "deliverables": [
+    {
+      "stage": "初賽",
+      "what": "書法作品一件（四尺宣紙直式對開約 135×34 公分，每字約八公分以上，主文約 20 至 28 字，不加標點、不得複褙），附報名表及同意書",
+      "how": "mail"
+    },
+    {
+      "stage": "決賽（初賽入選者）",
+      "what": "依統一命題或抽題現場書寫，比賽用紙由主辦單位提供，毛筆、墨、硯等自備",
+      "how": "onsite"
+    }
+  ],
+  "attendance": {
+    "value": "finalists",
+    "where": "臺北市松山國小活動中心",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.cyc.edu.tw/modules/tadnews/index.php?op=tufdl&files_sn=83234&fn=第一屆仲海獅子盃全國書法比賽辦法.pdf",
+        "quote": "日期：2026 年 12 月 20 日（星期日） 地點：臺北市松山國小活動中心"
+      },
+      {
+        "url": "https://www.cyc.edu.tw/modules/tadnews/index.php?op=tufdl&files_sn=83234&fn=第一屆仲海獅子盃全國書法比賽辦法.pdf",
+        "quote": "※入選者現場當面書寫，由主辦單位或評審委員會統一命題或抽題。"
+      }
+    ]
+  },
+  "fee": {
+    "value": "none",
+    "amount": null,
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://www.cyc.edu.tw/modules/tadnews/index.php?op=tufdl&files_sn=83234&fn=第一屆仲海獅子盃全國書法比賽辦法.pdf"
+      },
+      {
+        "url": "https://bhuntr.com/tw/competitions/zjy0h6mr12nvt8ijox"
+      }
+    ]
+  },
+  "prizes": {
+    "text": "各組設金獅獎、銀獅獎、銅獅獎各 1 名，翰墨優選獎原則 4 名，另有翰墨佳作獎（獎狀或獎品）及入選獎（獎狀）若干名；高中職組獎金金獅 15,000 元、銀獅 10,000 元、銅獅 6,000 元、優選每名 2,500 元，社會組金獅最高 36,000 元。",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.cyc.edu.tw/modules/tadnews/index.php?op=tufdl&files_sn=83234&fn=第一屆仲海獅子盃全國書法比賽辦法.pdf",
+        "quote": "各組設仲海金獅獎、仲海銀獅獎、仲海銅獅獎各 1 名，翰墨優選獎原則 4 名，另設翰墨佳作獎及入選獎若干"
+      },
+      {
+        "url": "https://www.cyc.edu.tw/modules/tadnews/index.php?op=tufdl&files_sn=83234&fn=第一屆仲海獅子盃全國書法比賽辦法.pdf",
+        "quote": "翰墨佳作獎頒發獎狀或獎品；入選獎頒發獎狀。獎金依相關稅法規定辦理扣繳。"
+      },
+      {
+        "url": "https://bhuntr.com/tw/competitions/zjy0h6mr12nvt8ijox",
+        "quote": "高中職組150001000060002500"
+      },
+      {
+        "url": "https://bhuntr.com/tw/competitions/zjy0h6mr12nvt8ijox",
+        "quote": "社會組3600025000180006000"
+      }
+    ]
+  },
+  "ai_policy": {
+    "value": "not_mentioned",
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://www.cyc.edu.tw/modules/tadnews/index.php?op=tufdl&files_sn=83234&fn=第一屆仲海獅子盃全國書法比賽辦法.pdf"
+      },
+      {
+        "url": "https://bhuntr.com/tw/competitions/zjy0h6mr12nvt8ijox"
+      }
+    ]
+  },
+  "links": {
+    "official": null,
+    "rules": [
+      {
+        "title": "第一屆仲海獅子盃全國書法比賽辦法（PDF）",
+        "url": "https://www.cyc.edu.tw/modules/tadnews/index.php?op=tufdl&files_sn=83234&fn=第一屆仲海獅子盃全國書法比賽辦法.pdf"
+      }
+    ],
+    "registration": null
+  },
+  "found_via": [
+    {
+      "name": "獎金獵人 競賽平台",
+      "url": "https://bhuntr.com/tw/competitions/zjy0h6mr12nvt8ijox"
+    }
+  ],
+  "verification": {
+    "last_verified": "2026-12-01",
+    "method": "single",
+    "unread": [],
+    "note": null,
+    "readers": [
+      "claude-opus-5-5"
+    ]
+  },
+  "first_seen": "2026-11-24",
+  "updated": "2026-12-01"
+}

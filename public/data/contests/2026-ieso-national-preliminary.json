@@ -1,0 +1,358 @@
+{
+  "schema": 1,
+  "id": "2026-ieso-national-preliminary",
+  "title": "2026年第19屆國際地球科學奧林匹亞競賽全國初選",
+  "edition": "第 19 屆",
+  "summary": "高中生參加國際地球科學奧林匹亞全國初選，作答地質、地球物理、大氣、海洋與天文試題。",
+  "organizers": [
+    {
+      "name": "國立臺灣師範大學地球科學系",
+      "role": "承辦"
+    },
+    {
+      "name": "教育部國民及學前教育署",
+      "role": "指導"
+    }
+  ],
+  "categories": [
+    "自然科學"
+  ],
+  "eligibility": {
+    "levels": [
+      "高中"
+    ],
+    "division": "unknown",
+    "regions": [
+      "全國"
+    ],
+    "nomination": "school",
+    "team_min": null,
+    "team_max": null,
+    "teacher": "unknown",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.chsh.chc.edu.tw/p/406-1009-184641,r70.php?Lang=zh-tw",
+        "quote": "2.報名人數超過學校推薦名額16位，於115年1月7日(三)午休進行校內初選(將於1/6上午通知是否參加校內考試)。"
+      },
+      {
+        "url": "https://tpmso.k12ea.gov.tw/ieso",
+        "quote": "特別舉辦中學生的地球科學競賽，定名為『國際地球科學奧林匹亞』"
+      },
+      {
+        "url": "https://www.chsh.chc.edu.tw/p/406-1009-184641,r70.php?Lang=zh-tw",
+        "quote": "5.考試地點：臺北、桃園、新竹、臺中、嘉義、臺南、高雄、宜蘭、花蓮、臺東、金 門、澎湖及馬祖等十三區考場。"
+      }
+    ]
+  },
+  "dates": [
+    {
+      "kind": "other",
+      "label": "國立彰化高級中學學生校內報名截止",
+      "date": "2026-01-05",
+      "time": "12:00",
+      "original": "115年1月5日（星期一）中午12時",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.chsh.chc.edu.tw/p/406-1009-184641,r70.php?Lang=zh-tw",
+          "quote": "1.校內報名日期：即日起至115年1月5日（星期一）中午12時止。"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "國立彰化高級中學校內初選（報名逾 16 人時）",
+      "date": "2026-01-07",
+      "time": null,
+      "original": "115年1月7日(三)",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.chsh.chc.edu.tw/p/406-1009-184641,r70.php?Lang=zh-tw",
+          "quote": "2.報名人數超過學校推薦名額16位，於115年1月7日(三)午休進行校內初選(將於1/6上午通知是否參加校內考試)。"
+        }
+      ]
+    },
+    {
+      "kind": "registration_deadline",
+      "label": "全國初選報名截止",
+      "date": "2026-01-12",
+      "time": null,
+      "original": "2026年1月5日至1月12日",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://tpmso.k12ea.gov.tw/ieso",
+          "quote": "全國初選報名：2026年1月5日至1月12日"
+        }
+      ]
+    },
+    {
+      "kind": "final_event",
+      "label": "全國初選",
+      "date": "2026-03-07",
+      "time": "13:30",
+      "original": "2026年3月7日（星期六）",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.chsh.chc.edu.tw/p/406-1009-184641,r70.php?Lang=zh-tw",
+          "quote": "4.全國初選日期：2026年3月7日（星期六）"
+        },
+        {
+          "url": "https://www.chsh.chc.edu.tw/p/406-1009-184641,r70.php?Lang=zh-tw",
+          "quote": "全國初選時間：下午1：30－5：00"
+        }
+      ]
+    },
+    {
+      "kind": "shortlist_announcement",
+      "label": "選訓決賽營入選名單公告",
+      "date": "2026-03-24",
+      "time": null,
+      "original": "2026年3月24日",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://tpmso.k12ea.gov.tw/ieso/index.php/2026/03/24/8844/",
+          "quote": "依據2026年3月24日地球科學奧林匹亞選訓委員會議定，錄取44名學生進入選訓決賽營。"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "選訓決賽營開始（至 4 月 19 日）",
+      "date": "2026-04-08",
+      "time": null,
+      "original": "2026年4月8日至4月19日",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://tpmso.k12ea.gov.tw/ieso",
+          "quote": "選訓決賽營：2026年4月8日至4月19日"
+        }
+      ]
+    },
+    {
+      "kind": "shortlist_announcement",
+      "label": "國家代表隊選拔營錄取名單議定",
+      "date": "2026-04-27",
+      "time": null,
+      "original": "115 年4 月27 日",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://tpmso.k12ea.gov.tw/ieso/wp-content/uploads/2026/04/2026第19屆國際地球科學奧林匹亞競賽_國家代表隊選拔營入選名單.pdf",
+          "quote": "※名單由國際地球科學奧林匹亞選訓委員會於115 年4 月27 日審核議定。"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "國家代表隊選拔營I開始（至 5 月 10 日）",
+      "date": "2026-05-05",
+      "time": null,
+      "original": "2026年5月5日至5月10日",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://tpmso.k12ea.gov.tw/ieso",
+          "quote": "國家代表隊選拔營I：2026年5月5日至5月10日"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "國家代表隊選拔營II (ESF)開始（至 5 月 17 日）",
+      "date": "2026-05-13",
+      "time": null,
+      "original": "2026年5月13日至17日",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://tpmso.k12ea.gov.tw/ieso",
+          "quote": "國家代表隊選拔營II (ESF)：2026年5月13日至17日"
+        }
+      ]
+    },
+    {
+      "kind": "result_announcement",
+      "label": "國家代表隊輔導營錄取名單議定",
+      "date": "2026-05-25",
+      "time": null,
+      "original": "115 年5 月25 日",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://tpmso.k12ea.gov.tw/ieso/wp-content/uploads/2026/05/2026年第19屆國際地球科學奧林匹亞競賽_國家代表隊輔導營錄取名單公告.pdf",
+          "quote": "☆名單由國際地球科學奧林匹亞選訓委員會於115 年5 月25 日審核議定。"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "國家代表隊輔導營I（金門野外）開始（至 7 月 4 日）",
+      "date": "2026-06-30",
+      "time": null,
+      "original": "2026年6月30日至7月4日",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://tpmso.k12ea.gov.tw/ieso",
+          "quote": "國家代表隊輔導營I (金門野外)：2026年6月30日至7月4日"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "國家代表隊輔導營II開始（至 7 月 28 日）",
+      "date": "2026-07-24",
+      "time": null,
+      "original": "2026年7月24日至7月28日",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://tpmso.k12ea.gov.tw/ieso",
+          "quote": "國家代表隊輔導營II：2026年7月24日至7月28日"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "國家代表隊輔導營III開始（至 8 月 13 日）",
+      "date": "2026-08-09",
+      "time": null,
+      "original": "2026年8月9日至8月13日",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://tpmso.k12ea.gov.tw/ieso",
+          "quote": "國家代表隊輔導營III：2026年8月9日至8月13日"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "國家代表隊出國比賽家長說明會",
+      "date": "2026-08-12",
+      "time": null,
+      "original": "2026年8月12日",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://tpmso.k12ea.gov.tw/ieso",
+          "quote": "出國比賽家長說明會：2026年8月12日"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "國際賽開始（至 8 月 27 日）",
+      "date": "2026-08-20",
+      "time": null,
+      "original": "2026年8月20日至8月27日",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://tpmso.k12ea.gov.tw/ieso",
+          "quote": "國際賽：2026年8月20日至8月27日"
+        }
+      ]
+    }
+  ],
+  "deliverables": [
+    {
+      "stage": "全國初選",
+      "what": "筆試：綜合測驗（13:30–15:00）與綜合問答（15:30–17:00）",
+      "how": "onsite"
+    }
+  ],
+  "attendance": {
+    "value": "all",
+    "where": "臺北、桃園、新竹、臺中、嘉義、臺南、高雄、宜蘭、花蓮、臺東、金門、澎湖及馬祖等十三區考場",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.chsh.chc.edu.tw/p/406-1009-184641,r70.php?Lang=zh-tw",
+        "quote": "5.考試地點：臺北、桃園、新竹、臺中、嘉義、臺南、高雄、宜蘭、花蓮、臺東、金 門、澎湖及馬祖等十三區考場。"
+      }
+    ]
+  },
+  "fee": {
+    "value": "unknown",
+    "amount": null,
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://www.chsh.chc.edu.tw/p/406-1009-184641,r70.php?Lang=zh-tw"
+      },
+      {
+        "url": "https://tpmso.k12ea.gov.tw/ieso"
+      }
+    ]
+  },
+  "prizes": {
+    "text": "選訓委員會議定錄取 44 名學生進入選訓決賽營；國家代表隊選拔營兩階段總成績擇優錄取 4 人進入國家代表隊輔導營。",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://tpmso.k12ea.gov.tw/ieso/index.php/2026/03/24/8844/",
+        "quote": "依據2026年3月24日地球科學奧林匹亞選訓委員會議定，錄取44名學生進入選訓決賽營。"
+      },
+      {
+        "url": "https://tpmso.k12ea.gov.tw/ieso/wp-content/uploads/2026/05/2026年第19屆國際地球科學奧林匹亞競賽_國家代表隊輔導營錄取名單公告.pdf",
+        "quote": "☆名單由選訓會委員依國家代表隊選拔營兩階段總成績擇優錄取學員 4 人；"
+      }
+    ]
+  },
+  "ai_policy": {
+    "value": "unknown",
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://www.chsh.chc.edu.tw/p/406-1009-184641,r70.php?Lang=zh-tw"
+      },
+      {
+        "url": "https://tpmso.k12ea.gov.tw/ieso"
+      }
+    ]
+  },
+  "links": {
+    "official": "https://tpmso.k12ea.gov.tw/ieso",
+    "rules": [
+      {
+        "title": "全國初選測驗試場規則及違規處理辦法",
+        "url": "https://tpmso.k12ea.gov.tw/ieso/index.php/2026/03/02/8810/"
+      }
+    ],
+    "registration": null
+  },
+  "found_via": [
+    {
+      "name": "彰化高中 競賽公告",
+      "url": "https://www.chsh.chc.edu.tw/p/406-1009-184641,r70.php?Lang=zh-tw"
+    },
+    {
+      "name": "彰化高中 競賽公告",
+      "url": "https://www.chsh.chc.edu.tw/p/406-1009-184641,r70.php"
+    }
+  ],
+  "verification": {
+    "last_verified": "2026-12-01",
+    "method": "single",
+    "unread": [
+      "全國初選測驗試場規則及違規處理辦法",
+      "全國初選各考區考場平面圖"
+    ],
+    "note": null,
+    "readers": [
+      "claude-opus-5-5"
+    ]
+  },
+  "first_seen": "2026-11-24",
+  "updated": "2026-12-01",
+  "level": "checked",
+  "url": "https://yuanaruru.com/tw-hs-contests/contests/2026-ieso-national-preliminary/",
+  "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2026-ieso-national-preliminary.md"
+}

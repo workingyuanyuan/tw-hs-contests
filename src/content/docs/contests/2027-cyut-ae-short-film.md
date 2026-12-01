@@ -3,7 +3,7 @@ title: "第10屆朝陽科技大學應用英語系全國校園創意短片比賽"
 description: "大專及高中職學生 2 至 8 人一組，拍攝介紹所讀科系或學校特色的英文短片。"
 appliesTo: "第 10 屆 這一屆"
 caveat: "日期與時間都是臺灣時間。"
-lastVerified: 2026-11-30
+lastVerified: 2026-12-01
 kind: "contest"
 deadline: "2027-01-15"
 sources:

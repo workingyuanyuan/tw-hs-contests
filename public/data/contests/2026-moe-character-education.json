@@ -1,0 +1,244 @@
+{
+  "schema": 1,
+  "id": "2026-moe-character-education",
+  "title": "品德教育徵稿（含影音作品）評選活動",
+  "edition": "115 年",
+  "summary": "各級學校學生與教職員以品德為主題，創作故事、漫畫、影音短片或教學活動設計參加評選。",
+  "organizers": [
+    {
+      "name": "教育部",
+      "role": "主辦"
+    },
+    {
+      "name": "國立臺灣師範大學",
+      "role": "承辦"
+    }
+  ],
+  "categories": [
+    "語文與寫作",
+    "美術",
+    "影音"
+  ],
+  "eligibility": {
+    "levels": [
+      "國小",
+      "國中",
+      "高中",
+      "高職",
+      "五專",
+      "大專"
+    ],
+    "division": "separate",
+    "regions": [
+      "全國"
+    ],
+    "nomination": "none",
+    "team_min": 1,
+    "team_max": null,
+    "teacher": "optional",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.hgsh.hc.edu.tw/view-doc/13/115 年教育部品德教育徵稿（含影音作品）評選活動實施計畫.pdf",
+        "quote": "乙組：高級中等學校及五專一~三年級學生"
+      },
+      {
+        "url": "https://www.hgsh.hc.edu.tw/view-doc/13/115 年教育部品德教育徵稿（含影音作品）評選活動實施計畫.pdf",
+        "quote": "甲組：大專校院（不含五專一~三年級）學生、各級學校（含幼兒園）教職員"
+      },
+      {
+        "url": "https://www.hgsh.hc.edu.tw/view-doc/13/115 年教育部品德教育徵稿（含影音作品）評選活動實施計畫.pdf",
+        "quote": "丙組：國民中學學生"
+      },
+      {
+        "url": "https://www.hgsh.hc.edu.tw/view-doc/13/115 年教育部品德教育徵稿（含影音作品）評選活動實施計畫.pdf",
+        "quote": "戊組：國民小學三~四年級學生"
+      },
+      {
+        "url": "https://www.hgsh.hc.edu.tw/view-doc/13/115 年教育部品德教育徵稿（含影音作品）評選活動實施計畫.pdf",
+        "quote": "每人每類限投稿1 件，每件作者至多2 名作者，品德主題影音類之作者不在此限。（作者均不含指導老師）"
+      },
+      {
+        "url": "https://www.hgsh.hc.edu.tw/view-doc/13/115 年教育部品德教育徵稿（含影音作品）評選活動實施計畫.pdf",
+        "quote": "學校指導老師簽名（無則免填）："
+      },
+      {
+        "url": "https://www.hgsh.hc.edu.tw/view-doc/13/115 年教育部品德教育徵稿（含影音作品）評選活動實施計畫.pdf",
+        "quote": "採線上投稿方式，於115 年9 月7 日（星期一）開放上網註冊"
+      }
+    ]
+  },
+  "dates": [
+    {
+      "kind": "other",
+      "label": "開放上網註冊與投稿",
+      "date": "2026-09-07",
+      "time": null,
+      "original": "115 年9 月7 日（星期一）",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.hgsh.hc.edu.tw/view-doc/13/115 年教育部品德教育徵稿（含影音作品）評選活動實施計畫.pdf",
+          "quote": "八、 徵稿期程： 115 年9 月7 日（星期一）至115 年10 月8 日（星期四）止"
+        }
+      ]
+    },
+    {
+      "kind": "submission_deadline",
+      "label": "線上投稿截止",
+      "date": "2026-10-08",
+      "time": "23:59",
+      "original": "115 年10 月8 日（星期四）止，並於截止日23 時59 分後關閉作品上傳功能",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.hgsh.hc.edu.tw/view-doc/13/115 年教育部品德教育徵稿（含影音作品）評選活動實施計畫.pdf",
+          "quote": "八、 徵稿期程： 115 年9 月7 日（星期一）至115 年10 月8 日（星期四）止，並於截止日23 時59 分後關閉作品上傳功能。"
+        }
+      ]
+    }
+  ],
+  "deliverables": [
+    {
+      "stage": "品德主題故事類",
+      "what": "故事內容與啟示合計 3,000 字以內，依網站格式填寫",
+      "how": "online"
+    },
+    {
+      "stage": "品德主題漫畫類",
+      "what": "4 至 8 格漫畫（己組 1 至 8 格），手繪掃描或電腦繪圖，jpg 檔 10MB 以內",
+      "how": "online"
+    },
+    {
+      "stage": "品德主題影音類",
+      "what": "5 至 10 分鐘短片，MP4 格式 720p 以上，2GB 以內，片尾列剪輯團隊名單與素材出處",
+      "how": "online"
+    },
+    {
+      "stage": "品德教育教學活動設計類（教職員）",
+      "what": "1 至 3 節教學活動設計，附件限 pdf",
+      "how": "online"
+    },
+    {
+      "stage": "投稿後",
+      "what": "授權書及聲明書（附件五至七）簽名或蓋章正本",
+      "how": "mail"
+    }
+  ],
+  "attendance": {
+    "value": "none",
+    "where": null,
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://www.hgsh.hc.edu.tw/view-doc/13/115 年教育部品德教育徵稿（含影音作品）評選活動實施計畫.pdf"
+      }
+    ]
+  },
+  "fee": {
+    "value": "none",
+    "amount": null,
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://www.hgsh.hc.edu.tw/view-doc/13/115 年教育部品德教育徵稿（含影音作品）評選活動實施計畫.pdf"
+      }
+    ]
+  },
+  "prizes": {
+    "text": "獲選作品：品德主題故事稿費每千字 900 元（每篇至多 2,700 元）及獎狀；漫畫每件 1,500 元及獎狀；影音每件 10,000 元及獎狀；教學活動設計稿費每千字 900 元（每篇至多 4,500 元）及獎狀。故事、漫畫、影音類獲獎作品之指導老師另頒感謝狀。",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.hgsh.hc.edu.tw/view-doc/13/115 年教育部品德教育徵稿（含影音作品）評選活動實施計畫.pdf",
+        "quote": "（二）品德主題故事：致贈稿費每千字新臺幣（下同）900 元（每篇至多以2,700 元為限）及獎狀。"
+      },
+      {
+        "url": "https://www.hgsh.hc.edu.tw/view-doc/13/115 年教育部品德教育徵稿（含影音作品）評選活動實施計畫.pdf",
+        "quote": "（三）品德主題漫畫：致贈每件1,500 元及獎狀。"
+      },
+      {
+        "url": "https://www.hgsh.hc.edu.tw/view-doc/13/115 年教育部品德教育徵稿（含影音作品）評選活動實施計畫.pdf",
+        "quote": "（四）品德主題影音：致贈每件10,000 元及獎狀。"
+      },
+      {
+        "url": "https://www.hgsh.hc.edu.tw/view-doc/13/115 年教育部品德教育徵稿（含影音作品）評選活動實施計畫.pdf",
+        "quote": "（一）品德教育教學活動設計：致贈稿費每千字新臺幣（下同）900 元（每篇至多以4,500元為限）及獎狀。"
+      },
+      {
+        "url": "https://www.hgsh.hc.edu.tw/view-doc/13/115 年教育部品德教育徵稿（含影音作品）評選活動實施計畫.pdf",
+        "quote": "（五）品德主題故事、漫畫及影音類獲獎作品之學校指導老師另頒給感謝狀。"
+      }
+    ]
+  },
+  "ai_policy": {
+    "value": "banned",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.hgsh.hc.edu.tw/view-doc/13/115 年教育部品德教育徵稿（含影音作品）評選活動實施計畫.pdf",
+        "quote": "並禁止使用AI 技術生成文字、圖像、聲音或影片。"
+      }
+    ]
+  },
+  "links": {
+    "official": "https://cis.ncu.edu.tw/NsaSys/cenaer",
+    "rules": [
+      {
+        "title": "115 年教育部品德教育徵稿（含影音作品）評選活動實施計畫",
+        "url": "https://www.hgsh.hc.edu.tw/view-doc/13/115 年教育部品德教育徵稿（含影音作品）評選活動實施計畫.pdf"
+      }
+    ],
+    "registration": "https://cis.ncu.edu.tw/NsaSys/literacyArea/moral/register_index"
+  },
+  "found_via": [
+    {
+      "name": "苗栗農工 處室公告",
+      "url": "https://www.mlaivs.mlc.edu.tw/ischool/public/news_view/show.php?nid=25806"
+    },
+    {
+      "name": "潮州高中 學生課外活動",
+      "url": "https://www.ccsh.ptc.edu.tw/data.php?id=18648&tpl=28"
+    },
+    {
+      "name": "苗栗高中 學生校外營隊、活動、比賽",
+      "url": "https://www.mlsh.mlc.edu.tw/ischool/public/news_view/show.php?nid=27323"
+    },
+    {
+      "name": "暨大附中 學生研習與競賽活動",
+      "url": "https://www.pshs.ntct.edu.tw/ischool/public/news_view/show.php?nid=33126"
+    },
+    {
+      "name": "南投高中 最新消息",
+      "url": "https://www.ntsh.ntct.edu.tw/ischool/public/news_view/show.php?nid=22192"
+    },
+    {
+      "name": "新竹高商 消息公佈欄",
+      "url": "https://www.hccvs.hc.edu.tw/ischool/public/news_view/show.php?nid=25908"
+    },
+    {
+      "name": "新竹女中 活動研習",
+      "url": "https://www.hgsh.hc.edu.tw/news/115%e5%b9%b4%e6%95%99%e8%82%b2%e9%83%a8%e5%93%81%e5%be%b7%e6%95%99%e8%82%b2%e5%be%b5%e7%a8%bf%ef%bc%88%e5%90%ab%e5%bd%b1%e9%9f%b3%e4%bd%9c%e5%93%81%ef%bc%89%e8%a9%95%e9%81%b8%e6%b4%bb%e5%8b%95/"
+    },
+    {
+      "name": "金門高中 最新消息",
+      "url": "https://www.kmsh.km.edu.tw/ischool/public/news_view/show.php?nid=21672"
+    }
+  ],
+  "verification": {
+    "last_verified": "2026-12-01",
+    "method": "single",
+    "unread": [
+      "線上投稿專區之操作手冊"
+    ],
+    "note": null,
+    "readers": [
+      "claude-opus-5-5"
+    ]
+  },
+  "first_seen": "2026-11-24",
+  "updated": "2026-12-01",
+  "level": "checked",
+  "url": "https://yuanaruru.com/tw-hs-contests/contests/2026-moe-character-education/",
+  "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2026-moe-character-education.md"
+}

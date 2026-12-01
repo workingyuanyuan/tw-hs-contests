@@ -1,0 +1,292 @@
+{
+  "schema": 1,
+  "id": "2026-ntnu-hs-english-debate",
+  "title": "115年全國高級中等學校英語辯論比賽—區域賽與全國賽",
+  "edition": "115 年",
+  "summary": "高級中等學校每校 4 至 6 名學生組隊，以指定辯題參加政策性或公共論壇英語辯論。",
+  "organizers": [
+    {
+      "name": "教育部國民及學前教育署",
+      "role": "指導"
+    },
+    {
+      "name": "國立臺灣師範大學英語學系",
+      "role": "主辦"
+    },
+    {
+      "name": "臺中市立西苑高級中學",
+      "role": "承辦"
+    },
+    {
+      "name": "新北市私立裕德雙語高級中學",
+      "role": "承辦"
+    },
+    {
+      "name": "國立臺南女子高級中學",
+      "role": "承辦"
+    },
+    {
+      "name": "國立宜蘭高級中學",
+      "role": "承辦"
+    }
+  ],
+  "categories": [
+    "外語"
+  ],
+  "eligibility": {
+    "levels": [
+      "高中",
+      "高職"
+    ],
+    "division": "hs_only",
+    "regions": [
+      "全國"
+    ],
+    "nomination": "school",
+    "team_min": 4,
+    "team_max": 6,
+    "teacher": "required",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/29/pta_214792_9899389_89973.pdf",
+        "quote": "參加比賽之隊伍以各區國立暨公私立高級中等學校為主（國際學校九年級至十二年級視為高中生）。"
+      },
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/29/pta_214792_9899389_89973.pdf",
+        "quote": "每隊至多可備取兩位辯士，即每校可報名四至六人，含四位參賽辯士及至多兩位備取辯士。"
+      },
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/29/pta_214792_9899389_89973.pdf",
+        "quote": "各校在評估校內學生能力及需求後，報名該校所屬區域賽事。每校每一賽制最多可報名一隊。"
+      },
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/29/pta_214792_9899389_89973.pdf",
+        "quote": "每隊須指派至少一位、至多三位服務於該校之教師擔任比賽指導教師"
+      },
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/29/pta_214792_9899389_89973.pdf",
+        "quote": "離島地區學校不在此限，得因交通便利性或住宿方便性，自行選擇區域參加。"
+      }
+    ]
+  },
+  "dates": [
+    {
+      "kind": "registration_deadline",
+      "label": "區域賽報名截止（北、中、南、東區）",
+      "date": "2026-03-09",
+      "time": "17:00",
+      "original": "115年3月9日（星期一）下午5時",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.chsh.chc.edu.tw/p/406-1009-188500,r70.php?Lang=zh-tw",
+          "quote": "報名期限即日起至115年3月9日（星期一）下午5時，請於線上填妥報名資料"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "報名資料修改截止（報名系統關閉）",
+      "date": "2026-03-16",
+      "time": "17:00",
+      "original": "115年3月16日（星期一）下午5時",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.chsh.chc.edu.tw/p/406-1009-188500,r70.php?Lang=zh-tw",
+          "quote": "任何報名訊息異動，自行請在115年3月16日（星期一）下午5時報名系統關閉前完成。"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "南區區域賽（臺南女中）",
+      "date": "2026-04-12",
+      "time": null,
+      "original": "115年4月12日（日）",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/29/pta_214792_9899389_89973.pdf",
+          "quote": "南區 115年4月12日（日）—臺南女中（700011臺南市中西區大埔街97號）。"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "中區區域賽（西苑高中）",
+      "date": "2026-04-18",
+      "time": null,
+      "original": "115年4月18日（六）",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.chsh.chc.edu.tw/p/406-1009-189256,r70.php?Lang=zh-tw",
+          "quote": "中區115年4月18日（六）—西苑高中（407031台中市西屯區漢翔路188號）。"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "北區區域賽（裕德高中）",
+      "date": "2026-04-25",
+      "time": null,
+      "original": "115年4月25日（六）",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/29/pta_214792_9899389_89973.pdf",
+          "quote": "北區 115年4月25日（六）—裕德高中（236新北市土城區擺接堡路1號）。"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "東區區域賽（宜蘭高中）",
+      "date": "2026-05-02",
+      "time": null,
+      "original": "115年5月2日（六）",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/29/pta_214792_9899389_89973.pdf",
+          "quote": "東區 115年5月2日（六）—宜蘭高中（260宜蘭縣宜蘭市復興路三段8號）。"
+        }
+      ]
+    },
+    {
+      "kind": "final_event",
+      "label": "全國賽（區域賽晉級隊伍）",
+      "date": "2026-05-30",
+      "time": null,
+      "original": "115年5月30日（六）",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/29/pta_214792_9899389_89973.pdf",
+          "quote": "全國 115年5月30日（六）—西苑高中（407031台中市西屯區漢翔路188號）。"
+        }
+      ]
+    }
+  ],
+  "deliverables": [
+    {
+      "stage": "報名",
+      "what": "依所屬區域填寫線上報名表，列出參賽與備取辯士、指導教師及派出的評審教師",
+      "how": "online"
+    },
+    {
+      "stage": "區域賽",
+      "what": "四輪英語辯論（正反方各打），並自備辯論中引用證據的證據卡",
+      "how": "onsite"
+    },
+    {
+      "stage": "全國賽（區域賽晉級隊伍）",
+      "what": "四輪英語辯論",
+      "how": "onsite"
+    }
+  ],
+  "attendance": {
+    "value": "all",
+    "where": "各區承辦學校（臺南女中、西苑高中、裕德高中、宜蘭高中）；全國賽在西苑高中",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/29/pta_214792_9899389_89973.pdf",
+        "quote": "區域賽及全國賽：上午8:15開始報到、8:45賽前說明、9:10開始比賽，遲到之隊伍視為棄權。"
+      },
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/29/pta_214792_9899389_89973.pdf",
+        "quote": "政策性及公共論壇辯論皆有四輪，每輪皆為正、反兩方辯護。"
+      }
+    ]
+  },
+  "fee": {
+    "value": "none",
+    "amount": null,
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/29/pta_214792_9899389_89973.pdf"
+      },
+      {
+        "url": "https://www.chsh.chc.edu.tw/p/406-1009-188500,r70.php?Lang=zh-tw"
+      }
+    ]
+  },
+  "prizes": {
+    "text": "區域賽與全國賽各依勝場數頒「優勝隊伍獎」（前三至四名）與「評審團獎」（其後一至四名），依個人分數頒「最佳辯士獎」（前三至四名）與「優良辯士獎」（其後一至四名），上場辯士獲團體獎項獎狀；區域賽優勝隊伍取得全國賽參賽資格。",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/29/pta_214792_9899389_89973.pdf",
+        "quote": "四輪比賽結束後，隊伍表現依照勝場數進行排序，勝場數最高之前三至四名榮獲「優勝隊伍獎」，排名緊接其後之一至四名榮獲「評審團獎」。"
+      },
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/29/pta_214792_9899389_89973.pdf",
+        "quote": "總分最高之前三至四名榮獲「最佳辯士獎」，排名緊接其後之一至四名榮獲「優良辯士獎」。"
+      },
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/29/pta_214792_9899389_89973.pdf",
+        "quote": "比賽當天實際上場之辯士可獲得團體獎項獎狀。"
+      },
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/29/pta_214792_9899389_89973.pdf",
+        "quote": "獲選本賽事北、中、南、東區域賽之優勝隊伍，將具有全國賽參賽資格。"
+      }
+    ]
+  },
+  "ai_policy": {
+    "value": "not_mentioned",
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/29/pta_214792_9899389_89973.pdf"
+      }
+    ]
+  },
+  "links": {
+    "official": null,
+    "rules": [
+      {
+        "title": "「115年全國高級中等學校英語辯論比賽—區域賽與全國賽」實施計畫與比賽規則",
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/29/pta_214792_9899389_89973.pdf"
+      }
+    ],
+    "registration": null
+  },
+  "found_via": [
+    {
+      "name": "彰化高中 競賽公告",
+      "url": "https://www.chsh.chc.edu.tw/p/406-1009-189256,r70.php?Lang=zh-tw"
+    },
+    {
+      "name": "彰化高中 競賽公告",
+      "url": "https://www.chsh.chc.edu.tw/p/406-1009-188500,r70.php?Lang=zh-tw"
+    },
+    {
+      "name": "彰化高中 競賽公告",
+      "url": "https://www.chsh.chc.edu.tw/p/406-1009-189256,r70.php"
+    },
+    {
+      "name": "彰化高中 競賽公告",
+      "url": "https://www.chsh.chc.edu.tw/p/406-1009-188500,r70.php"
+    }
+  ],
+  "verification": {
+    "last_verified": "2026-12-01",
+    "method": "single",
+    "unread": [
+      "公文.PDF",
+      "計畫官網的證據卡格式"
+    ],
+    "note": null,
+    "readers": [
+      "claude-opus-5-5"
+    ]
+  },
+  "first_seen": "2026-11-24",
+  "updated": "2026-12-01",
+  "conflict": "實施計畫與比賽規則 PDF 的中文實施計畫寫東區賽在宜蘭高中舉行、北區承辦學校為新北市私立裕德雙語高級中學；同一份 PDF 的英文 Implementing Plan 寫東區賽承辦與場地為 National Lo-Tung Senior High School，北區承辦學校為 Taipei YouHua High School。"
+}

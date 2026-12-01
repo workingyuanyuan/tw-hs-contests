@@ -1,0 +1,242 @@
+{
+  "schema": 1,
+  "id": "2026-wang-yuanlin-art-award",
+  "title": "第 2 屆王源林美術獎",
+  "edition": "第 2 屆",
+  "summary": "具中華民國國籍的油畫創作者，以台灣意象為元素創作油彩或壓克力畫作參賽。",
+  "organizers": [
+    {
+      "name": "財團法人王源林文化藝術基金會",
+      "role": "主辦"
+    }
+  ],
+  "categories": [
+    "美術"
+  ],
+  "eligibility": {
+    "levels": [
+      "國小",
+      "國中",
+      "高中",
+      "高職",
+      "五專",
+      "大專",
+      "社會人士"
+    ],
+    "division": "mixed",
+    "regions": [
+      "全國"
+    ],
+    "nomination": "none",
+    "team_min": 1,
+    "team_max": 1,
+    "teacher": "unknown",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://wylf.org.tw/the-2st-wang-yuanlin-art-award/",
+        "quote": "凡具中華民國國籍之從事油畫藝術創作人士。"
+      },
+      {
+        "url": "https://wylf.org.tw/the-2st-wang-yuanlin-art-award/",
+        "quote": "初審以8X10吋彩色照片送件，每人三件，照片不得局部拍攝。"
+      },
+      {
+        "url": "https://wylf.org.tw/the-2st-wang-yuanlin-art-award/",
+        "quote": "七、報名參賽者均須填寫初審送件報名表，請至「財團法人王源林文化藝術基金會」官網 https://wylf.org.tw/下載。"
+      }
+    ]
+  },
+  "dates": [
+    {
+      "kind": "submission_deadline",
+      "label": "初審報名及送件截止（限時掛號，郵戳為憑）",
+      "date": "2026-12-04",
+      "time": null,
+      "original": "2026年12月1日至12月4日止",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://wylf.org.tw/the-2st-wang-yuanlin-art-award/",
+          "quote": "二、收件日期：2026年12月1日至12月4日止限時掛號寄件，以郵戳為憑，請用信封投寄，逾期原件退回。"
+        }
+      ]
+    },
+    {
+      "kind": "shortlist_announcement",
+      "label": "初審成績公布",
+      "date": null,
+      "time": null,
+      "original": "2026年12月下旬",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://wylf.org.tw/the-2st-wang-yuanlin-art-award/",
+          "quote": "五、初審成績：2026年12月下旬在「財團法人王源林文化藝術基金會」官網公布並專函通知。"
+        }
+      ]
+    },
+    {
+      "kind": "submission_deadline",
+      "label": "初審通過者複審原作送件截止（郵戳為憑）",
+      "date": "2027-01-08",
+      "time": null,
+      "original": "2027年1月5日星期二至1月8日星期五",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://wylf.org.tw/the-2st-wang-yuanlin-art-award/",
+          "quote": "二、收件日期：2027年1月5日星期二至1月8日星期五，以郵戳為憑，逾期原件退回。"
+        }
+      ]
+    },
+    {
+      "kind": "shortlist_announcement",
+      "label": "複審成績公布",
+      "date": null,
+      "time": null,
+      "original": "2027年1月下旬",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://wylf.org.tw/the-2st-wang-yuanlin-art-award/",
+          "quote": "四、複審成績：2027年1月下旬在「財團法人王源林文化藝術基金會」官網公布並專函通知。"
+        }
+      ]
+    },
+    {
+      "kind": "final_event",
+      "label": "通過複審者決審面試",
+      "date": "2027-01-30",
+      "time": "14:00",
+      "original": "2027年1月30日星期六下午2點開始",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://wylf.org.tw/the-2st-wang-yuanlin-art-award/",
+          "quote": "二、決審日期：2027年1月30日星期六下午2點開始。"
+        }
+      ]
+    },
+    {
+      "kind": "result_announcement",
+      "label": "決審成績公布",
+      "date": null,
+      "time": null,
+      "original": "2027年2月上旬",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://wylf.org.tw/the-2st-wang-yuanlin-art-award/",
+          "quote": "五、決審成績：2027年2月上旬在「財團法人王源林文化藝術基金會」官網公布並專函通知。"
+        }
+      ]
+    }
+  ],
+  "deliverables": [
+    {
+      "stage": "初審",
+      "what": "報名表 1 張、送件表 3 張，黏貼 8X10 吋彩色照片 3 件：參賽主作品 50 號 1 件、20 號以上參考作品 2 件",
+      "how": "mail"
+    },
+    {
+      "stage": "複審（初審通過者）",
+      "what": "裱框的參賽主作品原作 1 件，附複審送件表及 300dpi JPG 作品圖檔光碟或隨身碟",
+      "how": "mail"
+    },
+    {
+      "stage": "決審面試（通過複審者）",
+      "what": "10 分鐘創作理念簡報（含 3 張創作過程照片，以 PDF 展示個人得獎作品、資料或畫室照片）及 10 分鐘評審提問",
+      "how": "onsite"
+    }
+  ],
+  "attendance": {
+    "value": "finalists",
+    "where": "802高雄市苓雅區新光路38號19樓之1",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://wylf.org.tw/the-2st-wang-yuanlin-art-award/",
+        "quote": "四、進入決審面試參賽者須親自出席，主辦單位將提供車馬費。"
+      },
+      {
+        "url": "https://wylf.org.tw/the-2st-wang-yuanlin-art-award/",
+        "quote": "一、決審地點：802高雄市苓雅區新光路38號19樓之1。"
+      }
+    ]
+  },
+  "fee": {
+    "value": "none",
+    "amount": null,
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://wylf.org.tw/the-2st-wang-yuanlin-art-award/"
+      }
+    ]
+  },
+  "prizes": {
+    "text": "王源林獎 1 位：獎金新台幣 60 萬元及獎狀、獎盃，作品由基金會典藏；優選 4 位：每位 8 萬元及獎狀；入選若干名：每位補助 1 萬元材料及運輸費及獎狀。王源林獎與優選作品得參加主辦單位安排的台灣或國際藝術博覽會。",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://wylf.org.tw/the-2st-wang-yuanlin-art-award/",
+        "quote": "王源林獎：一位 獎金新台幣陸拾萬元並頒發獎狀及獎盃，獲獎作品由基金會典藏，且不定期於王源林美術館展出。"
+      },
+      {
+        "url": "https://wylf.org.tw/the-2st-wang-yuanlin-art-award/",
+        "quote": "優選：四位 每位獎金新台幣捌萬元並頒發獎狀，作品不典藏。"
+      },
+      {
+        "url": "https://wylf.org.tw/the-2st-wang-yuanlin-art-award/",
+        "quote": "入選：若干名 每位補助新台幣壹萬元材料及運輸費並頒發獎狀。"
+      },
+      {
+        "url": "https://wylf.org.tw/the-2st-wang-yuanlin-art-award/",
+        "quote": "王源林獎暨優選得獎作品，得參加主辦單位安排於台灣或國際藝術博覽會參展，詳情見本簡章第拾參條。"
+      }
+    ]
+  },
+  "ai_policy": {
+    "value": "not_mentioned",
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://wylf.org.tw/the-2st-wang-yuanlin-art-award/"
+      }
+    ]
+  },
+  "links": {
+    "official": "https://wylf.org.tw/the-2st-wang-yuanlin-art-award/",
+    "rules": [
+      {
+        "title": "簡章與報名表（Word/PDF）",
+        "url": "https://drive.google.com/drive/folders/19pLl1S0VuKhYu4k1QfuB53R-Kli7U_xH?usp=sharing"
+      }
+    ],
+    "registration": null
+  },
+  "found_via": [
+    {
+      "name": "獎金獵人 競賽平台",
+      "url": "https://bhuntr.com/tw/competitions/ox0nlii1uod9tangd1"
+    }
+  ],
+  "verification": {
+    "last_verified": "2026-12-01",
+    "method": "dual",
+    "unread": [
+      "初審送件報名表（Word/PDF）"
+    ],
+    "note": null,
+    "readers": [
+      "claude-opus-5-5",
+      "claude-opus-5-5"
+    ]
+  },
+  "first_seen": "2026-11-24",
+  "updated": "2026-12-01",
+  "level": "verified",
+  "url": "https://yuanaruru.com/tw-hs-contests/contests/2026-wang-yuanlin-art-award/",
+  "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2026-wang-yuanlin-art-award.md"
+}

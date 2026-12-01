@@ -1,0 +1,165 @@
+{
+  "schema": 1,
+  "id": "2026-renhai-calligraphy",
+  "title": "115年度第14屆全市書法比賽",
+  "edition": "115年度第14屆",
+  "summary": "國小中年級學生至社會人士分 5 組參賽，以書法作品競賽。",
+  "organizers": [
+    {
+      "name": "財團法人中壢仁海宮",
+      "role": "主辦"
+    }
+  ],
+  "categories": [
+    "美術"
+  ],
+  "eligibility": {
+    "levels": [
+      "國小",
+      "國中",
+      "高中",
+      "大專",
+      "社會人士"
+    ],
+    "division": "mixed",
+    "regions": [
+      "桃園市"
+    ],
+    "nomination": "unknown",
+    "team_min": null,
+    "team_max": null,
+    "teacher": "unknown",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "http://www.wlsh.tyc.edu.tw/p/406-1000-43113,r83.php?Lang=zh-tw",
+        "quote": "參賽組別計有國小中年級組、國小高年級組、國中組、高中大專組及社會組共5組分別比賽"
+      },
+      {
+        "url": "http://www.wlsh.tyc.edu.tw/p/406-1000-43113,r83.php?Lang=zh-tw",
+        "quote": "財團法人中壢仁海宮辦理115年度第14屆全市書法比賽"
+      }
+    ]
+  },
+  "dates": [
+    {
+      "kind": "submission_deadline",
+      "label": "初選收件截止",
+      "date": "2026-09-10",
+      "time": null,
+      "original": "同年9月10日（星 期四）截止",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "http://www.wlsh.tyc.edu.tw/p/406-1000-43113,r83.php?Lang=zh-tw",
+          "quote": "初選收件：115年9月1日（星期二）至同年9月10日（星 期四）截止（不以郵戳為憑），逾期恕不受理。"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "初審",
+      "date": "2026-09-13",
+      "time": null,
+      "original": "115年9月13日（星期日）初審",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "http://www.wlsh.tyc.edu.tw/p/406-1000-43113,r83.php?Lang=zh-tw",
+          "quote": "初審日期：115年9月13日（星期日）初審"
+        }
+      ]
+    },
+    {
+      "kind": "shortlist_announcement",
+      "label": "決賽名單網路公告",
+      "date": "2026-09-16",
+      "time": null,
+      "original": "115年 9月 16日前",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "http://www.wlsh.tyc.edu.tw/p/406-1000-43113,r83.php?Lang=zh-tw",
+          "quote": "錄取決賽名單於115年 9月 16日前網路公告"
+        }
+      ]
+    },
+    {
+      "kind": "final_event",
+      "label": "決賽（現場比賽）",
+      "date": "2026-09-27",
+      "time": null,
+      "original": "115年9月27日（星期日）",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "http://www.wlsh.tyc.edu.tw/p/406-1000-43113,r83.php?Lang=zh-tw",
+          "quote": "決賽日期：115年9月27日（星期日），如遇颱風或疫情影響，決賽日則順延，日期另行公布於新街國小網站。"
+        }
+      ]
+    }
+  ],
+  "deliverables": [
+    {
+      "stage": "初選",
+      "what": "送件參賽的書法作品",
+      "how": "unknown"
+    },
+    {
+      "stage": "決賽（錄取者）",
+      "what": "現場比賽",
+      "how": "onsite"
+    }
+  ],
+  "attendance": {
+    "value": "finalists",
+    "where": null,
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "http://www.wlsh.tyc.edu.tw/p/406-1000-43113,r83.php?Lang=zh-tw",
+        "quote": "本比賽採初選（送件參賽），決賽（現場比賽）兩階段方式辦理。"
+      }
+    ]
+  },
+  "fee": {
+    "value": "unknown",
+    "amount": null,
+    "basis": "unread",
+    "evidence": []
+  },
+  "prizes": {
+    "text": null,
+    "basis": "unread",
+    "evidence": []
+  },
+  "ai_policy": {
+    "value": "unknown",
+    "basis": "unread",
+    "evidence": []
+  },
+  "links": {
+    "official": null,
+    "rules": [],
+    "registration": null
+  },
+  "found_via": [
+    {
+      "name": "武陵高中 校外競賽",
+      "url": "http://www.wlsh.tyc.edu.tw/p/406-1000-43113,r83.php?Lang=zh-tw"
+    }
+  ],
+  "verification": {
+    "last_verified": "2026-12-01",
+    "method": "single",
+    "unread": [
+      "比賽辦法（附件）"
+    ],
+    "note": null,
+    "readers": [
+      "claude-opus-5-5"
+    ]
+  },
+  "first_seen": "2026-11-24",
+  "updated": "2026-12-01"
+}

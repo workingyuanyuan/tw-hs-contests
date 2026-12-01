@@ -1,0 +1,151 @@
+{
+  "schema": 1,
+  "id": "2025-danjiang-bridge-window-photo",
+  "title": "淡江大橋 「捕捉新國門」機窗攝影與短影音徵件",
+  "edition": "114 年",
+  "summary": "搭國際航線返台的中華民國國籍旅客，自機窗拍攝淡江大橋的影像作品參加徵件。",
+  "organizers": [
+    {
+      "name": "財團法人中華航空事業發展基金會",
+      "role": "主辦"
+    },
+    {
+      "name": "交通部公路局",
+      "role": "主辦"
+    },
+    {
+      "name": "中華航空",
+      "role": "協辦"
+    },
+    {
+      "name": "鏡電視",
+      "role": "承辦"
+    }
+  ],
+  "categories": [
+    "影音"
+  ],
+  "eligibility": {
+    "levels": [
+      "國小",
+      "國中",
+      "高中",
+      "高職",
+      "五專",
+      "大專",
+      "社會人士"
+    ],
+    "division": "mixed",
+    "regions": [
+      "全國"
+    ],
+    "nomination": "none",
+    "team_min": null,
+    "team_max": null,
+    "teacher": "unknown",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.cygsh.cy.edu.tw/p/406-1013-185667,r679.php",
+        "quote": "(二)資格：具中華民國國籍，並於活動期間搭乘不限航空公司之國際航線返台者，均可報名，不限年齡，師生皆可參加。"
+      },
+      {
+        "url": "https://www.cygsh.cy.edu.tw/p/406-1013-185667,r679.php",
+        "quote": "(三)報名方式：採線上報名及作品上傳方式辦理。"
+      }
+    ]
+  },
+  "dates": [
+    {
+      "kind": "other",
+      "label": "活動開跑",
+      "date": "2025-05-18",
+      "time": null,
+      "original": "中華民國114年5月18日（一）中午",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.cygsh.cy.edu.tw/p/406-1013-185667,r679.php",
+          "quote": "自中華民國114年5月18日（一）中午正式開跑"
+        }
+      ]
+    }
+  ],
+  "deliverables": [
+    {
+      "stage": "攝影組",
+      "what": "自機窗俯瞰拍攝淡江大橋的照片",
+      "how": "online"
+    },
+    {
+      "stage": "短影音組",
+      "what": "自機窗拍攝淡江大橋的 15 至 30 秒短影音",
+      "how": "online"
+    }
+  ],
+  "attendance": {
+    "value": "unknown",
+    "where": null,
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://www.cygsh.cy.edu.tw/p/406-1013-185667,r679.php"
+      }
+    ]
+  },
+  "fee": {
+    "value": "unknown",
+    "amount": null,
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://www.cygsh.cy.edu.tw/p/406-1013-185667,r679.php"
+      }
+    ]
+  },
+  "prizes": {
+    "text": "設有現金獎項及航空相關禮品。",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.cygsh.cy.edu.tw/p/406-1013-185667,r679.php",
+        "quote": "(四)活動設有現金獎項及航空相關禮品。"
+      }
+    ]
+  },
+  "ai_policy": {
+    "value": "unknown",
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://www.cygsh.cy.edu.tw/p/406-1013-185667,r679.php"
+      }
+    ]
+  },
+  "links": {
+    "official": "https://www.accupass.com/go/danjiangBR",
+    "rules": [],
+    "registration": null
+  },
+  "found_via": [
+    {
+      "name": "嘉義女中 競賽與投稿",
+      "url": "https://www.cygsh.cy.edu.tw/p/406-1013-185667,r679.php"
+    }
+  ],
+  "verification": {
+    "last_verified": "2026-12-01",
+    "method": "dual",
+    "unread": [
+      "活動通活動頁的詳細獎項說明"
+    ],
+    "note": null,
+    "readers": [
+      "claude-opus-5-5",
+      "claude-opus-5-5"
+    ]
+  },
+  "first_seen": "2026-11-24",
+  "updated": "2026-12-01",
+  "conflict": "嘉義女中轉知公告寫活動「自中華民國114年5月18日（一）中午正式開跑」，但114年5月18日是星期日，不是星期一。"
+}

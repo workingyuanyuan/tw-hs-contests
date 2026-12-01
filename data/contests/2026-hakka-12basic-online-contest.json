@@ -1,0 +1,175 @@
+{
+  "schema": 1,
+  "id": "2026-hakka-12basic-online-contest",
+  "title": "「來上客-12年國教客語文學習入口網站」全國線上競賽活動",
+  "edition": "2026",
+  "summary": "學生以來上客會員帳號參加兩場客語線上單人排名競賽，依活動分數爭取名次與獎品。",
+  "organizers": [
+    {
+      "name": "客家委員會",
+      "role": "主辦"
+    },
+    {
+      "name": "臺北市立大學",
+      "role": "承辦"
+    }
+  ],
+  "categories": [
+    "語文與寫作"
+  ],
+  "eligibility": {
+    "levels": [
+      "國小",
+      "國中",
+      "高中",
+      "高職"
+    ],
+    "division": "mixed",
+    "regions": [
+      "全國"
+    ],
+    "nomination": "none",
+    "team_min": 1,
+    "team_max": 1,
+    "teacher": "unknown",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.tngs.tn.edu.tw/wp-content/uploads/sites/54/2026/05/A09030000E_1150044125_senddoc1_Attach1.pdf",
+        "quote": "所有人皆可參與競賽活動，惟獲獎者須具國小、國中或高中(職)學生身分，並於獲獎後提供得獎人之學生身分證明文件"
+      },
+      {
+        "url": "https://www.tngs.tn.edu.tw/wp-content/uploads/sites/54/2026/05/A09030000E_1150044125_senddoc1_Attach1.pdf",
+        "quote": "參加規範：登入來上客會員帳號，即可參加活動。"
+      },
+      {
+        "url": "https://www.tngs.tn.edu.tw/2026/05/19/%e3%80%90%e6%9c%ac%e5%9c%9f%e8%aa%9e%e3%80%91%e5%ae%a2%e5%ae%b6%e5%a7%94%e5%93%a1%e6%9c%83%e3%80%8c%e4%be%86%e4%b8%8a%e5%ae%a2-12%e5%b9%b4%e5%9c%8b%e6%95%99%e5%ae%a2%e8%aa%9e%e6%96%87%e5%ad%b8-4/",
+        "quote": "舉辦2場「全國線上競賽活動-單人排名競賽」"
+      },
+      {
+        "url": "https://www.tngs.tn.edu.tw/wp-content/uploads/sites/54/2026/05/A09030000E_1150044125_senddoc1_Attach1.pdf",
+        "quote": "請以本人名義參賽，不得使用他人之學生身分"
+      }
+    ]
+  },
+  "dates": [
+    {
+      "kind": "submission_deadline",
+      "label": "線上競賽活動截止",
+      "date": "2026-06-01",
+      "time": null,
+      "original": "115 年6 月1 日",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.tngs.tn.edu.tw/wp-content/uploads/sites/54/2026/05/A09030000E_1150044125_senddoc1_Attach1.pdf",
+          "quote": "活動時間：自即日起至115 年6 月1 日止。"
+        },
+        {
+          "url": "https://www.tngs.tn.edu.tw/2026/05/19/%e3%80%90%e6%9c%ac%e5%9c%9f%e8%aa%9e%e3%80%91%e5%ae%a2%e5%ae%b6%e5%a7%94%e5%93%a1%e6%9c%83%e3%80%8c%e4%be%86%e4%b8%8a%e5%ae%a2-12%e5%b9%b4%e5%9c%8b%e6%95%99%e5%ae%a2%e8%aa%9e%e6%96%87%e5%ad%b8-4/",
+          "quote": "該會自即日起至115年6月1日期間"
+        }
+      ]
+    }
+  ],
+  "deliverables": [
+    {
+      "stage": "線上競賽",
+      "what": "活動一「百貨大批發」、活動二「節奏PUNCH」的活動分數，可用電腦、手機或平板電腦參賽",
+      "how": "online"
+    }
+  ],
+  "attendance": {
+    "value": "none",
+    "where": null,
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://www.tngs.tn.edu.tw/2026/05/19/%e3%80%90%e6%9c%ac%e5%9c%9f%e8%aa%9e%e3%80%91%e5%ae%a2%e5%ae%b6%e5%a7%94%e5%93%a1%e6%9c%83%e3%80%8c%e4%be%86%e4%b8%8a%e5%ae%a2-12%e5%b9%b4%e5%9c%8b%e6%95%99%e5%ae%a2%e8%aa%9e%e6%96%87%e5%ad%b8-4/"
+      },
+      {
+        "url": "https://www.tngs.tn.edu.tw/wp-content/uploads/sites/54/2026/05/A09030000E_1150044125_senddoc1_Attach1.pdf"
+      }
+    ]
+  },
+  "fee": {
+    "value": "none",
+    "amount": null,
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://www.tngs.tn.edu.tw/2026/05/19/%e3%80%90%e6%9c%ac%e5%9c%9f%e8%aa%9e%e3%80%91%e5%ae%a2%e5%ae%b6%e5%a7%94%e5%93%a1%e6%9c%83%e3%80%8c%e4%be%86%e4%b8%8a%e5%ae%a2-12%e5%b9%b4%e5%9c%8b%e6%95%99%e5%ae%a2%e8%aa%9e%e6%96%87%e5%ad%b8-4/"
+      },
+      {
+        "url": "https://www.tngs.tn.edu.tw/wp-content/uploads/sites/54/2026/05/A09030000E_1150044125_senddoc1_Attach1.pdf"
+      }
+    ]
+  },
+  "prizes": {
+    "text": "活動一「百貨大批發」與活動二「節奏PUNCH」各設一至七等獎、堅持不懈獎及參加獎，獎品為實物，一等獎分別為 Apple iPad 平板電腦與 Samsung Galaxy Watch8 智慧手錶，參加獎含全家禮物卡 500、200、100 元，共多達 141 項獎品；一至七等獎不得重複獲得。",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.tngs.tn.edu.tw/2026/05/19/%e3%80%90%e6%9c%ac%e5%9c%9f%e8%aa%9e%e3%80%91%e5%ae%a2%e5%ae%b6%e5%a7%94%e5%93%a1%e6%9c%83%e3%80%8c%e4%be%86%e4%b8%8a%e5%ae%a2-12%e5%b9%b4%e5%9c%8b%e6%95%99%e5%ae%a2%e8%aa%9e%e6%96%87%e5%ad%b8-4/",
+        "quote": "凡參與競賽之學生有機會獲得平板電腦、拍立得相機、智慧手錶及電子紙閱讀器等多達141項精美獎品"
+      },
+      {
+        "url": "https://www.tngs.tn.edu.tw/wp-content/uploads/sites/54/2026/05/A09030000E_1150044125_senddoc1_Attach1.pdf",
+        "quote": "一等獎：Apple 2025 iPad 11 A16/11 吋/WiFi/128G 平板電腦"
+      },
+      {
+        "url": "https://www.tngs.tn.edu.tw/wp-content/uploads/sites/54/2026/05/A09030000E_1150044125_senddoc1_Attach1.pdf",
+        "quote": "一等獎：Samsung Galaxy Watch8 40mm 藍牙版 智慧手錶"
+      },
+      {
+        "url": "https://www.tngs.tn.edu.tw/wp-content/uploads/sites/54/2026/05/A09030000E_1150044125_senddoc1_Attach1.pdf",
+        "quote": "直插自帶線口袋行動電源、全家禮物卡500 元、200 元、100 元"
+      },
+      {
+        "url": "https://www.tngs.tn.edu.tw/wp-content/uploads/sites/54/2026/05/A09030000E_1150044125_senddoc1_Attach1.pdf",
+        "quote": "獲獎人如已獲得第一至第七等任一獎項時，不得重複獲得其他獎項，"
+      }
+    ]
+  },
+  "ai_policy": {
+    "value": "not_mentioned",
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://www.tngs.tn.edu.tw/2026/05/19/%e3%80%90%e6%9c%ac%e5%9c%9f%e8%aa%9e%e3%80%91%e5%ae%a2%e5%ae%b6%e5%a7%94%e5%93%a1%e6%9c%83%e3%80%8c%e4%be%86%e4%b8%8a%e5%ae%a2-12%e5%b9%b4%e5%9c%8b%e6%95%99%e5%ae%a2%e8%aa%9e%e6%96%87%e5%ad%b8-4/"
+      },
+      {
+        "url": "https://www.tngs.tn.edu.tw/wp-content/uploads/sites/54/2026/05/A09030000E_1150044125_senddoc1_Attach1.pdf"
+      }
+    ]
+  },
+  "links": {
+    "official": "https://12basic.hakka.gov.tw/events",
+    "rules": [
+      {
+        "title": "活動簡章",
+        "url": "https://www.tngs.tn.edu.tw/wp-content/uploads/sites/54/2026/05/A09030000E_1150044125_senddoc1_Attach1.pdf"
+      }
+    ],
+    "registration": null
+  },
+  "found_via": [
+    {
+      "name": "臺南女中 學生競賽",
+      "url": "https://www.tngs.tn.edu.tw/2026/05/19/%e3%80%90%e6%9c%ac%e5%9c%9f%e8%aa%9e%e3%80%91%e5%ae%a2%e5%ae%b6%e5%a7%94%e5%93%a1%e6%9c%83%e3%80%8c%e4%be%86%e4%b8%8a%e5%ae%a2-12%e5%b9%b4%e5%9c%8b%e6%95%99%e5%ae%a2%e8%aa%9e%e6%96%87%e5%ad%b8-4/"
+    }
+  ],
+  "verification": {
+    "last_verified": "2026-12-01",
+    "method": "single",
+    "unread": [
+      "活動EDM"
+    ],
+    "note": null,
+    "readers": [
+      "claude-opus-5-5"
+    ]
+  },
+  "first_seen": "2026-11-24",
+  "updated": "2026-12-01"
+}

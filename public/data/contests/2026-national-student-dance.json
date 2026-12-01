@@ -150,13 +150,14 @@
     }
   ],
   "verification": {
-    "last_verified": "2026-11-30",
+    "last_verified": "2026-12-01",
     "method": "single",
     "unread": [
       "115學年度全國學生舞蹈比賽實施要點"
     ],
-    "note": null,
+    "note": "第二次讀取沒有確認：推薦",
     "readers": [
+      "claude-opus-5-5",
       "claude-opus-5-5"
     ]
   },

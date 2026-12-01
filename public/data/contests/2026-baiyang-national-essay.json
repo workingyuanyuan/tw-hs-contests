@@ -1,0 +1,189 @@
+{
+  "schema": 1,
+  "id": "2026-baiyang-national-essay",
+  "title": "2026年第二十五屆全國徵文",
+  "edition": "第二十五屆",
+  "summary": "高中、大專學生與社會人士依所屬組別指定題目，撰寫二千字以內的文章投稿。",
+  "organizers": [
+    {
+      "name": "財團法人白陽大道教育基金會",
+      "role": "主辦"
+    },
+    {
+      "name": "南投縣政府",
+      "role": "指導"
+    }
+  ],
+  "categories": [
+    "語文與寫作"
+  ],
+  "eligibility": {
+    "levels": [
+      "高中",
+      "五專",
+      "大專",
+      "社會人士"
+    ],
+    "division": "separate",
+    "regions": [
+      "全國"
+    ],
+    "nomination": "none",
+    "team_min": 1,
+    "team_max": 1,
+    "teacher": "unknown",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.nknush.kh.edu.tw/wp-content/uploads/sites/129/2026/06/辦法.pdf",
+        "quote": "高中組(含五專一至三年級)"
+      },
+      {
+        "url": "https://www.nknush.kh.edu.tw/wp-content/uploads/sites/129/2026/06/辦法.pdf",
+        "quote": "大專組(含二專、五專四、五年級及研究生，且於"
+      },
+      {
+        "url": "https://www.nknush.kh.edu.tw/wp-content/uploads/sites/129/2026/06/辦法.pdf",
+        "quote": "社會組（民國92年以前出生者）"
+      },
+      {
+        "url": "https://www.nknush.kh.edu.tw/wp-content/uploads/sites/129/2026/06/辦法.pdf",
+        "quote": "一、件數規範：每人限選一類組參加，限投一件作品。"
+      },
+      {
+        "url": "https://www.nknush.kh.edu.tw/wp-content/uploads/sites/129/2026/06/辦法.pdf",
+        "quote": "二、電子檔稿件請至線上報名網頁上傳，並填寫相關資料。"
+      }
+    ]
+  },
+  "dates": [
+    {
+      "kind": "submission_deadline",
+      "label": "收件截止（郵戳為憑）",
+      "date": "2026-07-15",
+      "time": null,
+      "original": "2026年7月15日截止（郵戳為憑）",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.nknush.kh.edu.tw/wp-content/uploads/sites/129/2026/06/辦法.pdf",
+          "quote": "一、即日起開始收件，至2026年7月15日截止（郵戳為憑）。"
+        }
+      ]
+    },
+    {
+      "kind": "result_announcement",
+      "label": "錄取名單公布於基金會網站並寄發通知函",
+      "date": null,
+      "time": null,
+      "original": "2026年9月下旬",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.nknush.kh.edu.tw/wp-content/uploads/sites/129/2026/06/辦法.pdf",
+          "quote": "二、錄取名單將於2026年9月下旬公佈於本基金會網站，並統一寄發通知函(入"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "錄取者依通知函說明回覆期限",
+      "date": "2026-10-30",
+      "time": null,
+      "original": "2026年10月30日前",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.nknush.kh.edu.tw/wp-content/uploads/sites/129/2026/06/辦法.pdf",
+          "quote": "三、錄取者收到通知函後，請於2026年10月30日前依函中說明回覆，以利後續"
+        }
+      ]
+    }
+  ],
+  "deliverables": [
+    {
+      "stage": "投稿",
+      "what": "WORD 電子檔稿件（橫式版面、文字直書、新細明體 14pt），並於線上報名網頁填寫資料",
+      "how": "online"
+    },
+    {
+      "stage": "投稿",
+      "what": "紙本稿件一式三份（電腦打字 A4 單面列印，或六百字稿紙手寫一份原稿兩份影本）與紙本報名表，以掛號寄送",
+      "how": "mail"
+    }
+  ],
+  "attendance": {
+    "value": "none",
+    "where": null,
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://www.nknush.kh.edu.tw/wp-content/uploads/sites/129/2026/06/辦法.pdf"
+      }
+    ]
+  },
+  "fee": {
+    "value": "none",
+    "amount": null,
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://www.nknush.kh.edu.tw/wp-content/uploads/sites/129/2026/06/辦法.pdf"
+      }
+    ]
+  },
+  "prizes": {
+    "text": "各組經審核採用的作品致贈稿費新台幣 3,000 元與獎狀；另擇入選若干名致贈獎狀。",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.nknush.kh.edu.tw/wp-content/uploads/sites/129/2026/06/辦法.pdf",
+        "quote": "本活動為作文徵稿，各組作品凡經審核採用者，致贈稿費新台幣參仟元整與獎狀"
+      },
+      {
+        "url": "https://www.nknush.kh.edu.tw/wp-content/uploads/sites/129/2026/06/辦法.pdf",
+        "quote": "乙張。另擇入選若干名致贈獎狀乙張，以資鼓勵。"
+      }
+    ]
+  },
+  "ai_policy": {
+    "value": "banned",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.nknush.kh.edu.tw/wp-content/uploads/sites/129/2026/06/辦法.pdf",
+        "quote": "寫、侵害他人著作權，亦不得以人工智能(AI)軟體撰文或改寫，如有引用他"
+      }
+    ]
+  },
+  "links": {
+    "official": null,
+    "rules": [
+      {
+        "title": "2026年全國徵文暨圖文徵稿辦法（PDF）",
+        "url": "https://www.nknush.kh.edu.tw/wp-content/uploads/sites/129/2026/06/辦法.pdf"
+      }
+    ],
+    "registration": "https://forms.gle/gXFQRo8bbwE5yW7o8"
+  },
+  "found_via": [
+    {
+      "name": "高師大附中 校外競賽與活動",
+      "url": "https://www.nknush.kh.edu.tw/announcement/14830/%e5%85%ac%e5%91%8a%e8%a8%93%e8%82%b2%e7%b5%84%e8%b2%a1%e5%9c%98%e6%b3%95%e4%ba%ba%e7%99%bd%e9%99%bd%e5%a4%a7%e9%81%93%e6%95%99%e8%82%b2%e5%9f%ba%e9%87%91-2026%e5%b9%b4%e5%85%a8%e5%9c%8b%e5%be%b5/"
+    }
+  ],
+  "verification": {
+    "last_verified": "2026-12-01",
+    "method": "single",
+    "unread": [],
+    "note": null,
+    "readers": [
+      "claude-opus-5-5"
+    ]
+  },
+  "first_seen": "2026-11-24",
+  "updated": "2026-12-01",
+  "level": "checked",
+  "url": "https://yuanaruru.com/tw-hs-contests/contests/2026-baiyang-national-essay/",
+  "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2026-baiyang-national-essay.md"
+}

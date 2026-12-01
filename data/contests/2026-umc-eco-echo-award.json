@@ -1,0 +1,138 @@
+{
+  "schema": 1,
+  "id": "2026-umc-eco-echo-award",
+  "title": "第十一屆聯電綠獎",
+  "edition": "第十一屆",
+  "summary": "學生就環境保護與永續發展提出綠色行動提案，分青年行動獎與創新解方獎徵件。",
+  "organizers": [
+    {
+      "name": "社企流股份有限公司",
+      "role": "主辦"
+    }
+  ],
+  "categories": [
+    "農業與環境",
+    "創業與企劃"
+  ],
+  "eligibility": {
+    "levels": [
+      "高中",
+      "高職",
+      "大專"
+    ],
+    "division": "mixed",
+    "regions": [
+      "全國"
+    ],
+    "nomination": "unknown",
+    "team_min": null,
+    "team_max": null,
+    "teacher": "unknown",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27388/a115004362.pdf",
+        "quote": "(一)青年行動獎：鼓勵高中職及大專院校學生關注環境永續\n議題並發揮個人影響力"
+      },
+      {
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27388/a115004362.pdf",
+        "quote": "(二)創新解方獎：敬邀碩博士生、大專院校系所將學術研究\n擴大發展，實踐環保創新"
+      }
+    ]
+  },
+  "dates": [
+    {
+      "kind": "submission_deadline",
+      "label": "徵件截止",
+      "date": "2026-08-31",
+      "time": null,
+      "original": "2026 年 8 月 31 日",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27388/a115004362.pdf",
+          "quote": "五、本屆徵件截止日期為 2026 年 8 月 31 日，提醒有意參賽\n之師生務必於期限內完成投件。"
+        }
+      ]
+    }
+  ],
+  "deliverables": [
+    {
+      "stage": "投件",
+      "what": "具創新性與影響力的綠色行動提案",
+      "how": "unknown"
+    }
+  ],
+  "attendance": {
+    "value": "unknown",
+    "where": null,
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27388/a115004362.pdf"
+      },
+      {
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27388/a115004362_1.pdf"
+      }
+    ]
+  },
+  "fee": {
+    "value": "unknown",
+    "amount": null,
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27388/a115004362.pdf"
+      },
+      {
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27388/a115004362_1.pdf"
+      }
+    ]
+  },
+  "prizes": {
+    "text": "獎金與免費培力資源。",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27388/a115004362.pdf",
+        "quote": "本屆活動旨在發掘並支\n持具創新性與影響力的綠色行動提案，提供獎金與免費培\n力資源，協助青年將理念付諸實踐。"
+      }
+    ]
+  },
+  "ai_policy": {
+    "value": "unknown",
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27388/a115004362.pdf"
+      },
+      {
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27388/a115004362_1.pdf"
+      }
+    ]
+  },
+  "links": {
+    "official": "https://ecoechoaward.com/",
+    "rules": [],
+    "registration": null
+  },
+  "found_via": [
+    {
+      "name": "苗栗高中 學生校外營隊、活動、比賽",
+      "url": "https://www.mlsh.mlc.edu.tw/ischool/public/news_view/show.php?nid=27388"
+    }
+  ],
+  "verification": {
+    "last_verified": "2026-12-01",
+    "method": "single",
+    "unread": [
+      "聯電綠獎官方網站之詳細徵件辦法及獎勵方式"
+    ],
+    "note": null,
+    "readers": [
+      "claude-opus-5-5"
+    ]
+  },
+  "first_seen": "2026-11-24",
+  "updated": "2026-12-01"
+}

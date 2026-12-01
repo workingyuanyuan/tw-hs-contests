@@ -1,0 +1,295 @@
+{
+  "schema": 1,
+  "id": "2026-intelligent-ironman",
+  "title": "智慧鐵人創意競賽",
+  "edition": "115 年度（第 23 屆）",
+  "summary": "全國高中職學生 4 至 6 人組隊闖關，挑戰人文、科學、體育與實作等跨領域題目。",
+  "organizers": [
+    {
+      "name": "教育部",
+      "role": "主辦"
+    },
+    {
+      "name": "教育部青年發展署",
+      "role": "主辦"
+    },
+    {
+      "name": "國立臺灣大學",
+      "role": "承辦"
+    }
+  ],
+  "categories": [
+    "其他"
+  ],
+  "eligibility": {
+    "levels": [
+      "高中",
+      "高職"
+    ],
+    "division": "hs_only",
+    "regions": [
+      "全國"
+    ],
+    "nomination": "none",
+    "team_min": 4,
+    "team_max": 6,
+    "teacher": "unknown",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.chsh.chc.edu.tw/p/406-1009-185865,r70.php?Lang=zh-tw",
+        "quote": "上揭競賽參賽對象為全國高級中等學校學生，賽程分為初賽、複賽、決賽暨國際賽"
+      },
+      {
+        "url": "https://www.chsh.chc.edu.tw/p/406-1009-185865,r70.php?Lang=zh-tw",
+        "quote": "線上報名組別分為國內「一般組」及「技職組」，每隊4至6人為限，以過半數隊員所屬學校為歸屬類別"
+      },
+      {
+        "url": "https://www.chsh.chc.edu.tw/p/406-1009-185865,r70.php?Lang=zh-tw",
+        "quote": "１、一般組：普通高中、綜合型高中之普通組、學校型態及非學校型態實驗教育學生(申請自學學生)。２、技職組：技術型高中、綜合型高中之技職組、單科型高中。"
+      }
+    ]
+  },
+  "dates": [
+    {
+      "kind": "other",
+      "label": "初賽開始報名",
+      "date": "2025-12-15",
+      "time": null,
+      "original": "2025/12/15",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/13/pta_210986_8491960_46569.pdf",
+          "quote": "2025/12/15 開始報名"
+        },
+        {
+          "url": "https://www.chsh.chc.edu.tw/p/406-1009-185865,r70.php?Lang=zh-tw",
+          "quote": "報名時間皆由114年12月15日起"
+        }
+      ]
+    },
+    {
+      "kind": "registration_deadline",
+      "label": "初賽第一場報名截止",
+      "date": "2026-02-12",
+      "time": null,
+      "original": "02/12報名截止",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/13/pta_210986_8491960_46569.pdf",
+          "quote": "第一場2026/03/01(02/12報名截止)"
+        },
+        {
+          "url": "https://www.chsh.chc.edu.tw/p/406-1009-185865,r70.php?Lang=zh-tw",
+          "quote": "第一場報名至2月12日止"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "初賽第一場",
+      "date": "2026-03-01",
+      "time": null,
+      "original": "2026/03/01",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/13/pta_210986_8491960_46569.pdf",
+          "quote": "第一場2026/03/01(02/12報名截止)"
+        }
+      ]
+    },
+    {
+      "kind": "registration_deadline",
+      "label": "初賽第二場報名截止",
+      "date": "2026-03-26",
+      "time": null,
+      "original": "03/26報名截止",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/13/pta_210986_8491960_46569.pdf",
+          "quote": "第二場2026/04/12(03/26報名截止)"
+        },
+        {
+          "url": "https://www.chsh.chc.edu.tw/p/406-1009-185865,r70.php?Lang=zh-tw",
+          "quote": "第二場報名至3月26日止"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "初賽第二場",
+      "date": "2026-04-12",
+      "time": null,
+      "original": "2026/04/12",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/13/pta_210986_8491960_46569.pdf",
+          "quote": "第二場2026/04/12(03/26報名截止)"
+        }
+      ]
+    },
+    {
+      "kind": "registration_deadline",
+      "label": "初賽第三場報名截止",
+      "date": "2026-05-14",
+      "time": null,
+      "original": "05/14報名截止",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/13/pta_210986_8491960_46569.pdf",
+          "quote": "第三場2026/05/31(05/14報名截止)"
+        },
+        {
+          "url": "https://www.chsh.chc.edu.tw/p/406-1009-185865,r70.php?Lang=zh-tw",
+          "quote": "第三場報名至5月14日止"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "初賽第三場",
+      "date": "2026-05-31",
+      "time": null,
+      "original": "2026/05/31",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/13/pta_210986_8491960_46569.pdf",
+          "quote": "第三場2026/05/31(05/14報名截止)"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "複賽開始（連續24小時，分兩梯）",
+      "date": "2026-07-01",
+      "time": null,
+      "original": "2026/07/01-07/03",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/13/pta_210986_8491960_46569.pdf",
+          "quote": "2026/07/01-07/03 連續24小時"
+        },
+        {
+          "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/13/pta_210986_8491960_46569.pdf",
+          "quote": "(第一梯07/01-02第二梯07/02-03)"
+        }
+      ]
+    },
+    {
+      "kind": "final_event",
+      "label": "決賽開始（連續72小時）",
+      "date": "2026-08-03",
+      "time": null,
+      "original": "2026/08/03-08/06",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/13/pta_210986_8491960_46569.pdf",
+          "quote": "2026/08/03-08/06 連續72小時"
+        }
+      ]
+    }
+  ],
+  "deliverables": [
+    {
+      "stage": "初賽",
+      "what": "於北、中、南、東及偏鄉等 5 區擇一場次參賽",
+      "how": "onsite"
+    },
+    {
+      "stage": "複賽",
+      "what": "連續 24 小時賽程，分兩梯",
+      "how": "unknown"
+    },
+    {
+      "stage": "決賽",
+      "what": "連續 72 小時賽程",
+      "how": "unknown"
+    }
+  ],
+  "attendance": {
+    "value": "all",
+    "where": "初賽於北、中、南、東及偏鄉等 5 區舉行",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.chsh.chc.edu.tw/p/406-1009-185865,r70.php?Lang=zh-tw",
+        "quote": "(四)初賽時間及地點：於北、中、南、東及偏鄉等5區舉行3場次，詳細辦理地點及競賽日期，請至競賽網站查詢。"
+      }
+    ]
+  },
+  "fee": {
+    "value": "required",
+    "amount": "每人新臺幣 300 元；清寒學生附相關證明得免收",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.chsh.chc.edu.tw/p/406-1009-185865,r70.php?Lang=zh-tw",
+        "quote": "(二)報名費用：每人新臺幣300元，清寒學生附相關證明得免收取報名費用。"
+      }
+    ]
+  },
+  "prizes": {
+    "text": "國內一般組、技職組及國際組各取冠軍 15 萬元、亞軍 8 萬元、季軍 5 萬元各 1 名；不分組別「闖關王」8 萬元、「創意隊呼」1 萬元各 1 名；另有企業關卡獎。",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.chsh.chc.edu.tw/p/406-1009-185865,r70.php?Lang=zh-tw",
+        "quote": "(三)競賽獎金：國內一般組、技職組及國際組，每組取冠、亞、季軍各1名，獎金為15萬元、8萬元、5萬元；不分組別選出「闖關王」及「創意隊呼」獎各1名，獎金分別為8萬元及1萬元。"
+      },
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/13/pta_210986_8491960_46569.pdf",
+        "quote": "(另有企業關卡獎)"
+      }
+    ]
+  },
+  "ai_policy": {
+    "value": "unknown",
+    "basis": "unread",
+    "evidence": []
+  },
+  "links": {
+    "official": "https://ironman.creativity.edu.tw/",
+    "rules": [
+      {
+        "title": "競賽海報（PDF）",
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/13/pta_210986_8491960_46569.pdf"
+      }
+    ],
+    "registration": "https://ironman.creativity.edu.tw/"
+  },
+  "found_via": [
+    {
+      "name": "彰化高中 競賽公告",
+      "url": "https://www.chsh.chc.edu.tw/p/406-1009-185865,r70.php?Lang=zh-tw"
+    },
+    {
+      "name": "彰化高中 競賽公告",
+      "url": "https://www.chsh.chc.edu.tw/p/406-1009-185865,r70.php"
+    }
+  ],
+  "verification": {
+    "last_verified": "2026-12-01",
+    "method": "single",
+    "unread": [
+      "智慧鐵人創意競賽官方網站（報名方式、初賽辦理地點與比賽各項資訊）"
+    ],
+    "note": null,
+    "readers": [
+      "claude-opus-5-5"
+    ]
+  },
+  "first_seen": "2026-11-24",
+  "updated": "2026-12-01",
+  "level": "checked",
+  "url": "https://yuanaruru.com/tw-hs-contests/contests/2026-intelligent-ironman/",
+  "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2026-intelligent-ironman.md"
+}

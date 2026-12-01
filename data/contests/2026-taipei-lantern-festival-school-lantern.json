@@ -399,8 +399,8 @@
     }
   ],
   "verification": {
-    "last_verified": "2026-11-30",
-    "method": "single",
+    "last_verified": "2026-12-01",
+    "method": "dual",
     "unread": [
       "附件一 2027台北燈節全國各級學校花燈競賽報名表",
       "附件二 花燈作品維修授權書",
@@ -412,6 +412,7 @@
     ],
     "note": null,
     "readers": [
+      "claude-opus-5-5",
       "claude-opus-5-5"
     ]
   },

@@ -1,0 +1,210 @@
+{
+  "schema": 1,
+  "id": "2026-fada-future-art-design",
+  "title": "英國未來藝術與設計獎",
+  "edition": "2026年冬季賽",
+  "summary": "不限年齡的創作者或公司以設計、繪畫、影像、雕塑等藝術或設計作品申請參賽。",
+  "organizers": [
+    {
+      "name": "Global Arts Group Limited",
+      "role": "主辦"
+    }
+  ],
+  "categories": [
+    "設計",
+    "美術",
+    "影音"
+  ],
+  "eligibility": {
+    "levels": [
+      "國小",
+      "國中",
+      "高中",
+      "高職",
+      "五專",
+      "大專",
+      "社會人士"
+    ],
+    "division": "separate",
+    "regions": [
+      "全國"
+    ],
+    "nomination": "none",
+    "team_min": null,
+    "team_max": null,
+    "teacher": "optional",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://web.archive.org/web/20261012022732/https://www.fadauk.com/zh",
+        "quote": "不限年齡：歡迎所有水平階段與年齡層的參賽者參與。"
+      },
+      {
+        "url": "https://web.archive.org/web/20261012022732/https://www.fadauk.com/zh",
+        "quote": "我們誠摯邀請來自全球的作品參賽。"
+      },
+      {
+        "url": "https://web.archive.org/web/20261012022732/https://www.fadauk.com/zh/categories",
+        "quote": "Ages 16-18: Tailored for youth approaching a professional level, emphasizing a balance between creativity and technical proficiency."
+      },
+      {
+        "url": "https://web.archive.org/web/20261012022732/https://www.fadauk.com/zh/categories",
+        "quote": "18 and Above, Including Companies/Studios: Offers professional design organizations or teams an opportunity to showcase their creativity and expertise, while also welcoming adult individual participants to demonstrate higher levels of professional competence."
+      },
+      {
+        "url": "https://web.archive.org/web/20261012022732/https://www.fadauk.com/zh/applications",
+        "quote": "指導教師（選填）"
+      },
+      {
+        "url": "https://web.archive.org/web/20261012022732/https://www.fadauk.com/zh/terms-and-conditions",
+        "quote": "Applications from candidates who are under the age of 18 must be filled and submitted by a parent or legal guardian."
+      }
+    ]
+  },
+  "dates": [
+    {
+      "kind": "registration_deadline",
+      "label": "冬季賽申請截止",
+      "date": "2026-11-30",
+      "time": null,
+      "original": "2026 年 11 月 30 日",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20261012022732/https://www.fadauk.com/zh",
+          "quote": "申請截止日期：2026 年 11 月 30 日"
+        }
+      ]
+    },
+    {
+      "kind": "result_announcement",
+      "label": "冬季賽結果發佈",
+      "date": "2026-12-30",
+      "time": null,
+      "original": "2026 年 12 月 30 日",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://web.archive.org/web/20261012022732/https://www.fadauk.com/zh",
+          "quote": "結果發佈日期：2026 年 12 月 30 日"
+        }
+      ]
+    }
+  ],
+  "deliverables": [
+    {
+      "stage": "申請",
+      "what": "英文填寫的線上申請表，每份限一件作品，附作品封面照片或縮圖與項目描述",
+      "how": "online"
+    },
+    {
+      "stage": "申請",
+      "what": "影片類作品以 Google 雲端硬碟、Vimeo 或 YouTube 連結提交；圖像類作品上傳圖片或分享雲端下載連結",
+      "how": "online"
+    }
+  ],
+  "attendance": {
+    "value": "none",
+    "where": null,
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://web.archive.org/web/20261012022732/https://www.fadauk.com/zh"
+      },
+      {
+        "url": "https://web.archive.org/web/20261012022732/https://www.fadauk.com/zh/applications"
+      },
+      {
+        "url": "https://web.archive.org/web/20261012022732/https://www.fadauk.com/zh/award"
+      },
+      {
+        "url": "https://web.archive.org/web/20261012022732/https://www.fadauk.com/zh/categories"
+      },
+      {
+        "url": "https://web.archive.org/web/20261012022732/https://www.fadauk.com/zh/terms-and-conditions"
+      }
+    ]
+  },
+  "fee": {
+    "value": "required",
+    "amount": null,
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://web.archive.org/web/20261012022732/https://www.fadauk.com/zh/terms-and-conditions",
+        "quote": "Applicants will need to pay for each category the candidate enters into."
+      },
+      {
+        "url": "https://web.archive.org/web/20261012022732/https://www.fadauk.com/zh/terms-and-conditions",
+        "quote": "Once the application fee has been submitted it cannot be refunded."
+      }
+    ]
+  },
+  "prizes": {
+    "text": "各類別依評分頒獎：97–100 分鑽石獎、91–96 分白金獎、85–90 分金獎、80–84 分銀獎，各等級可有多名得獎者；得獎者獲電子證書海報、電子徽章與作品評語，80 分以下僅獲參賽電子證書。護膜證書與獎杯需另付費訂購。",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://web.archive.org/web/20261012022732/https://www.fadauk.com/zh/award",
+        "quote": "在每個類別中，獲得97-100分的參賽者將成為鑽石獎得主；91-96分的參賽者將成為白金獎得主；85-90分的參賽者將成為金獎得主；80-84分的參賽者將成為銀獎得主。"
+      },
+      {
+        "url": "https://web.archive.org/web/20261012022732/https://www.fadauk.com/zh/award",
+        "quote": "80分以下的參賽者僅可獲得參賽電子證書。每個等級可以有多名獲獎者。"
+      },
+      {
+        "url": "https://web.archive.org/web/20261012022732/https://www.fadauk.com/zh/award",
+        "quote": "一份專業作品亮點評語，可用於宣傳或作品集呈現"
+      },
+      {
+        "url": "https://web.archive.org/web/20261012022732/https://www.fadauk.com/zh/award",
+        "quote": "可另購經過護膜處理的證書和獎杯（需額外付費）"
+      }
+    ]
+  },
+  "ai_policy": {
+    "value": "allowed",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://web.archive.org/web/20261012022732/https://www.fadauk.com/zh/categories",
+        "quote": "B22. 人工智慧生成藝術"
+      }
+    ]
+  },
+  "links": {
+    "official": "https://www.fadauk.com/zh",
+    "rules": [
+      {
+        "title": "Terms & Conditions",
+        "url": "https://www.fadauk.com/zh/terms-and-conditions"
+      },
+      {
+        "title": "獎項",
+        "url": "https://www.fadauk.com/zh/award"
+      },
+      {
+        "title": "類別",
+        "url": "https://www.fadauk.com/zh/categories"
+      }
+    ],
+    "registration": "https://www.fadauk.com/zh/applications"
+  },
+  "found_via": [
+    {
+      "name": "獎金獵人 競賽平台",
+      "url": "https://bhuntr.com/tw/competitions/o7zga5bjsid2ea0x1p"
+    }
+  ],
+  "verification": {
+    "last_verified": "2026-12-01",
+    "method": "single",
+    "unread": [],
+    "note": null,
+    "readers": [
+      "claude-opus-5-5"
+    ]
+  },
+  "first_seen": "2026-11-24",
+  "updated": "2026-12-01"
+}

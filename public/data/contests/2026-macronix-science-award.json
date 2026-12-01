@@ -1,0 +1,249 @@
+{
+  "schema": 1,
+  "id": "2026-macronix-science-award",
+  "title": "第25屆旺宏科學獎",
+  "edition": "第 25 屆",
+  "summary": "高中職與五專三年級以下學生 1 至 3 人組隊，就自選的科學題目進行研究並提交研究作品。",
+  "organizers": [
+    {
+      "name": "財團法人旺宏教育基金會",
+      "role": "主辦"
+    }
+  ],
+  "categories": [
+    "自然科學",
+    "數學",
+    "工程與製造"
+  ],
+  "eligibility": {
+    "levels": [
+      "高中",
+      "高職",
+      "五專"
+    ],
+    "division": "hs_only",
+    "regions": [
+      "全國"
+    ],
+    "nomination": "none",
+    "team_min": 1,
+    "team_max": 3,
+    "teacher": "required",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/78/pta_218116_8686272_91739.pdf",
+        "quote": "*每隊參賽成員以一至三人為限，每人限報名乙隊。"
+      },
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/78/pta_218116_8686272_91739.pdf",
+        "quote": "*參賽成員於報名期間為臺灣地區高中、高職、五年制專科學校三年級以下及教育部立案非學校型態實驗教育機構在校學生。"
+      },
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/78/pta_218116_8686272_91739.pdf",
+        "quote": "*每隊指導老師乙名，需為現任高中、職老師"
+      },
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/78/pta_218116_8686272_91739.pdf",
+        "quote": "一律採網路報名http://www.mxeduc.org.tw/ScienceAward"
+      }
+    ]
+  },
+  "dates": [
+    {
+      "kind": "registration_deadline",
+      "label": "報名及創意說明書繳交截止",
+      "date": "2026-05-20",
+      "time": "15:00",
+      "original": "115年5月20日(三)下午三點",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/78/pta_218116_8686272_91739.pdf",
+          "quote": "*報名時間：115年3月1日(日)至115年5月20日(三)下午三點。"
+        }
+      ]
+    },
+    {
+      "kind": "shortlist_announcement",
+      "label": "公布佳作及決賽入圍名單",
+      "date": "2026-07-02",
+      "time": null,
+      "original": "115年7月2日(四)",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/78/pta_218116_8686272_91739.pdf",
+          "quote": "*決賽入圍通知：115年7月2日(四)於基金會及科學獎活動網站公佈佳作及決賽入圍名單。"
+        }
+      ]
+    },
+    {
+      "kind": "submission_deadline",
+      "label": "決賽入圍隊伍繳交作品摘要、成果報告書及決賽簡報截止",
+      "date": "2026-08-21",
+      "time": null,
+      "original": "115年8月21日(五)前",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/78/pta_218116_8686272_91739.pdf",
+          "quote": "*成果報告書繳交時間：115年8月21日(五)前缴交作品摘要、作品成果報告書、決賽簡報PPT檔。"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "頒獎典禮暨作品發表",
+      "date": "2026-10-24",
+      "time": null,
+      "original": "115年10月24日（六）",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/78/pta_218116_8686272_91739.pdf",
+          "quote": "*頒獎典禮：115年10月24日（六）舉行頒獎典禮暨作品發表。"
+        }
+      ]
+    }
+  ],
+  "deliverables": [
+    {
+      "stage": "報名（初賽）",
+      "what": "創意說明書（研究題目、動機、目的、方法、參考資料，A4 20 頁內，PDF）與參賽切結書",
+      "how": "online"
+    },
+    {
+      "stage": "決賽（入圍隊伍）",
+      "what": "作品摘要、成果報告書（A4 30 頁內，PDF 限 5MB）與決賽簡報 PPT 檔",
+      "how": "online"
+    },
+    {
+      "stage": "決賽（入圍隊伍）",
+      "what": "雙面列印成果報告書十五份",
+      "how": "mail"
+    },
+    {
+      "stage": "決賽（入圍隊伍）",
+      "what": "現場簡報 15 分鐘與評審口試 15 分鐘，研究成品攜至現場展示",
+      "how": "onsite"
+    }
+  ],
+  "attendance": {
+    "value": "finalists",
+    "where": null,
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/78/pta_218116_8686272_91739.pdf",
+        "quote": "決賽以現場口頭簡報方式進行，現場簡報15分鐘，評審口試15分鐘"
+      },
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/78/pta_218116_8686272_91739.pdf",
+        "quote": "入圍決賽之作品，所有參賽成員均需出席決賽會議"
+      }
+    ]
+  },
+  "fee": {
+    "value": "none",
+    "amount": null,
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/78/pta_218116_8686272_91739.pdf"
+      }
+    ]
+  },
+  "prizes": {
+    "text": "決賽：旺宏獎新台幣 480,000 元、金牌獎 400,000 元、銀牌獎 200,000 元、優等獎 100,000 元，另頒獎座與獎狀；初賽佳作（不超過 80 隊）隊伍及指導老師各獎學金 5,000 元及獎狀，入圍決賽（不超過 20 隊）隊伍及指導老師各研究補助金 20,000 元。學校獎依獲獎積分每分 1,000 元。",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/78/pta_218116_8686272_91739.pdf",
+        "quote": "旺宏獎 新台幣480,000元"
+      },
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/78/pta_218116_8686272_91739.pdf",
+        "quote": "金牌獎 新台幣400,000元"
+      },
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/78/pta_218116_8686272_91739.pdf",
+        "quote": "銀牌獎 新台幣200,000元"
+      },
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/78/pta_218116_8686272_91739.pdf",
+        "quote": "優等獎 新台幣100,000元"
+      },
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/78/pta_218116_8686272_91739.pdf",
+        "quote": "參賽隊伍可依下列獎項獲頒獎學金、獎座乙座與獎狀"
+      },
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/78/pta_218116_8686272_91739.pdf",
+        "quote": "評選不超過20隊入圍決賽作品及不超過80隊佳作作品。"
+      },
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/78/pta_218116_8686272_91739.pdf",
+        "quote": "佳作獎勵：佳作隊伍及指導老師各可獲得獎學金新台幣5,000元及獎狀。"
+      },
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/78/pta_218116_8686272_91739.pdf",
+        "quote": "入圍隊伍及指導老師各可獲得新台幣20,000元之研究補助金。"
+      },
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/78/pta_218116_8686272_91739.pdf",
+        "quote": "學校獎獎金頒發標準為每1分可獲得獎金新台幣1,000元獎勵。"
+      }
+    ]
+  },
+  "ai_policy": {
+    "value": "allowed",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/78/pta_218116_8686272_91739.pdf",
+        "quote": "3)參賽作品不限制使用ChatGPT等生成式AI軟體作為輔助研究工具，但研究創意需來自作者本人。"
+      },
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/78/pta_218116_8686272_91739.pdf",
+        "quote": "研究方法或研究工具若使用 AI必須註明於報告中，並保留與AI溝通所下的 prompt 紀錄以供備查。"
+      }
+    ]
+  },
+  "links": {
+    "official": "http://www.mxeduc.org.tw/ScienceAward",
+    "rules": [
+      {
+        "title": "第二十五屆「旺宏科學獎」競賽辦法",
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/78/pta_218116_8686272_91739.pdf"
+      }
+    ],
+    "registration": "http://www.mxeduc.org.tw/ScienceAward"
+  },
+  "found_via": [
+    {
+      "name": "彰化高中 競賽公告",
+      "url": "https://www.chsh.chc.edu.tw/p/406-1009-190780,r70.php?Lang=zh-tw"
+    },
+    {
+      "name": "彰化高中 競賽公告",
+      "url": "https://www.chsh.chc.edu.tw/p/406-1009-190780,r70.php"
+    }
+  ],
+  "verification": {
+    "last_verified": "2026-12-01",
+    "method": "single",
+    "unread": [
+      "公文.pdf"
+    ],
+    "note": null,
+    "readers": [
+      "claude-opus-5-5"
+    ]
+  },
+  "first_seen": "2026-11-24",
+  "updated": "2026-12-01",
+  "level": "checked",
+  "url": "https://yuanaruru.com/tw-hs-contests/contests/2026-macronix-science-award/",
+  "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2026-macronix-science-award.md"
+}

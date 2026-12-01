@@ -1,0 +1,272 @@
+{
+  "schema": 1,
+  "id": "2026-aiaa-region-vii-student-conference",
+  "title": "2026 Region VII Student Conference",
+  "edition": "2026",
+  "summary": "高中至研究所的 AIAA 學生會員就航太技術主題撰寫論文，並以口頭報告發表。",
+  "organizers": [
+    {
+      "name": "美國航空太空學會（AIAA）",
+      "role": "主辦"
+    }
+  ],
+  "categories": [
+    "工程與製造",
+    "自然科學"
+  ],
+  "eligibility": {
+    "levels": [
+      "高中",
+      "高職",
+      "大專"
+    ],
+    "division": "separate",
+    "regions": [
+      "全國"
+    ],
+    "nomination": "none",
+    "team_min": null,
+    "team_max": null,
+    "teacher": "optional",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://aiaa.org/events/2026-region-vii-student-conference/",
+        "quote": "The AIAA Region VII Student Conference is a technical and oral paper competition for high schoolers (grades 9–12), undergraduate and graduate students of all majors!"
+      },
+      {
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27212/%E7%BE%8E%E5%9C%8B%E8%88%AA%E7%A9%BA%E5%A4%AA%E7%A9%BA%E5%AD%B8%E6%9C%83%EF%BC%88AIAA%EF%BC%89%E3%80%8A2026%E5%B9%B4%E7%AC%AC%E4%B8%83%E5%8D%80%E5%AD%B8%E7%94%9F%E6%9C%83%E8%AD%B0%E3%80%8B%E5%AD%B8%E8%A1%93%E5%BE%B5%E7%A8%BF.pdf",
+        "quote": "開放全球區域學生（含高中職、大學及研究所在校生）報名參與，台灣學生可於線上參與。"
+      },
+      {
+        "url": "https://aiaa.org/wp-content/uploads/2025/03/regional-student-conference-rules_June-2026Final_.pdf",
+        "quote": "AIAA University and High School Student Members in good standing at their institution are eligible to submit a paper and present their work at a Regional Student Conference."
+      },
+      {
+        "url": "https://aiaa.org/wp-content/uploads/2025/03/regional-student-conference-rules_June-2026Final_.pdf",
+        "quote": "For the High School category, there is no limit on the number of Contributing Student Authors."
+      },
+      {
+        "url": "https://aiaa.org/wp-content/uploads/2025/03/regional-student-conference-rules_June-2026Final_.pdf",
+        "quote": "Up to two Mentor Authors may be listed as co-authors on the student paper; however, the Contributing Student Author(s) must be listed before the Mentor Authors."
+      },
+      {
+        "url": "https://aiaa.org/wp-content/uploads/2025/03/regional-student-conference-rules_June-2026Final_.pdf",
+        "quote": "Papers must be submitted by the presenting author to the AIAA online submission portal by the date established by the conference organizer."
+      }
+    ]
+  },
+  "dates": [
+    {
+      "kind": "submission_deadline",
+      "label": "論文摘要投稿截止（澳洲東部時間 23:59）",
+      "date": "2026-08-07",
+      "time": null,
+      "original": "Abstract Deadline: 31 July Extended to 7 August, 11:59PM Australian Eastern Time",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://aiaa.org/events/2026-region-vii-student-conference/",
+          "quote": "Abstract Deadline: 31 July Extended to 7 August, 11:59PM Australian Eastern Time"
+        }
+      ]
+    },
+    {
+      "kind": "submission_deadline",
+      "label": "完整論文繳交截止",
+      "date": "2026-10-24",
+      "time": null,
+      "original": "Final Paper Deadline: 19 October Extended to 24 October",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://aiaa.org/events/2026-region-vii-student-conference/",
+          "quote": "Final Paper Deadline: 19 October Extended to 24 October"
+        }
+      ]
+    },
+    {
+      "kind": "registration_deadline",
+      "label": "研討會報名截止，發表者須報名（澳洲東部時間 23:59）",
+      "date": "2026-11-16",
+      "time": null,
+      "original": "Registration Deadline: 16 November at 11:59 p.m. Australian Eastern Time",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://aiaa.org/events/2026-region-vii-student-conference/",
+          "quote": "Registration Deadline: 16 November at 11:59 p.m. Australian Eastern Time"
+        },
+        {
+          "url": "https://aiaa.org/events/2026-region-vii-student-conference/",
+          "quote": "Registration Deadline: 16 November 2026"
+        }
+      ]
+    },
+    {
+      "kind": "final_event",
+      "label": "學生會議口頭發表（第一天）",
+      "date": "2026-11-30",
+      "time": null,
+      "original": "30 November 2026 – 1 December 2026",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://aiaa.org/events/2026-region-vii-student-conference/",
+          "quote": "30 November 2026 – 1 December 2026"
+        }
+      ]
+    },
+    {
+      "kind": "result_announcement",
+      "label": "學生會議第二天，頒獎與閉幕",
+      "date": "2026-12-01",
+      "time": null,
+      "original": "Tuesday, 1 December",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://aiaa.org/events/2026-region-vii-student-conference/",
+          "quote": "Tuesday, 1 December"
+        },
+        {
+          "url": "https://aiaa.org/events/2026-region-vii-student-conference/",
+          "quote": "4:40–5:10 PM: Awards Presentation and Closing Remarks"
+        },
+        {
+          "url": "https://aiaa.org/events/2026-region-vii-student-conference/",
+          "quote": "30 November 2026 – 1 December 2026"
+        }
+      ]
+    }
+  ],
+  "deliverables": [
+    {
+      "stage": "摘要投稿",
+      "what": "論文摘要",
+      "how": "online"
+    },
+    {
+      "stage": "完整論文",
+      "what": "單欄 11 頁內、依 AIAA Meeting Paper 格式（Word 範本）撰寫的論文，由發表作者上傳 AIAA 線上投稿系統",
+      "how": "online"
+    },
+    {
+      "stage": "會議發表",
+      "what": "20 分鐘口頭報告與 10 分鐘問答，可於阿得雷德大學現場或線上發表",
+      "how": "online"
+    }
+  ],
+  "attendance": {
+    "value": "all",
+    "where": "澳洲阿得雷德大學 Engineering South Building，或線上",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://aiaa.org/events/2026-region-vii-student-conference/",
+        "quote": "All students who are presenting their papers (virtually or in-person) are required to register for the conference. If a student presenter fails to register ahead of the conference, they will not be allowed to present."
+      },
+      {
+        "url": "https://aiaa.org/events/2026-region-vii-student-conference/",
+        "quote": "Location: Adelaide University, Engineering South Building, Rooms S111, S112, and S330"
+      },
+      {
+        "url": "https://aiaa.org/wp-content/uploads/2025/03/regional-student-conference-rules_June-2026Final_.pdf",
+        "quote": "A submission to the High School, Undergraduate, Team, or Graduate categories shall consist of both a written paper and an oral presentation."
+      },
+      {
+        "url": "https://aiaa.org/wp-content/uploads/2025/03/regional-student-conference-rules_June-2026Final_.pdf",
+        "quote": "Oral presentations will be limited to 20 minutes with 10 minutes available for questions."
+      }
+    ]
+  },
+  "fee": {
+    "value": "required",
+    "amount": "線上出席 10 澳幣；實體出席 30 澳幣（含議程所列餐點）",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://aiaa.org/events/2026-region-vii-student-conference/",
+        "quote": "Virtual Attendance: $10 AUD"
+      },
+      {
+        "url": "https://aiaa.org/events/2026-region-vii-student-conference/",
+        "quote": "In-person Attendance: $30 AUD"
+      },
+      {
+        "url": "https://aiaa.org/events/2026-region-vii-student-conference/",
+        "quote": "Please note the price of in-person conference registration includes your meals as listed in the conference agenda."
+      }
+    ]
+  },
+  "prizes": {
+    "text": "高中組、大學部組、研究所組、團隊組各取三名：第一名 $500、第二名 $300、第三名 $250。",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://aiaa.org/wp-content/uploads/2025/03/regional-student-conference-rules_June-2026Final_.pdf",
+        "quote": "High School, Undergraduate, Graduate, and Team Categories have three prizes each:"
+      },
+      {
+        "url": "https://aiaa.org/wp-content/uploads/2025/03/regional-student-conference-rules_June-2026Final_.pdf",
+        "quote": "First: $500 Second: $300 Third: $250"
+      }
+    ]
+  },
+  "ai_policy": {
+    "value": "unknown",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://aiaa.org/wp-content/uploads/2025/03/regional-student-conference-rules_June-2026Final_.pdf",
+        "quote": "All student papers must adhere to the AIAA policy on the Use of Artificial Intelligence in AIAA Publications."
+      }
+    ]
+  },
+  "links": {
+    "official": "https://aiaa.org/events/2026-region-vii-student-conference/",
+    "rules": [
+      {
+        "title": "AIAA Regional Student Conference Rules",
+        "url": "https://aiaa.org/wp-content/uploads/2025/03/regional-student-conference-rules_June-2026Final_.pdf"
+      }
+    ],
+    "registration": "https://www.aiaa-awards.org/a/solicitations/1582/home"
+  },
+  "found_via": [
+    {
+      "name": "鳳新高中 營隊競賽",
+      "url": "https://www.fhsh.khc.edu.tw/aa/news-aa/20260623/44022"
+    },
+    {
+      "name": "新竹高商 消息公佈欄",
+      "url": "https://www.hccvs.hc.edu.tw/ischool/public/news_view/show.php?nid=25918"
+    },
+    {
+      "name": "苗栗高中 學生校外營隊、活動、比賽",
+      "url": "https://www.mlsh.mlc.edu.tw/ischool/public/news_view/show.php?nid=27212"
+    },
+    {
+      "name": "斗六高中 營隊研習競賽",
+      "url": "https://www.tlsh.ylc.edu.tw/2026/06/23/64452/"
+    },
+    {
+      "name": "暨大附中 學生研習與競賽活動",
+      "url": "https://www.pshs.ntct.edu.tw/ischool/public/news_view/show.php?nid=33031"
+    }
+  ],
+  "verification": {
+    "last_verified": "2026-12-01",
+    "method": "single",
+    "unread": [
+      "AIAA policy on the Use of Artificial Intelligence in AIAA Publications",
+      "AIAA Meeting Paper 格式 Word 範本"
+    ],
+    "note": null,
+    "readers": [
+      "claude-opus-5-5"
+    ]
+  },
+  "first_seen": "2026-11-24",
+  "updated": "2026-12-01"
+}

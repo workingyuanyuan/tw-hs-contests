@@ -1,0 +1,144 @@
+{
+  "schema": 1,
+  "id": "2026-uwe-english-writing",
+  "title": "2026 台灣區英文寫作大賽",
+  "edition": "2026",
+  "summary": "高中及大專學生個人或組隊，以「AI 如何改變學生的學習方式」為題撰寫英文作文。",
+  "organizers": [
+    {
+      "name": "英國西英格蘭大學",
+      "role": "主辦"
+    }
+  ],
+  "categories": [
+    "外語",
+    "語文與寫作"
+  ],
+  "eligibility": {
+    "levels": [
+      "高中",
+      "大專"
+    ],
+    "division": "separate",
+    "regions": [
+      "全國"
+    ],
+    "nomination": "none",
+    "team_min": 1,
+    "team_max": null,
+    "teacher": "unknown",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/40/pta_218757_9877843_38801.pdf",
+        "quote": "本比賽分為大專組與高中組"
+      },
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/40/pta_218757_9877843_38801.pdf",
+        "quote": "歡迎個人或組隊報名"
+      }
+    ]
+  },
+  "dates": [
+    {
+      "kind": "submission_deadline",
+      "label": "報名及作品上傳截止",
+      "date": "2026-08-31",
+      "time": null,
+      "original": "2026.08.31",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/40/pta_218757_9877843_38801.pdf",
+          "quote": "比賽自即日起迄2026.08.31止"
+        }
+      ]
+    }
+  ],
+  "deliverables": [
+    {
+      "stage": "報名及繳交作品",
+      "what": "1000 字以內英文作文，連同完整填寫的報名表上傳至報名網址",
+      "how": "online"
+    }
+  ],
+  "attendance": {
+    "value": "none",
+    "where": null,
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/40/pta_218757_9877843_38801.pdf"
+      }
+    ]
+  },
+  "fee": {
+    "value": "required",
+    "amount": "免報名費，證書製作費新台幣 200 元",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/40/pta_218757_9877843_38801.pdf",
+        "quote": "參加免報名費，但須繳交證書製作費新台幣200元，一律線上繳交作品。"
+      }
+    ]
+  },
+  "prizes": {
+    "text": "前三名分別獲得 2,000 至 1,000 英鎊入學獎學金；優選前 10 名頒發獎狀；其餘符合參賽資格與作品條件者獲 PDF 參賽證明。",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/40/pta_218757_9877843_38801.pdf",
+        "quote": "獲獎前三名同學將分別獲得€2,000~1,000英鎊入學獎學金，並選出優選前10名頒發獎狀。"
+      },
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/40/pta_218757_9877843_38801.pdf",
+        "quote": "其餘參賽者只要符合參賽資格與作品條件，皆由西英格蘭大學提供之參賽證明(PDF檔，將以email寄出)"
+      }
+    ]
+  },
+  "ai_policy": {
+    "value": "unknown",
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/40/pta_218757_9877843_38801.pdf"
+      }
+    ]
+  },
+  "links": {
+    "official": null,
+    "rules": [
+      {
+        "title": "英國西英格蘭大學代表處函",
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/40/pta_218757_9877843_38801.pdf"
+      }
+    ],
+    "registration": "https://forms.gle/rUXWdDw3tPSef4oTA"
+  },
+  "found_via": [
+    {
+      "name": "彰化高中 競賽公告",
+      "url": "https://www.chsh.chc.edu.tw/p/406-1009-191227,r70.php?Lang=zh-tw"
+    },
+    {
+      "name": "彰化高中 競賽公告",
+      "url": "https://www.chsh.chc.edu.tw/p/406-1009-191227,r70.php"
+    }
+  ],
+  "verification": {
+    "last_verified": "2026-12-01",
+    "method": "single",
+    "unread": [
+      "比賽海報",
+      "比賽電子檔",
+      "報名表"
+    ],
+    "note": null,
+    "readers": [
+      "claude-opus-5-5"
+    ]
+  },
+  "first_seen": "2026-11-24",
+  "updated": "2026-12-01"
+}

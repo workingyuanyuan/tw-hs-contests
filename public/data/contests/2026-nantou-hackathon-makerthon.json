@@ -1,0 +1,391 @@
+{
+  "schema": 1,
+  "id": "2026-nantou-hackathon-makerthon",
+  "title": "2026年山城數位黑客松暨第四屆麥克松科技競賽",
+  "edition": "2026（第四屆麥克松）",
+  "summary": "3 至 5 人團隊針對南投永續議題，提出運用 AI 與資料的創意解決方案與原型。",
+  "organizers": [
+    {
+      "name": "南投縣政府",
+      "role": "主辦"
+    },
+    {
+      "name": "南投縣大成國民中學",
+      "role": "承辦"
+    },
+    {
+      "name": "國立暨南國際大學",
+      "role": "協辦"
+    },
+    {
+      "name": "南投縣立旭光高中",
+      "role": "協辦"
+    },
+    {
+      "name": "小鎮智能股份有限公司",
+      "role": "協辦"
+    },
+    {
+      "name": "小鎮文創股份有限公司",
+      "role": "協辦"
+    }
+  ],
+  "categories": [
+    "資訊與 AI",
+    "創業與企劃"
+  ],
+  "eligibility": {
+    "levels": [
+      "國小",
+      "國中",
+      "高中",
+      "高職",
+      "大專"
+    ],
+    "division": "separate",
+    "regions": [
+      "全國"
+    ],
+    "nomination": "none",
+    "team_min": 3,
+    "team_max": 5,
+    "teacher": "required",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.k12ea.gov.tw/Tw/Common/Downloader?id=8b460fe7-9f42-48b1-926f-f3403c85fecf",
+        "quote": "二、高中職組：全國公私立高中職學生，每隊隊員人數3 至5 名，其中至少1 名隊員為就讀南投縣公私立高中職或設籍南投縣之高中職學生，可跨校、跨科組隊參加，指導老師1-2 名。"
+      },
+      {
+        "url": "https://www.k12ea.gov.tw/Tw/Common/Downloader?id=8b460fe7-9f42-48b1-926f-f3403c85fecf",
+        "quote": "一、大專組：全國公私立大專院校學生，每隊隊員人數3 至5 名"
+      },
+      {
+        "url": "https://www.k12ea.gov.tw/Tw/Common/Downloader?id=8b460fe7-9f42-48b1-926f-f3403c85fecf",
+        "quote": "三、國中組：本縣公私立國中學生，每隊隊員人數3 至5 名，可跨校組隊參加"
+      },
+      {
+        "url": "https://www.k12ea.gov.tw/Tw/Common/Downloader?id=8b460fe7-9f42-48b1-926f-f3403c85fecf",
+        "quote": "四、國小組：本縣公私立國小學生，每隊隊員人數3 至5 名，可跨校組隊參加"
+      },
+      {
+        "url": "https://www.k12ea.gov.tw/Tw/Common/Downloader?id=8b460fe7-9f42-48b1-926f-f3403c85fecf",
+        "quote": "（一）採線上報名，需完整填寫線上表單，並上傳提案計畫書、提案簡報、3 分鐘提案介紹影片及相關附件資料。"
+      },
+      {
+        "url": "https://www.k12ea.gov.tw/Tw/Common/Downloader?id=8b460fe7-9f42-48b1-926f-f3403c85fecf",
+        "quote": "國中、高中職參賽團隊之指導老師須為團隊中其中一位成員之學校教師。"
+      }
+    ]
+  },
+  "dates": [
+    {
+      "kind": "other",
+      "label": "國小組徵件說明會暨發想日（大成國中，其他縣市隊員可線上參加）",
+      "date": "2026-04-16",
+      "time": null,
+      "original": "115 年4 月16 日(星期四)",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.k12ea.gov.tw/Tw/Common/Downloader?id=8b460fe7-9f42-48b1-926f-f3403c85fecf",
+          "quote": "1. 115 年4 月16 日(星期四)：大成國中 (國小組)"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "國中、高中、大專組徵件說明會暨發想日（大成國中，其他縣市隊員可線上參加）",
+      "date": "2026-04-17",
+      "time": "13:00",
+      "original": "115 年4 月17 日(星期五)",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.k12ea.gov.tw/Tw/Common/Downloader?id=8b460fe7-9f42-48b1-926f-f3403c85fecf",
+          "quote": "2. 115 年4 月17 日(星期五)：大成國中 (國中、高中、大專組)"
+        },
+        {
+          "url": "https://www.k12ea.gov.tw/Tw/Annc/Detail?filter=AC097895-3399-4890-8891-FC005A77CCB3&id=bc0ef2dc-f64d-470e-ab27-6fca17d10c93",
+          "quote": "(一)115年4月17日(星期五)下午1時至4時，南投縣埔里鎮大成國中。"
+        }
+      ]
+    },
+    {
+      "kind": "registration_deadline",
+      "label": "初選徵件報名截止",
+      "date": "2026-06-22",
+      "time": null,
+      "original": "115 年5 月1 日(五)~6 月22 日(星期一)",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.k12ea.gov.tw/Tw/Common/Downloader?id=8b460fe7-9f42-48b1-926f-f3403c85fecf",
+          "quote": "（二）初選徵件報名：115 年5 月1 日(五)~6 月22 日(星期一)"
+        }
+      ]
+    },
+    {
+      "kind": "submission_deadline",
+      "label": "初選計畫書繳交截止",
+      "date": "2026-06-22",
+      "time": "16:00",
+      "original": "115 年6 月22 日(星期一)下午4 時前",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.k12ea.gov.tw/Tw/Common/Downloader?id=8b460fe7-9f42-48b1-926f-f3403c85fecf",
+          "quote": "（三）初選計畫書繳交截止期限：115 年6 月22 日(星期一)下午4 時前"
+        }
+      ]
+    },
+    {
+      "kind": "shortlist_announcement",
+      "label": "公告初選入選名單",
+      "date": "2026-06-30",
+      "time": null,
+      "original": "115 年6 月30 日(星期二)",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.k12ea.gov.tw/Tw/Common/Downloader?id=8b460fe7-9f42-48b1-926f-f3403c85fecf",
+          "quote": "（四）公告初選入選名單：115 年6 月30 日(星期二)"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "國小組工作坊場次一（大成國中）",
+      "date": "2026-09-22",
+      "time": null,
+      "original": "115 年9 月22 日(星期二)",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.k12ea.gov.tw/Tw/Common/Downloader?id=8b460fe7-9f42-48b1-926f-f3403c85fecf",
+          "quote": "(1)115 年9 月22 日(星期二)：大成國中 (國小組)"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "國中組工作坊場次一（大成國中）",
+      "date": "2026-09-23",
+      "time": null,
+      "original": "115 年9 月23 日(星期三)",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.k12ea.gov.tw/Tw/Common/Downloader?id=8b460fe7-9f42-48b1-926f-f3403c85fecf",
+          "quote": "(2)115 年9 月23 日(星期三)：大成國中 (國中組)"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "高中大專組工作坊場次一（旭光高中）",
+      "date": "2026-09-24",
+      "time": null,
+      "original": "115 年9 月24 日(星期四)",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.k12ea.gov.tw/Tw/Common/Downloader?id=8b460fe7-9f42-48b1-926f-f3403c85fecf",
+          "quote": "(3)115 年9 月24 日(星期四)：旭光高中 (高中大專組)"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "國小組工作坊場次二（大成國中）",
+      "date": "2026-10-20",
+      "time": null,
+      "original": "115 年10 月20 日(星期二)",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.k12ea.gov.tw/Tw/Common/Downloader?id=8b460fe7-9f42-48b1-926f-f3403c85fecf",
+          "quote": "(1)115 年10 月20 日(星期二)：大成國中 (國小組)"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "國中組工作坊場次二（大成國中）",
+      "date": "2026-10-21",
+      "time": null,
+      "original": "115 年10 月21 日(星期三)",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.k12ea.gov.tw/Tw/Common/Downloader?id=8b460fe7-9f42-48b1-926f-f3403c85fecf",
+          "quote": "(2)115 年10 月21 日(星期三)：大成國中 (國中組)"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "高中大專組工作坊場次二（旭光高中）",
+      "date": "2026-10-22",
+      "time": null,
+      "original": "115 年10 月22 日(星期四)",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.k12ea.gov.tw/Tw/Common/Downloader?id=8b460fe7-9f42-48b1-926f-f3403c85fecf",
+          "quote": "(2)115 年10 月22 日(星期四)：旭光高中 (高中大專組)"
+        }
+      ]
+    },
+    {
+      "kind": "submission_deadline",
+      "label": "初選入選團隊上傳參賽切結書、複選計畫書及簡報截止",
+      "date": "2026-10-26",
+      "time": "16:00",
+      "original": "115 年10 月26 日(星期一)下午4 時前",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.k12ea.gov.tw/Tw/Common/Downloader?id=8b460fe7-9f42-48b1-926f-f3403c85fecf",
+          "quote": "（七）參賽切結書、複選計畫書及簡報上傳期限：115 年10 月26 日(星期一)下午4 時前"
+        }
+      ]
+    },
+    {
+      "kind": "final_event",
+      "label": "複賽（Demo day）暨頒獎典禮",
+      "date": "2026-11-21",
+      "time": null,
+      "original": "115 年11 月21 日(星期六)",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.k12ea.gov.tw/Tw/Common/Downloader?id=8b460fe7-9f42-48b1-926f-f3403c85fecf",
+          "quote": "（八）複賽競賽：115 年11 月21 日(星期六) ，國立暨南國際大學"
+        },
+        {
+          "url": "https://www.k12ea.gov.tw/Tw/Common/Downloader?id=8b460fe7-9f42-48b1-926f-f3403c85fecf",
+          "quote": "（三）得獎名單將公告於競賽網站，頒獎典禮於競賽當日舉辦。"
+        }
+      ]
+    }
+  ],
+  "deliverables": [
+    {
+      "stage": "初選報名",
+      "what": "線上表單、提案計畫書、提案簡報、3 分鐘提案介紹影片（YouTube 連結）、參賽同意書、學生證影本或在學證明、著作權授權同意書",
+      "how": "online"
+    },
+    {
+      "stage": "工作坊後（初選入選團隊）",
+      "what": "複賽參賽切結書、未滿 18 歲者家長／監護人同意書、修正後之提案計畫書與簡報",
+      "how": "online"
+    },
+    {
+      "stage": "複賽（Demo day）",
+      "what": "10 分鐘公開簡報與 5 分鐘評審詢答；大專組須呈現產出作品並說明操作方式",
+      "how": "onsite"
+    }
+  ],
+  "attendance": {
+    "value": "finalists",
+    "where": "國立暨南國際大學",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.k12ea.gov.tw/Tw/Common/Downloader?id=8b460fe7-9f42-48b1-926f-f3403c85fecf",
+        "quote": "（一）初選入選之參賽團隊，於競賽當日進行公開簡報說明，辦理方式如下："
+      },
+      {
+        "url": "https://www.k12ea.gov.tw/Tw/Common/Downloader?id=8b460fe7-9f42-48b1-926f-f3403c85fecf",
+        "quote": "（八）複賽競賽：115 年11 月21 日(星期六) ，國立暨南國際大學"
+      },
+      {
+        "url": "https://www.k12ea.gov.tw/Tw/Common/Downloader?id=8b460fe7-9f42-48b1-926f-f3403c85fecf",
+        "quote": "（四）初選入選之參賽團隊全員必須參與競賽前舉辦之工作坊，如因不可抗力因素無法全程參與，須經主辦單位同意。"
+      }
+    ]
+  },
+  "fee": {
+    "value": "none",
+    "amount": null,
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.k12ea.gov.tw/Tw/Annc/Detail?filter=AC097895-3399-4890-8891-FC005A77CCB3&id=bc0ef2dc-f64d-470e-ab27-6fca17d10c93",
+        "quote": "初選徵件報名參賽自115年5月1日（星期五）起至6月22日（星期一）止，不收取報名費"
+      }
+    ]
+  },
+  "prizes": {
+    "text": "初選入選團隊每人獲南投縣政府參賽證書（含指導老師）。複賽依組別頒獎，學生及教師各獲獎狀：金獎各 1 組，大專組 50,000 元、高中職組與國中組 25,000 元、國小組 20,000 元；銀獎各 1 組，30,000／15,000／12,000 元；銅獎各 3 組，20,000／10,000／8,000 元；佳作各 5 組，7,000／5,000／3,600 元。",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.k12ea.gov.tw/Tw/Common/Downloader?id=8b460fe7-9f42-48b1-926f-f3403c85fecf",
+        "quote": "一、凡初選入選之參賽團隊將頒發南投縣政府參賽證書（每人一張，含指導老師）。"
+      },
+      {
+        "url": "https://www.k12ea.gov.tw/Tw/Common/Downloader?id=8b460fe7-9f42-48b1-926f-f3403c85fecf",
+        "quote": "(一)金獎：大專組、高中職組、國中組分別各選出1 組，頒發獎狀學生及教師各乙紙，大專組獎金新臺幣50,000 元整，高中職組、國中組獎金新臺幣25,000 元整、國小組獎金新臺幣20,000 元整。"
+      },
+      {
+        "url": "https://www.k12ea.gov.tw/Tw/Common/Downloader?id=8b460fe7-9f42-48b1-926f-f3403c85fecf",
+        "quote": "(二)銀獎：大專組、高中職組、國中組分別各選出1 組，頒發獎狀學生及教師各乙紙，大專組獎金新台幣30,000 元整，高中職組、國中組獎金新臺幣15,000 元整、國小組獎金新臺幣12,000 元整。"
+      },
+      {
+        "url": "https://www.k12ea.gov.tw/Tw/Common/Downloader?id=8b460fe7-9f42-48b1-926f-f3403c85fecf",
+        "quote": "(三)銅獎：大專組、高中職組、國中組分別各選出3 組，頒發獎狀學生及教師各乙紙，大專組獎金新臺幣20,000 元整，高中職組、國中組獎金新臺幣10,000 元整，國小組獎金新臺幣8,000 元整。"
+      },
+      {
+        "url": "https://www.k12ea.gov.tw/Tw/Common/Downloader?id=8b460fe7-9f42-48b1-926f-f3403c85fecf",
+        "quote": "(四)佳作：大專組、高中職組、國中組分別各選出5 組，獲頒獎狀乙紙，大專組獎金新臺幣7,000 元整，高中職組、國中組獎金新臺幣5,000 元整，國小組獎金新臺幣3,600 元整。"
+      }
+    ]
+  },
+  "ai_policy": {
+    "value": "allowed",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.k12ea.gov.tw/Tw/Common/Downloader?id=8b460fe7-9f42-48b1-926f-f3403c85fecf",
+        "quote": "鼓勵參賽作品以 AI 作為工具，朝「設計一個能協助解決南投永續問題」的方向發想"
+      },
+      {
+        "url": "https://www.k12ea.gov.tw/Tw/Common/Downloader?id=8b460fe7-9f42-48b1-926f-f3403c85fecf",
+        "quote": "國小組作品須以 micro:bit 單板電腦為核心，結合感測器或互動裝置，並加入AI 判斷或 AI 助手概念"
+      }
+    ]
+  },
+  "links": {
+    "official": null,
+    "rules": [
+      {
+        "title": "南投縣2026年山城數位黑客松暨第四屆麥克松科技競賽實施計畫",
+        "url": "https://www.k12ea.gov.tw/Tw/Common/Downloader?id=8b460fe7-9f42-48b1-926f-f3403c85fecf"
+      }
+    ],
+    "registration": "https://forms.gle/FUDWxGDBpC3tEM6T6"
+  },
+  "found_via": [
+    {
+      "name": "教育部國民及學前教育署 公文公告平台",
+      "url": "https://www.k12ea.gov.tw/Tw/Annc/Detail?filter=AC097895-3399-4890-8891-FC005A77CCB3&id=bc0ef2dc-f64d-470e-ab27-6fca17d10c93"
+    }
+  ],
+  "verification": {
+    "last_verified": "2026-12-01",
+    "method": "single",
+    "unread": [],
+    "note": null,
+    "readers": [
+      "claude-opus-5-5"
+    ]
+  },
+  "first_seen": "2026-11-24",
+  "updated": "2026-12-01",
+  "conflict": "國教署轉知公告寫競賽以「宜居南投」為方向，實施計畫寫以「數位治理、永續南投」為方向。",
+  "level": "checked",
+  "url": "https://yuanaruru.com/tw-hs-contests/contests/2026-nantou-hackathon-makerthon/",
+  "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2026-nantou-hackathon-makerthon.md"
+}

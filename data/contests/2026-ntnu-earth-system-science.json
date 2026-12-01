@@ -1,0 +1,276 @@
+{
+  "schema": 1,
+  "id": "2026-ntnu-earth-system-science",
+  "title": "2026 全國地球系統科學專題研究大賽",
+  "edition": "2026",
+  "summary": "個人或 5 人內團隊就地球系統、太空與行星科學專題撰寫小論文，入選者現場短講並展示海報。",
+  "organizers": [
+    {
+      "name": "中華民國地球科學學會",
+      "role": "主辦"
+    },
+    {
+      "name": "國立臺灣師範大學地球科學系",
+      "role": "承辦"
+    },
+    {
+      "name": "地球科學研究推動中心",
+      "role": "協辦"
+    },
+    {
+      "name": "國家科學及技術委員會",
+      "role": "指導"
+    }
+  ],
+  "categories": [
+    "自然科學"
+  ],
+  "eligibility": {
+    "levels": [
+      "高中",
+      "大專"
+    ],
+    "division": "separate",
+    "regions": [
+      "全國"
+    ],
+    "nomination": "none",
+    "team_min": 1,
+    "team_max": 5,
+    "teacher": "unknown",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/80/pta_219110_4408148_27458.pdf",
+        "quote": "分為大學組及高中組，全國大學部在學學生及高中在學學生（報名截止日前具學生身分者，含應屆畢業生），凡從事地球系統、太空與行星科學相關專題研究者，皆可報名參加。"
+      },
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/80/pta_219110_4408148_27458.pdf",
+        "quote": "參賽形式可採個人或團隊方式進行；團隊組每隊人數以五人為上限。"
+      },
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/80/pta_219110_4408148_27458.pdf",
+        "quote": "請於國立臺灣師範大學地球科學系網站完成線上報名"
+      }
+    ]
+  },
+  "dates": [
+    {
+      "kind": "registration_deadline",
+      "label": "線上報名及繳交切結書與報名費截止",
+      "date": "2026-06-30",
+      "time": null,
+      "original": "自2026 年6 月1 日至6 月30 日止",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/80/pta_219110_4408148_27458.pdf",
+          "quote": "（一）報名期間：自2026 年6 月1 日至6 月30 日止。"
+        }
+      ]
+    },
+    {
+      "kind": "submission_deadline",
+      "label": "第一階段專題小論文繳交截止",
+      "date": "2026-07-28",
+      "time": "23:59",
+      "original": "2026 年7 月28 日23:59 前",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/80/pta_219110_4408148_27458.pdf",
+          "quote": "繳交截止：2026 年7 月28 日23:59 前，逾期視同棄權。"
+        }
+      ]
+    },
+    {
+      "kind": "shortlist_announcement",
+      "label": "公告第二階段入選名單",
+      "date": "2026-08-14",
+      "time": null,
+      "original": "2026 年8 月14 日",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/80/pta_219110_4408148_27458.pdf",
+          "quote": "第二階段（2026 年8 月14 日於活動官網公告入選名單）"
+        }
+      ]
+    },
+    {
+      "kind": "submission_deadline",
+      "label": "入選隊伍短講簡報檔繳交截止",
+      "date": "2026-08-26",
+      "time": null,
+      "original": "2026 年8 月26 日前",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/80/pta_219110_4408148_27458.pdf",
+          "quote": "繳交截止：2026 年8 月26 日前"
+        }
+      ]
+    },
+    {
+      "kind": "final_event",
+      "label": "第二階段現場短講與海報展示",
+      "date": "2026-08-28",
+      "time": null,
+      "original": "2026 年8 月28 日（星期五）",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/80/pta_219110_4408148_27458.pdf",
+          "quote": "時間：2026 年8 月28 日（星期五）"
+        }
+      ]
+    }
+  ],
+  "deliverables": [
+    {
+      "stage": "報名",
+      "what": "線上報名資料與 100 字以內之專題構想或摘要",
+      "how": "online"
+    },
+    {
+      "stage": "報名",
+      "what": "參賽切結書與報名費郵政匯票，郵寄或親送師大地球科學系辦公室",
+      "how": "mail"
+    },
+    {
+      "stage": "第一階段（書面審查）",
+      "what": "專題小論文 PDF，12 號字、單行間距，至多 20 頁",
+      "how": "online"
+    },
+    {
+      "stage": "第二階段（入選者）",
+      "what": "短講簡報檔（.pptx）",
+      "how": "online"
+    },
+    {
+      "stage": "第二階段（入選者）",
+      "what": "直式 A0 海報，比賽當天自行攜至會場張貼，並現場短講",
+      "how": "onsite"
+    }
+  ],
+  "attendance": {
+    "value": "finalists",
+    "where": "國立臺灣師範大學公館校區中正堂",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/80/pta_219110_4408148_27458.pdf",
+        "quote": "第二階段（實體審查）：現場短講與海報展示"
+      },
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/80/pta_219110_4408148_27458.pdf",
+        "quote": "地點：國立臺灣師範大學公館校區中正堂"
+      }
+    ]
+  },
+  "fee": {
+    "value": "deposit",
+    "amount": "每隊新臺幣 1,000 元（保證金）",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/80/pta_219110_4408148_27458.pdf",
+        "quote": "本競賽採報名保證金制度，每隊報名費（保證金）為新臺幣1,000 元。"
+      },
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/80/pta_219110_4408148_27458.pdf",
+        "quote": "凡完成所有競賽規定流程者（包含繳交專題小論文電子檔、海報紙本、短講簡報檔，並於競賽當日全程出席），其保證金將於競賽當日現場退還，或於賽後以郵寄方式辦理退還。"
+      },
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/80/pta_219110_4408148_27458.pdf",
+        "quote": "另，經第一階段小論文審查未通過之隊伍，將以郵寄方式退還全額保證金。"
+      }
+    ]
+  },
+  "prizes": {
+    "text": "高中組：第一名 15,000 元、第二名 10,000 元、第三名 8,000 元、佳作數名各 3,000 元、特別獎數名各 2,000 元；大學組：第一名 20,000 元、第二名 15,000 元、第三名 12,000 元、第四名 10,000 元、第五名 8,000 元、佳作數名各 5,000 元、特別獎數名各 3,000 元；皆附獎狀。全程參與者發參賽證明。",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/80/pta_219110_4408148_27458.pdf",
+        "quote": "第一名：獎金-貳萬元整、獎狀乙張。"
+      },
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/80/pta_219110_4408148_27458.pdf",
+        "quote": "第四名：獎金-壹萬元整、獎狀乙張。"
+      },
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/80/pta_219110_4408148_27458.pdf",
+        "quote": "第五名：獎金-捌仟元整、獎狀乙張。"
+      },
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/80/pta_219110_4408148_27458.pdf",
+        "quote": "佳作獎（數名，依報名情況而定）：獎金-伍仟元整、獎狀乙張。"
+      },
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/80/pta_219110_4408148_27458.pdf",
+        "quote": "第一名：獎金-壹萬伍仟元整、獎狀乙張。"
+      },
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/80/pta_219110_4408148_27458.pdf",
+        "quote": "第二名：獎金-壹萬元整、獎狀乙張。"
+      },
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/80/pta_219110_4408148_27458.pdf",
+        "quote": "第三名：獎金-捌仟元整、獎狀乙張。"
+      },
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/80/pta_219110_4408148_27458.pdf",
+        "quote": "佳作獎（數名，依報名情況而定）：獎金-參仟元整、獎狀乙張。"
+      },
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/80/pta_219110_4408148_27458.pdf",
+        "quote": "特別獎（數名，依報名情況而定）：獎金-貳仟元整、獎狀乙張。"
+      },
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/80/pta_219110_4408148_27458.pdf",
+        "quote": "備註：凡參賽學生全程參與者頒發參賽證明乙紙，該組指導教師頒發指導證明乙紙。"
+      }
+    ]
+  },
+  "ai_policy": {
+    "value": "not_mentioned",
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/80/pta_219110_4408148_27458.pdf"
+      }
+    ]
+  },
+  "links": {
+    "official": "https://www.es.ntnu.edu.tw/index.php/tess-2026/",
+    "rules": [
+      {
+        "title": "2026 全國地球系統科學專題研究大賽簡章",
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/80/pta_219110_4408148_27458.pdf"
+      }
+    ],
+    "registration": "https://forms.gle/4DP6uKp3krYpt3886"
+  },
+  "found_via": [
+    {
+      "name": "彰化高中 競賽公告",
+      "url": "https://www.chsh.chc.edu.tw/p/406-1009-191461,r70.php?Lang=zh-tw"
+    }
+  ],
+  "verification": {
+    "last_verified": "2026-12-01",
+    "method": "single",
+    "unread": [
+      "參賽切結書",
+      "延續性研究作品說明表",
+      "專題小論文參考格式"
+    ],
+    "note": null,
+    "readers": [
+      "claude-opus-5-5"
+    ]
+  },
+  "first_seen": "2026-11-24",
+  "updated": "2026-12-01"
+}

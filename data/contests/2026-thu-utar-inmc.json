@@ -1,0 +1,239 @@
+{
+  "schema": 1,
+  "id": "2026-thu-utar-inmc",
+  "title": "2026 I-NMC 國際聯合數學競賽",
+  "edition": "2026",
+  "summary": "高中生與大學生到東海大學考場，以團隊或個人參加數學筆試競賽。",
+  "organizers": [
+    {
+      "name": "東海大學智慧計算暨應用數學系",
+      "role": "主辦"
+    },
+    {
+      "name": "馬來西亞拉曼大學（UTAR）",
+      "role": "主辦"
+    }
+  ],
+  "categories": [
+    "數學"
+  ],
+  "eligibility": {
+    "levels": [
+      "高中",
+      "大專"
+    ],
+    "division": "mixed",
+    "regions": [
+      "全國"
+    ],
+    "nomination": "none",
+    "team_min": 1,
+    "team_max": 3,
+    "teacher": "unknown",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.tlsh.ylc.edu.tw/2026/04/13/61817/",
+        "quote": "本競賽前身為UTAR全國數學競賽(NMC)，為高中生、準大學生及大學生提供展示數學才能之平台"
+      },
+      {
+        "url": "https://www.math.thu.edu.tw/app/news.php?Sn=1118",
+        "quote": "A：建議16歲以上，16歲以下視爲體驗或挑戰亦照常收取報名費。具備基礎微積分與高中數學能力者較能享受作答過程。"
+      },
+      {
+        "url": "https://www.math.thu.edu.tw/app/news.php?Sn=1118",
+        "quote": "A：不必同校，但 3 位隊員皆需符合參賽資格，並由 1 位隊長統一填寫報名表單及負責後續聯絡事宜。"
+      },
+      {
+        "url": "https://www.tlsh.ylc.edu.tw/2026/04/13/61817/",
+        "quote": "(２)Y檢定 (Theory of Everything)：個人選擇題作答，共20題，畫卡作答，時間1小時，不可使用計算機。"
+      }
+    ]
+  },
+  "dates": [
+    {
+      "kind": "registration_deadline",
+      "label": "線上報名截止（180 人額滿即關閉）",
+      "date": "2026-06-05",
+      "time": null,
+      "original": "即日起 ~ 2026/06/05（180人額滿即關閉）",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.math.thu.edu.tw/app/news.php?Sn=1118",
+          "quote": "即日起 ~ 2026/06/05（180人額滿即關閉）"
+        },
+        {
+          "url": "https://www.tlsh.ylc.edu.tw/2026/04/13/61817/",
+          "quote": "(一)報名期間：即日起至115年6月5日止。"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "繳費截止",
+      "date": "2026-06-05",
+      "time": "12:00",
+      "original": "繳費系統開放後 ~ 2026/06/05 中午12:00",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.math.thu.edu.tw/app/news.php?Sn=1118",
+          "quote": "繳費系統開放後 ~ 2026/06/05 中午12:00"
+        }
+      ]
+    },
+    {
+      "kind": "final_event",
+      "label": "正式競賽",
+      "date": "2026-06-20",
+      "time": "08:00",
+      "original": "115年6月20日(星期六)08:00 ~17:00",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.tlsh.ylc.edu.tw/2026/04/13/61817/",
+          "quote": "(二)活動時間：115年6月20日(星期六)08:00 ~17:00。"
+        },
+        {
+          "url": "https://www.math.thu.edu.tw/app/news.php?Sn=1118",
+          "quote": "2026 年 6 月 20 日 (星期六)"
+        }
+      ]
+    },
+    {
+      "kind": "result_announcement",
+      "label": "現場公布得獎名單並頒獎",
+      "date": "2026-06-20",
+      "time": null,
+      "original": "2026/06/20 (六)",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.math.thu.edu.tw/app/news.php?Sn=1118",
+          "quote": "2026/06/20 (六)"
+        },
+        {
+          "url": "https://www.math.thu.edu.tw/app/news.php?Sn=1118",
+          "quote": "A：所有檢定結束後，將於當天在現場公布得獎名單並舉行頒獎儀式，並於事後公告於東海大學智慧計算暨應用數學系網頁。"
+        }
+      ]
+    }
+  ],
+  "deliverables": [
+    {
+      "stage": "X 檢定（Mathketeers）",
+      "what": "3 人小組作答 9 道開放式問題，1 小時，可使用計算機",
+      "how": "onsite"
+    },
+    {
+      "stage": "Y 檢定（Theory of Everything）",
+      "what": "個人作答 20 道選擇題，畫卡，1 小時，不可使用計算機",
+      "how": "onsite"
+    },
+    {
+      "stage": "Z 檢定（Running Math）",
+      "what": "個人作答速算選擇題，紙本或畫卡，20 分鐘，不可使用計算機",
+      "how": "onsite"
+    }
+  ],
+  "attendance": {
+    "value": "all",
+    "where": "東海大學大智慧科技大樓",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.tlsh.ylc.edu.tw/2026/04/13/61817/",
+        "quote": "(三)活動地點：本校大智慧科技大樓。"
+      },
+      {
+        "url": "https://www.math.thu.edu.tw/app/news.php?Sn=1118",
+        "quote": "馬來西亞 UTAR 全球同步 / 台灣考場：東海大學智慧計算暨應用數學系"
+      }
+    ]
+  },
+  "fee": {
+    "value": "required",
+    "amount": "X 檢定每隊 2,000 元（三人）；Y、Z 檢定每人 1,000 元",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.tlsh.ylc.edu.tw/2026/04/13/61817/",
+        "quote": "(一) X檢定：每隊2,000元(每隊三人）。"
+      },
+      {
+        "url": "https://www.tlsh.ylc.edu.tw/2026/04/13/61817/",
+        "quote": "(二) Y檢定與Z檢定：每人1,000元。"
+      }
+    ]
+  },
+  "prizes": {
+    "text": "各檢定前三名獲獎金：X 檢定第一名 10,000 元、第二名 5,000 元、第三名 3,000 元；Y、Z 檢定第一名 5,000 元、第二名 3,000 元、第三名 2,000 元。成績達前 25% 者獲優勝獎狀，參賽者可獲參賽證明。",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.tlsh.ylc.edu.tw/2026/04/13/61817/",
+        "quote": "１、X檢定：第一名 新臺幣(以下同)10,000元，第二名5,000元，第三名 3,000元，成績達前25% (Q1) 之參賽者，均獲頒優勝獎狀乙紙。"
+      },
+      {
+        "url": "https://www.tlsh.ylc.edu.tw/2026/04/13/61817/",
+        "quote": "２、Y檢定：第一名 5,000元，第二名 3,000元，第三名2,000元，成績達前25% (Q1) 之參賽者，均獲頒優勝獎狀乙紙。"
+      },
+      {
+        "url": "https://www.tlsh.ylc.edu.tw/2026/04/13/61817/",
+        "quote": "３、Z檢定：第一名 5,000元，第二名 3,000元，第三名2,000元，成績達前 25% (Q1) 之參賽者，均獲頒優勝獎狀乙紙。"
+      },
+      {
+        "url": "https://www.tlsh.ylc.edu.tw/2026/04/13/61817/",
+        "quote": "參賽者將可獲得參賽證明，且在各檢定類別中取得前三名者，將獲頒獎狀與獎金。"
+      },
+      {
+        "url": "https://www.math.thu.edu.tw/app/news.php?Sn=1118",
+        "quote": "將頒發獎盃與獎金給在類別中取得前三名的參賽者。"
+      }
+    ]
+  },
+  "ai_policy": {
+    "value": "not_mentioned",
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://www.tlsh.ylc.edu.tw/2026/04/13/61817/"
+      },
+      {
+        "url": "https://www.math.thu.edu.tw/app/news.php?Sn=1118"
+      },
+      {
+        "url": "https://drive.google.com/file/d/1ic3-5jpVt9_OsbFI375_A5dQsqrCavfi/view?usp=sharing"
+      }
+    ]
+  },
+  "links": {
+    "official": "https://www.math.thu.edu.tw/app/news.php?Sn=1118",
+    "rules": [
+      {
+        "title": "競賽海報",
+        "url": "https://drive.google.com/file/d/1ic3-5jpVt9_OsbFI375_A5dQsqrCavfi/view?usp=sharing"
+      }
+    ],
+    "registration": "https://forms.gle/6JQjj4kQwMAVrpPF9"
+  },
+  "found_via": [
+    {
+      "name": "斗六高中 營隊研習競賽",
+      "url": "https://www.tlsh.ylc.edu.tw/2026/04/13/61817/"
+    }
+  ],
+  "verification": {
+    "last_verified": "2026-12-01",
+    "method": "single",
+    "unread": [],
+    "note": null,
+    "readers": [
+      "claude-opus-5-5"
+    ]
+  },
+  "first_seen": "2026-11-24",
+  "updated": "2026-12-01",
+  "conflict": "斗六高中轉載的競賽公告寫 Z 檢定共 100 題，東海大學競賽頁與競賽海報寫個人 200 題速算。兩份文件所列報名表單連結也不同：轉載公告為 forms.gle/wFTyM984vpYjJfdr7，東海大學競賽頁為 forms.gle/6JQjj4kQwMAVrpPF9。"
+}

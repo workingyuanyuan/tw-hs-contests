@@ -1,0 +1,238 @@
+{
+  "schema": 1,
+  "id": "2026-hdut-cycling-itinerary-design",
+  "title": "2026全國自行車遊程規劃設計競賽",
+  "edition": "2026",
+  "summary": "高中職與大專學生 1 至 4 人由指導老師帶領，規劃從新北市出發的自行車一日遊程並提出企劃。",
+  "organizers": [
+    {
+      "name": "宏國德霖科技大學",
+      "role": "主辦"
+    },
+    {
+      "name": "宏國德霖科技大學休閒事業管理系",
+      "role": "承辦"
+    },
+    {
+      "name": "春風旅行社",
+      "role": "指導"
+    }
+  ],
+  "categories": [
+    "餐旅",
+    "創業與企劃"
+  ],
+  "eligibility": {
+    "levels": [
+      "高中",
+      "高職",
+      "五專",
+      "大專"
+    ],
+    "division": "separate",
+    "regions": [
+      "全國"
+    ],
+    "nomination": "none",
+    "team_min": 1,
+    "team_max": 4,
+    "teacher": "required",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://lbm.hdut.edu.tw/wp-content/uploads/2026/09/2026全國自行車遊程規劃設計競賽簡章.pdf",
+        "quote": "大專校院組：國內大專校院，五專部(四、五年級)之在校學生。"
+      },
+      {
+        "url": "https://lbm.hdut.edu.tw/wp-content/uploads/2026/09/2026全國自行車遊程規劃設計競賽簡章.pdf",
+        "quote": "高中職組：國內高中職學校，五專部(一、二、三年級)之在校學生。"
+      },
+      {
+        "url": "https://lbm.hdut.edu.tw/wp-content/uploads/2026/09/2026全國自行車遊程規劃設計競賽簡章.pdf",
+        "quote": "參賽學校報名之組別，每隊以1 名指導老師及1-4 名參賽學生為主。"
+      },
+      {
+        "url": "https://lbm.hdut.edu.tw/wp-content/uploads/2026/09/2026全國自行車遊程規劃設計競賽簡章.pdf",
+        "quote": "各學校參賽組數不限，每組至多4 名參賽學生，不超過1 位指導老師為原則。"
+      }
+    ]
+  },
+  "dates": [
+    {
+      "kind": "registration_deadline",
+      "label": "線上報名截止",
+      "date": "2026-11-13",
+      "time": "17:00",
+      "original": "115 年11 月13 日(五)17:00 截止",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://lbm.hdut.edu.tw/wp-content/uploads/2026/09/2026全國自行車遊程規劃設計競賽簡章.pdf",
+          "quote": "報名截止：115 年11 月13 日(五)17:00 截止（以上傳日期為憑）"
+        }
+      ]
+    },
+    {
+      "kind": "submission_deadline",
+      "label": "初賽作品繳件截止",
+      "date": "2026-11-13",
+      "time": "17:00",
+      "original": "115 年11 月13 日(五)17:00 截止",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://lbm.hdut.edu.tw/wp-content/uploads/2026/09/2026全國自行車遊程規劃設計競賽簡章.pdf",
+          "quote": "作品繳件日期：115 年11 月13 日(五)17:00 截止，報名及繳交上傳檔案至報名系統"
+        }
+      ]
+    },
+    {
+      "kind": "shortlist_announcement",
+      "label": "公布入選決賽名單",
+      "date": "2026-11-17",
+      "time": "17:00",
+      "original": "115 年11 月17 日(二)下午17:00 時",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://lbm.hdut.edu.tw/wp-content/uploads/2026/09/2026全國自行車遊程規劃設計競賽簡章.pdf",
+          "quote": "初賽審查結果於115 年11 月17 日(二)下午17:00 時於宏國德霖科技大學休閒事業管理系網站(https://lbm.hdut.edu.tw/news-update/ )公布入選決賽名單。"
+        }
+      ]
+    },
+    {
+      "kind": "submission_deadline",
+      "label": "入圍決賽隊伍 PPT 簡報電子檔繳交截止",
+      "date": "2026-11-23",
+      "time": null,
+      "original": "115 年11 月23 日(一)為止",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://lbm.hdut.edu.tw/wp-content/uploads/2026/09/2026全國自行車遊程規劃設計競賽簡章.pdf",
+          "quote": "決賽採繳交PPT 簡報檔案方式進行，PPT 簡報電子檔繳交期限：115 年11 月23 日(一)為止"
+        }
+      ]
+    },
+    {
+      "kind": "final_event",
+      "label": "決賽評比",
+      "date": "2026-11-26",
+      "time": "08:40",
+      "original": "115 年11 月26 日(四)上午8:40 至下午4：30",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://lbm.hdut.edu.tw/wp-content/uploads/2026/09/2026全國自行車遊程規劃設計競賽簡章.pdf",
+          "quote": "時間：115 年11 月26 日(四)上午8:40 至下午4：30"
+        }
+      ]
+    },
+    {
+      "kind": "result_announcement",
+      "label": "頒獎並公布得獎名單",
+      "date": "2026-11-26",
+      "time": null,
+      "original": "115 年11 月26 日(四)",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://lbm.hdut.edu.tw/wp-content/uploads/2026/09/2026全國自行車遊程規劃設計競賽簡章.pdf",
+          "quote": "頒獎日期：115 年11 月26 日(四)，於宏國德霖科技大學休閒事業管理系網站(https://lbm.hdut.edu.tw/news-update/ )公布得獎名單。"
+        }
+      ]
+    }
+  ],
+  "deliverables": [
+    {
+      "stage": "初賽",
+      "what": "20 頁以內（不含封面與底頁）的「旅遊服務建議書」，以 Word 製作，與參賽聲明書、學生證件合併為一個 PDF（上限 10MB）上傳",
+      "how": "online"
+    },
+    {
+      "stage": "決賽（入圍隊伍）",
+      "what": "30 頁以內的遊程設計 PPT 簡報電子檔，以 email 繳交",
+      "how": "online"
+    }
+  ],
+  "attendance": {
+    "value": "finalists",
+    "where": "宏國德霖科技大學會展館二樓 201 教室",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://lbm.hdut.edu.tw/wp-content/uploads/2026/09/2026全國自行車遊程規劃設計競賽簡章.pdf",
+        "quote": "時間：115 年11 月26 日(四)上午8:40 至下午4：30"
+      },
+      {
+        "url": "https://lbm.hdut.edu.tw/wp-content/uploads/2026/11/2026全國自行車遊程規劃設計競賽入決賽公告名單.pdf.pdf",
+        "quote": "決賽地點: 宏國德霖科技大學 會展館二樓-201教室"
+      }
+    ]
+  },
+  "fee": {
+    "value": "none",
+    "amount": null,
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://lbm.hdut.edu.tw/wp-content/uploads/2026/09/2026全國自行車遊程規劃設計競賽簡章.pdf"
+      }
+    ]
+  },
+  "prizes": {
+    "text": "大專組與高中職組分別頒發：特金獎、金牌獎、銀牌獎、銅牌獎各頒獎牌一只與獎狀一紙，優選若干名頒獎狀一紙。",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://lbm.hdut.edu.tw/wp-content/uploads/2026/09/2026全國自行車遊程規劃設計競賽簡章.pdf",
+        "quote": "特金獎：獎牌乙只、獎狀ㄧ紙。"
+      },
+      {
+        "url": "https://lbm.hdut.edu.tw/wp-content/uploads/2026/09/2026全國自行車遊程規劃設計競賽簡章.pdf",
+        "quote": "銅牌獎：獎牌乙只、獎狀ㄧ紙。"
+      },
+      {
+        "url": "https://lbm.hdut.edu.tw/wp-content/uploads/2026/09/2026全國自行車遊程規劃設計競賽簡章.pdf",
+        "quote": "優 選：若干名，獎狀ㄧ紙。"
+      }
+    ]
+  },
+  "ai_policy": {
+    "value": "not_mentioned",
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://lbm.hdut.edu.tw/wp-content/uploads/2026/09/2026全國自行車遊程規劃設計競賽簡章.pdf"
+      }
+    ]
+  },
+  "links": {
+    "official": "https://lbm.hdut.edu.tw/2026/09/17/2026%e5%85%a8%e5%9c%8b%e8%87%aa%e8%a1%8c%e8%bb%8a%e9%81%8a%e7%a8%8b%e8%a6%8f%e5%8a%83%e8%a8%ad%e8%a8%88%e7%ab%b6%e8%b3%bd/",
+    "rules": [
+      {
+        "title": "2026全國自行車遊程規劃設計競賽簡章",
+        "url": "https://lbm.hdut.edu.tw/wp-content/uploads/2026/09/2026全國自行車遊程規劃設計競賽簡章.pdf"
+      }
+    ],
+    "registration": "https://forms.gle/hhWCpESYEw8Jq6rN7"
+  },
+  "found_via": [
+    {
+      "name": "西松高中 校外競賽公告",
+      "url": "https://www.hssh.tp.edu.tw/p/405-1000-52293,c540.php"
+    }
+  ],
+  "verification": {
+    "last_verified": "2026-12-01",
+    "method": "single",
+    "unread": [],
+    "note": null,
+    "readers": [
+      "claude-opus-5-5"
+    ]
+  },
+  "first_seen": "2026-11-25",
+  "updated": "2026-12-01",
+  "conflict": "簡章「活動日期及報名方式」一節先寫決賽 PPT 簡報電子檔繳交期限為 115 年 11 月 23 日，同節後文又寫入圍決賽團隊的 PPT 簡報電子檔繳交期限為 115 年 11 月 26 日。"
+}

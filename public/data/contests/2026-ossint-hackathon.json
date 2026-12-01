@@ -1,0 +1,286 @@
+{
+  "schema": 1,
+  "id": "2026-ossint-hackathon",
+  "title": "2026 開源空間資訊於國家韌性應用黑客松競賽（OSSInt 2026）",
+  "edition": "2026",
+  "summary": "高中職以上具中華民國國籍者組隊，整合空間資訊與開放資料提出國家韌性應用提案並做出實作成品。",
+  "organizers": [
+    {
+      "name": "國家科學及技術委員會",
+      "role": "指導"
+    },
+    {
+      "name": "國家太空中心",
+      "role": "主辦"
+    },
+    {
+      "name": "太空資訊智慧化研究中心",
+      "role": "承辦"
+    },
+    {
+      "name": "自然科學及永續研究推展中心",
+      "role": "承辦"
+    },
+    {
+      "name": "國家實驗研究院國家高速網路與計算中心",
+      "role": "協辦"
+    }
+  ],
+  "categories": [
+    "資訊與 AI"
+  ],
+  "eligibility": {
+    "levels": [
+      "高中",
+      "高職",
+      "五專",
+      "大專",
+      "社會人士"
+    ],
+    "division": "mixed",
+    "regions": [
+      "全國"
+    ],
+    "nomination": "none",
+    "team_min": null,
+    "team_max": 10,
+    "teacher": "unknown",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://ossinthackathon.org/",
+        "quote": "不限領域：凡高中職(含)以上具中華民國國籍之學界、產業界、政府單位、獨立開發者均應以個人名義參賽。"
+      },
+      {
+        "url": "https://ossinthackathon.org/",
+        "quote": "團隊規模：每隊人數上限 10 人，須指派 1 名代表人擔任連絡人。"
+      }
+    ]
+  },
+  "dates": [
+    {
+      "kind": "other",
+      "label": "線上說明會暨基礎培力課程",
+      "date": "2026-07-29",
+      "time": "13:30",
+      "original": "2026.7.29，13:30",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://ossinthackathon.org/",
+          "quote": "將於 2026.7.29(三) 13:30 以線上直播形式舉辦，直播頻道：OSSInt Hackathon 2026。"
+        }
+      ]
+    },
+    {
+      "kind": "registration_deadline",
+      "label": "線上報名暨提案徵件截止",
+      "date": "2026-09-10",
+      "time": "23:59",
+      "original": "115 年 9 月 10 日 23：59",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://ossinthackathon.org/",
+          "quote": "截止時限：115 年 6 月 30 日至 115 年 9 月 10 日 23：59 (UTC+8) (以報名系統時間為主）開放提案徵件。"
+        }
+      ]
+    },
+    {
+      "kind": "shortlist_announcement",
+      "label": "初選結果公告（決選入選團隊名單）",
+      "date": "2026-09-21",
+      "time": null,
+      "original": "115年9月21日",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27509/2026%E9%96%8B%E6%BA%90%E7%A9%BA%E9%96%93%E8%B3%87%E8%A8%8A%E6%96%BC%E5%9C%8B%E5%AE%B6%E9%9F%8C%E6%80%A7%E6%87%89%E7%94%A8%E9%BB%91%E5%AE%A2%E6%9D%BE%E7%AB%B6%E8%B3%BD.pdf",
+          "quote": "(三)初選結果公告： 115年9月21日"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "決選入選隊伍專家輔導期結束",
+      "date": "2026-11-06",
+      "time": null,
+      "original": "115年9月22日至11月6日",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27509/2026%E9%96%8B%E6%BA%90%E7%A9%BA%E9%96%93%E8%B3%87%E8%A8%8A%E6%96%BC%E5%9C%8B%E5%AE%B6%E9%9F%8C%E6%80%A7%E6%87%89%E7%94%A8%E9%BB%91%E5%AE%A2%E6%9D%BE%E7%AB%B6%E8%B3%BD.pdf",
+          "quote": "(四)專家輔導期： 115年9月22日至11月6日"
+        }
+      ]
+    },
+    {
+      "kind": "final_event",
+      "label": "決賽（成果展示與決選發表）",
+      "date": "2026-11-08",
+      "time": null,
+      "original": "11/8 決賽",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://ossinthackathon.org/",
+          "quote": "11/8 決賽，11/9 公布成績暨頒獎典禮"
+        }
+      ]
+    },
+    {
+      "kind": "result_announcement",
+      "label": "公布成績暨頒獎典禮",
+      "date": "2026-11-09",
+      "time": null,
+      "original": "11/9 公布成績暨頒獎典禮",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://ossinthackathon.org/",
+          "quote": "11/8 決賽，11/9 公布成績暨頒獎典禮"
+        }
+      ]
+    }
+  ],
+  "deliverables": [
+    {
+      "stage": "初選書面審查",
+      "what": "簡報（限 15 頁）與完整提案構想書，含提案目標、設計構想、可行性分析與預期效益",
+      "how": "online"
+    },
+    {
+      "stage": "決選（入選隊伍）",
+      "what": "口頭簡報發表、問題答詢與成品操作展示",
+      "how": "onsite"
+    }
+  ],
+  "attendance": {
+    "value": "finalists",
+    "where": "臺灣太空國際年會（TASTI）期間",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://ossinthackathon.org/",
+        "quote": "現場簡報發表與成品操作展示皆採實體進行，確切時間與地點由官網另行公告。"
+      },
+      {
+        "url": "https://www.mlaivs.mlc.edu.tw/ischool/public/news_view/show.php?nid=25929",
+        "quote": "七、決選發表與頒獎：115年11月8日至11月11日（於TASTI 年會期間舉行）。"
+      }
+    ]
+  },
+  "fee": {
+    "value": "none",
+    "amount": null,
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://ossinthackathon.org/"
+      }
+    ]
+  },
+  "prizes": {
+    "text": "特優獎 1 隊新臺幣 300,000 元、優良獎 2 隊各 50,000 元，皆附團隊獎盃 1 座與成員個人獎狀；佳作獎若干隊各 20,000 元及成員個人獎狀；入選團隊每位成員獲紀念品 1 份。",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.mlaivs.mlc.edu.tw/ischool/public/news_view/show.php?nid=25929",
+        "quote": "三、特優獎團隊將獨得新臺幣30萬元，另設有優良獎 2 組（每隊5萬元）及佳作獎若干組（每隊2萬元），並頒獎團隊獎盃與個人獎狀。"
+      },
+      {
+        "url": "https://ossinthackathon.org/",
+        "quote": "團隊獎盃 1 座 ＋ 團隊成員個人獎狀 1 紙"
+      },
+      {
+        "url": "https://ossinthackathon.org/",
+        "quote": "每隊成員個人獎狀 1 紙"
+      },
+      {
+        "url": "https://ossinthackathon.org/",
+        "quote": "每隊成員贈送專屬紀念品 1 份。"
+      }
+    ]
+  },
+  "ai_policy": {
+    "value": "restricted",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://ossinthackathon.org/",
+        "quote": "參賽團隊提案內容 AI 工具使用規範，需符合「行政院及所屬機關（構）使用生成式 AI 參考指引」之規定。"
+      },
+      {
+        "url": "https://ossinthackathon.org/",
+        "quote": "聲明與揭露：提案階段須聲明是否使用 AI 工具，並詳實說明使用工具名稱、使用功能及目的與範圍。"
+      }
+    ]
+  },
+  "links": {
+    "official": "https://ossinthackathon.org/",
+    "rules": [],
+    "registration": "https://gomeeting.spec.ntu.edu.tw/course-detail108.htm"
+  },
+  "found_via": [
+    {
+      "name": "苗栗高中 學生校外營隊、活動、比賽",
+      "url": "https://www.mlsh.mlc.edu.tw/ischool/public/news_view/show.php?nid=27509"
+    },
+    {
+      "name": "苗栗農工 處室公告",
+      "url": "https://www.mlaivs.mlc.edu.tw/ischool/public/news_view/show.php?nid=25929"
+    },
+    {
+      "name": "新竹高商 消息公佈欄",
+      "url": "https://www.hccvs.hc.edu.tw/ischool/public/news_view/show.php?nid=26035"
+    },
+    {
+      "name": "新竹女中 活動研習",
+      "url": "https://www.hgsh.hc.edu.tw/news/2026%e9%96%8b%e6%ba%90%e7%a9%ba%e9%96%93%e8%b3%87%e8%a8%8a%e6%96%bc%e5%9c%8b%e5%ae%b6%e9%9f%8c%e6%80%a7%e6%87%89%e7%94%a8%e9%bb%91%e5%ae%a2%e6%9d%be%e7%ab%b6%e8%b3%bdossint-2026/"
+    },
+    {
+      "name": "鳳新高中 營隊競賽",
+      "url": "https://www.fhsh.khc.edu.tw/aa/news-aa/20260715/44615"
+    },
+    {
+      "name": "成功高中 活動競賽",
+      "url": "https://www.cksh.tp.edu.tw/news/%e3%80%90%e8%bd%89%e7%9f%a5%e3%80%91%e5%9c%8b%e7%ab%8b%e8%87%ba%e7%81%a3%e5%a4%a7%e5%ad%b8%e9%96%8b%e6%ba%90%e7%a9%ba%e9%96%93%e8%b3%87%e8%a8%8a%e6%96%bc%e5%9c%8b%e5%ae%b6%e9%9f%8c%e6%80%a7%e6%87%89/"
+    },
+    {
+      "name": "南投高中 最新消息",
+      "url": "https://www.ntsh.ntct.edu.tw/ischool/public/news_view/show.php?nid=22305"
+    },
+    {
+      "name": "潮州高中 學生課外活動",
+      "url": "https://www.ccsh.ptc.edu.tw/data.php?id=18703&tpl=27"
+    },
+    {
+      "name": "成功高中 活動競賽",
+      "url": "https://www.cksh.tp.edu.tw/news/%e3%80%90%e8%bd%89%e7%9f%a5%e3%80%912026%e9%96%8b%e6%ba%90%e7%a9%ba%e9%96%93%e8%b3%87%e8%a8%8a%e6%96%bc%e5%9c%8b%e5%ae%b6%e9%9f%8c%e6%80%a7%e6%87%89%e7%94%a8%e9%bb%91%e5%ae%a2%e6%9d%be%e7%ab%b6/"
+    },
+    {
+      "name": "苗栗農工 處室公告",
+      "url": "https://www.mlaivs.mlc.edu.tw/ischool/public/news_view/show.php?nid=25849"
+    },
+    {
+      "name": "南投高中 最新消息",
+      "url": "https://www.ntsh.ntct.edu.tw/ischool/public/news_view/show.php?nid=22289"
+    }
+  ],
+  "verification": {
+    "last_verified": "2026-12-01",
+    "method": "single",
+    "unread": [
+      "國家太空中心函附件宣傳海報（0001910_OSSInt2026Poster.jpg）"
+    ],
+    "note": null,
+    "readers": [
+      "claude-opus-5-5"
+    ]
+  },
+  "first_seen": "2026-11-24",
+  "updated": "2026-12-01",
+  "level": "checked",
+  "url": "https://yuanaruru.com/tw-hs-contests/contests/2026-ossint-hackathon/",
+  "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2026-ossint-hackathon.md"
+}

@@ -1,0 +1,146 @@
+{
+  "schema": 1,
+  "id": "2026-trpec-new-literature-writing",
+  "title": "2026第2屆臺灣新文學獎全國語文寫作競賽",
+  "edition": "第2屆",
+  "summary": "國小、國中、高中職學生分組參加全國語文寫作競賽，繳交寫作作品。",
+  "organizers": [
+    {
+      "name": "臺灣探究與實作教育學會",
+      "role": "主辦"
+    }
+  ],
+  "categories": [
+    "語文與寫作"
+  ],
+  "eligibility": {
+    "levels": [
+      "國小",
+      "國中",
+      "高中",
+      "高職"
+    ],
+    "division": "separate",
+    "regions": [
+      "全國"
+    ],
+    "nomination": "none",
+    "team_min": null,
+    "team_max": null,
+    "teacher": "unknown",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.tlsh.ylc.edu.tw/2026/01/20/59696/",
+        "quote": "參賽組別(1)國小組、(2)國中組、(3)高中職組(含重考生)"
+      },
+      {
+        "url": "https://www.tlsh.ylc.edu.tw/2026/01/20/59696/",
+        "quote": "請於115年5月3日(日)晚上12點前完成網路報名及繳交報名費即得參賽資格。"
+      }
+    ]
+  },
+  "dates": [
+    {
+      "kind": "registration_deadline",
+      "label": "網路報名及繳交報名費截止",
+      "date": "2026-05-03",
+      "time": null,
+      "original": "115年5月3日(星期日)截止",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.tlsh.ylc.edu.tw/2026/01/20/59696/",
+          "quote": "報名時間: 即日起〜115年5月3日(星期日)截止"
+        },
+        {
+          "url": "https://www.tlsh.ylc.edu.tw/2026/01/20/59696/",
+          "quote": "請於115年5月3日(日)晚上12點前完成網路報名及繳交報名費即得參賽資格。"
+        }
+      ]
+    },
+    {
+      "kind": "final_event",
+      "label": "線上競賽",
+      "date": "2026-05-17",
+      "time": "10:00",
+      "original": "115年5月17日(星期日)上午10:00~12:00",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.tlsh.ylc.edu.tw/2026/01/20/59696/",
+          "quote": "比賽時間：115年5月17日(星期日)上午10:00~12:00，共計2小時。"
+        }
+      ]
+    }
+  ],
+  "deliverables": [
+    {
+      "stage": "比賽",
+      "what": "限時 2 小時線上作答寫作，須具備基本電腦操作及打字能力",
+      "how": "online"
+    }
+  ],
+  "attendance": {
+    "value": "all",
+    "where": "線上",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.tlsh.ylc.edu.tw/2026/01/20/59696/",
+        "quote": "比賽方式:線上競賽（須具備基本電腦操作及打字能力）"
+      },
+      {
+        "url": "https://www.tlsh.ylc.edu.tw/2026/01/20/59696/",
+        "quote": "比賽時間：115年5月17日(星期日)上午10:00~12:00，共計2小時。"
+      }
+    ]
+  },
+  "fee": {
+    "value": "required",
+    "amount": "380元，報名完成之後不予退費",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.tlsh.ylc.edu.tw/2026/01/20/59696/",
+        "quote": "競賽規定：報名費用380元"
+      },
+      {
+        "url": "https://www.tlsh.ylc.edu.tw/2026/01/20/59696/",
+        "quote": "（請注意：報名完成之後，不予退費。報名前請自行評估確認。）"
+      }
+    ]
+  },
+  "prizes": {
+    "text": null,
+    "basis": "unread",
+    "evidence": []
+  },
+  "ai_policy": {
+    "value": "unknown",
+    "basis": "unread",
+    "evidence": []
+  },
+  "links": {
+    "official": null,
+    "rules": [],
+    "registration": "https://trpec.com.tw/"
+  },
+  "found_via": [
+    {
+      "name": "斗六高中 營隊研習競賽",
+      "url": "https://www.tlsh.ylc.edu.tw/2026/01/20/59696/"
+    }
+  ],
+  "verification": {
+    "last_verified": "2026-12-01",
+    "method": "single",
+    "unread": [],
+    "note": null,
+    "readers": [
+      "claude-opus-5-5"
+    ]
+  },
+  "first_seen": "2026-11-24",
+  "updated": "2026-12-01"
+}

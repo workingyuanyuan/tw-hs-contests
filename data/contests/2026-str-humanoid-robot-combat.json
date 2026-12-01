@@ -1,0 +1,191 @@
+{
+  "schema": 1,
+  "id": "2026-str-humanoid-robot-combat",
+  "title": "2026 STR賽創爾國際人型機器人競技",
+  "edition": "2026",
+  "summary": "參賽隊伍帶人型機器人參加輕量級（1.2 公斤以下）或重量級（4 公斤以下）擂台格鬥賽。",
+  "organizers": [
+    {
+      "name": "賽創爾機器人競技有限公司",
+      "role": "主辦"
+    },
+    {
+      "name": "GTA ROBOTICS",
+      "role": "協辦"
+    }
+  ],
+  "categories": [
+    "工程與製造",
+    "資訊與 AI"
+  ],
+  "eligibility": {
+    "levels": [],
+    "division": "mixed",
+    "regions": [
+      "全國"
+    ],
+    "nomination": "none",
+    "team_min": null,
+    "team_max": null,
+    "teacher": "unknown",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://bhuntr.com/tw/competitions/c8j7ay34z3c8c4p558",
+        "quote": "邀請國內外學校、研究團隊、科技企業及機器人愛好者共同參與，透過實戰競技展現人型機器人的技術實力。"
+      },
+      {
+        "url": "https://bhuntr.com/tw/competitions/c8j7ay34z3c8c4p558",
+        "quote": "報名方式表單填寫 : https://forms.gle/vuZw99xCkQnKCmSA6"
+      }
+    ]
+  },
+  "dates": [],
+  "deliverables": [
+    {
+      "stage": "報名",
+      "what": "填寫報名表單並匯款報名費",
+      "how": "online"
+    },
+    {
+      "stage": "自創必殺技審查（選擇性）",
+      "what": "賽前會議前 5 天上傳自創必殺技的完整影片",
+      "how": "online"
+    },
+    {
+      "stage": "檢錄",
+      "what": "人型機器人（含備用機）與賽場上使用的全部電池，檢查電池、外觀、重量、手長、腳底板與重心",
+      "how": "onsite"
+    },
+    {
+      "stage": "重量級預賽",
+      "what": "1 分鐘角錐擊倒計時賽，依分數與時間排名",
+      "how": "onsite"
+    },
+    {
+      "stage": "重量級複賽、決賽",
+      "what": "三隊組成聯盟進行 3v3 聯盟對抗格鬥賽，另有大亂鬥",
+      "how": "onsite"
+    },
+    {
+      "stage": "輕量級複賽",
+      "what": "單淘汰制格鬥賽，單場 3 分鐘、5 分制",
+      "how": "onsite"
+    }
+  ],
+  "attendance": {
+    "value": "all",
+    "where": null,
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://cdn.bountyhunter.co/file-presign/5c900a39-4c3a-4305-bc18-dd81ab669a72.pdf?dl=2026%E8%B3%BD%E5%89%B5%E7%88%BE%E5%9C%8B%E9%9A%9B%E4%BA%BA%E5%9E%8B%E6%A9%9F%E5%99%A8%E4%BA%BA%E9%87%8D%E9%87%8F%E7%B4%9A%E6%A0%BC%E9%AC%A5%E6%93%82%E5%8F%B0%E8%B3%BD-%E6%AF%94%E8%B3%BD%E8%A6%8F%E5%89%87(261105).pdf",
+        "quote": "選手前來檢錄時，需攜帶人型機器人(備用機)以及賽場上所需使用到的全部電池都需帶來做檢測。"
+      },
+      {
+        "url": "https://cdn.bountyhunter.co/file-presign/5c900a39-4c3a-4305-bc18-dd81ab669a72.pdf?dl=2026%E8%B3%BD%E5%89%B5%E7%88%BE%E5%9C%8B%E9%9A%9B%E4%BA%BA%E5%9E%8B%E6%A9%9F%E5%99%A8%E4%BA%BA%E9%87%8D%E9%87%8F%E7%B4%9A%E6%A0%BC%E9%AC%A5%E6%93%82%E5%8F%B0%E8%B3%BD-%E6%AF%94%E8%B3%BD%E8%A6%8F%E5%89%87(261105).pdf",
+        "quote": "5-2-3. 選手在操作時不可以離開位置，以免干涉到其他選手。"
+      }
+    ]
+  },
+  "fee": {
+    "value": "required",
+    "amount": "每項新臺幣 1,500 元（報名費 1,000 元＋獎金池 500 元）；重量級、輕量級同時報名兩項 3,000 元",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://bhuntr.com/tw/competitions/c8j7ay34z3c8c4p558",
+        "quote": "報名費用：每項新臺幣 1,500 元- 報名費：1,000 元 + 獎金池：500 元- 重量級/輕量級 同時報名兩項：3,000 元"
+      },
+      {
+        "url": "https://cdn.bountyhunter.co/file-presign/5c900a39-4c3a-4305-bc18-dd81ab669a72.pdf?dl=2026%E8%B3%BD%E5%89%B5%E7%88%BE%E5%9C%8B%E9%9A%9B%E4%BA%BA%E5%9E%8B%E6%A9%9F%E5%99%A8%E4%BA%BA%E9%87%8D%E9%87%8F%E7%B4%9A%E6%A0%BC%E9%AC%A5%E6%93%82%E5%8F%B0%E8%B3%BD-%E6%AF%94%E8%B3%BD%E8%A6%8F%E5%89%87(261105).pdf",
+        "quote": "本競賽項目，每隊報名費用: 新台幣1,500元整(包含獎金)。"
+      }
+    ]
+  },
+  "prizes": {
+    "text": "重量級：冠軍、亞軍、季軍、殿軍及佳作（第五至第八名）發給指導老師及選手獎狀電子檔，排列名次隊伍另得獎盃一座；獎金由每隊 500 元累積，冠軍 50%、亞軍 25%、季軍 10%、殿軍 5%，大亂鬥冠軍 2 名各 10%；另有企業贊助獎項。輕量級：冠軍、亞軍、季軍，獎金冠軍 50%、亞軍 35%、季軍 25%。年度積分結算頒發年度冠亞季軍。",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://cdn.bountyhunter.co/file-presign/5c900a39-4c3a-4305-bc18-dd81ab669a72.pdf?dl=2026%E8%B3%BD%E5%89%B5%E7%88%BE%E5%9C%8B%E9%9A%9B%E4%BA%BA%E5%9E%8B%E6%A9%9F%E5%99%A8%E4%BA%BA%E9%87%8D%E9%87%8F%E7%B4%9A%E6%A0%BC%E9%AC%A5%E6%93%82%E5%8F%B0%E8%B3%BD-%E6%AF%94%E8%B3%BD%E8%A6%8F%E5%89%87(261105).pdf",
+        "quote": "1.獲得排列名次及佳作的隊伍依本大賽辦法發給指導老師及選手獎狀電子檔進行下載，並提供排列名次的獲獎隊伍一座獎盃。"
+      },
+      {
+        "url": "https://cdn.bountyhunter.co/file-presign/5c900a39-4c3a-4305-bc18-dd81ab669a72.pdf?dl=2026%E8%B3%BD%E5%89%B5%E7%88%BE%E5%9C%8B%E9%9A%9B%E4%BA%BA%E5%9E%8B%E6%A9%9F%E5%99%A8%E4%BA%BA%E9%87%8D%E9%87%8F%E7%B4%9A%E6%A0%BC%E9%AC%A5%E6%93%82%E5%8F%B0%E8%B3%BD-%E6%AF%94%E8%B3%BD%E8%A6%8F%E5%89%87(261105).pdf",
+        "quote": "1. 冠軍/亞軍/季軍/殿軍/佳作(第五名、第六名、第七名、第八名)"
+      },
+      {
+        "url": "https://cdn.bountyhunter.co/file-presign/5c900a39-4c3a-4305-bc18-dd81ab669a72.pdf?dl=2026%E8%B3%BD%E5%89%B5%E7%88%BE%E5%9C%8B%E9%9A%9B%E4%BA%BA%E5%9E%8B%E6%A9%9F%E5%99%A8%E4%BA%BA%E9%87%8D%E9%87%8F%E7%B4%9A%E6%A0%BC%E9%AC%A5%E6%93%82%E5%8F%B0%E8%B3%BD-%E6%AF%94%E8%B3%BD%E8%A6%8F%E5%89%87(261105).pdf",
+        "quote": "2. 企業贊助獎項(例:台灣三住MISUMI 特別賞、起點設計最強單挑王等)"
+      },
+      {
+        "url": "https://cdn.bountyhunter.co/file-presign/5c900a39-4c3a-4305-bc18-dd81ab669a72.pdf?dl=2026%E8%B3%BD%E5%89%B5%E7%88%BE%E5%9C%8B%E9%9A%9B%E4%BA%BA%E5%9E%8B%E6%A9%9F%E5%99%A8%E4%BA%BA%E9%87%8D%E9%87%8F%E7%B4%9A%E6%A0%BC%E9%AC%A5%E6%93%82%E5%8F%B0%E8%B3%BD-%E6%AF%94%E8%B3%BD%E8%A6%8F%E5%89%87(261105).pdf",
+        "quote": "格鬥賽: 獎金分配 冠軍: 總獎金x50% 亞軍: 總獎金x25% 季軍: 總獎金x10% 殿軍: 總獎金x5%"
+      },
+      {
+        "url": "https://cdn.bountyhunter.co/file-presign/5c900a39-4c3a-4305-bc18-dd81ab669a72.pdf?dl=2026%E8%B3%BD%E5%89%B5%E7%88%BE%E5%9C%8B%E9%9A%9B%E4%BA%BA%E5%9E%8B%E6%A9%9F%E5%99%A8%E4%BA%BA%E9%87%8D%E9%87%8F%E7%B4%9A%E6%A0%BC%E9%AC%A5%E6%93%82%E5%8F%B0%E8%B3%BD-%E6%AF%94%E8%B3%BD%E8%A6%8F%E5%89%87(261105).pdf",
+        "quote": "冠軍: 總獎金x10%(共頒發2 名)"
+      },
+      {
+        "url": "https://cdn.bountyhunter.co/file-presign/bfc8fd59-4011-44a7-8279-04b9fe21e362.pdf?dl=2026%E8%B3%BD%E5%89%B5%E7%88%BE%E5%9C%8B%E9%9A%9B%E4%BA%BA%E5%9E%8B%E6%A9%9F%E5%99%A8%E4%BA%BA%E8%BC%95%E9%87%8F%E7%B4%9A%E6%A0%BC%E9%AC%A5%E6%93%82%E5%8F%B0%E8%B3%BD-%E6%AF%94%E8%B3%BD%E8%A6%8F%E5%89%87(261105).pdf",
+        "quote": "格鬥賽: 獎金分配 冠軍: 總獎金x50% 亞軍: 總獎金x35% 季軍: 總獎金x25%"
+      },
+      {
+        "url": "https://cdn.bountyhunter.co/file-presign/bfc8fd59-4011-44a7-8279-04b9fe21e362.pdf?dl=2026%E8%B3%BD%E5%89%B5%E7%88%BE%E5%9C%8B%E9%9A%9B%E4%BA%BA%E5%9E%8B%E6%A9%9F%E5%99%A8%E4%BA%BA%E8%BC%95%E9%87%8F%E7%B4%9A%E6%A0%BC%E9%AC%A5%E6%93%82%E5%8F%B0%E8%B3%BD-%E6%AF%94%E8%B3%BD%E8%A6%8F%E5%89%87(261105).pdf",
+        "quote": "1. 冠軍/亞軍/季軍"
+      },
+      {
+        "url": "https://cdn.bountyhunter.co/file-presign/5c900a39-4c3a-4305-bc18-dd81ab669a72.pdf?dl=2026%E8%B3%BD%E5%89%B5%E7%88%BE%E5%9C%8B%E9%9A%9B%E4%BA%BA%E5%9E%8B%E6%A9%9F%E5%99%A8%E4%BA%BA%E9%87%8D%E9%87%8F%E7%B4%9A%E6%A0%BC%E9%AC%A5%E6%93%82%E5%8F%B0%E8%B3%BD-%E6%AF%94%E8%B3%BD%E8%A6%8F%E5%89%87(261105).pdf",
+        "quote": "全國排名會在競賽結束後一個月內更新完成，並在年度結算頒發年度冠亞季軍"
+      }
+    ]
+  },
+  "ai_policy": {
+    "value": "not_mentioned",
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://bhuntr.com/tw/competitions/c8j7ay34z3c8c4p558"
+      },
+      {
+        "url": "https://cdn.bountyhunter.co/file-presign/5c900a39-4c3a-4305-bc18-dd81ab669a72.pdf?dl=2026%E8%B3%BD%E5%89%B5%E7%88%BE%E5%9C%8B%E9%9A%9B%E4%BA%BA%E5%9E%8B%E6%A9%9F%E5%99%A8%E4%BA%BA%E9%87%8D%E9%87%8F%E7%B4%9A%E6%A0%BC%E9%AC%A5%E6%93%82%E5%8F%B0%E8%B3%BD-%E6%AF%94%E8%B3%BD%E8%A6%8F%E5%89%87(261105).pdf"
+      },
+      {
+        "url": "https://cdn.bountyhunter.co/file-presign/bfc8fd59-4011-44a7-8279-04b9fe21e362.pdf?dl=2026%E8%B3%BD%E5%89%B5%E7%88%BE%E5%9C%8B%E9%9A%9B%E4%BA%BA%E5%9E%8B%E6%A9%9F%E5%99%A8%E4%BA%BA%E8%BC%95%E9%87%8F%E7%B4%9A%E6%A0%BC%E9%AC%A5%E6%93%82%E5%8F%B0%E8%B3%BD-%E6%AF%94%E8%B3%BD%E8%A6%8F%E5%89%87(261105).pdf"
+      }
+    ]
+  },
+  "links": {
+    "official": null,
+    "rules": [
+      {
+        "title": "重量級格鬥擂台賽比賽規則（2026.11.05 修訂版）",
+        "url": "https://cdn.bountyhunter.co/file-presign/5c900a39-4c3a-4305-bc18-dd81ab669a72.pdf?dl=2026%E8%B3%BD%E5%89%B5%E7%88%BE%E5%9C%8B%E9%9A%9B%E4%BA%BA%E5%9E%8B%E6%A9%9F%E5%99%A8%E4%BA%BA%E9%87%8D%E9%87%8F%E7%B4%9A%E6%A0%BC%E9%AC%A5%E6%93%82%E5%8F%B0%E8%B3%BD-%E6%AF%94%E8%B3%BD%E8%A6%8F%E5%89%87(261105).pdf"
+      },
+      {
+        "title": "輕量級格鬥擂台賽比賽規則（2026.11.05 修訂版）",
+        "url": "https://cdn.bountyhunter.co/file-presign/bfc8fd59-4011-44a7-8279-04b9fe21e362.pdf?dl=2026%E8%B3%BD%E5%89%B5%E7%88%BE%E5%9C%8B%E9%9A%9B%E4%BA%BA%E5%9E%8B%E6%A9%9F%E5%99%A8%E4%BA%BA%E8%BC%95%E9%87%8F%E7%B4%9A%E6%A0%BC%E9%AC%A5%E6%93%82%E5%8F%B0%E8%B3%BD-%E6%AF%94%E8%B3%BD%E8%A6%8F%E5%89%87(261105).pdf"
+      }
+    ],
+    "registration": "https://forms.gle/vuZw99xCkQnKCmSA6"
+  },
+  "found_via": [
+    {
+      "name": "獎金獵人 競賽平台",
+      "url": "https://bhuntr.com/tw/competitions/c8j7ay34z3c8c4p558"
+    }
+  ],
+  "verification": {
+    "last_verified": "2026-12-01",
+    "method": "single",
+    "unread": [],
+    "note": "第二次讀取沒有確認：分組",
+    "readers": [
+      "claude-opus-5-5",
+      "claude-opus-5-5"
+    ]
+  },
+  "first_seen": "2026-11-24",
+  "updated": "2026-12-01"
+}

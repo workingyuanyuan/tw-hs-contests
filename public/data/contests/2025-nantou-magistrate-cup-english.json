@@ -1,0 +1,248 @@
+{
+  "schema": 1,
+  "id": "2025-nantou-magistrate-cup-english",
+  "title": "南投縣第四屆縣長盃中小學生英文能力比賽",
+  "edition": "第四屆",
+  "summary": "國小五六年級至高中職學生分組到同德高中應考英文能力筆試，依總分排名。",
+  "organizers": [
+    {
+      "name": "南投縣政府",
+      "role": "指導"
+    },
+    {
+      "name": "私立同德高中",
+      "role": "主辦"
+    },
+    {
+      "name": "國立彰化師範大學語文中心",
+      "role": "協辦"
+    },
+    {
+      "name": "財團法人南投縣招宏文化基金會",
+      "role": "協辦"
+    }
+  ],
+  "categories": [
+    "外語"
+  ],
+  "eligibility": {
+    "levels": [
+      "國小",
+      "國中",
+      "高中",
+      "高職"
+    ],
+    "division": "separate",
+    "regions": [
+      "全國"
+    ],
+    "nomination": "none",
+    "team_min": 1,
+    "team_max": 1,
+    "teacher": "optional",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/23/pta_207370_8072555_13717.pdf",
+        "quote": "參、參加對象：公(國)私立高中職、國中、小學等在學學生皆可報名參加。"
+      },
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/23/pta_207370_8072555_13717.pdf",
+        "quote": "（一）國小組：各公私立國小五、六年級學生。"
+      },
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/23/pta_207370_8072555_13717.pdf",
+        "quote": "（二）國中組：各公私立國中八、九年級學生。"
+      },
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/23/pta_207370_8072555_13717.pdf",
+        "quote": "（三）高中組：各公私立高中職學生。"
+      },
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/23/pta_207370_8072555_13717.pdf",
+        "quote": "一、報名費用：個人報名600 元；透過學校團體報名5 人以上400/人報名費。"
+      },
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/23/pta_207370_8072555_13717.pdf",
+        "quote": "每位參賽學生僅限一位指導老師，請各校依權責辦理。"
+      }
+    ]
+  },
+  "dates": [
+    {
+      "kind": "registration_deadline",
+      "label": "網路報名及匯款截止",
+      "date": "2025-12-05",
+      "time": null,
+      "original": "114 年12 月5 日",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/23/pta_207370_8072555_13717.pdf",
+          "quote": "二、報名時間：即日起至114 年12 月5 日報名截止。"
+        }
+      ]
+    },
+    {
+      "kind": "final_event",
+      "label": "比賽",
+      "date": "2025-12-14",
+      "time": "09:30",
+      "original": "114 年12 月14 日（日）；比賽時間：9:30～11:00",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/23/pta_207370_8072555_13717.pdf",
+          "quote": "一、比賽日期：114 年12 月14 日（日），視報名人數安排比賽時間。"
+        },
+        {
+          "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/41/pta_205478_9547379_78928.jpg",
+          "quote": "比賽日期：114年12月14日（日）"
+        },
+        {
+          "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/41/pta_205478_9547379_78928.jpg",
+          "quote": "比賽時間：9:30～11:00"
+        }
+      ]
+    },
+    {
+      "kind": "result_announcement",
+      "label": "成績公布",
+      "date": "2025-12-29",
+      "time": "12:00",
+      "original": "12 月29 日（一）中午12 時前",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/23/pta_207370_8072555_13717.pdf",
+          "quote": "（八）成績於12 月29 日（一）中午12 時前公布於同德高中網頁，以供查詢，擇日另舉行頒獎典禮。"
+        }
+      ]
+    }
+  ],
+  "deliverables": [
+    {
+      "stage": "比賽（高中組、國中組）",
+      "what": "80 分鐘筆試：聽力 20 分、閱讀測驗 50 分、引導式寫作 30 分",
+      "how": "onsite"
+    },
+    {
+      "stage": "比賽（國小組）",
+      "what": "80 分鐘筆試：聽力 20 分、閱讀測驗 50 分、重組句型 30 分",
+      "how": "onsite"
+    }
+  ],
+  "attendance": {
+    "value": "all",
+    "where": "私立同德高中（南投縣草屯鎮中正路培英巷8 號）",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/23/pta_207370_8072555_13717.pdf",
+        "quote": "二、比賽地點：私立同德高中（南投縣草屯鎮中正路培英巷8 號）"
+      },
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/23/pta_207370_8072555_13717.pdf",
+        "quote": "請於競賽時間開始前10 分鐘完成進場；競賽開始後，不得進場。"
+      }
+    ]
+  },
+  "fee": {
+    "value": "required",
+    "amount": "個人報名 600 元；透過學校團體報名 5 人以上每人 400 元，繳費後不退費",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/23/pta_207370_8072555_13717.pdf",
+        "quote": "一、報名費用：個人報名600 元；透過學校團體報名5 人以上400/人報名費。"
+      },
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/23/pta_207370_8072555_13717.pdf",
+        "quote": "旦報名繳費後，即無法退費，即便取消個人換團體亦同）"
+      }
+    ]
+  },
+  "prizes": {
+    "text": "各組第一名獎狀及獎學金 2000 元、第二名 1000 元、第三名 800 元；第 4 至 5 名獎狀及獎學金 500 元；第 6 至 15 名獎狀。參賽者另發參賽證明。",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/23/pta_207370_8072555_13717.pdf",
+        "quote": "二、各組前三名：頒發獎狀乙紙及獎學金，第一名獎學金2000 元，第二名獎學金1000 元，第三名獎學金800 元。"
+      },
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/23/pta_207370_8072555_13717.pdf",
+        "quote": "三、各組4~5 名：頒發獎狀乙紙及獎學金500 元。"
+      },
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/23/pta_207370_8072555_13717.pdf",
+        "quote": "四、各組6~15 名：頒發獎狀乙紙。"
+      },
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/23/pta_207370_8072555_13717.pdf",
+        "quote": "一、考試說明前發參賽證明乙張。"
+      }
+    ]
+  },
+  "ai_policy": {
+    "value": "not_mentioned",
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/23/pta_207370_8072555_13717.pdf"
+      },
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/41/pta_205477_4520609_78928.pdf"
+      }
+    ]
+  },
+  "links": {
+    "official": "https://www.tdhs.ntct.edu.tw/list/294",
+    "rules": [
+      {
+        "title": "南投縣第四屆縣長盃中小學生英文能力測驗比賽實施計畫（報名截止 12 月 5 日版）",
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/23/pta_207370_8072555_13717.pdf"
+      },
+      {
+        "title": "南投縣第四屆縣長盃中小學生英文能力測驗比賽實施計畫（報名截止 12 月 1 日版）",
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/41/pta_205477_4520609_78928.pdf"
+      }
+    ],
+    "registration": "https://forms.gle/iwiQg6ud82zUyaw47"
+  },
+  "found_via": [
+    {
+      "name": "彰化高中 競賽公告",
+      "url": "https://www.chsh.chc.edu.tw/p/406-1009-182965,r70.php?Lang=zh-tw"
+    },
+    {
+      "name": "彰化高中 競賽公告",
+      "url": "https://www.chsh.chc.edu.tw/p/406-1009-181334,r70.php?Lang=zh-tw"
+    },
+    {
+      "name": "彰化高中 競賽公告",
+      "url": "https://www.chsh.chc.edu.tw/p/406-1009-182965,r70.php"
+    },
+    {
+      "name": "彰化高中 競賽公告",
+      "url": "https://www.chsh.chc.edu.tw/p/406-1009-181334,r70.php"
+    }
+  ],
+  "verification": {
+    "last_verified": "2026-12-01",
+    "method": "single",
+    "unread": [
+      "團報表（報名表.xlsx）"
+    ],
+    "note": null,
+    "readers": [
+      "claude-opus-5-5"
+    ]
+  },
+  "first_seen": "2026-11-24",
+  "updated": "2026-12-01",
+  "conflict": "彰化高中較早公告所附的實施計畫（pta_205477）、宣傳海報與該公告頁寫報名截止為 114 年 12 月 1 日；之後公告所附的實施計畫（pta_207370）寫 114 年 12 月 5 日。",
+  "level": "checked",
+  "url": "https://yuanaruru.com/tw-hs-contests/contests/2025-nantou-magistrate-cup-english/",
+  "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2025-nantou-magistrate-cup-english.md"
+}

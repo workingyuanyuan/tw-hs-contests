@@ -1,0 +1,353 @@
+{
+  "schema": 1,
+  "id": "2026-mizar-unmanned-vehicle-ai",
+  "title": "MIZAR 國際無人載具與人工智慧錦標賽",
+  "edition": "2026",
+  "summary": "國小生至長者組隊以無人機、機器人比足球、相撲與闖關，或個人以 AI 輔助現場寫作文章。",
+  "organizers": [
+    {
+      "name": "桃園市政府",
+      "role": "指導"
+    },
+    {
+      "name": "台灣跨域人工智慧教育協會",
+      "role": "主辦"
+    },
+    {
+      "name": "桃園市中小企業協會",
+      "role": "主辦"
+    },
+    {
+      "name": "桃園市政府經發局",
+      "role": "協辦"
+    },
+    {
+      "name": "桃園市政府教育局",
+      "role": "協辦"
+    },
+    {
+      "name": "開南大學",
+      "role": "協辦"
+    },
+    {
+      "name": "臺中市立大甲工業高級中等學校",
+      "role": "協辦"
+    },
+    {
+      "name": "實踐大學",
+      "role": "協辦"
+    },
+    {
+      "name": "希望聯盟消費合作社",
+      "role": "協辦"
+    },
+    {
+      "name": "青凌科技股份有限公司",
+      "role": "承辦"
+    }
+  ],
+  "categories": [
+    "資訊與 AI",
+    "工程與製造",
+    "語文與寫作"
+  ],
+  "eligibility": {
+    "levels": [
+      "國小",
+      "國中",
+      "高中",
+      "高職",
+      "大專",
+      "社會人士"
+    ],
+    "division": "mixed",
+    "regions": [
+      "全國"
+    ],
+    "nomination": "none",
+    "team_min": 1,
+    "team_max": 5,
+    "teacher": "optional",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.hc.edu.tw/edub/upload/2026MIZAR國際無人載具錦標賽簡章20260629091209.pdf",
+        "quote": "團隊成員須為國中或高中在學學生，並來自同一地區或國家。"
+      },
+      {
+        "url": "https://www.hc.edu.tw/edub/upload/2026MIZAR國際無人載具錦標賽簡章20260629091209.pdf",
+        "quote": "國民中學、高中、高職在學學生"
+      },
+      {
+        "url": "https://www.hc.edu.tw/edub/upload/2026MIZAR國際無人載具錦標賽簡章20260629091209.pdf",
+        "quote": "團隊成員須為國小在學學生，並來自同一地區或國家。"
+      },
+      {
+        "url": "https://www.hc.edu.tw/edub/upload/2026MIZAR國際無人載具錦標賽簡章20260629091209.pdf",
+        "quote": "社青組（大專以上/無高中職學籍的大學生與社會人士）"
+      },
+      {
+        "url": "https://www.hc.edu.tw/edub/upload/2026MIZAR國際無人載具錦標賽簡章20260629091209.pdf",
+        "quote": "隊伍中至少需包含一名年滿55 歲以上之參賽者"
+      },
+      {
+        "url": "https://www.hc.edu.tw/edub/upload/2026MIZAR國際無人載具錦標賽簡章20260629091209.pdf",
+        "quote": "每隊須設 1 名領隊（可兼任教練） 教練非強制"
+      },
+      {
+        "url": "https://www.hc.edu.tw/edub/upload/2026MIZAR國際無人載具錦標賽簡章20260629091209.pdf",
+        "quote": "每隊應登記 3 至 5 名選手（含 3 名先發、最多 2 名候補）"
+      },
+      {
+        "url": "https://www.hc.edu.tw/edub/upload/2026MIZAR國際無人載具錦標賽簡章20260629091209.pdf",
+        "quote": "本競賽採個人參賽制，每隊限 1 名參賽者。"
+      },
+      {
+        "url": "https://www.hc.edu.tw/edub/upload/2026MIZAR國際無人載具錦標賽簡章20260629091209.pdf",
+        "quote": "採線上報名，官方報名連結：mizar.tw"
+      }
+    ]
+  },
+  "dates": [
+    {
+      "kind": "registration_deadline",
+      "label": "中區預賽報名截止",
+      "date": "2026-06-27",
+      "time": null,
+      "original": "6 月27 日",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.hc.edu.tw/edub/upload/2026MIZAR國際無人載具錦標賽簡章20260629091209.pdf",
+          "quote": "(臺中市大甲區開元路71 號) 6 月27 日"
+        }
+      ]
+    },
+    {
+      "kind": "registration_deadline",
+      "label": "北區預賽報名截止",
+      "date": "2026-07-03",
+      "time": null,
+      "original": "7 月3 日",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.hc.edu.tw/edub/upload/2026MIZAR國際無人載具錦標賽簡章20260629091209.pdf",
+          "quote": "(桃園市蘆竹區開南路1 號) 7 月3 日"
+        }
+      ]
+    },
+    {
+      "kind": "registration_deadline",
+      "label": "南區預賽報名截止",
+      "date": "2026-07-17",
+      "time": null,
+      "original": "7 月17 日",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.hc.edu.tw/edub/upload/2026MIZAR國際無人載具錦標賽簡章20260629091209.pdf",
+          "quote": "(高雄市內門區大學路200 號) 7 月17 日"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "中區預賽（臺中市立大甲工業高級中等學校）",
+      "date": "2026-07-05",
+      "time": null,
+      "original": "7 月 5 日",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.hc.edu.tw/edub/upload/2026MIZAR國際無人載具錦標賽簡章20260629091209.pdf",
+          "quote": "中區 7 月 5 日 臺中市立大甲工業高級中等"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "北區預賽（開南大學）",
+      "date": "2026-07-11",
+      "time": null,
+      "original": "7 月 11 日",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.hc.edu.tw/edub/upload/2026MIZAR國際無人載具錦標賽簡章20260629091209.pdf",
+          "quote": "北區 7 月 11 日 開南大學"
+        },
+        {
+          "url": "http://www.wlsh.tyc.edu.tw/p/406-1000-42748,r83.php?Lang=zh-tw",
+          "quote": "(１) 時間：115年7月11日。"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "南區預賽（實踐大學高雄校區）",
+      "date": "2026-07-25",
+      "time": null,
+      "original": "7 月 25 日",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.hc.edu.tw/edub/upload/2026MIZAR國際無人載具錦標賽簡章20260629091209.pdf",
+          "quote": "南區 7 月 25 日 實踐大學 高雄校區"
+        },
+        {
+          "url": "http://www.wlsh.tyc.edu.tw/p/406-1000-42748,r83.php?Lang=zh-tw",
+          "quote": "(１) 時間：115年7月25日。"
+        }
+      ]
+    },
+    {
+      "kind": "final_event",
+      "label": "決賽（桃園市陽光劇場，8 月 15 日至 16 日）",
+      "date": "2026-08-15",
+      "time": null,
+      "original": "2026 年08 月15 日-08 月16 日",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.hc.edu.tw/edub/upload/2026MIZAR國際無人載具錦標賽簡章20260629091209.pdf",
+          "quote": "日期：2026 年08 月15 日-08 月16 日"
+        },
+        {
+          "url": "http://www.wlsh.tyc.edu.tw/p/406-1000-42748,r83.php?Lang=zh-tw",
+          "quote": "１、 時間：115年8月15日至8月16日。"
+        }
+      ]
+    }
+  ],
+  "deliverables": [
+    {
+      "stage": "報名",
+      "what": "報名表單、身份證明黏貼表暨未成年參賽者法定代理人同意書，以電子郵件或報名系統回傳",
+      "how": "online"
+    },
+    {
+      "stage": "預賽與決賽（無人機、機器人項目）",
+      "what": "自備無人機或機器人通過器材檢錄後現場出賽",
+      "how": "onsite"
+    },
+    {
+      "stage": "預賽（AI 作文）",
+      "what": "現場抽題，限時 180–240 分鐘完成文章與 AI 使用報告，以隨身碟繳交作品與 AI 操作紀錄",
+      "how": "onsite"
+    },
+    {
+      "stage": "決賽（AI 作文）",
+      "what": "現場抽題，限時 300 分鐘完成 800–3000 字主作品與 AI 使用報告",
+      "how": "onsite"
+    }
+  ],
+  "attendance": {
+    "value": "all",
+    "where": "各區預賽場地（開南大學、臺中市立大甲工業高級中等學校、實踐大學高雄校區、花蓮縣吉安鄉好客藝術村）；決賽於桃園市陽光劇場",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.hc.edu.tw/edub/upload/2026MIZAR國際無人載具錦標賽簡章20260629091209.pdf",
+        "quote": "參賽隊伍須依公告時間完成報到，所有參賽設備須於指定時間內完成器材檢錄與安全檢查。"
+      },
+      {
+        "url": "https://www.hc.edu.tw/edub/upload/2026MIZAR國際無人載具錦標賽簡章20260629091209.pdf",
+        "quote": "本屆競賽預賽為「現場實體競賽」。"
+      },
+      {
+        "url": "https://www.hc.edu.tw/edub/upload/2026MIZAR國際無人載具錦標賽簡章20260629091209.pdf",
+        "quote": "地點：桃園市陽光劇場(桃園市大園區領航北路四段216 號)"
+      }
+    ]
+  },
+  "fee": {
+    "value": "required",
+    "amount": "機器人相撲、機器人闖關、無人機闖關與釣魚接力賽每隊 NT$1,000；無人機足球賽每隊 NT$2,100；AI 作文每隊 450 元",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.hc.edu.tw/edub/upload/2026MIZAR國際無人載具錦標賽簡章20260629091209.pdf",
+        "quote": "每隊報名費：NT$1,000"
+      },
+      {
+        "url": "https://www.hc.edu.tw/edub/upload/2026MIZAR國際無人載具錦標賽簡章20260629091209.pdf",
+        "quote": "每隊報名費：NT$2,100"
+      },
+      {
+        "url": "https://www.hc.edu.tw/edub/upload/2026MIZAR國際無人載具錦標賽簡章20260629091209.pdf",
+        "quote": "每隊報名費用450 元"
+      }
+    ]
+  },
+  "prizes": {
+    "text": "各組前三名獲 MIZAR 獎牌與桃園市政府教育局獎狀（僅頒給在學學生與學校老師），長青組另有桃園市政府獎狀；獎金：機器人類別、無人機闖關與釣魚接力賽、AI 寫作競賽第一名 6000 元、第二名 3000 元、第三名 1500 元；無人機足球競賽第一名 1 萬元、第二名 5000 元、第三名 3000 元。",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.hc.edu.tw/edub/upload/2026MIZAR國際無人載具錦標賽簡章20260629091209.pdf",
+        "quote": "桃園市政府頒發之獎狀（針對長青組）"
+      },
+      {
+        "url": "https://www.hc.edu.tw/edub/upload/2026MIZAR國際無人載具錦標賽簡章20260629091209.pdf",
+        "quote": "說明:桃園市政府教育局之獎狀僅頒發給在學學生與學校老師，補習班老師與教練將獲得由協會所頒發之獎狀為證明。"
+      },
+      {
+        "url": "https://www.hc.edu.tw/edub/upload/2026MIZAR國際無人載具錦標賽簡章20260629091209.pdf",
+        "quote": "機器人類別∕無人機闖關與釣魚接力賽∕AI 寫作競賽 第一名 6000 元｜第二名 3000 元｜第三名 1500 元"
+      },
+      {
+        "url": "https://www.hc.edu.tw/edub/upload/2026MIZAR國際無人載具錦標賽簡章20260629091209.pdf",
+        "quote": "無人機足球競賽 第一名 1 萬元｜第二名 5000 元｜第三名 3000 元"
+      }
+    ]
+  },
+  "ai_policy": {
+    "value": "restricted",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.hc.edu.tw/edub/upload/2026MIZAR國際無人載具錦標賽簡章20260629091209.pdf",
+        "quote": "2) 限制條件：AI 生成比例不得超過 50%，評審用AI 偵測工具驗證，超過50%淘汰。"
+      },
+      {
+        "url": "https://www.hc.edu.tw/edub/upload/2026MIZAR國際無人載具錦標賽簡章20260629091209.pdf",
+        "quote": "3) 禁止事項：完全 AI 生成、未揭露使用過程、外包或代寫。"
+      },
+      {
+        "url": "https://www.hc.edu.tw/edub/upload/2026MIZAR國際無人載具錦標賽簡章20260629091209.pdf",
+        "quote": "*未提交AI 使用報告者視為不合格"
+      }
+    ]
+  },
+  "links": {
+    "official": "https://mizar.tw",
+    "rules": [
+      {
+        "title": "2026 MIZAR 國際無人載具錦標賽簡章",
+        "url": "https://www.hc.edu.tw/edub/upload/2026MIZAR國際無人載具錦標賽簡章20260629091209.pdf"
+      }
+    ],
+    "registration": "https://mizar.tw"
+  },
+  "found_via": [
+    {
+      "name": "武陵高中 校外競賽",
+      "url": "http://www.wlsh.tyc.edu.tw/p/406-1000-42748,r83.php?Lang=zh-tw"
+    }
+  ],
+  "verification": {
+    "last_verified": "2026-12-01",
+    "method": "single",
+    "unread": [
+      "官網賽事頁面「表單下載與回傳」中的報名表單"
+    ],
+    "note": null,
+    "readers": [
+      "claude-opus-5-5"
+    ]
+  },
+  "first_seen": "2026-11-24",
+  "updated": "2026-12-01",
+  "conflict": "賽事辦法（2026MIZAR國際無人載具錦標賽簡章）的預賽表列中區預賽為 7 月 5 日；武陵高中轉知台灣跨域人工智慧教育協會 115 年 5 月 25 日函的公告則列中區預賽時間為 115 年 7 月 11 日。"
+}

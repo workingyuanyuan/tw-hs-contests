@@ -1,0 +1,226 @@
+{
+  "schema": 1,
+  "id": "2026-chc-language-contest",
+  "title": "彰化縣115年度語文競賽",
+  "edition": "115年度",
+  "summary": "彰化縣各校經校內選拔派員參加語文競賽，高中組參加臺灣客語、臺灣原住民族語言複賽。",
+  "organizers": [
+    {
+      "name": "彰化縣政府",
+      "role": "主辦"
+    },
+    {
+      "name": "鹿東國小",
+      "role": "承辦"
+    },
+    {
+      "name": "社頭國小",
+      "role": "承辦"
+    },
+    {
+      "name": "大同國中",
+      "role": "承辦"
+    },
+    {
+      "name": "新庄國小",
+      "role": "承辦"
+    }
+  ],
+  "categories": [
+    "語文與寫作"
+  ],
+  "eligibility": {
+    "levels": [
+      "國小",
+      "國中",
+      "高中",
+      "高職",
+      "社會人士"
+    ],
+    "division": "separate",
+    "regions": [
+      "彰化縣"
+    ],
+    "nomination": "school",
+    "team_min": null,
+    "team_max": null,
+    "teacher": "unknown",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/81/pta_214101_8144321_35785.pdf",
+        "quote": "旨揭臺灣客語、臺灣原住民族語言複賽係包含國小組、國中組、高中組、教師組及社會組"
+      },
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/81/pta_214101_8144321_35785.pdf",
+        "quote": "為落實語文教育基礎教學，各校於校內選拔賽後均應派員參加初賽。"
+      },
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/81/pta_214101_8144321_35785.pdf",
+        "quote": "國立永靖高級工業職業學校、國立員林崇實高級工業職業學校、國立秀水高級工業職業學校、國立彰化高級商業職業學校"
+      }
+    ]
+  },
+  "dates": [
+    {
+      "kind": "registration_deadline",
+      "label": "網路報名截止",
+      "date": "2026-03-06",
+      "time": null,
+      "original": "115年2月23日(星期一)至3月6日(星期五)",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/81/pta_214101_8144321_35785.pdf",
+          "quote": "本縣115年度語文競賽初賽及臺灣客語、臺灣原住民族語言複賽網路報名日期為115年2月23日(星期一)至3月6日(星期五)"
+        }
+      ]
+    },
+    {
+      "kind": "registration_deadline",
+      "label": "臺灣客語、臺灣原住民族語言複賽於新庄國小網站完成報名",
+      "date": "2026-03-06",
+      "time": "16:00",
+      "original": "3月6日（星期五）下午4時前",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/81/pta_214101_8144321_35785.pdf",
+          "quote": "3月6日（星期五）下午4時前至新庄國小網站完成報名程"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "報名資料更正截止",
+      "date": "2026-03-06",
+      "time": "16:00",
+      "original": "115年3月6日（星期五）下午4時前",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/81/pta_214101_8144321_35785.pdf",
+          "quote": "網路報名期間，如發現已填報之資料有誤，可於115年3月6日（星期五）下午4時前至報名系統更正"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "核章報名表掛號郵寄截止（郵戳為憑）",
+      "date": "2026-03-11",
+      "time": null,
+      "original": "115年3月11日（星期三）前",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/81/pta_214101_8144321_35785.pdf",
+          "quote": "完成報名後請列印出報名表核章，並於115年3月11日（星期三）前掛號郵寄至各區承辦學校教務處（郵戳為憑）。"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "上網報名總名冊公告",
+      "date": "2026-03-13",
+      "time": "12:00",
+      "original": "115年3月13日（星期五）中午12時後",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/81/pta_214101_8144321_35785.pdf",
+          "quote": "上網報名總名冊將於115年3月13日（星期五）中午12時後於承辦學校網站公告"
+        }
+      ]
+    },
+    {
+      "kind": "final_event",
+      "label": "臺灣客語、臺灣原住民族語言複賽",
+      "date": "2026-05-20",
+      "time": null,
+      "original": "5月20日(星期三)",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/81/pta_214101_8144321_35785.pdf",
+          "quote": "5月20日(星期三)辦理之臺灣客語、臺灣原住民族語言複賽項目，9月份時將不再辦理。"
+        }
+      ]
+    }
+  ],
+  "deliverables": [
+    {
+      "stage": "報名",
+      "what": "網路報名後列印報名表，經學校核章",
+      "how": "mail"
+    },
+    {
+      "stage": "初賽、複賽",
+      "what": "參賽人參加各競賽項目",
+      "how": "onsite"
+    }
+  ],
+  "attendance": {
+    "value": "all",
+    "where": null,
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/81/pta_214101_8144321_35785.pdf",
+        "quote": "為落實語文教育基礎教學，各校於校內選拔賽後均應派員參加初賽。"
+      }
+    ]
+  },
+  "fee": {
+    "value": "unknown",
+    "amount": null,
+    "basis": "unread",
+    "evidence": []
+  },
+  "prizes": {
+    "text": null,
+    "basis": "unread",
+    "evidence": []
+  },
+  "ai_policy": {
+    "value": "unknown",
+    "basis": "unread",
+    "evidence": []
+  },
+  "links": {
+    "official": null,
+    "rules": [
+      {
+        "title": "彰化縣政府函：115年度語文競賽報名",
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/81/pta_214101_8144321_35785.pdf"
+      }
+    ],
+    "registration": null
+  },
+  "found_via": [
+    {
+      "name": "彰化高中 競賽公告",
+      "url": "https://www.chsh.chc.edu.tw/p/406-1009-188067,r70.php?Lang=zh-tw"
+    },
+    {
+      "name": "彰化高中 競賽公告",
+      "url": "https://www.chsh.chc.edu.tw/p/406-1009-188067,r70.php"
+    }
+  ],
+  "verification": {
+    "last_verified": "2026-12-01",
+    "method": "single",
+    "unread": [
+      "彰化縣115年度語文競賽實施計畫",
+      "報名作業常見問答"
+    ],
+    "note": null,
+    "readers": [
+      "claude-opus-5-5"
+    ]
+  },
+  "first_seen": "2026-11-24",
+  "updated": "2026-12-01",
+  "level": "checked",
+  "url": "https://yuanaruru.com/tw-hs-contests/contests/2026-chc-language-contest/",
+  "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2026-chc-language-contest.md"
+}

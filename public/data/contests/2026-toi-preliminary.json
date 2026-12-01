@@ -1,0 +1,193 @@
+{
+  "schema": 1,
+  "id": "2026-toi-preliminary",
+  "title": "2026年國際資訊奧林匹亞競賽選訓營初選",
+  "edition": "2026",
+  "summary": "高級中等以下學生經學校報名，以 C++ 上機解程式設計題，爭取國際資訊奧林匹亞選訓營資格。",
+  "organizers": [
+    {
+      "name": "教育部",
+      "role": "主辦"
+    },
+    {
+      "name": "國立臺灣師範大學資訊工程學系",
+      "role": "承辦"
+    }
+  ],
+  "categories": [
+    "資訊與 AI"
+  ],
+  "eligibility": {
+    "levels": [
+      "國小",
+      "國中",
+      "高中",
+      "高職"
+    ],
+    "division": "mixed",
+    "regions": [
+      "全國"
+    ],
+    "nomination": "school",
+    "team_min": null,
+    "team_max": null,
+    "teacher": "unknown",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.tlsh.ylc.edu.tw/2026/01/08/59443/",
+        "quote": "三、參加初選、選訓決賽營者須具有我國國籍，並為我國高級中等以下教育階段之學生，且符合當年度國際資訊奧林匹亞競賽參賽學生資格，包括就學與年齡等規定。"
+      },
+      {
+        "url": "https://www.tlsh.ylc.edu.tw/2026/01/08/59443/",
+        "quote": "擬參加本競賽之學生，應經由就讀學校於各學科選訓計畫所定期間內，向承辦大學或機構報名。"
+      },
+      {
+        "url": "https://www.tlsh.ylc.edu.tw/2026/01/08/59443/",
+        "quote": "四、報名參加初選者需具備下列條件之一， APCS程式設計實作題三級分或曾參加114學年度「普通型高級中等學校數理及資訊學科能力競賽」資訊科決賽，並提供相關證明文件。"
+      }
+    ]
+  },
+  "dates": [
+    {
+      "kind": "other",
+      "label": "彰化高中學生校內報名截止",
+      "date": "2026-01-25",
+      "time": "17:00",
+      "original": "即日起至115年1月25日17:00止",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.chsh.chc.edu.tw/p/406-1009-186001,r70.php?Lang=zh-tw",
+          "quote": "★校內團體報名受理時間：即日起至115年1月25日17:00止（逾期不予受理）"
+        }
+      ]
+    },
+    {
+      "kind": "registration_deadline",
+      "label": "初選報名截止",
+      "date": "2026-02-09",
+      "time": "17:00",
+      "original": "2026年1月12日(星期一)至2月9日(星期一)17:00 止",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.tlsh.ylc.edu.tw/2026/01/08/59443/",
+          "quote": "(二)報名期間為2026年1月12日(星期一)至2月9日(星期一)17:00 止，逾期不予受理。"
+        }
+      ]
+    },
+    {
+      "kind": "final_event",
+      "label": "初選上機實測",
+      "date": "2026-03-07",
+      "time": "14:00",
+      "original": "2026年3月7日(星期六)",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.tlsh.ylc.edu.tw/2026/01/08/59443/",
+          "quote": "六、初選日期為2026年3月7日(星期六)。"
+        },
+        {
+          "url": "https://www.tlsh.ylc.edu.tw/2026/01/08/59443/",
+          "quote": "(三)上機實測14:00至17:00。"
+        }
+      ]
+    }
+  ],
+  "deliverables": [
+    {
+      "stage": "報名",
+      "what": "APCS 程式設計實作題三級分或 114 學年度資訊科決賽參賽之證明文件",
+      "how": "online"
+    },
+    {
+      "stage": "初選",
+      "what": "上機程式設計實測，程式語言限 C++",
+      "how": "onsite"
+    }
+  ],
+  "attendance": {
+    "value": "all",
+    "where": "國立臺灣師範大學、國立彰化師範大學進德校區、國立高雄師範大學和平校區",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.tlsh.ylc.edu.tw/2026/01/08/59443/",
+        "quote": "(一)北部：國立臺灣師範大學 (考區代碼：TP)。"
+      },
+      {
+        "url": "https://www.tlsh.ylc.edu.tw/2026/01/08/59443/",
+        "quote": "(二)中部：國立彰化師範大學進德校區 (考區代碼：CH)。"
+      },
+      {
+        "url": "https://www.tlsh.ylc.edu.tw/2026/01/08/59443/",
+        "quote": "(三)南部：國立高雄師範大學和平校區 (考區代碼：KH)。"
+      }
+    ]
+  },
+  "fee": {
+    "value": "unknown",
+    "amount": null,
+    "basis": "unread",
+    "evidence": []
+  },
+  "prizes": {
+    "text": null,
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://www.tlsh.ylc.edu.tw/2026/01/08/59443/"
+      },
+      {
+        "url": "https://www.chsh.chc.edu.tw/p/406-1009-186001,r70.php?Lang=zh-tw"
+      },
+      {
+        "url": "https://tpmso.org/toi/"
+      }
+    ]
+  },
+  "ai_policy": {
+    "value": "unknown",
+    "basis": "unread",
+    "evidence": []
+  },
+  "links": {
+    "official": "https://tpmso.org/toi/",
+    "rules": [],
+    "registration": null
+  },
+  "found_via": [
+    {
+      "name": "彰化高中 競賽公告",
+      "url": "https://www.chsh.chc.edu.tw/p/406-1009-186001,r70.php?Lang=zh-tw"
+    },
+    {
+      "name": "斗六高中 營隊研習競賽",
+      "url": "https://www.tlsh.ylc.edu.tw/2026/01/08/59443/"
+    },
+    {
+      "name": "彰化高中 競賽公告",
+      "url": "https://www.chsh.chc.edu.tw/p/406-1009-186001,r70.php"
+    }
+  ],
+  "verification": {
+    "last_verified": "2026-12-01",
+    "method": "single",
+    "unread": [
+      "附件-資訊奧林匹亞註冊及初選報名流程",
+      "教育部遴選學生參加國際數理學科奧林匹亞競賽作業要點",
+      "國際資訊奧林匹亞競賽國家代表隊遴選作業要點"
+    ],
+    "note": null,
+    "readers": [
+      "claude-opus-5-5"
+    ]
+  },
+  "first_seen": "2026-11-24",
+  "updated": "2026-12-01",
+  "level": "checked",
+  "url": "https://yuanaruru.com/tw-hs-contests/contests/2026-toi-preliminary/",
+  "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2026-toi-preliminary.md"
+}

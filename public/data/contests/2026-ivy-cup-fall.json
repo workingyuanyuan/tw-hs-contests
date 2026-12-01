@@ -2,8 +2,8 @@
   "schema": 1,
   "id": "2026-ivy-cup-fall",
   "title": "IVY CUP常春藤大學聯盟國際口語大賽",
-  "edition": "2026 秋季賽",
-  "summary": "國小至高中職學生以英語口語表達參賽，提交才藝表演或學術能力展示等英語口說作品。",
+  "edition": "2026 秋季全球海選",
+  "summary": "幼兒園至高中學生以全英文口說與才藝表演參賽，依評分晉級都市/地區半決賽與亞太地區總決賽。",
   "organizers": [
     {
       "name": "美國常春藤大學聯盟國際組委會",
@@ -36,35 +36,51 @@
     "regions": [
       "全國"
     ],
-    "nomination": "unknown",
-    "team_min": null,
-    "team_max": null,
+    "nomination": "none",
+    "team_min": 1,
+    "team_max": 1,
     "teacher": "unknown",
     "basis": "quote",
     "evidence": [
       {
-        "url": "https://www.hgsh.hc.edu.tw/news/ivy-cup%e5%b8%b8%e6%98%a5%e8%97%a4%e5%a4%a7%e5%ad%b8%e8%81%af%e7%9b%9f%e5%9c%8b%e9%9a%9b%e5%8f%a3%e8%aa%9e%e5%a4%a7%e8%b3%bd/",
-        "quote": "五、為協助有意參與本活動之高中（職）、國中、國小及幼兒園教師及學生瞭解活動內容與參賽方式"
+        "url": "https://sites.google.com/view/ivycup-tw/首頁與簡介/參賽組別",
+        "quote": "【小學A組】國小 1-3年級"
       },
       {
-        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/28049/%E5%85%AC%E6%96%87.pdf",
+        "url": "https://sites.google.com/view/ivycup-tw/首頁與簡介/參賽組別",
+        "quote": "【國中組】國中 1-3年級"
+      },
+      {
+        "url": "https://sites.google.com/view/ivycup-tw/首頁與簡介/參賽組別",
+        "quote": "【高中組】高中 1-3年級"
+      },
+      {
+        "url": "https://www.mlaivs.mlc.edu.tw/ischool/public/news_view/show.php?nid=26473",
         "quote": "高中職組選手報名參賽時，需具高中職生資格。"
       },
       {
-        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/28049/%E5%85%AC%E6%96%87.pdf",
-        "quote": "臺南市私立寶仁國民小學蔡姓學生晉級國小A組總決賽榮獲金獎"
+        "url": "https://sites.google.com/view/ivycup-tw/全球海選賽global-preliminary/全球海選賽global-preliminary介紹與報名",
+        "quote": "60-120秒的個人參與作品影片，MP4格式"
+      },
+      {
+        "url": "https://sites.google.com/view/ivycup-tw/全球海選賽global-preliminary/全球海選賽global-preliminary介紹與報名",
+        "quote": "（1）參與者報名註冊時須如實填寫資料，並確保資料無誤。"
       }
     ]
   },
   "dates": [
     {
       "kind": "registration_deadline",
-      "label": "秋季賽註冊截止",
+      "label": "全球海選報名註冊（含繳費）截止",
       "date": "2026-11-18",
       "time": "23:59",
-      "original": "2026年11月18日(星期三)晚上23時59分截止",
+      "original": "2026年11月18日(三) 晚上23:59截止",
       "basis": "quote",
       "evidence": [
+        {
+          "url": "https://sites.google.com/view/ivycup-tw/全球海選賽global-preliminary/全球海選賽global-preliminary介紹與報名",
+          "quote": "2026年11月18日(三) 晚上23:59截止"
+        },
         {
           "url": "https://www.hgsh.hc.edu.tw/news/ivy-cup%e5%b8%b8%e6%98%a5%e8%97%a4%e5%a4%a7%e5%ad%b8%e8%81%af%e7%9b%9f%e5%9c%8b%e9%9a%9b%e5%8f%a3%e8%aa%9e%e5%a4%a7%e8%b3%bd/",
           "quote": "(六)本次秋季賽報名截止日：註冊及作品提交截止時間：2026年11月18日(星期三)晚上23時59分截止。"
@@ -73,68 +89,155 @@
     },
     {
       "kind": "submission_deadline",
-      "label": "秋季賽作品提交截止",
+      "label": "全球海選作品提交截止",
       "date": "2026-11-18",
       "time": "23:59",
-      "original": "2026年11月18日(星期三)晚上23時59分截止",
+      "original": "2026年11月18日(三) 晚上23:59截止",
       "basis": "quote",
       "evidence": [
         {
+          "url": "https://sites.google.com/view/ivycup-tw/全球海選賽global-preliminary/全球海選賽global-preliminary介紹與報名",
+          "quote": "2026年11月18日(三) 晚上23:59截止"
+        },
+        {
           "url": "https://www.hgsh.hc.edu.tw/news/ivy-cup%e5%b8%b8%e6%98%a5%e8%97%a4%e5%a4%a7%e5%ad%b8%e8%81%af%e7%9b%9f%e5%9c%8b%e9%9a%9b%e5%8f%a3%e8%aa%9e%e5%a4%a7%e8%b3%bd/",
           "quote": "(六)本次秋季賽報名截止日：註冊及作品提交截止時間：2026年11月18日(星期三)晚上23時59分截止。"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "線上地區都市/地區半決賽（暫定，至 2027-01-10；海選 6.0 分以上者）",
+      "date": "2027-01-09",
+      "time": null,
+      "original": "2027年01月09日(六)-2027年01月10日(日)",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://sites.google.com/view/ivycup-tw/都市地區半決賽semi-final/都市地區半決賽semi-final介紹",
+          "quote": "2027年01月09日(六)-2027年01月10日(日)（暫定，若後續有變動，以正式公為準）"
         }
       ]
     }
   ],
   "deliverables": [
     {
-      "stage": "秋季賽全球海選",
-      "what": "英語口說作品，項目包含才藝表演（Talent Show）、學術能力展示（Convince Me）等",
-      "how": "unknown"
+      "stage": "全球海選",
+      "what": "60–120 秒全英文、脫稿的個人影片（推薦主題 Speak the Future，MP4，解析度不低於 720×1080，500M 以內）",
+      "how": "online"
+    },
+    {
+      "stage": "都市/地區半決賽（海選 6.0 分以上）",
+      "what": "Part 1 Surprise Me 個人 2 分鐘自我介紹與才藝展示；Part 2 Convince Me 能力展示（高中組依 Quiz Bank 主題影片回答評審提問）",
+      "how": "online"
     }
   ],
   "attendance": {
-    "value": "unknown",
-    "where": null,
-    "basis": "unread",
-    "evidence": []
-  },
-  "fee": {
-    "value": "required",
-    "amount": null,
+    "value": "finalists",
+    "where": "線上（Online Venue）",
     "basis": "quote",
     "evidence": [
       {
-        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/28049/%E5%85%AC%E6%96%87.pdf",
-        "quote": "「高中職、國中小各組決賽冠軍學生，得免費報名參加同屆(2026或2027年) IVY CUP常春藤國際口語大賽全球海選秋季賽或春季賽乙次"
+        "url": "https://sites.google.com/view/ivycup-tw/都市地區半決賽semi-final/都市地區半決賽semi-final介紹",
+        "quote": "【線上地區 Online Venue 】"
       },
       {
-        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/28049/%E5%85%AC%E6%96%87.pdf",
-        "quote": "(由本校工業教育系請相關單位處理冠軍同學免報名費用)"
+        "url": "https://sites.google.com/view/ivycup-tw/都市地區半決賽semi-final/都市地區半決賽semi-final介紹",
+        "quote": "2.活動場次具體時間由組委會統一安排，參與者不可自行選擇活動日期或時段。"
+      },
+      {
+        "url": "https://sites.google.com/view/ivycup-tw/首頁與簡介/亞太地區報名資格與各階段報名時間",
+        "quote": "依海選賽成績(須達6.0以上)取得進入半決賽(semi-final)報名資格。"
+      }
+    ]
+  },
+  "fee": {
+    "value": "required",
+    "amount": "全球海選 NT$1100/人；半決賽註冊費待公告",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://sites.google.com/view/ivycup-tw/全球海選賽global-preliminary/全球海選賽global-preliminary介紹與報名",
+        "quote": "報名註冊費用Registration Fee：NT$1100/人"
+      },
+      {
+        "url": "https://sites.google.com/view/ivycup-tw/都市地區半決賽semi-final/都市地區半決賽semi-final介紹",
+        "quote": "註冊費用 : 待公告/人（繳費連結待確認報名資格後提供）"
       }
     ]
   },
   "prizes": {
-    "text": null,
-    "basis": "unread",
-    "evidence": []
+    "text": "全球海選不設獎項，6.0 分以上者獲電子版全球海選晉級通知書。都市/地區半決賽頒金、銀、銅獎及優勝獎證書，9.8 分以上另有 $200 國際活動獎金評級，金、銀、銅得主取得亞太地區總決賽資格；指導 1 名參與者獲銅獎以上的老師獲優秀指導老師證書。本屆半決賽與總決賽金、銀、銅獎只頒獎狀，不頒獎牌、獎盃或紀念品。",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://sites.google.com/view/ivycup-tw/全球海選賽global-preliminary/全球海選賽global-preliminary介紹與報名",
+        "quote": "全球海選不設獎項，6.0分及以上參與者將獲得電子版全球海選晉級通知書。"
+      },
+      {
+        "url": "https://sites.google.com/view/ivycup-tw/都市地區半決賽semi-final/都市地區半決賽semi-final介紹",
+        "quote": "Gold, Silver, Bronze, and Honorary Certificates"
+      },
+      {
+        "url": "https://sites.google.com/view/ivycup-tw/都市地區半決賽semi-final/都市地區半決賽semi-final介紹",
+        "quote": "2.$200國際活動獎金評級 Distinction +（9.8分及以上）"
+      },
+      {
+        "url": "https://sites.google.com/view/ivycup-tw/都市地區半決賽semi-final/都市地區半決賽semi-final介紹",
+        "quote": "*金銀銅參與者獲得參與亞太地區總決賽資格"
+      },
+      {
+        "url": "https://sites.google.com/view/ivycup-tw/都市地區半決賽semi-final/都市地區半決賽semi-final介紹",
+        "quote": "1. 優秀指導老師證書（指導 1 名參與者獲得銅獎及以上）"
+      },
+      {
+        "url": "https://sites.google.com/view/ivycup-tw/全球海選賽global-preliminary/全球海選賽global-preliminary介紹與報名",
+        "quote": "※請注意：本屆都市/地區半決賽與亞太地區總決賽之金、銀、銅獎得主僅頒發獎狀，將不會獲得獎牌或獎盃、紀念品。"
+      }
+    ]
   },
   "ai_policy": {
-    "value": "unknown",
-    "basis": "unread",
-    "evidence": []
+    "value": "not_mentioned",
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://sites.google.com/view/ivycup-tw/全球海選賽global-preliminary/全球海選賽global-preliminary介紹與報名"
+      },
+      {
+        "url": "https://sites.google.com/view/ivycup-tw/全球海選賽global-preliminary/全球海選賽global-preliminary參賽影片製作指引"
+      },
+      {
+        "url": "https://sites.google.com/view/ivycup-tw/都市地區半決賽semi-final/都市地區半決賽semi-final介紹"
+      }
+    ]
   },
   "links": {
     "official": "https://sites.google.com/view/ivycup-tw/",
     "rules": [
       {
-        "title": "國立臺灣師範大學函：活動說明及教師增能研習活動計畫",
+        "title": "全球海選賽介紹與報名",
+        "url": "https://sites.google.com/view/ivycup-tw/全球海選賽global-preliminary/全球海選賽global-preliminary介紹與報名"
+      },
+      {
+        "title": "全球海選賽參賽影片製作指引",
+        "url": "https://sites.google.com/view/ivycup-tw/全球海選賽global-preliminary/全球海選賽global-preliminary參賽影片製作指引"
+      },
+      {
+        "title": "都市/地區半決賽介紹",
+        "url": "https://sites.google.com/view/ivycup-tw/都市地區半決賽semi-final/都市地區半決賽semi-final介紹"
+      },
+      {
+        "title": "國立臺灣師範大學活動說明函",
         "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/28049/%E5%85%AC%E6%96%87.pdf"
       }
     ],
-    "registration": null
+    "registration": "https://gladstore.certiworld.com.tw/product/ivycup-zhang-chun-teng-da-xue-lian-meng-guo-ji-kou-yu-da/"
   },
   "found_via": [
+    {
+      "name": "sites.google.com",
+      "url": "https://sites.google.com/view/ivycup-tw/"
+    },
     {
       "name": "新竹女中 活動研習",
       "url": "https://www.hgsh.hc.edu.tw/news/ivy-cup%e5%b8%b8%e6%98%a5%e8%97%a4%e5%a4%a7%e5%ad%b8%e8%81%af%e7%9b%9f%e5%9c%8b%e9%9a%9b%e5%8f%a3%e8%aa%9e%e5%a4%a7%e8%b3%bd/"
@@ -153,10 +256,11 @@
     }
   ],
   "verification": {
-    "last_verified": "2026-11-30",
+    "last_verified": "2026-12-01",
     "method": "single",
     "unread": [
-      "IVY CUP臺灣地區活動資訊網站（https://sites.google.com/view/ivycup-tw/）"
+      "國際標準活動流程圖",
+      "都市/地區半決賽 Quiz Bank 參考題庫"
     ],
     "note": null,
     "readers": [
@@ -164,7 +268,8 @@
     ]
   },
   "first_seen": "2026-11-24",
-  "updated": "2026-11-26",
+  "updated": "2026-12-01",
+  "conflict": "全球海選介紹與報名頁的報名時間標題寫「2026年春季全球海選」，同頁的海選作品要求與國立臺灣師範大學 115 年 9 月 17 日函則寫秋季賽，兩者給的截止日同為 2026 年 11 月 18 日。",
   "level": "checked",
   "url": "https://yuanaruru.com/tw-hs-contests/contests/2026-ivy-cup-fall/",
   "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2026-ivy-cup-fall.md"

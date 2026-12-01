@@ -1,0 +1,308 @@
+{
+  "schema": 1,
+  "id": "2026-aifrc-playoffs",
+  "title": "2026雙北盃 AiFRC(Ai-FIRST Robotics Competition)全國高級中等學校季後賽",
+  "edition": "2026",
+  "summary": "高中職 FRC 隊伍以自製機器人組成聯盟對戰，爭取聯盟冠軍與各項評審獎項。",
+  "organizers": [
+    {
+      "name": "新北市政府教育局",
+      "role": "主辦"
+    },
+    {
+      "name": "臺北市政府教育局",
+      "role": "主辦"
+    },
+    {
+      "name": "新北市立安康高級中學",
+      "role": "承辦"
+    },
+    {
+      "name": "新北市立三民高級中學",
+      "role": "協辦"
+    },
+    {
+      "name": "新北市立石碇高級中學",
+      "role": "協辦"
+    },
+    {
+      "name": "新北市立樹林高級中學",
+      "role": "協辦"
+    },
+    {
+      "name": "剛恆毅學校財團法人新北市天主教恆毅高級中學",
+      "role": "協辦"
+    },
+    {
+      "name": "南山學校財團法人新北市南山高級中學",
+      "role": "協辦"
+    },
+    {
+      "name": "鄭義燕學校財團法人新北市私立格致高級中等學校",
+      "role": "協辦"
+    },
+    {
+      "name": "天主教崇光學校財團法人新北市崇光高級中學",
+      "role": "協辦"
+    },
+    {
+      "name": "新北市立錦和高級中學",
+      "role": "協辦"
+    },
+    {
+      "name": "新北市立新莊高級中學",
+      "role": "協辦"
+    },
+    {
+      "name": "臺北市立南港高級工業職業學校",
+      "role": "協辦"
+    },
+    {
+      "name": "臺北市立第一女子高級中學",
+      "role": "協辦"
+    },
+    {
+      "name": "臺北市立成功高級中學",
+      "role": "協辦"
+    }
+  ],
+  "categories": [
+    "工程與製造",
+    "資訊與 AI"
+  ],
+  "eligibility": {
+    "levels": [
+      "高中",
+      "高職"
+    ],
+    "division": "hs_only",
+    "regions": [
+      "全國"
+    ],
+    "nomination": "none",
+    "team_min": null,
+    "team_max": null,
+    "teacher": "required",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.hgsh.hc.edu.tw/view-doc/6/2026雙北盃全國高級中等學校季後賽實實施計畫.pdf",
+        "quote": "一、推廣全國高級中學師生參與FRC 競賽，引導師生發展創新及跨領域教學。"
+      },
+      {
+        "url": "https://www.hgsh.hc.edu.tw/view-doc/6/2026雙北盃全國高級中等學校季後賽實實施計畫.pdf",
+        "quote": "(一)國內各縣市FRC 團隊參加，每隊師生人數上限共30 名。"
+      },
+      {
+        "url": "https://www.hgsh.hc.edu.tw/view-doc/6/2026雙北盃全國高級中等學校季後賽實實施計畫.pdf",
+        "quote": "(三)新手團隊請以學校為單位報名參加，每隊師生人數上限30 名。"
+      },
+      {
+        "url": "https://www.hgsh.hc.edu.tw/view-doc/6/2026雙北盃全國高級中等學校季後賽實實施計畫.pdf",
+        "quote": "以企業認證團隊或學校為單位報名，若報名隊伍數未達12 隊則不予辦理競賽。"
+      },
+      {
+        "url": "https://www.hgsh.hc.edu.tw/view-doc/6/2026雙北盃全國高級中等學校季後賽實實施計畫.pdf",
+        "quote": "各參賽隊伍之領隊教師務必出席參加，並請各隊指導教練及隊長共同與會"
+      }
+    ]
+  },
+  "dates": [
+    {
+      "kind": "registration_deadline",
+      "label": "競賽報名截止",
+      "date": "2026-07-10",
+      "time": "16:00",
+      "original": "115 年7 月10 日(星期五)16 時止",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.hgsh.hc.edu.tw/view-doc/6/2026雙北盃全國高級中等學校季後賽實實施計畫.pdf",
+          "quote": "一、即日起至115 年7 月10 日(星期五)16 時止，以企業認證團隊或學校為單位報名"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "線上領隊會議",
+      "date": "2026-07-14",
+      "time": "10:00",
+      "original": "115 年7 月14 日（星期二）10 時",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.hgsh.hc.edu.tw/view-doc/6/2026雙北盃全國高級中等學校季後賽實實施計畫.pdf",
+          "quote": "三、領隊會議：於115 年7 月14 日（星期二）10 時辦理線上領隊會議，說明競賽規則、活動流程、安全事項及相關行政事宜。"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "競賽準備與場地佈置",
+      "date": "2026-08-12",
+      "time": null,
+      "original": "115 年8 月12 日(星期三)",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.hgsh.hc.edu.tw/view-doc/6/2026雙北盃全國高級中等學校季後賽實實施計畫.pdf",
+          "quote": "一、活動時間：115 年8 月12 日(星期三) 至115 年8 月14 日(星期五)。"
+        }
+      ]
+    },
+    {
+      "kind": "final_event",
+      "label": "參賽隊伍報到、練習賽與積分賽",
+      "date": "2026-08-13",
+      "time": null,
+      "original": "115 年8 月13 日(星期四)",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.hgsh.hc.edu.tw/view-doc/6/2026雙北盃全國高級中等學校季後賽實實施計畫.pdf",
+          "quote": "115 年8 月13 日(星期四)"
+        }
+      ]
+    },
+    {
+      "kind": "final_event",
+      "label": "積分賽、聯盟選隊、決賽與頒獎",
+      "date": "2026-08-14",
+      "time": null,
+      "original": "8 月14 日(五)",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.hgsh.hc.edu.tw/view-doc/6/2026雙北盃全國高級中等學校季後賽實實施計畫.pdf",
+          "quote": "8 月14 日(五)"
+        },
+        {
+          "url": "https://www.hgsh.hc.edu.tw/view-doc/6/2026雙北盃全國高級中等學校季後賽實實施計畫.pdf",
+          "quote": "一、活動時間：115 年8 月12 日(星期三) 至115 年8 月14 日(星期五)。"
+        }
+      ]
+    }
+  ],
+  "deliverables": [
+    {
+      "stage": "季後賽",
+      "what": "每隊 1 組機器人，參加練習賽、10 場積分賽及聯盟雙敗淘汰賽",
+      "how": "onsite"
+    },
+    {
+      "stage": "評審獎項",
+      "what": "評審於比賽空檔到各隊維修區與學生面談評比",
+      "how": "onsite"
+    }
+  ],
+  "attendance": {
+    "value": "all",
+    "where": "臺北和平籃球館（臺北市大安區敦南街76巷28號）",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.hgsh.hc.edu.tw/view-doc/6/2026雙北盃全國高級中等學校季後賽實實施計畫.pdf",
+        "quote": "二、活動地點：臺北和平籃球館 (臺北市大安區敦南街76 巷28 號)。"
+      },
+      {
+        "url": "https://www.hgsh.hc.edu.tw/view-doc/6/2026雙北盃全國高級中等學校季後賽實實施計畫.pdf",
+        "quote": "8:00-9:00 參賽隊伍報到"
+      }
+    ]
+  },
+  "fee": {
+    "value": "none",
+    "amount": null,
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://www.hgsh.hc.edu.tw/view-doc/6/2026雙北盃全國高級中等學校季後賽實實施計畫.pdf"
+      }
+    ]
+  },
+  "prizes": {
+    "text": "聯盟冠軍 3 隊各獎金 15,000 元及獎狀、獎牌、錦旗；聯盟亞軍 3 隊各 10,000 元及獎狀、獎牌；聯盟季軍 3 隊各 6,000 元及獎狀、獎牌。評審獎項卓越工程獎、團隊精神獎、工業設計獎、控制創新獎、團隊意象獎、評審團獎、新秀全明星獎、工程啟發獎、影響力獎各 1 隊，頒獎狀、獎牌，影響力獎另頒錦旗。",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.hgsh.hc.edu.tw/view-doc/6/2026雙北盃全國高級中等學校季後賽實實施計畫.pdf",
+        "quote": "聯盟冠軍 3 獎狀乙紙，獎牌乙面，錦旗乙面 獎金新臺幣15,000 元(AMD 獨家贊助)"
+      },
+      {
+        "url": "https://www.hgsh.hc.edu.tw/view-doc/6/2026雙北盃全國高級中等學校季後賽實實施計畫.pdf",
+        "quote": "聯盟亞軍 3 獎狀乙紙，獎牌乙面 獎金新臺幣10,000 元(AMD 獨家贊助)"
+      },
+      {
+        "url": "https://www.hgsh.hc.edu.tw/view-doc/6/2026雙北盃全國高級中等學校季後賽實實施計畫.pdf",
+        "quote": "聯盟季軍 3 獎狀乙紙，獎牌乙面 獎金新臺幣6,000 元(AMD 獨家贊助)"
+      },
+      {
+        "url": "https://www.hgsh.hc.edu.tw/view-doc/6/2026雙北盃全國高級中等學校季後賽實實施計畫.pdf",
+        "quote": "卓越工程獎 1 獎狀乙紙，獎牌乙面 團隊精神獎 1 獎狀乙紙，獎牌乙面 工業設計獎 1 獎狀乙紙，獎牌乙面 控制創新獎 1 獎狀乙紙，獎牌乙面"
+      },
+      {
+        "url": "https://www.hgsh.hc.edu.tw/view-doc/6/2026雙北盃全國高級中等學校季後賽實實施計畫.pdf",
+        "quote": "團隊意象獎 1 獎狀乙紙，獎牌乙面 評審團獎 1 獎狀乙紙，獎牌乙面 新秀全明星獎 1 獎狀乙紙，獎牌乙面 工程啟發獎 1 獎狀乙紙，獎牌乙面"
+      },
+      {
+        "url": "https://www.hgsh.hc.edu.tw/view-doc/6/2026雙北盃全國高級中等學校季後賽實實施計畫.pdf",
+        "quote": "影響力獎 1 獎狀乙紙，獎牌乙面，錦旗乙面"
+      }
+    ]
+  },
+  "ai_policy": {
+    "value": "not_mentioned",
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://www.hgsh.hc.edu.tw/view-doc/6/2026雙北盃全國高級中等學校季後賽實實施計畫.pdf"
+      }
+    ]
+  },
+  "links": {
+    "official": null,
+    "rules": [
+      {
+        "title": "2026雙北盃全國高級中等學校季後賽實施計畫",
+        "url": "https://www.hgsh.hc.edu.tw/view-doc/6/2026雙北盃全國高級中等學校季後賽實實施計畫.pdf"
+      },
+      {
+        "title": "2026 FRC Game Manual",
+        "url": "https://firstfrc.blob.core.windows.net/frc2026/Manual/2026GameManual.pdf"
+      }
+    ],
+    "registration": "https://forms.gle/koQY6r4SCNgWiEfZ8"
+  },
+  "found_via": [
+    {
+      "name": "新竹女中 活動研習",
+      "url": "https://www.hgsh.hc.edu.tw/news/2026%e9%9b%99%e5%8c%97%e7%9b%83-aifrcai-first-robotics-competition%e5%85%a8%e5%9c%8b%e9%ab%98%e7%b4%9a%e4%b8%ad%e7%ad%89%e5%ad%b8%e6%a0%a1%e5%ad%a3%e5%be%8c%e8%b3%bd%e5%af%a6/"
+    },
+    {
+      "name": "新竹高商 消息公佈欄",
+      "url": "https://www.hccvs.hc.edu.tw/ischool/public/news_view/show.php?nid=25936"
+    },
+    {
+      "name": "武陵高中 校外競賽",
+      "url": "http://www.wlsh.tyc.edu.tw/p/406-1000-42756,r83.php?Lang=zh-tw"
+    }
+  ],
+  "verification": {
+    "last_verified": "2026-12-01",
+    "method": "single",
+    "unread": [
+      "2026 FRC Game Manual",
+      "競賽場地配置圖"
+    ],
+    "note": null,
+    "readers": [
+      "claude-opus-5-5"
+    ]
+  },
+  "first_seen": "2026-11-24",
+  "updated": "2026-12-01",
+  "conflict": "新竹女中與武陵高中的公告寫每隊製作1臺重達56公斤機器人，實施計畫寫1組機器人重達約52公斤。",
+  "level": "checked",
+  "url": "https://yuanaruru.com/tw-hs-contests/contests/2026-aifrc-playoffs/",
+  "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2026-aifrc-playoffs.md"
+}

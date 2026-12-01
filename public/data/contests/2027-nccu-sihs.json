@@ -1,0 +1,347 @@
+{
+  "schema": 1,
+  "id": "2027-nccu-sihs",
+  "title": "115學年度全國人文社會永續行動創新應用競賽",
+  "edition": "115 學年度",
+  "summary": "大專與高中職學生跨領域組隊，運用 AI 與設計思考，就永續社會議題提出可執行的解決方案。",
+  "organizers": [
+    {
+      "name": "國立政治大學",
+      "role": "主辦"
+    },
+    {
+      "name": "教育部資訊及科技教育司",
+      "role": "指導"
+    }
+  ],
+  "categories": [
+    "社會人文",
+    "創業與企劃",
+    "資訊與 AI"
+  ],
+  "eligibility": {
+    "levels": [
+      "高中",
+      "高職",
+      "五專",
+      "大專"
+    ],
+    "division": "mixed",
+    "regions": [
+      "全國"
+    ],
+    "nomination": "none",
+    "team_min": 4,
+    "team_max": 6,
+    "teacher": "required",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://bhuntr.com/tw/competitions/sihs2026",
+        "quote": "全國大專校院在學學生均可參賽（含五專四、五年級、二技、二專、三專等專科學校在學學生，不含在職專班及碩、博士生）。"
+      },
+      {
+        "url": "https://bhuntr.com/tw/competitions/sihs2026",
+        "quote": "全國大專校院在學學生（同上）暨全國高中職在學學生均可參賽。"
+      },
+      {
+        "url": "https://bhuntr.com/tw/competitions/sihs2026",
+        "quote": "組隊條件：每隊人數以4至6人為限，須由大專院校在學學生與高中職在學學生共同組成，且團隊中至少須包含2名高中職在學學生；各團隊須搭配指導老師2至3人，其中須包含大專校院及高中職老師至少各1名。"
+      },
+      {
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/28861/%E3%80%8C115%E5%AD%B8%E5%B9%B4%E5%BA%A6%E5%85%A8%E5%9C%8B%E4%BA%BA%E6%96%87%E7%A4%BE%E6%9C%83%E6%B0%B8%E7%BA%8C%E8%A1%8C%E5%8B%95%E5%89%B5%E6%96%B0%E6%87%89%E7%94%A8%E7%AB%B6%E8%B3%BD%E3%80%8D%E5%85%AC%E6%96%87.pdf",
+        "quote": "本競賽初賽線上報名自116年2月22日起至3月15日止"
+      }
+    ]
+  },
+  "dates": [
+    {
+      "kind": "other",
+      "label": "競賽線上說明會",
+      "date": "2026-12-11",
+      "time": "12:00",
+      "original": "115年12月11日中午12時",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/28861/%E3%80%8C115%E5%AD%B8%E5%B9%B4%E5%BA%A6%E5%85%A8%E5%9C%8B%E4%BA%BA%E6%96%87%E7%A4%BE%E6%9C%83%E6%B0%B8%E7%BA%8C%E8%A1%8C%E5%8B%95%E5%89%B5%E6%96%B0%E6%87%89%E7%94%A8%E7%AB%B6%E8%B3%BD%E3%80%8D%E5%85%AC%E6%96%87.pdf",
+          "quote": "訂於115年12月11日中午12時辦理線上說明會"
+        },
+        {
+          "url": "https://cdn.bountyhunter.co/file-presign/3e5e5e5a-1d89-4267-93f4-bd3ec808331c.pdf?dl=%E7%AB%B6%E8%B3%BD%E9%87%8D%E8%A6%81%E6%99%82%E7%A8%8B%E8%A1%A8.pdf",
+          "quote": "一、競賽線上說明會"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "初賽培力工作坊（臺北場）",
+      "date": "2027-02-20",
+      "time": null,
+      "original": "116 年2 月20 日（六）",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://cdn.bountyhunter.co/file-presign/3e5e5e5a-1d89-4267-93f4-bd3ec808331c.pdf?dl=%E7%AB%B6%E8%B3%BD%E9%87%8D%E8%A6%81%E6%99%82%E7%A8%8B%E8%A1%A8.pdf",
+          "quote": "臺北場116 年2 月20 日（六）"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "初賽培力工作坊（臺中場）",
+      "date": "2027-03-06",
+      "time": null,
+      "original": "116 年3 月6 日（六）",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://cdn.bountyhunter.co/file-presign/3e5e5e5a-1d89-4267-93f4-bd3ec808331c.pdf?dl=%E7%AB%B6%E8%B3%BD%E9%87%8D%E8%A6%81%E6%99%82%E7%A8%8B%E8%A1%A8.pdf",
+          "quote": "臺中場116 年3 月6 日（六）"
+        }
+      ]
+    },
+    {
+      "kind": "registration_deadline",
+      "label": "初賽線上報名截止",
+      "date": "2027-03-15",
+      "time": "17:00",
+      "original": "116 年2 月22 日（一）至3 月15 日（一）下午5:00",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://cdn.bountyhunter.co/file-presign/3e5e5e5a-1d89-4267-93f4-bd3ec808331c.pdf?dl=%E7%AB%B6%E8%B3%BD%E9%87%8D%E8%A6%81%E6%99%82%E7%A8%8B%E8%A1%A8.pdf",
+          "quote": "四、初賽報名"
+        },
+        {
+          "url": "https://cdn.bountyhunter.co/file-presign/3e5e5e5a-1d89-4267-93f4-bd3ec808331c.pdf?dl=%E7%AB%B6%E8%B3%BD%E9%87%8D%E8%A6%81%E6%99%82%E7%A8%8B%E8%A1%A8.pdf",
+          "quote": "116 年2 月22 日（一）至3 月15 日（一）下午5:00"
+        }
+      ]
+    },
+    {
+      "kind": "submission_deadline",
+      "label": "初賽交件截止",
+      "date": "2027-03-15",
+      "time": "17:00",
+      "original": "116 年3 月1 日（一）至3 月15 日（一）下午5:00",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://cdn.bountyhunter.co/file-presign/3e5e5e5a-1d89-4267-93f4-bd3ec808331c.pdf?dl=%E7%AB%B6%E8%B3%BD%E9%87%8D%E8%A6%81%E6%99%82%E7%A8%8B%E8%A1%A8.pdf",
+          "quote": "五、初賽交件"
+        },
+        {
+          "url": "https://cdn.bountyhunter.co/file-presign/3e5e5e5a-1d89-4267-93f4-bd3ec808331c.pdf?dl=%E7%AB%B6%E8%B3%BD%E9%87%8D%E8%A6%81%E6%99%82%E7%A8%8B%E8%A1%A8.pdf",
+          "quote": "116 年3 月1 日（一）至3 月15 日（一）下午5:00"
+        }
+      ]
+    },
+    {
+      "kind": "shortlist_announcement",
+      "label": "入圍名單公布（此日前）",
+      "date": "2027-04-16",
+      "time": null,
+      "original": "116 年4 月16 日（五）前",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://cdn.bountyhunter.co/file-presign/3e5e5e5a-1d89-4267-93f4-bd3ec808331c.pdf?dl=%E7%AB%B6%E8%B3%BD%E9%87%8D%E8%A6%81%E6%99%82%E7%A8%8B%E8%A1%A8.pdf",
+          "quote": "七、入圍名單公布"
+        },
+        {
+          "url": "https://cdn.bountyhunter.co/file-presign/3e5e5e5a-1d89-4267-93f4-bd3ec808331c.pdf?dl=%E7%AB%B6%E8%B3%BD%E9%87%8D%E8%A6%81%E6%99%82%E7%A8%8B%E8%A1%A8.pdf",
+          "quote": "116 年4 月16 日（五）前"
+        }
+      ]
+    },
+    {
+      "kind": "final_event",
+      "label": "決賽（7 月 3 日至 4 日）",
+      "date": "2027-07-03",
+      "time": null,
+      "original": "116 年7 月3 日（六）至7 月4 日（日）",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://cdn.bountyhunter.co/file-presign/3e5e5e5a-1d89-4267-93f4-bd3ec808331c.pdf?dl=%E7%AB%B6%E8%B3%BD%E9%87%8D%E8%A6%81%E6%99%82%E7%A8%8B%E8%A1%A8.pdf",
+          "quote": "十、決賽"
+        },
+        {
+          "url": "https://cdn.bountyhunter.co/file-presign/3e5e5e5a-1d89-4267-93f4-bd3ec808331c.pdf?dl=%E7%AB%B6%E8%B3%BD%E9%87%8D%E8%A6%81%E6%99%82%E7%A8%8B%E8%A1%A8.pdf",
+          "quote": "116 年7 月3 日（六）至7 月4 日（日）"
+        }
+      ]
+    },
+    {
+      "kind": "result_announcement",
+      "label": "成果交流暨頒獎典禮",
+      "date": "2027-07-04",
+      "time": null,
+      "original": "116 年7 月4 日（日）",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://cdn.bountyhunter.co/file-presign/3e5e5e5a-1d89-4267-93f4-bd3ec808331c.pdf?dl=%E7%AB%B6%E8%B3%BD%E9%87%8D%E8%A6%81%E6%99%82%E7%A8%8B%E8%A1%A8.pdf",
+          "quote": "十一、成果交流暨頒獎典禮"
+        },
+        {
+          "url": "https://cdn.bountyhunter.co/file-presign/3e5e5e5a-1d89-4267-93f4-bd3ec808331c.pdf?dl=%E7%AB%B6%E8%B3%BD%E9%87%8D%E8%A6%81%E6%99%82%E7%A8%8B%E8%A1%A8.pdf",
+          "quote": "十一、成果交流暨頒獎典禮 116 年7 月4 日（日）"
+        }
+      ]
+    }
+  ],
+  "deliverables": [
+    {
+      "stage": "初賽報名",
+      "what": "團隊資料，並說明提案對應的永續發展目標項目",
+      "how": "online"
+    },
+    {
+      "stage": "初賽交件",
+      "what": "計畫構想書",
+      "how": "unknown"
+    },
+    {
+      "stage": "決賽（入圍團隊）",
+      "what": "暑假 30 小時跨日黑客松",
+      "how": "unknown"
+    }
+  ],
+  "attendance": {
+    "value": "finalists",
+    "where": null,
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://bhuntr.com/tw/competitions/sihs2026",
+        "quote": "完成寒假初賽工作坊及暑假30小時跨日黑客松決賽（符合出席規定）"
+      },
+      {
+        "url": "https://cdn.bountyhunter.co/file-presign/3e5e5e5a-1d89-4267-93f4-bd3ec808331c.pdf?dl=%E7%AB%B6%E8%B3%BD%E9%87%8D%E8%A6%81%E6%99%82%E7%A8%8B%E8%A1%A8.pdf",
+        "quote": "116 年7 月3 日（六）至7 月4 日（日）"
+      }
+    ]
+  },
+  "fee": {
+    "value": "unknown",
+    "amount": null,
+    "basis": "unread",
+    "evidence": []
+  },
+  "prizes": {
+    "text": "大專組與綜合組各設評審團特別獎 35,000 元/隊、優選 25,000 元/隊、佳作 5,000 元/隊，皆附獎狀；海報人氣獎每隊 3,000 元及獎狀；交通部 TDX 特別獎兩組各 1 隊 10,000 元；另有大數據股份有限公司特別獎。",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://bhuntr.com/tw/competitions/sihs2026",
+        "quote": "大專組評審團特別獎：35,000元/隊，獲頒獎狀1幀。優選：25,000元/隊，獲頒獎狀1幀。佳作：5,000元/隊，獲頒獎狀1幀。"
+      },
+      {
+        "url": "https://bhuntr.com/tw/competitions/sihs2026",
+        "quote": "綜合組評審團特別獎：35,000元/隊，獲頒獎狀1幀。優選：25,000元/隊，獲頒獎狀1幀。佳作：5,000元/隊，獲頒獎狀1幀。"
+      },
+      {
+        "url": "https://bhuntr.com/tw/competitions/sihs2026",
+        "quote": "海報人氣獎每隊可獲頒獎金3,000元及獎狀一幀。"
+      },
+      {
+        "url": "https://bhuntr.com/tw/competitions/sihs2026",
+        "quote": "大專組與綜合組各取1隊，並各頒發新臺幣10,000元獎金。本獎項可與其他獎項同時領取。"
+      },
+      {
+        "url": "https://bhuntr.com/tw/competitions/sihs2026",
+        "quote": "大數據股份有限公司特別獎凡以大數據股份有限公司提供之數據資料庫為基礎進行應用並晉級決賽之隊伍，將由評審團評選成果表現最佳者頒發特別獎。"
+      }
+    ]
+  },
+  "ai_policy": {
+    "value": "allowed",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://bhuntr.com/tw/competitions/sihs2026",
+        "quote": "AI人工智慧協作：讓AI成為你的得力夥伴，加速問題探索與方案發想。"
+      }
+    ]
+  },
+  "links": {
+    "official": "https://proj.moe.edu.tw/sihs/",
+    "rules": [
+      {
+        "title": "競賽重要時程表",
+        "url": "https://cdn.bountyhunter.co/file-presign/3e5e5e5a-1d89-4267-93f4-bd3ec808331c.pdf?dl=%E7%AB%B6%E8%B3%BD%E9%87%8D%E8%A6%81%E6%99%82%E7%A8%8B%E8%A1%A8.pdf"
+      }
+    ],
+    "registration": null
+  },
+  "found_via": [
+    {
+      "name": "獎金獵人 競賽平台",
+      "url": "https://bhuntr.com/tw/competitions/sihs2026"
+    },
+    {
+      "name": "彰化高中 競賽公告",
+      "url": "https://www.chsh.chc.edu.tw/p/406-1009-197258,r70.php?Lang=zh-tw"
+    },
+    {
+      "name": "三重商工 學生事務公告",
+      "url": "https://www.scvs.ntpc.edu.tw/p/406-1000-16101,r28.php"
+    },
+    {
+      "name": "錦和高中 學生競賽",
+      "url": "https://www.jhsh.ntpc.edu.tw/p/406-1000-21459,r51.php?Lang=zh-tw"
+    },
+    {
+      "name": "苗栗高中 學生校外營隊、活動、比賽",
+      "url": "https://www.mlsh.mlc.edu.tw/ischool/public/news_view/show.php?nid=28861"
+    },
+    {
+      "name": "大同高中 學生競賽活動",
+      "url": "https://www.ttsh.tp.edu.tw/news/%e6%94%bf%e6%b2%bb%e5%a4%a7%e5%ad%b8%e3%80%8c115%e5%ad%b8%e5%b9%b4%e5%ba%a6%e5%85%a8%e5%9c%8b%e4%ba%ba%e6%96%87%e7%a4%be%e6%9c%83%e6%b0%b8%e7%ba%8c%e8%a1%8c%e5%8b%95%e5%89%b5%e6%96%b0%e6%87%89/"
+    },
+    {
+      "name": "獎金獵人 競賽平台",
+      "url": "https://bhuntr.com/tw/competitions/quqfq8d1e0n9oj90uu"
+    },
+    {
+      "name": "成功高中 活動競賽",
+      "url": "https://www.cksh.tp.edu.tw/news/%e3%80%90%e8%bd%89%e7%9f%a5%e3%80%91-%e5%9c%8b%e7%ab%8b%e6%94%bf%e6%b2%bb%e5%a4%a7%e5%ad%b8%e8%be%a6%e7%90%86%e3%80%8c115%e5%ad%b8%e5%b9%b4%e5%ba%a6%e5%85%a8%e5%9c%8b%e4%ba%ba%e6%96%87%e7%a4%be/"
+    },
+    {
+      "name": "大里高中 校外活動與競賽",
+      "url": "https://dlsh.tc.edu.tw/p/406-1068-654570,r2145.php"
+    },
+    {
+      "name": "新竹女中 活動研習",
+      "url": "https://www.hgsh.hc.edu.tw/news/115%e5%ad%b8%e5%b9%b4%e5%ba%a6%e5%85%a8%e5%9c%8b%e4%ba%ba%e6%96%87%e7%a4%be%e6%9c%83%e6%b0%b8%e7%ba%8c%e8%a1%8c%e5%8b%95%e5%89%b5%e6%96%b0%e6%87%89%e7%94%a8%e7%ab%b6%e8%b3%bd/"
+    },
+    {
+      "name": "苗栗農工 處室公告",
+      "url": "https://www.mlaivs.mlc.edu.tw/ischool/public/news_view/show.php?nid=27283"
+    },
+    {
+      "name": "高師大附中 校外競賽與活動",
+      "url": "https://www.nknush.kh.edu.tw/announcement/high-school-news/23942/%e7%ab%b6%e8%b3%bd115%e5%ad%b8%e5%b9%b4%e5%ba%a6%e5%85%a8%e5%9c%8b%e4%ba%ba%e6%96%87%e7%a4%be%e6%9c%83%e6%b0%b8%e7%ba%8c%e8%a1%8c%e5%8b%95%e5%89%b5%e6%96%b0%e6%87%89%e7%94%a8%e7%ab%b6%e8%b3%bd/"
+    }
+  ],
+  "verification": {
+    "last_verified": "2026-12-01",
+    "method": "dual",
+    "unread": [
+      "附錄一（永續發展目標相關資訊）",
+      "競賽網站公告之 115 學年度各項辦法"
+    ],
+    "note": null,
+    "readers": [
+      "claude-opus-5-5",
+      "claude-opus-5-5"
+    ]
+  },
+  "first_seen": "2026-11-24",
+  "updated": "2026-12-01",
+  "level": "verified",
+  "url": "https://yuanaruru.com/tw-hs-contests/contests/2027-nccu-sihs/",
+  "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2027-nccu-sihs.md"
+}

@@ -1,0 +1,313 @@
+{
+  "schema": 1,
+  "id": "2026-national-science-fair",
+  "title": "全國中小學科學展覽會",
+  "edition": "第 66 屆",
+  "summary": "經學校與地方科展選拔的國小至高中職學生，以科學研究作品參展並接受分組分科評審。",
+  "organizers": [
+    {
+      "name": "國立臺灣科學教育館",
+      "role": "主辦"
+    },
+    {
+      "name": "桃園市政府",
+      "role": "承辦"
+    },
+    {
+      "name": "教育部國民及學前教育署",
+      "role": "協辦"
+    },
+    {
+      "name": "教育部",
+      "role": "指導"
+    },
+    {
+      "name": "國家科學及技術委員會",
+      "role": "指導"
+    }
+  ],
+  "categories": [
+    "自然科學",
+    "數學",
+    "工程與製造"
+  ],
+  "eligibility": {
+    "levels": [
+      "國小",
+      "國中",
+      "高中",
+      "高職",
+      "五專"
+    ],
+    "division": "separate",
+    "regions": [
+      "全國"
+    ],
+    "nomination": "school",
+    "team_min": 1,
+    "team_max": 3,
+    "teacher": "required",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://twsf.ntsec.gov.tw/Article.aspx?a=38&lang=1",
+        "quote": "國民小學四、五、六年級且未滿十五歲之學生或相當年級之高級中等以下教育階段非學校型態實驗教育學生參加。"
+      },
+      {
+        "url": "https://twsf.ntsec.gov.tw/Article.aspx?a=38&lang=1",
+        "quote": "國民中學且未滿十八歲之學生或相當年級之高級中等以下教育階段非學校型態實驗教育學生參加。"
+      },
+      {
+        "url": "https://twsf.ntsec.gov.tw/Article.aspx?a=38&lang=1",
+        "quote": "高級中等學校、五專前三年學生且未滿二十歲或相當年級之高級中等以下教育階段非學校型態實驗教育學生參加。"
+      },
+      {
+        "url": "https://twsf.ntsec.gov.tw/Article.aspx?a=38&lang=1",
+        "quote": "由各區內公私立高級中學、高級職業學校科學展覽會所選拔之優秀作品參加"
+      },
+      {
+        "url": "https://twsf.ntsec.gov.tw/Article.aspx?a=38&lang=1",
+        "quote": "由各縣(市)、分區及直轄市等科學展覽會所選拔之優勝作品參加。"
+      },
+      {
+        "url": "https://twsf.ntsec.gov.tw/Article.aspx?a=38&lang=1",
+        "quote": "學校對於學生從事科學研究，可鼓勵團體方式進行，科展作品亦得共同研製。國中組及高級中等學校組最多三名、國小組最多六名為限。"
+      },
+      {
+        "url": "https://twsf.ntsec.gov.tw/Article.aspx?a=38&lang=1",
+        "quote": "參展作品之指導教師至少一位為第一作者同校教師或實驗教育教學者擔任。"
+      }
+    ]
+  },
+  "dates": [
+    {
+      "kind": "registration_deadline",
+      "label": "地方科展辦理單位線上報名截止",
+      "date": "2026-06-10",
+      "time": null,
+      "original": "115年6月01日至6月10日",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://twsf.ntsec.gov.tw/News-Content.aspx?lang=1&nid=1466&p=1&title=",
+          "quote": "報名日程：115年6月01日至6月10日"
+        },
+        {
+          "url": "https://twsf.ntsec.gov.tw/News-Content.aspx?lang=1&nid=1492&p=1&title=",
+          "quote": "全國科展報名日期為本年6月1日至6月10日止，請各地方科展辦理單位至報名入口網線上報名"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "大會報到布置截止",
+      "date": "2026-07-13",
+      "time": "13:30",
+      "original": "7月13日上午8時30分至下午1時30分",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://twsf.ntsec.gov.tw/News-Content.aspx?lang=1&nid=1492&p=1&title=",
+          "quote": "大會報到布置時間訂於本年7月13日上午8時30分至下午1時30分，請依大會排定時段進出場完成，逾時恕不受理報到"
+        },
+        {
+          "url": "https://twsf.ntsec.gov.tw/News-Content.aspx?lang=1&nid=1466&p=1&title=",
+          "quote": "辦理日程：115年7月13日至7月19日"
+        }
+      ]
+    },
+    {
+      "kind": "final_event",
+      "label": "第1次評審（作者口頭報告與評審詢答）",
+      "date": "2026-07-14",
+      "time": null,
+      "original": "7月14日",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://twsf.ntsec.gov.tw/News-Content.aspx?lang=1&nid=1492&p=1&title=",
+          "quote": "本屆7月14日第1次評審，每件作品約15分鐘，作者口頭報告5-7分鐘、評審委員詢答8-10分鐘為原則，請轉知參賽作者準備。"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "公開展覽作者親自解說（下午）",
+      "date": "2026-07-15",
+      "time": null,
+      "original": "7月15日下午",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://twsf.ntsec.gov.tw/News-Content.aspx?lang=1&nid=1492&p=1&title=",
+          "quote": "7月15日下午及7月16日下午為參展作者親自解說之公開展覽"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "公開展覽作者親自解說（下午）",
+      "date": "2026-07-16",
+      "time": null,
+      "original": "7月16日下午",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://twsf.ntsec.gov.tw/News-Content.aspx?lang=1&nid=1492&p=1&title=",
+          "quote": "7月15日下午及7月16日下午為參展作者親自解說之公開展覽"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "全國科展辦理日程最後一日",
+      "date": "2026-07-19",
+      "time": null,
+      "original": "115年7月13日至7月19日",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://twsf.ntsec.gov.tw/News-Content.aspx?lang=1&nid=1466&p=1&title=",
+          "quote": "辦理日程：115年7月13日至7月19日"
+        }
+      ]
+    }
+  ],
+  "deliverables": [
+    {
+      "stage": "報名（由地方科展辦理單位送件）",
+      "what": "作品送展表、作品說明書（30 頁內，含 300 字內摘要與參考文獻）及 PDF 與 WORD 或 ODT 電腦檔，填列上傳於科教館線上報名網",
+      "how": "online"
+    },
+    {
+      "stage": "報名（線上資料審核通過後）",
+      "what": "作品送展清冊、作品送展表與每件作品說明書書面二份，寄送科教館",
+      "how": "mail"
+    },
+    {
+      "stage": "報到布置",
+      "what": "作品說明板海報、可放在桌面的實物（深 60、寬 70、高 50 公分內，20 公斤內），研究日誌或實驗觀察原始紀錄本攜往會場",
+      "how": "onsite"
+    },
+    {
+      "stage": "評審",
+      "what": "全體作者到場，口頭報告 5 至 7 分鐘、評審委員詢答 8 至 10 分鐘",
+      "how": "onsite"
+    },
+    {
+      "stage": "公開展覽",
+      "what": "作者親自解說作品",
+      "how": "onsite"
+    }
+  ],
+  "attendance": {
+    "value": "all",
+    "where": "桃園市",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://twsf.ntsec.gov.tw/Article.aspx?a=38&lang=1",
+        "quote": "評審期間每件作品全體作者應到場說明並回答評審委員問題，無故不到之作者予以除名。"
+      },
+      {
+        "url": "https://twsf.ntsec.gov.tw/News-Content.aspx?lang=1&nid=1466&p=1&title=",
+        "quote": "主辦縣市：桃園市政府"
+      }
+    ]
+  },
+  "fee": {
+    "value": "unknown",
+    "amount": null,
+    "basis": "unread",
+    "evidence": []
+  },
+  "prizes": {
+    "text": "分組分科獎：各組各科第一名、第二名、第三名、佳作、團隊合作獎、(鄉土)教材獎、探究精神獎，各酌取若干件；前三名及佳作作品之作者與指導教師得得獎證書及獎金，前三名作品之學校得獎座。另設縣市團體獎、學校團體獎與民間機構獎。國中組（國二生以上）與高級中等學校組第一名作品得免初審參加次年臺灣國際科學展覽會。",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://twsf.ntsec.gov.tw/Article.aspx?a=38&lang=1",
+        "quote": "E. 團隊合作獎：各組各科酌取若干件。"
+      },
+      {
+        "url": "https://twsf.ntsec.gov.tw/Article.aspx?a=38&lang=1",
+        "quote": "B. 得獎證書：頒給各組各科前三名及佳作作品之指導教師及作者得獎證書各乙張。"
+      },
+      {
+        "url": "https://twsf.ntsec.gov.tw/Article.aspx?a=38&lang=1",
+        "quote": "C. 獎金：依名次頒給各組各科前三名及佳作作品之作者及指導教師獎金乙筆"
+      },
+      {
+        "url": "https://twsf.ntsec.gov.tw/Article.aspx?a=38&lang=1",
+        "quote": "A. 獎座：頒給獲各組各科前三名作品之學校獎座乙座。"
+      },
+      {
+        "url": "https://twsf.ntsec.gov.tw/Article.aspx?a=38&lang=1",
+        "quote": "(1)團體獎：酌設下列二類團體獎，皆以教育部部長名義頒發。"
+      },
+      {
+        "url": "https://twsf.ntsec.gov.tw/Article.aspx?a=38&lang=1",
+        "quote": "2. 民間機構獎：由民間機構設置，其獎勵對象、獎金、獎品及評審等項悉依個別獎設置辦法辦理。"
+      },
+      {
+        "url": "https://twsf.ntsec.gov.tw/Article.aspx?a=38&lang=1",
+        "quote": "當屆獲得全國中小學科學展覽會國中組(國二生以上)、高級中等學校組第一名作品者，得免初審參加次年(下學年度)臺灣國際科學展覽會。"
+      }
+    ]
+  },
+  "ai_policy": {
+    "value": "unknown",
+    "basis": "unread",
+    "evidence": []
+  },
+  "links": {
+    "official": "https://twsf.ntsec.gov.tw/Article.aspx?a=5&lang=1",
+    "rules": [
+      {
+        "title": "中華民國中小學科學展覽會實施要點",
+        "url": "https://twsf.ntsec.gov.tw/Article.aspx?a=38&lang=1"
+      },
+      {
+        "title": "第66屆全國科展補充規定事項公告",
+        "url": "https://twsf.ntsec.gov.tw/News-Content.aspx?lang=1&nid=1492&p=1&title="
+      },
+      {
+        "title": "中華民國中小學科學展覽會參展安全規則（PDF）",
+        "url": "https://twsf.ntsec.gov.tw/FileAtt.ashx?fcode=F5DEDC441C3E3550B89AF8EC7A528DE5&lang=1"
+      },
+      {
+        "title": "中華民國中小學科學展覽會個別獎設獎要點（PDF）",
+        "url": "https://twsf.ntsec.gov.tw/FileAtt.ashx?fcode=FE1D6F0B74CACFD16A7E7D3E06E9E76A&lang=1"
+      }
+    ],
+    "registration": "https://twsf.ntsec.gov.tw/management/reg-nsf-login.aspx"
+  },
+  "found_via": [
+    {
+      "name": "臺灣國際科學展覽會 TISF",
+      "url": "https://twsf.ntsec.gov.tw/News-Content.aspx?lang=1&nid=1492&p=1&title="
+    },
+    {
+      "name": "臺灣國際科學展覽會 TISF",
+      "url": "https://twsf.ntsec.gov.tw/News-Content.aspx?lang=1&nid=1466&p=1&title="
+    }
+  ],
+  "verification": {
+    "last_verified": "2026-12-01",
+    "method": "single",
+    "unread": [
+      "第66屆補充規定事項及附件表格（科教館文件下載頁與第66屆專網）",
+      "附件十八「第66屆中小學科展競賽日程遇停班停課調整方案」",
+      "附件十五「中小學科展作品安全審查重點及自我檢核參考原則說明」"
+    ],
+    "note": null,
+    "readers": [
+      "claude-opus-5-5"
+    ]
+  },
+  "first_seen": "2026-11-24",
+  "updated": "2026-12-01",
+  "level": "checked",
+  "url": "https://yuanaruru.com/tw-hs-contests/contests/2026-national-science-fair/",
+  "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2026-national-science-fair.md"
+}

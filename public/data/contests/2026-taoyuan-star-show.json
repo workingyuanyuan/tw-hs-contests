@@ -1,0 +1,246 @@
+{
+  "schema": 1,
+  "id": "2026-taoyuan-star-show",
+  "title": "2026 桃園星人秀表演藝術競賽",
+  "edition": "2026",
+  "summary": "15 至 35 歲青年個人或團隊（每隊至少 1 人設籍、就學或就業於桃園市）以歌唱、樂團或街舞表演參賽。",
+  "organizers": [
+    {
+      "name": "桃園市政府青年事務局",
+      "role": "主辦"
+    }
+  ],
+  "categories": [
+    "表演藝術",
+    "音樂"
+  ],
+  "eligibility": {
+    "levels": [
+      "高中",
+      "高職",
+      "五專",
+      "大專",
+      "社會人士"
+    ],
+    "division": "mixed",
+    "regions": [
+      "桃園市"
+    ],
+    "nomination": "none",
+    "team_min": 1,
+    "team_max": 10,
+    "teacher": "unknown",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.ttsh.tp.edu.tw/view-doc/11/簡章28821530_1150004524_ATTCH1.pdf",
+        "quote": "(1) 參賽者全數需年滿 15 歲，35 歲（含）以下。"
+      },
+      {
+        "url": "https://www.ttsh.tp.edu.tw/view-doc/11/簡章28821530_1150004524_ATTCH1.pdf",
+        "quote": "(3) 每隊至少 1 人「設籍、就學或就業」於桃園市。"
+      },
+      {
+        "url": "https://www.ttsh.tp.edu.tw/view-doc/11/簡章28821530_1150004524_ATTCH1.pdf",
+        "quote": "以團隊報名者，其中一位參賽隊員符合資格即可。"
+      },
+      {
+        "url": "https://www.ttsh.tp.edu.tw/view-doc/11/簡章28821530_1150004524_ATTCH1.pdf",
+        "quote": "演出編制限為「純人聲」或人聲搭配單一伴奏樂器之編制（如雙人重唱、民歌彈唱等），每隊人數上限為 10 人。"
+      },
+      {
+        "url": "https://www.ttsh.tp.edu.tw/view-doc/11/簡章28821530_1150004524_ATTCH1.pdf",
+        "quote": "請至於活動報名頁面填寫基本資料，並附上身份佐證文件、才藝徵選影片等。"
+      }
+    ]
+  },
+  "dates": [
+    {
+      "kind": "registration_deadline",
+      "label": "線上報名截止",
+      "date": "2026-07-20",
+      "time": "23:59",
+      "original": "2026 年 7 月 20 日（一）23:59",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.ttsh.tp.edu.tw/view-doc/11/簡章28821530_1150004524_ATTCH1.pdf",
+          "quote": "(1) 報名期間：即日起至 2026 年 7 月 20 日（一）23:59 止。"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "歌唱類、樂團類實體複賽",
+      "date": "2026-08-22",
+      "time": null,
+      "original": "2026 年 8 月 22 日(星期六)",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.ttsh.tp.edu.tw/view-doc/11/簡章28821530_1150004524_ATTCH1.pdf",
+          "quote": "歌唱類、樂團類：2026 年 8 月 22 日(星期六)"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "舞蹈類實體複賽",
+      "date": "2026-08-23",
+      "time": null,
+      "original": "2026 年 8 月 23 日(星期日)",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.ttsh.tp.edu.tw/view-doc/11/簡章28821530_1150004524_ATTCH1.pdf",
+          "quote": "舞蹈類：2026 年 8 月 23 日(星期日)"
+        }
+      ]
+    },
+    {
+      "kind": "final_event",
+      "label": "實體決賽",
+      "date": "2026-10-03",
+      "time": null,
+      "original": "2026 年 10 月 03 日(星期六 )",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.ttsh.tp.edu.tw/view-doc/11/簡章28821530_1150004524_ATTCH1.pdf",
+          "quote": "(1) 辦理日期：2026 年 10 月 03 日(星期六 )"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "得獎選手與團隊參加「2026桃園萬聖城」成果展演暨產業媒合秀",
+      "date": "2026-10-26",
+      "time": null,
+      "original": "10月26日",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.ttsh.tp.edu.tw/view-doc/11/簡章28821530_1150004524_ATTCH1.pdf",
+          "quote": "得獎選手與團隊需配合主辦單位參加10月26日「2026桃園萬聖城」之成果展演暨產業媒合秀"
+        }
+      ]
+    }
+  ],
+  "deliverables": [
+    {
+      "stage": "報名暨線上初賽",
+      "what": "30 秒內自我介紹及 3 分鐘內未跳剪表演影片（1GB 以內），附身份佐證文件",
+      "how": "online"
+    },
+    {
+      "stage": "實體複賽（各類 25 強）",
+      "what": "現場演出，含換場歌唱類、舞蹈類 5 分鐘內，樂團類 8 分鐘內",
+      "how": "onsite"
+    },
+    {
+      "stage": "實體決賽（各類 8 組）",
+      "what": "現場演出，含換場歌唱類、舞蹈類 5 分鐘內，樂團類 8 分鐘內",
+      "how": "onsite"
+    }
+  ],
+  "attendance": {
+    "value": "finalists",
+    "where": "複賽：米倉劇場（桃園市桃園區）；決賽：Global Mall 桃園 A19戶外廣場（桃園市中壢區）",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.ttsh.tp.edu.tw/view-doc/11/簡章28821530_1150004524_ATTCH1.pdf",
+        "quote": "於米倉劇場 (330桃園市桃園區新生路169號)"
+      },
+      {
+        "url": "https://www.ttsh.tp.edu.tw/view-doc/11/簡章28821530_1150004524_ATTCH1.pdf",
+        "quote": "辦理地點:於 Global Mall 桃園 A19戶外廣場(320桃園市中壢區芝芭里高鐵南路二段352號，桃園機捷A19出口處)"
+      },
+      {
+        "url": "https://www.ttsh.tp.edu.tw/view-doc/11/簡章28821530_1150004524_ATTCH1.pdf",
+        "quote": "將由專業評審團進行內部初審，各類選拔 25 強進入複賽，共計 75 組"
+      }
+    ]
+  },
+  "fee": {
+    "value": "none",
+    "amount": null,
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://www.ttsh.tp.edu.tw/view-doc/11/簡章28821530_1150004524_ATTCH1.pdf"
+      }
+    ]
+  },
+  "prizes": {
+    "text": "歌唱類、樂團類、舞蹈類各頒第一名新台幣 100,000 元、第二名 50,000 元、第三名 30,000 元，皆附獎盃；另由決賽現場觀眾票選人氣獎，新台幣 20,000 元及獎狀。",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.ttsh.tp.edu.tw/view-doc/11/簡章28821530_1150004524_ATTCH1.pdf",
+        "quote": "(1) 第一名：新台幣 100,000 元及獎盃乙座"
+      },
+      {
+        "url": "https://www.ttsh.tp.edu.tw/view-doc/11/簡章28821530_1150004524_ATTCH1.pdf",
+        "quote": "(2) 第二名：新台幣 50,000 元及獎盃乙座"
+      },
+      {
+        "url": "https://www.ttsh.tp.edu.tw/view-doc/11/簡章28821530_1150004524_ATTCH1.pdf",
+        "quote": "(3) 第三名：新台幣 30,000 元及獎盃乙座"
+      },
+      {
+        "url": "https://www.ttsh.tp.edu.tw/view-doc/11/簡章28821530_1150004524_ATTCH1.pdf",
+        "quote": "(4) 人氣獎：由決賽當天現場觀眾票選出「人氣獎」，頒發新台幣 20,000 元及獎狀一紙"
+      }
+    ]
+  },
+  "ai_policy": {
+    "value": "not_mentioned",
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://www.ttsh.tp.edu.tw/view-doc/11/簡章28821530_1150004524_ATTCH1.pdf"
+      }
+    ]
+  },
+  "links": {
+    "official": null,
+    "rules": [
+      {
+        "title": "2026 桃園星人秀表演藝術競賽報名簡章",
+        "url": "https://www.ttsh.tp.edu.tw/view-doc/11/簡章28821530_1150004524_ATTCH1.pdf"
+      }
+    ],
+    "registration": "https://forms.gle/Dz5e1CyyuAdutmVb8"
+  },
+  "found_via": [
+    {
+      "name": "苗栗高中 學生校外營隊、活動、比賽",
+      "url": "https://www.mlsh.mlc.edu.tw/ischool/public/news_view/show.php?nid=27041"
+    },
+    {
+      "name": "暨大附中 學生研習與競賽活動",
+      "url": "https://www.pshs.ntct.edu.tw/ischool/public/news_view/show.php?nid=32916"
+    },
+    {
+      "name": "大同高中 學生競賽活動",
+      "url": "https://www.ttsh.tp.edu.tw/news/%e3%80%8c2026%e6%a1%83%e5%9c%92%e6%98%9f%e4%ba%ba%e7%a7%80%e3%80%8d%e5%be%b5%e9%81%b8%e6%b4%bb%e5%8b%95/"
+    }
+  ],
+  "verification": {
+    "last_verified": "2026-12-01",
+    "method": "single",
+    "unread": [
+      "未滿18歲參賽者之法定代理人同意書"
+    ],
+    "note": null,
+    "readers": [
+      "claude-opus-5-5"
+    ]
+  },
+  "first_seen": "2026-11-24",
+  "updated": "2026-12-01",
+  "level": "checked",
+  "url": "https://yuanaruru.com/tw-hs-contests/contests/2026-taoyuan-star-show/",
+  "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2026-taoyuan-star-show.md"
+}

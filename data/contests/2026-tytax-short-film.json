@@ -1,0 +1,221 @@
+{
+  "schema": 1,
+  "id": "2026-tytax-short-film",
+  "title": "115年「稅創藝」租稅短片創作競賽",
+  "edition": "115 年",
+  "summary": "一般民眾個人或組隊，以雲端發票、便民服務或地方稅制為主題創作租稅宣導短片。",
+  "organizers": [
+    {
+      "name": "桃園市政府地方稅務局",
+      "role": "主辦"
+    }
+  ],
+  "categories": [
+    "影音",
+    "社會人文"
+  ],
+  "eligibility": {
+    "levels": [
+      "國小",
+      "國中",
+      "高中",
+      "高職",
+      "五專",
+      "大專",
+      "社會人士"
+    ],
+    "division": "mixed",
+    "regions": [
+      "全國"
+    ],
+    "nomination": "none",
+    "team_min": 1,
+    "team_max": 5,
+    "teacher": "unknown",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27021/a115003224_3.pdf",
+        "quote": "三、參加對象：一般民眾(不限國籍)，個人或團隊報名皆可，但不得重複參加。"
+      },
+      {
+        "url": "https://gov.tw/R2e",
+        "quote": "(一)1件作品以1至5人為限，同1人參賽作品以1件為限。"
+      }
+    ]
+  },
+  "dates": [
+    {
+      "kind": "submission_deadline",
+      "label": "線上報名及影片上傳截止",
+      "date": "2026-07-31",
+      "time": "24:00",
+      "original": "115年7月31日24時",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://gov.tw/R2e",
+          "quote": "(一)活動期間：即日起至115年7月31日24時止(活動時間結束，影片上傳功能即停止)。"
+        }
+      ]
+    },
+    {
+      "kind": "registration_deadline",
+      "label": "郵寄報名寄出截止（以郵戳為憑）",
+      "date": "2026-07-31",
+      "time": null,
+      "original": "115年7月31日前",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://gov.tw/R2e",
+          "quote": "若於115年7月31日前未寄出報名表之參賽者（以郵戳為憑），視同棄權。"
+        }
+      ]
+    },
+    {
+      "kind": "result_announcement",
+      "label": "綜合評選獎得獎名單公布",
+      "date": "2026-09-15",
+      "time": null,
+      "original": "115年9月15日前",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://gov.tw/R2e",
+          "quote": "(二)綜合評選獎公布：115年9月15日前，於活動網站、本局網站及 Facebook公告得獎名單。"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "得獎者獎金領取截止",
+      "date": "2026-10-27",
+      "time": null,
+      "original": "115年10月27日前",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://gov.tw/R2e",
+          "quote": "(四)獎金領取：115年10月27日前(逾期視同放棄獎項)。"
+        }
+      ]
+    }
+  ],
+  "deliverables": [
+    {
+      "stage": "線上報名",
+      "what": "1 至 3 分鐘短片（微電影或動畫，MP4、MOV、AVI、MPG 或 WMV，解析度不低於 1920x720，含主題名稱與繁體中文旁白字幕），連同報名表、親簽個人資料使用授權同意書及參賽切結書影像檔上傳",
+      "how": "online"
+    },
+    {
+      "stage": "郵寄報名（擇一）",
+      "what": "作品光碟或隨身碟、報名表、親簽個人資料使用授權同意書及參賽切結書",
+      "how": "mail"
+    }
+  ],
+  "attendance": {
+    "value": "none",
+    "where": null,
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://gov.tw/R2e"
+      },
+      {
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27021/a115003224_3.pdf"
+      }
+    ]
+  },
+  "fee": {
+    "value": "none",
+    "amount": null,
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://gov.tw/R2e"
+      },
+      {
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27021/a115003224_3.pdf"
+      }
+    ]
+  },
+  "prizes": {
+    "text": "綜合評選獎：第一名 1 名獎金 25,000 元、第二名 1 名 20,000 元、第三名 1 名 15,000 元、佳作 5 名各 5,000 元，皆附獎狀；初審入選獎發紀念獎狀。網路人氣獎（觀看次數 50% 加得票數 50%）：第一名 3,000 元、第二名 2,500 元、第三名 2,000 元。",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://gov.tw/R2e",
+        "quote": "1.第一名：1名，獎金25,000元及獎狀。"
+      },
+      {
+        "url": "https://gov.tw/R2e",
+        "quote": "4.佳 作：5名，獎金各5,000元及獎狀。"
+      },
+      {
+        "url": "https://gov.tw/R2e",
+        "quote": "5.初審入選獎：發給紀念獎狀乙張。"
+      },
+      {
+        "url": "https://gov.tw/R2e",
+        "quote": "1.第一名：1名，獎金3,000元。"
+      },
+      {
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27021/a115003224_3.pdf",
+        "quote": "依人氣指數(觀看次數50%+得票數50%)前三名給獎。"
+      }
+    ]
+  },
+  "ai_policy": {
+    "value": "not_mentioned",
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://gov.tw/R2e"
+      },
+      {
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27021/a115003224_3.pdf"
+      }
+    ]
+  },
+  "links": {
+    "official": "https://gov.tw/R2e",
+    "rules": [
+      {
+        "title": "活動辦法",
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27021/a115003224_3.pdf"
+      },
+      {
+        "title": "附件1 租稅內容說明",
+        "url": "https://ws.tytax.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvNDYzL3JlbGZpbGUvMTAzNDUvNzg5Mi81ZDM1Y2RiYi0zNGQ4LTQ2YjktYTc3OC01Mjk4MjIwZTY2NTYucGRm&n=6ZmE5Lu2MS0xMTXlubTnp5%2fnqIXlhaflrrnoqqrmmI4xMTUwNDA5LnBkZg%3d%3d"
+      }
+    ],
+    "registration": null
+  },
+  "found_via": [
+    {
+      "name": "苗栗高中 學生校外營隊、活動、比賽",
+      "url": "https://www.mlsh.mlc.edu.tw/ischool/public/news_view/show.php?nid=27021"
+    },
+    {
+      "name": "壽山高中 校外競賽",
+      "url": "https://www.sssh.tyc.edu.tw/news/%e6%a1%83%e5%9c%92%e5%b8%82%e6%94%bf%e5%ba%9c%e5%9c%b0%e6%96%b9%e7%a8%85%e5%8b%99%e5%b1%80115%e5%b9%b4%e3%80%8c%e7%a8%85%e5%89%b5%e8%97%9d%e3%80%8d%e7%a7%9f%e7%a8%85%e7%9f%ad%e7%89%87%e5%89%b5/"
+    }
+  ],
+  "verification": {
+    "last_verified": "2026-12-01",
+    "method": "single",
+    "unread": [
+      "附件2 報名表",
+      "附件3 個人資料使用授權同意書及參賽切結書",
+      "「拒絕無限期無限制使用著作權」聲明稿",
+      "競賽海報"
+    ],
+    "note": null,
+    "readers": [
+      "claude-opus-5-5"
+    ]
+  },
+  "first_seen": "2026-11-24",
+  "updated": "2026-12-01"
+}

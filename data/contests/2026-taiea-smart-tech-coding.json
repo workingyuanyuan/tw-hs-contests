@@ -1,0 +1,259 @@
+{
+  "schema": 1,
+  "id": "2026-taiea-smart-tech-coding",
+  "title": "115年度智慧科技素養與程式設計創新應用競賽",
+  "edition": "115年度",
+  "summary": "國小至大專學生組隊，以機器人與四軸飛行器程式設計參加任務挑戰，或參加 AI 機器人創意設計賽。",
+  "organizers": [
+    {
+      "name": "國立臺灣師範大學科技應用與人力資源發展學系",
+      "role": "主辦"
+    },
+    {
+      "name": "台灣校園人工智慧教育協會",
+      "role": "承辦"
+    },
+    {
+      "name": "臺北市私立泰北高級中學",
+      "role": "承辦"
+    },
+    {
+      "name": "新北市立永平高級中學",
+      "role": "承辦"
+    },
+    {
+      "name": "新北市中小學家長會長協會",
+      "role": "協辦"
+    },
+    {
+      "name": "社團法人新北市教師會",
+      "role": "協辦"
+    },
+    {
+      "name": "開南大學資訊管理系",
+      "role": "協辦"
+    },
+    {
+      "name": "教育部國民及學前教育署",
+      "role": "指導"
+    },
+    {
+      "name": "臺北市政府教育局",
+      "role": "指導"
+    },
+    {
+      "name": "新北市政府教育局",
+      "role": "指導"
+    },
+    {
+      "name": "桃園市政府教育局",
+      "role": "指導"
+    }
+  ],
+  "categories": [
+    "資訊與 AI",
+    "工程與製造"
+  ],
+  "eligibility": {
+    "levels": [
+      "國小",
+      "國中",
+      "高中",
+      "高職",
+      "五專",
+      "大專"
+    ],
+    "division": "mixed",
+    "regions": [
+      "全國"
+    ],
+    "nomination": "none",
+    "team_min": null,
+    "team_max": null,
+    "teacher": "unknown",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "http://www.wlsh.tyc.edu.tw/p/406-1000-42582,r83.php?Lang=zh-tw",
+        "quote": "(三) 參加對象：國內公私立國民小學、國民中學(含完全中學)、高級中學及大專院校之在校學生。"
+      },
+      {
+        "url": "http://www.wlsh.tyc.edu.tw/app/index.php?Action=downloadfile&file=WVhSMFlXTm9MemsyTDNCMFlWODFPVEEyTWw4MU16STBOVFEyWHpVMU9EYzJMbkJrWmc9PQ==&fname=0054ROGHICLKYXMPEDXSROGDRK30TSA114B0DCYS41GDOOCCKP3024B4USOOGHFCNOPOUT05DGA0XW24IG30403520ROPKICVXVXNKSSLKA4ZSFGWS54RPB0WWPOVX15EDLKJG34MKNKJG3514JC04NK01UXA5A4",
+        "quote": "3.「高中職大專院校組」限專科以上學校學生（含碩博士生）、高中、高職學校學生報名參加。"
+      },
+      {
+        "url": "http://www.wlsh.tyc.edu.tw/app/index.php?Action=downloadfile&file=WVhSMFlXTm9MemsyTDNCMFlWODFPVEEyTWw4MU16STBOVFEyWHpVMU9EYzJMbkJrWmc9PQ==&fname=0054ROGHICLKYXMPEDXSROGDRK30TSA114B0DCYS41GDOOCCKP3024B4USOOGHFCNOPOUT05DGA0XW24IG30403520ROPKICVXVXNKSSLKA4ZSFGWS54RPB0WWPOVX15EDLKJG34MKNKJG3514JC04NK01UXA5A4",
+        "quote": "2.不同學校的學生可跨校組隊報名參賽，指導老師亦可跨校指導。"
+      },
+      {
+        "url": "http://www.wlsh.tyc.edu.tw/p/406-1000-42582,r83.php?Lang=zh-tw",
+        "quote": "１、 本活動採取線上填寫報名表單參加"
+      }
+    ]
+  },
+  "dates": [
+    {
+      "kind": "registration_deadline",
+      "label": "報名截止",
+      "date": "2026-06-30",
+      "time": "17:00",
+      "original": "115年6月30日(星期二)下午5時整",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "http://www.wlsh.tyc.edu.tw/p/406-1000-42582,r83.php?Lang=zh-tw",
+          "quote": "３、 報名日期：即日起至115年6月30日(星期二)下午5時整。"
+        }
+      ]
+    },
+    {
+      "kind": "final_event",
+      "label": "桃園區賽場（開南大學）國中小組實體競賽",
+      "date": "2026-09-13",
+      "time": null,
+      "original": "115年9月13日(星期日)",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "http://www.wlsh.tyc.edu.tw/p/406-1000-42582,r83.php?Lang=zh-tw",
+          "quote": "(一) 競賽日期：115年9月13日(星期日)。"
+        }
+      ]
+    },
+    {
+      "kind": "final_event",
+      "label": "北區賽場（二）（新北市立永平高級中學）國中小組實體競賽",
+      "date": "2026-09-20",
+      "time": null,
+      "original": "115年9月20日（星期日）",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "http://www.wlsh.tyc.edu.tw/app/index.php?Action=downloadfile&file=WVhSMFlXTm9MemsyTDNCMFlWODFPVEEyTWw4MU16STBOVFEyWHpVMU9EYzJMbkJrWmc9PQ==&fname=0054ROGHICLKYXMPEDXSROGDRK30TSA114B0DCYS41GDOOCCKP3024B4USOOGHFCNOPOUT05DGA0XW24IG30403520ROPKICVXVXNKSSLKA4ZSFGWS54RPB0WWPOVX15EDLKJG34MKNKJG3514JC04NK01UXA5A4",
+          "quote": "新北市立永平高級中學 競賽日期 115年9月20日（星期日）"
+        }
+      ]
+    },
+    {
+      "kind": "final_event",
+      "label": "北區賽場（一）（臺北市私立泰北高級中學）高中職大專院校組與國中小組實體競賽",
+      "date": "2026-10-04",
+      "time": null,
+      "original": "115年10月4日（星期日）",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "http://www.wlsh.tyc.edu.tw/app/index.php?Action=downloadfile&file=WVhSMFlXTm9MemsyTDNCMFlWODFPVEEyTWw4MU16STBOVFEyWHpVMU9EYzJMbkJrWmc9PQ==&fname=0054ROGHICLKYXMPEDXSROGDRK30TSA114B0DCYS41GDOOCCKP3024B4USOOGHFCNOPOUT05DGA0XW24IG30403520ROPKICVXVXNKSSLKA4ZSFGWS54RPB0WWPOVX15EDLKJG34MKNKJG3514JC04NK01UXA5A4",
+          "quote": "臺北市私立泰北高級中學 競賽日期 115年10月4日（星期日）"
+        }
+      ]
+    }
+  ],
+  "deliverables": [
+    {
+      "stage": "線上競賽",
+      "what": "輪型機器人、工程機器人或四軸飛行器程式設計挑戰，或 AI 機器人創意設計，內容依各項競賽規則",
+      "how": "online"
+    },
+    {
+      "stage": "實體競賽（任務挑戰競賽類別，錄取隊伍）",
+      "what": "以隊伍的機器人參賽設備進行輪型或工程機器人程式設計挑戰",
+      "how": "onsite"
+    },
+    {
+      "stage": "AI機器人創意設計賽第二階段決賽（入圍隊伍）",
+      "what": "依競賽規則繳交決賽作品",
+      "how": "unknown"
+    }
+  ],
+  "attendance": {
+    "value": "finalists",
+    "where": "實體競賽錄取隊伍：臺北市私立泰北高級中學、新北市立永平高級中學或開南大學",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "http://www.wlsh.tyc.edu.tw/app/index.php?Action=downloadfile&file=WVhSMFlXTm9MemsyTDNCMFlWODFPVEEyTWw4MU16STBOVFEyWHpVMU9EYzJMbkJrWmc9PQ==&fname=0054ROGHICLKYXMPEDXSROGDRK30TSA114B0DCYS41GDOOCCKP3024B4USOOGHFCNOPOUT05DGA0XW24IG30403520ROPKICVXVXNKSSLKA4ZSFGWS54RPB0WWPOVX15EDLKJG34MKNKJG3514JC04NK01UXA5A4",
+        "quote": "各區域報名參賽錄取隊伍數，依照各賽區場地大小因素，如表說明"
+      },
+      {
+        "url": "http://www.wlsh.tyc.edu.tw/app/index.php?Action=downloadfile&file=WVhSMFlXTm9MemsyTDNCMFlWODFPVEEyTWw4MU16STBOVFEyWHpVMU9EYzJMbkJrWmc9PQ==&fname=0054ROGHICLKYXMPEDXSROGDRK30TSA114B0DCYS41GDOOCCKP3024B4USOOGHFCNOPOUT05DGA0XW24IG30403520ROPKICVXVXNKSSLKA4ZSFGWS54RPB0WWPOVX15EDLKJG34MKNKJG3514JC04NK01UXA5A4",
+        "quote": "4. 各項競賽隊伍出場順序，競賽當天報到時抽籤決定。"
+      },
+      {
+        "url": "http://www.wlsh.tyc.edu.tw/p/406-1000-42582,r83.php?Lang=zh-tw",
+        "quote": "(二) 競賽地點：開南大學體育館(桃園市蘆竹區開南路1號)。"
+      }
+    ]
+  },
+  "fee": {
+    "value": "none",
+    "amount": null,
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "http://www.wlsh.tyc.edu.tw/p/406-1000-42582,r83.php?Lang=zh-tw",
+        "quote": "２、 報名費用：免費參加。"
+      }
+    ]
+  },
+  "prizes": {
+    "text": "各項比賽第一名新台幣 1,500 元、第三名新台幣 900 元獎金或禮券並獎狀；佳作、潛力新星獎按參賽隊伍數比例錄取，得獎狀；未獲獎者得參賽證明。",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "http://www.wlsh.tyc.edu.tw/app/index.php?Action=downloadfile&file=WVhSMFlXTm9MemsyTDNCMFlWODFPVEEyTWw4MU16STBOVFEyWHpVMU9EYzJMbkJrWmc9PQ==&fname=0054ROGHICLKYXMPEDXSROGDRK30TSA114B0DCYS41GDOOCCKP3024B4USOOGHFCNOPOUT05DGA0XW24IG30403520ROPKICVXVXNKSSLKA4ZSFGWS54RPB0WWPOVX15EDLKJG34MKNKJG3514JC04NK01UXA5A4",
+        "quote": "(1)第一名：乙組。每組新台幣壹仟伍佰元獎金或禮券、獎狀乙紙。"
+      },
+      {
+        "url": "http://www.wlsh.tyc.edu.tw/app/index.php?Action=downloadfile&file=WVhSMFlXTm9MemsyTDNCMFlWODFPVEEyTWw4MU16STBOVFEyWHpVMU9EYzJMbkJrWmc9PQ==&fname=0054ROGHICLKYXMPEDXSROGDRK30TSA114B0DCYS41GDOOCCKP3024B4USOOGHFCNOPOUT05DGA0XW24IG30403520ROPKICVXVXNKSSLKA4ZSFGWS54RPB0WWPOVX15EDLKJG34MKNKJG3514JC04NK01UXA5A4",
+        "quote": "(3)第三名：乙組。每組新台幣玖佰元獎金或禮券、獎狀乙紙。"
+      },
+      {
+        "url": "http://www.wlsh.tyc.edu.tw/app/index.php?Action=downloadfile&file=WVhSMFlXTm9MemsyTDNCMFlWODFPVEEyTWw4MU16STBOVFEyWHpVMU9EYzJMbkJrWmc9PQ==&fname=0054ROGHICLKYXMPEDXSROGDRK30TSA114B0DCYS41GDOOCCKP3024B4USOOGHFCNOPOUT05DGA0XW24IG30403520ROPKICVXVXNKSSLKA4ZSFGWS54RPB0WWPOVX15EDLKJG34MKNKJG3514JC04NK01UXA5A4",
+        "quote": "(4)佳作：按參賽隊伍數比例擇優錄取，得獎隊伍得獎狀乙紙。"
+      },
+      {
+        "url": "http://www.wlsh.tyc.edu.tw/app/index.php?Action=downloadfile&file=WVhSMFlXTm9MemsyTDNCMFlWODFPVEEyTWw4MU16STBOVFEyWHpVMU9EYzJMbkJrWmc9PQ==&fname=0054ROGHICLKYXMPEDXSROGDRK30TSA114B0DCYS41GDOOCCKP3024B4USOOGHFCNOPOUT05DGA0XW24IG30403520ROPKICVXVXNKSSLKA4ZSFGWS54RPB0WWPOVX15EDLKJG34MKNKJG3514JC04NK01UXA5A4",
+        "quote": "(5)潛力新星獎：按參賽隊伍數比例擇優錄取，得獎隊伍得獎狀乙紙。"
+      },
+      {
+        "url": "http://www.wlsh.tyc.edu.tw/app/index.php?Action=downloadfile&file=WVhSMFlXTm9MemsyTDNCMFlWODFPVEEyTWw4MU16STBOVFEyWHpVMU9EYzJMbkJrWmc9PQ==&fname=0054ROGHICLKYXMPEDXSROGDRK30TSA114B0DCYS41GDOOCCKP3024B4USOOGHFCNOPOUT05DGA0XW24IG30403520ROPKICVXVXNKSSLKA4ZSFGWS54RPB0WWPOVX15EDLKJG34MKNKJG3514JC04NK01UXA5A4",
+        "quote": "6. 未獲獎者，主辦單位頒發「參賽證明」，以資鼓勵。"
+      }
+    ]
+  },
+  "ai_policy": {
+    "value": "unknown",
+    "basis": "unread",
+    "evidence": []
+  },
+  "links": {
+    "official": "http://fb.me/@taiea3939",
+    "rules": [
+      {
+        "title": "115年度智慧科技素養與程式設計創新應用競賽 競賽辦法（PDF）",
+        "url": "http://www.wlsh.tyc.edu.tw/app/index.php?Action=downloadfile&file=WVhSMFlXTm9MemsyTDNCMFlWODFPVEEyTWw4MU16STBOVFEyWHpVMU9EYzJMbkJrWmc9PQ==&fname=0054ROGHICLKYXMPEDXSROGDRK30TSA114B0DCYS41GDOOCCKP3024B4USOOGHFCNOPOUT05DGA0XW24IG30403520ROPKICVXVXNKSSLKA4ZSFGWS54RPB0WWPOVX15EDLKJG34MKNKJG3514JC04NK01UXA5A4"
+      }
+    ],
+    "registration": "https://www.surveycake.com/s/MopOl"
+  },
+  "found_via": [
+    {
+      "name": "武陵高中 校外競賽",
+      "url": "http://www.wlsh.tyc.edu.tw/p/406-1000-42582,r83.php?Lang=zh-tw"
+    }
+  ],
+  "verification": {
+    "last_verified": "2026-12-01",
+    "method": "single",
+    "unread": [
+      "各項競賽規則"
+    ],
+    "note": null,
+    "readers": [
+      "claude-opus-5-5"
+    ]
+  },
+  "first_seen": "2026-11-24",
+  "updated": "2026-12-01"
+}

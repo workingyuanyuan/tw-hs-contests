@@ -1,0 +1,230 @@
+{
+  "schema": 1,
+  "id": "2026-tmirc-micromouse",
+  "title": "電腦鼠暨智慧輪型機器人國內及國際競賽",
+  "edition": "2026",
+  "summary": "高中職與大專學生組隊，以電腦鼠或輪型機器人參加電腦鼠走迷宮、競速自走車與線迷宮鼠三項比賽。",
+  "organizers": [
+    {
+      "name": "教育部",
+      "role": "指導"
+    },
+    {
+      "name": "龍華科技大學",
+      "role": "主辦"
+    },
+    {
+      "name": "龍華科技大學工程學院電子工程系",
+      "role": "承辦"
+    },
+    {
+      "name": "龍華科技大學推廣教育中心",
+      "role": "承辦"
+    },
+    {
+      "name": "Microchip 台灣分公司",
+      "role": "協辦"
+    },
+    {
+      "name": "祥儀企業",
+      "role": "協辦"
+    },
+    {
+      "name": "鬍子大叔創意整合行銷有限公司",
+      "role": "協辦"
+    },
+    {
+      "name": "IEEE Education Society, Taipei Section",
+      "role": "協辦"
+    }
+  ],
+  "categories": [
+    "工程與製造",
+    "資訊與 AI"
+  ],
+  "eligibility": {
+    "levels": [
+      "高中",
+      "高職",
+      "大專"
+    ],
+    "division": "separate",
+    "regions": [
+      "全國"
+    ],
+    "nomination": "none",
+    "team_min": 1,
+    "team_max": 3,
+    "teacher": "unknown",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://sites.google.com/gm.lhu.edu.tw/tmirc2026/Home/Prizes",
+        "quote": "各組競賽皆分為「大專組」與「高中職組」兩類，各組之作品指導老師至多2名，高中職組每一隊選手1~3位、大專組每一隊選手1~2位。"
+      },
+      {
+        "url": "https://sites.google.com/gm.lhu.edu.tw/tmirc2026/Home/Prizes",
+        "quote": "原則上不限制各校報名隊伍數目"
+      },
+      {
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27014/%E6%95%99%E8%82%B2%E9%83%A82026%E5%B9%B4%E3%80%8C%E9%9B%BB%E8%85%A6%E9%BC%A0%E6%9A%A8%E6%99%BA%E6%85%A7%E8%BC%AA%E5%9E%8B%E6%A9%9F%E5%99%A8%E4%BA%BA%E5%9C%8B%E5%85%A7%E5%8F%8A%E5%9C%8B%E9%9A%9B%E7%AB%B6%E8%B3%BD%E3%80%8D%E4%B9%8B%E3%80%8C%E9%9B%BB%E8%85%A6%E9%BC%A0%E8%B5%B0%E8%BF%B7%E5%AE%AE%E3%80%8D%E3%80%81%E3%80%8C%E7%AB%B6%E9%80%9F%E8%87%AA%E8%B5%B0%E8%BB%8A%E3%80%8D%E4%BB%A5%E5%8F%8A%E3%80%8C%E7%B7%9A%E8%BF%B7%E5%AE%AE%E9%BC%A0%E3%80%8D%E4%B8%89%E9%A0%85%E7%AB%B6%E8%B3%BD%E6%B4%BB%E5%8B%95.pdf",
+        "quote": "正本：全國高級中等學校、各公私立大專校院"
+      }
+    ]
+  },
+  "dates": [
+    {
+      "kind": "registration_deadline",
+      "label": "報名截止",
+      "date": "2026-08-07",
+      "time": null,
+      "original": "115年8月7日",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27014/%E6%95%99%E8%82%B2%E9%83%A82026%E5%B9%B4%E3%80%8C%E9%9B%BB%E8%85%A6%E9%BC%A0%E6%9A%A8%E6%99%BA%E6%85%A7%E8%BC%AA%E5%9E%8B%E6%A9%9F%E5%99%A8%E4%BA%BA%E5%9C%8B%E5%85%A7%E5%8F%8A%E5%9C%8B%E9%9A%9B%E7%AB%B6%E8%B3%BD%E3%80%8D%E4%B9%8B%E3%80%8C%E9%9B%BB%E8%85%A6%E9%BC%A0%E8%B5%B0%E8%BF%B7%E5%AE%AE%E3%80%8D%E3%80%81%E3%80%8C%E7%AB%B6%E9%80%9F%E8%87%AA%E8%B5%B0%E8%BB%8A%E3%80%8D%E4%BB%A5%E5%8F%8A%E3%80%8C%E7%B7%9A%E8%BF%B7%E5%AE%AE%E9%BC%A0%E3%80%8D%E4%B8%89%E9%A0%85%E7%AB%B6%E8%B3%BD%E6%B4%BB%E5%8B%95.pdf",
+          "quote": "競賽報名從115年5月29日起開始，截止報名時間為115年8\n月7日。"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "場地試跑練習",
+      "date": "2026-08-22",
+      "time": "09:00",
+      "original": "8/22 (六)09:00 - 16:00",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://sites.google.com/gm.lhu.edu.tw/tmirc2026",
+          "quote": "8/22 (六)09:00 - 16:00 試跑練習。"
+        },
+        {
+          "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27014/%E6%95%99%E8%82%B2%E9%83%A82026%E5%B9%B4%E3%80%8C%E9%9B%BB%E8%85%A6%E9%BC%A0%E6%9A%A8%E6%99%BA%E6%85%A7%E8%BC%AA%E5%9E%8B%E6%A9%9F%E5%99%A8%E4%BA%BA%E5%9C%8B%E5%85%A7%E5%8F%8A%E5%9C%8B%E9%9A%9B%E7%AB%B6%E8%B3%BD%E3%80%8D%E4%B9%8B%E3%80%8C%E9%9B%BB%E8%85%A6%E9%BC%A0%E8%B5%B0%E8%BF%B7%E5%AE%AE%E3%80%8D%E3%80%81%E3%80%8C%E7%AB%B6%E9%80%9F%E8%87%AA%E8%B5%B0%E8%BB%8A%E3%80%8D%E4%BB%A5%E5%8F%8A%E3%80%8C%E7%B7%9A%E8%BF%B7%E5%AE%AE%E9%BC%A0%E3%80%8D%E4%B8%89%E9%A0%85%E7%AB%B6%E8%B3%BD%E6%B4%BB%E5%8B%95.pdf",
+          "quote": "訂於115年8月22日及23日假龍華科技大學學生活動\n中心舉辦"
+        }
+      ]
+    },
+    {
+      "kind": "final_event",
+      "label": "正式比賽",
+      "date": "2026-08-23",
+      "time": null,
+      "original": "8/23 (日)",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27014/%E6%95%99%E8%82%B2%E9%83%A82026%E5%B9%B4%E3%80%8C%E9%9B%BB%E8%85%A6%E9%BC%A0%E6%9A%A8%E6%99%BA%E6%85%A7%E8%BC%AA%E5%9E%8B%E6%A9%9F%E5%99%A8%E4%BA%BA%E5%9C%8B%E5%85%A7%E5%8F%8A%E5%9C%8B%E9%9A%9B%E7%AB%B6%E8%B3%BD%E3%80%8D%E4%B9%8B%E3%80%8C%E9%9B%BB%E8%85%A6%E9%BC%A0%E8%B5%B0%E8%BF%B7%E5%AE%AE%E3%80%8D%E3%80%81%E3%80%8C%E7%AB%B6%E9%80%9F%E8%87%AA%E8%B5%B0%E8%BB%8A%E3%80%8D%E4%BB%A5%E5%8F%8A%E3%80%8C%E7%B7%9A%E8%BF%B7%E5%AE%AE%E9%BC%A0%E3%80%8D%E4%B8%89%E9%A0%85%E7%AB%B6%E8%B3%BD%E6%B4%BB%E5%8B%95.pdf",
+          "quote": "訂於115年8月22日及23日假龍華科技大學學生活動\n中心舉辦"
+        },
+        {
+          "url": "https://sites.google.com/gm.lhu.edu.tw/tmirc2026",
+          "quote": "8/23 (日) 龍華科技大學 學生活動中心：電腦鼠走迷宮、競速自走車、線迷宮鼠。"
+        },
+        {
+          "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27014/%E6%95%99%E8%82%B2%E9%83%A82026%E5%B9%B4%E3%80%8C%E9%9B%BB%E8%85%A6%E9%BC%A0%E6%9A%A8%E6%99%BA%E6%85%A7%E8%BC%AA%E5%9E%8B%E6%A9%9F%E5%99%A8%E4%BA%BA%E5%9C%8B%E5%85%A7%E5%8F%8A%E5%9C%8B%E9%9A%9B%E7%AB%B6%E8%B3%BD%E3%80%8D%E4%B9%8B%E3%80%8C%E9%9B%BB%E8%85%A6%E9%BC%A0%E8%B5%B0%E8%BF%B7%E5%AE%AE%E3%80%8D%E3%80%81%E3%80%8C%E7%AB%B6%E9%80%9F%E8%87%AA%E8%B5%B0%E8%BB%8A%E3%80%8D%E4%BB%A5%E5%8F%8A%E3%80%8C%E7%B7%9A%E8%BF%B7%E5%AE%AE%E9%BC%A0%E3%80%8D%E4%B8%89%E9%A0%85%E7%AB%B6%E8%B3%BD%E6%B4%BB%E5%8B%95.pdf",
+          "quote": "8月22日(星期六)\n為場地試跑活動，8月23日(星期日)進行正式比賽活動。"
+        }
+      ]
+    }
+  ],
+  "deliverables": [
+    {
+      "stage": "報名",
+      "what": "線上報名表單（電腦鼠、競速自走車、線迷宮鼠共用）",
+      "how": "online"
+    },
+    {
+      "stage": "正式比賽",
+      "what": "攜帶機器人到場，於迷宮或賽道實跑計成績",
+      "how": "onsite"
+    }
+  ],
+  "attendance": {
+    "value": "all",
+    "where": "龍華科技大學學生活動中心",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27014/%E6%95%99%E8%82%B2%E9%83%A82026%E5%B9%B4%E3%80%8C%E9%9B%BB%E8%85%A6%E9%BC%A0%E6%9A%A8%E6%99%BA%E6%85%A7%E8%BC%AA%E5%9E%8B%E6%A9%9F%E5%99%A8%E4%BA%BA%E5%9C%8B%E5%85%A7%E5%8F%8A%E5%9C%8B%E9%9A%9B%E7%AB%B6%E8%B3%BD%E3%80%8D%E4%B9%8B%E3%80%8C%E9%9B%BB%E8%85%A6%E9%BC%A0%E8%B5%B0%E8%BF%B7%E5%AE%AE%E3%80%8D%E3%80%81%E3%80%8C%E7%AB%B6%E9%80%9F%E8%87%AA%E8%B5%B0%E8%BB%8A%E3%80%8D%E4%BB%A5%E5%8F%8A%E3%80%8C%E7%B7%9A%E8%BF%B7%E5%AE%AE%E9%BC%A0%E3%80%8D%E4%B8%89%E9%A0%85%E7%AB%B6%E8%B3%BD%E6%B4%BB%E5%8B%95.pdf",
+        "quote": "訂於115年8月22日及23日假龍華科技大學學生活動\n中心舉辦大專與高中職組「電腦鼠走迷宮」、「競速自走\n車」以及「線迷宮鼠」等三項競賽活動"
+      }
+    ]
+  },
+  "fee": {
+    "value": "unknown",
+    "amount": null,
+    "basis": "unread",
+    "evidence": []
+  },
+  "prizes": {
+    "text": "三項競賽各分大專組與高中職組。高中職組第一至三名獎金 5,000、3,000、2,000 元，附教育部獎狀與獎盃；第四至六名及佳作頒承辦單位獎狀。大專組第一至三名獎金 15,000、10,000、5,000 元，以自製車奪冠者另加 15,000 元。報名少於 6 隊的組別至多取前 3 名。電腦鼠走迷宮國內前二名與競速自走車兩組合併成績前二名須接受徵召參加國際競賽，大會補助部分機票及旅費。",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://sites.google.com/gm.lhu.edu.tw/tmirc2026/Home/Prizes",
+        "quote": "高中職組獎勵\n第一名 教育部獎狀與獎盃、獎金 5,000 元\n第二名 教育部獎狀與獎盃、獎金 3,000 元\n第三名 教育部獎狀與獎盃、獎金 2,000 元\n第四~六名 承辦單位獎狀\n佳 作 承辦單位獎狀"
+      },
+      {
+        "url": "https://sites.google.com/gm.lhu.edu.tw/tmirc2026/Home/Prizes",
+        "quote": "大專組獎勵\n第一名 教育部獎狀與獎盃、獎金 15,000元\n第二名 教育部獎狀與獎盃、獎金 10,000元\n第三名 教育部獎狀與獎盃、獎金 5,000元"
+      },
+      {
+        "url": "https://sites.google.com/gm.lhu.edu.tw/tmirc2026/Home/Prizes",
+        "quote": "增加大專組電腦鼠走迷宮、線迷宮鼠、競速自走車以自製車奪冠者另增加新台幣15,000元獎金。"
+      },
+      {
+        "url": "https://sites.google.com/gm.lhu.edu.tw/tmirc2026/Home/Prizes",
+        "quote": "以下各組報名參賽隊伍少於 6 隊時，名次將至多只取到前 3 名"
+      },
+      {
+        "url": "https://sites.google.com/gm.lhu.edu.tw/tmirc2026/Home/Prizes",
+        "quote": "「電腦鼠走迷宮」在國際賽成績評比中之國內前二名，以及「競速自走車」大專與高中職兩組成績合併比較後之前二名得獎隊伍，有義務接受徵召參與 115年或 116年之相關國際競賽，大會將提供出國比賽隊伍部分機票及旅費之補助"
+      }
+    ]
+  },
+  "ai_policy": {
+    "value": "unknown",
+    "basis": "unread",
+    "evidence": []
+  },
+  "links": {
+    "official": "https://sites.google.com/gm.lhu.edu.tw/tmirc2026",
+    "rules": [
+      {
+        "title": "龍華科技大學函（競賽說明）",
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27014/%E6%95%99%E8%82%B2%E9%83%A82026%E5%B9%B4%E3%80%8C%E9%9B%BB%E8%85%A6%E9%BC%A0%E6%9A%A8%E6%99%BA%E6%85%A7%E8%BC%AA%E5%9E%8B%E6%A9%9F%E5%99%A8%E4%BA%BA%E5%9C%8B%E5%85%A7%E5%8F%8A%E5%9C%8B%E9%9A%9B%E7%AB%B6%E8%B3%BD%E3%80%8D%E4%B9%8B%E3%80%8C%E9%9B%BB%E8%85%A6%E9%BC%A0%E8%B5%B0%E8%BF%B7%E5%AE%AE%E3%80%8D%E3%80%81%E3%80%8C%E7%AB%B6%E9%80%9F%E8%87%AA%E8%B5%B0%E8%BB%8A%E3%80%8D%E4%BB%A5%E5%8F%8A%E3%80%8C%E7%B7%9A%E8%BF%B7%E5%AE%AE%E9%BC%A0%E3%80%8D%E4%B8%89%E9%A0%85%E7%AB%B6%E8%B3%BD%E6%B4%BB%E5%8B%95.pdf"
+      },
+      {
+        "title": "競賽要點與獎項說明",
+        "url": "https://sites.google.com/gm.lhu.edu.tw/tmirc2026/Home/Prizes"
+      }
+    ],
+    "registration": "https://docs.google.com/forms/d/e/1FAIpQLSedHLoa0kDy8uQQjZGIWwmiV9_QCp-NU_HgZc3il1HBF5VX0w/viewform?usp=header"
+  },
+  "found_via": [
+    {
+      "name": "武陵高中 校外競賽",
+      "url": "http://www.wlsh.tyc.edu.tw/p/406-1000-42580,r83.php?Lang=zh-tw"
+    },
+    {
+      "name": "苗栗高中 學生校外營隊、活動、比賽",
+      "url": "https://www.mlsh.mlc.edu.tw/ischool/public/news_view/show.php?nid=27014"
+    }
+  ],
+  "verification": {
+    "last_verified": "2026-12-01",
+    "method": "single",
+    "unread": [
+      "報名8/23競賽表單",
+      "古典電腦鼠走迷宮、競速自走車、線迷宮鼠各項競賽規則頁"
+    ],
+    "note": null,
+    "readers": [
+      "claude-opus-5-5"
+    ]
+  },
+  "first_seen": "2026-11-24",
+  "updated": "2026-12-01",
+  "conflict": "龍華科技大學函寫本競賽由教育部主辦、龍華科技大學承辦；競賽網站則列教育部為指導單位、龍華科技大學為主辦單位。"
+}

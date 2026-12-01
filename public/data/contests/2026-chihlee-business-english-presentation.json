@@ -1,0 +1,235 @@
+{
+  "schema": 1,
+  "id": "2026-chihlee-business-english-presentation",
+  "title": "2026 致理盃國際商貿英語簡報全國賽",
+  "edition": "2026",
+  "summary": "高中職與大專學生 3 人一隊，以 AI 商務國貿、電子商務等商貿題材做英語簡報。",
+  "organizers": [
+    {
+      "name": "致理科技大學教務處語言中心",
+      "role": "主辦"
+    }
+  ],
+  "categories": [
+    "外語",
+    "商管與行銷"
+  ],
+  "eligibility": {
+    "levels": [
+      "高中",
+      "高職",
+      "五專",
+      "大專"
+    ],
+    "division": "separate",
+    "regions": [
+      "全國"
+    ],
+    "nomination": "school",
+    "team_min": 3,
+    "team_max": 3,
+    "teacher": "required",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/40/pta_215428_8682118_97912.pdf",
+        "quote": "(二) 高中職應英(外)組/ 非應英(外)組：國內各高中、高職及專科部一至三年級之在學學生，每隊為3 人（指導老師1 人）。"
+      },
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/40/pta_215428_8682118_97912.pdf",
+        "quote": "(三) 大專應英(外)組/ 非應英(外)：國內各大學院校及五專四、五年級之在學學生，每隊為3 人（指導老師1 人）。"
+      },
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/40/pta_215428_8682118_97912.pdf",
+        "quote": "請依學校為單位推派，參賽者勿自行報名。"
+      },
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/40/pta_215428_8682118_97912.pdf",
+        "quote": "本次競賽共分4 類組- A.高中職應英(外)組、B.高中職非應英(外)組、C.大專應英(外)組、D.大專非應英(外)組。"
+      }
+    ]
+  },
+  "dates": [
+    {
+      "kind": "registration_deadline",
+      "label": "初賽網路報名截止",
+      "date": "2026-04-23",
+      "time": "12:00",
+      "original": "2026 年 4 月23 日（星期四）中午12 時前",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/40/pta_215428_8682118_97912.pdf",
+          "quote": "網路報名：請於2026 年 4 月23 日（星期四）中午12 時前"
+        }
+      ]
+    },
+    {
+      "kind": "submission_deadline",
+      "label": "初賽報名表與簡報影片上傳截止",
+      "date": "2026-04-30",
+      "time": "12:00",
+      "original": "2026 年4 月30 日（星期四）中午12 時前",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/40/pta_215428_8682118_97912.pdf",
+          "quote": "本競賽電子資料收件截止日為2026 年4 月30 日（星期四）中午12 時前"
+        }
+      ]
+    },
+    {
+      "kind": "shortlist_announcement",
+      "label": "決賽名單公布",
+      "date": "2026-05-25",
+      "time": null,
+      "original": "2026 年5 月25 日（星期一）",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/40/pta_215428_8682118_97912.pdf",
+          "quote": "決賽名單公布： 2026 年5 月25 日（星期一）公告於本校教務處語言中心網頁。"
+        }
+      ]
+    },
+    {
+      "kind": "final_event",
+      "label": "決賽（12:00–13:00 報到，當日頒獎）",
+      "date": "2026-06-05",
+      "time": "12:00",
+      "original": "2026 年6 月5 日（星期五）下午12:00-13:00",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/40/pta_215428_8682118_97912.pdf",
+          "quote": "決賽參賽者請於2026 年6 月5 日（星期五）下午12:00-13:00 至本校綜合教學大樓8 樓國際會議廳報到，並出示學生證"
+        },
+        {
+          "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/40/pta_215428_8682118_97912.pdf",
+          "quote": "17:30~17:45 頒獎／團體合照"
+        }
+      ]
+    }
+  ],
+  "deliverables": [
+    {
+      "stage": "初賽",
+      "what": "報名表（加蓋學校或系科戳章）掃描 PDF",
+      "how": "online"
+    },
+    {
+      "stage": "初賽",
+      "what": "簡報 ppt 或 pptx 檔，及 4–5 分鐘簡報報告影片（MP4，1080p）",
+      "how": "online"
+    },
+    {
+      "stage": "決賽",
+      "what": "與初賽相同內容的 4–5 分鐘現場英語簡報，使用 ppt 或 pptx 檔，不得穿著校服",
+      "how": "onsite"
+    }
+  ],
+  "attendance": {
+    "value": "finalists",
+    "where": "致理科技大學綜合教學大樓 8 樓國際會議廳",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/40/pta_215428_8682118_97912.pdf",
+        "quote": "地點：致理科技大學 綜合教學大樓8 樓國際會議廳（如圖1）"
+      },
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/40/pta_215429_2671287_97912.pdf",
+        "quote": "決賽方式：採現場報告進行評比"
+      }
+    ]
+  },
+  "fee": {
+    "value": "none",
+    "amount": null,
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/40/pta_215428_8682118_97912.pdf"
+      },
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/40/pta_215429_2671287_97912.pdf"
+      }
+    ]
+  },
+  "prizes": {
+    "text": "高中職應英(外)組、高中職非應英(外)組、大專應英(外)組、大專非應英(外)組各取：冠軍 6,000 元、亞軍 5,000 元、季軍 4,000 元，皆附獎狀獎牌；佳作兩至三名及優選若干名，頒獎狀。參賽隊伍學生可獲參賽證明。",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/40/pta_215428_8682118_97912.pdf",
+        "quote": "各組取前三名及佳作兩至三名，優選若干名，各組各名次有獎狀及前三名獲精美獎牌獎勵。"
+      },
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/40/pta_215429_2671287_97912.pdf",
+        "quote": "冠軍獎狀獎牌及6,000 元"
+      },
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/40/pta_215429_2671287_97912.pdf",
+        "quote": "亞軍獎狀獎牌及5,000 元"
+      },
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/40/pta_215429_2671287_97912.pdf",
+        "quote": "季軍獎狀獎牌及4,000 元"
+      },
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/40/pta_215428_8682118_97912.pdf",
+        "quote": "*參賽隊伍學生可獲得參賽證明一紙。"
+      }
+    ]
+  },
+  "ai_policy": {
+    "value": "not_mentioned",
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/40/pta_215428_8682118_97912.pdf"
+      },
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/40/pta_215429_2671287_97912.pdf"
+      }
+    ]
+  },
+  "links": {
+    "official": null,
+    "rules": [
+      {
+        "title": "2026致理盃國際商貿英語簡報全國賽辦法",
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/40/pta_215428_8682118_97912.pdf"
+      },
+      {
+        "title": "2026致理盃國際商貿英語簡報全國賽海報",
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/40/pta_215429_2671287_97912.pdf"
+      }
+    ],
+    "registration": "https://forms.gle/yKLn87jwWAKEZHgz6"
+  },
+  "found_via": [
+    {
+      "name": "彰化高中 競賽公告",
+      "url": "https://www.chsh.chc.edu.tw/p/406-1009-188899,r70.php?Lang=zh-tw"
+    },
+    {
+      "name": "彰化高中 競賽公告",
+      "url": "https://www.chsh.chc.edu.tw/p/406-1009-188899,r70.php"
+    }
+  ],
+  "verification": {
+    "last_verified": "2026-12-01",
+    "method": "single",
+    "unread": [],
+    "note": null,
+    "readers": [
+      "claude-opus-5-5"
+    ]
+  },
+  "first_seen": "2026-11-24",
+  "updated": "2026-12-01",
+  "level": "checked",
+  "url": "https://yuanaruru.com/tw-hs-contests/contests/2026-chihlee-business-english-presentation/",
+  "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2026-chihlee-business-english-presentation.md"
+}

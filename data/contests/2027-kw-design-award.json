@@ -3,7 +3,7 @@
   "id": "2027-kw-design-award",
   "title": "瓩設計獎 kW Design Award─第 27 屆創意競賽",
   "edition": "第 27 屆",
-  "summary": "個人或至多 5 人團隊以「電力合夥人」為題，線上繳交海報、短影音或創意品設計作品。",
+  "summary": "高中職以上學生或社會人士以「電力合夥人」為題，就節電或用電安全繳交海報、短影音或宣導禮贈品設計。",
   "organizers": [
     {
       "name": "台灣電力公司",
@@ -41,21 +41,41 @@
       },
       {
         "url": "https://drive.google.com/file/d/1xCgFPcC0oVAfPaO9iO1ciK2k7aqYxPOo/view?usp=sharing",
-        "quote": "高中職組為國內外高中職在籍學生、大專院校組為國內外大專院校在籍學生（含進修部、碩、博士生、在職專班生），以及在臺就學之外籍學生；不分組則為國內外高中職以上（含）學生或年滿18 歲之社會人士皆可參加。"
+        "quote": "高中職組為國內外高中職在籍學生、大專院校組為國內外大專院校在籍學生（含進修部、碩、博士生、在職專班生），以及在臺就學之外籍學生；"
       },
       {
         "url": "https://drive.google.com/file/d/1xCgFPcC0oVAfPaO9iO1ciK2k7aqYxPOo/view?usp=sharing",
-        "quote": "1. 傳達設計：高中職組、大專院校組。 2. 多媒體設計：高中職組、大專院校組。 3. 創意品設計：不分組。"
+        "quote": "不分組則為國內外高中職以上（含）學生或年滿18 歲之社會人士皆可參加。"
+      },
+      {
+        "url": "https://drive.google.com/file/d/1xCgFPcC0oVAfPaO9iO1ciK2k7aqYxPOo/view?usp=sharing",
+        "quote": "1. 傳達設計：高中職組、大專院校組。"
+      },
+      {
+        "url": "https://drive.google.com/file/d/1xCgFPcC0oVAfPaO9iO1ciK2k7aqYxPOo/view?usp=sharing",
+        "quote": "2. 多媒體設計：高中職組、大專院校組。"
+      },
+      {
+        "url": "https://drive.google.com/file/d/1xCgFPcC0oVAfPaO9iO1ciK2k7aqYxPOo/view?usp=sharing",
+        "quote": "3. 創意品設計：不分組。"
+      },
+      {
+        "url": "https://drive.google.com/file/d/1xCgFPcC0oVAfPaO9iO1ciK2k7aqYxPOo/view?usp=sharing",
+        "quote": "1. 報名方式：請至官方網站線上報名：https://kwd.tw/tw"
+      },
+      {
+        "url": "https://drive.google.com/file/d/1xCgFPcC0oVAfPaO9iO1ciK2k7aqYxPOo/view?usp=sharing",
+        "quote": "第一名：獎金 40,000 元、獎座 1 座、獎狀 1 張，指導老師感謝狀 1 張"
       }
     ]
   },
   "dates": [
     {
       "kind": "registration_deadline",
-      "label": "報名投稿截止",
+      "label": "線上報名投稿截止",
       "date": "2027-02-25",
       "time": "13:00",
-      "original": "2026/10/01(四) – 2027/02/25(四) 下午 1 時",
+      "original": "2027/02/25(四) 下午 1 時",
       "basis": "quote",
       "evidence": [
         {
@@ -66,7 +86,21 @@
     },
     {
       "kind": "other",
-      "label": "作品審核截止",
+      "label": "競賽網站系統發生問題時，以客服信箱寄送作品報名截止",
+      "date": "2027-02-25",
+      "time": "15:00",
+      "original": "2027 年 2 月 25 日 15 時 00 分",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://drive.google.com/file/d/1xCgFPcC0oVAfPaO9iO1ciK2k7aqYxPOo/view?usp=sharing",
+          "quote": "若報名過程中系統有任何問題，請於 2027 年 2 月 25 日 15 時 00 分前將參賽"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "作品審核結束",
       "date": "2027-03-09",
       "time": null,
       "original": "2026/10/01(四) – 2027/03/09(二)",
@@ -80,7 +114,7 @@
     },
     {
       "kind": "other",
-      "label": "初審評選",
+      "label": "初審評選結束",
       "date": "2027-03-26",
       "time": null,
       "original": "2027/03/15(一) – 2027/03/26(五)",
@@ -108,7 +142,7 @@
     },
     {
       "kind": "other",
-      "label": "複審評選",
+      "label": "複審評選結束",
       "date": "2027-04-27",
       "time": null,
       "original": "2027/04/14(三) – 2027/04/27(二)",
@@ -121,8 +155,8 @@
       ]
     },
     {
-      "kind": "other",
-      "label": "頒獎典禮",
+      "kind": "result_announcement",
+      "label": "頒獎典禮（6 月中下旬）",
       "date": null,
       "time": null,
       "original": "2027/6 月中下旬",
@@ -137,23 +171,28 @@
   ],
   "deliverables": [
     {
-      "stage": "傳達設計類（線上報名）",
-      "what": "參賽者資料、A4 直式海報預覽 JPG 檔（150 dpi、RGB、15 MB 以內）、作品設計理念 400 字元內、身分/學生證明文件（需置入台灣電力公司 Logo）",
+      "stage": "報名（傳達設計類）",
+      "what": "A4 直式海報預覽 JPG 檔（A2 海報設計，置入台灣電力公司 Logo）、作品設計理念 400 字元內、身分/學生證明文件",
       "how": "online"
     },
     {
-      "stage": "多媒體設計類（線上報名）",
-      "what": "參賽者資料、YouTube 不公開連結（15 秒至 1 分鐘、1920×1080 px 以上）、作品設計理念 400 字元內、身分/學生證明文件、四張影片重點畫面截圖（需置入台灣電力公司 Logo）",
+      "stage": "報名（多媒體設計類）",
+      "what": "15 秒至 1 分鐘、1920 × 1080 px 以上的影片，上傳 YouTube 設為不公開並提交連結；作品設計理念 400 字元內、四張影片重點畫面截圖、身分/學生證明文件",
       "how": "online"
     },
     {
-      "stage": "創意品設計類（線上報名）",
-      "what": "參賽者資料、作品封面預覽圖 1 張、彩色立體圖 1 張、彩色三視圖 1 張、作品設計理念 400 字元內、材料與量產說明 PDF 檔、身分/學生證明文件（需置入台灣電力公司 Logo）",
+      "stage": "報名（創意品設計類）",
+      "what": "作品封面預覽圖、彩色立體圖、彩色三視圖各 1 張（A4 JPG），作品設計理念 400 字元內、材料與量產說明（PDF 檔）、身分/學生證明文件",
       "how": "online"
     },
     {
-      "stage": "入圍／得獎後續繳交",
-      "what": "傳達與創意品設計類得獎作品須繳交 A2 原始檔及高解析 JPG；多媒體設計類複審入圍須另提供 15 秒精華片段",
+      "stage": "複審入圍（多媒體設計類）",
+      "what": "15 秒精華片段",
+      "how": "unknown"
+    },
+    {
+      "stage": "得獎後",
+      "what": "A2 尺寸可編輯原始檔（CMYK、300 dpi）與預視檔；創意品設計類另附設計圖、細部規格及尺寸等量產資料",
       "how": "unknown"
     }
   ],
@@ -178,7 +217,7 @@
     ]
   },
   "prizes": {
-    "text": "總獎金新台幣 715,000 元。傳達設計類高中職組第一名 40,000 元、第二名 20,000 元、第三名 10,000 元、優選 5 名各 5,000 元；大專院校組第一名 60,000 元、第二名 40,000 元、第三名 20,000 元、優選 5 名各 5,000 元。多媒體設計類高中職組第一名 60,000 元、第二名 40,000 元、第三名 20,000 元、優選 5 名各 5,000 元；大專院校組第一名 80,000 元、第二名 50,000 元、第三名 30,000 元、優選 5 名各 5,000 元。創意品設計類不分組第一名 60,000 元、第二名 40,000 元、第三名 20,000 元、優選 5 名各 5,000 元。各獎項附獎座（前三名）與獎狀，高中職及大專組另頒指導老師感謝狀。",
+    "text": "總獎金新台幣 715,000 元。傳達設計類高中職組：第一名 40,000 元、第二名 20,000 元、第三名 10,000 元（皆附獎座、獎狀）、優選 5 名各 5,000 元與獎狀；多媒體設計類高中職組：第一名 60,000 元、第二名 40,000 元、第三名 20,000 元（皆附獎座、獎狀）、優選 5 名各 5,000 元與獎狀；兩類高中職組得獎者之指導老師各得感謝狀。大專院校組：傳達設計類第一名 60,000 元起，多媒體設計類第一名 80,000 元起。創意品設計類（不分組）：第一名 60,000 元、第二名 40,000 元、第三名 20,000 元（皆附獎座、獎狀）、優選 5 名各 5,000 元與獎狀。",
     "basis": "quote",
     "evidence": [
       {
@@ -187,11 +226,23 @@
       },
       {
         "url": "https://drive.google.com/file/d/1xCgFPcC0oVAfPaO9iO1ciK2k7aqYxPOo/view?usp=sharing",
-        "quote": "第一名：獎金 40,000 元、獎座 1 座、獎狀 1 張，指導老師感謝狀 1 張"
+        "quote": "傳達設計類 - 高中職組 \n第一名：獎金 40,000 元、獎座 1 座、獎狀 1 張，指導老師感謝狀 1 張 \n第二名：獎金 20,000 元、獎座 1 座、獎狀 1 張，指導老師感謝狀 1 張 \n第三名：獎金 10,000 元、獎座 1 座、獎狀 1 張，指導老師感謝狀 1 張"
+      },
+      {
+        "url": "https://drive.google.com/file/d/1xCgFPcC0oVAfPaO9iO1ciK2k7aqYxPOo/view?usp=sharing",
+        "quote": "多媒體設計類 - 高中職組 \n第一名：獎金 60,000 元、獎座 1 座、獎狀 1 張，指導老師感謝狀 1 張 \n第二名：獎金 40,000 元、獎座 1 座、獎狀 1 張，指導老師感謝狀 1 張 \n第三名：獎金 20,000 元、獎座 1 座、獎狀 1 張，指導老師感謝狀 1 張"
       },
       {
         "url": "https://drive.google.com/file/d/1xCgFPcC0oVAfPaO9iO1ciK2k7aqYxPOo/view?usp=sharing",
         "quote": "優選（共 5 名）：獎金 5,000 元、獎狀 1 張，指導老師感謝狀 1 張"
+      },
+      {
+        "url": "https://drive.google.com/file/d/1xCgFPcC0oVAfPaO9iO1ciK2k7aqYxPOo/view?usp=sharing",
+        "quote": "第一名：獎金 80,000 元、獎座 1 座、獎狀 1 張，指導老師感謝狀 1 張"
+      },
+      {
+        "url": "https://drive.google.com/file/d/1xCgFPcC0oVAfPaO9iO1ciK2k7aqYxPOo/view?usp=sharing",
+        "quote": "創意品設計類（不分組） \n第一名：獎金 60,000 元、獎座 1 座、獎狀 1 張 \n第二名：獎金 40,000 元、獎座 1 座、獎狀 1 張 \n第三名：獎金 20,000 元、獎座 1 座、獎狀 1 張 \n優選（共 5 名）：獎金 5,000 元、獎狀 1 張"
       }
     ]
   },
@@ -201,12 +252,12 @@
     "evidence": [
       {
         "url": "https://drive.google.com/file/d/1xCgFPcC0oVAfPaO9iO1ciK2k7aqYxPOo/view?usp=sharing",
-        "quote": "參賽作品如使用生成式 AI 或其他人工智慧工具進行影像、文字、影音、聲音等內容之生成或輔助創作，請於設計理念中說明使用工具及應用方式。"
+        "quote": "參賽作品如使用生成式 AI 或其他人工智慧工具進行影像、文字、影音、聲\n音等內容之生成或輔助創作，請於設計理念中說明使用工具及應用方式。"
       }
     ]
   },
   "links": {
-    "official": "https://kwd.tw/",
+    "official": "https://kwd.tw/tw",
     "rules": [
       {
         "title": "第 27 屆瓩設計獎競賽規章",
@@ -217,20 +268,27 @@
   },
   "found_via": [
     {
+      "name": "drive.google.com",
+      "url": "https://drive.google.com/file/d/1xCgFPcC0oVAfPaO9iO1ciK2k7aqYxPOo/view?usp=sharing"
+    },
+    {
       "name": "競賽平台頁",
       "url": "https://bhuntr.com/tw/competitions/1u323zekffo9uqb967"
     }
   ],
   "verification": {
-    "last_verified": "2026-11-30",
+    "last_verified": "2026-12-01",
     "method": "dual",
-    "unread": [],
+    "unread": [
+      "著作財產權授權同意書暨肖像授權同意書",
+      "法定代理人同意書"
+    ],
     "note": null,
     "readers": [
-      "gemini-4-hydrogen-medium",
-      "gpt-6.1-sol"
+      "claude-opus-5-5",
+      "claude-opus-5-5"
     ]
   },
   "first_seen": "2026-11-20",
-  "updated": "2026-11-20"
+  "updated": "2026-12-01"
 }

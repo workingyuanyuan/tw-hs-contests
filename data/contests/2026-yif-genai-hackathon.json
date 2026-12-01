@@ -1,0 +1,163 @@
+{
+  "schema": 1,
+  "id": "2026-yif-genai-hackathon",
+  "title": "生成式AI黑客松競賽",
+  "edition": "第四屆",
+  "summary": "15 至 19 歲青少年 3 至 6 人一隊，在一天內以生成式 AI 做出解決問題的應用作品。",
+  "organizers": [
+    {
+      "name": "國際青少年創新未來教育協會",
+      "role": "主辦"
+    },
+    {
+      "name": "AI4Kids 愛奇智慧科技",
+      "role": "協辦"
+    },
+    {
+      "name": "國立陽明交通大學高等教育開放資源研究中心",
+      "role": "協辦"
+    },
+    {
+      "name": "ewant 育網開放教育平台",
+      "role": "協辦"
+    }
+  ],
+  "categories": [
+    "資訊與 AI"
+  ],
+  "eligibility": {
+    "levels": [
+      "高中",
+      "高職"
+    ],
+    "division": "unknown",
+    "regions": [
+      "全國"
+    ],
+    "nomination": "none",
+    "team_min": 3,
+    "team_max": 6,
+    "teacher": "unknown",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27013/a115003660.pdf",
+        "quote": "(三)參賽對象：15至19歲青少年，以3~6人組隊參賽"
+      },
+      {
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27013/a115003660.pdf",
+        "quote": "正本：全國各公私立高級中等學校"
+      },
+      {
+        "url": "https://www.yifuture.org/news/2026-yif-hackathon/",
+        "quote": "3 到 6 人一隊，可以找同學、朋友，也可以找不同學校、不同專長的夥伴一起報名，激盪出更多想法。"
+      }
+    ]
+  },
+  "dates": [
+    {
+      "kind": "final_event",
+      "label": "競賽日（一日黑客松與成果發表）",
+      "date": "2026-08-22",
+      "time": "09:00",
+      "original": "2026年08月22日(六) 09:00~17:30",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27013/a115003660.pdf",
+          "quote": "(一)比賽日期：2026年08月22日(六) 09:00~17:30"
+        }
+      ]
+    }
+  ],
+  "deliverables": [
+    {
+      "stage": "競賽當日",
+      "what": "當日現場完成的作品，簡報發表 7 分鐘並接受評審提問 5 分鐘；簡報須註明所用生成式 AI 工具",
+      "how": "onsite"
+    }
+  ],
+  "attendance": {
+    "value": "all",
+    "where": "國立陽明交通大學新竹校區 1001Station",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27013/a115003660.pdf",
+        "quote": "(二)比賽地點：國立陽明交通大學 新竹校區"
+      },
+      {
+        "url": "https://www.yifuture.org/news/2026-yif-hackathon/",
+        "quote": "作品須為當日現場完成，且不可違反著作權。"
+      },
+      {
+        "url": "https://www.yifuture.org/news/2026-yif-hackathon/",
+        "quote": "賽程中無故離席視同放棄參賽資格。"
+      }
+    ]
+  },
+  "fee": {
+    "value": "required",
+    "amount": "每人 300 元（含午餐與場地清潔費）",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.yifuture.org/news/2026-yif-hackathon/",
+        "quote": "報名費用\n NT$ 300/人\n 含午餐與場地清潔費"
+      }
+    ]
+  },
+  "prizes": {
+    "text": "冠軍隊伍 10,000 元、亞軍隊伍 5,000 元、季軍隊伍 3,000 元，獎金以團隊為單位頒發，另附獎盃與獎狀。",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27013/a115003660.pdf",
+        "quote": "(四)競賽獎勵：主辦單位提供優勝隊伍獎金：冠軍隊伍\n10,000元、亞軍隊伍5,000元、季軍隊伍3,000元，獎金\n以團隊為單位頒發，另附獎盃與獎狀。"
+      }
+    ]
+  },
+  "ai_policy": {
+    "value": "unknown",
+    "basis": "unread",
+    "evidence": []
+  },
+  "links": {
+    "official": "https://www.yifuture.org/news/2026-yif-hackathon/",
+    "rules": [
+      {
+        "title": "競賽公文",
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27013/a115003660.pdf"
+      }
+    ],
+    "registration": "https://www.yifuture.org/news/2026-yif-hackathon/"
+  },
+  "found_via": [
+    {
+      "name": "武陵高中 校外競賽",
+      "url": "http://www.wlsh.tyc.edu.tw/p/406-1000-42581,r83.php?Lang=zh-tw"
+    },
+    {
+      "name": "高師大附中 校外競賽與活動",
+      "url": "https://www.nknush.kh.edu.tw/announcement/14850/%e6%b4%bb%e5%8b%95%e5%9c%96%e6%9b%b8%e9%a4%a8%e5%9c%8b%e9%9a%9b%e9%9d%92%e5%b0%91%e5%b9%b4%e5%89%b5%e6%96%b0%e6%9c%aa%e4%be%86%e6%95%99%e8%82%b2%e5%8d%94%e6%9c%83%e8%88%89%e8%be%a6%e7%ac%ac%e5%9b%9b/"
+    },
+    {
+      "name": "苗栗高中 學生校外營隊、活動、比賽",
+      "url": "https://www.mlsh.mlc.edu.tw/ischool/public/news_view/show.php?nid=27013"
+    }
+  ],
+  "verification": {
+    "last_verified": "2026-12-01",
+    "method": "single",
+    "unread": [
+      "附件一（競賽海報）"
+    ],
+    "note": "第二次讀取沒有確認：分組；兩次讀取不一致，未列出：AI 規定：required 對 allowed",
+    "readers": [
+      "claude-opus-5-5",
+      "claude-opus-5-5"
+    ]
+  },
+  "first_seen": "2026-11-24",
+  "updated": "2026-12-01"
+}

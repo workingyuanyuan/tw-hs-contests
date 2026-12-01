@@ -1,0 +1,286 @@
+{
+  "schema": 1,
+  "id": "2027-taichung-world-greenmech",
+  "title": "2027 世界機關王大賽 臺中市賽",
+  "edition": "2027",
+  "summary": "臺中市國小至高中職學生組隊，以積木製作機關整合作品或任務機器人，於競賽中評比名次。",
+  "organizers": [
+    {
+      "name": "臺中市政府",
+      "role": "指導"
+    },
+    {
+      "name": "臺中市政府教育局",
+      "role": "主辦"
+    },
+    {
+      "name": "國立臺中科技大學資訊管理系",
+      "role": "承辦"
+    }
+  ],
+  "categories": [
+    "工程與製造",
+    "資訊與 AI"
+  ],
+  "eligibility": {
+    "levels": [
+      "國小",
+      "國中",
+      "高中",
+      "高職"
+    ],
+    "division": "separate",
+    "regions": [
+      "臺中市"
+    ],
+    "nomination": "school",
+    "team_min": 3,
+    "team_max": 4,
+    "teacher": "required",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://dlsh.tc.edu.tw/app/index.php?Action=downloadfile&file=VSt4WU5uRGxCcEJqQmxXUzhvR0hMTHIwcDJYa0VkRDE2QVlXSVBvNzNmVWVWbUF5LzMwQVVMZ2s1dTdoQlRKOHdxdWQ2QVpxUkZRemdpaFJBblBxM3ZPekc2K3FSOCtGUzBhUXowdUIvUVE9&fname=bXpDNkZUMWVzSk9tU2FsMjBocjNRa1JJd1R3bXJtdXN4ZUlMRkNrRERLaVR1TUdqby9VUnc3MUF6V0hKZzFuOW9aQkJaNWt5Wm1zZVhpN2d3WFJUakNsVUgrSVRZWEE2WlBKeEFISDFaQms9",
+        "quote": "國小組、國中組、高中職組"
+      },
+      {
+        "url": "https://dlsh.tc.edu.tw/app/index.php?Action=downloadfile&file=VSt4WU5uRGxCcEJqQmxXUzhvR0hMTHIwcDJYa0VkRDE2QVlXSVBvNzNmVWVWbUF5LzMwQVVMZ2s1dTdoQlRKOHdxdWQ2QVpxUkZRemdpaFJBblBxM3ZPekc2K3FSOCtGUzBhUXowdUIvUVE9&fname=bXpDNkZUMWVzSk9tU2FsMjBocjNRa1JJd1R3bXJtdXN4ZUlMRkNrRERLaVR1TUdqby9VUnc3MUF6V0hKZzFuOW9aQkJaNWt5Wm1zZVhpN2d3WFJUakNsVUgrSVRZWEE2WlBKeEFISDFaQms9",
+        "quote": "藉由此活動讓本市的學生可透過積木的組裝獲得科學概念及科技知識的學習與"
+      },
+      {
+        "url": "https://dlsh.tc.edu.tw/app/index.php?Action=downloadfile&file=VSt4WU5uRGxCcEJqQmxXUzhvR0hMTHIwcDJYa0VkRDE2QVlXSVBvNzNmVWVWbUF5LzMwQVVMZ2s1dTdoQlRKOHdxdWQ2QVpxUkZRemdpaFJBblBxM3ZPekc2K3FSOCtGUzBhUXowdUIvUVE9&fname=bXpDNkZUMWVzSk9tU2FsMjBocjNRa1JJd1R3bXJtdXN4ZUlMRkNrRERLaVR1TUdqby9VUnc3MUF6V0hKZzFuOW9aQkJaNWt5Wm1zZVhpN2d3WFJUakNsVUgrSVRZWEE2WlBKeEFISDFaQms9",
+        "quote": "參加臺中市賽之隊伍，以校為單位須於期限內完成線上報名表單之填報。"
+      },
+      {
+        "url": "https://dlsh.tc.edu.tw/app/index.php?Action=downloadfile&file=VSt4WU5uRGxCcEJqQmxXUzhvR0hMTHIwcDJYa0VkRDE2QVlXSVBvNzNmVWVWbUF5LzMwQVVMZ2s1dTdoQlRKOHdxdWQ2QVpxUkZRemdpaFJBblBxM3ZPekc2K3FSOCtGUzBhUXowdUIvUVE9&fname=bXpDNkZUMWVzSk9tU2FsMjBocjNRa1JJd1R3bXJtdXN4ZUlMRkNrRERLaVR1TUdqby9VUnc3MUF6V0hKZzFuOW9aQkJaNWt5Wm1zZVhpN2d3WFJUakNsVUgrSVRZWEE2WlBKeEFISDFaQms9",
+        "quote": "請各校於填報線上報名表單時，自行依參賽優先次序依序填報。"
+      },
+      {
+        "url": "https://dlsh.tc.edu.tw/app/index.php?Action=downloadfile&file=VSt4WU5uRGxCcEJqQmxXUzhvR0hMTHIwcDJYa0VkRDE2QVlXSVBvNzNmVWVWbUF5LzMwQVVMZ2s1dTdoQlRKOHdxdWQ2QVpxUkZRemdpaFJBblBxM3ZPekc2K3FSOCtGUzBhUXowdUIvUVE9&fname=bXpDNkZUMWVzSk9tU2FsMjBocjNRa1JJd1R3bXJtdXN4ZUlMRkNrRERLaVR1TUdqby9VUnc3MUF6V0hKZzFuOW9aQkJaNWt5Wm1zZVhpN2d3WFJUakNsVUgrSVRZWEE2WlBKeEFISDFaQms9",
+        "quote": "機關整合競賽(GM) 3-4 人"
+      },
+      {
+        "url": "https://dlsh.tc.edu.tw/app/index.php?Action=downloadfile&file=VSt4WU5uRGxCcEJqQmxXUzhvR0hMTHIwcDJYa0VkRDE2QVlXSVBvNzNmVWVWbUF5LzMwQVVMZ2s1dTdoQlRKOHdxdWQ2QVpxUkZRemdpaFJBblBxM3ZPekc2K3FSOCtGUzBhUXowdUIvUVE9&fname=bXpDNkZUMWVzSk9tU2FsMjBocjNRa1JJd1R3bXJtdXN4ZUlMRkNrRERLaVR1TUdqby9VUnc3MUF6V0hKZzFuOW9aQkJaNWt5Wm1zZVhpN2d3WFJUakNsVUgrSVRZWEE2WlBKeEFISDFaQms9",
+        "quote": "機器人任務賽(R4M) 3-4 人"
+      },
+      {
+        "url": "https://dlsh.tc.edu.tw/app/index.php?Action=downloadfile&file=VSt4WU5uRGxCcEJqQmxXUzhvR0hMTHIwcDJYa0VkRDE2QVlXSVBvNzNmVWVWbUF5LzMwQVVMZ2s1dTdoQlRKOHdxdWQ2QVpxUkZRemdpaFJBblBxM3ZPekc2K3FSOCtGUzBhUXowdUIvUVE9&fname=bXpDNkZUMWVzSk9tU2FsMjBocjNRa1JJd1R3bXJtdXN4ZUlMRkNrRERLaVR1TUdqby9VUnc3MUF6V0hKZzFuOW9aQkJaNWt5Wm1zZVhpN2d3WFJUakNsVUgrSVRZWEE2WlBKeEFISDFaQms9",
+        "quote": "機關整合競賽(GM) 1-3 人"
+      },
+      {
+        "url": "https://dlsh.tc.edu.tw/app/index.php?Action=downloadfile&file=VSt4WU5uRGxCcEJqQmxXUzhvR0hMTHIwcDJYa0VkRDE2QVlXSVBvNzNmVWVWbUF5LzMwQVVMZ2s1dTdoQlRKOHdxdWQ2QVpxUkZRemdpaFJBblBxM3ZPekc2K3FSOCtGUzBhUXowdUIvUVE9&fname=bXpDNkZUMWVzSk9tU2FsMjBocjNRa1JJd1R3bXJtdXN4ZUlMRkNrRERLaVR1TUdqby9VUnc3MUF6V0hKZzFuOW9aQkJaNWt5Wm1zZVhpN2d3WFJUakNsVUgrSVRZWEE2WlBKeEFISDFaQms9",
+        "quote": "指導老師可為學校教師或學生家長。"
+      }
+    ]
+  },
+  "dates": [
+    {
+      "kind": "registration_deadline",
+      "label": "線上報名截止",
+      "date": "2027-01-25",
+      "time": "17:00",
+      "original": "115.12.28(一) 09：00 起 ～ 116.01.25(一) 17：00 止",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://dlsh.tc.edu.tw/app/index.php?Action=downloadfile&file=VSt4WU5uRGxCcEJqQmxXUzhvR0hMTHIwcDJYa0VkRDE2QVlXSVBvNzNmVWVWbUF5LzMwQVVMZ2s1dTdoQlRKOHdxdWQ2QVpxUkZRemdpaFJBblBxM3ZPekc2K3FSOCtGUzBhUXowdUIvUVE9&fname=bXpDNkZUMWVzSk9tU2FsMjBocjNRa1JJd1R3bXJtdXN4ZUlMRkNrRERLaVR1TUdqby9VUnc3MUF6V0hKZzFuOW9aQkJaNWt5Wm1zZVhpN2d3WFJUakNsVUgrSVRZWEE2WlBKeEFISDFaQms9",
+          "quote": "115.12.28(一) 09：00 起 ～ 116.01.25(一) 17：00 止。"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "參賽名單公告",
+      "date": "2027-01-27",
+      "time": "12:00",
+      "original": "116.01.27(三) 中午 12：00 後",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://dlsh.tc.edu.tw/app/index.php?Action=downloadfile&file=VSt4WU5uRGxCcEJqQmxXUzhvR0hMTHIwcDJYa0VkRDE2QVlXSVBvNzNmVWVWbUF5LzMwQVVMZ2s1dTdoQlRKOHdxdWQ2QVpxUkZRemdpaFJBblBxM3ZPekc2K3FSOCtGUzBhUXowdUIvUVE9&fname=bXpDNkZUMWVzSk9tU2FsMjBocjNRa1JJd1R3bXJtdXN4ZUlMRkNrRERLaVR1TUdqby9VUnc3MUF6V0hKZzFuOW9aQkJaNWt5Wm1zZVhpN2d3WFJUakNsVUgrSVRZWEE2WlBKeEFISDFaQms9",
+          "quote": "116.01.27(三) 中午 12：00 後，公告於國立臺中科技大學資訊管理系首頁："
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "更換選手書面申請截止（領隊會議前）",
+      "date": "2027-03-26",
+      "time": null,
+      "original": "116 年03 月26 日(五)，領隊會議進行前",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://dlsh.tc.edu.tw/app/index.php?Action=downloadfile&file=VSt4WU5uRGxCcEJqQmxXUzhvR0hMTHIwcDJYa0VkRDE2QVlXSVBvNzNmVWVWbUF5LzMwQVVMZ2s1dTdoQlRKOHdxdWQ2QVpxUkZRemdpaFJBblBxM3ZPekc2K3FSOCtGUzBhUXowdUIvUVE9&fname=bXpDNkZUMWVzSk9tU2FsMjBocjNRa1JJd1R3bXJtdXN4ZUlMRkNrRERLaVR1TUdqby9VUnc3MUF6V0hKZzFuOW9aQkJaNWt5Wm1zZVhpN2d3WFJUakNsVUgrSVRZWEE2WlBKeEFISDFaQms9",
+          "quote": "可由指導老師於116 年03 月26 日(五)，領隊會議進行前提出更換選手之申請。"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "領隊會議",
+      "date": "2027-03-26",
+      "time": "13:30",
+      "original": "116 年03 月26 日（五）13:30 至16:30",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://dlsh.tc.edu.tw/app/index.php?Action=downloadfile&file=VSt4WU5uRGxCcEJqQmxXUzhvR0hMTHIwcDJYa0VkRDE2QVlXSVBvNzNmVWVWbUF5LzMwQVVMZ2s1dTdoQlRKOHdxdWQ2QVpxUkZRemdpaFJBblBxM3ZPekc2K3FSOCtGUzBhUXowdUIvUVE9&fname=bXpDNkZUMWVzSk9tU2FsMjBocjNRa1JJd1R3bXJtdXN4ZUlMRkNrRERLaVR1TUdqby9VUnc3MUF6V0hKZzFuOW9aQkJaNWt5Wm1zZVhpN2d3WFJUakNsVUgrSVRZWEE2WlBKeEFISDFaQms9",
+          "quote": "3.4.1 時間：116 年03 月26 日（五）13:30 至16:30。"
+        }
+      ]
+    },
+    {
+      "kind": "final_event",
+      "label": "機關整合競賽（GM）基礎組、進階組競賽",
+      "date": "2027-04-17",
+      "time": "07:40",
+      "original": "116 年 04 月 17 日 (六)",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://dlsh.tc.edu.tw/app/index.php?Action=downloadfile&file=VSt4WU5uRGxCcEJqQmxXUzhvR0hMTHIwcDJYa0VkRDE2QVlXSVBvNzNmVWVWbUF5LzMwQVVMZ2s1dTdoQlRKOHdxdWQ2QVpxUkZRemdpaFJBblBxM3ZPekc2K3FSOCtGUzBhUXowdUIvUVE9&fname=bXpDNkZUMWVzSk9tU2FsMjBocjNRa1JJd1R3bXJtdXN4ZUlMRkNrRERLaVR1TUdqby9VUnc3MUF6V0hKZzFuOW9aQkJaNWt5Wm1zZVhpN2d3WFJUakNsVUgrSVRZWEE2WlBKeEFISDFaQms9",
+          "quote": "日期: 116 年 04 月 17 日 (六) GM 機關整合競賽-基礎組 賽程"
+        },
+        {
+          "url": "https://dlsh.tc.edu.tw/app/index.php?Action=downloadfile&file=VSt4WU5uRGxCcEJqQmxXUzhvR0hMTHIwcDJYa0VkRDE2QVlXSVBvNzNmVWVWbUF5LzMwQVVMZ2s1dTdoQlRKOHdxdWQ2QVpxUkZRemdpaFJBblBxM3ZPekc2K3FSOCtGUzBhUXowdUIvUVE9&fname=bXpDNkZUMWVzSk9tU2FsMjBocjNRa1JJd1R3bXJtdXN4ZUlMRkNrRERLaVR1TUdqby9VUnc3MUF6V0hKZzFuOW9aQkJaNWt5Wm1zZVhpN2d3WFJUakNsVUgrSVRZWEE2WlBKeEFISDFaQms9",
+          "quote": "日期: 116 年 04 月 17 日 (六) GM 機關整合競賽-進階組 賽程"
+        }
+      ]
+    },
+    {
+      "kind": "final_event",
+      "label": "機器人任務賽（R4M）基礎組、進階組競賽",
+      "date": "2027-04-18",
+      "time": "07:40",
+      "original": "116 年 04 月 18 日 (日)",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://dlsh.tc.edu.tw/app/index.php?Action=downloadfile&file=VSt4WU5uRGxCcEJqQmxXUzhvR0hMTHIwcDJYa0VkRDE2QVlXSVBvNzNmVWVWbUF5LzMwQVVMZ2s1dTdoQlRKOHdxdWQ2QVpxUkZRemdpaFJBblBxM3ZPekc2K3FSOCtGUzBhUXowdUIvUVE9&fname=bXpDNkZUMWVzSk9tU2FsMjBocjNRa1JJd1R3bXJtdXN4ZUlMRkNrRERLaVR1TUdqby9VUnc3MUF6V0hKZzFuOW9aQkJaNWt5Wm1zZVhpN2d3WFJUakNsVUgrSVRZWEE2WlBKeEFISDFaQms9",
+          "quote": "日期: 116 年 04 月 18 日 (日) R4M 機器人任務賽-基礎組及進階組 賽程"
+        }
+      ]
+    }
+  ],
+  "deliverables": [
+    {
+      "stage": "報名",
+      "what": "各校填報線上報名表單，並上傳指導老師簽署的參賽隊伍著作財產切結授權書",
+      "how": "online"
+    },
+    {
+      "stage": "競賽當天報到",
+      "what": "選手在學證明",
+      "how": "onsite"
+    },
+    {
+      "stage": "機關整合競賽（GM）",
+      "what": "現場以積木製作機關作品（基礎組 90 分鐘、進階組 160 分鐘）後接受評分",
+      "how": "onsite"
+    },
+    {
+      "stage": "機器人任務賽（R4M）",
+      "what": "現場組裝、練習機器人並檢錄後進行任務競賽",
+      "how": "onsite"
+    }
+  ],
+  "attendance": {
+    "value": "all",
+    "where": "國立臺中科技大學",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://dlsh.tc.edu.tw/p/406-1068-653403,r2145.php",
+        "quote": "(四) 競賽日期及地點：116年4月17日（星期六）至4月18日（星期日）於國立臺中科技大學辦理。"
+      },
+      {
+        "url": "https://dlsh.tc.edu.tw/app/index.php?Action=downloadfile&file=VSt4WU5uRGxCcEJqQmxXUzhvR0hMTHIwcDJYa0VkRDE2QVlXSVBvNzNmVWVWbUF5LzMwQVVMZ2s1dTdoQlRKOHdxdWQ2QVpxUkZRemdpaFJBblBxM3ZPekc2K3FSOCtGUzBhUXowdUIvUVE9&fname=bXpDNkZUMWVzSk9tU2FsMjBocjNRa1JJd1R3bXJtdXN4ZUlMRkNrRERLaVR1TUdqby9VUnc3MUF6V0hKZzFuOW9aQkJaNWt5Wm1zZVhpN2d3WFJUakNsVUgrSVRZWEE2WlBKeEFISDFaQms9",
+        "quote": "請參賽隊伍填妥「10.1.在學證明資料」，於競賽當天隊伍報到時繳交"
+      }
+    ]
+  },
+  "fee": {
+    "value": "none",
+    "amount": null,
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://dlsh.tc.edu.tw/p/406-1068-653403,r2145.php"
+      },
+      {
+        "url": "https://dlsh.tc.edu.tw/app/index.php?Action=downloadfile&file=VSt4WU5uRGxCcEJqQmxXUzhvR0hMTHIwcDJYa0VkRDE2QVlXSVBvNzNmVWVWbUF5LzMwQVVMZ2s1dTdoQlRKOHdxdWQ2QVpxUkZRemdpaFJBblBxM3ZPekc2K3FSOCtGUzBhUXowdUIvUVE9&fname=bXpDNkZUMWVzSk9tU2FsMjBocjNRa1JJd1R3bXJtdXN4ZUlMRkNrRERLaVR1TUdqby9VUnc3MUF6V0hKZzFuOW9aQkJaNWt5Wm1zZVhpN2d3WFJUakNsVUgrSVRZWEE2WlBKeEFISDFaQms9"
+      },
+      {
+        "url": "https://sites.google.com/view/tcgreenmech2027"
+      }
+    ]
+  },
+  "prizes": {
+    "text": "各分組以第一名 1 隊、第二名 2 隊、第三名 3 隊為原則，佳作組數由大會裁判團決定；優勝組別現場頒發獎品，所有獎項獎狀賽後寄送。參賽隊伍皆獲參賽證明；教育局依競賽結果推薦隊伍參加世界機關王大賽臺灣賽。",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://dlsh.tc.edu.tw/app/index.php?Action=downloadfile&file=VSt4WU5uRGxCcEJqQmxXUzhvR0hMTHIwcDJYa0VkRDE2QVlXSVBvNzNmVWVWbUF5LzMwQVVMZ2s1dTdoQlRKOHdxdWQ2QVpxUkZRemdpaFJBblBxM3ZPekc2K3FSOCtGUzBhUXowdUIvUVE9&fname=bXpDNkZUMWVzSk9tU2FsMjBocjNRa1JJd1R3bXJtdXN4ZUlMRkNrRERLaVR1TUdqby9VUnc3MUF6V0hKZzFuOW9aQkJaNWt5Wm1zZVhpN2d3WFJUakNsVUgrSVRZWEE2WlBKeEFISDFaQms9",
+        "quote": "依2.1(表)之相關分組，以各分組第一名1 隊、第二名2 隊、第三名3 隊為原則，另依實際"
+      },
+      {
+        "url": "https://dlsh.tc.edu.tw/app/index.php?Action=downloadfile&file=VSt4WU5uRGxCcEJqQmxXUzhvR0hMTHIwcDJYa0VkRDE2QVlXSVBvNzNmVWVWbUF5LzMwQVVMZ2s1dTdoQlRKOHdxdWQ2QVpxUkZRemdpaFJBblBxM3ZPekc2K3FSOCtGUzBhUXowdUIvUVE9&fname=bXpDNkZUMWVzSk9tU2FsMjBocjNRa1JJd1R3bXJtdXN4ZUlMRkNrRERLaVR1TUdqby9VUnc3MUF6V0hKZzFuOW9aQkJaNWt5Wm1zZVhpN2d3WFJUakNsVUgrSVRZWEE2WlBKeEFISDFaQms9",
+        "quote": "會後於現場進行優勝組別(第一、二、三名)之獎品頒發，另所有獎項之獎狀將於賽後寄送到"
+      },
+      {
+        "url": "https://dlsh.tc.edu.tw/app/index.php?Action=downloadfile&file=VSt4WU5uRGxCcEJqQmxXUzhvR0hMTHIwcDJYa0VkRDE2QVlXSVBvNzNmVWVWbUF5LzMwQVVMZ2s1dTdoQlRKOHdxdWQ2QVpxUkZRemdpaFJBblBxM3ZPekc2K3FSOCtGUzBhUXowdUIvUVE9&fname=bXpDNkZUMWVzSk9tU2FsMjBocjNRa1JJd1R3bXJtdXN4ZUlMRkNrRERLaVR1TUdqby9VUnc3MUF6V0hKZzFuOW9aQkJaNWt5Wm1zZVhpN2d3WFJUakNsVUgrSVRZWEE2WlBKeEFISDFaQms9",
+        "quote": "凡參賽之隊伍，於競賽當天將獲頒學生參賽證明以資鼓勵"
+      },
+      {
+        "url": "https://dlsh.tc.edu.tw/app/index.php?Action=downloadfile&file=VSt4WU5uRGxCcEJqQmxXUzhvR0hMTHIwcDJYa0VkRDE2QVlXSVBvNzNmVWVWbUF5LzMwQVVMZ2s1dTdoQlRKOHdxdWQ2QVpxUkZRemdpaFJBblBxM3ZPekc2K3FSOCtGUzBhUXowdUIvUVE9&fname=bXpDNkZUMWVzSk9tU2FsMjBocjNRa1JJd1R3bXJtdXN4ZUlMRkNrRERLaVR1TUdqby9VUnc3MUF6V0hKZzFuOW9aQkJaNWt5Wm1zZVhpN2d3WFJUakNsVUgrSVRZWEE2WlBKeEFISDFaQms9",
+        "quote": "臺灣賽推薦隊伍數量規範，由教育局逕行推薦後，推薦參賽之隊伍自行進行後續相關報名"
+      }
+    ]
+  },
+  "ai_policy": {
+    "value": "unknown",
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://dlsh.tc.edu.tw/p/406-1068-653403,r2145.php"
+      },
+      {
+        "url": "https://dlsh.tc.edu.tw/app/index.php?Action=downloadfile&file=VSt4WU5uRGxCcEJqQmxXUzhvR0hMTHIwcDJYa0VkRDE2QVlXSVBvNzNmVWVWbUF5LzMwQVVMZ2s1dTdoQlRKOHdxdWQ2QVpxUkZRemdpaFJBblBxM3ZPekc2K3FSOCtGUzBhUXowdUIvUVE9&fname=bXpDNkZUMWVzSk9tU2FsMjBocjNRa1JJd1R3bXJtdXN4ZUlMRkNrRERLaVR1TUdqby9VUnc3MUF6V0hKZzFuOW9aQkJaNWt5Wm1zZVhpN2d3WFJUakNsVUgrSVRZWEE2WlBKeEFISDFaQms9"
+      },
+      {
+        "url": "https://sites.google.com/view/tcgreenmech2027"
+      }
+    ]
+  },
+  "links": {
+    "official": "https://sites.google.com/view/tcgreenmech2027",
+    "rules": [
+      {
+        "title": "2027世界機關王大賽臺中市賽簡章",
+        "url": "https://dlsh.tc.edu.tw/app/index.php?Action=downloadfile&file=VSt4WU5uRGxCcEJqQmxXUzhvR0hMTHIwcDJYa0VkRDE2QVlXSVBvNzNmVWVWbUF5LzMwQVVMZ2s1dTdoQlRKOHdxdWQ2QVpxUkZRemdpaFJBblBxM3ZPekc2K3FSOCtGUzBhUXowdUIvUVE9&fname=bXpDNkZUMWVzSk9tU2FsMjBocjNRa1JJd1R3bXJtdXN4ZUlMRkNrRERLaVR1TUdqby9VUnc3MUF6V0hKZzFuOW9aQkJaNWt5Wm1zZVhpN2d3WFJUakNsVUgrSVRZWEE2WlBKeEFISDFaQms9"
+      }
+    ],
+    "registration": "https://sites.google.com/view/tcgreenmech2027"
+  },
+  "found_via": [
+    {
+      "name": "大里高中 校外活動與競賽",
+      "url": "https://dlsh.tc.edu.tw/p/406-1068-653403,r2145.php"
+    }
+  ],
+  "verification": {
+    "last_verified": "2026-12-01",
+    "method": "dual",
+    "unread": [
+      "2027 世界機關王大賽 世界賽暨臺灣賽簡章"
+    ],
+    "note": null,
+    "readers": [
+      "claude-opus-5-5",
+      "claude-opus-5-5"
+    ]
+  },
+  "first_seen": "2026-11-30",
+  "updated": "2026-12-01"
+}

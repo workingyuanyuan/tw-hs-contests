@@ -1,0 +1,106 @@
+{
+  "schema": 1,
+  "id": "2026-nkust-ocean-culture-photo",
+  "title": "2026海洋文化攝影比賽",
+  "edition": "2026",
+  "summary": "學生以台灣本島、離島與外島的海洋景觀、意象或文化為題，拍攝攝影作品參賽。",
+  "organizers": [
+    {
+      "name": "國立高雄科技大學",
+      "role": "主辦"
+    }
+  ],
+  "categories": [
+    "影音",
+    "社會人文"
+  ],
+  "eligibility": {
+    "levels": [],
+    "division": "unknown",
+    "regions": [
+      "全國"
+    ],
+    "nomination": "none",
+    "team_min": null,
+    "team_max": null,
+    "teacher": "unknown",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://dlsh.tc.edu.tw/p/406-1068-638421,r2145.php",
+        "quote": "為推廣海洋文化，本校每年辦理海洋文化攝影比賽，廣邀攝影愛好學子參與。"
+      },
+      {
+        "url": "https://dlsh.tc.edu.tw/p/406-1068-638421,r2145.php",
+        "quote": "即日起至115年11月15日截止收件，以線上投稿的方式"
+      }
+    ]
+  },
+  "dates": [
+    {
+      "kind": "submission_deadline",
+      "label": "線上投稿截止收件",
+      "date": "2026-11-15",
+      "time": null,
+      "original": "115年11月15日",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://dlsh.tc.edu.tw/p/406-1068-638421,r2145.php",
+          "quote": "即日起至115年11月15日截止收件，以線上投稿的方式"
+        }
+      ]
+    }
+  ],
+  "deliverables": [
+    {
+      "stage": "投稿",
+      "what": "以海洋景觀、海洋意象、海洋文化或具海洋特色之景物、建築、活動與人文風貌為題材的攝影作品",
+      "how": "online"
+    }
+  ],
+  "attendance": {
+    "value": "unknown",
+    "where": null,
+    "basis": "unread",
+    "evidence": []
+  },
+  "fee": {
+    "value": "unknown",
+    "amount": null,
+    "basis": "unread",
+    "evidence": []
+  },
+  "prizes": {
+    "text": null,
+    "basis": "unread",
+    "evidence": []
+  },
+  "ai_policy": {
+    "value": "unknown",
+    "basis": "unread",
+    "evidence": []
+  },
+  "links": {
+    "official": null,
+    "rules": [],
+    "registration": "https://forms.gle/ACVAiMBXBHNGTLok7"
+  },
+  "found_via": [
+    {
+      "name": "大里高中 校外活動與競賽",
+      "url": "https://dlsh.tc.edu.tw/p/406-1068-638421,r2145.php"
+    }
+  ],
+  "verification": {
+    "last_verified": "2026-12-01",
+    "method": "single",
+    "unread": [],
+    "note": null,
+    "readers": [
+      "claude-opus-5-5"
+    ]
+  },
+  "first_seen": "2026-11-25",
+  "updated": "2026-12-01"
+}

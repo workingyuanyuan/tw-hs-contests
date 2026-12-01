@@ -1,0 +1,282 @@
+{
+  "schema": 1,
+  "id": "2026-pccu-world-presentation",
+  "title": "第三屆「世界大學問」高中職及五專簡報比賽",
+  "edition": "第 3 屆",
+  "summary": "高中職及五專學生組隊，以日、韓、英、美、法、俄等國文化為主題製作簡報並口頭發表。",
+  "organizers": [
+    {
+      "name": "中國文化大學教務處",
+      "role": "主辦"
+    },
+    {
+      "name": "中國文化大學國際暨外語學院",
+      "role": "主辦"
+    },
+    {
+      "name": "中國文化大學韓國語文學系",
+      "role": "承辦"
+    },
+    {
+      "name": "國立臺南高級商業職業學校(第二外語教育推動計畫)",
+      "role": "協辦"
+    },
+    {
+      "name": "中國文化大學日本語文學系",
+      "role": "協辦"
+    },
+    {
+      "name": "中國文化大學歐美語文學系",
+      "role": "協辦"
+    },
+    {
+      "name": "中國文化大學全球商務學士學位學程",
+      "role": "協辦"
+    },
+    {
+      "name": "中國文化大學語文教學中心",
+      "role": "協辦"
+    },
+    {
+      "name": "中國文化大學教務處招生組",
+      "role": "協辦"
+    },
+    {
+      "name": "中國文化大學招生政策辦公室",
+      "role": "協辦"
+    }
+  ],
+  "categories": [
+    "外語",
+    "社會人文"
+  ],
+  "eligibility": {
+    "levels": [
+      "高中",
+      "高職",
+      "五專"
+    ],
+    "division": "mixed",
+    "regions": [
+      "全國"
+    ],
+    "nomination": "school",
+    "team_min": 2,
+    "team_max": 5,
+    "teacher": "required",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://dlsh.tc.edu.tw/app/index.php?Action=downloadfile&file=N0VzWm5ZbVVxN0o1MzJGQ3haMGgybmZscW9wOVUxM09nY2s0c0dyamlraXRuZHh6cC9uSy9uZEpxcUMxcHJSanp4dWpabVI4MEpLNEdkQVBIdnJUaWZPekc2K3FSOCtGUzBhUXowdUIvUVE9&fname=VlpldTJQOGNzcFl5VkpQWmNxRmord2NZekN0dllhT1h2K1lwSy9jNXZ2cjRqRWRubWJyR2h4UUlmc2xoM2ZlYTNUNWFkU0wzb3Z3d2l1eUh3T3hwSlJHUzB6d1BnVmQ0NGcya2tuRkdRM2IxTFA0Yy83VzJ6MURIRzNpOGdTam9CaVZEa1BMN2t4MmlYeFFIUXl1dVVtdWd2SDc5U1R4d3ZpSmZnTFNLenAxeXpJT1hidXJldy9TM3BqK1NJYy9NM1lmNnozbnVHZWc5NzRLWUdnL1BKNTBVM291NFU1STU3dno5UXoydDNNVXBWQi9pRTJGd09tVHljUUJ4OVdRWg==",
+        "quote": "1.全國高中職及五專在學學生均可參加，須透過學校名義代表參賽。"
+      },
+      {
+        "url": "https://dlsh.tc.edu.tw/app/index.php?Action=downloadfile&file=N0VzWm5ZbVVxN0o1MzJGQ3haMGgybmZscW9wOVUxM09nY2s0c0dyamlraXRuZHh6cC9uSy9uZEpxcUMxcHJSanp4dWpabVI4MEpLNEdkQVBIdnJUaWZPekc2K3FSOCtGUzBhUXowdUIvUVE9&fname=VlpldTJQOGNzcFl5VkpQWmNxRmord2NZekN0dllhT1h2K1lwSy9jNXZ2cjRqRWRubWJyR2h4UUlmc2xoM2ZlYTNUNWFkU0wzb3Z3d2l1eUh3T3hwSlJHUzB6d1BnVmQ0NGcya2tuRkdRM2IxTFA0Yy83VzJ6MURIRzNpOGdTam9CaVZEa1BMN2t4MmlYeFFIUXl1dVVtdWd2SDc5U1R4d3ZpSmZnTFNLenAxeXpJT1hidXJldy9TM3BqK1NJYy9NM1lmNnozbnVHZWc5NzRLWUdnL1BKNTBVM291NFU1STU3dno5UXoydDNNVXBWQi9pRTJGd09tVHljUUJ4OVdRWg==",
+        "quote": "名情形調整各校錄取隊數，並保留最終錄取資格審核權。"
+      },
+      {
+        "url": "https://dlsh.tc.edu.tw/app/index.php?Action=downloadfile&file=N0VzWm5ZbVVxN0o1MzJGQ3haMGgybmZscW9wOVUxM09nY2s0c0dyamlraXRuZHh6cC9uSy9uZEpxcUMxcHJSanp4dWpabVI4MEpLNEdkQVBIdnJUaWZPekc2K3FSOCtGUzBhUXowdUIvUVE9&fname=VlpldTJQOGNzcFl5VkpQWmNxRmord2NZekN0dllhT1h2K1lwSy9jNXZ2cjRqRWRubWJyR2h4UUlmc2xoM2ZlYTNUNWFkU0wzb3Z3d2l1eUh3T3hwSlJHUzB6d1BnVmQ0NGcya2tuRkdRM2IxTFA0Yy83VzJ6MURIRzNpOGdTam9CaVZEa1BMN2t4MmlYeFFIUXl1dVVtdWd2SDc5U1R4d3ZpSmZnTFNLenAxeXpJT1hidXJldy9TM3BqK1NJYy9NM1lmNnozbnVHZWc5NzRLWUdnL1BKNTBVM291NFU1STU3dno5UXoydDNNVXBWQi9pRTJGd09tVHljUUJ4OVdRWg==",
+        "quote": "3.每隊人數：2～5 人。"
+      },
+      {
+        "url": "https://dlsh.tc.edu.tw/app/index.php?Action=downloadfile&file=N0VzWm5ZbVVxN0o1MzJGQ3haMGgybmZscW9wOVUxM09nY2s0c0dyamlraXRuZHh6cC9uSy9uZEpxcUMxcHJSanp4dWpabVI4MEpLNEdkQVBIdnJUaWZPekc2K3FSOCtGUzBhUXowdUIvUVE9&fname=VlpldTJQOGNzcFl5VkpQWmNxRmord2NZekN0dllhT1h2K1lwSy9jNXZ2cjRqRWRubWJyR2h4UUlmc2xoM2ZlYTNUNWFkU0wzb3Z3d2l1eUh3T3hwSlJHUzB6d1BnVmQ0NGcya2tuRkdRM2IxTFA0Yy83VzJ6MURIRzNpOGdTam9CaVZEa1BMN2t4MmlYeFFIUXl1dVVtdWd2SDc5U1R4d3ZpSmZnTFNLenAxeXpJT1hidXJldy9TM3BqK1NJYy9NM1lmNnozbnVHZWc5NzRLWUdnL1BKNTBVM291NFU1STU3dno5UXoydDNNVXBWQi9pRTJGd09tVHljUUJ4OVdRWg==",
+        "quote": "4.指導老師：至多2 位，至少1 位需協助帶隊參與。"
+      }
+    ]
+  },
+  "dates": [
+    {
+      "kind": "registration_deadline",
+      "label": "線上報名截止",
+      "date": "2026-10-16",
+      "time": "23:59",
+      "original": "115 年 10 月 16 日（星期五）23:59",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://dlsh.tc.edu.tw/app/index.php?Action=downloadfile&file=N0VzWm5ZbVVxN0o1MzJGQ3haMGgybmZscW9wOVUxM09nY2s0c0dyamlraXRuZHh6cC9uSy9uZEpxcUMxcHJSanp4dWpabVI4MEpLNEdkQVBIdnJUaWZPekc2K3FSOCtGUzBhUXowdUIvUVE9&fname=VlpldTJQOGNzcFl5VkpQWmNxRmord2NZekN0dllhT1h2K1lwSy9jNXZ2cjRqRWRubWJyR2h4UUlmc2xoM2ZlYTNUNWFkU0wzb3Z3d2l1eUh3T3hwSlJHUzB6d1BnVmQ0NGcya2tuRkdRM2IxTFA0Yy83VzJ6MURIRzNpOGdTam9CaVZEa1BMN2t4MmlYeFFIUXl1dVVtdWd2SDc5U1R4d3ZpSmZnTFNLenAxeXpJT1hidXJldy9TM3BqK1NJYy9NM1lmNnozbnVHZWc5NzRLWUdnL1BKNTBVM291NFU1STU3dno5UXoydDNNVXBWQi9pRTJGd09tVHljUUJ4OVdRWg==",
+          "quote": "報名時間：即日起至115 年 10 月 16 日（星期五）23:59 止。"
+        }
+      ]
+    },
+    {
+      "kind": "submission_deadline",
+      "label": "簡報檔案上傳截止",
+      "date": "2026-10-30",
+      "time": "23:59",
+      "original": "115 年10 月 30 日（星期五）23：59",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://dlsh.tc.edu.tw/app/index.php?Action=downloadfile&file=N0VzWm5ZbVVxN0o1MzJGQ3haMGgybmZscW9wOVUxM09nY2s0c0dyamlraXRuZHh6cC9uSy9uZEpxcUMxcHJSanp4dWpabVI4MEpLNEdkQVBIdnJUaWZPekc2K3FSOCtGUzBhUXowdUIvUVE9&fname=VlpldTJQOGNzcFl5VkpQWmNxRmord2NZekN0dllhT1h2K1lwSy9jNXZ2cjRqRWRubWJyR2h4UUlmc2xoM2ZlYTNUNWFkU0wzb3Z3d2l1eUh3T3hwSlJHUzB6d1BnVmQ0NGcya2tuRkdRM2IxTFA0Yy83VzJ6MURIRzNpOGdTam9CaVZEa1BMN2t4MmlYeFFIUXl1dVVtdWd2SDc5U1R4d3ZpSmZnTFNLenAxeXpJT1hidXJldy9TM3BqK1NJYy9NM1lmNnozbnVHZWc5NzRLWUdnL1BKNTBVM291NFU1STU3dno5UXoydDNNVXBWQi9pRTJGd09tVHljUUJ4OVdRWg==",
+          "quote": "收件時間：即日起至115 年10 月 30 日（星期五）23：59 止。"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "指導老師與參賽學生變動通知截止",
+      "date": "2026-11-12",
+      "time": "16:30",
+      "original": "11 月12 日（星期四）16:30",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://dlsh.tc.edu.tw/app/index.php?Action=downloadfile&file=N0VzWm5ZbVVxN0o1MzJGQ3haMGgybmZscW9wOVUxM09nY2s0c0dyamlraXRuZHh6cC9uSy9uZEpxcUMxcHJSanp4dWpabVI4MEpLNEdkQVBIdnJUaWZPekc2K3FSOCtGUzBhUXowdUIvUVE9&fname=VlpldTJQOGNzcFl5VkpQWmNxRmord2NZekN0dllhT1h2K1lwSy9jNXZ2cjRqRWRubWJyR2h4UUlmc2xoM2ZlYTNUNWFkU0wzb3Z3d2l1eUh3T3hwSlJHUzB6d1BnVmQ0NGcya2tuRkdRM2IxTFA0Yy83VzJ6MURIRzNpOGdTam9CaVZEa1BMN2t4MmlYeFFIUXl1dVVtdWd2SDc5U1R4d3ZpSmZnTFNLenAxeXpJT1hidXJldy9TM3BqK1NJYy9NM1lmNnozbnVHZWc5NzRLWUdnL1BKNTBVM291NFU1STU3dno5UXoydDNNVXBWQi9pRTJGd09tVHljUUJ4OVdRWg==",
+          "quote": "（一）指導老師與參賽學生變動，最晚須於11 月12 日（星期四）16:30 前通知主辦單位。"
+        }
+      ]
+    },
+    {
+      "kind": "final_event",
+      "label": "現場簡報比賽及頒獎",
+      "date": "2026-11-14",
+      "time": "09:00",
+      "original": "115年11月14日(星期六) 09：00-15：00",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://dlsh.tc.edu.tw/app/index.php?Action=downloadfile&file=N0VzWm5ZbVVxN0o1MzJGQ3haMGgybmZscW9wOVUxM09nY2s0c0dyamlraWhKMXMzaVNrRDZ5RitSaS9zbHQ3YzYxWFpXbG42M2tGZXRGNWtVTlBtY2pMcHdWVnQxbTNyamZBbkNUZHhsMVk9&fname=VlpldTJQOGNzcFl5VkpQWmNxRmord2NZekN0dllhT1h2K1lwSy9jNXZ2cjRqRWRubWJyR2h4UUlmc2xoM2ZlYUE2Tm94VDhyQUtHc1RKTzIxQjNiZmhHUzB6d1BnVmQ0NGcya2tuRkdRM1pqUTZZdFVWVUwrOW9vVlF2VkRKdmpCaVZEa1BMN2t4MmlYeFFIUXl1dVVsM2tTVUhENlZiQXk4bmJVZ2lnQmUwUVZyMUp6VC80bElvSGlnb1pNTXczZk52bERaWDhZZWY3b0VyMjNXNDBTQWpiR3JBNWlBWnJxUEErM3BoY0gwYmtMVHZ1elA0T1hpL2w3NDcyUXAvL1IwSDhuYUsrQVc1cFk5RzNYaWZicHFCcFg0ZVBVb0FzQ3prVnNWbzZDUFlwVkIvaUUyRndPbVR5Y1FCeDlXUVo=",
+          "quote": "二、活動日期：115年11月14日(星期六) 09：00-15：00"
+        }
+      ]
+    }
+  ],
+  "deliverables": [
+    {
+      "stage": "第一階段：線上報名",
+      "what": "每位參賽學生及指導老師填寫報名表，並敘明簡報主題與初步構想供初步審查",
+      "how": "online"
+    },
+    {
+      "stage": "第二階段：上傳簡報",
+      "what": "PowerPoint（.pptx）或 PDF 簡報檔，以 25 頁為上限，引用資料、照片及生成式 AI 須標註",
+      "how": "online"
+    },
+    {
+      "stage": "比賽當日",
+      "what": "每隊至多 5 分鐘口頭發表，以中文為主，若以外文發表限日、韓、英、法、俄語",
+      "how": "onsite"
+    }
+  ],
+  "attendance": {
+    "value": "finalists",
+    "where": "中國文化大學校本部(台北市士林區華岡路55號)體育館八樓柏英廳",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://dlsh.tc.edu.tw/app/index.php?Action=downloadfile&file=N0VzWm5ZbVVxN0o1MzJGQ3haMGgybmZscW9wOVUxM09nY2s0c0dyamlraXRuZHh6cC9uSy9uZEpxcUMxcHJSanp4dWpabVI4MEpLNEdkQVBIdnJUaWZPekc2K3FSOCtGUzBhUXowdUIvUVE9&fname=VlpldTJQOGNzcFl5VkpQWmNxRmord2NZekN0dllhT1h2K1lwSy9jNXZ2cjRqRWRubWJyR2h4UUlmc2xoM2ZlYTNUNWFkU0wzb3Z3d2l1eUh3T3hwSlJHUzB6d1BnVmQ0NGcya2tuRkdRM2IxTFA0Yy83VzJ6MURIRzNpOGdTam9CaVZEa1BMN2t4MmlYeFFIUXl1dVVtdWd2SDc5U1R4d3ZpSmZnTFNLenAxeXpJT1hidXJldy9TM3BqK1NJYy9NM1lmNnozbnVHZWc5NzRLWUdnL1BKNTBVM291NFU1STU3dno5UXoydDNNVXBWQi9pRTJGd09tVHljUUJ4OVdRWg==",
+        "quote": "（3）報名時請敘明簡報主題與初步構想，主辦單位將進行初步審查。"
+      },
+      {
+        "url": "https://dlsh.tc.edu.tw/app/index.php?Action=downloadfile&file=N0VzWm5ZbVVxN0o1MzJGQ3haMGgybmZscW9wOVUxM09nY2s0c0dyamlrakxaRmozdGUxL01uTnJOaFd6bGFySXp4dWpabVI4MEpLNEdkQVBIdnJUaWZPekc2K3FSOCtGUzBhUXowdUIvUVE9&fname=RjZVUnFpVklhR2ZQdzFEV2NQQ0JhQ2dwR28vam52dThoZUgweEkvejJ2dzc4cTVpdjBHTlJxN290NUErY2J2Y2JnTld0bFFURVZ1bnBzZTR0TU5Ka09sK3JrMzB0MDFZQlFGNDFRZTd2U2FrSFYzdTZDU01JS3VMMjk0M0RxbVJobHV4dGQySUlLd3puRkhDRFA5dGlUajhLTjRVNnRYYnBmWFpRNExwMU9IZGZtbnRvTURqNERmbTJwdTVKTmhITHZaaFdtY1BoQ3JTOFpIeHFvVjZ6QT09",
+        "quote": "2. 所有參與決賽隊伍同學，均可獲得本校頒發獎狀。"
+      },
+      {
+        "url": "https://dlsh.tc.edu.tw/app/index.php?Action=downloadfile&file=N0VzWm5ZbVVxN0o1MzJGQ3haMGgybmZscW9wOVUxM09nY2s0c0dyamlraWhKMXMzaVNrRDZ5RitSaS9zbHQ3YzYxWFpXbG42M2tGZXRGNWtVTlBtY2pMcHdWVnQxbTNyamZBbkNUZHhsMVk9&fname=VlpldTJQOGNzcFl5VkpQWmNxRmord2NZekN0dllhT1h2K1lwSy9jNXZ2cjRqRWRubWJyR2h4UUlmc2xoM2ZlYUE2Tm94VDhyQUtHc1RKTzIxQjNiZmhHUzB6d1BnVmQ0NGcya2tuRkdRM1pqUTZZdFVWVUwrOW9vVlF2VkRKdmpCaVZEa1BMN2t4MmlYeFFIUXl1dVVsM2tTVUhENlZiQXk4bmJVZ2lnQmUwUVZyMUp6VC80bElvSGlnb1pNTXczZk52bERaWDhZZWY3b0VyMjNXNDBTQWpiR3JBNWlBWnJxUEErM3BoY0gwYmtMVHZ1elA0T1hpL2w3NDcyUXAvL1IwSDhuYUsrQVc1cFk5RzNYaWZicHFCcFg0ZVBVb0FzQ3prVnNWbzZDUFlwVkIvaUUyRndPbVR5Y1FCeDlXUVo=",
+        "quote": "三、活動地點：中國文化大學校本部(台北市士林區華岡路55號)體育館八樓柏英廳"
+      }
+    ]
+  },
+  "fee": {
+    "value": "none",
+    "amount": null,
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://dlsh.tc.edu.tw/p/406-1068-625499,r2145.php"
+      },
+      {
+        "url": "https://dlsh.tc.edu.tw/p/406-1068-619152,r2145.php"
+      },
+      {
+        "url": "https://dlsh.tc.edu.tw/app/index.php?Action=downloadfile&file=N0VzWm5ZbVVxN0o1MzJGQ3haMGgybmZscW9wOVUxM09nY2s0c0dyamlraXRuZHh6cC9uSy9uZEpxcUMxcHJSanp4dWpabVI4MEpLNEdkQVBIdnJUaWZPekc2K3FSOCtGUzBhUXowdUIvUVE9&fname=VlpldTJQOGNzcFl5VkpQWmNxRmord2NZekN0dllhT1h2K1lwSy9jNXZ2cjRqRWRubWJyR2h4UUlmc2xoM2ZlYTNUNWFkU0wzb3Z3d2l1eUh3T3hwSlJHUzB6d1BnVmQ0NGcya2tuRkdRM2IxTFA0Yy83VzJ6MURIRzNpOGdTam9CaVZEa1BMN2t4MmlYeFFIUXl1dVVtdWd2SDc5U1R4d3ZpSmZnTFNLenAxeXpJT1hidXJldy9TM3BqK1NJYy9NM1lmNnozbnVHZWc5NzRLWUdnL1BKNTBVM291NFU1STU3dno5UXoydDNNVXBWQi9pRTJGd09tVHljUUJ4OVdRWg=="
+      },
+      {
+        "url": "https://dlsh.tc.edu.tw/app/index.php?Action=downloadfile&file=N0VzWm5ZbVVxN0o1MzJGQ3haMGgybmZscW9wOVUxM09nY2s0c0dyamlraWhKMXMzaVNrRDZ5RitSaS9zbHQ3YzYxWFpXbG42M2tGZXRGNWtVTlBtY2pMcHdWVnQxbTNyamZBbkNUZHhsMVk9&fname=VlpldTJQOGNzcFl5VkpQWmNxRmord2NZekN0dllhT1h2K1lwSy9jNXZ2cjRqRWRubWJyR2h4UUlmc2xoM2ZlYUE2Tm94VDhyQUtHc1RKTzIxQjNiZmhHUzB6d1BnVmQ0NGcya2tuRkdRM1pqUTZZdFVWVUwrOW9vVlF2VkRKdmpCaVZEa1BMN2t4MmlYeFFIUXl1dVVsM2tTVUhENlZiQXk4bmJVZ2lnQmUwUVZyMUp6VC80bElvSGlnb1pNTXczZk52bERaWDhZZWY3b0VyMjNXNDBTQWpiR3JBNWlBWnJxUEErM3BoY0gwYmtMVHZ1elA0T1hpL2w3NDcyUXAvL1IwSDhuYUsrQVc1cFk5RzNYaWZicHFCcFg0ZVBVb0FzQ3prVnNWbzZDUFlwVkIvaUUyRndPbVR5Y1FCeDlXUVo="
+      },
+      {
+        "url": "https://dlsh.tc.edu.tw/app/index.php?Action=downloadfile&file=N0VzWm5ZbVVxN0o1MzJGQ3haMGgybmZscW9wOVUxM09nY2s0c0dyamlrakxaRmozdGUxL01uTnJOaFd6bGFySXp4dWpabVI4MEpLNEdkQVBIdnJUaWZPekc2K3FSOCtGUzBhUXowdUIvUVE9&fname=RjZVUnFpVklhR2ZQdzFEV2NQQ0JhQ2dwR28vam52dThoZUgweEkvejJ2dzc4cTVpdjBHTlJxN290NUErY2J2Y2JnTld0bFFURVZ1bnBzZTR0TU5Ka09sK3JrMzB0MDFZQlFGNDFRZTd2U2FrSFYzdTZDU01JS3VMMjk0M0RxbVJobHV4dGQySUlLd3puRkhDRFA5dGlUajhLTjRVNnRYYnBmWFpRNExwMU9IZGZtbnRvTURqNERmbTJwdTVKTmhITHZaaFdtY1BoQ3JTOFpIeHFvVjZ6QT09"
+      }
+    ]
+  },
+  "prizes": {
+    "text": "前 5 名：第一名 8,000 元、第二名 5,000 元、第三名 3,000 元、第四名 2,000 元、第五名 1,000 元，皆附獎狀；佳作若干組頒獎狀、獎品；所有參與決賽隊伍同學獲頒獎狀，所有參賽者可獲參賽證明。",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://dlsh.tc.edu.tw/app/index.php?Action=downloadfile&file=N0VzWm5ZbVVxN0o1MzJGQ3haMGgybmZscW9wOVUxM09nY2s0c0dyamlraXRuZHh6cC9uSy9uZEpxcUMxcHJSanp4dWpabVI4MEpLNEdkQVBIdnJUaWZPekc2K3FSOCtGUzBhUXowdUIvUVE9&fname=VlpldTJQOGNzcFl5VkpQWmNxRmord2NZekN0dllhT1h2K1lwSy9jNXZ2cjRqRWRubWJyR2h4UUlmc2xoM2ZlYTNUNWFkU0wzb3Z3d2l1eUh3T3hwSlJHUzB6d1BnVmQ0NGcya2tuRkdRM2IxTFA0Yy83VzJ6MURIRzNpOGdTam9CaVZEa1BMN2t4MmlYeFFIUXl1dVVtdWd2SDc5U1R4d3ZpSmZnTFNLenAxeXpJT1hidXJldy9TM3BqK1NJYy9NM1lmNnozbnVHZWc5NzRLWUdnL1BKNTBVM291NFU1STU3dno5UXoydDNNVXBWQi9pRTJGd09tVHljUUJ4OVdRWg==",
+        "quote": "第一名：頒發新台幣 8仟元獎金、獎狀乙紙。"
+      },
+      {
+        "url": "https://dlsh.tc.edu.tw/app/index.php?Action=downloadfile&file=N0VzWm5ZbVVxN0o1MzJGQ3haMGgybmZscW9wOVUxM09nY2s0c0dyamlraXRuZHh6cC9uSy9uZEpxcUMxcHJSanp4dWpabVI4MEpLNEdkQVBIdnJUaWZPekc2K3FSOCtGUzBhUXowdUIvUVE9&fname=VlpldTJQOGNzcFl5VkpQWmNxRmord2NZekN0dllhT1h2K1lwSy9jNXZ2cjRqRWRubWJyR2h4UUlmc2xoM2ZlYTNUNWFkU0wzb3Z3d2l1eUh3T3hwSlJHUzB6d1BnVmQ0NGcya2tuRkdRM2IxTFA0Yy83VzJ6MURIRzNpOGdTam9CaVZEa1BMN2t4MmlYeFFIUXl1dVVtdWd2SDc5U1R4d3ZpSmZnTFNLenAxeXpJT1hidXJldy9TM3BqK1NJYy9NM1lmNnozbnVHZWc5NzRLWUdnL1BKNTBVM291NFU1STU3dno5UXoydDNNVXBWQi9pRTJGd09tVHljUUJ4OVdRWg==",
+        "quote": "第五名：頒發新台幣 1仟元獎金、獎狀乙紙。"
+      },
+      {
+        "url": "https://dlsh.tc.edu.tw/app/index.php?Action=downloadfile&file=N0VzWm5ZbVVxN0o1MzJGQ3haMGgybmZscW9wOVUxM09nY2s0c0dyamlraXRuZHh6cC9uSy9uZEpxcUMxcHJSanp4dWpabVI4MEpLNEdkQVBIdnJUaWZPekc2K3FSOCtGUzBhUXowdUIvUVE9&fname=VlpldTJQOGNzcFl5VkpQWmNxRmord2NZekN0dllhT1h2K1lwSy9jNXZ2cjRqRWRubWJyR2h4UUlmc2xoM2ZlYTNUNWFkU0wzb3Z3d2l1eUh3T3hwSlJHUzB6d1BnVmQ0NGcya2tuRkdRM2IxTFA0Yy83VzJ6MURIRzNpOGdTam9CaVZEa1BMN2t4MmlYeFFIUXl1dVVtdWd2SDc5U1R4d3ZpSmZnTFNLenAxeXpJT1hidXJldy9TM3BqK1NJYy9NM1lmNnozbnVHZWc5NzRLWUdnL1BKNTBVM291NFU1STU3dno5UXoydDNNVXBWQi9pRTJGd09tVHljUUJ4OVdRWg==",
+        "quote": "佳 作：若干組，頒發獎狀乙紙、獎品。"
+      },
+      {
+        "url": "https://dlsh.tc.edu.tw/app/index.php?Action=downloadfile&file=N0VzWm5ZbVVxN0o1MzJGQ3haMGgybmZscW9wOVUxM09nY2s0c0dyamlraXRuZHh6cC9uSy9uZEpxcUMxcHJSanp4dWpabVI4MEpLNEdkQVBIdnJUaWZPekc2K3FSOCtGUzBhUXowdUIvUVE9&fname=VlpldTJQOGNzcFl5VkpQWmNxRmord2NZekN0dllhT1h2K1lwSy9jNXZ2cjRqRWRubWJyR2h4UUlmc2xoM2ZlYTNUNWFkU0wzb3Z3d2l1eUh3T3hwSlJHUzB6d1BnVmQ0NGcya2tuRkdRM2IxTFA0Yy83VzJ6MURIRzNpOGdTam9CaVZEa1BMN2t4MmlYeFFIUXl1dVVtdWd2SDc5U1R4d3ZpSmZnTFNLenAxeXpJT1hidXJldy9TM3BqK1NJYy9NM1lmNnozbnVHZWc5NzRLWUdnL1BKNTBVM291NFU1STU3dno5UXoydDNNVXBWQi9pRTJGd09tVHljUUJ4OVdRWg==",
+        "quote": "2.參賽證明：所有參賽者均可獲得參賽證明。"
+      },
+      {
+        "url": "https://dlsh.tc.edu.tw/app/index.php?Action=downloadfile&file=N0VzWm5ZbVVxN0o1MzJGQ3haMGgybmZscW9wOVUxM09nY2s0c0dyamlrakxaRmozdGUxL01uTnJOaFd6bGFySXp4dWpabVI4MEpLNEdkQVBIdnJUaWZPekc2K3FSOCtGUzBhUXowdUIvUVE9&fname=RjZVUnFpVklhR2ZQdzFEV2NQQ0JhQ2dwR28vam52dThoZUgweEkvejJ2dzc4cTVpdjBHTlJxN290NUErY2J2Y2JnTld0bFFURVZ1bnBzZTR0TU5Ka09sK3JrMzB0MDFZQlFGNDFRZTd2U2FrSFYzdTZDU01JS3VMMjk0M0RxbVJobHV4dGQySUlLd3puRkhDRFA5dGlUajhLTjRVNnRYYnBmWFpRNExwMU9IZGZtbnRvTURqNERmbTJwdTVKTmhITHZaaFdtY1BoQ3JTOFpIeHFvVjZ6QT09",
+        "quote": "2. 所有參與決賽隊伍同學，均可獲得本校頒發獎狀。"
+      }
+    ]
+  },
+  "ai_policy": {
+    "value": "allowed",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://dlsh.tc.edu.tw/app/index.php?Action=downloadfile&file=N0VzWm5ZbVVxN0o1MzJGQ3haMGgybmZscW9wOVUxM09nY2s0c0dyamlraXRuZHh6cC9uSy9uZEpxcUMxcHJSanp4dWpabVI4MEpLNEdkQVBIdnJUaWZPekc2K3FSOCtGUzBhUXowdUIvUVE9&fname=VlpldTJQOGNzcFl5VkpQWmNxRmord2NZekN0dllhT1h2K1lwSy9jNXZ2cjRqRWRubWJyR2h4UUlmc2xoM2ZlYTNUNWFkU0wzb3Z3d2l1eUh3T3hwSlJHUzB6d1BnVmQ0NGcya2tuRkdRM2IxTFA0Yy83VzJ6MURIRzNpOGdTam9CaVZEa1BMN2t4MmlYeFFIUXl1dVVtdWd2SDc5U1R4d3ZpSmZnTFNLenAxeXpJT1hidXJldy9TM3BqK1NJYy9NM1lmNnozbnVHZWc5NzRLWUdnL1BKNTBVM291NFU1STU3dno5UXoydDNNVXBWQi9pRTJGd09tVHljUUJ4OVdRWg==",
+        "quote": "注意事項：（1）簡報中引用資料、照片須註明出處；如使用生成式 AI，亦須標註。"
+      }
+    ]
+  },
+  "links": {
+    "official": null,
+    "rules": [
+      {
+        "title": "競賽規則（修正版）",
+        "url": "https://dlsh.tc.edu.tw/app/index.php?Action=downloadfile&file=N0VzWm5ZbVVxN0o1MzJGQ3haMGgybmZscW9wOVUxM09nY2s0c0dyamlraXRuZHh6cC9uSy9uZEpxcUMxcHJSanp4dWpabVI4MEpLNEdkQVBIdnJUaWZPekc2K3FSOCtGUzBhUXowdUIvUVE9&fname=VlpldTJQOGNzcFl5VkpQWmNxRmord2NZekN0dllhT1h2K1lwSy9jNXZ2cjRqRWRubWJyR2h4UUlmc2xoM2ZlYTNUNWFkU0wzb3Z3d2l1eUh3T3hwSlJHUzB6d1BnVmQ0NGcya2tuRkdRM2IxTFA0Yy83VzJ6MURIRzNpOGdTam9CaVZEa1BMN2t4MmlYeFFIUXl1dVVtdWd2SDc5U1R4d3ZpSmZnTFNLenAxeXpJT1hidXJldy9TM3BqK1NJYy9NM1lmNnozbnVHZWc5NzRLWUdnL1BKNTBVM291NFU1STU3dno5UXoydDNNVXBWQi9pRTJGd09tVHljUUJ4OVdRWg=="
+      },
+      {
+        "title": "活動簡章（修正版）",
+        "url": "https://dlsh.tc.edu.tw/app/index.php?Action=downloadfile&file=N0VzWm5ZbVVxN0o1MzJGQ3haMGgybmZscW9wOVUxM09nY2s0c0dyamlraWhKMXMzaVNrRDZ5RitSaS9zbHQ3YzYxWFpXbG42M2tGZXRGNWtVTlBtY2pMcHdWVnQxbTNyamZBbkNUZHhsMVk9&fname=VlpldTJQOGNzcFl5VkpQWmNxRmord2NZekN0dllhT1h2K1lwSy9jNXZ2cjRqRWRubWJyR2h4UUlmc2xoM2ZlYUE2Tm94VDhyQUtHc1RKTzIxQjNiZmhHUzB6d1BnVmQ0NGcya2tuRkdRM1pqUTZZdFVWVUwrOW9vVlF2VkRKdmpCaVZEa1BMN2t4MmlYeFFIUXl1dVVsM2tTVUhENlZiQXk4bmJVZ2lnQmUwUVZyMUp6VC80bElvSGlnb1pNTXczZk52bERaWDhZZWY3b0VyMjNXNDBTQWpiR3JBNWlBWnJxUEErM3BoY0gwYmtMVHZ1elA0T1hpL2w3NDcyUXAvL1IwSDhuYUsrQVc1cFk5RzNYaWZicHFCcFg0ZVBVb0FzQ3prVnNWbzZDUFlwVkIvaUUyRndPbVR5Y1FCeDlXUVo="
+      },
+      {
+        "title": "決賽方式說明（修正版）",
+        "url": "https://dlsh.tc.edu.tw/app/index.php?Action=downloadfile&file=N0VzWm5ZbVVxN0o1MzJGQ3haMGgybmZscW9wOVUxM09nY2s0c0dyamlrakxaRmozdGUxL01uTnJOaFd6bGFySXp4dWpabVI4MEpLNEdkQVBIdnJUaWZPekc2K3FSOCtGUzBhUXowdUIvUVE9&fname=RjZVUnFpVklhR2ZQdzFEV2NQQ0JhQ2dwR28vam52dThoZUgweEkvejJ2dzc4cTVpdjBHTlJxN290NUErY2J2Y2JnTld0bFFURVZ1bnBzZTR0TU5Ka09sK3JrMzB0MDFZQlFGNDFRZTd2U2FrSFYzdTZDU01JS3VMMjk0M0RxbVJobHV4dGQySUlLd3puRkhDRFA5dGlUajhLTjRVNnRYYnBmWFpRNExwMU9IZGZtbnRvTURqNERmbTJwdTVKTmhITHZaaFdtY1BoQ3JTOFpIeHFvVjZ6QT09"
+      }
+    ],
+    "registration": "https://forms.gle/EDh3Grq7KEduuVHT8"
+  },
+  "found_via": [
+    {
+      "name": "大里高中 校外活動與競賽",
+      "url": "https://dlsh.tc.edu.tw/p/406-1068-625499,r2145.php"
+    },
+    {
+      "name": "大里高中 校外活動與競賽",
+      "url": "https://dlsh.tc.edu.tw/p/406-1068-619152,r2145.php"
+    }
+  ],
+  "verification": {
+    "last_verified": "2026-12-01",
+    "method": "single",
+    "unread": [],
+    "note": null,
+    "readers": [
+      "claude-opus-5-5"
+    ]
+  },
+  "first_seen": "2026-11-25",
+  "updated": "2026-12-01",
+  "conflict": "原競賽規則寫「口頭發表限定日韓英法俄五種語言」，原決賽方式說明寫「口頭發表限中文」；修正公告及修正後的競賽規則與決賽方式說明改為口頭發表以中文為主，以外文發表則限日韓英法俄五種語言。",
+  "level": "checked",
+  "url": "https://yuanaruru.com/tw-hs-contests/contests/2026-pccu-world-presentation/",
+  "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2026-pccu-world-presentation.md"
+}

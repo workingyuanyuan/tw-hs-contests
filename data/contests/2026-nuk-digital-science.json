@@ -1,0 +1,230 @@
+{
+  "schema": 1,
+  "id": "2026-nuk-digital-science",
+  "title": "2026高雄數位化科學競賽",
+  "edition": "2026",
+  "summary": "國中、高中職學生 2 至 4 人組隊，現場以指定科學軟體與積木設計物理實驗取得數據並簡報。",
+  "organizers": [
+    {
+      "name": "教育部",
+      "role": "指導"
+    },
+    {
+      "name": "高雄市政府",
+      "role": "指導"
+    },
+    {
+      "name": "高雄市政府教育局",
+      "role": "指導"
+    },
+    {
+      "name": "國立高雄大學",
+      "role": "指導"
+    },
+    {
+      "name": "國立高雄大學理學院",
+      "role": "指導"
+    },
+    {
+      "name": "國立高雄大學理學院科學教育中心",
+      "role": "主辦"
+    },
+    {
+      "name": "國立高雄大學應用物理學系",
+      "role": "主辦"
+    },
+    {
+      "name": "財團法人桃園市祥儀慈善文教基金會",
+      "role": "主辦"
+    },
+    {
+      "name": "國立嘉義高級工業職業學校",
+      "role": "協辦"
+    },
+    {
+      "name": "國立南科國際實驗高級中學",
+      "role": "協辦"
+    },
+    {
+      "name": "廣天國際有限公司",
+      "role": "協辦"
+    }
+  ],
+  "categories": [
+    "自然科學",
+    "資訊與 AI"
+  ],
+  "eligibility": {
+    "levels": [
+      "國中",
+      "高中",
+      "高職"
+    ],
+    "division": "separate",
+    "regions": [
+      "全國"
+    ],
+    "nomination": "none",
+    "team_min": 2,
+    "team_max": 4,
+    "teacher": "required",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27082/%E3%80%8C2026%E9%AB%98%E9%9B%84%E6%95%B8%E4%BD%8D%E5%8C%96%E7%A7%91%E5%AD%B8%E7%AB%B6%E8%B3%BD%E3%80%8D%E7%AB%B6%E8%B3%BD%E8%BE%A6%E6%B3%95.pdf",
+        "quote": "全國公私立國中學生、高中職學生（115 學年度起）"
+      },
+      {
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27082/%E3%80%8C2026%E9%AB%98%E9%9B%84%E6%95%B8%E4%BD%8D%E5%8C%96%E7%A7%91%E5%AD%B8%E7%AB%B6%E8%B3%BD%E3%80%8D%E7%AB%B6%E8%B3%BD%E8%BE%A6%E6%B3%95.pdf",
+        "quote": "每隊組員人數2-4 名(得跨校組隊)，並擇1 名為隊長，指導老師1 名，指導老師可重複指導同校多隊"
+      },
+      {
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27082/%E3%80%8C2026%E9%AB%98%E9%9B%84%E6%95%B8%E4%BD%8D%E5%8C%96%E7%A7%91%E5%AD%B8%E7%AB%B6%E8%B3%BD%E3%80%8D%E7%AB%B6%E8%B3%BD%E8%BE%A6%E6%B3%95.pdf",
+        "quote": "競賽題目依各競賽組別分別以國中、高中課程內容為主。"
+      },
+      {
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27082/%E3%80%8C2026%E9%AB%98%E9%9B%84%E6%95%B8%E4%BD%8D%E5%8C%96%E7%A7%91%E5%AD%B8%E7%AB%B6%E8%B3%BD%E3%80%8D%E7%AB%B6%E8%B3%BD%E8%BE%A6%E6%B3%95.pdf",
+        "quote": "(2) 限網路報名，報名時間自即日起至115 年9 月6 日止。"
+      }
+    ]
+  },
+  "dates": [
+    {
+      "kind": "registration_deadline",
+      "label": "網路報名截止",
+      "date": "2026-09-06",
+      "time": null,
+      "original": "115 年9 月6 日",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27082/%E3%80%8C2026%E9%AB%98%E9%9B%84%E6%95%B8%E4%BD%8D%E5%8C%96%E7%A7%91%E5%AD%B8%E7%AB%B6%E8%B3%BD%E3%80%8D%E7%AB%B6%E8%B3%BD%E8%BE%A6%E6%B3%95.pdf",
+          "quote": "(2) 限網路報名，報名時間自即日起至115 年9 月6 日止。"
+        }
+      ]
+    },
+    {
+      "kind": "final_event",
+      "label": "競賽（現場實作、成品實測、簡報評分、頒獎）",
+      "date": "2026-09-19",
+      "time": "08:00",
+      "original": "115 年 9 月 19 日（六）8:00-17:30",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27082/%E3%80%8C2026%E9%AB%98%E9%9B%84%E6%95%B8%E4%BD%8D%E5%8C%96%E7%A7%91%E5%AD%B8%E7%AB%B6%E8%B3%BD%E3%80%8D%E7%AB%B6%E8%B3%BD%E8%BE%A6%E6%B3%95.pdf",
+          "quote": "(1)時間：115 年 9 月 19 日（六）8:00-17:30"
+        }
+      ]
+    }
+  ],
+  "deliverables": [
+    {
+      "stage": "競賽當日",
+      "what": "以現場提供之積木與器材架設實驗裝置，用指定軟體收取數據並接受成品實測",
+      "how": "onsite"
+    },
+    {
+      "stage": "競賽當日",
+      "what": "簡報 PDF 檔（傳至指定隨身碟），5 分鐘簡報與 5 分鐘評審提問",
+      "how": "onsite"
+    }
+  ],
+  "attendance": {
+    "value": "all",
+    "where": "國立高雄大學理學院1F（高雄市楠梓區高雄大學路700 號）",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27082/%E3%80%8C2026%E9%AB%98%E9%9B%84%E6%95%B8%E4%BD%8D%E5%8C%96%E7%A7%91%E5%AD%B8%E7%AB%B6%E8%B3%BD%E3%80%8D%E7%AB%B6%E8%B3%BD%E8%BE%A6%E6%B3%95.pdf",
+        "quote": "(2)地點：國立高雄大學理學院1F（高雄市楠梓區高雄大學路700 號）"
+      },
+      {
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27082/%E3%80%8C2026%E9%AB%98%E9%9B%84%E6%95%B8%E4%BD%8D%E5%8C%96%E7%A7%91%E5%AD%B8%E7%AB%B6%E8%B3%BD%E3%80%8D%E7%AB%B6%E8%B3%BD%E8%BE%A6%E6%B3%95.pdf",
+        "quote": "參賽隊伍於競賽當日11:00 前未全員到齊，該隊取消參賽資格"
+      }
+    ]
+  },
+  "fee": {
+    "value": "none",
+    "amount": null,
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27082/%E3%80%8C2026%E9%AB%98%E9%9B%84%E6%95%B8%E4%BD%8D%E5%8C%96%E7%A7%91%E5%AD%B8%E7%AB%B6%E8%B3%BD%E3%80%8D%E7%AB%B6%E8%B3%BD%E8%BE%A6%E6%B3%95.pdf",
+        "quote": "(5)費用：免報名費。"
+      }
+    ]
+  },
+  "prizes": {
+    "text": "各評審分組依成品實測及簡報成績錄取，給獎上限為參賽隊伍的 1/3：第 1、2、3 名各 1 隊及優勝若干名，皆頒高雄市政府教育局獎狀；全程完成競賽之隊員核發參賽證書。",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27082/%E3%80%8C2026%E9%AB%98%E9%9B%84%E6%95%B8%E4%BD%8D%E5%8C%96%E7%A7%91%E5%AD%B8%E7%AB%B6%E8%B3%BD%E3%80%8D%E7%AB%B6%E8%B3%BD%E8%BE%A6%E6%B3%95.pdf",
+        "quote": "各分組依成品實測及簡報評審成績高低錄取，一項成績為0 者不列入，為符合高雄市政府給獎標準，給獎上限為參賽隊伍的1/3。"
+      },
+      {
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27082/%E3%80%8C2026%E9%AB%98%E9%9B%84%E6%95%B8%E4%BD%8D%E5%8C%96%E7%A7%91%E5%AD%B8%E7%AB%B6%E8%B3%BD%E3%80%8D%E7%AB%B6%E8%B3%BD%E8%BE%A6%E6%B3%95.pdf",
+        "quote": "1.第1 名1 隊：高雄市政府教育局獎狀一紙。"
+      },
+      {
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27082/%E3%80%8C2026%E9%AB%98%E9%9B%84%E6%95%B8%E4%BD%8D%E5%8C%96%E7%A7%91%E5%AD%B8%E7%AB%B6%E8%B3%BD%E3%80%8D%E7%AB%B6%E8%B3%BD%E8%BE%A6%E6%B3%95.pdf",
+        "quote": "4.優勝若干名：高雄市政府教育局獎狀一紙。"
+      },
+      {
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27082/%E3%80%8C2026%E9%AB%98%E9%9B%84%E6%95%B8%E4%BD%8D%E5%8C%96%E7%A7%91%E5%AD%B8%E7%AB%B6%E8%B3%BD%E3%80%8D%E7%AB%B6%E8%B3%BD%E8%BE%A6%E6%B3%95.pdf",
+        "quote": "5.全程完成競賽之隊員均核發高雄市政府教育局參賽證書。"
+      }
+    ]
+  },
+  "ai_policy": {
+    "value": "allowed",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27082/%E3%80%8C2026%E9%AB%98%E9%9B%84%E6%95%B8%E4%BD%8D%E5%8C%96%E7%A7%91%E5%AD%B8%E7%AB%B6%E8%B3%BD%E3%80%8D%E7%AB%B6%E8%B3%BD%E8%BE%A6%E6%B3%95.pdf",
+        "quote": "參賽隊伍得使用AI 工具（如：ChatGPT, Gemini…）協助競賽進行，唯需於簡報內容中敘明如何轉化AI 工具提供之相關資訊為本次競賽內容"
+      }
+    ]
+  },
+  "links": {
+    "official": "https://reurl.cc/Z2gVKA",
+    "rules": [
+      {
+        "title": "競賽實施辦法與規則（PDF）",
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27082/%E3%80%8C2026%E9%AB%98%E9%9B%84%E6%95%B8%E4%BD%8D%E5%8C%96%E7%A7%91%E5%AD%B8%E7%AB%B6%E8%B3%BD%E3%80%8D%E7%AB%B6%E8%B3%BD%E8%BE%A6%E6%B3%95.pdf"
+      }
+    ],
+    "registration": "https://www.tirtpointsrace.org/Registration/Event/3c9234db-d63b-4566-a510-0a8ae19a7e83"
+  },
+  "found_via": [
+    {
+      "name": "武陵高中 校外競賽",
+      "url": "http://www.wlsh.tyc.edu.tw/p/406-1000-42591,r83.php?Lang=zh-tw"
+    },
+    {
+      "name": "斗六高中 營隊研習競賽",
+      "url": "https://www.tlsh.ylc.edu.tw/2026/06/11/63969/"
+    },
+    {
+      "name": "苗栗高中 學生校外營隊、活動、比賽",
+      "url": "https://www.mlsh.mlc.edu.tw/ischool/public/news_view/show.php?nid=27082"
+    },
+    {
+      "name": "新竹女中 活動研習",
+      "url": "https://www.hgsh.hc.edu.tw/news/2026%e9%ab%98%e9%9b%84%e6%95%b8%e4%bd%8d%e5%8c%96%e7%a7%91%e5%ad%b8%e7%ab%b6%e8%b3%bd/"
+    }
+  ],
+  "verification": {
+    "last_verified": "2026-12-01",
+    "method": "single",
+    "unread": [],
+    "note": null,
+    "readers": [
+      "claude-opus-5-5"
+    ]
+  },
+  "first_seen": "2026-11-24",
+  "updated": "2026-12-01"
+}

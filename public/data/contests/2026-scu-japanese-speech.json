@@ -1,0 +1,207 @@
+{
+  "schema": 1,
+  "id": "2026-scu-japanese-speech",
+  "title": "第28屆全國高中高職日語演講比賽",
+  "edition": "第 28 屆",
+  "summary": "高中職學生經學校推薦，以自訂題目發表約三分半鐘的日語演講並接受日語問答。",
+  "organizers": [
+    {
+      "name": "教育部",
+      "role": "指導"
+    },
+    {
+      "name": "東吳大學日本語文學系",
+      "role": "主辦"
+    },
+    {
+      "name": "日本拓殖大學‧拓殖大學後援會",
+      "role": "主辦"
+    }
+  ],
+  "categories": [
+    "外語"
+  ],
+  "eligibility": {
+    "levels": [
+      "高中",
+      "高職"
+    ],
+    "division": "hs_only",
+    "regions": [
+      "全國"
+    ],
+    "nomination": "school",
+    "team_min": null,
+    "team_max": null,
+    "teacher": "unknown",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/29/pta_221046_845305_15247.pdf",
+        "quote": "(一) 具中華民國國籍之高中及高職在學學生。但以滿五歲以後未在日本累計住滿12個月以上，或未曾在各地區日僑學校就讀3 年以上者為限。"
+      },
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/29/pta_221046_845305_15247.pdf",
+        "quote": "(二) 雙親限非日本國籍者。"
+      },
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/29/pta_221046_845305_15247.pdf",
+        "quote": "(二) 請各校推薦五名以內代表參加。"
+      },
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/29/pta_221046_845305_15247.pdf",
+        "quote": "由學校承辦人彙整至指定Google 表單連結，個人報名恕不受理。"
+      }
+    ]
+  },
+  "dates": [
+    {
+      "kind": "registration_deadline",
+      "label": "報名截止",
+      "date": "2026-09-16",
+      "time": null,
+      "original": "2026 年 9 月 16 日（星期三）（系統顯示時間）",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/29/pta_221046_845305_15247.pdf",
+          "quote": "報名截止日期：2026 年 9 月 16 日（星期三）（系統顯示時間）"
+        }
+      ]
+    },
+    {
+      "kind": "shortlist_announcement",
+      "label": "初賽結果發表",
+      "date": "2026-09-25",
+      "time": null,
+      "original": "2026 年 9 月 25 日（星期五）",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/29/pta_221046_845305_15247.pdf",
+          "quote": "初賽結果發表：2026 年 9 月 25 日（星期五）"
+        }
+      ]
+    },
+    {
+      "kind": "final_event",
+      "label": "決賽",
+      "date": "2026-10-17",
+      "time": null,
+      "original": "2026 年10 月17 日（星期六）",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/29/pta_221046_845305_15247.pdf",
+          "quote": "決賽日期：2026 年10 月17 日（星期六）"
+        }
+      ]
+    }
+  ],
+  "deliverables": [
+    {
+      "stage": "報名及初賽",
+      "what": "加蓋學校關防之報名表 PDF、中文與日文演講稿 Word 檔、演講內容錄音 mp3 檔，由學校承辦人彙整上傳",
+      "how": "online"
+    },
+    {
+      "stage": "決賽（錄取十五名）",
+      "what": "現場演講三分半鐘左右，隨後由評審以日語就演講內容發問",
+      "how": "onsite"
+    }
+  ],
+  "attendance": {
+    "value": "finalists",
+    "where": "東吳大學外雙溪校區",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/29/pta_221046_845305_15247.pdf",
+        "quote": "4、經評審後，錄取十五名參加決賽，每校原則上錄取兩名。"
+      },
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/29/pta_221046_845305_15247.pdf",
+        "quote": "七、決賽場地：東吳大學外雙溪校區。"
+      }
+    ]
+  },
+  "fee": {
+    "value": "none",
+    "amount": null,
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/29/pta_221046_845305_15247.pdf"
+      }
+    ]
+  },
+  "prizes": {
+    "text": "優勝及入選決賽者頒發獎狀及獎品；第一名預定獲得拓殖大學招待訪日研修獎項（十一月底左右），需參加日本舉行之國際日語演講活動。",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/29/pta_221046_845305_15247.pdf",
+        "quote": "(一) 優勝及入選決賽者由主辦單位頒發獎狀及獎品，第一名預定獲得拓殖大學招待訪日研修獎項(十一月底左右)，需配合行程安排並參加日本所舉行之國際日語演講活動。"
+      }
+    ]
+  },
+  "ai_policy": {
+    "value": "not_mentioned",
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/29/pta_221046_845305_15247.pdf"
+      }
+    ]
+  },
+  "links": {
+    "official": null,
+    "rules": [
+      {
+        "title": "第28屆全國高中高職日語演講比賽實施辦法",
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/29/pta_221046_845305_15247.pdf"
+      }
+    ],
+    "registration": "https://forms.gle/24thcpGPpNgEcWs2A"
+  },
+  "found_via": [
+    {
+      "name": "南港高工 重要資訊",
+      "url": "https://www.nkhs.tp.edu.tw/ischool/public/news_view/show.php?nid=34058"
+    },
+    {
+      "name": "苗栗高中 學生校外營隊、活動、比賽",
+      "url": "https://www.mlsh.mlc.edu.tw/ischool/public/news_view/show.php?nid=27227"
+    },
+    {
+      "name": "高師大附中 校外競賽與活動",
+      "url": "https://www.nknush.kh.edu.tw/announcement/15631/%e7%ab%b6%e8%b3%bd%e6%95%99%e5%ad%b8%e7%b5%84%e3%80%8c%e7%ac%ac28%e5%b1%86%e5%85%a8%e5%9c%8b%e9%ab%98%e4%b8%ad%e9%ab%98%e8%81%b7%e6%97%a5%e8%aa%9e%e6%bc%94%e8%ac%9b%e6%af%94%e8%b3%bd%e3%80%8d/"
+    },
+    {
+      "name": "鶯歌工商 最新消息",
+      "url": "https://www.ykvs.ntpc.edu.tw/p/406-1000-24633,r23.php"
+    },
+    {
+      "name": "彰化高中 競賽公告",
+      "url": "https://www.chsh.chc.edu.tw/p/406-1009-192768,r70.php?Lang=zh-tw"
+    }
+  ],
+  "verification": {
+    "last_verified": "2026-12-01",
+    "method": "single",
+    "unread": [
+      "報名表",
+      "推薦名冊",
+      "講稿參考範例"
+    ],
+    "note": null,
+    "readers": [
+      "claude-opus-5-5"
+    ]
+  },
+  "first_seen": "2026-11-24",
+  "updated": "2026-12-01",
+  "level": "checked",
+  "url": "https://yuanaruru.com/tw-hs-contests/contests/2026-scu-japanese-speech/",
+  "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2026-scu-japanese-speech.md"
+}

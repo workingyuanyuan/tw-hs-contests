@@ -1,0 +1,124 @@
+{
+  "schema": 1,
+  "id": "2026-arca-invention",
+  "title": "2026第24屆克羅埃西亞ARCA國際創新發明展",
+  "edition": "第24屆",
+  "summary": "參展者以發明創新成果報名，參加在克羅埃西亞舉行的ARCA國際創新發明展。",
+  "organizers": [
+    {
+      "name": "克羅埃西亞創新者聯盟(CUI)",
+      "role": "主辦"
+    }
+  ],
+  "categories": [
+    "工程與製造"
+  ],
+  "eligibility": {
+    "levels": [
+      "高中"
+    ],
+    "division": "unknown",
+    "regions": [
+      "全國"
+    ],
+    "nomination": "unknown",
+    "team_min": null,
+    "team_max": null,
+    "teacher": "unknown",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.ntsh.ntct.edu.tw/ischool/public/news_view/show.php?nid=22133",
+        "quote": "敬邀貴校師生 參與，請惠予公告並鼓勵師生踴躍參加"
+      }
+    ]
+  },
+  "dates": [
+    {
+      "kind": "registration_deadline",
+      "label": "報名截止",
+      "date": "2026-08-31",
+      "time": null,
+      "original": "2026年8月31日",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.ntsh.ntct.edu.tw/ischool/public/news_view/show.php?nid=22133",
+          "quote": "三、即日起報名至2026年8月31日截止。"
+        }
+      ]
+    },
+    {
+      "kind": "final_event",
+      "label": "發明展展期首日（展至10月17日，共3天）",
+      "date": "2026-10-15",
+      "time": null,
+      "original": "2026年10月15日~10月17日",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.ntsh.ntct.edu.tw/ischool/public/news_view/show.php?nid=22133",
+          "quote": "二、參展日期、地點：2026年10月15日~10月17日，薩格勒布國 家大學，共為期3天。"
+        }
+      ]
+    }
+  ],
+  "deliverables": [
+    {
+      "stage": "參展",
+      "what": "於薩格勒布國家大學展出發明作品，共3天",
+      "how": "onsite"
+    }
+  ],
+  "attendance": {
+    "value": "unknown",
+    "where": "薩格勒布國家大學",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.ntsh.ntct.edu.tw/ischool/public/news_view/show.php?nid=22133",
+        "quote": "二、參展日期、地點：2026年10月15日~10月17日，薩格勒布國 家大學，共為期3天。"
+      }
+    ]
+  },
+  "fee": {
+    "value": "unknown",
+    "amount": null,
+    "basis": "unread",
+    "evidence": []
+  },
+  "prizes": {
+    "text": null,
+    "basis": "unread",
+    "evidence": []
+  },
+  "ai_policy": {
+    "value": "unknown",
+    "basis": "unread",
+    "evidence": []
+  },
+  "links": {
+    "official": null,
+    "rules": [],
+    "registration": null
+  },
+  "found_via": [
+    {
+      "name": "南投高中 最新消息",
+      "url": "https://www.ntsh.ntct.edu.tw/ischool/public/news_view/show.php?nid=22133"
+    }
+  ],
+  "verification": {
+    "last_verified": "2026-12-01",
+    "method": "single",
+    "unread": [
+      "參賽簡章（附件）"
+    ],
+    "note": null,
+    "readers": [
+      "claude-opus-5-5"
+    ]
+  },
+  "first_seen": "2026-11-24",
+  "updated": "2026-12-01"
+}

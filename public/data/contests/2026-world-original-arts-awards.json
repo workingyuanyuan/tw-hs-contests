@@ -1,0 +1,236 @@
+{
+  "schema": 1,
+  "id": "2026-world-original-arts-awards",
+  "title": "世界原創藝術大獎（World Original Arts Awards）",
+  "edition": "2026",
+  "summary": "不限年齡與國籍的創作者，依年齡分組提交美術、設計、數位媒體、表演或彩妝造型的原創作品。",
+  "organizers": [
+    {
+      "name": "World Original Arts Awards Committee 世界原創藝術大獎組委會",
+      "role": "主辦"
+    }
+  ],
+  "categories": [
+    "美術",
+    "設計",
+    "影音"
+  ],
+  "eligibility": {
+    "levels": [
+      "國小",
+      "國中",
+      "高中",
+      "高職",
+      "五專",
+      "大專",
+      "社會人士"
+    ],
+    "division": "separate",
+    "regions": [
+      "全國"
+    ],
+    "nomination": "none",
+    "team_min": 1,
+    "team_max": null,
+    "teacher": "unknown",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.worldoriginalarts.com/entry-info",
+        "quote": "Open to candidates from all countries and All Ages: Artists, designers, performers, and creators of all ages, skill levels, and nationalities are invited to enter."
+      },
+      {
+        "url": "https://www.worldoriginalarts.com/categories",
+        "quote": "IV. Emerging Talent: 16 – 18 yrs"
+      },
+      {
+        "url": "https://www.worldoriginalarts.com/apply",
+        "quote": "Individual / Team: Include all participant names."
+      },
+      {
+        "url": "https://www.worldoriginalarts.com/terms-conditions",
+        "quote": "Applications from candidates who are under the age of 18 must be filled and submitted by a parent or legal guardian."
+      }
+    ]
+  },
+  "dates": [
+    {
+      "kind": "registration_deadline",
+      "label": "線上報名與投件截止",
+      "date": "2026-12-08",
+      "time": null,
+      "original": "8th December, 2026",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.worldoriginalarts.com/apply",
+          "quote": "Application Deadline: 8th December, 2026"
+        }
+      ]
+    },
+    {
+      "kind": "result_announcement",
+      "label": "公布結果",
+      "date": "2026-12-30",
+      "time": null,
+      "original": "30th December, 2026",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.worldoriginalarts.com/apply",
+          "quote": "Results Date: 30th December, 2026"
+        }
+      ]
+    }
+  ],
+  "deliverables": [
+    {
+      "stage": "報名",
+      "what": "線上報名表：作者資料、作品名稱與說明、封面圖，每件申請限 1 件作品、1 個類別；未滿 18 歲者由家長或法定監護人填寫送出",
+      "how": "online"
+    },
+    {
+      "stage": "報名",
+      "what": "圖像作品 1 至 5 張高解析度圖檔，實體作品交照片或掃描檔；PDF 簡報或大量圖檔可交 Google Drive 連結",
+      "how": "online"
+    },
+    {
+      "stage": "報名",
+      "what": "影片、動畫、表演錄影等影音作品的 YouTube、Vimeo 或 Google Drive 連結",
+      "how": "online"
+    }
+  ],
+  "attendance": {
+    "value": "none",
+    "where": null,
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.worldoriginalarts.com/categories",
+        "quote": "The World Original Arts Awards is conducted fully online. Physical artwork does not need to be shipped."
+      }
+    ]
+  },
+  "fee": {
+    "value": "required",
+    "amount": "每件申請 £29（限時 5 折，原價 £58）",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.worldoriginalarts.com/apply",
+        "quote": "Limited Time - Entry Fee 50% Off"
+      },
+      {
+        "url": "https://www.worldoriginalarts.com/apply",
+        "quote": "£58 -> £29"
+      },
+      {
+        "url": "https://www.worldoriginalarts.com/categories",
+        "quote": "However, each submission form is limited to 1 project and 1 category, requiring an individual entry fee."
+      },
+      {
+        "url": "https://www.worldoriginalarts.com/terms-conditions",
+        "quote": "Once the application fee has been submitted it cannot be refunded."
+      }
+    ]
+  },
+  "prizes": {
+    "text": "依百分制評分定級，各級名額不限：首獎 97–100 分、白金獎 91–96 分、金獎 85–90 分、銀獎 80–84 分；獲獎者得電子證書、數位徽章與海報、線上獲獎畫廊展出及評語，實體證書與獎座須另付費購買。80 分以下僅得參賽電子證書。",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.worldoriginalarts.com/awards",
+        "quote": "Awards are granted based strictly on final score thresholds, with multiple winners permitted per award tier based on merit:"
+      },
+      {
+        "url": "https://www.worldoriginalarts.com/awards",
+        "quote": "Grand Prize Winner: 97–100 Points"
+      },
+      {
+        "url": "https://www.worldoriginalarts.com/awards",
+        "quote": "Platinum Prize Winner: 91–96 Points"
+      },
+      {
+        "url": "https://www.worldoriginalarts.com/awards",
+        "quote": "Gold Prize Winner: 85–90 Points"
+      },
+      {
+        "url": "https://www.worldoriginalarts.com/awards",
+        "quote": "Silver Prize Winner: 80–84 Points"
+      },
+      {
+        "url": "https://www.worldoriginalarts.com/awards",
+        "quote": "Below 80 points will only receive the e-certificate of participation."
+      },
+      {
+        "url": "https://www.worldoriginalarts.com/awards",
+        "quote": "Winners will receive a brief review highlighting the strengths and outstanding qualities of their project."
+      },
+      {
+        "url": "https://www.worldoriginalarts.com/awards",
+        "quote": "Eligible to Purchase paper certificate & trophy at an additional cost"
+      },
+      {
+        "url": "https://bhuntr.com/tw/competitions/rnnultdre64ceji23q",
+        "quote": "所有獲獎者將獲頒獲獎電子證書、專屬數位徽章與宣傳海報，作品將隆重展出於官方線上獲獎畫廊（Winners Gallery），並獲得解析作品優勢的評語。"
+      }
+    ]
+  },
+  "ai_policy": {
+    "value": "restricted",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.worldoriginalarts.com/entry-info",
+        "quote": "Dedicated Category (C03): Submissions where Generative AI is the primary tool or core creation method should be entered directly into C03 AI-Assisted Art & Design."
+      },
+      {
+        "url": "https://www.worldoriginalarts.com/entry-info",
+        "quote": "However, the primary concept, execution, and artistic control must remain human-driven, and the use of AI must be fully disclosed in the entry description."
+      }
+    ]
+  },
+  "links": {
+    "official": "https://www.worldoriginalarts.com/",
+    "rules": [
+      {
+        "title": "Entry Info & How to Apply",
+        "url": "https://www.worldoriginalarts.com/entry-info"
+      },
+      {
+        "title": "Categories",
+        "url": "https://www.worldoriginalarts.com/categories"
+      },
+      {
+        "title": "Awards",
+        "url": "https://www.worldoriginalarts.com/awards"
+      },
+      {
+        "title": "Terms & Conditions",
+        "url": "https://www.worldoriginalarts.com/terms-conditions"
+      }
+    ],
+    "registration": "https://www.worldoriginalarts.com/apply"
+  },
+  "found_via": [
+    {
+      "name": "獎金獵人 競賽平台",
+      "url": "https://bhuntr.com/tw/competitions/rnnultdre64ceji23q"
+    }
+  ],
+  "verification": {
+    "last_verified": "2026-12-01",
+    "method": "disputed",
+    "unread": [],
+    "note": "兩次讀取的關鍵事實不一致：分組：separate 對 mixed",
+    "readers": [
+      "claude-opus-5-5",
+      "claude-opus-5-5"
+    ]
+  },
+  "first_seen": "2026-11-24",
+  "updated": "2026-12-01",
+  "level": "unverified",
+  "url": null,
+  "markdown": null
+}

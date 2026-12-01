@@ -3,7 +3,7 @@ title: "青年志工行動競賽表揚計畫（青志獎）"
 description: "15 至 35 歲、6 人以上的青年志工團隊，以當年度志願服務方案與成果參加評選。"
 appliesTo: "第4屆 這一屆"
 caveat: "日期與時間都是臺灣時間。"
-lastVerified: 2026-11-30
+lastVerified: 2026-12-01
 kind: "contest"
 deadline: "2026-12-21"
 sources:

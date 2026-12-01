@@ -399,8 +399,8 @@
     }
   ],
   "verification": {
-    "last_verified": "2026-11-30",
-    "method": "single",
+    "last_verified": "2026-12-01",
+    "method": "dual",
     "unread": [
       "附件一 2027台北燈節全國各級學校花燈競賽報名表",
       "附件二 花燈作品維修授權書",
@@ -412,12 +412,13 @@
     ],
     "note": null,
     "readers": [
+      "claude-opus-5-5",
       "claude-opus-5-5"
     ]
   },
   "first_seen": "2026-11-25",
   "updated": "2026-11-30",
-  "level": "checked",
+  "level": "verified",
   "url": "https://yuanaruru.com/tw-hs-contests/contests/2026-taipei-lantern-festival-school-lantern/",
   "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2026-taipei-lantern-festival-school-lantern.md"
 }

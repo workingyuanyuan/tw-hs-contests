@@ -1,0 +1,281 @@
+{
+  "schema": 1,
+  "id": "2026-ctssf-popdance",
+  "title": "115年全國中等學校熱舞大賽",
+  "edition": "115 年",
+  "summary": "國中與高中職學生 2 至 12 人組隊，以 Hip-hop、Jazz 等流行舞蹈的排舞參賽。",
+  "organizers": [
+    {
+      "name": "中華民國高級中等學校體育總會",
+      "role": "主辦"
+    },
+    {
+      "name": "運動部全民運動署",
+      "role": "指導"
+    }
+  ],
+  "categories": [
+    "表演藝術",
+    "體育"
+  ],
+  "eligibility": {
+    "levels": [
+      "國小",
+      "國中",
+      "高中",
+      "高職",
+      "五專"
+    ],
+    "division": "separate",
+    "regions": [
+      "全國"
+    ],
+    "nomination": "none",
+    "team_min": 2,
+    "team_max": 12,
+    "teacher": "unknown",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.ttsh.tp.edu.tw/view-doc/11/附件28825914_1150206976_ATTCH1.pdf",
+        "quote": "凡具就讀學校學籍之全國中等學校在學學生(含應屆畢業生)、五年制專科學校一至三年級學生或大專院校附設五專部一至三年級學生，均可組隊報名參加。"
+      },
+      {
+        "url": "https://www.ttsh.tp.edu.tw/view-doc/11/附件28825914_1150206976_ATTCH1.pdf",
+        "quote": "凡具就讀學校學籍之國民小學應屆畢業生，得以國民中學報到或入學證明，組隊報名參加國中組。"
+      },
+      {
+        "url": "https://www.ttsh.tp.edu.tw/view-doc/11/附件28825914_1150206976_ATTCH1.pdf",
+        "quote": "國中組：參賽學生含全男生、全女生或男女生混合之隊伍。"
+      },
+      {
+        "url": "https://www.ttsh.tp.edu.tw/view-doc/11/附件28825914_1150206976_ATTCH1.pdf",
+        "quote": "高中女生組：參賽學生為全女生組成之隊伍。"
+      },
+      {
+        "url": "https://www.ttsh.tp.edu.tw/view-doc/11/附件28825914_1150206976_ATTCH1.pdf",
+        "quote": "高中混合組：參賽學生為全男生或男女生混合之隊伍。"
+      },
+      {
+        "url": "https://www.ttsh.tp.edu.tw/view-doc/11/附件28825914_1150206976_ATTCH1.pdf",
+        "quote": "報名人數：每隊2 人至12 人。"
+      },
+      {
+        "url": "https://www.ttsh.tp.edu.tw/view-doc/11/附件28825914_1150206976_ATTCH1.pdf",
+        "quote": "可跨校組隊報名參賽，但每人限報名一隊。"
+      }
+    ]
+  },
+  "dates": [
+    {
+      "kind": "registration_deadline",
+      "label": "報名截止（以郵戳為憑）",
+      "date": "2026-07-15",
+      "time": null,
+      "original": "115 年7 月15 日(星期三)止，以郵戳為憑",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.ttsh.tp.edu.tw/view-doc/11/附件28825914_1150206976_ATTCH1.pdf",
+          "quote": "起訖日期：即日起至115 年7 月15 日(星期三)止，以郵戳為憑。"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "南區預賽",
+      "date": "2026-07-25",
+      "time": "13:00",
+      "original": "115 年7 月25 日(星期六)下午1 時",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.ttsh.tp.edu.tw/view-doc/11/附件28825914_1150206976_ATTCH1.pdf",
+          "quote": "南區：115 年7 月25 日(星期六)下午1 時於高雄市立高雄高級中學舉行。"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "北區預賽（國中組、高中女生組）",
+      "date": "2026-08-08",
+      "time": "13:00",
+      "original": "115 年8 月8 日(星期六)",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.ttsh.tp.edu.tw/view-doc/11/附件28825914_1150206976_ATTCH1.pdf",
+          "quote": "115 年8 月8 日(星期六)：國中組、高中女生組。"
+        },
+        {
+          "url": "https://www.ttsh.tp.edu.tw/view-doc/11/附件28825914_1150206976_ATTCH1.pdf",
+          "quote": "北區：115 年8 月8、、9 日(星期六、日)下午1 時於臺北市立陽明高級中學舉行。"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "北區預賽（高中混合組）",
+      "date": "2026-08-09",
+      "time": "13:00",
+      "original": "115 年8 月9 日(星期日)",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.ttsh.tp.edu.tw/view-doc/11/附件28825914_1150206976_ATTCH1.pdf",
+          "quote": "115 年8 月9 日(星期日)：高中混合組。"
+        },
+        {
+          "url": "https://www.ttsh.tp.edu.tw/view-doc/11/附件28825914_1150206976_ATTCH1.pdf",
+          "quote": "北區：115 年8 月8、、9 日(星期六、日)下午1 時於臺北市立陽明高級中學舉行。"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "中區預賽",
+      "date": "2026-08-22",
+      "time": "13:00",
+      "original": "115 年8 月22 日(星期六)下午1 時",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.ttsh.tp.edu.tw/view-doc/11/附件28825914_1150206976_ATTCH1.pdf",
+          "quote": "中區：115 年8 月22 日(星期六)下午1 時於國立中興大學附屬臺中高級農業職"
+        }
+      ]
+    },
+    {
+      "kind": "final_event",
+      "label": "全國決賽",
+      "date": "2026-08-29",
+      "time": "16:00",
+      "original": "115 年8 月29 日(星期六)下午4 時",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.ttsh.tp.edu.tw/view-doc/11/附件28825914_1150206976_ATTCH1.pdf",
+          "quote": "全國決賽：115 年8 月29 日(星期六)下午4 時於板橋大遠百(新北市板橋區新站路"
+        }
+      ]
+    }
+  ],
+  "deliverables": [
+    {
+      "stage": "報名",
+      "what": "於報名系統填報後輸出報名表，經學校學務處核章",
+      "how": "online"
+    },
+    {
+      "stage": "報名",
+      "what": "報名表、蓋註冊章之學生證或在學證明影本（應屆畢業生繳畢業證書影本）、家長同意書及個人資料授權書正本，限時掛號寄送",
+      "how": "mail"
+    },
+    {
+      "stage": "分區預賽",
+      "what": "2 分 30 秒至 3 分鐘排舞演出，音樂自備並於報到時繳交",
+      "how": "onsite"
+    },
+    {
+      "stage": "全國決賽",
+      "what": "3 至 5 分鐘排舞演出，選手須由預賽實際出場選手中勾選",
+      "how": "onsite"
+    }
+  ],
+  "attendance": {
+    "value": "all",
+    "where": "分區預賽：高雄市立高雄高級中學、臺北市立陽明高級中學、國立中興大學附屬臺中高級農業職業學校；全國決賽：板橋大遠百",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.ttsh.tp.edu.tw/view-doc/11/附件28825914_1150206976_ATTCH1.pdf",
+        "quote": "選手請於比賽當日至比賽地點之大會報到核進行報到與音樂，音，完成，音者視"
+      },
+      {
+        "url": "https://www.ttsh.tp.edu.tw/view-doc/11/附件28825914_1150206976_ATTCH1.pdf",
+        "quote": "分區預賽：北區(2 場)、中區(1 場)、南區(1 場)，三區組錄取隊數得依實際報到"
+      }
+    ]
+  },
+  "fee": {
+    "value": "none",
+    "amount": null,
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://www.ttsh.tp.edu.tw/news/%e3%80%8c115%e5%b9%b4%e5%85%a8%e5%9c%8b%e4%b8%ad%e7%ad%89%e5%ad%b8%e6%a0%a1%e7%86%b1%e8%88%9e%e5%a4%a7%e8%b3%bd%e3%80%8d%e7%ab%b6%e8%b3%bd%e8%a6%8f%e7%a8%8b/"
+      },
+      {
+        "url": "https://www.ttsh.tp.edu.tw/view-doc/11/附件28825914_1150206976_ATTCH1.pdf"
+      }
+    ]
+  },
+  "prizes": {
+    "text": "全國決賽各組取前六名頒發禮券。國中組：第一名 2 萬元、第二名 1 萬 5 千元、第三名 8 千元、第四名 6 千元、第五名 4 千元、第六名 3 千元。高中女生組、高中混合組：第一名 3 萬元、第二名 2 萬元、第三名 1 萬元、第四名 8 千元、第五名 6 千元、第六名 4 千元。",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.ttsh.tp.edu.tw/view-doc/11/附件28825914_1150206976_ATTCH1.pdf",
+        "quote": "全國決賽取前六名頒發獎項；第一名獎品(禮劵)2 萬元、第二名獎品(禮劵)1 萬5 千"
+      },
+      {
+        "url": "https://www.ttsh.tp.edu.tw/view-doc/11/附件28825914_1150206976_ATTCH1.pdf",
+        "quote": "元、第三名獎品(禮劵)8 千元、第四名獎品(禮劵)6 千元、第五名獎品(禮劵)4 千元、"
+      },
+      {
+        "url": "https://www.ttsh.tp.edu.tw/view-doc/11/附件28825914_1150206976_ATTCH1.pdf",
+        "quote": "第六名獎品(禮劵)3 千元。"
+      },
+      {
+        "url": "https://www.ttsh.tp.edu.tw/view-doc/11/附件28825914_1150206976_ATTCH1.pdf",
+        "quote": "全國決賽取前六名頒發獎項：第一名獎品(禮劵)3 萬元、第二名獎品(禮劵)2 萬元、"
+      },
+      {
+        "url": "https://www.ttsh.tp.edu.tw/view-doc/11/附件28825914_1150206976_ATTCH1.pdf",
+        "quote": "第三名獎品(禮劵)1 萬元、第四名獎品(禮劵)8 千元、第五名獎品(禮劵)6 千元、第六"
+      }
+    ]
+  },
+  "ai_policy": {
+    "value": "not_mentioned",
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://www.ttsh.tp.edu.tw/news/%e3%80%8c115%e5%b9%b4%e5%85%a8%e5%9c%8b%e4%b8%ad%e7%ad%89%e5%ad%b8%e6%a0%a1%e7%86%b1%e8%88%9e%e5%a4%a7%e8%b3%bd%e3%80%8d%e7%ab%b6%e8%b3%bd%e8%a6%8f%e7%a8%8b/"
+      },
+      {
+        "url": "https://www.ttsh.tp.edu.tw/view-doc/11/附件28825914_1150206976_ATTCH1.pdf"
+      }
+    ]
+  },
+  "links": {
+    "official": null,
+    "rules": [
+      {
+        "title": "115年全國中等學校熱舞大賽競賽規程（PDF）",
+        "url": "https://www.ttsh.tp.edu.tw/view-doc/11/附件28825914_1150206976_ATTCH1.pdf"
+      }
+    ],
+    "registration": "https://ap.ctssf.org.tw/register/event/popdance/list"
+  },
+  "found_via": [
+    {
+      "name": "大同高中 學生競賽活動",
+      "url": "https://www.ttsh.tp.edu.tw/news/%e3%80%8c115%e5%b9%b4%e5%85%a8%e5%9c%8b%e4%b8%ad%e7%ad%89%e5%ad%b8%e6%a0%a1%e7%86%b1%e8%88%9e%e5%a4%a7%e8%b3%bd%e3%80%8d%e7%ab%b6%e8%b3%bd%e8%a6%8f%e7%a8%8b/"
+    }
+  ],
+  "verification": {
+    "last_verified": "2026-12-01",
+    "method": "single",
+    "unread": [],
+    "note": null,
+    "readers": [
+      "claude-opus-5-5"
+    ]
+  },
+  "first_seen": "2026-11-24",
+  "updated": "2026-12-01",
+  "level": "checked",
+  "url": "https://yuanaruru.com/tw-hs-contests/contests/2026-ctssf-popdance/",
+  "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2026-ctssf-popdance.md"
+}

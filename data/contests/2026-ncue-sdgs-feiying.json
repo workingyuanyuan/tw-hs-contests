@@ -1,0 +1,149 @@
+{
+  "schema": 1,
+  "id": "2026-ncue-sdgs-feiying",
+  "title": "SDGs 飛英任務 - 飛英高手風雲榜",
+  "edition": "2026",
+  "summary": "全國中小學與高中職學生參加英語口說及寫作活動，完成每月場次的任務。",
+  "organizers": [
+    {
+      "name": "國立彰化師範大學",
+      "role": "主辦"
+    }
+  ],
+  "categories": [
+    "外語"
+  ],
+  "eligibility": {
+    "levels": [
+      "國小",
+      "國中",
+      "高中",
+      "高職"
+    ],
+    "division": "unknown",
+    "regions": [
+      "全國"
+    ],
+    "nomination": "none",
+    "team_min": null,
+    "team_max": null,
+    "teacher": "unknown",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.hssh.tp.edu.tw/p/405-1000-50016,c540.php?Lang=zh-tw",
+        "quote": "三、參賽對象為全國公私立中小學、高級中學(含普高、技高、綜合型高中)學生。"
+      },
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/27/pta_214579_7331606_41240.pdf",
+        "quote": "活動辦法1份，請鼓勵學生踴躍報名參加，請查照。"
+      }
+    ]
+  },
+  "dates": [
+    {
+      "kind": "other",
+      "label": "活動開始",
+      "date": "2026-03-09",
+      "time": "12:00",
+      "original": "115年03月09日 (星期一) 中午 12:00",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.hssh.tp.edu.tw/p/405-1000-50016,c540.php?Lang=zh-tw",
+          "quote": "四、活動起訖日自 115年03月09日 (星期一) 中午 12:00 起至115年12月21日 (星期一) 上午 07:00 止，共計辦理十場次。"
+        }
+      ]
+    },
+    {
+      "kind": "submission_deadline",
+      "label": "活動截止（十場次全部結束）",
+      "date": "2026-12-21",
+      "time": "07:00",
+      "original": "115年12月21日 (星期一) 上午 07:00",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.hssh.tp.edu.tw/p/405-1000-50016,c540.php?Lang=zh-tw",
+          "quote": "四、活動起訖日自 115年03月09日 (星期一) 中午 12:00 起至115年12月21日 (星期一) 上午 07:00 止，共計辦理十場次。"
+        }
+      ]
+    }
+  ],
+  "deliverables": [
+    {
+      "stage": "每月場次（共十場次）",
+      "what": "依任務連結完成英語口說及寫作任務",
+      "how": "online"
+    }
+  ],
+  "attendance": {
+    "value": "unknown",
+    "where": null,
+    "basis": "unread",
+    "evidence": []
+  },
+  "fee": {
+    "value": "unknown",
+    "amount": null,
+    "basis": "unread",
+    "evidence": []
+  },
+  "prizes": {
+    "text": null,
+    "basis": "unread",
+    "evidence": []
+  },
+  "ai_policy": {
+    "value": "unknown",
+    "basis": "unread",
+    "evidence": []
+  },
+  "links": {
+    "official": "https://adl.edu.tw/HomePage/news-detail/?Id=216",
+    "rules": [
+      {
+        "title": "國立彰化師範大學來文",
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/27/pta_214579_7331606_41240.pdf"
+      }
+    ],
+    "registration": null
+  },
+  "found_via": [
+    {
+      "name": "西松高中 校外競賽公告",
+      "url": "https://www.hssh.tp.edu.tw/p/405-1000-50016,c540.php?Lang=zh-tw"
+    },
+    {
+      "name": "斗六高中 營隊研習競賽",
+      "url": "https://www.tlsh.ylc.edu.tw/2026/03/04/60714/"
+    },
+    {
+      "name": "彰化高中 競賽公告",
+      "url": "https://www.chsh.chc.edu.tw/p/406-1009-188401,r70.php?Lang=zh-tw"
+    },
+    {
+      "name": "西松高中 校外競賽公告",
+      "url": "https://www.hssh.tp.edu.tw/p/405-1000-50016,c540.php"
+    },
+    {
+      "name": "彰化高中 競賽公告",
+      "url": "https://www.chsh.chc.edu.tw/p/406-1009-188401,r70.php"
+    }
+  ],
+  "verification": {
+    "last_verified": "2026-12-01",
+    "method": "dual",
+    "unread": [
+      "「SDGs 飛英任務 - 飛英高手風雲榜」活動辦法",
+      "教育部因材網最新消息的每月活動報名表單及任務連結"
+    ],
+    "note": null,
+    "readers": [
+      "claude-opus-5-5",
+      "claude-opus-5-5"
+    ]
+  },
+  "first_seen": "2026-11-24",
+  "updated": "2026-12-01"
+}

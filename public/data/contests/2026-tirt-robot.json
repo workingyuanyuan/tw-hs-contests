@@ -1,0 +1,338 @@
+{
+  "schema": 1,
+  "id": "2026-tirt-robot",
+  "title": "2026 TIRT 桃園國際新創機器人節- TIRT 全能機器人國際賽",
+  "edition": "2026",
+  "summary": "國小至大專學生組隊，以機器人參加自駕車、相撲、足球、積體電路應用等多項目競賽。",
+  "organizers": [
+    {
+      "name": "財團法人桃園市祥儀慈善文教基金會",
+      "role": "主辦"
+    },
+    {
+      "name": "桃園市政府",
+      "role": "主辦"
+    }
+  ],
+  "categories": [
+    "工程與製造",
+    "資訊與 AI"
+  ],
+  "eligibility": {
+    "levels": [
+      "國小",
+      "國中",
+      "高中",
+      "高職",
+      "五專",
+      "大專",
+      "社會人士"
+    ],
+    "division": "separate",
+    "regions": [
+      "全國"
+    ],
+    "nomination": "unknown",
+    "team_min": null,
+    "team_max": null,
+    "teacher": "unknown",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "http://www.wlsh.tyc.edu.tw/p/406-1000-42893,r83.php?Lang=zh-tw",
+        "quote": "全國各縣市所屬國小、國中、高中職及大專院校之學生。"
+      },
+      {
+        "url": "http://www.wlsh.tyc.edu.tw/p/406-1000-42893,r83.php?Lang=zh-tw",
+        "quote": "開放同齡國際隊伍參與。"
+      },
+      {
+        "url": "https://www.tirtpointsrace.org/Registration/823ad08e-97da-4654-8846-b6181f041554",
+        "quote": "C-1 高中職組"
+      },
+      {
+        "url": "https://www.tirtpointsrace.org/Registration/823ad08e-97da-4654-8846-b6181f041554",
+        "quote": "L-6 大專院校社會組"
+      },
+      {
+        "url": "https://www.tirtpointsrace.org/Registration/caa77b3d-f931-4bb5-a80a-551e7f91ac78",
+        "quote": "T24 高中職(五專部)"
+      }
+    ]
+  },
+  "dates": [
+    {
+      "kind": "final_event",
+      "label": "龍華分賽：積體電路應用－電路板設計競賽",
+      "date": "2026-10-17",
+      "time": null,
+      "original": "10/17",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.tirtpointsrace.org/Registration/caa77b3d-f931-4bb5-a80a-551e7f91ac78",
+          "quote": "10/17龍華分賽－積體電路應用－電路板設計競賽-實用級"
+        },
+        {
+          "url": "https://www.tirtpointsrace.org/Registration/caa77b3d-f931-4bb5-a80a-551e7f91ac78",
+          "quote": "2026-10-17"
+        }
+      ]
+    },
+    {
+      "kind": "final_event",
+      "label": "龍華分賽：積體電路應用－電子元件拆與銲競賽",
+      "date": "2026-10-18",
+      "time": null,
+      "original": "10/18",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.tirtpointsrace.org/Registration/caa77b3d-f931-4bb5-a80a-551e7f91ac78",
+          "quote": "10/18龍華分賽－積體電路應用－電子元件拆與銲競賽-實用級"
+        },
+        {
+          "url": "https://www.tirtpointsrace.org/Registration/caa77b3d-f931-4bb5-a80a-551e7f91ac78",
+          "quote": "2026-10-18"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "桃園巨蛋開幕典禮",
+      "date": "2026-11-06",
+      "time": null,
+      "original": "11/06(五)",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.tirtpointsrace.org/Files/Docs/EventDoc/20139b65-99e9-4743-9230-9610aa898fff/2026%E5%9C%8B%E9%9A%9B%E6%A9%9F%E5%99%A8%E4%BA%BA%E7%AF%80-%E7%AB%B6%E8%B3%BD%E7%B8%BD%E5%89%87.pdf",
+          "quote": "11/06(五) 桃園巨蛋- 開幕典禮"
+        },
+        {
+          "url": "http://www.wlsh.tyc.edu.tw/p/406-1000-42893,r83.php?Lang=zh-tw",
+          "quote": "(三) 競賽時間：115年11月6日至11月8日。"
+        }
+      ]
+    },
+    {
+      "kind": "final_event",
+      "label": "桃園巨蛋：積體電路應用－電子元件拆與銲競賽",
+      "date": "2026-11-06",
+      "time": null,
+      "original": "11/06",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.tirtpointsrace.org/Registration/caa77b3d-f931-4bb5-a80a-551e7f91ac78",
+          "quote": "11/06桃園巨蛋－積體電路應用-電子元件拆與銲競賽 實用級"
+        },
+        {
+          "url": "https://www.tirtpointsrace.org/Registration/caa77b3d-f931-4bb5-a80a-551e7f91ac78",
+          "quote": "2026-11-06"
+        }
+      ]
+    },
+    {
+      "kind": "final_event",
+      "label": "桃園巨蛋第一日競賽與頒獎典禮",
+      "date": "2026-11-07",
+      "time": null,
+      "original": "11/07(六)",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.tirtpointsrace.org/Files/Docs/EventDoc/20139b65-99e9-4743-9230-9610aa898fff/2026%E5%9C%8B%E9%9A%9B%E6%A9%9F%E5%99%A8%E4%BA%BA%E7%AF%80-%E7%AB%B6%E8%B3%BD%E7%B8%BD%E5%89%87.pdf",
+          "quote": "11/07(六) 桃園巨蛋 - 競賽細項"
+        },
+        {
+          "url": "https://www.tirtpointsrace.org/Registration/823ad08e-97da-4654-8846-b6181f041554",
+          "quote": "2026-11-07"
+        }
+      ]
+    },
+    {
+      "kind": "final_event",
+      "label": "桃園巨蛋第二日競賽與閉幕暨頒獎典禮",
+      "date": "2026-11-08",
+      "time": null,
+      "original": "11/08(日)",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.tirtpointsrace.org/Files/Docs/EventDoc/20139b65-99e9-4743-9230-9610aa898fff/2026%E5%9C%8B%E9%9A%9B%E6%A9%9F%E5%99%A8%E4%BA%BA%E7%AF%80-%E7%AB%B6%E8%B3%BD%E7%B8%BD%E5%89%87.pdf",
+          "quote": "11/08(日) 桃園巨蛋 - 競賽細項"
+        },
+        {
+          "url": "https://www.tirtpointsrace.org/Registration/017410a4-7df3-4fd4-86fa-9f8ab9702d29",
+          "quote": "2026-11-08"
+        }
+      ]
+    },
+    {
+      "kind": "result_announcement",
+      "label": "得獎公告",
+      "date": "2026-11-17",
+      "time": null,
+      "original": "11/17 ,2026",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.tirtpointsrace.org/",
+          "quote": "2026 TIRT 桃園國際新創機器人節 得獎公告"
+        },
+        {
+          "url": "https://www.tirtpointsrace.org/",
+          "quote": "11/17 ,2026"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "11/7、11/8 競賽項目參賽證明申請截止",
+      "date": "2026-12-31",
+      "time": null,
+      "original": "115/12/31",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.tirtpointsrace.org/Files/Docs/EventDoc/20139b65-99e9-4743-9230-9610aa898fff/2026%E5%9C%8B%E9%9A%9B%E6%A9%9F%E5%99%A8%E4%BA%BA%E7%AF%80-%E7%AB%B6%E8%B3%BD%E7%B8%BD%E5%89%87.pdf",
+          "quote": "115/11/07-115/11/08 競賽項目申請日期：115/12/01-115/12/31"
+        }
+      ]
+    }
+  ],
+  "deliverables": [
+    {
+      "stage": "競賽",
+      "what": "依報名項目與組別，攜帶機器人或作品完成報到、檢錄並現場競賽",
+      "how": "onsite"
+    }
+  ],
+  "attendance": {
+    "value": "all",
+    "where": "桃園市立綜合體育館（桃園巨蛋）；積體電路應用項目另有龍華分賽",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "http://www.wlsh.tyc.edu.tw/p/406-1000-42893,r83.php?Lang=zh-tw",
+        "quote": "(四) 競賽地點：桃園市立綜合體育館(桃園市桃園區三民路一段1號)。"
+      },
+      {
+        "url": "https://www.tirtpointsrace.org/Files/Docs/EventDoc/20139b65-99e9-4743-9230-9610aa898fff/2026%E5%9C%8B%E9%9A%9B%E6%A9%9F%E5%99%A8%E4%BA%BA%E7%AF%80-%E7%AB%B6%E8%B3%BD%E7%B8%BD%E5%89%87.pdf",
+        "quote": "選手於競賽當日須完成報到、檢錄、競賽等流程，方能視為完賽。"
+      }
+    ]
+  },
+  "fee": {
+    "value": "unknown",
+    "amount": null,
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://www.tirtpointsrace.org/Registration"
+      },
+      {
+        "url": "https://www.tirtpointsrace.org/Files/Docs/EventDoc/20139b65-99e9-4743-9230-9610aa898fff/2026%E5%9C%8B%E9%9A%9B%E6%A9%9F%E5%99%A8%E4%BA%BA%E7%AF%80-%E7%AB%B6%E8%B3%BD%E7%B8%BD%E5%89%87.pdf"
+      },
+      {
+        "url": "https://www.tirtpointsrace.org/"
+      },
+      {
+        "url": "http://www.wlsh.tyc.edu.tw/p/406-1000-42893,r83.php?Lang=zh-tw"
+      },
+      {
+        "url": "https://www.tirtpointsrace.org/Registration/823ad08e-97da-4654-8846-b6181f041554"
+      },
+      {
+        "url": "https://www.tirtpointsrace.org/Registration/017410a4-7df3-4fd4-86fa-9f8ab9702d29"
+      },
+      {
+        "url": "https://www.tirtpointsrace.org/Registration/caa77b3d-f931-4bb5-a80a-551e7f91ac78"
+      }
+    ]
+  },
+  "prizes": {
+    "text": "頒獎數量至多為完賽隊伍的三分之一（含一二三名，其餘為佳作）；依成績頒市政府獎狀，七個項目共十一個組別前三名加頒教育部獎狀；紙本獎狀、獎金於賽後由協辦單位發放。",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.tirtpointsrace.org/Files/Docs/EventDoc/20139b65-99e9-4743-9230-9610aa898fff/2026%E5%9C%8B%E9%9A%9B%E6%A9%9F%E5%99%A8%E4%BA%BA%E7%AF%80-%E7%AB%B6%E8%B3%BD%E7%B8%BD%E5%89%87.pdf",
+        "quote": "成績結果依裁判判定為主，頒獎數量至多不得超過完賽隊伍的三分之一（含一二三名）"
+      },
+      {
+        "url": "https://www.tirtpointsrace.org/Files/Docs/EventDoc/20139b65-99e9-4743-9230-9610aa898fff/2026%E5%9C%8B%E9%9A%9B%E6%A9%9F%E5%99%A8%E4%BA%BA%E7%AF%80-%E7%AB%B6%E8%B3%BD%E7%B8%BD%E5%89%87.pdf",
+        "quote": "市政府獎狀： 依競賽實際成績排序頒發，不受參賽學校名額限制。"
+      },
+      {
+        "url": "https://www.tirtpointsrace.org/Files/Docs/EventDoc/20139b65-99e9-4743-9230-9610aa898fff/2026%E5%9C%8B%E9%9A%9B%E6%A9%9F%E5%99%A8%E4%BA%BA%E7%AF%80-%E7%AB%B6%E8%B3%BD%E7%B8%BD%E5%89%87.pdf",
+        "quote": "七個項目共十一個組別，得獎前三名加頒發教育部獎狀。"
+      },
+      {
+        "url": "https://www.tirtpointsrace.org/Files/Docs/EventDoc/20139b65-99e9-4743-9230-9610aa898fff/2026%E5%9C%8B%E9%9A%9B%E6%A9%9F%E5%99%A8%E4%BA%BA%E7%AF%80-%E7%AB%B6%E8%B3%BD%E7%B8%BD%E5%89%87.pdf",
+        "quote": "比賽當天舉行頒獎典禮（唱名上台合影留念），紙本獎狀、獎金將於賽後由協辦單位發放。"
+      }
+    ]
+  },
+  "ai_policy": {
+    "value": "unknown",
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://www.tirtpointsrace.org/Registration"
+      },
+      {
+        "url": "https://www.tirtpointsrace.org/Files/Docs/EventDoc/20139b65-99e9-4743-9230-9610aa898fff/2026%E5%9C%8B%E9%9A%9B%E6%A9%9F%E5%99%A8%E4%BA%BA%E7%AF%80-%E7%AB%B6%E8%B3%BD%E7%B8%BD%E5%89%87.pdf"
+      },
+      {
+        "url": "https://www.tirtpointsrace.org/"
+      },
+      {
+        "url": "http://www.wlsh.tyc.edu.tw/p/406-1000-42893,r83.php?Lang=zh-tw"
+      },
+      {
+        "url": "https://www.tirtpointsrace.org/Registration/823ad08e-97da-4654-8846-b6181f041554"
+      },
+      {
+        "url": "https://www.tirtpointsrace.org/Registration/017410a4-7df3-4fd4-86fa-9f8ab9702d29"
+      },
+      {
+        "url": "https://www.tirtpointsrace.org/Registration/caa77b3d-f931-4bb5-a80a-551e7f91ac78"
+      }
+    ]
+  },
+  "links": {
+    "official": "https://www.tirtpointsrace.org/",
+    "rules": [
+      {
+        "title": "2026 國際機器人節競賽總則",
+        "url": "https://www.tirtpointsrace.org/Files/Docs/EventDoc/20139b65-99e9-4743-9230-9610aa898fff/2026%E5%9C%8B%E9%9A%9B%E6%A9%9F%E5%99%A8%E4%BA%BA%E7%AF%80-%E7%AB%B6%E8%B3%BD%E7%B8%BD%E5%89%87.pdf"
+      }
+    ],
+    "registration": "https://www.tirtpointsrace.org/Registration"
+  },
+  "found_via": [
+    {
+      "name": "武陵高中 校外競賽",
+      "url": "http://www.wlsh.tyc.edu.tw/p/406-1000-42893,r83.php?Lang=zh-tw"
+    }
+  ],
+  "verification": {
+    "last_verified": "2026-12-01",
+    "method": "dual",
+    "unread": [
+      "各競賽項目附件競賽規則",
+      "各協辦單位報名資訊公告"
+    ],
+    "note": null,
+    "readers": [
+      "claude-opus-5-5",
+      "claude-opus-5-5"
+    ]
+  },
+  "first_seen": "2026-11-24",
+  "updated": "2026-12-01",
+  "level": "unverified",
+  "url": null,
+  "markdown": null
+}

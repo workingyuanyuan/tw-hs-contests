@@ -110,7 +110,8 @@
   "status": "done",
   "attempts": 1,
   "record": "2026-aicup-solar-defect",
-  "note": "single"
+  "note": "single",
+  "joined": true
  },
  {
   "key": "c0005",
@@ -186,14 +187,24 @@
   "deadline": "2027-02-25",
   "urls": [
    {
-    "url": "https://bhuntr.com/tw/competitions/1u323zekffo9uqb967",
+    "url": "https://drive.google.com/file/d/1xCgFPcC0oVAfPaO9iO1ciK2k7aqYxPOo/view?usp=sharing",
     "role": "rules",
-    "name": "競賽平台頁"
+    "name": ""
    },
    {
     "url": "https://kwd.tw/",
-    "role": "registration",
-    "name": "競賽官網 kwd.tw"
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://kwd.tw/tw",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://bhuntr.com/tw/competitions/1u323zekffo9uqb967",
+    "role": "announcement",
+    "name": "競賽平台頁"
    }
   ],
   "seen_in": "S／A 級明細",
@@ -202,7 +213,14 @@
   "status": "done",
   "attempts": 1,
   "record": "2027-kw-design-award",
-  "note": "dual, verified"
+  "note": "single, checked",
+  "change": "664f58c5450ce396",
+  "tried": "2026-12-01",
+  "second": {
+   "attempts": 1,
+   "tried": "2026-12-01",
+   "note": "dual"
+  }
  },
  {
   "key": "c0008",
@@ -410,7 +428,8 @@
    "attempts": 1,
    "tried": "2026-11-30",
    "note": "dual"
-  }
+  },
+  "joined": true
  },
  {
   "key": "c0014",
@@ -882,11 +901,6 @@
   "deadline": "2026-11-30",
   "urls": [
    {
-    "url": "https://atzg2027.ncku.edu.tw/提案須知",
-    "role": "rules",
-    "name": ""
-   },
-   {
     "url": "https://docs.google.com/forms/u/2/d/e/1FAIpQLSc5_qpSE8UPChL59j-LPjyJL5vSFiu1H74TWkjJuKqUsrMK1w/viewform?usp=dialog",
     "role": "rules",
     "name": ""
@@ -900,6 +914,11 @@
     "url": "https://humans-in-space.jaxa.jp/en/biz-lab/news/item/006119/guidelines_en.pdf",
     "role": "rules",
     "name": ""
+   },
+   {
+    "url": "https://atzg2027.ncku.edu.tw/提案須知",
+    "role": "announcement",
+    "name": "atzg2027.ncku.edu.tw"
    },
    {
     "url": "https://atzg2027.ncku.edu.tw/",
@@ -919,11 +938,11 @@
   "attempts": 1,
   "record": "2026-tasa-asian-try-zero-g",
   "note": "single, checked",
-  "change": "bbbae2094ed1ca88",
-  "tried": "2026-11-30",
+  "change": "696eef0d56d567f9",
+  "tried": "2026-12-01",
   "second": {
    "attempts": 1,
-   "tried": "2026-11-30",
+   "tried": "2026-12-01",
    "note": "dual"
   }
  },
@@ -1336,11 +1355,6 @@
     "name": "BeClass 線上報名暨競賽簡章頁面"
    },
    {
-    "url": "https://www.beclass.com/rid=305283a6ab1fb5086b9b",
-    "role": "announcement",
-    "name": "BeClass 官方競賽頁面"
-   },
-   {
     "url": "https://sites.google.com/site/ciipcertificate/",
     "role": "announcement",
     "name": "ciipcertificate"
@@ -1353,11 +1367,11 @@
   "attempts": 1,
   "record": "2026-chtiia-creative-entrepreneurship",
   "note": "single, checked",
-  "change": "dc30b39b61d218a0",
-  "tried": "2026-11-30",
+  "change": "281906334ca1ea8b",
+  "tried": "2026-12-01",
   "second": {
    "attempts": 1,
-   "tried": "2026-11-30",
+   "tried": "2026-12-01",
    "note": "dual"
   }
  },
@@ -1657,11 +1671,6 @@
   "deadline": "2027-01-22",
   "urls": [
    {
-    "url": "https://docs.google.com/forms/d/e/1FAIpQLSfk560zAHccLOXIPE2IPUlSNvhYBfzvS_EnMbv3pq5YBjdd8w/viewform?usp=sharing&ouid=101303277783356915085",
-    "role": "rules",
-    "name": ""
-   },
-   {
     "url": "https://www.chsh.chc.edu.tw/app/index.php?Action=downloadfile&file=WVhSMFlXTm9Memd5TDNCMFlWOHlNamd3TmpGZk1qTTNOVGczTWw4ME5qWXhPQzV2WkhRPQ==&fname=WSGGKLQKSSCGCD44ED04KPGD14PK35KKYSB0SSXSLP25FGA5FCFCA0UWFGOO50QKKKPO45MLJC24MOXSYWB4IC25OPRKRKYSNPYTMLPKZW3001KLUSKKWXPKYW00GDZXDGA0DGWTZSKODC351434OKMKVXQLQPTWA0DCYSUW14OOGHUSA410UTKK4410YSGDTWB424YSQORODCNPMLMP04A53430JCFG34SSGHQKRK4041YXEDEGRO24KONKZTWWDGJCGD20NPGDPOQPFCB4GHPO20OKUSSSNOTSTTYXDG24DCYWKONKOK00USFGRLHG",
     "role": "rules",
     "name": ""
@@ -1672,14 +1681,14 @@
     "name": ""
    },
    {
-    "url": "https://www.week.mcu.edu.tw/highschool/",
+    "url": "https://docs.google.com/forms/d/e/1FAIpQLSfk560zAHccLOXIPE2IPUlSNvhYBfzvS_EnMbv3pq5YBjdd8w/viewform?usp=sharing&ouid=101303277783356915085",
     "role": "announcement",
-    "name": "銘傳文藝獎高中職專區"
+    "name": "docs.google.com"
    },
    {
     "url": "https://www.week.mcu.edu.tw/highschool/",
     "role": "announcement",
-    "name": "銘傳文藝獎活動網站"
+    "name": "銘傳文藝獎高中職專區"
    },
    {
     "url": "https://www.chsh.chc.edu.tw/p/406-1009-196798,r70.php?Lang=zh-tw",
@@ -1694,11 +1703,11 @@
   "attempts": 1,
   "record": "2027-mcu-literary-prose",
   "note": "single, checked",
-  "change": "e8a4fe6744775b61",
-  "tried": "2026-11-24",
+  "change": "a0c2b2aea0814880",
+  "tried": "2026-12-01",
   "second": {
    "attempts": 1,
-   "tried": "2026-11-24",
+   "tried": "2026-12-01",
    "note": "dual"
   }
  },
@@ -2519,19 +2528,29 @@
   "deadline": "2026-11-22",
   "urls": [
    {
-    "url": "https://forms.gle/STnNWRE43B6D5pkNA",
-    "role": "rules",
-    "name": ""
-   },
-   {
     "url": "https://www.hssh.tp.edu.tw/app/index.php?Action=downloadfile&file=WVhSMFlXTm9Mek16TDNCMFlWODFPRGMzTlY4ME56UXhPVE5mTVRBek9EWXVjR1Jt&fname=WSGGUWQKUS44A110EDLKSW24KK30OO35DGUWSS20A1IDCCFCSSECVTPOUSSSPKPO",
     "role": "rules",
     "name": ""
    },
    {
+    "url": "https://forms.gle/STnNWRE43B6D5pkNA",
+    "role": "announcement",
+    "name": "forms.gle"
+   },
+   {
     "url": "https://www.hssh.tp.edu.tw/p/405-1000-52704,c540.php?Lang=zh-tw",
     "role": "announcement",
     "name": "www.hssh.tp.edu.tw"
+   },
+   {
+    "url": "https://hoteldep.just.edu.tw/files/14-1016-70952,r18-1.php?Lang=zh-tw",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://hoteldep.just.edu.tw/bin/downloadfile.php?file=WVhSMFlXTm9MelExTDNCMFlWODVNekV4TWw4ek5UVXhNamd6WHprM01EZ3hMbkJrWmc9PQ==&fname=KLRPDGOPGHFDDGUXHDRPKPFH45OPGH41A501FDPKJDFD14QP15VTRLSTRLFDZT45HDJHEDCHJDA5GHQLRLMLKOVX",
+    "role": "rules",
+    "name": ""
    }
   ],
   "seen_in": "❌ 已排除 ·【需實體製作】（26 則）",
@@ -2541,8 +2560,9 @@
   "attempts": 1,
   "record": "2026-justshow-napkin-folding",
   "note": "single, checked",
-  "change": "44883d2f88eb043a",
-  "tried": "2026-11-24"
+  "change": "351bbfdd8c163f2a",
+  "tried": "2026-12-01",
+  "searched": "2026-12-01"
  },
  {
   "key": "c0081",
@@ -2891,9 +2911,24 @@
   "deadline": "2027-01-15",
   "urls": [
    {
+    "url": "https://efdesign.tw/",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://efdesign.tw/docs/2026-2027環境關懷友善設計競賽簡章.pdf",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://efdesign.tw/submit",
+    "role": "rules",
+    "name": ""
+   },
+   {
     "url": "https://efdesign.tw/rules",
     "role": "announcement",
-    "name": ""
+    "name": "efdesign.tw"
    }
   ],
   "seen_in": "❌ 已排除 ·【需實體製作】（26 則）",
@@ -2902,10 +2937,12 @@
   "status": "done",
   "attempts": 1,
   "record": "2027-moenv-efdesign",
-  "note": "single (gpt-6.1-sol did not pass: gemini-4-hydrogen-medium: record; gpt-6.1-sol: none (no valid out.json: [Errno 2] No such file or directory: '/ho))",
+  "note": "single, checked",
+  "change": "44a640bfa2630fb5",
+  "tried": "2026-12-01",
   "second": {
    "attempts": 1,
-   "tried": "2026-11-24",
+   "tried": "2026-12-01",
    "note": "dual"
   }
  },
@@ -3271,7 +3308,12 @@
   "record": "2026-national-student-dance",
   "note": "single, checked",
   "tried": "2026-11-30",
-  "change": "acec7d23c9555afa"
+  "change": "acec7d23c9555afa",
+  "second": {
+   "attempts": 1,
+   "tried": "2026-12-01",
+   "note": "single"
+  }
  },
  {
   "key": "c0105",
@@ -4551,9 +4593,10 @@
   "note": "這是國立高雄師範大學工業科技教育學系主辦的學術研討會論文徵稿：摘要審查通過後須繳費出席，進行口頭或海報發表，屬學術研討會而非競賽。會議簡介說研討會提供研究生及外校研究者發表，文件未說明高中職學生可以投稿，也未說明論文獎的評選方式與獎項。",
   "tried": "2026-11-24",
   "second": {
-   "attempts": 2,
+   "attempts": 0,
    "tried": "2026-11-24",
-   "note": "skip (此為國立高雄師範大學工業科技教育學系主辦之學術研討會論文徵稿，公文請學校轉知「相關系所師生」投稿，屬學術會議的摘要審查與發表，而非開放高中職學生參加的競賽。)"
+   "note": "skip (此為國立高雄師範大學工業科技教育學系主辦之學術研討會論文徵稿，公文請學校轉知「相關系所師生」投稿，屬學術會議的摘要審查與發表，而非開放高中職學生參加的競賽。)",
+   "retried": "2026-12-01"
   }
  },
  {
@@ -4671,9 +4714,10 @@
   "note": "single, checked",
   "tried": "2026-11-24",
   "second": {
-   "attempts": 2,
+   "attempts": 0,
    "tried": "2026-11-24",
-   "note": "single"
+   "note": "single",
+   "retried": "2026-12-01"
   }
  },
  {
@@ -5400,6 +5444,26 @@
   "deadline": null,
   "urls": [
    {
+    "url": "https://drive.google.com/file/d/1aRiRWrNogqNfKqaszNuVaZdbJ1_dDNPc/view?usp=sharing",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://reurl.cc/berzgy",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://www.phyedu.tw/2026%E7%AC%AC%E5%9B%9B%E5%B1%86%E5%85%A8%E5%9C%8B%E7%A7%91%E5%AD%B8%E9%87%8F%E6%B8%AC%E7%AB%B6%E8%B3%BD",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "http://www.wlsh.tyc.edu.tw/app/index.php?Action=downloadfile&file=WVhSMFlXTm9Mekk1TDNCMFlWODJNRGsxT1Y4ME56azRORGN6WHpFNE5UUXpMbkJrWmc9PQ==&fname=14GGRPQKYW44TXYXIG04USMOZSB4GGMK20UWOKYS002500B5A0A4A0DGFHOOFCSWUS54WWMPDGVWNKXTYWSWUWXS34RKB1GCVXYTB5RORONK34B4ECSWYWB0SSPOXX05JCNONOHGXSKOHGXSRKQK0035JDGDQP21SSUS30VWQOA4CD50US5421JHB004IC10KOOKGDICWSICWSNPZTVX30CCUWB4MOB4PKDCUS50GC4001YTEDTWSX24DC30VXLKB0UW40MKIHXTLKTS34DCCD54USHGPKSW",
+    "role": "announcement",
+    "name": "www.wlsh.tyc.edu.tw"
+   },
+   {
     "url": "http://www.wlsh.tyc.edu.tw/p/406-1000-43679,r83.php?Lang=zh-tw",
     "role": "announcement",
     "name": "武陵高中 校外競賽"
@@ -5412,7 +5476,8 @@
   "attempts": 1,
   "record": "2026-phyedu-science-measurement",
   "note": "single, checked",
-  "tried": "2026-11-24"
+  "tried": "2026-12-01",
+  "change": "c6347a45c340166c"
  },
  {
   "key": "c0174",
@@ -5712,7 +5777,8 @@
   "attempts": 1,
   "record": "2026-apmo-preliminary",
   "note": "single, checked",
-  "tried": "2026-11-24"
+  "tried": "2026-11-24",
+  "joined": true
  },
  {
   "key": "c0185",
@@ -8737,6 +8803,26 @@
   "deadline": null,
   "urls": [
    {
+    "url": "https://enger.thu.edu.tw/info-on-home-page/2026%e6%99%ba%e6%85%a7%e6%b0%b8%e7%ba%8c%e5%be%aa%e7%92%b0%e6%8a%80%e8%a1%93%e7%a0%94%e8%a8%8e%e6%9c%83%e6%9a%a8%e5%b0%88%e9%a1%8c%e7%ab%b6%e8%b3%bd/",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://forms.gle/qmqabiSE6hfRKnoy6",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://ithu.tw/qygjw",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://www.nknush.kh.edu.tw/wp-content/uploads/sites/129/2026/10/「2026智慧永續循環技術研討會暨專題競賽」競賽資訊.pdf",
+    "role": "rules",
+    "name": ""
+   },
+   {
     "url": "https://www.hgsh.hc.edu.tw/news/2026%e6%99%ba%e6%85%a7%e6%b0%b8%e7%ba%8c%e5%be%aa%e7%92%b0%e6%8a%80%e8%a1%93%e7%a0%94%e8%a8%8e%e6%9c%83%e6%9a%a8%e5%b0%88%e9%a1%8c%e7%ab%b6%e8%b3%bd/",
     "role": "announcement",
     "name": "新竹女中 活動研習"
@@ -8794,7 +8880,13 @@
   "attempts": 1,
   "record": "2026-thu-smart-sustainability",
   "note": "single, checked",
-  "tried": "2026-11-25"
+  "tried": "2026-12-01",
+  "change": "11395edd11e16e68",
+  "second": {
+   "attempts": 1,
+   "tried": "2026-12-01",
+   "note": "disputed"
+  }
  },
  {
   "key": "c0269",
@@ -10563,17 +10655,37 @@
   "deadline": null,
   "urls": [
    {
-    "url": "https://www.fhsh.khc.edu.tw/aa/news-aa/20261002/46537",
-    "role": "announcement",
-    "name": "鳳新高中 營隊競賽"
-   },
-   {
-    "url": "https://www.wdasec.gov.tw/News_Content.aspx?n=BD34663BD4EC9F4C&sms=535E01AC52EFB5A7&s=AEBA0907E929B76D",
+    "url": "https://www.wdasec.gov.tw/News_Content.aspx?n=F240F6BB01FE46BA&sms=DD855C7DF840A224&s=2E98B26912AA4F97",
     "role": "rules",
     "name": ""
    },
    {
-    "url": "https://ws.wda.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMzMxL3JlbGZpbGUvOTc2Ny8xOTQ5NDMvMTg3MTMyZDMtMDkwYS00NWYxLTk3YTAtYTEyYWE2NWUxYjQ5LnBkZg%3d%3d&n=MTE25bm05bqm5YWo5ZyL5oqA6IO956u26LO95a%2bm5pa96KiI55WrLnBkZg%3d%3d",
+    "url": "https://www.wdasec.gov.tw/News_Content.aspx?n=F240F6BB01FE46BA&sms=DD855C7DF840A224&s=19CEB8BF5C7921EB",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://www.wdasec.gov.tw/News_Content.aspx?n=F240F6BB01FE46BA&sms=DD855C7DF840A224&s=92804D24FA2E8C7A",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://www.wdasec.gov.tw/News_Content.aspx?n=F240F6BB01FE46BA&sms=DD855C7DF840A224&s=7FB6F1EF4300C525",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://www.wdasec.gov.tw/News_Content.aspx?n=BD34663BD4EC9F4C&sms=535E01AC52EFB5A7&s=A7C27FD7457C574E",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://www.wdasec.gov.tw/News_Content.aspx?n=BD34663BD4EC9F4C&sms=535E01AC52EFB5A7&s=14893E267ED23DB4",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://www.wdasec.gov.tw/News_Content.aspx?n=BD34663BD4EC9F4C&sms=535E01AC52EFB5A7&s=FEC382A822B89BF2",
     "role": "rules",
     "name": ""
    },
@@ -10583,14 +10695,34 @@
     "name": ""
    },
    {
+    "url": "https://ws.wda.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMzMxL3JlbGZpbGUvMTAyNDgvMTk2NTQyL2YzODY0NTFkLTEzZTMtNGJmMS1iYTA4LTU1OGVhZTE1ZmZhMC5wZGY%3d&n=56ysNTflsYblhajlnIvmioDog73nq7bos73ljZfljYDliIbljYDmioDog73nq7bos73nsKHnq6AucGRm",
+    "role": "rules",
+    "name": ""
+   },
+   {
     "url": "https://ws.wda.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMzMxL3JlbGZpbGUvMTAyNDgvMTk2NTQyLzMxZGJiMDc5LTgyMTAtNGRiYi04MGNkLTMxZjQ4ZGE4YWRmNi5wZGY%3d&n=56ysNTflsYblhajlnIvmioDog73nq7bos73kuK3ljYDliIbljYDmioDog73nq7bos73nsKHnq6AucGRm",
     "role": "rules",
     "name": ""
    },
    {
-    "url": "https://ws.wda.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMzMxL3JlbGZpbGUvMTAyNDgvMTk2NTQyL2YzODY0NTFkLTEzZTMtNGJmMS1iYTA4LTU1OGVhZTE1ZmZhMC5wZGY%3d&n=56ysNTflsYblhajlnIvmioDog73nq7bos73ljZfljYDliIbljYDmioDog73nq7bos73nsKHnq6AucGRm",
+    "url": "https://ws.wda.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMzMxL3JlbGZpbGUvOTc2Ny8xOTQ5NDMvMTg3MTMyZDMtMDkwYS00NWYxLTk3YTAtYTEyYWE2NWUxYjQ5LnBkZg%3d%3d&n=MTE25bm05bqm5YWo5ZyL5oqA6IO956u26LO95a%2bm5pa96KiI55WrLnBkZg%3d%3d",
     "role": "rules",
     "name": ""
+   },
+   {
+    "url": "https://www.wdasec.gov.tw/News_Content.aspx?n=BD34663BD4EC9F4C&sms=535E01AC52EFB5A7&s=AEBA0907E929B76D",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://drive.google.com/file/d/1B5p4Ox1_IMgnntwz5mfPq_rvZ9TI59Tw/view?usp=sharing",
+    "role": "announcement",
+    "name": "drive.google.com"
+   },
+   {
+    "url": "https://www.fhsh.khc.edu.tw/aa/news-aa/20261002/46537",
+    "role": "announcement",
+    "name": "鳳新高中 營隊競賽"
    }
   ],
   "seen_in": "discover",
@@ -10600,11 +10732,12 @@
   "attempts": 1,
   "record": "2027-national-skills-competition",
   "note": "single, checked",
-  "tried": "2026-11-26",
+  "tried": "2026-12-01",
   "searched": "2026-11-26",
+  "change": "9d4cb3a56255804b",
   "second": {
-   "attempts": 2,
-   "tried": "2026-11-30",
+   "attempts": 1,
+   "tried": "2026-12-01",
    "note": "dual"
   }
  },
@@ -11592,6 +11725,16 @@
   "deadline": null,
   "urls": [
    {
+    "url": "https://sites.google.com/view/ivycup-tw/",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/28049/%E5%85%AC%E6%96%87.pdf",
+    "role": "rules",
+    "name": ""
+   },
+   {
     "url": "https://www.hgsh.hc.edu.tw/news/ivy-cup%e5%b8%b8%e6%98%a5%e8%97%a4%e5%a4%a7%e5%ad%b8%e8%81%af%e7%9b%9f%e5%9c%8b%e9%9a%9b%e5%8f%a3%e8%aa%9e%e5%a4%a7%e8%b3%bd/",
     "role": "announcement",
     "name": "新竹女中 活動研習"
@@ -11619,7 +11762,8 @@
   "attempts": 1,
   "record": "2026-ivy-cup-fall",
   "note": "single, checked",
-  "tried": "2026-11-26"
+  "tried": "2026-12-01",
+  "change": "7e8a5d6df57cdf81"
  },
  {
   "key": "c0357",
@@ -14653,6 +14797,21 @@
   "deadline": null,
   "urls": [
    {
+    "url": "http://trpec.com.tw",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://trpec.com.tw/",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://www.cksh.tp.edu.tw/wp-content/uploads/doc/cg214/2027 第3屆跨越盃數學競賽簡章.pdf",
+    "role": "rules",
+    "name": ""
+   },
+   {
     "url": "https://www.cksh.tp.edu.tw/news/%e3%80%90%e8%bd%89%e7%9f%a5%e3%80%91%e8%87%ba%e7%81%a3%e6%8e%a2%e7%a9%b6%e8%88%87%e5%af%a6%e4%bd%9c%e6%95%99%e8%82%b2%e5%ad%b8%e6%9c%83%e8%be%a6%e7%90%86%e3%80%8c2027%e7%ac%ac3%e5%b1%86%e8%b7%a8/",
     "role": "announcement",
     "name": "成功高中 活動競賽"
@@ -14665,10 +14824,11 @@
   "attempts": 1,
   "record": "2026-trpec-kuayue-math",
   "note": "single, checked",
-  "tried": "2026-11-26",
+  "tried": "2026-12-01",
+  "change": "18160c1015a36bf2",
   "second": {
    "attempts": 1,
-   "tried": "2026-11-30",
+   "tried": "2026-12-01",
    "note": "dual"
   }
  },
@@ -15884,7 +16044,12 @@
   "attempts": 1,
   "record": "2026-bangkok-intl-invention-fair",
   "note": "single, checked",
-  "tried": "2026-11-30"
+  "tried": "2026-11-30",
+  "second": {
+   "attempts": 1,
+   "tried": "2026-12-01",
+   "note": "disputed"
+  }
  },
  {
   "key": "c0489",
@@ -16246,7 +16411,12 @@
   "attempts": 1,
   "record": "2027-trpec-biomed-pioneer",
   "note": "single, checked",
-  "tried": "2026-11-30"
+  "tried": "2026-11-30",
+  "second": {
+   "attempts": 1,
+   "tried": "2026-12-01",
+   "note": "dual"
+  }
  },
  {
   "key": "c0500",
@@ -16368,13 +16538,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null,
-  "need": [
-   "http://bio.stust.edu.tw"
-  ]
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-stust-food-aging-welfare",
+  "note": "single, checked",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0505",
@@ -16390,17 +16558,12 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null,
-  "need": [
-   "https://www.mlaivs.mlc.edu.tw/ischool/news/attached/26102/1150006310.pdf",
-   "https://www.mlaivs.mlc.edu.tw/ischool/news/attached/26102/1150006310_1.pdf",
-   "https://www.mlaivs.mlc.edu.tw/ischool/news/attached/26102/1150006310_2.pdf",
-   "https://www.mlaivs.mlc.edu.tw/ischool/news/attached/26102/1150006310_3.docx",
-   "https://www.mlaivs.mlc.edu.tw/ischool/news/attached/26102/1150006310_4.odt"
-  ]
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-miaoli-student-art-prelim",
+  "note": "joined 2026-miaoli-student-art-prelim; its reading kept (checked)",
+  "tried": "2026-12-01",
+  "joined": true
  },
  {
   "key": "c0506",
@@ -16536,14 +16699,16 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null,
-  "need": [
-   "https://sites.google.com/view/gladworldcontest",
-   "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27012/a115003658.pdf"
-  ]
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-esp-vocabulary-listening-speaking",
+  "note": "single, checked",
+  "tried": "2026-12-01",
+  "second": {
+   "attempts": 1,
+   "tried": "2026-12-01",
+   "note": "dual"
+  }
  },
  {
   "key": "c0510",
@@ -16559,13 +16724,12 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null,
-  "need": [
-   "https://sites.google.com/view/gladworldcontest"
-  ]
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-esp-vocabulary-listening-speaking",
+  "note": "single, checked",
+  "tried": "2026-12-01",
+  "joined": true
  },
  {
   "key": "c0511",
@@ -16667,13 +16831,12 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null,
-  "need": [
-   "https://www.tssco.com.tw/zip/2026youth/"
-  ]
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-uch-hs-investment",
+  "note": "joined 2026-uch-hs-investment; its reading kept (checked)",
+  "tried": "2026-12-01",
+  "joined": true
  },
  {
   "key": "c0514",
@@ -16689,10 +16852,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
+  "status": "skipped",
+  "attempts": 1,
   "record": null,
-  "note": null
+  "note": "此為海洋委員會向各級學校、法人團體及合作社徵求行動方案提案的計畫，申請者為機關團體而非學生，未述及評審名次、獎項或獎狀，不是學生可報名的競賽。",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0515",
@@ -16708,10 +16872,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
+  "status": "skipped",
+  "attempts": 1,
   "record": null,
-  "note": null
+  "note": "弘光科技大學美髮造型設計系辦理的模擬賽暨研習活動，以模擬競賽、講師示範與評分講解協助學生練習，文件未載名次、獎項或獎狀，屬練習與研習活動，非頒獎的競賽。",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0516",
@@ -16732,10 +16897,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-tpml-manbi-comic-award",
+  "note": "single, checked",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0517",
@@ -16751,10 +16917,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-tmu-medical-engineering-creativity",
+  "note": "single, checked",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0518",
@@ -16770,10 +16937,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
+  "status": "skipped",
+  "attempts": 1,
   "record": null,
-  "note": null
+  "note": "這是教育部國教署聽障服務中心電子報的徵稿啟事，文件未載評選、名次、獎項或獎狀，屬刊物投稿而非競賽；徵稿細則在未提供連結的附件中。",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0519",
@@ -16789,10 +16957,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-taipei-student-art",
+  "note": "single, checked",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0520",
@@ -16808,10 +16977,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
+  "status": "skipped",
+  "attempts": 1,
   "record": null,
-  "note": null
+  "note": "文件僅為教育部修正發布「臺灣國際學生創意設計大賽實施要點」第六點的函文與發布令，未載本屆競賽的參賽資格、日期、作品或獎項，沒有文件描述此競賽。",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0521",
@@ -16827,10 +16997,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-taipei-disability-day-photo",
+  "note": "single, checked",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0522",
@@ -16846,10 +17017,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-nttb-ai-tax-creative",
+  "note": "single, checked",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0523",
@@ -16865,10 +17037,12 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-uch-hs-investment",
+  "note": "joined 2026-uch-hs-investment; its reading kept (checked)",
+  "tried": "2026-12-01",
+  "joined": true
  },
  {
   "key": "c0524",
@@ -16884,10 +17058,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-nkuht-ai-smart-dining-logo",
+  "note": "single, checked",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0525",
@@ -16918,10 +17093,12 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-national-student-creative-drama",
+  "note": "joined 2026-national-student-creative-drama; its reading kept (checked)",
+  "tried": "2026-12-01",
+  "joined": true
  },
  {
   "key": "c0526",
@@ -16937,10 +17114,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
+  "status": "skipped",
+  "attempts": 1,
   "record": null,
-  "note": null
+  "note": "「2026屏東星聲代暨大專社團博覽會」是屏東縣政府辦理的大專及高中職學生社團設攤展示活動（社團博覽會），獎金只頒給「最佳人氣社團票選」的人氣投票前三名，沒有評審評選參賽作品，屬未經評審的展覽活動。",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0527",
@@ -16966,10 +17144,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-30",
-  "status": "new",
-  "attempts": 0,
+  "status": "skipped",
+  "attempts": 1,
   "record": null,
-  "note": null
+  "note": "本活動參加資格限新北市公私立高中職暨國中小教職員及教育局同仁，學生不能參加，屬僅限教師與行政人員的徵件。",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0528",
@@ -16990,10 +17169,12 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-national-student-music",
+  "note": "joined 2026-national-student-music; its reading kept (checked)",
+  "tried": "2026-12-01",
+  "joined": true
  },
  {
   "key": "c0529",
@@ -17004,15 +17185,32 @@
     "url": "https://www.cygsh.cy.edu.tw/p/406-1013-177143,r679.php",
     "role": "announcement",
     "name": "嘉義女中 競賽與投稿"
+   },
+   {
+    "url": "https://web.archive.org/web/20250711082147/https://energy.nstm.gov.tw/cs_des.php",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://web.archive.org/web/20251006100447/https://energy.nstm.gov.tw/cs_info.php",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://web.archive.org/web/20250326193100/https://energy.nstm.gov.tw/",
+    "role": "rules",
+    "name": ""
    }
   ],
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2025-nstm-taiwan-energy",
+  "note": "single, checked",
+  "tried": "2026-12-01",
+  "searched": "2026-12-01"
  },
  {
   "key": "c0530",
@@ -17038,10 +17236,12 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-national-student-dance",
+  "note": "joined 2026-national-student-dance; its reading kept (checked)",
+  "tried": "2026-12-01",
+  "joined": true
  },
  {
   "key": "c0531",
@@ -17057,10 +17257,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-amc-math",
+  "note": "single, checked",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0532",
@@ -17076,10 +17277,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
+  "status": "skipped",
+  "attempts": 1,
   "record": null,
-  "note": null
+  "note": "2027 OMC全國數學競賽僅開放幼兒園大班、國小1-6年級與國中1-2年級學生參賽（國三不辦理），高中、高職學生不得報名。",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0533",
@@ -17145,10 +17347,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-25",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-ytlee-sci-inquiry",
+  "note": "single, checked",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0534",
@@ -17174,10 +17377,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-25",
-  "status": "new",
-  "attempts": 0,
+  "status": "skipped",
+  "attempts": 1,
   "record": null,
-  "note": null
+  "note": "文件僅為學校轉知教育部修正發布「教育部臺灣本土語言文學獎實施要點」部分規定的公告與摘要，未描述任何一屆的徵件（無報名或收件日期、參加資格），其餘頁面為學校帳號管理、家長會捐款與冷氣使用辦法，與本競賽無關；連結中亦無該屆簡章可索取（edu.law.moe.gov.tw 僅為法規查詢系統首頁）。",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0535",
@@ -17193,10 +17397,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
+  "status": "skipped",
+  "attempts": 1,
   "record": null,
-  "note": null
+  "note": "綠城文學獎為國立斗六高級中學校內文學獎，參賽對象限「斗六高中全體在校學生」，屬單一學校學生之競賽，不在收錄範圍。",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0536",
@@ -17212,10 +17417,16 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-shs-reading-and-thesis",
+  "note": "single, checked",
+  "tried": "2026-12-01",
+  "second": {
+   "attempts": 1,
+   "tried": "2026-12-01",
+   "note": "dual"
+  }
  },
  {
   "key": "c0537",
@@ -17241,10 +17452,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-nkuht-young-chef-mock-competition",
+  "note": "single, checked",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0538",
@@ -17275,10 +17487,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-yang-mu-literary-award",
+  "note": "single, checked",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0539",
@@ -17344,10 +17557,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-ossint-hackathon",
+  "note": "single, checked",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0540",
@@ -17378,10 +17592,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-nuk-digital-science",
+  "note": "single, checked",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0541",
@@ -17392,15 +17607,32 @@
     "url": "http://www.wlsh.tyc.edu.tw/p/406-1000-42525,r83.php?Lang=zh-tw",
     "role": "announcement",
     "name": "武陵高中 校外競賽"
+   },
+   {
+    "url": "https://www.ntsec.gov.tw/article/detail.aspx?a=6165",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://www.ntsec.gov.tw/article/detail.aspx?a=6192",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://www.beclass.com/rid=30526b06a179818b7201",
+    "role": "rules",
+    "name": ""
    }
   ],
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-ntsec-science-demo",
+  "note": "single, checked",
+  "tried": "2026-12-01",
+  "searched": "2026-12-01"
  },
  {
   "key": "c0542",
@@ -17431,10 +17663,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
+  "status": "skipped",
+  "attempts": 1,
   "record": null,
-  "note": null
+  "note": "此為敬師徵稿活動，獎勵是自符合抽獎資格之參加者中抽出10名得獎者致贈禮券，以抽獎決定得獎者，作品不經評審排名或評選給獎，不屬競賽。",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0543",
@@ -17475,10 +17708,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-25",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-vnu-esg-sustainable-travel",
+  "note": "single, checked",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0544",
@@ -17489,15 +17723,27 @@
     "url": "https://www.kmsh.km.edu.tw/ischool/public/news_view/show.php?nid=21803",
     "role": "announcement",
     "name": "金門高中 最新消息"
+   },
+   {
+    "url": "https://thjcc.org/2026-summer/",
+    "role": "rules",
+    "name": ""
    }
   ],
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-thjcc-ctf-summer",
+  "note": "single, unverified",
+  "tried": "2026-12-01",
+  "searched": "2026-12-01",
+  "second": {
+   "attempts": 1,
+   "tried": "2026-12-01",
+   "note": "dual"
+  }
  },
  {
   "key": "c0545",
@@ -17513,10 +17759,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
+  "status": "skipped",
+  "attempts": 1,
   "record": null,
-  "note": null
+  "note": "文件是 YouBike 邀請學校申請加入「YouBike減碳存摺－組織群組」的公文，累積師生騎乘減碳量，不是評審作品並頒發名次或獎項的競賽。",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0546",
@@ -17562,10 +17809,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-sneaker-ages-taiwan-band",
+  "note": "single, checked",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0547",
@@ -17581,15 +17829,37 @@
     "url": "https://www.tlsh.ylc.edu.tw/2026/07/01/64622/",
     "role": "announcement",
     "name": "斗六高中 營隊研習競賽"
+   },
+   {
+    "url": "https://music.ylc.edu.tw/SEH/news_M/disp.asp?id=4",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://music.ylc.edu.tw/SEH/upfile/news/115/20260907_092454_960_mjcp.pdf",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://education.ylc.edu.tw/News_Content.aspx?n=1334&s=386845",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://music.ylc.edu.tw/seh/",
+    "role": "rules",
+    "name": ""
    }
   ],
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-yunlin-student-music",
+  "note": "single, checked",
+  "tried": "2026-12-01",
+  "searched": "2026-12-01"
  },
  {
   "key": "c0548",
@@ -17605,10 +17875,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
+  "status": "skipped",
+  "attempts": 1,
   "record": null,
-  "note": null
+  "note": "文件僅為教育部115年無人機足球競賽實施計畫中器材與場地規範（無人機足球規格、起飛區）的修正公告，未載參賽資格、日期、評審或獎勵，連結中也沒有競賽簡章；另一份文件為學校內部控制聲明書，與本競賽無關。",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0549",
@@ -17634,10 +17905,12 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-national-student-music",
+  "note": "joined 2026-national-student-music; its reading kept (checked)",
+  "tried": "2026-12-01",
+  "joined": true
  },
  {
   "key": "c0550",
@@ -17668,10 +17941,12 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-25",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-national-student-art",
+  "note": "joined 2026-national-student-art; its reading kept (verified)",
+  "tried": "2026-12-01",
+  "joined": true
  },
  {
   "key": "c0551",
@@ -17687,10 +17962,12 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-sneaker-ages-taiwan-band",
+  "note": "joined 2026-sneaker-ages-taiwan-band; its reading kept (checked)",
+  "tried": "2026-12-01",
+  "joined": true
  },
  {
   "key": "c0552",
@@ -17706,10 +17983,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
+  "status": "skipped",
+  "attempts": 1,
   "record": null,
-  "note": null
+  "note": "文件為英語文競賽報名系統操作說明會的實施公告（對象為學校人員，說明會報名至115年8月3日），未載明競賽本身的參賽資格、賽程、日期或獎勵，且無競賽簡章連結可讀。",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0553",
@@ -17725,10 +18003,16 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-shs-small-thesis",
+  "note": "single, checked",
+  "tried": "2026-12-01",
+  "second": {
+   "attempts": 1,
+   "tried": "2026-12-01",
+   "note": "dual"
+  }
  },
  {
   "key": "c0554",
@@ -17744,10 +18028,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-panasonic-greenlife-design",
+  "note": "single, checked",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0555",
@@ -17763,10 +18048,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-ntbca-e-tax-show",
+  "note": "single, checked",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0556",
@@ -17782,10 +18068,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
+  "status": "skipped",
+  "attempts": 1,
   "record": null,
-  "note": null
+  "note": "文件為「115學年度全國學生創意戲劇比賽評審推薦表」之轉知公告，內容是請各校推薦評審人選，並非比賽簡章，未載參賽資格、報名方式或獎項，且無可索取之簡章連結。",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0557",
@@ -17801,10 +18088,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-umc-eco-echo-award",
+  "note": "single, checked",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0558",
@@ -17815,15 +18103,37 @@
     "url": "http://www.wlsh.tyc.edu.tw/p/406-1000-42893,r83.php?Lang=zh-tw",
     "role": "announcement",
     "name": "武陵高中 校外競賽"
+   },
+   {
+    "url": "https://www.tirtpointsrace.org/Registration",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://www.tirtpointsrace.org/Files/Docs/EventDoc/20139b65-99e9-4743-9230-9610aa898fff/2026%E5%9C%8B%E9%9A%9B%E6%A9%9F%E5%99%A8%E4%BA%BA%E7%AF%80-%E7%AB%B6%E8%B3%BD%E7%B8%BD%E5%89%87.pdf",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://www.tirtpointsrace.org/",
+    "role": "rules",
+    "name": ""
    }
   ],
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-tirt-robot",
+  "note": "single, unverified",
+  "tried": "2026-12-01",
+  "searched": "2026-12-01",
+  "second": {
+   "attempts": 1,
+   "tried": "2026-12-01",
+   "note": "dual"
+  }
  },
  {
   "key": "c0559",
@@ -17859,10 +18169,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-amway-dreammaker",
+  "note": "single, checked",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0560",
@@ -17898,10 +18209,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-scu-japanese-speech",
+  "note": "single, checked",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0561",
@@ -17917,10 +18229,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-aicup-solar-defect",
+  "note": "single, checked",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0562",
@@ -17936,10 +18249,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-ntpc-energy-ironman-kidwind",
+  "note": "single, checked",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0563",
@@ -17960,10 +18274,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-ideers",
+  "note": "single, checked",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0564",
@@ -17989,10 +18304,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-aifrc-playoffs",
+  "note": "single, checked",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0565",
@@ -18033,10 +18349,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-pu-hspc",
+  "note": "single, checked",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0566",
@@ -18087,10 +18404,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-moe-character-education",
+  "note": "single, checked",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0567",
@@ -18121,10 +18439,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-railway-model-creative",
+  "note": "single, checked",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0568",
@@ -18145,10 +18464,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-25",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-twnps-youth-paper",
+  "note": "single, checked",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0569",
@@ -18169,10 +18489,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-25",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-taichung-gender-equity-video",
+  "note": "single, checked",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0570",
@@ -18203,10 +18524,12 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-26",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-national-language-contest",
+  "note": "joined 2026-national-language-contest; its reading kept (checked)",
+  "tried": "2026-12-01",
+  "joined": true
  },
  {
   "key": "c0571",
@@ -18222,10 +18545,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-miaoli-youth-hackathon",
+  "note": "single, checked",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0572",
@@ -18261,10 +18585,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-chiayi-youth-action",
+  "note": "single, checked",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0573",
@@ -18300,10 +18625,12 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-takming-cross-cultural-store",
+  "note": "joined 2026-takming-cross-cultural-store; its reading kept (checked)",
+  "tried": "2026-12-01",
+  "joined": true
  },
  {
   "key": "c0574",
@@ -18334,15 +18661,22 @@
     "url": "https://www.pshs.ntct.edu.tw/ischool/public/news_view/show.php?nid=33031",
     "role": "announcement",
     "name": "暨大附中 學生研習與競賽活動"
+   },
+   {
+    "url": "https://aiaa.org/events/2026-region-vii-student-conference/",
+    "role": "rules",
+    "name": ""
    }
   ],
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-aiaa-region-vii-student-conference",
+  "note": "single, checked",
+  "tried": "2026-12-01",
+  "searched": "2026-12-01"
  },
  {
   "key": "c0575",
@@ -18363,10 +18697,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
+  "status": "skipped",
+  "attempts": 1,
   "record": null,
-  "note": null
+  "note": "文件為文化部邀請圖書館、各級學校、書店及出版業者報名辦理「金漫獎」相關書展、講座及推廣活動，報名對象為機構而非學生，無學生參賽評選，非競賽。",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0576",
@@ -18382,10 +18717,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
+  "status": "skipped",
+  "attempts": 1,
   "record": null,
-  "note": null
+  "note": "唯一文件是學校轉知的公告摘要，只寫徵件類別並請各校宣傳，未說明作品是否評審、有無名次獎項，也未載參賽資格、日期與主辦單位名稱；簡章僅以「本局網站」文字指引，文件中沒有可要求的連結。",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0577",
@@ -18406,10 +18742,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-global-classroom-summit",
+  "note": "single, checked",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0578",
@@ -18435,10 +18772,12 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-tkb-special-selection-review",
+  "note": "joined 2026-tkb-special-selection-review; its reading kept (checked)",
+  "tried": "2026-12-01",
+  "joined": true
  },
  {
   "key": "c0579",
@@ -18454,10 +18793,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-kcg-street-dance-battle",
+  "note": "single, checked",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0580",
@@ -18478,10 +18818,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-scu-monga-esg-proposal",
+  "note": "single, checked",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0581",
@@ -18502,10 +18843,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
+  "status": "skipped",
+  "attempts": 1,
   "record": null,
-  "note": null
+  "note": "「2026時空學園暑假作業」是國立臺灣科技大學應用科技所於數位學習平台辦理的情境化題組學習活動，由教師報名，文件未述及評審、名次、獎項或獎狀，不是競賽。",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0582",
@@ -18516,15 +18858,27 @@
     "url": "https://www.cygsh.cy.edu.tw/p/406-1013-184912,r679.php",
     "role": "announcement",
     "name": "嘉義女中 競賽與投稿"
+   },
+   {
+    "url": "https://www.cygsh.cy.edu.tw/app/index.php?Action=downloadfile&file=UEpJUFY5UVV4RUVlSG1aenJiNi9WYk1YM3A2SU15Z2VUTHltdnVmbTE5ZGhvRFNVdVJBREFpcVlYL0lSUU9LbEQ2eVgrcDhUSldmdEtOQWNBSkV6c1BPekc2K3FSOCtGUzBhUXowdUIvUVE9&fname=QlRMNDJJZjRTVmtVNnhkZks4elZLQ2xVSCtJVFlYQTZaUEp4QUhIMVpCaz0=",
+    "role": "rules",
+    "name": ""
    }
   ],
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-time-warrior-academy",
+  "note": "single, unverified",
+  "tried": "2026-12-01",
+  "searched": "2026-12-01",
+  "second": {
+   "attempts": 1,
+   "tried": "2026-12-01",
+   "note": "dual"
+  }
  },
  {
   "key": "c0583",
@@ -18550,10 +18904,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-moe-life-education-short-film",
+  "note": "single, checked",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0584",
@@ -18569,10 +18924,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-arca-invention",
+  "note": "single, checked",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0585",
@@ -18593,10 +18949,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-ctcief-green-in-frame",
+  "note": "single, checked",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0586",
@@ -18607,15 +18964,22 @@
     "url": "http://www.wlsh.tyc.edu.tw/p/406-1000-42748,r83.php?Lang=zh-tw",
     "role": "announcement",
     "name": "武陵高中 校外競賽"
+   },
+   {
+    "url": "https://www.hc.edu.tw/edub/upload/2026MIZAR國際無人載具錦標賽簡章20260629091209.pdf",
+    "role": "rules",
+    "name": ""
    }
   ],
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-mizar-unmanned-vehicle-ai",
+  "note": "single, checked",
+  "tried": "2026-12-01",
+  "searched": "2026-12-01"
  },
  {
   "key": "c0587",
@@ -18631,10 +18995,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
+  "status": "skipped",
+  "attempts": 1,
   "record": null,
-  "note": null
+  "note": "技職之光是教育部就各校推薦之師生已有的國際技藝能競賽得獎、證照等事蹟遴選表揚，不是參賽者提交作品或參加比賽受評的競賽；所給文件也只寫表揚「技職校院師生」，未載明高中職學生可受推薦。",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0588",
@@ -18650,16 +19015,27 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-taoyuan-anti-drug-dance",
+  "note": "single, checked",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0589",
   "title": "2026龍潭文學所在｜文圖創作徵件比賽",
   "deadline": null,
   "urls": [
+   {
+    "url": "http://www.wlsh.tyc.edu.tw/app/index.php?Action=downloadfile&file=WVhSMFlXTm9MemN2Y0hSaFh6VTVNakl5WHpVNE1UZ3dNVGRmT0Rnd09UTXVjR1Jt&fname=WW54USOKSS404511CC24NK34MO30FGLO",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://docs.google.com/forms/d/e/1FAIpQLSc5tSgYrL08Dsnu8qVdxNd3BVrbHFU7dcFuiFzaqT-jp6eaKg/viewform",
+    "role": "rules",
+    "name": ""
+   },
    {
     "url": "http://www.wlsh.tyc.edu.tw/p/406-1000-42687,r83.php?Lang=zh-tw",
     "role": "announcement",
@@ -18669,10 +19045,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-longtan-literary-places",
+  "note": "single, checked",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0590",
@@ -18688,10 +19065,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-enlighten-life-education-essay",
+  "note": "single, checked",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0591",
@@ -18722,10 +19100,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-wenhui-disability-arts",
+  "note": "single, checked",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0592",
@@ -18741,10 +19120,12 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-national-student-art",
+  "note": "joined 2026-national-student-art; its reading kept (verified)",
+  "tried": "2026-12-01",
+  "joined": true
  },
  {
   "key": "c0593",
@@ -18760,10 +19141,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-ctssf-popdance",
+  "note": "single, checked",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0594",
@@ -18779,10 +19161,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
+  "status": "skipped",
+  "attempts": 1,
   "record": null,
-  "note": null
+  "note": "參賽資格限全國國民小學在籍學生（國小低、中、高年級組），高中職學生不得參加。",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0595",
@@ -18793,15 +19176,27 @@
     "url": "https://www.ntsh.ntct.edu.tw/ischool/public/news_view/show.php?nid=21991",
     "role": "announcement",
     "name": "南投高中 最新消息"
+   },
+   {
+    "url": "https://www.tosrpapc.org.tw/xmdoc/cont?xsmsid=0P111600981422955985&sid=0Q293355168173771519",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://www.tosrpapc.org.tw/files/file_pool/1/0Q293360474144579508/115%E5%B9%B4%E5%96%84%E7%B5%82%E4%B8%89%E6%B3%95%E5%AD%B8%E8%A1%93%E8%AB%96%E6%96%87%E5%8F%8A%E5%9C%96%E6%96%87%E5%89%B5%E4%BD%9C%E5%BE%B5%E4%BB%B6%E6%B4%BB%E5%8B%95_%E5%BE%97%E7%8D%8E%E5%85%AC%E5%91%8A.pdf",
+    "role": "rules",
+    "name": ""
    }
   ],
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-good-death-laws-essay-art",
+  "note": "single, checked",
+  "tried": "2026-12-01",
+  "searched": "2026-12-01"
  },
  {
   "key": "c0596",
@@ -18827,10 +19222,17 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-yif-genai-hackathon",
+  "note": "search found nothing that names this contest and edition",
+  "tried": "2026-12-01",
+  "searched": "2026-12-01",
+  "second": {
+   "attempts": 1,
+   "tried": "2026-12-01",
+   "note": "single"
+  }
  },
  {
   "key": "c0597",
@@ -18846,10 +19248,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-taiea-smart-tech-coding",
+  "note": "single, checked",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0598",
@@ -18875,10 +19278,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-taoyuan-star-show",
+  "note": "single, checked",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0599",
@@ -18894,10 +19298,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-baiyang-national-essay",
+  "note": "single, checked",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0600",
@@ -18918,10 +19323,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-taoyuan-social-enterprise-yunus",
+  "note": "single, checked",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0601",
@@ -18947,10 +19353,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-filial-piety-comic-essay-photo",
+  "note": "single, checked",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0602",
@@ -18971,10 +19378,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-nccu-metaverse-curation",
+  "note": "single, checked",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0603",
@@ -18990,10 +19398,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-taoyuan-fence-aesthetics",
+  "note": "single, checked",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0604",
@@ -19014,10 +19423,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-tmirc-micromouse",
+  "note": "single, checked",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0605",
@@ -19038,10 +19448,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-tytax-short-film",
+  "note": "single, checked",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0606",
@@ -19057,10 +19468,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-wooden-toy-jinqumi",
+  "note": "single, checked",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0607",
@@ -19076,10 +19488,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-nantou-env-knowledge",
+  "note": "single, checked",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0608",
@@ -19095,10 +19508,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-nantou-youth-calligraphy",
+  "note": "single, checked",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0609",
@@ -19109,15 +19523,27 @@
     "url": "https://www.sssh.tyc.edu.tw/news/%e5%a4%a7%e5%90%8c%e5%a4%a7%e5%ad%b8-2026%e7%ac%ac9%e5%b1%86%e5%8f%b0%e7%81%a3%e6%95%b8%e4%bd%8d%e5%aa%92%e9%ab%94%e8%a8%ad%e8%a8%88%e7%8d%8e/",
     "role": "announcement",
     "name": "壽山高中 校外競賽"
+   },
+   {
+    "url": "https://ictdmd2026.ttu.edu.tw/Download/%E9%AB%98%E4%B8%AD%E7%B5%84%E5%89%B5%E5%AE%A2%E7%B5%84%E7%AB%B6%E8%B3%BD%E7%B0%A1%E7%AB%A0.pdf",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://ictdmd2026.ttu.edu.tw/Download/%E9%AB%98%E4%B8%AD%E7%B5%84%E5%BD%B1%E7%89%87%E7%B5%84%E7%AB%B6%E8%B3%BD%E7%B0%A1%E7%AB%A0.pdf",
+    "role": "rules",
+    "name": ""
    }
   ],
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-ttu-digital-media-design-award",
+  "note": "single, checked",
+  "tried": "2026-12-01",
+  "searched": "2026-12-01"
  },
  {
   "key": "c0610",
@@ -19133,10 +19559,12 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-aicup-solar-defect",
+  "note": "single, checked",
+  "tried": "2026-12-01",
+  "joined": true
  },
  {
   "key": "c0611",
@@ -19152,10 +19580,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
+  "status": "skipped",
+  "attempts": 1,
   "record": null,
-  "note": null
+  "note": "這是教育部「教育家」網站向教師徵求教學現場心得與觀察的投稿活動，稿件經審核通過即刊登並致贈1,000元禮券，屬教師經驗分享的徵稿，不排名次、不頒獎項，也非以高中職學生為對象的競賽。",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0612",
@@ -19171,10 +19600,17 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2025-danjiang-bridge-window-photo",
+  "note": "search found nothing that names this contest and edition",
+  "tried": "2026-12-01",
+  "searched": "2026-12-01",
+  "second": {
+   "attempts": 1,
+   "tried": "2026-12-01",
+   "note": "dual"
+  }
  },
  {
   "key": "c0613",
@@ -19185,15 +19621,22 @@
     "url": "https://www.sssh.tyc.edu.tw/news/%e5%8f%b0%e7%81%a3%e8%be%b2%e6%a5%ad%e5%90%88%e4%bd%9c%e7%a4%be%e8%81%af%e5%90%88%e7%a4%be-%e7%ac%ac104%e5%b1%86%e5%9c%8b%e9%9a%9b%e5%90%88%e4%bd%9c%e7%a4%be%e7%af%80%e5%90%88%e4%bd%9c%e4%ba%8b/",
     "role": "announcement",
     "name": "壽山高中 校外競賽"
+   },
+   {
+    "url": "https://web.archive.org/web/20260509235031id_/http://www.ftpac.org.tw/download/104.pdf",
+    "role": "rules",
+    "name": ""
    }
   ],
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-coop-day-video-drawing",
+  "note": "single, checked",
+  "tried": "2026-12-01",
+  "searched": "2026-12-01"
  },
  {
   "key": "c0614",
@@ -19209,10 +19652,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-guishan-military-village-superwoman",
+  "note": "single, checked",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0615",
@@ -19228,10 +19672,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-hakka-12basic-online-contest",
+  "note": "single, checked",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0616",
@@ -19247,10 +19692,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
+  "status": "skipped",
+  "attempts": 1,
   "record": null,
-  "note": null
+  "note": "文件介紹的「AI程式煉鋒吧」是供國、高中學生學習程式設計的線上平臺（實戰題庫、自學課程、AI提示輔助），沒有評審、名次或獎項，不是競賽。",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0617",
@@ -19266,10 +19712,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-ase-teen-sustainability",
+  "note": "single, checked",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0618",
@@ -19285,10 +19732,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-ntnu-earth-system-science",
+  "note": "single, checked",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0619",
@@ -19304,10 +19752,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-trml-math",
+  "note": "single, checked",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0620",
@@ -19328,10 +19777,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-25",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-macronix-science-award",
+  "note": "single, checked",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0621",
@@ -19347,10 +19797,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-mediatek-genius-for-home",
+  "note": "single, checked",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0622",
@@ -19366,10 +19817,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-twenergy-sustainable-energy",
+  "note": "single, checked",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0623",
@@ -19385,10 +19837,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-chihlee-podcast-star",
+  "note": "single, checked",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0624",
@@ -19409,10 +19862,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-ewant-cup-self-learning",
+  "note": "single, checked",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0625",
@@ -19433,10 +19887,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-26",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-uwe-english-writing",
+  "note": "single, checked",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0626",
@@ -19462,15 +19917,32 @@
     "url": "https://www.hssh.tp.edu.tw/p/405-1000-50788,c540.php",
     "role": "announcement",
     "name": "西松高中 校外競賽公告"
+   },
+   {
+    "url": "https://www.tasa.org.tw/zh-TW/events/detail/273c7841-ce66-400a-a501-1bf0f7fdc17e",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://www.tasa.org.tw/en-US/events/detail/273c7841-ce66-400a-a501-1bf0f7fdc17e",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://github.com/ARRC-Rocket/BalloonPoppingChallenge/blob/main/README.md",
+    "role": "rules",
+    "name": ""
    }
   ],
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-25",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-tasa-balloon-popping-challenge",
+  "note": "single, checked",
+  "tried": "2026-12-01",
+  "searched": "2026-12-01"
  },
  {
   "key": "c0627",
@@ -19486,10 +19958,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-us-potato-culinary",
+  "note": "single, checked",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0628",
@@ -19510,10 +19983,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-national-science-fair",
+  "note": "single, checked",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0629",
@@ -19534,10 +20008,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-25",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-tnu-design-award",
+  "note": "single, checked",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0630",
@@ -19558,10 +20033,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-25",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-nccu-sport-literature",
+  "note": "single, checked",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0631",
@@ -19577,10 +20053,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-nantou-hackathon-makerthon",
+  "note": "single, checked",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0632",
@@ -19596,10 +20073,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-thu-utar-inmc",
+  "note": "single, checked",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0633",
@@ -19620,10 +20098,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-25",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-k12ea-english-writing-speech",
+  "note": "single, checked",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0634",
@@ -19639,10 +20118,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-zhongliao-chenghuang-calligraphy",
+  "note": "single, checked",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0635",
@@ -19663,10 +20143,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-25",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-living-technology-competition",
+  "note": "single, checked",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0636",
@@ -19697,10 +20178,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-25",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-ntnu-hs-english-debate",
+  "note": "single, checked",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0637",
@@ -19716,10 +20198,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
+  "status": "skipped",
+  "attempts": 1,
   "record": null,
-  "note": null
+  "note": "ESG 永續承諾驗證競賽屬教育部 AI CUP 春季賽，AI CUP 為「教育部全國大專校院人工智慧競賽」，巡迴課程亦在北、中、南三區大專院校辦理，對象為大專校院學生，文件未見高中職學生可參加；所給文件僅為巡迴課程公告、得獎名單與報名系統頁，無競賽簡章。",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0638",
@@ -19740,10 +20223,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-25",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-chihlee-business-english-presentation",
+  "note": "single, checked",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0639",
@@ -19779,10 +20263,16 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-25",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-ncue-sdgs-feiying",
+  "note": "single, checked",
+  "tried": "2026-12-01",
+  "second": {
+   "attempts": 1,
+   "tried": "2026-12-01",
+   "note": "dual"
+  }
  },
  {
   "key": "c0640",
@@ -19798,10 +20288,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
+  "status": "skipped",
+  "attempts": 1,
   "record": null,
-  "note": null
+  "note": "AI CUP 為「教育部全國大專校院人工智慧競賽」，文件所述對象為大專校院師生，得獎名單亦皆為大專校院學生，非高中職學生可參加的競賽；且 2026 春季賽為兩場各自獨立的競賽（基於時序資料之桌球戰術與結果預測競賽、ESG永續承諾驗證競賽），並已公告得獎名單。",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0641",
@@ -19822,10 +20313,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-25",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-ntnu-honglou-literature",
+  "note": "single, checked",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0642",
@@ -19846,10 +20338,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-25",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-chc-language-contest",
+  "note": "single, checked",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0643",
@@ -19865,10 +20358,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-naer-stv-campus-microfilm",
+  "note": "single, checked",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0644",
@@ -19884,10 +20378,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-trpec-new-literature-writing",
+  "note": "single, checked",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0645",
@@ -19913,10 +20408,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-25",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-toi-preliminary",
+  "note": "single, checked",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0646",
@@ -19937,10 +20433,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-25",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-intelligent-ironman",
+  "note": "single, checked",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0647",
@@ -19961,10 +20458,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-25",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-egoi-tw-selection-prelim",
+  "note": "single, checked",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0648",
@@ -19980,10 +20478,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
+  "status": "skipped",
+  "attempts": 1,
   "record": null,
-  "note": null
+  "note": "文件僅有嘉義女中轉知公告的標題，內文、附件與簡章皆未提供，沒有任何文件說明比賽的參賽資格、評審方式或獎勵，無法建立紀錄。",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0649",
@@ -20004,10 +20503,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-25",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-ieso-national-preliminary",
+  "note": "single, checked",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0650",
@@ -20028,10 +20528,16 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-25",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-saylingwen-essay",
+  "note": "single, checked",
+  "tried": "2026-12-01",
+  "second": {
+   "attempts": 1,
+   "tried": "2026-12-01",
+   "note": "dual"
+  }
  },
  {
   "key": "c0651",
@@ -20062,10 +20568,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-25",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2025-nantou-magistrate-cup-english",
+  "note": "single, checked",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0652",
@@ -20086,10 +20593,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-25",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2025-nqu-global-pulse-essay",
+  "note": "single, checked",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0653",
@@ -20110,10 +20618,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-25",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-linteng-cup-english",
+  "note": "single, checked",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0654",
@@ -20134,10 +20643,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-25",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2025-ncue-sdgs-checkin-king",
+  "note": "single, checked",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0655",
@@ -20158,10 +20668,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-25",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2025-yunlin-design-award",
+  "note": "single, checked",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0656",
@@ -20177,10 +20688,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2025-ipho-apho-tw-selection",
+  "note": "single, checked",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0657",
@@ -20196,10 +20708,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2025-poseidon-marketing-plan",
+  "note": "single, checked",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0658",
@@ -20215,10 +20728,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
+  "status": "skipped",
+  "attempts": 1,
   "record": null,
-  "note": null
+  "note": "唯一文件是彰化高中轉貼「2026年第37屆中華民國生物奧林匹亞競賽初賽試題命題配分」的連結公告，未載主辦單位、參賽資格、報名方式、日期或獎勵，沒有文件描述這項競賽本身。",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0659",
@@ -20234,10 +20748,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
+  "status": "skipped",
+  "attempts": 1,
   "record": null,
-  "note": null
+  "note": "文件僅為學校轉知勞動部修正第53屆全國技能競賽計畫的公告（111年），計畫本身為附件且未提供連結，頁面未載明參賽資格、日期、報名方式或獎勵等競賽內容。",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0660",
@@ -20253,10 +20768,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
+  "status": "skipped",
+  "attempts": 1,
   "record": null,
-  "note": null
+  "note": "此為 AIdea 平台「練習場」的長期議題，頁面寫明無時間限制，只列排行榜與參加人數，未載獎項、名次獎勵或獎狀，也未載參加資格，屬練習用資料分析題目，不是有評審與獎勵的競賽。",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0661",
@@ -20272,10 +20788,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
+  "status": "skipped",
+  "attempts": 1,
   "record": null,
-  "note": null
+  "note": "此為 AIdea 人工智慧共創平台「練習場」的長期議題，頁面寫明「此議題為長期議題，無時間限制」，以排行榜計分供練習，不是設有期程並頒發名次、獎金或獎狀的競賽。",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0662",
@@ -20431,10 +20948,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
+  "status": "skipped",
+  "attempts": 1,
   "record": null,
-  "note": null
+  "note": "國科會「創新創業激勵計畫」(FITI) 是為期半年的學研創業培訓與選拔計畫：團隊成員須有 50% 以上為可申請國科會專題研究補助計畫之大專院校或研究機構的在校生、畢業一年內畢業生或專職研究人員，且需團員所屬學研機構專任助理教授以上人員推薦，屬大專院校與研究人員的創業計畫。",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0670",
@@ -20450,10 +20968,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
+  "status": "skipped",
+  "attempts": 1,
   "record": null,
-  "note": null
+  "note": "參賽資格限就讀各公私立大專院校在學學生（含研究所），高中職學生不得參加。",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0671",
@@ -20469,10 +20988,16 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-hsmedia-hit-song-writing",
+  "note": "single, checked",
+  "tried": "2026-12-01",
+  "second": {
+   "attempts": 1,
+   "tried": "2026-12-01",
+   "note": "dual"
+  }
  },
  {
   "key": "c0672",
@@ -20488,10 +21013,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
+  "status": "skipped",
+  "attempts": 1,
   "record": null,
-  "note": null
+  "note": "文化部文學創作獎勵是創作補助計畫：申請者提出全新文學作品的計畫書，審核通過後核給創作獎勵金並於一年內執行、結案時繳交收據與成果報告，不是評比作品後頒發名次或獎項的競賽。",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0673",
@@ -20507,10 +21033,17 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-cpra-global-couplet-2",
+  "note": "search found nothing that names this contest and edition",
+  "tried": "2026-12-01",
+  "searched": "2026-12-01",
+  "second": {
+   "attempts": 1,
+   "tried": "2026-12-01",
+   "note": "dual"
+  }
  },
  {
   "key": "c0674",
@@ -20526,10 +21059,16 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-cheer100-tainan-music",
+  "note": "single, checked",
+  "tried": "2026-12-01",
+  "second": {
+   "attempts": 1,
+   "tried": "2026-12-01",
+   "note": "dual"
+  }
  },
  {
   "key": "c0675",
@@ -20545,10 +21084,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
+  "status": "skipped",
+  "attempts": 1,
   "record": null,
-  "note": null
+  "note": "參賽資格限年滿 20 歲以上之影像創作者組隊報名，對象為成人創作者，非高中職學生可參加之競賽。",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0676",
@@ -20564,10 +21104,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
+  "status": "skipped",
+  "attempts": 1,
   "record": null,
-  "note": null
+  "note": "參賽資格限國小4年級至國中7年級在學生及同等學力自學生，高中職學生不能參加。",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0677",
@@ -20583,10 +21124,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
+  "status": "skipped",
+  "attempts": 1,
   "record": null,
-  "note": null
+  "note": "參加資格限開放全球年滿 18 歲之大專院校學生、研究生、開發者及各領域專業人士，高中、高職學生不在參賽對象之列。",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0678",
@@ -20602,10 +21144,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
+  "status": "skipped",
+  "attempts": 1,
   "record": null,
-  "note": null
+  "note": "第八屆「廣達游智盃」創意程式競賽的參賽資格限 115 學年度就讀國小四年級至六年級的學生，高中職學生不能參加。",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0679",
@@ -20621,10 +21164,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
+  "status": "skipped",
+  "attempts": 1,
   "record": null,
-  "note": null
+  "note": "參選對象為具備客家流行音樂創作能力之音樂人或客家流行音樂表演團隊，進駐合作國民小學與師生共創客語歌曲，並非高中職學生可報名參賽的競賽。",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0680",
@@ -20640,15 +21184,32 @@
     "url": "https://bhuntr.com/tw/competitions/98vnlc249q4ydbbtom",
     "role": "announcement",
     "name": "獎金獵人 競賽平台"
+   },
+   {
+    "url": "https://cornsoft.us/",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://cornsoft.us/race.html",
+    "role": "rules",
+    "name": ""
    }
   ],
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-chithink-stock-simulation",
+  "note": "single, unverified",
+  "tried": "2026-12-01",
+  "searched": "2026-12-01",
+  "second": {
+   "attempts": 1,
+   "tried": "2026-12-01",
+   "note": "dual"
+  }
  },
  {
   "key": "c0681",
@@ -20664,10 +21225,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-royal-leeds-music",
+  "note": "single, checked",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0682",
@@ -20683,10 +21245,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-hengshan-calligraphy-award",
+  "note": "single, checked",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0683",
@@ -20702,10 +21265,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
+  "status": "skipped",
+  "attempts": 1,
   "record": null,
-  "note": null
+  "note": "萬丹山第十五屆繪畫比賽的組別只有幼兒組、國小低年級組、國小中年級組、國小高年級組與樂齡組（60歲以上之長者），高中職學生不在參賽對象內。",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0684",
@@ -20721,10 +21285,16 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2027-fab-rising-stars",
+  "note": "single, checked",
+  "tried": "2026-12-01",
+  "second": {
+   "attempts": 1,
+   "tried": "2026-12-01",
+   "note": "dual"
+  }
  },
  {
   "key": "c0685",
@@ -20740,10 +21310,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
+  "status": "skipped",
+  "attempts": 1,
   "record": null,
-  "note": null
+  "note": "報名資格限學生組為大專院校大學部、研究所學生，社會組為高中職以上畢業之個人、團體、公司，在學高中職學生不能報名。",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0686",
@@ -20759,10 +21330,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-sony-story-feathers",
+  "note": "single, checked",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0687",
@@ -20778,10 +21350,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
+  "status": "skipped",
+  "attempts": 1,
   "record": null,
-  "note": null
+  "note": "參賽者須為目前臺灣大專校院之境外生（港澳生、僑生、外籍生、長短期華語生），高中職學生不得參加。",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0688",
@@ -20797,10 +21370,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
+  "status": "skipped",
+  "attempts": 1,
   "record": null,
-  "note": null
+  "note": "參賽對象限全國公私立大專院校及研究生以上的學生，高中職學生不得參加。",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0689",
@@ -20816,10 +21390,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
+  "status": "skipped",
+  "attempts": 1,
   "record": null,
-  "note": null
+  "note": "這是國立臺灣交響樂團依補助作業要點辦理的人才培訓補助甄選：經初賽、複賽、決賽擇優錄取至多 10 名受培訓員，錄取者取得 2028-2029 年參與國際音樂比賽、大師班、音樂營的補助並須配合演出，不頒發名次、獎金或獎狀（獎金獵人頁亦載明「本計畫非頒發獎金獎盃競賽，為人才培訓補助甄選」），屬培訓計畫甄選而非競賽。",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0690",
@@ -20835,10 +21410,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
+  "status": "skipped",
+  "attempts": 1,
   "record": null,
-  "note": null
+  "note": "參賽資格限就讀於臺灣地區之國小學生（中低年級組、中高年級組），高中職學生不能參加，不屬本目錄收錄範圍。",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0691",
@@ -20854,10 +21430,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
+  "status": "skipped",
+  "attempts": 1,
   "record": null,
-  "note": null
+  "note": "參賽資格限國內大專校院系所在學生（含碩士班），高中職學生不得參加。",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0692",
@@ -20873,10 +21450,16 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2027-royal-canin-ai-for-pets",
+  "note": "single, checked",
+  "tried": "2026-12-01",
+  "second": {
+   "attempts": 1,
+   "tried": "2026-12-01",
+   "note": "dual"
+  }
  },
  {
   "key": "c0693",
@@ -20892,10 +21475,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
+  "status": "skipped",
+  "attempts": 1,
   "record": null,
-  "note": null
+  "note": "本競賽參賽資格限全國國民小學在學學生（含 114 學年度應屆畢業將升七年級者），高中職學生不得參加。",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0694",
@@ -20911,10 +21495,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
+  "status": "skipped",
+  "attempts": 1,
   "record": null,
-  "note": null
+  "note": "英國最佳攝影大獎（Best Photography Awards UK）僅限 18 歲以上者報名（獎金獵人頁：「18 歲以上皆可報名」；官網：「welcomes photographers from around the world, aged 18 and above」），屬只供成年人參加的比賽，文件未開放未滿 18 歲的高中職學生報名。",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0695",
@@ -20930,10 +21515,16 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-wgppa-winter",
+  "note": "single, checked",
+  "tried": "2026-12-01",
+  "second": {
+   "attempts": 1,
+   "tried": "2026-12-01",
+   "note": "dual"
+  }
  },
  {
   "key": "c0696",
@@ -20949,10 +21540,16 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2027-blia-sanhao-song-dance",
+  "note": "single, checked",
+  "tried": "2026-12-01",
+  "second": {
+   "attempts": 1,
+   "tried": "2026-12-01",
+   "note": "dual"
+  }
  },
  {
   "key": "c0697",
@@ -20968,10 +21565,17 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-str-humanoid-robot-combat",
+  "note": "search found nothing that names this contest and edition",
+  "tried": "2026-12-01",
+  "searched": "2026-12-01",
+  "second": {
+   "attempts": 1,
+   "tried": "2026-12-01",
+   "note": "single"
+  }
  },
  {
   "key": "c0698",
@@ -20987,10 +21591,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
+  "status": "skipped",
+  "attempts": 1,
   "record": null,
-  "note": null
+  "note": "參賽對象限國民中小學在學學生（分國小組、國中組），高中職學生不得參加；且獎項為達標後電腦抽獎，不經評審。",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0699",
@@ -21006,10 +21611,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
+  "status": "skipped",
+  "attempts": 1,
   "record": null,
-  "note": null
+  "note": "參賽資格限全國大專院校之在校學生（含學士班、碩博士班、在職專班），高中職學生不得參加。",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0700",
@@ -21025,10 +21631,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-cht-gemini-youtube-shorts",
+  "note": "single, checked",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0701",
@@ -21044,10 +21651,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
+  "status": "skipped",
+  "attempts": 1,
   "record": null,
-  "note": null
+  "note": "參加對象限中華民國大專校院（含研究所）115 學年度第一學期正式註冊在學之學生，高中職學生不能參加。",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0702",
@@ -21063,10 +21671,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
+  "status": "skipped",
+  "attempts": 1,
   "record": null,
-  "note": null
+  "note": "參賽辦法限定內地（大陸）及港澳臺、海外高等學校在職青年教師、在讀學生與青年設計師（45 周歲以下），分高校學生組與青年設計師組，高中職學生不在參賽資格內。",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0703",
@@ -21082,10 +21691,16 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-taoyuan-yige-parade",
+  "note": "single, checked",
+  "tried": "2026-12-01",
+  "second": {
+   "attempts": 1,
+   "tried": "2026-12-01",
+   "note": "single"
+  }
  },
  {
   "key": "c0704",
@@ -21101,10 +21716,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
+  "status": "skipped",
+  "attempts": 1,
   "record": null,
-  "note": null
+  "note": "2027 E化系統創意應用競賽限大專校院及研究所在學學生組隊參賽，高中職學生不得報名。",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0705",
@@ -21120,10 +21736,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
+  "status": "skipped",
+  "attempts": 1,
   "record": null,
-  "note": null
+  "note": "參賽資格限全台國一至國三學生，高中職學生不得參加。",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0706",
@@ -21139,10 +21756,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
+  "status": "skipped",
+  "attempts": 1,
   "record": null,
-  "note": null
+  "note": "本競賽參加對象限彰化縣公立國民小學學生與教師，高中職學生不得參加。",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0707",
@@ -21158,10 +21776,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
+  "status": "skipped",
+  "attempts": 1,
   "record": null,
-  "note": null
+  "note": "第十七屆蔣國樑先生古典詩創作獎限報名期間就讀中華民國大專院校之在學學生參加，高中職學生不得參賽。",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0708",
@@ -21177,10 +21796,16 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-jiequn-welding-video",
+  "note": "single, checked",
+  "tried": "2026-12-01",
+  "second": {
+   "attempts": 1,
+   "tried": "2026-12-01",
+   "note": "dual"
+  }
  },
  {
   "key": "c0709",
@@ -21196,10 +21821,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
+  "status": "skipped",
+  "attempts": 1,
   "record": null,
-  "note": null
+  "note": "參賽資格限全國各公私立國民小學 4 至 6 年級在籍學生，高中職學生不得參加。",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0710",
@@ -21215,10 +21841,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
+  "status": "skipped",
+  "attempts": 1,
   "record": null,
-  "note": null
+  "note": "2026第四屆大獅盃Scratch程式競賽的CodePro競賽頁寫明各組「適合國小3-6年級學生」，歷屆參賽資格亦為國小三到六年級，高中職學生不能參加。",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0711",
@@ -21234,10 +21861,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
+  "status": "skipped",
+  "attempts": 1,
   "record": null,
-  "note": null
+  "note": "參賽對象限屏東縣幼兒園、國小及國中學生，高中職學生不得參加。",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0712",
@@ -21253,10 +21881,16 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2027-green-creative-award",
+  "note": "single, checked",
+  "tried": "2026-12-01",
+  "second": {
+   "attempts": 1,
+   "tried": "2026-12-01",
+   "note": "dual"
+  }
  },
  {
   "key": "c0713",
@@ -21272,10 +21906,16 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-wfda-winter",
+  "note": "single, checked",
+  "tried": "2026-12-01",
+  "second": {
+   "attempts": 1,
+   "tried": "2026-12-01",
+   "note": "dual"
+  }
  },
  {
   "key": "c0714",
@@ -21291,10 +21931,17 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2027-pulima-art-award",
+  "note": "search found nothing that names this contest and edition",
+  "tried": "2026-12-01",
+  "searched": "2026-12-01",
+  "second": {
+   "attempts": 1,
+   "tried": "2026-12-01",
+   "note": "dual"
+  }
  },
  {
   "key": "c0715",
@@ -21310,10 +21957,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
+  "status": "skipped",
+  "attempts": 1,
   "record": null,
-  "note": null
+  "note": "參賽資格限中華民國境內大專校院大學及碩、博士生且需滿 18 歲，高中職學生不得參加。",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0716",
@@ -21329,10 +21977,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
+  "status": "skipped",
+  "attempts": 1,
   "record": null,
-  "note": null
+  "note": "此為 LINE Creators Market「Garena 傳說對決」貼圖特輯活動：創作者製作貼圖送審，通過審核即上架販售並依授權方分潤，不評審作品、不排名次，也不頒發獎項或獎狀。",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0717",
@@ -21348,10 +21997,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
+  "status": "skipped",
+  "attempts": 1,
   "record": null,
-  "note": null
+  "note": "參賽資格限彰化、南投、雲林、嘉義縣市國小一至六年級學生，高中職學生不能參加。",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0718",
@@ -21367,10 +22017,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-ntbsa-tax-music-season",
+  "note": "single, checked",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0719",
@@ -21381,15 +22032,22 @@
     "url": "https://bhuntr.com/tw/competitions/o7zga5bjsid2ea0x1p",
     "role": "announcement",
     "name": "獎金獵人 競賽平台"
+   },
+   {
+    "url": "https://web.archive.org/web/20261012022732/https://www.fadauk.com/zh",
+    "role": "rules",
+    "name": ""
    }
   ],
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-fada-future-art-design",
+  "note": "single, checked",
+  "tried": "2026-12-01",
+  "searched": "2026-12-01"
  },
  {
   "key": "c0720",
@@ -21405,10 +22063,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
+  "status": "skipped",
+  "attempts": 1,
   "record": null,
-  "note": null
+  "note": "主辦單位參賽辦法限國內各大專院校在籍學生及應屆畢業生參加，高中職學生不得參賽。",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0721",
@@ -21424,10 +22083,16 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-wang-yuanlin-art-award",
+  "note": "single, checked",
+  "tried": "2026-12-01",
+  "second": {
+   "attempts": 1,
+   "tried": "2026-12-01",
+   "note": "dual"
+  }
  },
  {
   "key": "c0722",
@@ -21443,10 +22108,16 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-shilin-chrysanthemum-photo",
+  "note": "single, checked",
+  "tried": "2026-12-01",
+  "second": {
+   "attempts": 1,
+   "tried": "2026-12-01",
+   "note": "dual"
+  }
  },
  {
   "key": "c0723",
@@ -21462,10 +22133,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
+  "status": "skipped",
+  "attempts": 1,
   "record": null,
-  "note": null
+  "note": "本競賽限全國大專院校在學學士生組隊參賽，高中職學生不得報名，不屬本目錄收錄範圍。",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0724",
@@ -21481,10 +22153,16 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-world-original-arts-awards",
+  "note": "single, checked",
+  "tried": "2026-12-01",
+  "second": {
+   "attempts": 1,
+   "tried": "2026-12-01",
+   "note": "disputed"
+  }
  },
  {
   "key": "c0725",
@@ -21505,10 +22183,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
+  "status": "skipped",
+  "attempts": 1,
   "record": null,
-  "note": null
+  "note": "參加對象限全國各公私立國中7、8、9年級在學學生，高中職學生不能參加。",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0726",
@@ -21524,10 +22203,16 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-penghu-rotary-calligraphy",
+  "note": "single, checked",
+  "tried": "2026-12-01",
+  "second": {
+   "attempts": 1,
+   "tried": "2026-12-01",
+   "note": "disputed"
+  }
  },
  {
   "key": "c0727",
@@ -21568,15 +22253,46 @@
     "url": "https://bhuntr.com/tw/competitions/quqfq8d1e0n9oj90uu",
     "role": "announcement",
     "name": "獎金獵人 競賽平台"
+   },
+   {
+    "url": "https://www.cksh.tp.edu.tw/news/%e3%80%90%e8%bd%89%e7%9f%a5%e3%80%91-%e5%9c%8b%e7%ab%8b%e6%94%bf%e6%b2%bb%e5%a4%a7%e5%ad%b8%e8%be%a6%e7%90%86%e3%80%8c115%e5%ad%b8%e5%b9%b4%e5%ba%a6%e5%85%a8%e5%9c%8b%e4%ba%ba%e6%96%87%e7%a4%be/",
+    "role": "announcement",
+    "name": "成功高中 活動競賽"
+   },
+   {
+    "url": "https://dlsh.tc.edu.tw/p/406-1068-654570,r2145.php",
+    "role": "announcement",
+    "name": "大里高中 校外活動與競賽"
+   },
+   {
+    "url": "https://www.hgsh.hc.edu.tw/news/115%e5%ad%b8%e5%b9%b4%e5%ba%a6%e5%85%a8%e5%9c%8b%e4%ba%ba%e6%96%87%e7%a4%be%e6%9c%83%e6%b0%b8%e7%ba%8c%e8%a1%8c%e5%8b%95%e5%89%b5%e6%96%b0%e6%87%89%e7%94%a8%e7%ab%b6%e8%b3%bd/",
+    "role": "announcement",
+    "name": "新竹女中 活動研習"
+   },
+   {
+    "url": "https://www.mlaivs.mlc.edu.tw/ischool/public/news_view/show.php?nid=27283",
+    "role": "announcement",
+    "name": "苗栗農工 處室公告"
+   },
+   {
+    "url": "https://www.nknush.kh.edu.tw/announcement/high-school-news/23942/%e7%ab%b6%e8%b3%bd115%e5%ad%b8%e5%b9%b4%e5%ba%a6%e5%85%a8%e5%9c%8b%e4%ba%ba%e6%96%87%e7%a4%be%e6%9c%83%e6%b0%b8%e7%ba%8c%e8%a1%8c%e5%8b%95%e5%89%b5%e6%96%b0%e6%87%89%e7%94%a8%e7%ab%b6%e8%b3%bd/",
+    "role": "announcement",
+    "name": "高師大附中 校外競賽與活動"
    }
   ],
   "seen_in": "discover",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-11-30",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "last_seen": "2026-12-01",
+  "status": "done",
+  "attempts": 1,
+  "record": "2027-nccu-sihs",
+  "note": "single, checked",
+  "tried": "2026-12-01",
+  "second": {
+   "attempts": 1,
+   "tried": "2026-12-01",
+   "note": "dual"
+  }
  },
  {
   "key": "c0728",
@@ -21592,10 +22308,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
+  "status": "skipped",
+  "attempts": 1,
   "record": null,
-  "note": null
+  "note": "參賽資格限全國公私立國中在籍學生，組員皆須為國中學生，高中職學生不得參加。",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0729",
@@ -21611,10 +22328,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
+  "status": "skipped",
+  "attempts": 1,
   "record": null,
-  "note": null
+  "note": "本競賽徵求大專青年與社會專業人士提案；個人參賽須滿18歲、具完全行為能力，團體限大專校院或法人、團體，未開放高中職學生參賽，屬限大專生與成人之競賽。",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0730",
@@ -21630,10 +22348,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
+  "status": "skipped",
+  "attempts": 1,
   "record": null,
-  "note": null
+  "note": "CareerOS「好友同行計畫」是邀請好友註冊網站的推薦活動，依邀請人數發放方案使用權，沒有作品評審；參加資格為年滿 18 歲、持有 CareerOS 會員帳號者，不是本目錄收錄的競賽。",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0731",
@@ -21649,10 +22368,16 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2027-yjs-creative-painting",
+  "note": "single, checked",
+  "tried": "2026-12-01",
+  "second": {
+   "attempts": 1,
+   "tried": "2026-12-01",
+   "note": "dual"
+  }
  },
  {
   "key": "c0732",
@@ -21668,10 +22393,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
+  "status": "skipped",
+  "attempts": 1,
   "record": null,
-  "note": null
+  "note": "116年度貓咪盃競賽僅限全國公私立國小、國中在學學生參賽，分國小動畫AI互動組、國小遊戲AI互動組、國中生活AI互動組、國中AI智慧生活組，高中職學生不得參加。",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0733",
@@ -21687,10 +22413,16 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-neimen-creative-songjiang",
+  "note": "single, checked",
+  "tried": "2026-12-01",
+  "second": {
+   "attempts": 1,
+   "tried": "2026-12-01",
+   "note": "dual"
+  }
  },
  {
   "key": "c0734",
@@ -21706,10 +22438,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
+  "status": "skipped",
+  "attempts": 1,
   "record": null,
-  "note": null
+  "note": "第27屆旺宏金矽獎僅限臺灣地區大專院校全職在學學生（含五專部專四、專五及研究所）報名，高中職學生不得參賽。",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0735",
@@ -21725,10 +22458,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
+  "status": "skipped",
+  "attempts": 1,
   "record": null,
-  "note": null
+  "note": "參加資格限全國幼稚園及國民小學學生（含同等學歷/自學生），高中職學生不得參加。",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0736",
@@ -21744,10 +22478,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
+  "status": "skipped",
+  "attempts": 1,
   "record": null,
-  "note": null
+  "note": "金龍旅遊季刊的長期讀者投稿徵稿，稿件一經刊用即付稿酬一千元及當期季刊，屬刊物徵稿而非評選競賽，不設名次、獎項或獎狀。",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0737",
@@ -21763,10 +22498,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
+  "status": "skipped",
+  "attempts": 1,
   "record": null,
-  "note": null
+  "note": "這是 LINE Creators Market 的羊年賀歲貼圖販售特輯：符合條件的全新貼圖通過審核後於貼圖小舖橫幅刊載促銷，作品不經評審，也不頒發名次、獎金或獎狀，不屬於競賽。",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0738",
@@ -21782,10 +22518,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
+  "status": "skipped",
+  "attempts": 1,
   "record": null,
-  "note": null
+  "note": "參賽資格限「年滿 18 歲之消費者、設計師」，即僅限成年人參加，並須以已使用 PACIFIC 產品之實景照片在個人 Instagram 投稿，屬品牌社群徵件活動，非開放高中職學生參加之競賽。",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0739",
@@ -21796,15 +22533,22 @@
     "url": "https://bhuntr.com/tw/competitions/zjy0h6mr12nvt8ijox",
     "role": "announcement",
     "name": "獎金獵人 競賽平台"
+   },
+   {
+    "url": "https://www.cyc.edu.tw/modules/tadnews/index.php?op=tufdl&files_sn=83234&fn=第一屆仲海獅子盃全國書法比賽辦法.pdf",
+    "role": "rules",
+    "name": ""
    }
   ],
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-lions-zhonghai-calligraphy",
+  "note": "single, checked",
+  "tried": "2026-12-01",
+  "searched": "2026-12-01"
  },
  {
   "key": "c0740",
@@ -21820,10 +22564,12 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-ntsec-science-demo",
+  "note": "single, checked",
+  "tried": "2026-12-01",
+  "joined": true
  },
  {
   "key": "c0741",
@@ -21844,10 +22590,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-ccce-techart-esports",
+  "note": "single, checked",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0742",
@@ -21863,10 +22610,12 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
+  "status": "given_up",
+  "attempts": 1,
   "record": null,
-  "note": null
+  "note": "search found nothing that names this contest and edition",
+  "tried": "2026-12-01",
+  "searched": "2026-12-01"
  },
  {
   "key": "c0743",
@@ -21882,10 +22631,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
+  "status": "skipped",
+  "attempts": 1,
   "record": null,
-  "note": null
+  "note": "參賽對象為國中小學生，高中職學生不得參加。",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0744",
@@ -21901,10 +22651,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
+  "status": "skipped",
+  "attempts": 1,
   "record": null,
-  "note": null
+  "note": "簡章所定參賽對象為全國公私立大專校院在學學生（含大學部、碩士班及五專在學學生），高中、高職學生不得參加，屬大專生競賽。",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0745",
@@ -21920,10 +22671,12 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-moc-youth-comics-award",
+  "note": "joined 2026-moc-youth-comics-award; its reading kept (checked)",
+  "tried": "2026-12-01",
+  "joined": true
  },
  {
   "key": "c0746",
@@ -21939,10 +22692,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-taoyuan-minnan-culture-painting",
+  "note": "single, checked",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0747",
@@ -21958,10 +22712,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-senao-documentary-awards",
+  "note": "single, checked",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0748",
@@ -21977,10 +22732,16 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2027-taoyuan-xinsanmei-video",
+  "note": "single, checked",
+  "tried": "2026-12-01",
+  "second": {
+   "attempts": 1,
+   "tried": "2026-12-01",
+   "note": "dual"
+  }
  },
  {
   "key": "c0749",
@@ -21996,10 +22757,16 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-geography-olympiad",
+  "note": "single, checked",
+  "tried": "2026-12-01",
+  "second": {
+   "attempts": 2,
+   "tried": "2026-12-01",
+   "note": "dual"
+  }
  },
  {
   "key": "c0750",
@@ -22015,10 +22782,12 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-chihlee-trade-ecommerce-quiz",
+  "note": "joined 2026-chihlee-trade-ecommerce-quiz; its reading kept (checked)",
+  "tried": "2026-12-01",
+  "joined": true
  },
  {
   "key": "c0751",
@@ -22034,10 +22803,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-renhai-calligraphy",
+  "note": "single, checked",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0752",
@@ -22195,10 +22965,16 @@
   "seen_in": "discover",
   "first_seen": "2026-11-25",
   "last_seen": "2026-11-25",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2027-ntpc-ai-startup",
+  "note": "single, checked",
+  "tried": "2026-12-01",
+  "second": {
+   "attempts": 1,
+   "tried": "2026-12-01",
+   "note": "dual"
+  }
  },
  {
   "key": "c0756",
@@ -22224,10 +23000,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-25",
   "last_seen": "2026-11-30",
-  "status": "new",
-  "attempts": 0,
+  "status": "skipped",
+  "attempts": 1,
   "record": null,
-  "note": null
+  "note": "這是國立臺灣藝術教育館的補助徵選：學校為學生藝團申請展演或赴國外競賽交流的經費，獲選學校每案獲補助新臺幣10萬至30萬元為上限，屬經費補助計畫，不頒發名次、獎項或獎狀，不是競賽。",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0757",
@@ -22267,13 +23044,33 @@
   "attempts": 1,
   "record": "2026-taipei-lantern-festival-school-lantern",
   "note": "single, checked",
-  "tried": "2026-11-30"
+  "tried": "2026-11-30",
+  "second": {
+   "attempts": 1,
+   "tried": "2026-12-01",
+   "note": "dual"
+  }
  },
  {
   "key": "c0758",
   "title": "2027葉總繪盃全國高中職電腦繪圖競賽之未來之星",
   "deadline": "2027-03-18",
   "urls": [
+   {
+    "url": "https://cg.dyu.edu.tw/",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/28840/%E3%80%8C2027%E8%91%89%E7%B8%BD%E7%B9%AA%E7%9B%83%E5%85%A8%E5%9C%8B%E9%AB%98%E4%B8%AD%E8%81%B7%E9%9B%BB%E8%85%A6%E7%B9%AA%E5%9C%96%E7%AB%B6%E8%B3%BD%E4%B9%8B%E6%9C%AA%E4%BE%86%E4%B9%8B%E6%98%9F%E3%80%8D%E7%AB%B6%E8%B3%BD%E5%85%AC%E6%96%87.pdf",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/28840/%E3%80%8C2027%E8%91%89%E7%B8%BD%E7%B9%AA%E7%9B%83%E5%85%A8%E5%9C%8B%E9%AB%98%E4%B8%AD%E8%81%B7%E9%9B%BB%E8%85%A6%E7%B9%AA%E5%9C%96%E7%AB%B6%E8%B3%BD%E4%B9%8B%E6%9C%AA%E4%BE%86%E4%B9%8B%E6%98%9F%E3%80%8D%E7%AB%B6%E8%B3%BD%E6%B5%B7%E5%A0%B1.pdf",
+    "role": "rules",
+    "name": ""
+   },
    {
     "url": "https://www.ttsh.tp.edu.tw/news/%e5%a4%a7%e8%91%89%e5%a4%a7%e5%ad%b8%e8%88%89%e8%be%a6%e3%80%8c2027%e8%91%89%e7%b8%bd%e7%b9%aa%e7%9b%83%e5%85%a8%e5%9c%8b%e9%ab%98%e4%b8%ad%e8%81%b7%e9%9b%bb%e8%85%a6%e7%b9%aa%e5%9c%96%e7%ab%b6/",
     "role": "announcement",
@@ -22312,10 +23109,11 @@
   "attempts": 1,
   "record": "2027-dyu-cg-future-star",
   "note": "single, checked",
-  "tried": "2026-11-26",
+  "tried": "2026-12-01",
+  "change": "3fc3c8377eef2fd7",
   "second": {
    "attempts": 1,
-   "tried": "2026-11-26",
+   "tried": "2026-12-01",
    "note": "dual"
   }
  },
@@ -22333,10 +23131,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-25",
   "last_seen": "2026-11-25",
-  "status": "new",
-  "attempts": 0,
+  "status": "skipped",
+  "attempts": 1,
   "record": null,
-  "note": null
+  "note": "這是中壢高商辦理的人權教育系列活動（影集賞析、紀錄片放映與座談、讀劇演出、行動展覽、書展、講座），只需報名參加，沒有作品評審，也不頒名次、獎項或獎狀，不是競賽。",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0760",
@@ -22371,7 +23170,13 @@
   "attempts": 1,
   "record": "2026-national-skills-south-57",
   "note": "single, checked",
-  "tried": "2026-11-30"
+  "tried": "2026-12-01",
+  "change": "359c4807754760fb",
+  "second": {
+   "attempts": 1,
+   "tried": "2026-12-01",
+   "note": "dual"
+  }
  },
  {
   "key": "c0761",
@@ -22387,10 +23192,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-25",
   "last_seen": "2026-11-25",
-  "status": "new",
-  "attempts": 0,
+  "status": "skipped",
+  "attempts": 1,
   "record": null,
-  "note": null
+  "note": "鶯歌工商校內國語文競賽，參賽者為該校各班學生，僅限一校學生參加，不在收錄範圍。",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0762",
@@ -22406,10 +23212,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-25",
   "last_seen": "2026-11-25",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-pt-mini-ted-talks",
+  "note": "single, checked",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0763",
@@ -22425,10 +23232,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-25",
   "last_seen": "2026-11-25",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-chihlee-sustainability-dna-shorts",
+  "note": "single, checked",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0764",
@@ -22444,10 +23252,16 @@
   "seen_in": "discover",
   "first_seen": "2026-11-25",
   "last_seen": "2026-11-25",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-yunlin-magistrate-cup-pen-calligraphy",
+  "note": "single, checked",
+  "tried": "2026-12-01",
+  "second": {
+   "attempts": 1,
+   "tried": "2026-12-01",
+   "note": "dual"
+  }
  },
  {
   "key": "c0765",
@@ -22458,15 +23272,22 @@
     "url": "https://www.tlsh.ylc.edu.tw/2026/10/21/68310/",
     "role": "announcement",
     "name": "斗六高中 營隊研習競賽"
+   },
+   {
+    "url": "https://www.dsm.kh.edu.tw/upload/315/101_47691/1016%20%E7%AC%AC%E5%8D%81%E4%B9%9D%E5%B1%86%E5%8F%B0%E7%A9%8D%E9%9B%BB%E9%9D%92%E5%B9%B4%E6%9B%B8%E6%B3%95%E6%9A%A8%E7%AF%86%E5%88%BB%E5%A4%A7%E8%B3%9E.pdf",
+    "role": "rules",
+    "name": ""
    }
   ],
   "seen_in": "discover",
   "first_seen": "2026-11-25",
   "last_seen": "2026-11-25",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-tsmc-calligraphy-seal-carving",
+  "note": "single, checked",
+  "tried": "2026-12-01",
+  "searched": "2026-12-01"
  },
  {
   "key": "c0766",
@@ -22482,10 +23303,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-25",
   "last_seen": "2026-11-25",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-apmo-preliminary",
+  "note": "single, checked",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0767",
@@ -22501,10 +23323,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-25",
   "last_seen": "2026-11-25",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-nkust-ocean-culture-photo",
+  "note": "single, checked",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0768",
@@ -22520,10 +23343,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-25",
   "last_seen": "2026-11-25",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-thu-mission-mars",
+  "note": "single, checked",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0769",
@@ -22534,15 +23358,27 @@
     "url": "https://www.hssh.tp.edu.tw/p/405-1000-52293,c540.php",
     "role": "announcement",
     "name": "西松高中 校外競賽公告"
+   },
+   {
+    "url": "https://lbm.hdut.edu.tw/2026/09/17/2026%e5%85%a8%e5%9c%8b%e8%87%aa%e8%a1%8c%e8%bb%8a%e9%81%8a%e7%a8%8b%e8%a6%8f%e5%8a%83%e8%a8%ad%e8%a8%88%e7%ab%b6%e8%b3%bd/",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://lbm.hdut.edu.tw/wp-content/uploads/2026/09/2026全國自行車遊程規劃設計競賽簡章.pdf",
+    "role": "rules",
+    "name": ""
    }
   ],
   "seen_in": "discover",
   "first_seen": "2026-11-25",
   "last_seen": "2026-11-25",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-hdut-cycling-itinerary-design",
+  "note": "single, checked",
+  "tried": "2026-12-01",
+  "searched": "2026-12-01"
  },
  {
   "key": "c0770",
@@ -22558,10 +23394,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-25",
   "last_seen": "2026-11-25",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-ntnu-goo-siu-le-taigi",
+  "note": "single, checked",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0771",
@@ -22577,10 +23414,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-25",
   "last_seen": "2026-11-25",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-hwu-tea-cup-startup",
+  "note": "single, checked",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0772",
@@ -22596,10 +23434,12 @@
   "seen_in": "discover",
   "first_seen": "2026-11-25",
   "last_seen": "2026-11-25",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-cute-ai-cross-domain",
+  "note": "joined 2026-cute-ai-cross-domain; its reading kept (checked)",
+  "tried": "2026-12-01",
+  "joined": true
  },
  {
   "key": "c0773",
@@ -22615,10 +23455,12 @@
   "seen_in": "discover",
   "first_seen": "2026-11-25",
   "last_seen": "2026-11-25",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-hgapms-classical-poetry-ai-song",
+  "note": "joined 2026-hgapms-classical-poetry-ai-song; its reading kept (checked)",
+  "tried": "2026-12-01",
+  "joined": true
  },
  {
   "key": "c0774",
@@ -22634,10 +23476,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-25",
   "last_seen": "2026-11-25",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-stpi-win-the-pride",
+  "note": "single, checked",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0775",
@@ -22653,10 +23496,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-25",
   "last_seen": "2026-11-25",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-ndhu-youth-literary-translation",
+  "note": "single, checked",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0776",
@@ -22672,10 +23516,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-25",
   "last_seen": "2026-11-25",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-taishin-youth-volunteer-award",
+  "note": "single, checked",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0777",
@@ -22696,10 +23541,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-25",
   "last_seen": "2026-11-25",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-pccu-world-presentation",
+  "note": "single, checked",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0778",
@@ -22715,10 +23561,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-25",
   "last_seen": "2026-11-25",
-  "status": "new",
-  "attempts": 0,
+  "status": "skipped",
+  "attempts": 1,
   "record": null,
-  "note": null
+  "note": "文件所載為「第十三屆來自亞洲的設計力量」國際設計研討會暨工作坊，屬研討會與工作坊，學員全程參與獲頒研習證書，無評審名次、獎項或得獎證書，不是競賽。",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0779",
@@ -22734,10 +23581,16 @@
   "seen_in": "discover",
   "first_seen": "2026-11-25",
   "last_seen": "2026-11-25",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-nutn-ai-project",
+  "note": "single, checked",
+  "tried": "2026-12-01",
+  "second": {
+   "attempts": 1,
+   "tried": "2026-12-01",
+   "note": "dual"
+  }
  },
  {
   "key": "c0780",
@@ -22753,10 +23606,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-25",
   "last_seen": "2026-11-25",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-adl-ai-teaching-learning-conference",
+  "note": "single, checked",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0781",
@@ -22772,10 +23626,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-25",
   "last_seen": "2026-11-25",
-  "status": "new",
-  "attempts": 0,
+  "status": "skipped",
+  "attempts": 1,
   "record": null,
-  "note": null
+  "note": "國立彰化高級中學校內活動，僅供該校高一、二學生組隊參加（報名須登入彰中帳號，於校內會議廳舉行），屬單一學校學生限定之競賽，不在收錄範圍。",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0782",
@@ -22791,10 +23646,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-25",
   "last_seen": "2026-11-25",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2025-changhua-rotary-english-speech",
+  "note": "single, checked",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0783",
@@ -22810,10 +23666,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-25",
   "last_seen": "2026-11-25",
-  "status": "new",
-  "attempts": 0,
+  "status": "skipped",
+  "attempts": 1,
   "record": null,
-  "note": null
+  "note": "學生組限年滿十八歲之國內大專校院日間部在學學生（含五專），社會組限廚具櫥櫃公會會員業者，高中職學生不得參賽。",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0784",
@@ -22829,10 +23686,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-25",
   "last_seen": "2026-11-25",
-  "status": "new",
-  "attempts": 0,
+  "status": "skipped",
+  "attempts": 1,
   "record": null,
-  "note": null
+  "note": "這是加沃文行為聯合展覽遴選藝術家的展覽徵件，申請資格為年滿 20 歲之個人，高中職學生不在其列，且入選者參展，不頒名次、獎金或獎狀。",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0785",
@@ -22848,10 +23706,16 @@
   "seen_in": "discover",
   "first_seen": "2026-11-25",
   "last_seen": "2026-11-25",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2027-ifa-fashion-aesthetics",
+  "note": "single, checked",
+  "tried": "2026-12-01",
+  "second": {
+   "attempts": 1,
+   "tried": "2026-12-01",
+   "note": "dual"
+  }
  },
  {
   "key": "c0786",
@@ -22872,10 +23736,12 @@
   "seen_in": "discover",
   "first_seen": "2026-11-25",
   "last_seen": "2026-11-30",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-phyedu-science-measurement",
+  "note": "joined 2026-phyedu-science-measurement; its reading kept (checked)",
+  "tried": "2026-12-01",
+  "joined": true
  },
  {
   "key": "c0787",
@@ -22891,10 +23757,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-26",
   "last_seen": "2026-11-26",
-  "status": "new",
-  "attempts": 0,
+  "status": "skipped",
+  "attempts": 1,
   "record": null,
-  "note": null
+  "note": "文件為「教育部文藝創作獎」得獎作品發表暨分享會（三區講座活動）的公告，說明分享會主題、時間與地點，並非徵件或比賽簡章；另一份文件為學校內部控制聲明書，與競賽無關。",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0788",
@@ -22910,10 +23777,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-26",
   "last_seen": "2026-11-26",
-  "status": "new",
-  "attempts": 0,
+  "status": "skipped",
+  "attempts": 1,
   "record": null,
-  "note": null
+  "note": "「武營大圖鑑」是衛武營與 PaGamO 合作的藝術學習遊戲任務，文件只列任務期程，未提及評選、名次、獎項或獎狀，不是競賽。",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0789",
@@ -22934,10 +23802,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-26",
   "last_seen": "2026-11-30",
-  "status": "new",
-  "attempts": 0,
+  "status": "skipped",
+  "attempts": 1,
   "record": null,
-  "note": null
+  "note": "國立教育廣播電臺「116年麥寶電波－廣播親近校園計畫」是學校申請廣播課程（到校或線上授課）及到校錄音體驗活動的計畫，不評審作品，也不頒名次、獎項或獎狀，不是競賽。",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0790",
@@ -22953,10 +23822,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-26",
   "last_seen": "2026-11-26",
-  "status": "new",
-  "attempts": 0,
+  "status": "skipped",
+  "attempts": 1,
   "record": null,
-  "note": null
+  "note": "參賽資格限現就讀新北市各公私立國民小學之學生（甲組國小一~三年級、乙組國小四~六年級），高中職學生不得參加。",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0791",
@@ -22992,15 +23862,51 @@
     "url": "https://www.ttsh.tp.edu.tw/news/%e3%80%8c2027%e5%b9%b4%e6%ad%90%e6%b4%b2%e5%a5%b3%e5%ad%90%e8%b3%87%e8%a8%8a%e5%a5%a7%e6%9e%97%e5%8c%b9%e4%ba%9e%e7%ab%b6%e8%b3%bd%e9%81%b8%e8%a8%93%e7%87%9f%e3%80%8d%e5%88%9d%e9%81%b8/",
     "role": "announcement",
     "name": "大同高中 學生競賽活動"
+   },
+   {
+    "url": "https://www.tlsh.ylc.edu.tw/2026/12/01/69645/",
+    "role": "announcement",
+    "name": "斗六高中 營隊研習競賽"
+   },
+   {
+    "url": "https://www.fg.tp.edu.tw/news/%e3%80%90%e7%ab%b6%e8%b3%bd%e8%a8%8a%e6%81%af%e3%80%912027%e5%b9%b4%e6%ad%90%e6%b4%b2%e5%a5%b3%e5%ad%90%e8%b3%87%e8%a8%8a%e5%a5%a7%e6%9e%97%e5%8c%b9%e4%ba%9e%e7%ab%b6%e8%b3%bd%e9%81%b8%e8%a8%93/",
+    "role": "announcement",
+    "name": "北一女中 最新消息"
+   },
+   {
+    "url": "https://www.ksvs.kh.edu.tw/v4/cpsub/article.php?id=12805",
+    "role": "announcement",
+    "name": "高雄高工 競賽公告"
+   },
+   {
+    "url": "https://www.pshs.ntct.edu.tw/ischool/public/news_view/show.php?nid=34202",
+    "role": "announcement",
+    "name": "暨大附中 學生研習與競賽活動"
+   },
+   {
+    "url": "https://www.tngs.tn.edu.tw/2026/11/30/2027%e5%b9%b4%e6%ad%90%e6%b4%b2%e5%a5%b3%e5%ad%90%e8%b3%87%e8%a8%8a%e5%a5%a7%e6%9e%97%e5%8c%b9%e4%ba%9e%e7%ab%b6%e8%b3%bd%e9%81%b8%e8%a8%93%e7%87%9f/",
+    "role": "announcement",
+    "name": "臺南女中 學生競賽"
+   },
+   {
+    "url": "https://www.hgsh.hc.edu.tw/news/2027%e5%b9%b4%e6%ad%90%e6%b4%b2%e5%a5%b3%e5%ad%90%e8%b3%87%e8%a8%8a%e5%a5%a7%e6%9e%97%e5%8c%b9%e4%ba%9e%e7%ab%b6%e8%b3%bdegoi%e5%88%9d%e9%81%b8-%e6%a0%a1%e5%85%a7%e5%9c%98%e9%ab%94%e5%a0%b1%e5%90%8d/",
+    "role": "announcement",
+    "name": "新竹女中 活動研習"
    }
   ],
   "seen_in": "discover",
   "first_seen": "2026-11-30",
-  "last_seen": "2026-11-30",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "last_seen": "2026-12-01",
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-egoi-tgoi-preliminary",
+  "note": "single, checked",
+  "tried": "2026-12-01",
+  "second": {
+   "attempts": 2,
+   "tried": "2026-12-01",
+   "note": "dual"
+  }
  },
  {
   "key": "c0792",
@@ -23016,15 +23922,22 @@
     "url": "https://sci-me.k12ea.gov.tw/Contest/ContestView?cont_id=11860",
     "role": "announcement",
     "name": "全國技藝競賽資訊平臺 商業類"
+   },
+   {
+    "url": "https://sci-me.k12ea.gov.tw/Contest/ContestView?cont_id=11865",
+    "role": "announcement",
+    "name": "全國技藝競賽資訊平臺 商業類"
    }
   ],
   "seen_in": "discover",
   "first_seen": "2026-11-30",
-  "last_seen": "2026-11-30",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "last_seen": "2026-12-01",
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-national-hs-commercial-skills",
+  "note": "joined 2026-national-hs-commercial-skills; its reading kept (checked)",
+  "tried": "2026-12-01",
+  "joined": true
  },
  {
   "key": "c0793",
@@ -23035,15 +23948,26 @@
     "url": "https://www.pshs.ntct.edu.tw/ischool/public/news_view/show.php?nid=34189",
     "role": "announcement",
     "name": "暨大附中 學生研習與競賽活動"
+   },
+   {
+    "url": "https://dlsh.tc.edu.tw/p/406-1068-654349,r2145.php",
+    "role": "announcement",
+    "name": "大里高中 校外活動與競賽"
    }
   ],
   "seen_in": "discover",
   "first_seen": "2026-11-30",
-  "last_seen": "2026-11-30",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "last_seen": "2026-12-01",
+  "status": "done",
+  "attempts": 1,
+  "record": "2027-nobel-master-invention-expo",
+  "note": "single, checked",
+  "tried": "2026-12-01",
+  "second": {
+   "attempts": 1,
+   "tried": "2026-12-01",
+   "note": "single"
+  }
  },
  {
   "key": "c0794",
@@ -23059,10 +23983,16 @@
   "seen_in": "discover",
   "first_seen": "2026-11-30",
   "last_seen": "2026-11-30",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2027-taichung-world-greenmech",
+  "note": "single, checked",
+  "tried": "2026-12-01",
+  "second": {
+   "attempts": 1,
+   "tried": "2026-12-01",
+   "note": "dual"
+  }
  },
  {
   "key": "c0795",
@@ -23078,10 +24008,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-30",
   "last_seen": "2026-11-30",
-  "status": "new",
-  "attempts": 0,
+  "status": "skipped",
+  "attempts": 1,
   "record": null,
-  "note": null
+  "note": "這是教育部青年發展署「青年百億海外圓夢基金計畫」海外翱翔組的海外見習申請（MJ-2-1 共創未來新視界，赴美國舊金山蹲點17天，經費補助），屬海外見習與交流計畫，不評比作品，也不頒發名次、獎項或獎狀，不是競賽。",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0796",
@@ -23097,10 +24028,16 @@
   "seen_in": "discover",
   "first_seen": "2026-11-30",
   "last_seen": "2026-11-30",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2027-tianwen-calligraphy-sketch",
+  "note": "single, checked",
+  "tried": "2026-12-01",
+  "second": {
+   "attempts": 1,
+   "tried": "2026-12-01",
+   "note": "disputed"
+  }
  },
  {
   "key": "c0797",
@@ -23116,10 +24053,12 @@
   "seen_in": "discover",
   "first_seen": "2026-11-30",
   "last_seen": "2026-11-30",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2027-ukmt-imc",
+  "note": "joined 2027-ukmt-imc; its reading kept (verified)",
+  "tried": "2026-12-01",
+  "joined": true
  },
  {
   "key": "c0798",
@@ -23135,10 +24074,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-30",
   "last_seen": "2026-11-30",
-  "status": "new",
-  "attempts": 0,
+  "status": "skipped",
+  "attempts": 1,
   "record": null,
-  "note": null
+  "note": "全美中學數學分級能力測驗屬能力測驗，唯一文件為彰化高中校內報名公告，僅載報名費與測驗日期，未載評審、名次、獎項或證書。",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0799",
@@ -23154,10 +24094,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-30",
   "last_seen": "2026-11-30",
-  "status": "new",
-  "attempts": 0,
+  "status": "skipped",
+  "attempts": 1,
   "record": null,
-  "note": null
+  "note": "此為臺灣博物館文教基金會徵選空間策展提案、入選者領取執行經費的計畫，申請對象為國內新銳建築師事務所、空間設計工作室、大專院校師生團隊與跨領域團隊，高中職學生不在申請對象內。",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0800",
@@ -23173,10 +24114,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-30",
   "last_seen": "2026-11-30",
-  "status": "new",
-  "attempts": 0,
+  "status": "skipped",
+  "attempts": 1,
   "record": null,
-  "note": null
+  "note": "參賽資格限大專院校二年級以上學生（含研究生）或 2026 年應屆畢業生，高中職學生不能報名。",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0801",
@@ -23192,10 +24134,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-30",
   "last_seen": "2026-11-30",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-haydn-young-musician-winter",
+  "note": "single, checked",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0802",
@@ -23211,10 +24154,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-30",
   "last_seen": "2026-11-30",
-  "status": "new",
-  "attempts": 0,
+  "status": "skipped",
+  "attempts": 1,
   "record": null,
-  "note": null
+  "note": "2027年第九屆ASSET永續典範獎的參選資格為依法設立登記之企業或各類法人機構（上市櫃公司、非上市櫃公司、非營利組織、社會企業），高中職學生不能報名，不屬收錄範圍。",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0803",
@@ -23230,10 +24174,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-30",
   "last_seen": "2026-11-30",
-  "status": "new",
-  "attempts": 0,
+  "status": "skipped",
+  "attempts": 1,
   "record": null,
-  "note": null
+  "note": "此為彰化縣政府對已上市文創商品的認證徵選，報名限於依法在彰化縣設立或立案的公司行號、法人、團體與個人工作室，高中職學生不能報名。",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0804",
@@ -23249,10 +24194,11 @@
   "seen_in": "discover",
   "first_seen": "2026-11-30",
   "last_seen": "2026-11-30",
-  "status": "new",
-  "attempts": 0,
+  "status": "skipped",
+  "attempts": 1,
   "record": null,
-  "note": null
+  "note": "2027 成功台語歌廳SHOW競賽限台灣各大專院校大學部或研究所在學學生參賽，高中職學生不得報名。",
+  "tried": "2026-12-01"
  },
  {
   "key": "c0805",
@@ -23268,10 +24214,16 @@
   "seen_in": "discover",
   "first_seen": "2026-11-30",
   "last_seen": "2026-11-30",
-  "status": "new",
-  "attempts": 0,
-  "record": null,
-  "note": null
+  "status": "done",
+  "attempts": 1,
+  "record": "2027-wgsda",
+  "note": "single, checked",
+  "tried": "2026-12-01",
+  "second": {
+   "attempts": 1,
+   "tried": "2026-12-01",
+   "note": "dual"
+  }
  },
  {
   "key": "c0806",
@@ -23287,9 +24239,231 @@
   "seen_in": "discover",
   "first_seen": "2026-11-30",
   "last_seen": "2026-11-30",
-  "status": "new",
-  "attempts": 0,
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-golden-arc-design-award-winter",
+  "note": "single, checked",
+  "tried": "2026-12-01"
+ },
+ {
+  "key": "c0807",
+  "title": "第4屆寒假青少年「法網“揮揮”、“書”而不漏」書法比賽",
+  "deadline": null,
+  "urls": [
+   {
+    "url": "https://www.mlaivs.mlc.edu.tw/ischool/public/news_view/show.php?nid=27293",
+    "role": "announcement",
+    "name": "苗栗農工 處室公告"
+   },
+   {
+    "url": "https://www.cksh.tp.edu.tw/news/%e3%80%90%e8%bd%89%e7%9f%a5%e3%80%91%e6%a1%83%e5%9c%92%e5%b8%82%e6%94%bf%e5%ba%9c%e8%ad%a6%e5%af%9f%e5%b1%80%e8%be%a6%e7%90%86116%e5%b9%b4%e7%ac%ac4%e5%b1%86%e5%af%92%e5%81%87%e9%9d%92%e5%b0%91/",
+    "role": "announcement",
+    "name": "成功高中 活動競賽"
+   },
+   {
+    "url": "https://www.ltivs.ilc.edu.tw/p/406-1000-5492,r12.php?Lang=zh-tw",
+    "role": "announcement",
+    "name": "羅東高工 最新消息"
+   }
+  ],
+  "seen_in": "discover",
+  "first_seen": "2026-12-01",
+  "last_seen": "2026-12-01",
+  "status": "done",
+  "attempts": 1,
+  "record": "2027-typd-youth-calligraphy",
+  "note": "single, checked",
+  "tried": "2026-12-01",
+  "second": {
+   "attempts": 1,
+   "tried": "2026-12-01",
+   "note": "dual"
+  }
+ },
+ {
+  "key": "c0808",
+  "title": "2027 START! AI智慧小車全國競賽",
+  "deadline": null,
+  "urls": [
+   {
+    "url": "https://www.cksh.tp.edu.tw/news/%e3%80%90%e8%bd%89%e7%9f%a5%e3%80%912027-start-ai%e6%99%ba%e6%85%a7%e5%b0%8f%e8%bb%8a%e5%85%a8%e5%9c%8b%e7%ab%b6%e8%b3%bd%e5%af%a6%e6%96%bd%e8%a8%88%e7%95%ab/",
+    "role": "announcement",
+    "name": "成功高中 活動競賽"
+   },
+   {
+    "url": "https://www.taivs.tp.edu.tw/content?a=T0RESVRWUlplazFFWnpOT1ZFRTk0RkVSTkp6YTY1RWUwc0dWaW50ZWx5",
+    "role": "announcement",
+    "name": "大安高工 競賽資訊"
+   }
+  ],
+  "seen_in": "discover",
+  "first_seen": "2026-12-01",
+  "last_seen": "2026-12-01",
+  "status": "done",
+  "attempts": 1,
+  "record": "2027-start-ai-smart-car",
+  "note": "single, checked",
+  "tried": "2026-12-01",
+  "second": {
+   "attempts": 1,
+   "tried": "2026-12-01",
+   "note": "dual"
+  }
+ },
+ {
+  "key": "c0809",
+  "title": "崇右K-POP、高雄REAL BEAT舞蹈競賽",
+  "deadline": null,
+  "urls": [
+   {
+    "url": "https://dlsh.tc.edu.tw/p/406-1068-654599,r2145.php",
+    "role": "announcement",
+    "name": "大里高中 校外活動與競賽"
+   }
+  ],
+  "seen_in": "discover",
+  "first_seen": "2026-12-01",
+  "last_seen": "2026-12-01",
+  "status": "skipped",
+  "attempts": 1,
   "record": null,
-  "note": null
+  "note": "所給文件未描述此競賽：學校公告頁僅附雲端資料夾連結，資料夾頁只列出檔名（崇右舞蹈.pdf、無毒舞蹈.pdf 等），其簡章內容未在文件中，另一份文件為家長會設置辦法，與競賽無關。",
+  "tried": "2026-12-01"
+ },
+ {
+  "key": "c0810",
+  "title": "第57屆全國技能競賽分區技能競賽",
+  "deadline": null,
+  "urls": [
+   {
+    "url": "https://www.taivs.tp.edu.tw/content?a=T0RESVRucFpOVTVVUVhkT2VrVTl4a0VSTkp6YTY1RWUwc0dWaW50ZWx5",
+    "role": "announcement",
+    "name": "大安高工 競賽資訊"
+   }
+  ],
+  "seen_in": "discover",
+  "first_seen": "2026-12-01",
+  "last_seen": "2026-12-01",
+  "status": "done",
+  "attempts": 1,
+  "record": "2027-national-skills-competition",
+  "note": "single, checked",
+  "tried": "2026-12-01",
+  "joined": true
+ },
+ {
+  "key": "c0811",
+  "title": "臺北市115新住民語文課程「新故事．織文化」說故事比賽",
+  "deadline": null,
+  "urls": [
+   {
+    "url": "https://www.ttsh.tp.edu.tw/news/%e8%87%ba%e5%8c%97%e5%b8%82115%e6%96%b0%e4%bd%8f%e6%b0%91%e8%aa%9e%e6%96%87%e8%aa%b2%e7%a8%8b%e3%80%8c%e6%96%b0%e6%95%85%e4%ba%8b%ef%bc%8e%e7%b9%94%e6%96%87%e5%8c%96%e3%80%8d%e8%aa%aa%e6%95%85/",
+    "role": "announcement",
+    "name": "大同高中 學生競賽活動"
+   }
+  ],
+  "seen_in": "discover",
+  "first_seen": "2026-12-01",
+  "last_seen": "2026-12-01",
+  "status": "skipped",
+  "attempts": 1,
+  "record": null,
+  "note": "參加對象為臺北市公私立國中及國小115學年度修習新住民語文課程之在學學生，高中職學生不能參加。",
+  "tried": "2026-12-01"
+ },
+ {
+  "key": "c0812",
+  "title": "2027 勤美術館 EDA Platform 徵件",
+  "deadline": null,
+  "urls": [
+   {
+    "url": "https://bhuntr.com/tw/competitions/kizeo44j49wzalhs99",
+    "role": "announcement",
+    "name": "獎金獵人 競賽平台"
+   }
+  ],
+  "seen_in": "discover",
+  "first_seen": "2026-12-01",
+  "last_seen": "2026-12-01",
+  "status": "skipped",
+  "attempts": 1,
+  "record": null,
+  "note": "徵件對象限西元 2007 年（含）以前出生、年滿 20 歲之創作者，高中職學生不在參加資格內；且為入選展出的展售徵件，非給予名次或獎項的競賽。",
+  "tried": "2026-12-01"
+ },
+ {
+  "key": "c0813",
+  "title": "臺北市建築管理工程處 LOGO 設計徵選活動",
+  "deadline": null,
+  "urls": [
+   {
+    "url": "https://bhuntr.com/tw/competitions/ltpfz5ubhmlq85wpbs",
+    "role": "announcement",
+    "name": "獎金獵人 競賽平台"
+   }
+  ],
+  "seen_in": "discover",
+  "first_seen": "2026-12-01",
+  "last_seen": "2026-12-01",
+  "status": "done",
+  "attempts": 1,
+  "record": "2027-taipei-cmo-logo-design",
+  "note": "single, checked",
+  "tried": "2026-12-01",
+  "second": {
+   "attempts": 1,
+   "tried": "2026-12-01",
+   "note": "dual"
+  }
+ },
+ {
+  "key": "c0814",
+  "title": "2027 TOYOTA全球夢想車創意繪畫大賽",
+  "deadline": null,
+  "urls": [
+   {
+    "url": "https://bhuntr.com/tw/competitions/pl33l48gwop5udohzm",
+    "role": "announcement",
+    "name": "獎金獵人 競賽平台"
+   }
+  ],
+  "seen_in": "discover",
+  "first_seen": "2026-12-01",
+  "last_seen": "2026-12-01",
+  "status": "done",
+  "attempts": 1,
+  "record": "2027-toyota-dream-car-art",
+  "note": "single, checked",
+  "tried": "2026-12-01",
+  "second": {
+   "attempts": 1,
+   "tried": "2026-12-01",
+   "note": "dual"
+  }
+ },
+ {
+  "key": "c0815",
+  "title": "貿協「揚帆之星」校園才藝大賽",
+  "deadline": null,
+  "urls": [
+   {
+    "url": "https://bhuntr.com/tw/competitions/x65do3vgsexnjvlggn",
+    "role": "announcement",
+    "name": "獎金獵人 競賽平台"
+   }
+  ],
+  "seen_in": "discover",
+  "first_seen": "2026-12-01",
+  "last_seen": "2026-12-01",
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-taitra-sailing-star-talent",
+  "note": "single, checked",
+  "tried": "2026-12-01",
+  "second": {
+   "attempts": 1,
+   "tried": "2026-12-01",
+   "note": "dual"
+  }
  }
 ]

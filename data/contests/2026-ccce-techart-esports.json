@@ -1,0 +1,479 @@
+{
+  "schema": 1,
+  "id": "2026-ccce-techart-esports",
+  "title": "2026 CCCE 全國科藝電競大賽",
+  "edition": "第八屆",
+  "summary": "高中職與大專學生同校組隊參加遊戲設計、數位動畫、賽事轉播與錄剪播評選，另有電競與虛擬運動賽。",
+  "organizers": [
+    {
+      "name": "高雄市政府教育局",
+      "role": "主辦"
+    },
+    {
+      "name": "中華文化教育協會",
+      "role": "主辦"
+    },
+    {
+      "name": "中華虛擬運動協會",
+      "role": "主辦"
+    },
+    {
+      "name": "臺北市政府教育局",
+      "role": "協辦"
+    },
+    {
+      "name": "新北市政府教育局",
+      "role": "協辦"
+    },
+    {
+      "name": "桃園市政府教育局",
+      "role": "協辦"
+    },
+    {
+      "name": "臺中市政府教育局",
+      "role": "協辦"
+    },
+    {
+      "name": "臺南市政府體育局",
+      "role": "協辦"
+    },
+    {
+      "name": "運動部",
+      "role": "指導"
+    },
+    {
+      "name": "教育部",
+      "role": "指導"
+    }
+  ],
+  "categories": [
+    "影音",
+    "資訊與 AI",
+    "設計"
+  ],
+  "eligibility": {
+    "levels": [
+      "國小",
+      "國中",
+      "高中",
+      "高職",
+      "大專",
+      "社會人士"
+    ],
+    "division": "separate",
+    "regions": [
+      "全國"
+    ],
+    "nomination": "none",
+    "team_min": 1,
+    "team_max": 8,
+    "teacher": "optional",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.hshs.ntpc.edu.tw/app/index.php?Action=downloadfile&file=WVhSMFlXTm9MekV3TDNCMFlWODJOemM1WHpZMk16VTFNalZmTkRZek1Ea3VjR1Jt&fname=0054ROB0RKSSTXHHIGXSRO24OOTWGCICIGJCGCGCLPIDWSA5FCROA0UWFHOOIGA0US54CCYTB0ZSFCWW34TWIC25OPRKRKYSTXYTMLROPOB034B4ECSWYWGHIC40XX15B0NOUWWTXSPKA1MOUSJCGGNPJDGDIGRKQKDCFCA4DGTS45QKPOWS21XXB0043424MOOKZTMOKL24TWKKJDNPB0A5UWB0LLB4WSDCPKROKK04POPO&cg=714",
+        "quote": "須同校組隊；報名者須是國內公私立國民小學或國民中學之在學學生。"
+      },
+      {
+        "url": "https://www.hshs.ntpc.edu.tw/app/index.php?Action=downloadfile&file=WVhSMFlXTm9MekV3TDNCMFlWODJOemM1WHpZMk16VTFNalZmTkRZek1Ea3VjR1Jt&fname=0054ROB0RKSSTXHHIGXSRO24OOTWGCICIGJCGCGCLPIDWSA5FCROA0UWFHOOIGA0US54CCYTB0ZSFCWW34TWIC25OPRKRKYSTXYTMLROPOB034B4ECSWYWGHIC40XX15B0NOUWWTXSPKA1MOUSJCGGNPJDGDIGRKQKDCFCA4DGTS45QKPOWS21XXB0043424MOOKZTMOKL24TWKKJDNPB0A5UWB0LLB4WSDCPKROKK04POPO&cg=714",
+        "quote": "須同校組隊；報名者須是國內公私立高級中學之在學學生。"
+      },
+      {
+        "url": "https://www.hshs.ntpc.edu.tw/app/index.php?Action=downloadfile&file=WVhSMFlXTm9MekV3TDNCMFlWODJOemM1WHpZMk16VTFNalZmTkRZek1Ea3VjR1Jt&fname=0054ROB0RKSSTXHHIGXSRO24OOTWGCICIGJCGCGCLPIDWSA5FCROA0UWFHOOIGA0US54CCYTB0ZSFCWW34TWIC25OPRKRKYSTXYTMLROPOB034B4ECSWYWGHIC40XX15B0NOUWWTXSPKA1MOUSJCGGNPJDGDIGRKQKDCFCA4DGTS45QKPOWS21XXB0043424MOOKZTMOKL24TWKKJDNPB0A5UWB0LLB4WSDCPKROKK04POPO&cg=714",
+        "quote": "須同校組隊；報名者須是國內公私立大專校院之在學學生。"
+      },
+      {
+        "url": "https://www.hshs.ntpc.edu.tw/app/index.php?Action=downloadfile&file=WVhSMFlXTm9MekV3TDNCMFlWODJOemM1WHpZMk16VTFNalZmTkRZek1Ea3VjR1Jt&fname=0054ROB0RKSSTXHHIGXSRO24OOTWGCICIGJCGCGCLPIDWSA5FCROA0UWFHOOIGA0US54CCYTB0ZSFCWW34TWIC25OPRKRKYSTXYTMLROPOB034B4ECSWYWGHIC40XX15B0NOUWWTXSPKA1MOUSJCGGNPJDGDIGRKQKDCFCA4DGTS45QKPOWS21XXB0043424MOOKZTMOKL24TWKKJDNPB0A5UWB0LLB4WSDCPKROKK04POPO&cg=714",
+        "quote": "可自由組隊；全國民眾皆可報名，各賽項報名之「限齡」詳見第6 頁表列。"
+      },
+      {
+        "url": "https://www.hshs.ntpc.edu.tw/app/index.php?Action=downloadfile&file=WVhSMFlXTm9MekV3TDNCMFlWODJOemM1WHpZMk16VTFNalZmTkRZek1Ea3VjR1Jt&fname=0054ROB0RKSSTXHHIGXSRO24OOTWGCICIGJCGCGCLPIDWSA5FCROA0UWFHOOIGA0US54CCYTB0ZSFCWW34TWIC25OPRKRKYSTXYTMLROPOB034B4ECSWYWGHIC40XX15B0NOUWWTXSPKA1MOUSJCGGNPJDGDIGRKQKDCFCA4DGTS45QKPOWS21XXB0043424MOOKZTMOKL24TWKKJDNPB0A5UWB0LLB4WSDCPKROKK04POPO&cg=714",
+        "quote": "高中組（含技高）：首先保障六都「報名時序第一」之隊伍，共6 隊；後依時序受理至報名隊伍數上限"
+      },
+      {
+        "url": "https://www.hshs.ntpc.edu.tw/app/index.php?Action=downloadfile&file=WVhSMFlXTm9MekV3TDNCMFlWODJOemM1WHpZMk16VTFNalZmTkRZek1Ea3VjR1Jt&fname=0054ROB0RKSSTXHHIGXSRO24OOTWGCICIGJCGCGCLPIDWSA5FCROA0UWFHOOIGA0US54CCYTB0ZSFCWW34TWIC25OPRKRKYSTXYTMLROPOB034B4ECSWYWGHIC40XX15B0NOUWWTXSPKA1MOUSJCGGNPJDGDIGRKQKDCFCA4DGTS45QKPOWS21XXB0043424MOOKZTMOKL24TWKKJDNPB0A5UWB0LLB4WSDCPKROKK04POPO&cg=714",
+        "quote": "_特戰英豪 - V V - 5-8/隊"
+      },
+      {
+        "url": "https://www.hshs.ntpc.edu.tw/app/index.php?Action=downloadfile&file=WVhSMFlXTm9MekV3TDNCMFlWODJOemM1WHpZMk16VTFNalZmTkRZek1Ea3VjR1Jt&fname=0054ROB0RKSSTXHHIGXSRO24OOTWGCICIGJCGCGCLPIDWSA5FCROA0UWFHOOIGA0US54CCYTB0ZSFCWW34TWIC25OPRKRKYSTXYTMLROPOB034B4ECSWYWGHIC40XX15B0NOUWWTXSPKA1MOUSJCGGNPJDGDIGRKQKDCFCA4DGTS45QKPOWS21XXB0043424MOOKZTMOKL24TWKKJDNPB0A5UWB0LLB4WSDCPKROKK04POPO&cg=714",
+        "quote": "聯盟戰棋 - V - V 1/隊 (無替補)"
+      },
+      {
+        "url": "https://www.hshs.ntpc.edu.tw/app/index.php?Action=downloadfile&file=WVhSMFlXTm9MekV3TDNCMFlWODJOemM1WHpZMk16VTFNalZmTkRZek1Ea3VjR1Jt&fname=0054ROB0RKSSTXHHIGXSRO24OOTWGCICIGJCGCGCLPIDWSA5FCROA0UWFHOOIGA0US54CCYTB0ZSFCWW34TWIC25OPRKRKYSTXYTMLROPOB034B4ECSWYWGHIC40XX15B0NOUWWTXSPKA1MOUSJCGGNPJDGDIGRKQKDCFCA4DGTS45QKPOWS21XXB0043424MOOKZTMOKL24TWKKJDNPB0A5UWB0LLB4WSDCPKROKK04POPO&cg=714",
+        "quote": "參賽隊伍得列「指導老師」1 名。"
+      },
+      {
+        "url": "https://www.hshs.ntpc.edu.tw/app/index.php?Action=downloadfile&file=WVhSMFlXTm9MekV3TDNCMFlWODJOemM1WHpZMk16VTFNalZmTkRZek1Ea3VjR1Jt&fname=0054ROB0RKSSTXHHIGXSRO24OOTWGCICIGJCGCGCLPIDWSA5FCROA0UWFHOOIGA0US54CCYTB0ZSFCWW34TWIC25OPRKRKYSTXYTMLROPOB034B4ECSWYWGHIC40XX15B0NOUWWTXSPKA1MOUSJCGGNPJDGDIGRKQKDCFCA4DGTS45QKPOWS21XXB0043424MOOKZTMOKL24TWKKJDNPB0A5UWB0LLB4WSDCPKROKK04POPO&cg=714",
+        "quote": "請至賽事官網 https://cccedu.org「報名專區」→選擇「競賽項目」→點選「立即報名」。"
+      }
+    ]
+  },
+  "dates": [
+    {
+      "kind": "registration_deadline",
+      "label": "線上報名截止",
+      "date": "2026-09-30",
+      "time": null,
+      "original": "09 月 04 日（五）至 09 月 30 日（三）",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.hshs.ntpc.edu.tw/app/index.php?Action=downloadfile&file=WVhSMFlXTm9MekV3TDNCMFlWODJOemM1WHpZMk16VTFNalZmTkRZek1Ea3VjR1Jt&fname=0054ROB0RKSSTXHHIGXSRO24OOTWGCICIGJCGCGCLPIDWSA5FCROA0UWFHOOIGA0US54CCYTB0ZSFCWW34TWIC25OPRKRKYSTXYTMLROPOB034B4ECSWYWGHIC40XX15B0NOUWWTXSPKA1MOUSJCGGNPJDGDIGRKQKDCFCA4DGTS45QKPOWS21XXB0043424MOOKZTMOKL24TWKKJDNPB0A5UWB0LLB4WSDCPKROKK04POPO&cg=714",
+          "quote": "09 月 04 日（五）至 09 月 30 日（三） 全國皆可報名"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "公告報名成功名單",
+      "date": "2026-10-07",
+      "time": null,
+      "original": "10 月07 日（三）",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.hshs.ntpc.edu.tw/app/index.php?Action=downloadfile&file=WVhSMFlXTm9MekV3TDNCMFlWODJOemM1WHpZMk16VTFNalZmTkRZek1Ea3VjR1Jt&fname=0054ROB0RKSSTXHHIGXSRO24OOTWGCICIGJCGCGCLPIDWSA5FCROA0UWFHOOIGA0US54CCYTB0ZSFCWW34TWIC25OPRKRKYSTXYTMLROPOB034B4ECSWYWGHIC40XX15B0NOUWWTXSPKA1MOUSJCGGNPJDGDIGRKQKDCFCA4DGTS45QKPOWS21XXB0043424MOOKZTMOKL24TWKKJDNPB0A5UWB0LLB4WSDCPKROKK04POPO&cg=714",
+          "quote": "10 月07 日（三） 公告報名成功名單以及預賽賽程及時間"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "快速錄剪播線上預賽（題目 13:00 公布）",
+      "date": "2026-10-21",
+      "time": "13:00",
+      "original": "10/21",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.hshs.ntpc.edu.tw/app/index.php?Action=downloadfile&file=WVhSMFlXTm9MekV3TDNCMFlWODJOemM1WHpZMk16VTFNalZmTkRZek1Ea3VjR1Jt&fname=0054ROB0RKSSTXHHIGXSRO24OOTWGCICIGJCGCGCLPIDWSA5FCROA0UWFHOOIGA0US54CCYTB0ZSFCWW34TWIC25OPRKRKYSTXYTMLROPOB034B4ECSWYWGHIC40XX15B0NOUWWTXSPKA1MOUSJCGGNPJDGDIGRKQKDCFCA4DGTS45QKPOWS21XXB0043424MOOKZTMOKL24TWKKJDNPB0A5UWB0LLB4WSDCPKROKK04POPO&cg=714",
+          "quote": "「快速錄剪播」 10/21 預賽，題目 13:00 官網公布。"
+        }
+      ]
+    },
+    {
+      "kind": "submission_deadline",
+      "label": "遊戲設計、數位動畫製作預賽作品繳交截止",
+      "date": "2026-10-23",
+      "time": null,
+      "original": "10月08日~10月23日",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.hshs.ntpc.edu.tw/app/index.php?Action=downloadfile&file=WVhSMFlXTm9MelV5TDNCMFlWODJPRE01WHpjM056WTFNRjgwT1RBNE1DNXdaR1k9&fname=YW5401OKSSQONP0044JCSXYWKOPKGDWSKLB0ICYSNP25DCB5DCTSA0A434OKIGRKSSTS45YTVSVW54KKYWJGMO25DG24RKNPJDYTNOB5YS2034POECOKYWSSNOPO4521EDPOSW34KKJGSWICUS30A110&cg=714",
+          "quote": "10月08日~10月23日 作品繳交"
+        },
+        {
+          "url": "https://www.hshs.ntpc.edu.tw/app/index.php?Action=downloadfile&file=WVhSMFlXTm9MelV5TDNCMFlWODJPRFF3WHpVeU9ERTBORGRmTkRrd09EQXVjR1Jt&fname=WSGGHGGH2000A1KK50LKRKHGSTTWWTB1YSB040NKTX35PO40NKB4EG54WS10B4SSA4POYX15A404PO14MKSWTSXWKL34FHYSUTXTNOTSWSZW50B4FH10CDPKYW44GG15DGA0NOZWVWJGLO25WX24ZWYS44UXSSTSFC3030US20GCHHHH&cg=714",
+          "quote": "10月08日~10月23日 作品繳交"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "賽事實況轉播線上預賽",
+      "date": "2026-10-25",
+      "time": null,
+      "original": "10/25",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.hshs.ntpc.edu.tw/app/index.php?Action=downloadfile&file=WVhSMFlXTm9MekV3TDNCMFlWODJOemM1WHpZMk16VTFNalZmTkRZek1Ea3VjR1Jt&fname=0054ROB0RKSSTXHHIGXSRO24OOTWGCICIGJCGCGCLPIDWSA5FCROA0UWFHOOIGA0US54CCYTB0ZSFCWW34TWIC25OPRKRKYSTXYTMLROPOB034B4ECSWYWGHIC40XX15B0NOUWWTXSPKA1MOUSJCGGNPJDGDIGRKQKDCFCA4DGTS45QKPOWS21XXB0043424MOOKZTMOKL24TWKKJDNPB0A5UWB0LLB4WSDCPKROKK04POPO&cg=714",
+          "quote": "「賽事實況轉播」 10/25 預賽，題目 10/24 官網公布。"
+        }
+      ]
+    },
+    {
+      "kind": "shortlist_announcement",
+      "label": "快速錄剪播、遊戲設計、數位動畫製作公告入圍線下決賽 6 強",
+      "date": "2026-11-04",
+      "time": null,
+      "original": "11 月 04 日（三）",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.hshs.ntpc.edu.tw/app/index.php?Action=downloadfile&file=WVhSMFlXTm9MekV3TDNCMFlWODJOemM1WHpZMk16VTFNalZmTkRZek1Ea3VjR1Jt&fname=0054ROB0RKSSTXHHIGXSRO24OOTWGCICIGJCGCGCLPIDWSA5FCROA0UWFHOOIGA0US54CCYTB0ZSFCWW34TWIC25OPRKRKYSTXYTMLROPOB034B4ECSWYWGHIC40XX15B0NOUWWTXSPKA1MOUSJCGGNPJDGDIGRKQKDCFCA4DGTS45QKPOWS21XXB0043424MOOKZTMOKL24TWKKJDNPB0A5UWB0LLB4WSDCPKROKK04POPO&cg=714",
+          "quote": "11 月 04 日（三） 快速錄剪播 遊戲設計 數位動畫製作 公告入圍線下決賽 6 強"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "賽事實況轉播線上決賽",
+      "date": "2026-11-12",
+      "time": null,
+      "original": "11/12",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.hshs.ntpc.edu.tw/app/index.php?Action=downloadfile&file=WVhSMFlXTm9MekV3TDNCMFlWODJOemM1WHpZMk16VTFNalZmTkRZek1Ea3VjR1Jt&fname=0054ROB0RKSSTXHHIGXSRO24OOTWGCICIGJCGCGCLPIDWSA5FCROA0UWFHOOIGA0US54CCYTB0ZSFCWW34TWIC25OPRKRKYSTXYTMLROPOB034B4ECSWYWGHIC40XX15B0NOUWWTXSPKA1MOUSJCGGNPJDGDIGRKQKDCFCA4DGTS45QKPOWS21XXB0043424MOOKZTMOKL24TWKKJDNPB0A5UWB0LLB4WSDCPKROKK04POPO&cg=714",
+          "quote": "「賽事實況轉播」 11/12 決賽，題目 11/11 官網公布。"
+        }
+      ]
+    },
+    {
+      "kind": "shortlist_announcement",
+      "label": "賽事實況轉播公告入圍線下決賽隊伍",
+      "date": "2026-11-18",
+      "time": null,
+      "original": "11/18",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.hshs.ntpc.edu.tw/app/index.php?Action=downloadfile&file=WVhSMFlXTm9MekV3TDNCMFlWODJOemM1WHpZMk16VTFNalZmTkRZek1Ea3VjR1Jt&fname=0054ROB0RKSSTXHHIGXSRO24OOTWGCICIGJCGCGCLPIDWSA5FCROA0UWFHOOIGA0US54CCYTB0ZSFCWW34TWIC25OPRKRKYSTXYTMLROPOB034B4ECSWYWGHIC40XX15B0NOUWWTXSPKA1MOUSJCGGNPJDGDIGRKQKDCFCA4DGTS45QKPOWS21XXB0043424MOOKZTMOKL24TWKKJDNPB0A5UWB0LLB4WSDCPKROKK04POPO&cg=714",
+          "quote": "11/18 於「賽事官網」公布入圍決賽之隊伍。"
+        }
+      ]
+    },
+    {
+      "kind": "submission_deadline",
+      "label": "賽事實況轉播 6 強繳交精彩剪輯",
+      "date": "2026-11-23",
+      "time": null,
+      "original": "11/23",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.hshs.ntpc.edu.tw/app/index.php?Action=downloadfile&file=WVhSMFlXTm9MekV3TDNCMFlWODJOemM1WHpZMk16VTFNalZmTkRZek1Ea3VjR1Jt&fname=0054ROB0RKSSTXHHIGXSRO24OOTWGCICIGJCGCGCLPIDWSA5FCROA0UWFHOOIGA0US54CCYTB0ZSFCWW34TWIC25OPRKRKYSTXYTMLROPOB034B4ECSWYWGHIC40XX15B0NOUWWTXSPKA1MOUSJCGGNPJDGDIGRKQKDCFCA4DGTS45QKPOWS21XXB0043424MOOKZTMOKL24TWKKJDNPB0A5UWB0LLB4WSDCPKROKK04POPO&cg=714",
+          "quote": "11/23 總決賽之 6 強須 繳交"
+        }
+      ]
+    },
+    {
+      "kind": "submission_deadline",
+      "label": "遊戲設計、數位動畫製作 6 強決賽作品繳交截止",
+      "date": "2026-12-06",
+      "time": null,
+      "original": "11月23日~12月06日",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.hshs.ntpc.edu.tw/app/index.php?Action=downloadfile&file=WVhSMFlXTm9MelV5TDNCMFlWODJPRE01WHpjM056WTFNRjgwT1RBNE1DNXdaR1k9&fname=YW5401OKSSQONP0044JCSXYWKOPKGDWSKLB0ICYSNP25DCB5DCTSA0A434OKIGRKSSTS45YTVSVW54KKYWJGMO25DG24RKNPJDYTNOB5YS2034POECOKYWSSNOPO4521EDPOSW34KKJGSWICUS30A110&cg=714",
+          "quote": "11月23日~12月06日 決賽作品繳交"
+        },
+        {
+          "url": "https://www.hshs.ntpc.edu.tw/app/index.php?Action=downloadfile&file=WVhSMFlXTm9MelV5TDNCMFlWODJPRFF3WHpVeU9ERTBORGRmTkRrd09EQXVjR1Jt&fname=WSGGHGGH2000A1KK50LKRKHGSTTWWTB1YSB040NKTX35PO40NKB4EG54WS10B4SSA4POYX15A404PO14MKSWTSXWKL34FHYSUTXTNOTSWSZW50B4FH10CDPKYW44GG15DGA0NOZWVWJGLO25WX24ZWYS44UXSSTSFC3030US20GCHHHH&cg=714",
+          "quote": "11月23日~12月06日 決賽作品繳交"
+        }
+      ]
+    },
+    {
+      "kind": "final_event",
+      "label": "線下總決賽第 1 日（快速錄剪播決賽）",
+      "date": "2026-12-12",
+      "time": null,
+      "original": "2026 年12 月12 日（六）",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.hshs.ntpc.edu.tw/app/index.php?Action=downloadfile&file=WVhSMFlXTm9MekV3TDNCMFlWODJOemM1WHpZMk16VTFNalZmTkRZek1Ea3VjR1Jt&fname=0054ROB0RKSSTXHHIGXSRO24OOTWGCICIGJCGCGCLPIDWSA5FCROA0UWFHOOIGA0US54CCYTB0ZSFCWW34TWIC25OPRKRKYSTXYTMLROPOB034B4ECSWYWGHIC40XX15B0NOUWWTXSPKA1MOUSJCGGNPJDGDIGRKQKDCFCA4DGTS45QKPOWS21XXB0043424MOOKZTMOKL24TWKKJDNPB0A5UWB0LLB4WSDCPKROKK04POPO&cg=714",
+          "quote": "線下總決賽日期：2026 年12 月12 日（六）至2026 年12 月13 日（日）"
+        },
+        {
+          "url": "https://www.hshs.ntpc.edu.tw/app/index.php?Action=downloadfile&file=WVhSMFlXTm9MekV3TDNCMFlWODJOemM1WHpZMk16VTFNalZmTkRZek1Ea3VjR1Jt&fname=0054ROB0RKSSTXHHIGXSRO24OOTWGCICIGJCGCGCLPIDWSA5FCROA0UWFHOOIGA0US54CCYTB0ZSFCWW34TWIC25OPRKRKYSTXYTMLROPOB034B4ECSWYWGHIC40XX15B0NOUWWTXSPKA1MOUSJCGGNPJDGDIGRKQKDCFCA4DGTS45QKPOWS21XXB0043424MOOKZTMOKL24TWKKJDNPB0A5UWB0LLB4WSDCPKROKK04POPO&cg=714",
+          "quote": "「快速錄剪播」6 隊，12/12 線下決賽，題目 09:00 宣布；12/13 播作品 + QA。"
+        }
+      ]
+    },
+    {
+      "kind": "final_event",
+      "label": "線下總決賽第 2 日（遊戲設計、數位動畫製作、賽事實況轉播決賽及頒獎）",
+      "date": "2026-12-13",
+      "time": null,
+      "original": "2026 年12 月13 日（日）",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.hshs.ntpc.edu.tw/app/index.php?Action=downloadfile&file=WVhSMFlXTm9MekV3TDNCMFlWODJOemM1WHpZMk16VTFNalZmTkRZek1Ea3VjR1Jt&fname=0054ROB0RKSSTXHHIGXSRO24OOTWGCICIGJCGCGCLPIDWSA5FCROA0UWFHOOIGA0US54CCYTB0ZSFCWW34TWIC25OPRKRKYSTXYTMLROPOB034B4ECSWYWGHIC40XX15B0NOUWWTXSPKA1MOUSJCGGNPJDGDIGRKQKDCFCA4DGTS45QKPOWS21XXB0043424MOOKZTMOKL24TWKKJDNPB0A5UWB0LLB4WSDCPKROKK04POPO&cg=714",
+          "quote": "線下總決賽日期：2026 年12 月12 日（六）至2026 年12 月13 日（日）"
+        },
+        {
+          "url": "https://www.hshs.ntpc.edu.tw/app/index.php?Action=downloadfile&file=WVhSMFlXTm9MekV3TDNCMFlWODJOemM1WHpZMk16VTFNalZmTkRZek1Ea3VjR1Jt&fname=0054ROB0RKSSTXHHIGXSRO24OOTWGCICIGJCGCGCLPIDWSA5FCROA0UWFHOOIGA0US54CCYTB0ZSFCWW34TWIC25OPRKRKYSTXYTMLROPOB034B4ECSWYWGHIC40XX15B0NOUWWTXSPKA1MOUSJCGGNPJDGDIGRKQKDCFCA4DGTS45QKPOWS21XXB0043424MOOKZTMOKL24TWKKJDNPB0A5UWB0LLB4WSDCPKROKK04POPO&cg=714",
+          "quote": "「遊戲設計」 6 隊，12/13 線下總決賽，現場簡報 + 行銷策展 + QA"
+        }
+      ]
+    }
+  ],
+  "deliverables": [
+    {
+      "stage": "遊戲設計預賽",
+      "what": "5 頁內遊戲企劃書、30 秒至 1 分鐘雛型或示意影片、AI 使用聲明、素材權利清冊",
+      "how": "online"
+    },
+    {
+      "stage": "遊戲設計決賽（6 強）",
+      "what": "決賽簡報、可供評審操作的遊戲遊玩檔或執行檔",
+      "how": "online"
+    },
+    {
+      "stage": "遊戲設計線下總決賽",
+      "what": "行銷策展布置（至少一張 A0 海報）、5 分鐘現場簡報與遊戲展示、評審問答",
+      "how": "onsite"
+    },
+    {
+      "stage": "數位動畫製作預賽",
+      "what": "動畫企畫書、30–60 秒動畫預覽、AI 使用聲明、素材權利清冊",
+      "how": "online"
+    },
+    {
+      "stage": "數位動畫製作決賽（6 強）",
+      "what": "2–5 分鐘動畫正片、30–60 秒預告影片、決賽簡報",
+      "how": "online"
+    },
+    {
+      "stage": "數位動畫製作線下總決賽",
+      "what": "5 分鐘決賽簡報、預告影片放映、評審問答",
+      "how": "onsite"
+    },
+    {
+      "stage": "快速錄剪播線下決賽（6 強）",
+      "what": "依當日 09:00 宣布的題目製作作品，次日播放作品並答詢",
+      "how": "onsite"
+    },
+    {
+      "stage": "賽事實況轉播總決賽（6 強）",
+      "what": "精彩剪輯，總決賽播放並答詢",
+      "how": "unknown"
+    }
+  ],
+  "attendance": {
+    "value": "finalists",
+    "where": "高雄市鹽埕區大勇路1號「駁二藝術特區」P3倉庫",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.hshs.ntpc.edu.tw/app/index.php?Action=downloadfile&file=WVhSMFlXTm9MekV3TDNCMFlWODJOemM1WHpZMk16VTFNalZmTkRZek1Ea3VjR1Jt&fname=0054ROB0RKSSTXHHIGXSRO24OOTWGCICIGJCGCGCLPIDWSA5FCROA0UWFHOOIGA0US54CCYTB0ZSFCWW34TWIC25OPRKRKYSTXYTMLROPOB034B4ECSWYWGHIC40XX15B0NOUWWTXSPKA1MOUSJCGGNPJDGDIGRKQKDCFCA4DGTS45QKPOWS21XXB0043424MOOKZTMOKL24TWKKJDNPB0A5UWB0LLB4WSDCPKROKK04POPO&cg=714",
+        "quote": "競賽地點：高雄市鹽埕區大勇路1 號「駁二藝術特區」P3 倉庫"
+      },
+      {
+        "url": "https://www.hshs.ntpc.edu.tw/app/index.php?Action=downloadfile&file=WVhSMFlXTm9MekV3TDNCMFlWODJOemM1WHpZMk16VTFNalZmTkRZek1Ea3VjR1Jt&fname=0054ROB0RKSSTXHHIGXSRO24OOTWGCICIGJCGCGCLPIDWSA5FCROA0UWFHOOIGA0US54CCYTB0ZSFCWW34TWIC25OPRKRKYSTXYTMLROPOB034B4ECSWYWGHIC40XX15B0NOUWWTXSPKA1MOUSJCGGNPJDGDIGRKQKDCFCA4DGTS45QKPOWS21XXB0043424MOOKZTMOKL24TWKKJDNPB0A5UWB0LLB4WSDCPKROKK04POPO&cg=714",
+        "quote": "預賽評選 6 強：高中組、大專校院組之所有隊伍，按分數排名，由前 6 強晉級線下總決賽。"
+      },
+      {
+        "url": "https://www.hshs.ntpc.edu.tw/app/index.php?Action=downloadfile&file=WVhSMFlXTm9MelV5TDNCMFlWODJPRE01WHpjM056WTFNRjgwT1RBNE1DNXdaR1k9&fname=YW5401OKSSQONP0044JCSXYWKOPKGDWSKLB0ICYSNP25DCB5DCTSA0A434OKIGRKSSTS45YTVSVW54KKYWJGMO25DG24RKNPJDYTNOB5YS2034POECOKYWSSNOPO4521EDPOSW34KKJGSWICUS30A110&cg=714",
+        "quote": "評審 QA 及講評為 6～8 分鐘，參賽隊伍須全員到齊。"
+      },
+      {
+        "url": "https://www.hshs.ntpc.edu.tw/app/index.php?Action=downloadfile&file=WVhSMFlXTm9MelV5TDNCMFlWODJPRFF3WHpVeU9ERTBORGRmTkRrd09EQXVjR1Jt&fname=WSGGHGGH2000A1KK50LKRKHGSTTWWTB1YSB040NKTX35PO40NKB4EG54WS10B4SSA4POYX15A404PO14MKSWTSXWKL34FHYSUTXTNOTSWSZW50B4FH10CDPKYW44GG15DGA0NOZWVWJGLO25WX24ZWYS44UXSSTSFC3030US20GCHHHH&cg=714",
+        "quote": "評審問答：每隊 6–8 分鐘；至少 2 名選手出席，原則上全隊到齊。"
+      }
+    ]
+  },
+  "fee": {
+    "value": "none",
+    "amount": null,
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://www.hshs.ntpc.edu.tw/app/index.php?Action=downloadfile&file=WVhSMFlXTm9MekV3TDNCMFlWODJOemM1WHpZMk16VTFNalZmTkRZek1Ea3VjR1Jt&fname=0054ROB0RKSSTXHHIGXSRO24OOTWGCICIGJCGCGCLPIDWSA5FCROA0UWFHOOIGA0US54CCYTB0ZSFCWW34TWIC25OPRKRKYSTXYTMLROPOB034B4ECSWYWGHIC40XX15B0NOUWWTXSPKA1MOUSJCGGNPJDGDIGRKQKDCFCA4DGTS45QKPOWS21XXB0043424MOOKZTMOKL24TWKKJDNPB0A5UWB0LLB4WSDCPKROKK04POPO&cg=714"
+      },
+      {
+        "url": "https://www.hshs.ntpc.edu.tw/app/index.php?Action=downloadfile&file=WVhSMFlXTm9MelV5TDNCMFlWODJPRE01WHpjM056WTFNRjgwT1RBNE1DNXdaR1k9&fname=YW5401OKSSQONP0044JCSXYWKOPKGDWSKLB0ICYSNP25DCB5DCTSA0A434OKIGRKSSTS45YTVSVW54KKYWJGMO25DG24RKNPJDYTNOB5YS2034POECOKYWSSNOPO4521EDPOSW34KKJGSWICUS30A110&cg=714"
+      },
+      {
+        "url": "https://www.hshs.ntpc.edu.tw/app/index.php?Action=downloadfile&file=WVhSMFlXTm9MelV5TDNCMFlWODJPRFF3WHpVeU9ERTBORGRmTkRrd09EQXVjR1Jt&fname=WSGGHGGH2000A1KK50LKRKHGSTTWWTB1YSB040NKTX35PO40NKB4EG54WS10B4SSA4POYX15A404PO14MKSWTSXWKL34FHYSUTXTNOTSWSZW50B4FH10CDPKYW44GG15DGA0NOZWVWJGLO25WX24ZWYS44UXSSTSFC3030US20GCHHHH&cg=714"
+      }
+    ]
+  },
+  "prizes": {
+    "text": "數位科藝系列高中組、大專校院組分別頒獎：賽事實況轉播冠軍 20,000 元、亞軍 10,000 元；快速錄剪播、數位動畫製作、遊戲設計冠軍 12,000 元、亞軍 5,000 元；冠亞軍另頒獎盃，入圍總決賽 6 強皆獲獎狀，數位動畫製作高中組另設最具潛力新星。電競與虛擬運動賽項前 8 強獲獎狀，冠亞軍有獎盃與獎金。",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.hshs.ntpc.edu.tw/app/index.php?Action=downloadfile&file=WVhSMFlXTm9MekV3TDNCMFlWODJOemM1WHpZMk16VTFNalZmTkRZek1Ea3VjR1Jt&fname=0054ROB0RKSSTXHHIGXSRO24OOTWGCICIGJCGCGCLPIDWSA5FCROA0UWFHOOIGA0US54CCYTB0ZSFCWW34TWIC25OPRKRKYSTXYTMLROPOB034B4ECSWYWGHIC40XX15B0NOUWWTXSPKA1MOUSJCGGNPJDGDIGRKQKDCFCA4DGTS45QKPOWS21XXB0043424MOOKZTMOKL24TWKKJDNPB0A5UWB0LLB4WSDCPKROKK04POPO&cg=714",
+        "quote": "賽事實況轉播 V V - 冠軍 ● ● 20,000 亞軍 ● ● 10,000"
+      },
+      {
+        "url": "https://www.hshs.ntpc.edu.tw/app/index.php?Action=downloadfile&file=WVhSMFlXTm9MekV3TDNCMFlWODJOemM1WHpZMk16VTFNalZmTkRZek1Ea3VjR1Jt&fname=0054ROB0RKSSTXHHIGXSRO24OOTWGCICIGJCGCGCLPIDWSA5FCROA0UWFHOOIGA0US54CCYTB0ZSFCWW34TWIC25OPRKRKYSTXYTMLROPOB034B4ECSWYWGHIC40XX15B0NOUWWTXSPKA1MOUSJCGGNPJDGDIGRKQKDCFCA4DGTS45QKPOWS21XXB0043424MOOKZTMOKL24TWKKJDNPB0A5UWB0LLB4WSDCPKROKK04POPO&cg=714",
+        "quote": "快速錄剪播 V V - 冠軍 ● ● 12,000 亞軍 ● ● 5,000"
+      },
+      {
+        "url": "https://www.hshs.ntpc.edu.tw/app/index.php?Action=downloadfile&file=WVhSMFlXTm9MelV5TDNCMFlWODJPRE01WHpjM056WTFNRjgwT1RBNE1DNXdaR1k9&fname=YW5401OKSSQONP0044JCSXYWKOPKGDWSKLB0ICYSNP25DCB5DCTSA0A434OKIGRKSSTS45YTVSVW54KKYWJGMO25DG24RKNPJDYTNOB5YS2034POECOKYWSSNOPO4521EDPOSW34KKJGSWICUS30A110&cg=714",
+        "quote": "各組獎金：冠軍12000元、亞軍5000元；季軍、殿軍不另頒獎金。"
+      },
+      {
+        "url": "https://www.hshs.ntpc.edu.tw/app/index.php?Action=downloadfile&file=WVhSMFlXTm9MelV5TDNCMFlWODJPRFF3WHpVeU9ERTBORGRmTkRrd09EQXVjR1Jt&fname=WSGGHGGH2000A1KK50LKRKHGSTTWWTB1YSB040NKTX35PO40NKB4EG54WS10B4SSA4POYX15A404PO14MKSWTSXWKL34FHYSUTXTNOTSWSZW50B4FH10CDPKYW44GG15DGA0NOZWVWJGLO25WX24ZWYS44UXSSTSFC3030US20GCHHHH&cg=714",
+        "quote": "各組獎金：冠軍12000元、亞軍5000元。"
+      },
+      {
+        "url": "https://www.hshs.ntpc.edu.tw/app/index.php?Action=downloadfile&file=WVhSMFlXTm9MekV3TDNCMFlWODJOemM1WHpZMk16VTFNalZmTkRZek1Ea3VjR1Jt&fname=0054ROB0RKSSTXHHIGXSRO24OOTWGCICIGJCGCGCLPIDWSA5FCROA0UWFHOOIGA0US54CCYTB0ZSFCWW34TWIC25OPRKRKYSTXYTMLROPOB034B4ECSWYWGHIC40XX15B0NOUWWTXSPKA1MOUSJCGGNPJDGDIGRKQKDCFCA4DGTS45QKPOWS21XXB0043424MOOKZTMOKL24TWKKJDNPB0A5UWB0LLB4WSDCPKROKK04POPO&cg=714",
+        "quote": "數位科藝系列，入圍決賽之 6 名得獲頒發獎狀。"
+      },
+      {
+        "url": "https://www.hshs.ntpc.edu.tw/app/index.php?Action=downloadfile&file=WVhSMFlXTm9MekV3TDNCMFlWODJOemM1WHpZMk16VTFNalZmTkRZek1Ea3VjR1Jt&fname=0054ROB0RKSSTXHHIGXSRO24OOTWGCICIGJCGCGCLPIDWSA5FCROA0UWFHOOIGA0US54CCYTB0ZSFCWW34TWIC25OPRKRKYSTXYTMLROPOB034B4ECSWYWGHIC40XX15B0NOUWWTXSPKA1MOUSJCGGNPJDGDIGRKQKDCFCA4DGTS45QKPOWS21XXB0043424MOOKZTMOKL24TWKKJDNPB0A5UWB0LLB4WSDCPKROKK04POPO&cg=714",
+        "quote": "「數位動畫製作/高中組」最具潛力新星壹隊。"
+      },
+      {
+        "url": "https://www.hshs.ntpc.edu.tw/app/index.php?Action=downloadfile&file=WVhSMFlXTm9MekV3TDNCMFlWODJOemM1WHpZMk16VTFNalZmTkRZek1Ea3VjR1Jt&fname=0054ROB0RKSSTXHHIGXSRO24OOTWGCICIGJCGCGCLPIDWSA5FCROA0UWFHOOIGA0US54CCYTB0ZSFCWW34TWIC25OPRKRKYSTXYTMLROPOB034B4ECSWYWGHIC40XX15B0NOUWWTXSPKA1MOUSJCGGNPJDGDIGRKQKDCFCA4DGTS45QKPOWS21XXB0043424MOOKZTMOKL24TWKKJDNPB0A5UWB0LLB4WSDCPKROKK04POPO&cg=714",
+        "quote": "電子競技系列、虛擬運動系列之各賽項/組，前 8 強者得獲頒發獎狀。"
+      },
+      {
+        "url": "https://www.hshs.ntpc.edu.tw/app/index.php?Action=downloadfile&file=WVhSMFlXTm9MekV3TDNCMFlWODJOemM1WHpZMk16VTFNalZmTkRZek1Ea3VjR1Jt&fname=0054ROB0RKSSTXHHIGXSRO24OOTWGCICIGJCGCGCLPIDWSA5FCROA0UWFHOOIGA0US54CCYTB0ZSFCWW34TWIC25OPRKRKYSTXYTMLROPOB034B4ECSWYWGHIC40XX15B0NOUWWTXSPKA1MOUSJCGGNPJDGDIGRKQKDCFCA4DGTS45QKPOWS21XXB0043424MOOKZTMOKL24TWKKJDNPB0A5UWB0LLB4WSDCPKROKK04POPO&cg=714",
+        "quote": "Valorant 特戰英豪 - V - V 冠軍 ● ● 20,000 亞軍 ● ● 10,000"
+      }
+    ]
+  },
+  "ai_policy": {
+    "value": "restricted",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.hshs.ntpc.edu.tw/app/index.php?Action=downloadfile&file=WVhSMFlXTm9MelV5TDNCMFlWODJPRE01WHpjM056WTFNRjgwT1RBNE1DNXdaR1k9&fname=YW5401OKSSQONP0044JCSXYWKOPKGDWSKLB0ICYSNP25DCB5DCTSA0A434OKIGRKSSTS45YTVSVW54KKYWJGMO25DG24RKNPJDYTNOB5YS2034POECOKYWSSNOPO4521EDPOSW34KKJGSWICUS30A110&cg=714",
+        "quote": "作品須有運用到 AI 進行輔助創作， AI的選擇和應用範圍不限；"
+      },
+      {
+        "url": "https://www.hshs.ntpc.edu.tw/app/index.php?Action=downloadfile&file=WVhSMFlXTm9MelV5TDNCMFlWODJPRFF3WHpVeU9ERTBORGRmTkRrd09EQXVjR1Jt&fname=WSGGHGGH2000A1KK50LKRKHGSTTWWTB1YSB040NKTX35PO40NKB4EG54WS10B4SSA4POYX15A404PO14MKSWTSXWKL34FHYSUTXTNOTSWSZW50B4FH10CDPKYW44GG15DGA0NOZWVWJGLO25WX24ZWYS44UXSSTSFC3030US20GCHHHH&cg=714",
+        "quote": "本賽項不強制使用 AI。若有使用，僅限於企畫、概念設計、材質紋理等輔助用途；使用情形須據實填寫於《AI 使用聲明》。"
+      },
+      {
+        "url": "https://www.hshs.ntpc.edu.tw/app/index.php?Action=downloadfile&file=WVhSMFlXTm9MelV5TDNCMFlWODJPRFF3WHpVeU9ERTBORGRmTkRrd09EQXVjR1Jt&fname=WSGGHGGH2000A1KK50LKRKHGSTTWWTB1YSB040NKTX35PO40NKB4EG54WS10B4SSA4POYX15A404PO14MKSWTSXWKL34FHYSUTXTNOTSWSZW50B4FH10CDPKYW44GG15DGA0NOZWVWJGLO25WX24ZWYS44UXSSTSFC3030US20GCHHHH&cg=714",
+        "quote": "嚴禁使用文字生成影片（Text-to-Video）、圖生影片（Image-to-Video）等工具直接輸出正片鏡頭；違者取消參賽資格。"
+      }
+    ]
+  },
+  "links": {
+    "official": "https://www.cccedu.org",
+    "rules": [
+      {
+        "title": "賽事規章",
+        "url": "https://www.hshs.ntpc.edu.tw/app/index.php?Action=downloadfile&file=WVhSMFlXTm9MekV3TDNCMFlWODJOemM1WHpZMk16VTFNalZmTkRZek1Ea3VjR1Jt&fname=0054ROB0RKSSTXHHIGXSRO24OOTWGCICIGJCGCGCLPIDWSA5FCROA0UWFHOOIGA0US54CCYTB0ZSFCWW34TWIC25OPRKRKYSTXYTMLROPOB034B4ECSWYWGHIC40XX15B0NOUWWTXSPKA1MOUSJCGGNPJDGDIGRKQKDCFCA4DGTS45QKPOWS21XXB0043424MOOKZTMOKL24TWKKJDNPB0A5UWB0LLB4WSDCPKROKK04POPO&cg=714"
+      },
+      {
+        "title": "AI遊戲設計比賽辦法",
+        "url": "https://www.hshs.ntpc.edu.tw/app/index.php?Action=downloadfile&file=WVhSMFlXTm9MelV5TDNCMFlWODJPRE01WHpjM056WTFNRjgwT1RBNE1DNXdaR1k9&fname=YW5401OKSSQONP0044JCSXYWKOPKGDWSKLB0ICYSNP25DCB5DCTSA0A434OKIGRKSSTS45YTVSVW54KKYWJGMO25DG24RKNPJDYTNOB5YS2034POECOKYWSSNOPO4521EDPOSW34KKJGSWICUS30A110&cg=714"
+      },
+      {
+        "title": "數位動畫製作比賽辦法",
+        "url": "https://www.hshs.ntpc.edu.tw/app/index.php?Action=downloadfile&file=WVhSMFlXTm9MelV5TDNCMFlWODJPRFF3WHpVeU9ERTBORGRmTkRrd09EQXVjR1Jt&fname=WSGGHGGH2000A1KK50LKRKHGSTTWWTB1YSB040NKTX35PO40NKB4EG54WS10B4SSA4POYX15A404PO14MKSWTSXWKL34FHYSUTXTNOTSWSZW50B4FH10CDPKYW44GG15DGA0NOZWVWJGLO25WX24ZWYS44UXSSTSFC3030US20GCHHHH&cg=714"
+      }
+    ],
+    "registration": "https://cccedu.org"
+  },
+  "found_via": [
+    {
+      "name": "海山高中 學生競賽活動",
+      "url": "https://www.hshs.ntpc.edu.tw/p/406-1000-12038,r156.php"
+    },
+    {
+      "name": "海山高中 學生競賽活動",
+      "url": "https://www.hshs.ntpc.edu.tw/p/406-1000-12080,r156.php"
+    }
+  ],
+  "verification": {
+    "last_verified": "2026-12-01",
+    "method": "single",
+    "unread": [
+      "賽事實況轉播《比賽辦法》",
+      "快速錄剪播《比賽辦法》",
+      "電子競技系列、虛擬運動系列各賽項《比賽辦法》",
+      "《家長同意書》"
+    ],
+    "note": null,
+    "readers": [
+      "claude-opus-5-5"
+    ]
+  },
+  "first_seen": "2026-11-24",
+  "updated": "2026-12-01",
+  "conflict": "《賽事規章》賽項表列遊戲設計每隊 2-4 人、數位動畫製作每隊 1-4 人，《AI遊戲設計比賽辦法》寫每隊 2～6 人，《數位動畫製作比賽辦法》寫每隊 1 至 6 人。《賽事規章》寫遊戲設計、數位動畫製作 10/23 預賽、題目 10/22 公布，兩份《比賽辦法》則寫 10月08日至10月23日繳交預賽作品。"
+}

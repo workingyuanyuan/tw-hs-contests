@@ -1,0 +1,445 @@
+{
+  "schema": 1,
+  "id": "2026-esp-vocabulary-listening-speaking",
+  "title": "華人資訊語文競技與創意設計大賞─2026-2027年度（第十五屆）專業英（日）文(ESP)詞彙與聽寫說能力大賽",
+  "edition": "第十五屆（2026-2027年度）",
+  "summary": "國中至大專學生及教師分組應考專業英（日）文詞彙、聽寫或英文口說測驗。",
+  "organizers": [
+    {
+      "name": "國立臺灣師範大學工業教育學系",
+      "role": "主辦"
+    },
+    {
+      "name": "美國GLAD全球學習與測評發展中心",
+      "role": "協辦"
+    }
+  ],
+  "categories": [
+    "外語"
+  ],
+  "eligibility": {
+    "levels": [
+      "國中",
+      "高中",
+      "高職",
+      "大專"
+    ],
+    "division": "separate",
+    "regions": [
+      "全國"
+    ],
+    "nomination": "school",
+    "team_min": 1,
+    "team_max": 1,
+    "teacher": "required",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.cygsh.cy.edu.tw/p/406-1013-185723,r679.php",
+        "quote": "三、參賽對象與資格：就讀大學（專）院校、高中職（含技術型高中）、國中之在學學生（每位參賽學生均需有指導老師）及現任學校教師。"
+      },
+      {
+        "url": "https://www.cygsh.cy.edu.tw/p/406-1013-185723,r679.php",
+        "quote": "(二)高中職組：專業英文詞彙組(新增專業英文口說測驗(Speaking Tests)項目)、專業英文聽寫能力組、日文單詞組、一般英文單字組、英語文文法聽寫能力組。"
+      },
+      {
+        "url": "https://www.cygsh.cy.edu.tw/p/406-1013-185723,r679.php",
+        "quote": "各校（或各系科）需先辦理校（系科）內賽或檢測，由參賽選手中遴選10%的名額並兼具同類科國際英日文能力證明者得晉級報名區決賽；教師組得直接晉級參加區決賽。"
+      },
+      {
+        "url": "https://sites.google.com/view/gladworldcontest",
+        "quote": "（三）每位晉級區決賽之選手，至多可報名一個類科。"
+      }
+    ]
+  },
+  "dates": [
+    {
+      "kind": "other",
+      "label": "開始受理各校申請辦理校內賽",
+      "date": "2026-09-01",
+      "time": null,
+      "original": "115年9月1日",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.cygsh.cy.edu.tw/p/406-1013-185723,r679.php",
+          "quote": "(一)校內賽於115年9月1日起由各校逕向大賽工作小組提出申請始得辦理，辦理時間依各地區域賽截止日而定。"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "東區學校校內賽辦理截止",
+      "date": "2026-10-25",
+      "time": null,
+      "original": "115年10月25日",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.cygsh.cy.edu.tw/p/406-1013-185723,r679.php",
+          "quote": "１、東區：國立宜蘭大學，訂於115年11月14日（星期六）競賽，該區校內賽115年10月25日截止辦理，115年10月30日區域賽截止報名。"
+        }
+      ]
+    },
+    {
+      "kind": "registration_deadline",
+      "label": "東區區決賽報名截止",
+      "date": "2026-10-30",
+      "time": null,
+      "original": "115年10月30日",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.cygsh.cy.edu.tw/p/406-1013-185723,r679.php",
+          "quote": "１、東區：國立宜蘭大學，訂於115年11月14日（星期六）競賽，該區校內賽115年10月25日截止辦理，115年10月30日區域賽截止報名。"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "中區學校校內賽辦理截止",
+      "date": "2026-11-01",
+      "time": null,
+      "original": "115年11月1日",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.cygsh.cy.edu.tw/p/406-1013-185723,r679.php",
+          "quote": "２、中區：中臺科技大學，訂於115年11月21日（星期六）競賽，該區校內賽115年11月1日截止辦理，115年11月6日區域賽截止報名。"
+        }
+      ]
+    },
+    {
+      "kind": "registration_deadline",
+      "label": "中區區決賽報名截止",
+      "date": "2026-11-06",
+      "time": null,
+      "original": "115年11月6日",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.cygsh.cy.edu.tw/p/406-1013-185723,r679.php",
+          "quote": "２、中區：中臺科技大學，訂於115年11月21日（星期六）競賽，該區校內賽115年11月1日截止辦理，115年11月6日區域賽截止報名。"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "東區區決賽（國立宜蘭大學）",
+      "date": "2026-11-14",
+      "time": null,
+      "original": "115年11月14日",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.cygsh.cy.edu.tw/p/406-1013-185723,r679.php",
+          "quote": "１、東區：國立宜蘭大學，訂於115年11月14日（星期六）競賽，該區校內賽115年10月25日截止辦理，115年10月30日區域賽截止報名。"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "北一區學校校內賽辦理截止",
+      "date": "2026-11-15",
+      "time": null,
+      "original": "115年11月15日",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.cygsh.cy.edu.tw/p/406-1013-185723,r679.php",
+          "quote": "３、北一區：東南科技大學，訂於115年12月5日（星期六）競賽，該區校內賽115年11月15日截止辦理， 115年11月20日區域賽截止報名。"
+        }
+      ]
+    },
+    {
+      "kind": "registration_deadline",
+      "label": "北一區區決賽報名截止",
+      "date": "2026-11-20",
+      "time": null,
+      "original": "115年11月20日",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.cygsh.cy.edu.tw/p/406-1013-185723,r679.php",
+          "quote": "３、北一區：東南科技大學，訂於115年12月5日（星期六）競賽，該區校內賽115年11月15日截止辦理， 115年11月20日區域賽截止報名。"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "中區區決賽（中臺科技大學）",
+      "date": "2026-11-21",
+      "time": null,
+      "original": "115年11月21日",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.cygsh.cy.edu.tw/p/406-1013-185723,r679.php",
+          "quote": "２、中區：中臺科技大學，訂於115年11月21日（星期六）競賽，該區校內賽115年11月1日截止辦理，115年11月6日區域賽截止報名。"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "北二區學校校內賽辦理截止",
+      "date": "2026-11-22",
+      "time": null,
+      "original": "115年11月22日",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.cygsh.cy.edu.tw/p/406-1013-185723,r679.php",
+          "quote": "４、北二區：健行科技大學，訂於115年12月12日（星期六）競賽，該區校內賽115年11月22日截止辦理，115年11月27日區域賽截止報名。"
+        }
+      ]
+    },
+    {
+      "kind": "registration_deadline",
+      "label": "北二區區決賽報名截止",
+      "date": "2026-11-27",
+      "time": null,
+      "original": "115年11月27日",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.cygsh.cy.edu.tw/p/406-1013-185723,r679.php",
+          "quote": "４、北二區：健行科技大學，訂於115年12月12日（星期六）競賽，該區校內賽115年11月22日截止辦理，115年11月27日區域賽截止報名。"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "南區學校校內賽辦理截止",
+      "date": "2026-11-29",
+      "time": null,
+      "original": "115年11月29日",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.cygsh.cy.edu.tw/p/406-1013-185723,r679.php",
+          "quote": "５、南區：正修科技大學，訂於115年12月19日（星期六）競賽，該區校內賽115年11月29日截止辦理，115年12月4日區域賽截止報名。"
+        }
+      ]
+    },
+    {
+      "kind": "registration_deadline",
+      "label": "南區區決賽報名截止",
+      "date": "2026-12-04",
+      "time": null,
+      "original": "115年12月4日",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.cygsh.cy.edu.tw/p/406-1013-185723,r679.php",
+          "quote": "５、南區：正修科技大學，訂於115年12月19日（星期六）競賽，該區校內賽115年11月29日截止辦理，115年12月4日區域賽截止報名。"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "北一區區決賽（東南科技大學）",
+      "date": "2026-12-05",
+      "time": null,
+      "original": "115年12月5日",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.cygsh.cy.edu.tw/p/406-1013-185723,r679.php",
+          "quote": "３、北一區：東南科技大學，訂於115年12月5日（星期六）競賽，該區校內賽115年11月15日截止辦理， 115年11月20日區域賽截止報名。"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "北二區區決賽（健行科技大學）",
+      "date": "2026-12-12",
+      "time": null,
+      "original": "115年12月12日",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.cygsh.cy.edu.tw/p/406-1013-185723,r679.php",
+          "quote": "４、北二區：健行科技大學，訂於115年12月12日（星期六）競賽，該區校內賽115年11月22日截止辦理，115年11月27日區域賽截止報名。"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "南區區決賽（正修科技大學）",
+      "date": "2026-12-19",
+      "time": null,
+      "original": "115年12月19日",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.cygsh.cy.edu.tw/p/406-1013-185723,r679.php",
+          "quote": "５、南區：正修科技大學，訂於115年12月19日（星期六）競賽，該區校內賽115年11月29日截止辦理，115年12月4日區域賽截止報名。"
+        }
+      ]
+    },
+    {
+      "kind": "final_event",
+      "label": "全國總決賽（暫定）",
+      "date": "2027-01-26",
+      "time": null,
+      "original": "2027年1月26日",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://sites.google.com/view/gladworldcontest",
+          "quote": "（二）競賽日期：預定2027年1月26日(星期二)辦理(暫定)。"
+        },
+        {
+          "url": "https://www.nkhs.tp.edu.tw/ischool/public/news_view/show.php?nid=34336",
+          "quote": "(三)全國總決賽預定於116年1月26日（星期二）辦理，相關"
+        }
+      ]
+    }
+  ],
+  "deliverables": [
+    {
+      "stage": "校內賽",
+      "what": "學校提出校內賽申請表與參賽學生名單，學生在校以測評系統應考所報類科",
+      "how": "onsite"
+    },
+    {
+      "stage": "區決賽",
+      "what": "學校提出區決賽申請表、參賽學生名單與所報類科的國際認證證書編號，晉級學生到區域賽場應考一個類科",
+      "how": "onsite"
+    },
+    {
+      "stage": "全國總決賽",
+      "what": "晉級學生線上報名後到總決賽場地應考",
+      "how": "onsite"
+    }
+  ],
+  "attendance": {
+    "value": "all",
+    "where": "校內賽在各校；區決賽在國立宜蘭大學、中臺科技大學、東南科技大學、健行科技大學、正修科技大學；全國總決賽在黎明技術學院、國立臺灣師範大學或指定地點",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://sites.google.com/view/gladworldcontest",
+        "quote": "由各校擇定適當日期（請參照下表之校內賽辦理截止日）與場所，自行舉辦校內賽。"
+      },
+      {
+        "url": "https://sites.google.com/view/gladworldcontest",
+        "quote": "本賽事不受理遠距視訊應考／監考方式，故報名校內賽考生若因病無法到校，一律以棄賽論處且無法安排補考。"
+      },
+      {
+        "url": "https://www.cygsh.cy.edu.tw/p/406-1013-185723,r679.php",
+        "quote": "(二)區決賽分五個區域，各區報名與競賽時間地點如下（如有變動以網站更新資料為準）："
+      },
+      {
+        "url": "https://sites.google.com/view/gladworldcontest",
+        "quote": "（一）全國總決賽地點：黎明技術學院、國立臺灣師範大學或指定地點。"
+      }
+    ]
+  },
+  "fee": {
+    "value": "required",
+    "amount": "區決賽每位選手工本事務費 50 元，專業英文口說測驗(Speaking Tests)組 100 元，以校/系為單位繳納，不退費",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://sites.google.com/view/gladworldcontest",
+        "quote": "※有鑑於歷屆缺考問題導致資源耗損，每位報名本屆區決賽之選手須酌收工本事務費50元；若為報名參賽專業英文口說測驗(Speaking Tests)組，則酌收工本事務費100元，無論競賽當天是否到考，皆不予退費。"
+      },
+      {
+        "url": "https://sites.google.com/view/gladworldcontest",
+        "quote": "※繳納工本事務費50元或100元，以校/系為單位統一繳納，由申請表上的聯絡人為繳納窗口。"
+      }
+    ]
+  },
+  "prizes": {
+    "text": "區決賽頒發獎狀與參賽證書（未到考者不頒參賽證書）；總決賽另頒指導教師教學卓越獎、推廣貢獻獎。",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://sites.google.com/view/gladworldcontest",
+        "quote": "※若未提前來信申請，後續收據會與區域賽獎狀一同寄出。"
+      },
+      {
+        "url": "https://sites.google.com/view/gladworldcontest",
+        "quote": "若競賽當天未參加考試，則不頒發參賽證書。"
+      },
+      {
+        "url": "https://sites.google.com/view/gladworldcontest",
+        "quote": "該欄位所填寫之教師，將作為本屆總決賽頒發之教學卓越獎、推廣貢獻獎項目之 候選人"
+      }
+    ]
+  },
+  "ai_policy": {
+    "value": "unknown",
+    "basis": "unread",
+    "evidence": []
+  },
+  "links": {
+    "official": "https://sites.google.com/view/gladworldcontest",
+    "rules": [
+      {
+        "title": "國立臺灣師範大學來函（115年6月2日）",
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27012/a115003658.pdf"
+      },
+      {
+        "title": "實施要點",
+        "url": "https://drive.google.com/file/d/1ZBwmbn5_W_ZPTLodJ4z7FiQgRY2iN5kP/view?usp=sharing"
+      }
+    ],
+    "registration": null
+  },
+  "found_via": [
+    {
+      "name": "南港高工 重要資訊",
+      "url": "https://www.nkhs.tp.edu.tw/ischool/public/news_view/show.php?nid=34336"
+    },
+    {
+      "name": "苗栗農工 處室公告",
+      "url": "https://www.mlaivs.mlc.edu.tw/ischool/public/news_view/show.php?nid=26074"
+    },
+    {
+      "name": "南港高工 重要資訊",
+      "url": "https://www.nkhs.tp.edu.tw/ischool/public/news_view/show.php?nid=34304"
+    },
+    {
+      "name": "斗六高中 營隊研習競賽",
+      "url": "https://www.tlsh.ylc.edu.tw/2026/06/18/64296/"
+    },
+    {
+      "name": "苗栗高中 學生校外營隊、活動、比賽",
+      "url": "https://www.mlsh.mlc.edu.tw/ischool/public/news_view/show.php?nid=27012"
+    },
+    {
+      "name": "嘉義女中 競賽與投稿",
+      "url": "https://www.cygsh.cy.edu.tw/p/406-1013-185723,r679.php"
+    },
+    {
+      "name": "斗六高中 營隊研習競賽",
+      "url": "https://www.tlsh.ylc.edu.tw/2026/09/03/66733/"
+    },
+    {
+      "name": "金門高中 最新消息",
+      "url": "https://www.kmsh.km.edu.tw/ischool/public/news_view/show.php?nid=21895"
+    }
+  ],
+  "verification": {
+    "last_verified": "2026-12-01",
+    "method": "dual",
+    "unread": [
+      "2026-2027第十五屆專業英日文詞彙(ESP)與聽寫說能力大賽實施要點_20250616.pdf",
+      "各組競賽獲獎名額",
+      "附件一至附件四（校內賽、區決賽申請表與參賽學生名單）",
+      "競賽日期與地點表"
+    ],
+    "note": null,
+    "readers": [
+      "claude-opus-5-5",
+      "claude-opus-5-5"
+    ]
+  },
+  "first_seen": "2026-11-24",
+  "updated": "2026-12-01",
+  "level": "verified",
+  "url": "https://yuanaruru.com/tw-hs-contests/contests/2026-esp-vocabulary-listening-speaking/",
+  "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2026-esp-vocabulary-listening-speaking.md"
+}

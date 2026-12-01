@@ -1,0 +1,334 @@
+{
+  "schema": 1,
+  "id": "2026-ideers",
+  "title": "2026國際抗震盃邀請賽(IDEERS2026)",
+  "edition": "2026",
+  "summary": "高中職、大專與研究所學生組隊設計耐震結構模型，在國震中心現場製作後以振動台測試其耐震能力。",
+  "organizers": [
+    {
+      "name": "國家實驗研究院國家地震工程研究中心",
+      "role": "主辦"
+    },
+    {
+      "name": "中華民國地震工程學會",
+      "role": "協辦"
+    }
+  ],
+  "categories": [
+    "工程與製造"
+  ],
+  "eligibility": {
+    "levels": [
+      "高中",
+      "高職",
+      "大專"
+    ],
+    "division": "separate",
+    "regions": [
+      "全國"
+    ],
+    "nomination": "none",
+    "team_min": null,
+    "team_max": null,
+    "teacher": "unknown",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.hgsh.hc.edu.tw/view-doc/6/2026國際抗震盃邀請賽活動海報.png",
+        "quote": "國內外高中職、大專院校、"
+      },
+      {
+        "url": "https://www.hgsh.hc.edu.tw/view-doc/6/2026國際抗震盃邀請賽活動海報.png",
+        "quote": "研究所在學學生"
+      },
+      {
+        "url": "https://www.ncree.org/IDEERS/2026/",
+        "quote": "7/1(三)中午十二點已開放國內隊伍線上報名。國外隊伍僅為邀請制。"
+      },
+      {
+        "url": "https://www.ncree.org/IDEERS/2026/",
+        "quote": "高中職及大專組各組獎項如下："
+      },
+      {
+        "url": "https://www.ncree.org/IDEERS/2026/",
+        "quote": "高中組模型測試"
+      },
+      {
+        "url": "https://www.hgsh.hc.edu.tw/news/2026%e5%9c%8b%e9%9a%9b%e6%8a%97%e9%9c%87%e7%9b%83%e9%82%80%e8%ab%8b%e8%b3%bdideers2026/",
+        "quote": "本次競賽活動僅接受線上報名，報名時需填列小隊基本資料，並完整上傳『競賽模型設計理念摘要』。"
+      }
+    ]
+  },
+  "dates": [
+    {
+      "kind": "registration_deadline",
+      "label": "線上報名截止",
+      "date": "2026-07-31",
+      "time": "12:00",
+      "original": "115年7月31日(五)中午12點",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.hgsh.hc.edu.tw/news/2026%e5%9c%8b%e9%9a%9b%e6%8a%97%e9%9c%87%e7%9b%83%e9%82%80%e8%ab%8b%e8%b3%bdideers2026/",
+          "quote": "報名時間:自115年7月1日(三)中午12點起開放線上報名， 至115年7月31日(五)中午12點截止。"
+        }
+      ]
+    },
+    {
+      "kind": "shortlist_announcement",
+      "label": "主辦單位寄發參賽錄取通知",
+      "date": "2026-08-07",
+      "time": null,
+      "original": "8/7 (Fri)",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.ncree.org/IDEERS/2026/",
+          "quote": "主辦單位寄發參賽錄取通知 The date of releasing the official notification of attendance 8/7 (Fri)"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "國內隊伍名單更改截止",
+      "date": "2026-10-19",
+      "time": null,
+      "original": "10月19日",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.ncree.org/IDEERS/2026/",
+          "quote": "國內名單更改截止日至 10月19日 止。"
+        }
+      ]
+    },
+    {
+      "kind": "final_event",
+      "label": "研究生組國際研討會",
+      "date": "2026-11-05",
+      "time": null,
+      "original": "11/5 (Thu)",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.ncree.org/IDEERS/2026/",
+          "quote": "研究生組國際研討會 IDEERS Conference (Postgraduate Teams Only) 11/5 (Thu)"
+        }
+      ]
+    },
+    {
+      "kind": "final_event",
+      "label": "報到、現場模型製作、模型審查",
+      "date": "2026-11-06",
+      "time": "08:30",
+      "original": "11/6 (Fri)",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.ncree.org/IDEERS/2026/",
+          "quote": "報到、模型製作、模型審查 On-site model making and reviewing 11/6 (Fri)"
+        },
+        {
+          "url": "https://www.ncree.org/IDEERS/2026/",
+          "quote": "08:30-09:00 報到註冊"
+        }
+      ]
+    },
+    {
+      "kind": "final_event",
+      "label": "模型觀摩、振動台抗震競賽",
+      "date": "2026-11-07",
+      "time": null,
+      "original": "11/7 (Sat)",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.ncree.org/IDEERS/2026/",
+          "quote": "模型觀摩、抗震競賽、頒獎 The competition and closing ceremony 11/7 (Sat)"
+        }
+      ]
+    },
+    {
+      "kind": "result_announcement",
+      "label": "頒獎典禮",
+      "date": "2026-11-07",
+      "time": "16:30",
+      "original": "11/7 (Sat)",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.ncree.org/IDEERS/2026/",
+          "quote": "模型觀摩、抗震競賽、頒獎 The competition and closing ceremony 11/7 (Sat)"
+        },
+        {
+          "url": "https://www.ncree.org/IDEERS/2026/",
+          "quote": "16:30-17:00 頒獎典禮"
+        }
+      ]
+    }
+  ],
+  "deliverables": [
+    {
+      "stage": "報名",
+      "what": "小隊基本資料與『競賽模型設計理念摘要』",
+      "how": "online"
+    },
+    {
+      "stage": "競賽第一天",
+      "what": "現場製作模型並接受模型審查",
+      "how": "onsite"
+    },
+    {
+      "stage": "競賽第二天",
+      "what": "安裝模型，接受振動台抗震測試；另展示設計理念展示品",
+      "how": "onsite"
+    },
+    {
+      "stage": "研究生組國際研討會",
+      "what": "簡報",
+      "how": "onsite"
+    }
+  ],
+  "attendance": {
+    "value": "all",
+    "where": "國家地震工程研究中心台北實驗室（台北市大安區辛亥路三段200號）",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.hgsh.hc.edu.tw/news/2026%e5%9c%8b%e9%9a%9b%e6%8a%97%e9%9c%87%e7%9b%83%e9%82%80%e8%ab%8b%e8%b3%bdideers2026/",
+        "quote": "活動地點為國震中心台北實驗室(台北市辛亥路三段 200號)"
+      },
+      {
+        "url": "https://www.ncree.org/IDEERS/2026/",
+        "quote": "報到、模型製作、模型審查 On-site model making and reviewing 11/6 (Fri)"
+      }
+    ]
+  },
+  "fee": {
+    "value": "unknown",
+    "amount": null,
+    "basis": "unread",
+    "evidence": []
+  },
+  "prizes": {
+    "text": "高中職組、大專組各組：首獎新台幣 20,000 元、貳獎 15,000 元、參獎 10,000 元（皆附獎盃），性價比第四至十名佳作各 2,000 元，結構設計與創意獎最多六隊各 5,000 元，設計理念展示獎最多三隊各 3,000 元，通過 400 gal 耐震獎與通過 900 gal 屹立不倒獎頒獎狀。研究生組：首獎 40,000 元、貳獎 30,000 元、參獎 15,000 元（皆附獎盃），隔減震創新獎一隊 100,000 元及獎盃（可從缺），結構設計獎、建築美觀獎各最多三隊各 5,000 元，設計理念展示獎、最佳簡報獎各三隊各 3,000 元。每位隊員皆有個人獎狀。",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.ncree.org/IDEERS/2026/",
+        "quote": "首 獎：各組性價比第一名之隊伍，每隊頒發新台幣20,000元、獎盃一座及每位隊員個人獎狀。"
+      },
+      {
+        "url": "https://www.ncree.org/IDEERS/2026/",
+        "quote": "貳 獎：各組性價比第二名之隊伍，每隊頒發新台幣15,000元、獎盃一座及每位隊員個人獎狀。"
+      },
+      {
+        "url": "https://www.ncree.org/IDEERS/2026/",
+        "quote": "參 獎：各組性價比第三名之隊伍，每隊頒發新台幣10,000元、獎盃一座及每位隊員個人獎狀。"
+      },
+      {
+        "url": "https://www.ncree.org/IDEERS/2026/",
+        "quote": "性價比佳作：各組性價比第四至十名之隊伍，每隊頒發新台幣2,000元及每位隊員個人獎狀。"
+      },
+      {
+        "url": "https://www.ncree.org/IDEERS/2026/",
+        "quote": "耐震獎：各組模型通過 400 gal 地震力之隊伍，每位隊員頒發個人獎狀。"
+      },
+      {
+        "url": "https://www.ncree.org/IDEERS/2026/",
+        "quote": "屹立不倒獎：各組模型通過 900 gal 地震力之隊伍，每位隊員頒發個人獎狀。"
+      },
+      {
+        "url": "https://www.ncree.org/IDEERS/2026/",
+        "quote": "最多取六隊，每隊頒發新台幣5,000元及每位隊員的個人獎狀。"
+      },
+      {
+        "url": "https://www.ncree.org/IDEERS/2026/",
+        "quote": "最多取三隊，每隊頒發新台幣3,000元及每位隊員的個人獎狀。（原宣傳文宣誤植金額為5,000元，請以網站公告之金額為準。）"
+      },
+      {
+        "url": "https://www.ncree.org/IDEERS/2026/",
+        "quote": "首 獎：各組性價比第一名之隊伍，每隊頒發新台幣40,000元、獎盃一座及每位隊員個人獎狀。"
+      },
+      {
+        "url": "https://www.ncree.org/IDEERS/2026/",
+        "quote": "貳 獎：各組性價比第二名之隊伍，每隊頒發新台幣30,000元、獎盃一座及每位隊員個人獎狀。"
+      },
+      {
+        "url": "https://www.ncree.org/IDEERS/2026/",
+        "quote": "參 獎：各組性價比第三名之隊伍，每隊頒發新台幣15,000元、獎盃一座及每位隊員個人獎狀。"
+      },
+      {
+        "url": "https://www.ncree.org/IDEERS/2026/",
+        "quote": "取一隊頒發新台幣100,000元、獎盃一座及每位隊員個人獎狀。（可從缺）"
+      },
+      {
+        "url": "https://www.ncree.org/IDEERS/2026/",
+        "quote": "結構設計獎：經由裁判團評選，其模型之結構設計、抗震構想與創意理念最佳的隊伍，最多取三隊，每隊頒發新台幣5,000元及每位隊員個人獎狀。"
+      },
+      {
+        "url": "https://www.ncree.org/IDEERS/2026/",
+        "quote": "建築美觀獎：經由裁判團評選，其模型之建築外觀造型、基地與空間使用效能理念最佳的隊伍，最多取三隊，每隊頒發新台幣5,000元及每位隊員個人獎狀。"
+      },
+      {
+        "url": "https://www.ncree.org/IDEERS/2026/",
+        "quote": "最多取三隊，每隊頒發新台幣3,000元及每位隊員個人獎狀。（原宣傳文宣誤植金額為5,000元，請以網站公告之金額為準。）"
+      },
+      {
+        "url": "https://www.ncree.org/IDEERS/2026/",
+        "quote": "最佳簡報獎：於國際研討會中，由評審團選出最佳簡報的參賽隊伍共三隊，每隊頒發新台幣3,000元及每位隊員個人獎狀。"
+      }
+    ]
+  },
+  "ai_policy": {
+    "value": "unknown",
+    "basis": "unread",
+    "evidence": []
+  },
+  "links": {
+    "official": "https://www.ncree.org/IDEERS/2026/",
+    "rules": [
+      {
+        "title": "競賽規則（高中組）",
+        "url": "https://www.ncree.org/IDEERS/2026/download/IDEERS2026_HighSchool_ZH.pdf"
+      },
+      {
+        "title": "競賽規則（大專組）",
+        "url": "https://www.ncree.org/IDEERS/2026/download/IDEERS2026_Undergraduate_ZH.pdf"
+      },
+      {
+        "title": "競賽規則（研究生組）",
+        "url": "https://www.ncree.org/IDEERS/2026/download/IDEERS2026_Graduate_ZH_V2.pdf"
+      }
+    ],
+    "registration": "https://conf.ncree.org.tw/index.aspx?n=E11511060"
+  },
+  "found_via": [
+    {
+      "name": "新竹女中 活動研習",
+      "url": "https://www.hgsh.hc.edu.tw/news/2026%e5%9c%8b%e9%9a%9b%e6%8a%97%e9%9c%87%e7%9b%83%e9%82%80%e8%ab%8b%e8%b3%bdideers2026/"
+    },
+    {
+      "name": "暨大附中 學生研習與競賽活動",
+      "url": "https://www.pshs.ntct.edu.tw/ischool/public/news_view/show.php?nid=33141"
+    }
+  ],
+  "verification": {
+    "last_verified": "2026-12-01",
+    "method": "single",
+    "unread": [
+      "競賽規則（高中組、大專組、研究生組）",
+      "模型設計理念摘要表（IDEERS2026_Proposal.doc）"
+    ],
+    "note": null,
+    "readers": [
+      "claude-opus-5-5"
+    ]
+  },
+  "first_seen": "2026-11-24",
+  "updated": "2026-12-01",
+  "conflict": "國震中心宣傳單（SCAN20260703141512_合併.pdf）列高中職組／大專組與研究生組的設計理念展示獎為 5,000 元；2026 抗震盃網站列每隊 3,000 元，並註明原宣傳文宣誤植金額為5,000元。",
+  "level": "checked",
+  "url": "https://yuanaruru.com/tw-hs-contests/contests/2026-ideers/",
+  "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2026-ideers.md"
+}
