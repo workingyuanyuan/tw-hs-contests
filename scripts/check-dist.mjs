@@ -20,6 +20,7 @@
 // 12. Prose ledger: every unit of the site's own prose is in reviews/prose-ledger.json.
 // 13. Old addresses (data/moved.json): each is no page of its own and sends the reader to a page
 //     that exists, in HTML and in its Markdown twin.
+// Contest pages: no word that states whether the deadline has passed (DATE_STATE); dates only.
 // Header and page text: the header links the first page of each sidebar group (deadlines,
 //     subjects, archive) in order; the page notes link the Markdown twin, llms.txt and
 //     index.json; no text in <main> is about the site or the page; every footnote links a listed source (scripts/check-page-text.mjs).
@@ -70,6 +71,8 @@ const SECTIONS = ['deadlines', 'subjects', 'archive'].map(
 	(dir) => pages.map((p) => p.id).filter((id) => id.startsWith(`${dir}/`)).sort(collator.compare)[0],
 ).filter(Boolean);
 const kindOf = (page) => page.data.kind ?? 'page';
+/** Words that state whether a deadline has passed (open, closed, closing soon). */
+const DATE_STATE = /已截止|尚未截止|未截止|報名中(?!心)|即將截止|仍可報名|已結束|已過期/;
 /** Contest page paths linked from the index pages. */
 const linkedContests = new Set();
 /** Each language's llms.txt, by locale. */
@@ -137,6 +140,16 @@ for (const { id, data } of pages) {
 	if (/<[A-Z][A-Za-z]*[\s/>]/.test(mdProse)) fail(id, 'JSX component tag in Markdown twin');
 	if (/^import\s.+from\s/m.test(mdProse)) fail(id, 'MDX import in Markdown twin');
 	if (/^:::/m.test(mdProse)) fail(id, '`:::` directive in Markdown twin');
+
+	// A built page does not change when a deadline passes, so a contest page gives dates and never the
+	// state a date decides (../AGENTS.md, Research and provenance). The caveat's "報名已於 <date> 截止"
+	// names the date; the words below state the state and are refused anywhere on the page.
+	if (kindOf({ data }) === 'contest') {
+		for (const [text, where] of [[md, 'Markdown twin'], [doc.querySelector('main')?.textContent ?? '', 'HTML']]) {
+			const state = text.match(DATE_STATE);
+			if (state) fail(id, `contest page states a date-decided state "${state[0]}" (${where}); give the date only`);
+		}
+	}
 
 	// The answer under the title is one short sentence.
 	const maxAnswer = 70;

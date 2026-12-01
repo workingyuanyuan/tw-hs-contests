@@ -228,11 +228,10 @@ def contest_page(rec, linked_subjects=frozenset(SUBJECT_SLUGS), shared=frozenset
     teacher = {"required": "須有指導老師", "optional": "可有指導老師", "none": "不設指導老師", "unknown": ""}[e["teacher"]]
     if teacher:
         parts.append(teacher)
-    when = deadline_text(rec)
-    if when and not is_open(rec):
-        when += "（已截止）"
+    # The row gives the date only: a built page does not change when the deadline passes (../AGENTS.md,
+    # Research and provenance). The caveat names the deadline of a contest closed at build time.
     rows = [
-        ("報名截止", when),
+        ("報名截止", deadline_text(rec)),
         ("參賽對象", who),
         ("地區", "、".join(e["regions"])),
         ("報名方式", "須由學校推薦或薦送" if e["nomination"] == "school" else ""),

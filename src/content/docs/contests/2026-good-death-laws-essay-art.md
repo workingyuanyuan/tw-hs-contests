@@ -21,7 +21,7 @@ sources:
 
 | 項目 | 內容 |
 | --- | --- |
-| 報名截止 | 2026-07-31（已截止） |
+| 報名截止 | 2026-07-31 |
 | 地區 | 全國 |
 | 主辦 | 財團法人器官捐贈移植登錄及病人自主推廣中心 |
 | 類別 | [醫護與照顧](/subjects/health-and-care/)、[語文與寫作](/subjects/language-and-writing/)、[美術](/subjects/fine-arts/) |
