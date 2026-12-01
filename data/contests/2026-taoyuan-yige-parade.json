@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "id": "2026-taoyuan-yige-parade",
-  "title": "2027桃園閩南文化節－地方參與藝閣踩街共創行動",
+  "title": "2027桃園閩南文化節「藝閣踩街共創行動」",
   "edition": "2027",
-  "summary": "桃園市社區組織、學校等團隊提案製作藝閣車，入選者完成藝閣車並參加踩街與定點表演。",
+  "summary": "桃園市內社區組織、宮廟、學校等團隊提案製作藝閣車，並組隊扮裝踩街與定點表演。",
   "organizers": [
     {
       "name": "桃園市政府文化局",
@@ -19,9 +19,9 @@
     }
   ],
   "categories": [
-    "技藝與技能",
     "表演藝術",
-    "設計"
+    "技藝與技能",
+    "社會人文"
   ],
   "eligibility": {
     "levels": [
@@ -44,187 +44,267 @@
     "basis": "quote",
     "evidence": [
       {
-        "url": "https://culture.tycg.gov.tw/News_Content.aspx?n=8812&s=1909000",
-        "quote": "凡桃園市內社區組織、人民團體、宮廟、學校等多元社群皆可報名徵件。"
+        "url": "https://ws.tycg.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMTExL3JlbGZpbGUvMTI3MTkvMTkwOTAwMC83ZDk1MmM0MC1kYmZkLTRjMTMtOTc5OS1lZDYwMWM3Mjk3ZmEuZG9jeA%3d%3d&n=MjAyN%2bahg%2bWckumWqeWNl%2baWh%2bWMluevgOOAjOWcsOaWueWPg%2biIh%2biXnemWo%2bi4qeihl%2bWFseWJteihjOWLleOAjeW%2bteS7tuewoeeroCjmoLjlrprniYgpLmRvY3g%3d",
+        "quote": "分傳統造型組及創新造型組，分別公開競賽，凡桃園市內社區組織、人民團體、宮廟、學校等多元社群皆可報名徵件。"
       },
       {
-        "url": "https://bhuntr.com/tw/competitions/fi1xpeqoi5tiqg77xx",
-        "quote": "分兩組報名：傳統造型組、創新造型組，二擇一參賽。"
-      },
-      {
-        "url": "https://bhuntr.com/tw/competitions/fi1xpeqoi5tiqg77xx",
-        "quote": "踩街隊伍每隊至少16人；藝閣車上至少1名真人扮裝互動演出。"
+        "url": "https://ws.tycg.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMTExL3JlbGZpbGUvMTI3MTkvMTkwOTAwMC83ZDk1MmM0MC1kYmZkLTRjMTMtOTc5OS1lZDYwMWM3Mjk3ZmEuZG9jeA%3d%3d&n=MjAyN%2bahg%2bWckumWqeWNl%2baWh%2bWMluevgOOAjOWcsOaWueWPg%2biIh%2biXnemWo%2bi4qeihl%2bWFseWJteihjOWLleOAjeW%2bteS7tuewoeeroCjmoLjlrprniYgpLmRvY3g%3d",
+        "quote": "每隊成員至少16人，根據藝閣車創作主題故事進行故事角色扮裝、或穿搭具閩南、民俗特色之服飾或道具，組成 踩街隊伍，全程跟隨藝閣車，以移動式歌舞、戲劇等動態形式進行踩街遊行競賽。"
       }
     ]
   },
   "dates": [
     {
-      "kind": "registration_deadline",
-      "label": "徵件報名截止",
-      "date": "2026-12-15",
-      "time": "23:59",
-      "original": "115-12-15 23:59",
+      "kind": "other",
+      "label": "藝閣踩街徵件工作坊",
+      "date": "2026-11-11",
+      "time": null,
+      "original": "115年11月11日",
       "basis": "quote",
       "evidence": [
         {
-          "url": "https://bhuntr.com/tw/competitions/fi1xpeqoi5tiqg77xx",
-          "quote": "徵件報名期間115‑11‑02～115‑12‑15 23:59"
-        },
+          "url": "https://ws.tycg.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMTExL3JlbGZpbGUvMTI3MTkvMTkwOTAwMC83ZDk1MmM0MC1kYmZkLTRjMTMtOTc5OS1lZDYwMWM3Mjk3ZmEuZG9jeA%3d%3d&n=MjAyN%2bahg%2bWckumWqeWNl%2baWh%2bWMluevgOOAjOWcsOaWueWPg%2biIh%2biXnemWo%2bi4qeihl%2bWFseWJteihjOWLleOAjeW%2bteS7tuewoeeroCjmoLjlrprniYgpLmRvY3g%3d",
+          "quote": "115年11月11日及11月14日"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "藝閣踩街徵件工作坊",
+      "date": "2026-11-14",
+      "time": null,
+      "original": "11月14日",
+      "basis": "quote",
+      "evidence": [
         {
-          "url": "https://culture.tycg.gov.tw/News_Content.aspx?n=8812&s=1909000",
-          "quote": "115年11月2日(一)至12月15日(二)止"
+          "url": "https://ws.tycg.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMTExL3JlbGZpbGUvMTI3MTkvMTkwOTAwMC83ZDk1MmM0MC1kYmZkLTRjMTMtOTc5OS1lZDYwMWM3Mjk3ZmEuZG9jeA%3d%3d&n=MjAyN%2bahg%2bWckumWqeWNl%2baWh%2bWMluevgOOAjOWcsOaWueWPg%2biIh%2biXnemWo%2bi4qeihl%2bWFseWJteihjOWLleOAjeW%2bteS7tuewoeeroCjmoLjlrprniYgpLmRvY3g%3d",
+          "quote": "115年11月11日及11月14日"
+        }
+      ]
+    },
+    {
+      "kind": "registration_deadline",
+      "label": "徵件截止",
+      "date": "2026-12-15",
+      "time": null,
+      "original": "115年11月2日(一)至12月15日(二)止",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://ws.tycg.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMTExL3JlbGZpbGUvMTI3MTkvMTkwOTAwMC83ZDk1MmM0MC1kYmZkLTRjMTMtOTc5OS1lZDYwMWM3Mjk3ZmEuZG9jeA%3d%3d&n=MjAyN%2bahg%2bWckumWqeWNl%2baWh%2bWMluevgOOAjOWcsOaWueWPg%2biIh%2biXnemWo%2bi4qeihl%2bWFseWJteihjOWLleOAjeW%2bteS7tuewoeeroCjmoLjlrprniYgpLmRvY3g%3d",
+          "quote": "中華民國115年11月2日(一)至12月15日(二)止，主辦單位得視狀況調整徵件時間。"
+        }
+      ]
+    },
+    {
+      "kind": "registration_deadline",
+      "label": "線上報名截止",
+      "date": "2026-12-15",
+      "time": "23:59",
+      "original": "115年12月15日23:59",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://ws.tycg.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMTExL3JlbGZpbGUvMTI3MTkvMTkwOTAwMC83ZDk1MmM0MC1kYmZkLTRjMTMtOTc5OS1lZDYwMWM3Mjk3ZmEuZG9jeA%3d%3d&n=MjAyN%2bahg%2bWckumWqeWNl%2baWh%2bWMluevgOOAjOWcsOaWueWPg%2biIh%2biXnemWo%2bi4qeihl%2bWFseWJteihjOWLleOAjeW%2bteS7tuewoeeroCjmoLjlrprniYgpLmRvY3g%3d",
+          "quote": "報名時間：即日起至115年12月15日23:59止。"
         }
       ]
     },
     {
       "kind": "shortlist_announcement",
-      "label": "初審結果公告",
+      "label": "初審結果公布決賽名單",
       "date": null,
       "time": null,
       "original": "116年1月",
       "basis": "quote",
       "evidence": [
         {
-          "url": "https://bhuntr.com/tw/competitions/fi1xpeqoi5tiqg77xx",
-          "quote": "初審結果公告116年1月"
+          "url": "https://ws.tycg.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMTExL3JlbGZpbGUvMTI3MTkvMTkwOTAwMC83ZDk1MmM0MC1kYmZkLTRjMTMtOTc5OS1lZDYwMWM3Mjk3ZmEuZG9jeA%3d%3d&n=MjAyN%2bahg%2bWckumWqeWNl%2baWh%2bWMluevgOOAjOWcsOaWueWPg%2biIh%2biXnemWo%2bi4qeihl%2bWFseWJteihjOWLleOAjeW%2bteS7tuewoeeroCjmoLjlrprniYgpLmRvY3g%3d",
+          "quote": "初審預計選出共25組團隊進入決賽，結果預計於116年1月公布決賽名單於以下網頁："
         }
       ]
     },
     {
       "kind": "other",
-      "label": "彩排",
-      "date": null,
+      "label": "入選團隊藝閣車開始於桃園大湳森林公園展示",
+      "date": "2027-06-07",
       "time": null,
-      "original": "116‑06‑11",
+      "original": "116年6月7日(星期一)",
       "basis": "quote",
       "evidence": [
         {
-          "url": "https://bhuntr.com/tw/competitions/fi1xpeqoi5tiqg77xx",
-          "quote": "彩排116‑06‑11"
+          "url": "https://ws.tycg.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMTExL3JlbGZpbGUvMTI3MTkvMTkwOTAwMC83ZDk1MmM0MC1kYmZkLTRjMTMtOTc5OS1lZDYwMWM3Mjk3ZmEuZG9jeA%3d%3d&n=MjAyN%2bahg%2bWckumWqeWNl%2baWh%2bWMluevgOOAjOWcsOaWueWPg%2biIh%2biXnemWo%2bi4qeihl%2bWFseWJteihjOWLleOAjeW%2bteS7tuewoeeroCjmoLjlrprniYgpLmRvY3g%3d",
+          "quote": "所有藝閣車預定於116年6月7日(星期一)起放置於桃園大湳森林公園園區中央大道進行展示，展期預計20日。"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "入選團隊彩排",
+      "date": "2027-06-11",
+      "time": null,
+      "original": "116年6月11日",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://ws.tycg.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMTExL3JlbGZpbGUvMTI3MTkvMTkwOTAwMC83ZDk1MmM0MC1kYmZkLTRjMTMtOTc5OS1lZDYwMWM3Mjk3ZmEuZG9jeA%3d%3d&n=MjAyN%2bahg%2bWckumWqeWNl%2baWh%2bWMluevgOOAjOWcsOaWueWPg%2biIh%2biXnemWo%2bi4qeihl%2bWFseWJteihjOWLleOAjeW%2bteS7tuewoeeroCjmoLjlrprniYgpLmRvY3g%3d",
+          "quote": "116年6月11日"
         }
       ]
     },
     {
       "kind": "final_event",
-      "label": "踩街暨決賽、定點表演",
-      "date": null,
+      "label": "藝閣踩街演出及決賽評審",
+      "date": "2027-06-12",
       "time": null,
-      "original": "116‑06‑12",
+      "original": "116年6月12日(星期六)",
       "basis": "quote",
       "evidence": [
         {
-          "url": "https://bhuntr.com/tw/competitions/fi1xpeqoi5tiqg77xx",
-          "quote": "踩街暨決賽、定點表演116‑06‑12（大湳森林公園及周邊）"
+          "url": "https://ws.tycg.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMTExL3JlbGZpbGUvMTI3MTkvMTkwOTAwMC83ZDk1MmM0MC1kYmZkLTRjMTMtOTc5OS1lZDYwMWM3Mjk3ZmEuZG9jeA%3d%3d&n=MjAyN%2bahg%2bWckumWqeWNl%2baWh%2bWMluevgOOAjOWcsOaWueWPg%2biIh%2biXnemWo%2bi4qeihl%2bWFseWJteihjOWLleOAjeW%2bteS7tuewoeeroCjmoLjlrprniYgpLmRvY3g%3d",
+          "quote": "本次活動暫訂於116年6月12日(星期六)，於桃園大湳森林公園園區及周邊道路進行藝閣踩街，並且每隊於園區內進行3分鐘定點演出。"
         }
       ]
     },
     {
-      "kind": "other",
+      "kind": "result_announcement",
       "label": "頒獎典禮",
-      "date": null,
+      "date": "2027-06-26",
       "time": null,
-      "original": "116‑06‑26",
+      "original": "116年6月26日(星期六)",
       "basis": "quote",
       "evidence": [
         {
-          "url": "https://bhuntr.com/tw/competitions/fi1xpeqoi5tiqg77xx",
-          "quote": "頒獎典禮116‑06‑26"
+          "url": "https://ws.tycg.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMTExL3JlbGZpbGUvMTI3MTkvMTkwOTAwMC83ZDk1MmM0MC1kYmZkLTRjMTMtOTc5OS1lZDYwMWM3Mjk3ZmEuZG9jeA%3d%3d&n=MjAyN%2bahg%2bWckumWqeWNl%2baWh%2bWMluevgOOAjOWcsOaWueWPg%2biIh%2biXnemWo%2bi4qeihl%2bWFseWJteihjOWLleOAjeW%2bteS7tuewoeeroCjmoLjlrprniYgpLmRvY3g%3d",
+          "quote": "頒獎典禮預定於116年6月26日(星期六)舉行，各組獲獎前三名的藝閣車(共計6台)，將留置八塊厝民俗藝術村工藝文創館展示一年，得獎團隊須配合移置車輛並配合展場空間佈置。"
         }
       ]
     }
   ],
   "deliverables": [
     {
-      "stage": "報名（線上，二擇一）",
-      "what": "線上表單並上傳圖檔",
+      "stage": "報名（線上）",
+      "what": "填寫報名表單並上傳相關圖檔",
       "how": "online"
     },
     {
-      "stage": "報名（紙本，二擇一）",
-      "what": "報名表、提案計畫書（藝閣車製作、材質工法、踩街表演、單位簡介、完整經費計畫、參考附件），掛號郵寄或親送桃園市政府文化局",
+      "stage": "報名（紙本）",
+      "what": "報名表、提案計畫書（藝閣車設計與材質工法、踩街表演內容、單位簡介、經費計畫）及參考圖片資料",
       "how": "mail"
     },
     {
-      "stage": "入選團隊",
-      "what": "團隊親自製作的藝閣車（須有動力機構與夜間照明），參加踩街遊行與 3 分鐘定點表演",
+      "stage": "決賽（入選團隊）",
+      "what": "自製藝閣車（至少一項動力機構、夜間照明）與至少 16 人踩街隊伍遊行及 3 分鐘定點演出",
       "how": "onsite"
     }
   ],
   "attendance": {
     "value": "finalists",
-    "where": "大湳森林公園及周邊",
+    "where": "桃園大湳森林公園園區及周邊道路",
     "basis": "quote",
     "evidence": [
       {
-        "url": "https://bhuntr.com/tw/competitions/fi1xpeqoi5tiqg77xx",
-        "quote": "入選團隊可獲製作經費補助與硬體資源支援，須完成藝閣車製作，並組隊參加踩街遊行與3分鐘定點表演；"
+        "url": "https://ws.tycg.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMTExL3JlbGZpbGUvMTI3MTkvMTkwOTAwMC83ZDk1MmM0MC1kYmZkLTRjMTMtOTc5OS1lZDYwMWM3Mjk3ZmEuZG9jeA%3d%3d&n=MjAyN%2bahg%2bWckumWqeWNl%2baWh%2bWMluevgOOAjOWcsOaWueWPg%2biIh%2biXnemWo%2bi4qeihl%2bWFseWJteihjOWLleOAjeW%2bteS7tuewoeeroCjmoLjlrprniYgpLmRvY3g%3d",
+        "quote": "本次活動暫訂於116年6月12日(星期六)，於桃園大湳森林公園園區及周邊道路進行藝閣踩街，並且每隊於園區內進行3分鐘定點演出。"
       },
       {
-        "url": "https://bhuntr.com/tw/competitions/fi1xpeqoi5tiqg77xx",
-        "quote": "踩街暨決賽、定點表演116‑06‑12（大湳森林公園及周邊）"
+        "url": "https://ws.tycg.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMTExL3JlbGZpbGUvMTI3MTkvMTkwOTAwMC83ZDk1MmM0MC1kYmZkLTRjMTMtOTc5OS1lZDYwMWM3Mjk3ZmEuZG9jeA%3d%3d&n=MjAyN%2bahg%2bWckumWqeWNl%2baWh%2bWMluevgOOAjOWcsOaWueWPg%2biIh%2biXnemWo%2bi4qeihl%2bWFseWJteihjOWLleOAjeW%2bteS7tuewoeeroCjmoLjlrprniYgpLmRvY3g%3d",
+        "quote": "主辦單位就各參賽團體所送徵件書面資料，邀請評審委員進行書面審查，報名團隊無須到場說明。"
       }
     ]
   },
   "fee": {
-    "value": "unknown",
+    "value": "none",
     "amount": null,
-    "basis": "unread",
-    "evidence": []
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://ws.tycg.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMTExL3JlbGZpbGUvMTI3MTkvMTkwOTAwMC83ZDk1MmM0MC1kYmZkLTRjMTMtOTc5OS1lZDYwMWM3Mjk3ZmEuZG9jeA%3d%3d&n=MjAyN%2bahg%2bWckumWqeWNl%2baWh%2bWMluevgOOAjOWcsOaWueWPg%2biIh%2biXnemWo%2bi4qeihl%2bWFseWJteihjOWLleOAjeW%2bteS7tuewoeeroCjmoLjlrprniYgpLmRvY3g%3d"
+      }
+    ]
   },
   "prizes": {
-    "text": "傳統造型組、創新造型組藝閣製作各設金獎 1 隊 100,000 元、銀獎 1 隊 50,000 元、銅獎 1 隊 30,000 元、佳作 6 隊各 5,000 元；踩街及定點表演設金獎 1 隊 80,000 元、銀獎 1 隊 30,000 元、銅獎 2 隊各 10,000 元、佳作 6 隊各 5,000 元；另有最佳在地故事獎、永續精神獎、新銳獎等特色獎項，皆附獎座，競賽總獎金 63 萬元。入選團隊每隊另獲製作經費補助新臺幣 135,000 元。",
+    "text": "藝閣製作獎傳統造型組、創新造型組各：金獎 1 名 10 萬元、銀獎 1 名 5 萬元、銅獎 1 名 3 萬元、佳作 6 名各 5,000 元；踩街及定點表演獎：金獎 1 名 8 萬元、銀獎 1 名 3 萬元、銅獎 2 名各 1 萬元、佳作 6 名各 5,000 元；另有最佳在地故事獎、永續精神獎各 1 萬元，新銳獎 2 名各 5,000 元，皆附獎座。入選團隊每隊另獲經費 13 萬 5,000 元。",
     "basis": "quote",
     "evidence": [
       {
-        "url": "https://bhuntr.com/tw/competitions/fi1xpeqoi5tiqg77xx",
-        "quote": "傳統造型組‑藝閣製作獎金獎1隊獎金100,000元、獎座銀獎1隊獎金50,000元、獎座銅獎1隊獎金30,000元、獎座佳作6隊獎金5,000元、獎座"
+        "url": "https://ws.tycg.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMTExL3JlbGZpbGUvMTI3MTkvMTkwOTAwMC83ZDk1MmM0MC1kYmZkLTRjMTMtOTc5OS1lZDYwMWM3Mjk3ZmEuZG9jeA%3d%3d&n=MjAyN%2bahg%2bWckumWqeWNl%2baWh%2bWMluevgOOAjOWcsOaWueWPg%2biIh%2biXnemWo%2bi4qeihl%2bWFseWJteihjOWLleOAjeW%2bteS7tuewoeeroCjmoLjlrprniYgpLmRvY3g%3d",
+        "quote": "金獎1名，獎金新臺幣10萬元，獎座1座。"
       },
       {
-        "url": "https://bhuntr.com/tw/competitions/fi1xpeqoi5tiqg77xx",
-        "quote": "創新造型組‑藝閣製作獎金獎1隊獎金100,000元、獎座銀獎1隊獎金50,000元、獎座銅獎1隊獎金30,000元、獎座佳作6隊獎金5,000元、獎座"
+        "url": "https://ws.tycg.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMTExL3JlbGZpbGUvMTI3MTkvMTkwOTAwMC83ZDk1MmM0MC1kYmZkLTRjMTMtOTc5OS1lZDYwMWM3Mjk3ZmEuZG9jeA%3d%3d&n=MjAyN%2bahg%2bWckumWqeWNl%2baWh%2bWMluevgOOAjOWcsOaWueWPg%2biIh%2biXnemWo%2bi4qeihl%2bWFseWJteihjOWLleOAjeW%2bteS7tuewoeeroCjmoLjlrprniYgpLmRvY3g%3d",
+        "quote": "佳作6名，各獎勵獎金新臺幣5,000元，獎座1座。"
       },
       {
-        "url": "https://bhuntr.com/tw/competitions/fi1xpeqoi5tiqg77xx",
-        "quote": "踩街及定點表演獎金獎1隊獎金80,000元、獎座銀獎1隊獎金30,000元、獎座銅獎2隊獎金10,000元、獎座佳作6隊獎金5,000元、獎座"
+        "url": "https://ws.tycg.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMTExL3JlbGZpbGUvMTI3MTkvMTkwOTAwMC83ZDk1MmM0MC1kYmZkLTRjMTMtOTc5OS1lZDYwMWM3Mjk3ZmEuZG9jeA%3d%3d&n=MjAyN%2bahg%2bWckumWqeWNl%2baWh%2bWMluevgOOAjOWcsOaWueWPg%2biIh%2biXnemWo%2bi4qeihl%2bWFseWJteihjOWLleOAjeW%2bteS7tuewoeeroCjmoLjlrprniYgpLmRvY3g%3d",
+        "quote": "金獎1名，獎金新臺幣8萬元，獎座1座。"
       },
       {
-        "url": "https://bhuntr.com/tw/competitions/fi1xpeqoi5tiqg77xx",
-        "quote": "特色獎項最佳在地故事獎(藝閣製作)1隊獎金10,000元、獎座最佳在地故事獎(踩街表演)1隊獎金10,000元、獎座永續精神獎(傳統、創新組各1)2隊每隊獎金10,000元、獎座"
+        "url": "https://ws.tycg.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMTExL3JlbGZpbGUvMTI3MTkvMTkwOTAwMC83ZDk1MmM0MC1kYmZkLTRjMTMtOTc5OS1lZDYwMWM3Mjk3ZmEuZG9jeA%3d%3d&n=MjAyN%2bahg%2bWckumWqeWNl%2baWh%2bWMluevgOOAjOWcsOaWueWPg%2biIh%2biXnemWo%2bi4qeihl%2bWFseWJteihjOWLleOAjeW%2bteS7tuewoeeroCjmoLjlrprniYgpLmRvY3g%3d",
+        "quote": "銅獎2名，獎金新臺幣1萬元，獎座1座。"
       },
       {
-        "url": "https://bhuntr.com/tw/competitions/fi1xpeqoi5tiqg77xx",
-        "quote": "新銳獎（不分組，首次參賽）2隊每隊獎金5,000元、獎座"
+        "url": "https://ws.tycg.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMTExL3JlbGZpbGUvMTI3MTkvMTkwOTAwMC83ZDk1MmM0MC1kYmZkLTRjMTMtOTc5OS1lZDYwMWM3Mjk3ZmEuZG9jeA%3d%3d&n=MjAyN%2bahg%2bWckumWqeWNl%2baWh%2bWMluevgOOAjOWcsOaWueWPg%2biIh%2biXnemWo%2bi4qeihl%2bWFseWJteihjOWLleOAjeW%2bteS7tuewoeeroCjmoLjlrprniYgpLmRvY3g%3d",
+        "quote": "藝閣製作傳統造型及創意造型各1名，各獎勵獎金新臺幣1萬元，獎座1座。"
       },
       {
-        "url": "https://culture.tycg.gov.tw/News_Content.aspx?n=8812&s=1909000",
-        "quote": "競賽總獎金63萬元"
+        "url": "https://ws.tycg.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMTExL3JlbGZpbGUvMTI3MTkvMTkwOTAwMC83ZDk1MmM0MC1kYmZkLTRjMTMtOTc5OS1lZDYwMWM3Mjk3ZmEuZG9jeA%3d%3d&n=MjAyN%2bahg%2bWckumWqeWNl%2baWh%2bWMluevgOOAjOWcsOaWueWPg%2biIh%2biXnemWo%2bi4qeihl%2bWFseWJteihjOWLleOAjeW%2bteS7tuewoeeroCjmoLjlrprniYgpLmRvY3g%3d",
+        "quote": "不分組別，首次參加藝閣踩街且表現傑出者，選出2名，各獎勵獎金新臺幣5,000元，獎座1座。"
       },
       {
-        "url": "https://bhuntr.com/tw/competitions/fi1xpeqoi5tiqg77xx",
-        "quote": "經費：每隊新臺幣135,000元"
+        "url": "https://ws.tycg.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMTExL3JlbGZpbGUvMTI3MTkvMTkwOTAwMC83ZDk1MmM0MC1kYmZkLTRjMTMtOTc5OS1lZDYwMWM3Mjk3ZmEuZG9jeA%3d%3d&n=MjAyN%2bahg%2bWckumWqeWNl%2baWh%2bWMluevgOOAjOWcsOaWueWPg%2biIh%2biXnemWo%2bi4qeihl%2bWFseWJteihjOWLleOAjeW%2bteS7tuewoeeroCjmoLjlrprniYgpLmRvY3g%3d",
+        "quote": "銀獎1名，獎金新臺幣5萬元，獎座1座。"
+      },
+      {
+        "url": "https://ws.tycg.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMTExL3JlbGZpbGUvMTI3MTkvMTkwOTAwMC83ZDk1MmM0MC1kYmZkLTRjMTMtOTc5OS1lZDYwMWM3Mjk3ZmEuZG9jeA%3d%3d&n=MjAyN%2bahg%2bWckumWqeWNl%2baWh%2bWMluevgOOAjOWcsOaWueWPg%2biIh%2biXnemWo%2bi4qeihl%2bWFseWJteihjOWLleOAjeW%2bteS7tuewoeeroCjmoLjlrprniYgpLmRvY3g%3d",
+        "quote": "銅獎1名，獎金新臺幣3萬元，獎座1座。"
+      },
+      {
+        "url": "https://ws.tycg.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMTExL3JlbGZpbGUvMTI3MTkvMTkwOTAwMC83ZDk1MmM0MC1kYmZkLTRjMTMtOTc5OS1lZDYwMWM3Mjk3ZmEuZG9jeA%3d%3d&n=MjAyN%2bahg%2bWckumWqeWNl%2baWh%2bWMluevgOOAjOWcsOaWueWPg%2biIh%2biXnemWo%2bi4qeihl%2bWFseWJteihjOWLleOAjeW%2bteS7tuewoeeroCjmoLjlrprniYgpLmRvY3g%3d",
+        "quote": "銀獎1名，獎金新臺幣3萬元，獎座1座。"
+      },
+      {
+        "url": "https://ws.tycg.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMTExL3JlbGZpbGUvMTI3MTkvMTkwOTAwMC83ZDk1MmM0MC1kYmZkLTRjMTMtOTc5OS1lZDYwMWM3Mjk3ZmEuZG9jeA%3d%3d&n=MjAyN%2bahg%2bWckumWqeWNl%2baWh%2bWMluevgOOAjOWcsOaWueWPg%2biIh%2biXnemWo%2bi4qeihl%2bWFseWJteihjOWLleOAjeW%2bteS7tuewoeeroCjmoLjlrprniYgpLmRvY3g%3d",
+        "quote": "藝閣製作1名，獎金新臺幣1萬元，獎座1座。"
+      },
+      {
+        "url": "https://ws.tycg.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMTExL3JlbGZpbGUvMTI3MTkvMTkwOTAwMC83ZDk1MmM0MC1kYmZkLTRjMTMtOTc5OS1lZDYwMWM3Mjk3ZmEuZG9jeA%3d%3d&n=MjAyN%2bahg%2bWckumWqeWNl%2baWh%2bWMluevgOOAjOWcsOaWueWPg%2biIh%2biXnemWo%2bi4qeihl%2bWFseWJteihjOWLleOAjeW%2bteS7tuewoeeroCjmoLjlrprniYgpLmRvY3g%3d",
+        "quote": "踩街及定點表演1名，獎金新臺幣1萬元，獎座1座。"
+      },
+      {
+        "url": "https://ws.tycg.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMTExL3JlbGZpbGUvMTI3MTkvMTkwOTAwMC83ZDk1MmM0MC1kYmZkLTRjMTMtOTc5OS1lZDYwMWM3Mjk3ZmEuZG9jeA%3d%3d&n=MjAyN%2bahg%2bWckumWqeWNl%2baWh%2bWMluevgOOAjOWcsOaWueWPg%2biIh%2biXnemWo%2bi4qeihl%2bWFseWJteihjOWLleOAjeW%2bteS7tuewoeeroCjmoLjlrprniYgpLmRvY3g%3d",
+        "quote": "經徵件入選團隊，每隊提供經費新臺幣13萬5,000元整，"
       }
     ]
   },
   "ai_policy": {
-    "value": "unknown",
-    "basis": "unread",
-    "evidence": []
+    "value": "not_mentioned",
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://ws.tycg.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMTExL3JlbGZpbGUvMTI3MTkvMTkwOTAwMC83ZDk1MmM0MC1kYmZkLTRjMTMtOTc5OS1lZDYwMWM3Mjk3ZmEuZG9jeA%3d%3d&n=MjAyN%2bahg%2bWckumWqeWNl%2baWh%2bWMluevgOOAjOWcsOaWueWPg%2biIh%2biXnemWo%2bi4qeihl%2bWFseWJteihjOWLleOAjeW%2bteS7tuewoeeroCjmoLjlrprniYgpLmRvY3g%3d"
+      }
+    ]
   },
   "links": {
     "official": "https://culture.tycg.gov.tw/News_Content.aspx?n=8812&s=1909000",
     "rules": [
       {
-        "title": "徵件簡章（核定版，PDF）",
-        "url": "https://ws.tycg.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMTExL3JlbGZpbGUvMTI3MTkvMTkwOTAwMC83ZDk1MmM0MC1kYmZkLTRjMTMtOTc5OS1lZDYwMWM3Mjk3ZmEucGRm&n=MjAyN%2bahg%2bWckumWqeWNl%2baWh%2bWMluevgOOAjOWcsOaWueWPg%2biIh%2biXnemWo%2bi4qeihl%2bWFseWJteihjOWLleOAjeW%2bteS7tuewoeeroCjmoLjlrprniYgpLnBkZg%3d%3d"
+        "title": "徵件簡章（docx）",
+        "url": "https://ws.tycg.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMTExL3JlbGZpbGUvMTI3MTkvMTkwOTAwMC83ZDk1MmM0MC1kYmZkLTRjMTMtOTc5OS1lZDYwMWM3Mjk3ZmEuZG9jeA%3d%3d&n=MjAyN%2bahg%2bWckumWqeWNl%2baWh%2bWMluevgOOAjOWcsOaWueWPg%2biIh%2biXnemWo%2bi4qeihl%2bWFseWJteihjOWLleOAjeW%2bteS7tuewoeeroCjmoLjlrprniYgpLmRvY3g%3d"
       },
       {
-        "title": "徵件簡章（核定版，DOCX）",
-        "url": "https://ws.tycg.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMTExL3JlbGZpbGUvMTI3MTkvMTkwOTAwMC83ZDk1MmM0MC1kYmZkLTRjMTMtOTc5OS1lZDYwMWM3Mjk3ZmEuZG9jeA%3d%3d&n=MjAyN%2bahg%2bWckumWqeWNl%2baWh%2bWMluevgOOAjOWcsOaWueWPg%2biIh%2biXnemWo%2bi4qeihl%2bWFseWJteihjOWLleOAjeW%2bteS7tuewoeeroCjmoLjlrprniYgpLmRvY3g%3d"
+        "title": "徵件簡章（PDF）",
+        "url": "https://ws.tycg.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMTExL3JlbGZpbGUvMTI3MTkvMTkwOTAwMC83ZDk1MmM0MC1kYmZkLTRjMTMtOTc5OS1lZDYwMWM3Mjk3ZmEucGRm&n=MjAyN%2bahg%2bWckumWqeWNl%2baWh%2bWMluevgOOAjOWcsOaWueWPg%2biIh%2biXnemWo%2bi4qeihl%2bWFseWJteihjOWLleOAjeW%2bteS7tuewoeeroCjmoLjlrprniYgpLnBkZg%3d%3d"
       }
     ],
     "registration": "https://reurl.cc/k9bKnr"
   },
   "found_via": [
+    {
+      "name": "culture.tycg.gov.tw",
+      "url": "https://culture.tycg.gov.tw/News_Content.aspx?n=8812&s=1909000"
+    },
     {
       "name": "獎金獵人 競賽平台",
       "url": "https://bhuntr.com/tw/competitions/fi1xpeqoi5tiqg77xx"
@@ -232,13 +312,9 @@
   ],
   "verification": {
     "last_verified": "2026-12-01",
-    "method": "single",
-    "unread": [
-      "2027桃園閩南文化節「地方參與藝閣踩街共創行動」徵件簡章(核定版)",
-      "報名表",
-      "徵件海報-橫式4"
-    ],
-    "note": "第二次讀取沒有確認：推薦",
+    "method": "dual",
+    "unread": [],
+    "note": null,
     "readers": [
       "claude-opus-5-5",
       "claude-opus-5-5"

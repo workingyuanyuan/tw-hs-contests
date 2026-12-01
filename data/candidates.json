@@ -21025,6 +21025,11 @@
   "deadline": null,
   "urls": [
    {
+    "url": "https://cdn.bountyhunter.co/file-presign/cf67b1b4-e6a4-4b41-83fb-82d7bc2d2ae3.jpg?dl=%E4%B8%AD%E8%8F%AF%E8%A9%A9%E5%AD%B8%E7%A0%94%E7%A9%B6%E6%9C%832026%E5%B9%B4%E7%AC%AC%E4%BA%8C%E5%A0%B4%E5%85%A8%E7%90%83%E5%BE%B5%E8%81%AF%E6%B4%BB%E5%8B%95.jpg",
+    "role": "rules",
+    "name": ""
+   },
+   {
     "url": "https://bhuntr.com/tw/competitions/26q7ud3obvx6jq7kxv",
     "role": "announcement",
     "name": "獎金獵人 競賽平台"
@@ -21036,14 +21041,9 @@
   "status": "done",
   "attempts": 1,
   "record": "2026-cpra-global-couplet-2",
-  "note": "search found nothing that names this contest and edition",
+  "note": "single, checked",
   "tried": "2026-12-01",
-  "searched": "2026-12-01",
-  "second": {
-   "attempts": 1,
-   "tried": "2026-12-01",
-   "note": "dual"
-  }
+  "searched": "2026-12-01"
  },
  {
   "key": "c0674",
@@ -21683,6 +21683,26 @@
   "deadline": null,
   "urls": [
    {
+    "url": "https://culture.tycg.gov.tw/News_Content.aspx?n=8812&s=1909000",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://reurl.cc/k9bKnr",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://ws.tycg.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMTExL3JlbGZpbGUvMTI3MTkvMTkwOTAwMC83ZDk1MmM0MC1kYmZkLTRjMTMtOTc5OS1lZDYwMWM3Mjk3ZmEuZG9jeA%3d%3d&n=MjAyN%2bahg%2bWckumWqeWNl%2baWh%2bWMluevgOOAjOWcsOaWueWPg%2biIh%2biXnemWo%2bi4qeihl%2bWFseWJteihjOWLleOAjeW%2bteS7tuewoeeroCjmoLjlrprniYgpLmRvY3g%3d",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://ws.tycg.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMTExL3JlbGZpbGUvMTI3MTkvMTkwOTAwMC83ZDk1MmM0MC1kYmZkLTRjMTMtOTc5OS1lZDYwMWM3Mjk3ZmEucGRm&n=MjAyN%2bahg%2bWckumWqeWNl%2baWh%2bWMluevgOOAjOWcsOaWueWPg%2biIh%2biXnemWo%2bi4qeihl%2bWFseWJteihjOWLleOAjeW%2bteS7tuewoeeroCjmoLjlrprniYgpLnBkZg%3d%3d",
+    "role": "rules",
+    "name": ""
+   },
+   {
     "url": "https://bhuntr.com/tw/competitions/fi1xpeqoi5tiqg77xx",
     "role": "announcement",
     "name": "獎金獵人 競賽平台"
@@ -21699,7 +21719,7 @@
   "second": {
    "attempts": 1,
    "tried": "2026-12-01",
-   "note": "single"
+   "note": "dual"
   }
  },
  {
@@ -21923,6 +21943,21 @@
   "deadline": null,
   "urls": [
    {
+    "url": "http://www.pulima.com.tw",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "http://www.pulima.com.tw/artaward20232407231605160061026093018140515676.aspx",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "http://www.pulima.com.tw/pulimaartaward2023220705160323922452407261022327675726091817052210980.aspx",
+    "role": "rules",
+    "name": ""
+   },
+   {
     "url": "https://bhuntr.com/tw/competitions/lsjbrnfuh1sqppqqtv",
     "role": "announcement",
     "name": "獎金獵人 競賽平台"
@@ -21934,7 +21969,7 @@
   "status": "done",
   "attempts": 1,
   "record": "2027-pulima-art-award",
-  "note": "search found nothing that names this contest and edition",
+  "note": "single, checked",
   "tried": "2026-12-01",
   "searched": "2026-12-01",
   "second": {
