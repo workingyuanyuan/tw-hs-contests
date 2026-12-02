@@ -3,7 +3,7 @@ title: "World Grand Prix Photography Awards"
 description: "18 歲以上攝影者選擇參賽類別，每件投稿一張攝影作品，依評分獲頒白金、金、銀獎。"
 appliesTo: "2026 Winter Season 這一屆"
 caveat: "高中職學生與大專生或社會人士同組評比。官網 About 頁寫參賽者須年滿 18 歲，Terms & Conditions 則規定未滿 18 歲者由家長或法定監護人填寫報名；官網 Apply 與 About 頁寫每件報名費 £15，獎金獵人刊登頁寫 £10。"
-lastVerified: 2026-12-01
+lastVerified: 2026-12-02
 kind: "contest"
 deadline: "2026-12-15"
 sources:

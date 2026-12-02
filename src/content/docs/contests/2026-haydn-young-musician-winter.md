@@ -3,7 +3,7 @@ title: "Haydn Young Musician Competition UK"
 description: "器樂、聲樂、作曲、指揮或室內樂的音樂家依年齡或主題組別參賽，以一首樂曲的演奏影片受評。"
 appliesTo: "2026 Winter Season 這一屆"
 caveat: "報名已於 2026-11-21 截止。Chamber Music 組報名費在 Entry Info 頁為 £50，在 Apply 頁的報名表為 £60。"
-lastVerified: 2026-12-01
+lastVerified: 2026-12-02
 kind: "contest"
 deadline: "2026-11-21"
 sources:

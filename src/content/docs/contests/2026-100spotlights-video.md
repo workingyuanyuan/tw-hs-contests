@@ -3,7 +3,7 @@ title: "台灣觀光100亮點-亮點熱映中 限時招募短影音玩家"
 description: "喜愛旅遊者報名任務媒合，入選後前往指定亮點拍攝60至90秒短影音，於社群發布並在去趣建行程回傳連結。"
 appliesTo: "2026 這一屆"
 caveat: "報名已於 2026-11-30 截止。"
-lastVerified: 2026-12-01
+lastVerified: 2026-12-02
 kind: "contest"
 deadline: "2026-11-30"
 sources:

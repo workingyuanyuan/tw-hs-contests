@@ -1,18 +1,18 @@
 {
   "schema": 1,
   "id": "2027-bahamut-acg-award",
-  "title": "2027 巴哈姆特 ACG 創作大賽",
+  "title": "2027 ACG 創作大賽",
   "edition": "2027",
-  "summary": "業餘、學生創作者及獨立開發者團隊以原創動畫、漫畫或遊戲作品參賽，分三組評選。",
+  "summary": "業餘、學生創作者或獨立團隊以個人或團體投稿一件原創動畫、漫畫或遊戲作品，主題不限。",
   "organizers": [
     {
-      "name": "巴哈姆特電玩資訊站",
+      "name": "巴哈姆特",
       "role": "主辦"
     }
   ],
   "categories": [
-    "影音",
     "美術",
+    "影音",
     "資訊與 AI"
   ],
   "eligibility": {
@@ -36,43 +36,47 @@
     "basis": "quote",
     "evidence": [
       {
-        "url": "https://prj.gamer.com.tw/acgaward/2027/anime_rule/",
-        "quote": "對象為業餘、學生創作者、獨立開發者團隊。"
-      },
-      {
         "url": "https://prj.gamer.com.tw/acgaward/2027/manga_rule/",
         "quote": "對象為無商業簽約之業餘、學生創作者。"
       },
       {
-        "url": "https://prj.gamer.com.tw/acgaward/2027/anime_rule/",
+        "url": "https://prj.gamer.com.tw/acgaward/2027/game_rule/",
+        "quote": "對象為業餘、學生創作者、獨立開發者團隊。"
+      },
+      {
+        "url": "https://prj.gamer.com.tw/acgaward/2027/game_rule/",
         "quote": "個人或團體，均可報名參加。(團體需派出一位主要聯絡人)"
       },
       {
-        "url": "https://prj.gamer.com.tw/acgaward/2027/anime_rule/",
+        "url": "https://prj.gamer.com.tw/acgaward/2027/game_rule/",
         "quote": "不限年齡、性別、國籍。"
       },
       {
         "url": "https://prj.gamer.com.tw/acgaward/2027/game_rule/",
         "quote": "團隊人數 10 人以下（含外包人力）"
-      },
-      {
-        "url": "https://prj.gamer.com.tw/acgaward/2027/anime_rule/",
-        "quote": "每個作品需完成線上報名手續"
       }
     ]
   },
   "dates": [
     {
       "kind": "registration_deadline",
-      "label": "報名及交件截止",
+      "label": "報名交件截止",
       "date": "2027-05-20",
       "time": null,
-      "original": "即日起 ~ 2027 / 5 / 20 (四)",
+      "original": "2027 / 5 / 20 (四)",
       "basis": "quote",
       "evidence": [
         {
+          "url": "https://prj.gamer.com.tw/acgaward/2027/game_rule/",
+          "quote": "即日起 ~ 2027 / 5 / 20 (四)"
+        },
+        {
+          "url": "https://prj.gamer.com.tw/acgaward/2027/manga_rule/",
+          "quote": "即日起 ~ 2027 / 5 / 20 (四)"
+        },
+        {
           "url": "https://prj.gamer.com.tw/acgaward/2027/anime_rule/",
-          "quote": "報名交件\n即日起 ~ 2027 / 5 / 20 (四)"
+          "quote": "即日起 ~ 2027 / 5 / 20 (四)"
         }
       ]
     },
@@ -81,12 +85,20 @@
       "label": "作品初審結束",
       "date": "2027-06-18",
       "time": null,
-      "original": "2027 / 5 / 21 (五) ~ 2027 / 6 / 18 (五)",
+      "original": "2027 / 6 / 18 (五)",
       "basis": "quote",
       "evidence": [
         {
+          "url": "https://prj.gamer.com.tw/acgaward/2027/game_rule/",
+          "quote": "2027 / 5 / 21 (五) ~ 2027 / 6 / 18 (五)"
+        },
+        {
+          "url": "https://prj.gamer.com.tw/acgaward/2027/manga_rule/",
+          "quote": "2027 / 5 / 21 (五) ~ 2027 / 6 / 18 (五)"
+        },
+        {
           "url": "https://prj.gamer.com.tw/acgaward/2027/anime_rule/",
-          "quote": "作品初審\n2027 / 5 / 21 (五) ~ 2027 / 6 / 18 (五)"
+          "quote": "2027 / 5 / 21 (五) ~ 2027 / 6 / 18 (五)"
         }
       ]
     },
@@ -95,12 +107,20 @@
       "label": "人氣賞線上投票截止",
       "date": "2027-07-05",
       "time": null,
-      "original": "2027 / 6 / 21 (一) ~ 2027 / 7 / 5 (一)",
+      "original": "2027 / 7 / 5 (一)",
       "basis": "quote",
       "evidence": [
         {
+          "url": "https://prj.gamer.com.tw/acgaward/2027/game_rule/",
+          "quote": "2027 / 6 / 21 (一) ~ 2027 / 7 / 5 (一)"
+        },
+        {
+          "url": "https://prj.gamer.com.tw/acgaward/2027/manga_rule/",
+          "quote": "2027 / 6 / 21 (一) ~ 2027 / 7 / 5 (一)"
+        },
+        {
           "url": "https://prj.gamer.com.tw/acgaward/2027/anime_rule/",
-          "quote": "線上投票\n2027 / 6 / 21 (一) ~ 2027 / 7 / 5 (一)"
+          "quote": "2027 / 6 / 21 (一) ~ 2027 / 7 / 5 (一)"
         }
       ]
     },
@@ -109,12 +129,20 @@
       "label": "評審複審結束",
       "date": "2027-07-16",
       "time": null,
-      "original": "2027 / 6 / 21 (一) ~ 2027 / 7 / 16 (五)",
+      "original": "2027 / 7 / 16 (五)",
       "basis": "quote",
       "evidence": [
         {
+          "url": "https://prj.gamer.com.tw/acgaward/2027/game_rule/",
+          "quote": "2027 / 6 / 21 (一) ~ 2027 / 7 / 16 (五)"
+        },
+        {
+          "url": "https://prj.gamer.com.tw/acgaward/2027/manga_rule/",
+          "quote": "2027 / 6 / 21 (一) ~ 2027 / 7 / 16 (五)"
+        },
+        {
           "url": "https://prj.gamer.com.tw/acgaward/2027/anime_rule/",
-          "quote": "評審複審\n2027 / 6 / 21 (一) ~ 2027 / 7 / 16 (五)"
+          "quote": "2027 / 6 / 21 (一) ~ 2027 / 7 / 16 (五)"
         }
       ]
     },
@@ -127,12 +155,16 @@
       "basis": "quote",
       "evidence": [
         {
-          "url": "https://prj.gamer.com.tw/acgaward/2027/anime_rule/",
-          "quote": "頒獎典禮\n2027 / 8 / 21 (六)"
+          "url": "https://prj.gamer.com.tw/acgaward/2027/game_rule/",
+          "quote": "2027 / 8 / 21 (六)"
+        },
+        {
+          "url": "https://prj.gamer.com.tw/acgaward/2027/manga_rule/",
+          "quote": "2027 / 8 / 21 (六)"
         },
         {
           "url": "https://prj.gamer.com.tw/acgaward/2027/anime_rule/",
-          "quote": "複審：由 評審委員 針對入圍作品進行討論，評選出得獎者，並在頒獎典禮當天公布。"
+          "quote": "2027 / 8 / 21 (六)"
         }
       ]
     }
@@ -140,27 +172,17 @@
   "deliverables": [
     {
       "stage": "報名交件（動畫組）",
-      "what": "20 分鐘以內的 2D、3D 或停格/偶動畫影片原始檔（MP4、MOV，1920 x 1080 以上）；對白、旁白非國語者須嵌入繁體中文或英文字幕",
+      "what": "20 分鐘以內的 2D、3D 或停格/偶動畫完整影片原始檔（MP4、MOV，1920 x 1080 以上）",
       "how": "online"
     },
     {
-      "stage": "報名交件（漫畫組頁漫）",
-      "what": "17 至 46 頁（含封面）黑白稿，210 mm x 297 mm，JPG、300dpi 以上",
+      "stage": "報名交件（漫畫組）",
+      "what": "單篇完整原創漫畫 JPG（300dpi 以上）：頁漫 17 - 46 頁（含封面）黑白稿，或條漫 40 格以上",
       "how": "online"
     },
     {
-      "stage": "報名交件（漫畫組條漫）",
-      "what": "總格數 40 格以上、寬 800 px 的黑白或彩色稿，JPG、300dpi 以上",
-      "how": "online"
-    },
-    {
-      "stage": "報名交件（遊戲組 APP 遊戲）",
-      "what": "可於 Android 12 裝置安裝遊玩的 APK 或 Google Play 下載連結，支援繁體中文或英文",
-      "how": "online"
-    },
-    {
-      "stage": "報名交件（遊戲組 PC 遊戲）",
-      "what": "Windows 主程式（安裝/執行檔）或 Steam 下載連結，支援繁體中文或英文；付費正式版另附五組啟動序號",
+      "stage": "報名交件（遊戲組）",
+      "what": "APP 遊戲（Android 12 可安裝的 APK 或 Google Play 連結）或 PC 遊戲（Windows 主程式或 Steam 下載連結），支援繁體中文或英文",
       "how": "online"
     }
   ],
@@ -170,13 +192,19 @@
     "basis": "absent",
     "evidence": [
       {
-        "url": "https://prj.gamer.com.tw/acgaward/2027/anime_rule/"
+        "url": "https://prj.gamer.com.tw/acgaward/2027/game_rule/"
       },
       {
         "url": "https://prj.gamer.com.tw/acgaward/2027/manga_rule/"
       },
       {
-        "url": "https://prj.gamer.com.tw/acgaward/2027/game_rule/"
+        "url": "https://prj.gamer.com.tw/acgaward/2027/anime_rule/"
+      },
+      {
+        "url": "https://prj.gamer.com.tw/acgaward/2027/"
+      },
+      {
+        "url": "https://forum.gamer.com.tw/C.php?bsn=60550&snA=96&tnum=1"
       }
     ]
   },
@@ -186,13 +214,16 @@
     "basis": "absent",
     "evidence": [
       {
-        "url": "https://prj.gamer.com.tw/acgaward/2027/anime_rule/"
+        "url": "https://prj.gamer.com.tw/acgaward/2027/game_rule/"
       },
       {
         "url": "https://prj.gamer.com.tw/acgaward/2027/manga_rule/"
       },
       {
-        "url": "https://prj.gamer.com.tw/acgaward/2027/game_rule/"
+        "url": "https://prj.gamer.com.tw/acgaward/2027/anime_rule/"
+      },
+      {
+        "url": "https://prj.gamer.com.tw/acgaward/2027/"
       },
       {
         "url": "https://forum.gamer.com.tw/C.php?bsn=60550&snA=96&tnum=1"
@@ -200,44 +231,48 @@
     ]
   },
   "prizes": {
-    "text": "各組分別頒發：金賞獎金 50,000 元、銀賞 30,000 元、銅賞 10,000 元，皆附獎盃一座與巴哈姆特 GNN 專訪；優選賞紀念獎章一只；人氣賞（網友投票最高票）獎金 5,000 元及紀念獎章；特別賞各獎金 4,000 元及獎盃一座（動畫組：最佳劇情、3D最佳美術、2D最佳美術、最佳動畫表演；漫畫組：特別潛力獎、最佳美術、最佳劇情；遊戲組：最佳創意、最佳3D美術、最佳2D美術）。",
+    "text": "三組各設金賞 50,000 元、銀賞 30,000 元、銅賞 10,000 元（皆附獎盃與巴哈姆特 GNN 專訪）、優選賞紀念獎章、人氣賞 5,000 元與紀念獎章、特別賞 4,000 元與獎盃；動畫組與漫畫組得獎者另得 CLIP STUDIO PAINT EX 授權；遊戲組另設侍達遊戲特別獎與 GameWorks 發展潛力獎各 25,000 元與獎盃，及 Google Play 特別獎（Google Pixel 智慧型手機、Google Play 商店頭版推薦一週、獎盃）。",
     "basis": "quote",
     "evidence": [
       {
-        "url": "https://prj.gamer.com.tw/acgaward/2027/anime_rule/",
-        "quote": "金賞\n獎金 50,000 元整、獎盃一座、巴哈姆特 GNN 專訪"
-      },
-      {
-        "url": "https://prj.gamer.com.tw/acgaward/2027/anime_rule/",
-        "quote": "銀賞\n獎金 30,000 元整、獎盃一座、巴哈姆特 GNN 專訪"
-      },
-      {
-        "url": "https://prj.gamer.com.tw/acgaward/2027/anime_rule/",
-        "quote": "銅賞\n獎金 10,000 元整、獎盃一座、巴哈姆特 GNN 專訪"
-      },
-      {
-        "url": "https://prj.gamer.com.tw/acgaward/2027/anime_rule/",
-        "quote": "優選賞\n紀念獎章一只"
-      },
-      {
-        "url": "https://prj.gamer.com.tw/acgaward/2027/anime_rule/",
-        "quote": "人氣賞\n獎金 5,000 元整、紀念獎章一只"
-      },
-      {
-        "url": "https://prj.gamer.com.tw/acgaward/2027/anime_rule/",
-        "quote": "獎項說明：此獎項為網友投票，最高票者將可獲得該組人氣賞。"
-      },
-      {
-        "url": "https://prj.gamer.com.tw/acgaward/2027/anime_rule/",
-        "quote": "特別賞 - 最佳劇情/3D最佳美術/2D最佳美術/最佳動畫表演\n獎金 4,000 元整、獎盃一座"
-      },
-      {
-        "url": "https://prj.gamer.com.tw/acgaward/2027/manga_rule/",
-        "quote": "特別賞 - 特別潛力獎/最佳美術/最佳劇情\n獎金 4,000 元整、獎盃一座"
+        "url": "https://prj.gamer.com.tw/acgaward/2027/game_rule/",
+        "quote": "獎金 50,000 元整、獎盃一座、巴哈姆特 GNN 專訪"
       },
       {
         "url": "https://prj.gamer.com.tw/acgaward/2027/game_rule/",
-        "quote": "特別賞 - 最佳創意/最佳3D美術/最佳2D美術\n獎金 4,000 元整、獎盃一座"
+        "quote": "獎金 30,000 元整、獎盃一座、巴哈姆特 GNN 專訪"
+      },
+      {
+        "url": "https://prj.gamer.com.tw/acgaward/2027/game_rule/",
+        "quote": "獎金 10,000 元整、獎盃一座、巴哈姆特 GNN 專訪"
+      },
+      {
+        "url": "https://prj.gamer.com.tw/acgaward/2027/game_rule/",
+        "quote": "獎金 5,000 元整、紀念獎章一只"
+      },
+      {
+        "url": "https://prj.gamer.com.tw/acgaward/2027/game_rule/",
+        "quote": "獎金 4,000 元整、獎盃一座"
+      },
+      {
+        "url": "https://prj.gamer.com.tw/acgaward/2027/game_rule/",
+        "quote": "獎金 25,000 元整、獎盃一座"
+      },
+      {
+        "url": "https://prj.gamer.com.tw/acgaward/2027/game_rule/",
+        "quote": "Google Pixel 智慧型手機一支、Google Play 商店頭版推薦一週、獎盃一座"
+      },
+      {
+        "url": "https://prj.gamer.com.tw/acgaward/2027/manga_rule/",
+        "quote": "獎金 50,000 元整、獎盃一座、巴哈姆特 GNN 專訪、CLIP STUDIO PAINT EX 1裝置 (3年版)"
+      },
+      {
+        "url": "https://prj.gamer.com.tw/acgaward/2027/manga_rule/",
+        "quote": "紀念獎章一只、CLIP STUDIO PAINT EX 1裝置 (6個月版)"
+      },
+      {
+        "url": "https://prj.gamer.com.tw/acgaward/2027/anime_rule/",
+        "quote": "獎金 4,000 元整、獎盃一座、CLIP STUDIO PAINT EX 1裝置 (6個月版)"
       }
     ]
   },
@@ -246,20 +281,16 @@
     "basis": "quote",
     "evidence": [
       {
-        "url": "https://prj.gamer.com.tw/acgaward/2027/anime_rule/",
-        "quote": "為確保比賽的公平性與作品之完整著作權歸屬，禁止生成式 AI 技術之使用。"
+        "url": "https://prj.gamer.com.tw/acgaward/2027/manga_rule/",
+        "quote": "為確保賽事公平性及作品原創性，參賽作品禁止使用生成式 AI 產出美術、動畫、音樂、音效、劇情、對白及文字等創作素材。"
       },
       {
-        "url": "https://forum.gamer.com.tw/C.php?bsn=60550&snA=96&tnum=1",
-        "quote": "為維護賽事公平性及作品原創性，參賽作品禁止使用生成式 AI 產出美術、動畫、音樂、音效、劇情、對白、文字等創作素材。"
+        "url": "https://prj.gamer.com.tw/acgaward/2027/manga_rule/",
+        "quote": "惟不涉及作品內容生成之輔助用途，如創意諮詢、劇情分析及作品評論等，不在此限。"
       },
       {
-        "url": "https://forum.gamer.com.tw/C.php?bsn=60550&snA=96&tnum=1",
-        "quote": "惟不涉及作品內容生成之輔助用途，如創意諮詢、劇情分析及作品評論等，不在此限，作品的實際創作內容仍須由參賽者自行完成。"
-      },
-      {
-        "url": "https://forum.gamer.com.tw/C.php?bsn=60550&snA=96&tnum=1",
-        "quote": "遊戲組允許使用 AI 輔助程式開發，包括程式除錯、技術諮詢、效能優化及部分程式碼撰寫等用途。"
+        "url": "https://prj.gamer.com.tw/acgaward/2027/game_rule/",
+        "quote": "遊戲組允許使用 AI 進行創意諮詢、程式除錯、技術諮詢、效能優化及部分程式碼撰寫等輔助作業，惟作品的核心玩法、系統設計及整體創作仍須由參賽者主導。"
       },
       {
         "url": "https://forum.gamer.com.tw/C.php?bsn=60550&snA=96&tnum=1",
@@ -292,6 +323,10 @@
   "found_via": [
     {
       "name": "prj.gamer.com.tw",
+      "url": "https://prj.gamer.com.tw/acgaward/2027/game_rule/"
+    },
+    {
+      "name": "prj.gamer.com.tw",
       "url": "https://prj.gamer.com.tw/acgaward/2027/anime_rule/"
     },
     {
@@ -308,7 +343,7 @@
     }
   ],
   "verification": {
-    "last_verified": "2026-12-01",
+    "last_verified": "2026-12-02",
     "method": "dual",
     "unread": [],
     "note": null,
@@ -318,6 +353,5 @@
     ]
   },
   "first_seen": "2026-11-20",
-  "updated": "2026-11-30",
-  "conflict": "各組參賽規則寫「禁止生成式 AI 技術之使用」；常見問題（2026/11/25 更新）則准許不涉及作品內容生成的輔助用途，並准許遊戲組以 AI 輔助程式開發，包括部分程式碼撰寫，須於報名時揭露。"
+  "updated": "2026-12-02"
 }

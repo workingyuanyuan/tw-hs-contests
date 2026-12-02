@@ -3,7 +3,7 @@ title: "LOGO 設計徵選活動"
 description: "具中華民國國籍的個人或團隊為臺北市建築管理工程處設計新 LOGO 投稿參選。"
 appliesTo: "2026–2027 這一屆"
 caveat: "高中職學生與大專生或社會人士同組評比。活動簡章規定作品之主要設計圖樣、構圖或核心視覺元素不得由生成式 AI 直接生成；附件一報名表的切結聲明則寫明作品無任何利用生成式 AI 繪圖、修圖之情事。"
-lastVerified: 2026-12-01
+lastVerified: 2026-12-02
 kind: "contest"
 deadline: "2027-01-15"
 sources:

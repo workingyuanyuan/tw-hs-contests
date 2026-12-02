@@ -3,7 +3,7 @@ title: "2027全國創意宋江陣頭大賽"
 description: "學校或民間團隊編創融合舞蹈、音樂等新元素的宋江陣，到高雄內門現場展演競賽。"
 appliesTo: "2027 這一屆"
 caveat: "高中職學生與大專生或社會人士同組評比。"
-lastVerified: 2026-12-01
+lastVerified: 2026-12-02
 kind: "contest"
 deadline: "2026-12-31"
 sources:

@@ -24,7 +24,7 @@ sources:
 | 地區 | 全國 |
 | 隊伍 | 2 至 12 人 |
 | 主辦 | 中華民國高級中等學校體育總會 |
-| 類別 | [表演藝術](/subjects/performing-arts/)、體育 |
+| 類別 | [表演藝術](/subjects/performing-arts/)、[體育](/subjects/sports/) |
 
 ## 要交什麼
 

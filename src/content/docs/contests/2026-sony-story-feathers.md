@@ -3,7 +3,7 @@ title: "Story by Sony | 飛羽之美"
 description: "以 Sony 相機拍攝「飛羽之美」鳥類主題攝影作品投稿，由評審與網路票選選出得獎作品。"
 appliesTo: "第 06 期 這一屆"
 caveat: "報名已於 2026-11-27 截止。"
-lastVerified: 2026-12-01
+lastVerified: 2026-12-02
 kind: "contest"
 deadline: "2026-11-27"
 sources:

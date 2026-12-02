@@ -3,7 +3,7 @@ title: "2026-2027環境關懷友善設計競賽"
 description: "具中華民國國籍者以個人或團隊提出回應淨零與永續的環境關懷友善設計作品，分概念與產品設計組評選。"
 appliesTo: "2026-2027 這一屆"
 caveat: "高中職學生與大專生或社會人士同組評比。"
-lastVerified: 2026-12-01
+lastVerified: 2026-12-02
 kind: "contest"
 deadline: "2027-01-15"
 sources:

@@ -3,7 +3,7 @@ title: "115學年度全國人文社會永續行動創新應用競賽"
 description: "大專與高中職學生跨領域組隊，運用 AI 與設計思考，就永續社會議題提出可執行的解決方案。"
 appliesTo: "115 學年度 這一屆"
 caveat: "高中職學生與大專生或社會人士同組評比。"
-lastVerified: 2026-12-01
+lastVerified: 2026-12-02
 kind: "contest"
 deadline: "2027-03-15"
 sources:

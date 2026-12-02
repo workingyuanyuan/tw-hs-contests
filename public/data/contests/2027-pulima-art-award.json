@@ -3,7 +3,7 @@
   "id": "2027-pulima-art-award",
   "title": "2027 第八屆Pulima藝術獎",
   "edition": "第八屆",
-  "summary": "具原住民族身分的創作者個人或團隊，以南島、原住民族主體精神的原創藝術作品參選。",
+  "summary": "具原住民族身分的創作者個人或團隊，以近兩年完成的原創藝術作品參加書面徵選。",
   "organizers": [
     {
       "name": "財團法人原住民族文化事業基金會",
@@ -36,107 +36,144 @@
     "basis": "quote",
     "evidence": [
       {
-        "url": "https://bhuntr.com/tw/competitions/lsjbrnfuh1sqppqqtv",
-        "quote": "本國籍，具原住民族身分（含平埔族群）之創作者，可提供官方身分證明或佐證資料。"
+        "url": "https://www.pulima.com.tw/Pulima/artaward20232407231605160061026093018140515676.aspx",
+        "quote": "一、本國籍且具原住民族身分(含平埔族群)之創作者，其身分之認定，除法定官方證明外，或其它足以提供佐證資料者。"
       },
       {
-        "url": "https://bhuntr.com/tw/competitions/lsjbrnfuh1sqppqqtv",
-        "quote": "個人或團隊皆可參加，每人/每單位限送1件（組）參賽作品"
+        "url": "https://www.pulima.com.tw/Pulima/artaward20232407231605160061026093018140515676.aspx",
+        "quote": "一、提送本人/團隊自2025年3月至2027年3月內完成之創作，曾獲得公開獎項及受託等原創作品，皆可參加。"
       },
       {
-        "url": "https://bhuntr.com/tw/competitions/lsjbrnfuh1sqppqqtv",
-        "quote": "採提名+報名雙軌制，分初審、複審兩階段"
-      },
-      {
-        "url": "https://bhuntr.com/tw/competitions/lsjbrnfuh1sqppqqtv",
-        "quote": "一、線上報名網站：http://www.pulima.com.tw（Pulima Link），於報名時段內填寫報名表、上傳作品檔案。"
+        "url": "https://www.pulima.com.tw/Pulima/artaward20232407231605160061026093018140515676.aspx",
+        "quote": "請於2027年1月5日上午10時至3月5日下午5時止，至本會Pulima Link網站（http://www.pulima.com.tw）進行線上報名。"
       }
     ]
   },
   "dates": [
     {
-      "kind": "other",
-      "label": "報名開始",
-      "date": "2027-01-05",
-      "time": "10:00",
-      "original": "2027‑01‑05 10:00",
+      "kind": "registration_deadline",
+      "label": "線上報名截止",
+      "date": "2027-03-05",
+      "time": "17:00",
+      "original": "2027年1月5日上午10時至3月5日下午5時止",
       "basis": "quote",
       "evidence": [
         {
-          "url": "https://bhuntr.com/tw/competitions/lsjbrnfuh1sqppqqtv",
-          "quote": "報名期間2027‑01‑05 10:00 ～ 2027‑03‑05 17:00"
+          "url": "https://www.pulima.com.tw/Pulima/artaward20232407231605160061026093018140515676.aspx",
+          "quote": "請於2027年1月5日上午10時至3月5日下午5時止，至本會Pulima Link網站（http://www.pulima.com.tw）進行線上報名。"
         }
       ]
     },
     {
       "kind": "registration_deadline",
-      "label": "報名截止",
+      "label": "紙本報名親送截止",
       "date": "2027-03-05",
       "time": "17:00",
-      "original": "2027‑03‑05 17:00",
+      "original": "2027年3月5日下午5時前",
       "basis": "quote",
       "evidence": [
         {
-          "url": "https://bhuntr.com/tw/competitions/lsjbrnfuh1sqppqqtv",
-          "quote": "報名期間2027‑01‑05 10:00 ～ 2027‑03‑05 17:00"
+          "url": "https://www.pulima.com.tw/Pulima/artaward20232407231605160061026093018140515676.aspx",
+          "quote": "親送者請於2027年3月5日下午5時前送達"
         }
       ]
     }
   ],
   "deliverables": [
     {
-      "stage": "報名（線上，與紙本二擇一）",
-      "what": "報名表、作品檔案（靜態圖 JPG；影片檔或 YouTube、Vimeo 連結）、原住民族身分佐證資料；可另附參考作品至多 5 件（組）",
+      "stage": "報名（線上）",
+      "what": "報名表、作品資料，上傳參賽作品及至多 5 件（組）參考作品檔案（靜態圖 JPG；影片 flv、wmv、avi、mpg、rmvb 或 YouTube、Vimeo 連結）",
       "how": "online"
     },
     {
-      "stage": "報名（紙本，與線上二擇一）",
-      "what": "A4 雙面列印的報名表、作品資料、照片與身分佐證資料，另寄電子檔；親送或掛號郵寄",
+      "stage": "報名（紙本，與線上擇一）",
+      "what": "A4 雙面列印之報名表、參賽作品資料表、作品照片、參考作品資料表，並以電子郵件寄送電子檔",
       "how": "mail"
+    },
+    {
+      "stage": "報名",
+      "what": "原住民族身分證明文件",
+      "how": "unknown"
     }
   ],
   "attendance": {
-    "value": "unknown",
+    "value": "none",
     "where": null,
-    "basis": "unread",
-    "evidence": []
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://www.pulima.com.tw/Pulima/artaward20232407231605160061026093018140515676.aspx"
+      }
+    ]
   },
   "fee": {
-    "value": "unknown",
+    "value": "none",
     "amount": null,
-    "basis": "unread",
-    "evidence": []
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://www.pulima.com.tw/Pulima/artaward20232407231605160061026093018140515676.aspx"
+      }
+    ]
   },
   "prizes": {
-    "text": "雙年獎 1 名新臺幣 100 萬元、視覺藝術獎 1 名 50 萬元、表演藝術獎 1 名 50 萬元、評審團獎 1 名 30 萬元，皆附獎座；優選獎至多 5 名，新臺幣 10 萬元、獎狀。獎金依法扣繳 10% 所得稅，各獎項得從缺。",
+    "text": "雙年獎 1 名新臺幣 100 萬元、視覺藝術獎 1 名 50 萬元、表演藝術獎 1 名 50 萬元、評審團獎 1 名 30 萬元，各附獎座；優選獎至多 5 名各 10 萬元及獎狀。獎金依法扣繳 10%，各獎項得從缺。",
     "basis": "quote",
     "evidence": [
       {
-        "url": "https://bhuntr.com/tw/competitions/lsjbrnfuh1sqppqqtv",
-        "quote": "雙年獎1名新臺幣100萬元、獎座乙只視覺藝術獎1名新臺幣50萬元、獎座乙只表演藝術獎1名新臺幣50萬元、獎座乙只評審團獎1名新臺幣30萬元、獎座乙只優選獎至多5名新臺幣10萬元、獎狀乙只"
+        "url": "https://www.pulima.com.tw/Pulima/artaward20232407231605160061026093018140515676.aspx",
+        "quote": "「雙年獎」1名，獎金新臺幣100萬元整、獎座乙只。"
       },
       {
-        "url": "https://bhuntr.com/tw/competitions/lsjbrnfuh1sqppqqtv",
-        "quote": "稅務：獎金依法扣繳10%中獎所得稅。各獎項評審團得決議從缺。"
+        "url": "https://www.pulima.com.tw/Pulima/artaward20232407231605160061026093018140515676.aspx",
+        "quote": "「視覺藝術獎」1名，獎金新臺幣50萬元整、獎座乙只。"
+      },
+      {
+        "url": "https://www.pulima.com.tw/Pulima/artaward20232407231605160061026093018140515676.aspx",
+        "quote": "「表演藝術獎」1名，獎金新臺幣50萬元整、獎座乙只。"
+      },
+      {
+        "url": "https://www.pulima.com.tw/Pulima/artaward20232407231605160061026093018140515676.aspx",
+        "quote": "「評審團獎」1名，獎金新臺幣30萬元整、獎座乙只。"
+      },
+      {
+        "url": "https://www.pulima.com.tw/Pulima/artaward20232407231605160061026093018140515676.aspx",
+        "quote": "「優選獎」至多5名，獎金新臺幣10萬元整、獎狀乙只。"
+      },
+      {
+        "url": "https://www.pulima.com.tw/Pulima/artaward20232407231605160061026093018140515676.aspx",
+        "quote": "競技競賽機會中獎獎金須按給付全額扣取10%"
+      },
+      {
+        "url": "https://www.pulima.com.tw/Pulima/artaward20232407231605160061026093018140515676.aspx",
+        "quote": "各類獎項，得經評審團決議從缺。"
       }
     ]
   },
   "ai_policy": {
-    "value": "unknown",
-    "basis": "unread",
-    "evidence": []
+    "value": "not_mentioned",
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://www.pulima.com.tw/Pulima/artaward20232407231605160061026093018140515676.aspx"
+      }
+    ]
   },
   "links": {
-    "official": "http://www.pulima.com.tw/pulimaartaward2023220705160323922452407261022327675726091817052210980.aspx",
+    "official": "https://www.pulima.com.tw/Pulima/pulimaartaward2023220705160323922452407261022327675726091817052210980.aspx",
     "rules": [
       {
-        "title": "2027 Pulima藝術獎簡章",
-        "url": "http://www.pulima.com.tw/artaward20232407231605160061026093018140515676.aspx"
+        "title": "2027 第八屆Pulima藝術獎簡章",
+        "url": "https://www.pulima.com.tw/Pulima/artaward20232407231605160061026093018140515676.aspx"
       }
     ],
     "registration": "http://www.pulima.com.tw"
   },
   "found_via": [
+    {
+      "name": "www.pulima.com.tw",
+      "url": "http://www.pulima.com.tw/artaward20232407231605160061026093018140515676.aspx"
+    },
     {
       "name": "www.pulima.com.tw",
       "url": "http://www.pulima.com.tw"
@@ -147,11 +184,10 @@
     }
   ],
   "verification": {
-    "last_verified": "2026-12-01",
+    "last_verified": "2026-12-02",
     "method": "dual",
     "unread": [
-      "2027 Pulima藝術獎簡章",
-      "報名表"
+      "報名表、參賽作品資料表、參考作品資料表等表件"
     ],
     "note": null,
     "readers": [
@@ -160,7 +196,7 @@
     ]
   },
   "first_seen": "2026-11-24",
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "level": "verified",
   "url": "https://yuanaruru.com/tw-hs-contests/contests/2027-pulima-art-award/",
   "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2027-pulima-art-award.md"

@@ -3,7 +3,7 @@ title: "2026年第二場全球徵聯活動"
 description: "參賽者不限資格，依公告題目創作徵聯作品投稿，由學者專家評審。"
 appliesTo: "2026年第二場 這一屆"
 caveat: "報名已於 2026-11-30 截止。"
-lastVerified: 2026-12-01
+lastVerified: 2026-12-02
 kind: "contest"
 deadline: "2026-11-30"
 sources:

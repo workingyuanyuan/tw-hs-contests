@@ -3,7 +3,7 @@ title: "2026 第四屆全國科學量測競賽"
 description: "高中職學生 3 至 4 人組隊，於現場以主辦單位器材完成物理量測實驗，並上台簡報接受評審詰問。"
 appliesTo: "2026 第四屆 這一屆"
 caveat: "報名已於 2026-11-22 截止。"
-lastVerified: 2026-12-01
+lastVerified: 2026-12-02
 kind: "contest"
 deadline: "2026-11-22"
 sources:

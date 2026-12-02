@@ -3,7 +3,7 @@
   "id": "2027-dyu-cg-future-star",
   "title": "2027葉總繪盃全國高中職電腦繪圖競賽之未來之星",
   "edition": "2027",
-  "summary": "高中職學生一人一組，以主題不限、未曾發表的個人電腦繪圖（CG 插畫）作品參賽。",
+  "summary": "高中職學生個人以主題不限的電腦繪圖（CG 插畫）原創作品參賽。",
   "organizers": [
     {
       "name": "大葉大學多媒體數位內容學士學位學程",
@@ -34,29 +34,15 @@
         "quote": "限高中職學生報名參加，一人一組，創作主題不限。"
       },
       {
-        "url": "https://cg.dyu.edu.tw/",
-        "quote": "針對全國高中職舉辦CG繪圖大賽"
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/28840/%E3%80%8C2027%E8%91%89%E7%B8%BD%E7%B9%AA%E7%9B%83%E5%85%A8%E5%9C%8B%E9%AB%98%E4%B8%AD%E8%81%B7%E9%9B%BB%E8%85%A6%E7%B9%AA%E5%9C%96%E7%AB%B6%E8%B3%BD%E4%B9%8B%E6%9C%AA%E4%BE%86%E4%B9%8B%E6%98%9F%E3%80%8D%E7%AB%B6%E8%B3%BD%E5%85%AC%E6%96%87.pdf",
+        "quote": "針對全國高中職舉辦旨揭CG繪圖大賽"
       }
     ]
   },
   "dates": [
     {
-      "kind": "other",
-      "label": "開始收件",
-      "date": "2026-12-01",
-      "time": null,
-      "original": "115/12/1",
-      "basis": "quote",
-      "evidence": [
-        {
-          "url": "https://cg.dyu.edu.tw/",
-          "quote": "收件時間：115/12/1 ~ 至 116/03/18(四) (16:00) 止"
-        }
-      ]
-    },
-    {
       "kind": "submission_deadline",
-      "label": "收件截止",
+      "label": "作品收件截止",
       "date": "2027-03-18",
       "time": "16:00",
       "original": "116/03/18(四) (16:00)",
@@ -68,13 +54,13 @@
         },
         {
           "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/28840/%E3%80%8C2027%E8%91%89%E7%B8%BD%E7%B9%AA%E7%9B%83%E5%85%A8%E5%9C%8B%E9%AB%98%E4%B8%AD%E8%81%B7%E9%9B%BB%E8%85%A6%E7%B9%AA%E5%9C%96%E7%AB%B6%E8%B3%BD%E4%B9%8B%E6%9C%AA%E4%BE%86%E4%B9%8B%E6%98%9F%E3%80%8D%E7%AB%B6%E8%B3%BD%E5%85%AC%E6%96%87.pdf",
-          "quote": "(一)收件期間：115年12月1日(星期二)至116年3月18日(星期"
+          "quote": "(一)收件期間：115年12月1日(星期二)至116年3月18日(星期四)下午4時止。"
         }
       ]
     },
     {
       "kind": "result_announcement",
-      "label": "公布得獎名單",
+      "label": "得獎公布",
       "date": "2027-03-25",
       "time": null,
       "original": "116/03/25(四)",
@@ -94,7 +80,7 @@
   "deliverables": [
     {
       "stage": "投稿",
-      "what": "A4（210x297mm，300dpi）JPG 圖檔，橫直不拘，每人最多兩件",
+      "what": "A4（210×297mm，300dpi）JPG 圖檔，橫直不拘；每人最多兩件，須為未曾於國內外發表的個人作品",
       "how": "online"
     }
   ],
@@ -125,7 +111,7 @@
     ]
   },
   "prizes": {
-    "text": "第一名獎金 8,000 元、第二名獎金 5,000 元、第三名獎金 3,000 元、佳作二名 Wacom CTL-4100 或同等值之物品；得獎者未出席頒獎活動且未委託代理人出席者，得取消得獎資格。",
+    "text": "第一名獎金 8,000 元、第二名獎金 5,000 元、第三名獎金 3,000 元，佳作二名各得 Wacom CTL-4100 或同等值之物品。",
     "basis": "quote",
     "evidence": [
       {
@@ -143,10 +129,6 @@
       {
         "url": "https://cg.dyu.edu.tw/",
         "quote": "佳作二名： (Wacom CTL-4100)或同等值之物品"
-      },
-      {
-        "url": "https://cg.dyu.edu.tw/",
-        "quote": "得獎者未出席主辦單位舉辦之頒獎活動且未委託代理人出席者，得取消得獎資格。"
       }
     ]
   },
@@ -156,7 +138,7 @@
     "evidence": [
       {
         "url": "https://cg.dyu.edu.tw/",
-        "quote": "不得使用AI相關技術輔助設計，"
+        "quote": "凡參加比賽之作品版權歸原創作者，不得使用AI相關技術輔助設計，"
       }
     ]
   },
@@ -164,17 +146,21 @@
     "official": "https://cg.dyu.edu.tw/",
     "rules": [
       {
-        "title": "競賽海報",
-        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/28840/%E3%80%8C2027%E8%91%89%E7%B8%BD%E7%B9%AA%E7%9B%83%E5%85%A8%E5%9C%8B%E9%AB%98%E4%B8%AD%E8%81%B7%E9%9B%BB%E8%85%A6%E7%B9%AA%E5%9C%96%E7%AB%B6%E8%B3%BD%E4%B9%8B%E6%9C%AA%E4%BE%86%E4%B9%8B%E6%98%9F%E3%80%8D%E7%AB%B6%E8%B3%BD%E6%B5%B7%E5%A0%B1.pdf"
-      },
-      {
         "title": "競賽公文",
         "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/28840/%E3%80%8C2027%E8%91%89%E7%B8%BD%E7%B9%AA%E7%9B%83%E5%85%A8%E5%9C%8B%E9%AB%98%E4%B8%AD%E8%81%B7%E9%9B%BB%E8%85%A6%E7%B9%AA%E5%9C%96%E7%AB%B6%E8%B3%BD%E4%B9%8B%E6%9C%AA%E4%BE%86%E4%B9%8B%E6%98%9F%E3%80%8D%E7%AB%B6%E8%B3%BD%E5%85%AC%E6%96%87.pdf"
+      },
+      {
+        "title": "競賽海報",
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/28840/%E3%80%8C2027%E8%91%89%E7%B8%BD%E7%B9%AA%E7%9B%83%E5%85%A8%E5%9C%8B%E9%AB%98%E4%B8%AD%E8%81%B7%E9%9B%BB%E8%85%A6%E7%B9%AA%E5%9C%96%E7%AB%B6%E8%B3%BD%E4%B9%8B%E6%9C%AA%E4%BE%86%E4%B9%8B%E6%98%9F%E3%80%8D%E7%AB%B6%E8%B3%BD%E6%B5%B7%E5%A0%B1.pdf"
       }
     ],
     "registration": "https://forms.gle/8dyB4HgHmdAUSDjq5"
   },
   "found_via": [
+    {
+      "name": "forms.gle",
+      "url": "https://forms.gle/8dyB4HgHmdAUSDjq5"
+    },
     {
       "name": "cg.dyu.edu.tw",
       "url": "https://cg.dyu.edu.tw/"
@@ -205,7 +191,7 @@
     }
   ],
   "verification": {
-    "last_verified": "2026-12-01",
+    "last_verified": "2026-12-02",
     "method": "dual",
     "unread": [],
     "note": null,
@@ -215,7 +201,7 @@
     ]
   },
   "first_seen": "2026-11-25",
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "level": "verified",
   "url": "https://yuanaruru.com/tw-hs-contests/contests/2027-dyu-cg-future-star/",
   "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2027-dyu-cg-future-star.md"

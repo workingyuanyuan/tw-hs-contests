@@ -3,7 +3,7 @@ title: "台積電書法暨篆刻大賞"
 description: "國中至大專學生與40歲以下社會青年繳交書法自運、臨帖或篆刻作品，晉級者參加現場決賽。"
 appliesTo: "第十九屆 這一屆"
 caveat: "報名已於 2026-11-27 截止。"
-lastVerified: 2026-12-01
+lastVerified: 2026-12-02
 kind: "contest"
 deadline: "2026-11-27"
 sources:

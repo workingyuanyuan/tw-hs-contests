@@ -3,7 +3,7 @@ title: "115學年度全國學生舞蹈比賽"
 description: "學生參賽團隊在比賽現場演出舞蹈作品，評定成績。"
 appliesTo: "115 學年度 這一屆"
 caveat: "日期與時間都是臺灣時間。"
-lastVerified: 2026-12-01
+lastVerified: 2026-12-02
 kind: "contest"
 sources:
   - title: "官方頁面"

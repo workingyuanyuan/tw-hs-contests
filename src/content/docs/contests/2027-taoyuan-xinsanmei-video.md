@@ -3,7 +3,7 @@ title: "115年度心三美典範遴選活動"
 description: "桃園市高中職以下學校師生及家長以「心三美運動」為主題拍攝影片參加評選。"
 appliesTo: "115 年度 這一屆"
 caveat: "高中職學生與大專生或社會人士同組評比。桃園市政府教育局函與壽山高中公告寫線上繳件表單為 https://forms.gle/3LXhRLoYFdLJZxTt5，桃園市115年度心三美典範遴選活動實施計畫寫 https://forms.gle/bZyZzFRtwspUFumCA。"
-lastVerified: 2026-12-01
+lastVerified: 2026-12-02
 kind: "contest"
 deadline: "2027-01-22"
 sources:

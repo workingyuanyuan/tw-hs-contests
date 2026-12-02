@@ -3,7 +3,7 @@ title: "PT Mini TED Talks 英語表達力發表會"
 description: "高中職學生 1 至 4 人組隊，就自選主題以全英文搭配簡報演說並接受英文問答。"
 appliesTo: "115 學年度 這一屆"
 caveat: "報名已於 2026-11-20 截止。"
-lastVerified: 2026-12-01
+lastVerified: 2026-12-02
 kind: "contest"
 deadline: "2026-11-20"
 sources:

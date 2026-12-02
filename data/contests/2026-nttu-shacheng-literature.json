@@ -1,0 +1,165 @@
+{
+  "schema": 1,
+  "id": "2026-nttu-shacheng-literature",
+  "title": "砂城文學獎暨全國青春詩獎",
+  "edition": "第 28 屆",
+  "summary": "高中職與五專一至三年級學生投稿中文小品文、英文自創句圖文或中文新詩。",
+  "organizers": [
+    {
+      "name": "台東大學華語文學系",
+      "role": "主辦"
+    },
+    {
+      "name": "台東大學華語文學系學會",
+      "role": "主辦"
+    },
+    {
+      "name": "教育部",
+      "role": "指導"
+    }
+  ],
+  "categories": [
+    "語文與寫作",
+    "外語"
+  ],
+  "eligibility": {
+    "levels": [
+      "高中",
+      "高職",
+      "五專"
+    ],
+    "division": "hs_only",
+    "regions": [
+      "全國"
+    ],
+    "nomination": "none",
+    "team_min": null,
+    "team_max": null,
+    "teacher": "unknown",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://dlsh.tc.edu.tw/p/406-1068-654892,r2145.php",
+        "quote": "徵稿對象：全國高中（職）在學學生（含五專一至三年級）。"
+      },
+      {
+        "url": "https://dlsh.tc.edu.tw/p/406-1068-654892,r2145.php",
+        "quote": "本活動採線上報名及投稿，凡投稿者均核發參賽證明"
+      }
+    ]
+  },
+  "dates": [
+    {
+      "kind": "submission_deadline",
+      "label": "徵稿截止",
+      "date": "2026-12-31",
+      "time": null,
+      "original": "115年12月31日",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://dlsh.tc.edu.tw/p/406-1068-654892,r2145.php",
+          "quote": "徵稿期間：即日起至115年12月31日止。"
+        }
+      ]
+    },
+    {
+      "kind": "result_announcement",
+      "label": "得獎公布",
+      "date": null,
+      "time": null,
+      "original": "116年3月下旬",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://dlsh.tc.edu.tw/p/406-1068-654892,r2145.php",
+          "quote": "得獎公布：116年3月下旬。"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "頒獎典禮",
+      "date": "2027-04-10",
+      "time": null,
+      "original": "116年4月10日",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://dlsh.tc.edu.tw/p/406-1068-654892,r2145.php",
+          "quote": "頒獎典禮：116年4月10日。"
+        }
+      ]
+    }
+  ],
+  "deliverables": [
+    {
+      "stage": "中文創作",
+      "what": "題材不拘，500 字以內的中文小品文",
+      "how": "online"
+    },
+    {
+      "stage": "圖文創作",
+      "what": "一句英文自創句搭配自創圖畫或影像",
+      "how": "online"
+    },
+    {
+      "stage": "全國青春詩獎",
+      "what": "題材不拘，30 行以內的中文新詩",
+      "how": "online"
+    }
+  ],
+  "attendance": {
+    "value": "unknown",
+    "where": null,
+    "basis": "unread",
+    "evidence": []
+  },
+  "fee": {
+    "value": "unknown",
+    "amount": null,
+    "basis": "unread",
+    "evidence": []
+  },
+  "prizes": {
+    "text": "各類別優等 5 名，每名獎金新臺幣 2,000 元。",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://dlsh.tc.edu.tw/p/406-1068-654892,r2145.php",
+        "quote": "獎項及獎金：各類別優等5名，每名頒發獎金新臺幣2,000元整。"
+      }
+    ]
+  },
+  "ai_policy": {
+    "value": "unknown",
+    "basis": "unread",
+    "evidence": []
+  },
+  "links": {
+    "official": null,
+    "rules": [],
+    "registration": null
+  },
+  "found_via": [
+    {
+      "name": "大里高中 校外活動與競賽",
+      "url": "https://dlsh.tc.edu.tw/p/406-1068-654892,r2145.php"
+    }
+  ],
+  "verification": {
+    "last_verified": "2026-12-02",
+    "method": "dual",
+    "unread": [
+      "徵文辦法",
+      "活動海報"
+    ],
+    "note": null,
+    "readers": [
+      "claude-opus-5-5",
+      "claude-opus-5-5"
+    ]
+  },
+  "first_seen": "2026-12-02",
+  "updated": "2026-12-02"
+}

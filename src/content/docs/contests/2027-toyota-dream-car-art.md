@@ -3,7 +3,7 @@ title: "2027 TOYOTA全球夢想車創意繪畫大賽"
 description: "居住台灣、15 歲以下的兒童及青少年，個人創作一幅以「我的夢想車」為主題的繪畫。"
 appliesTo: "2027 這一屆"
 caveat: "高中職學生與國小、國中學生同組評比。"
-lastVerified: 2026-12-01
+lastVerified: 2026-12-02
 kind: "contest"
 deadline: "2027-02-15"
 sources:

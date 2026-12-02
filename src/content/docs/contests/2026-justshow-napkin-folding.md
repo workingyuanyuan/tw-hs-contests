@@ -3,7 +3,7 @@ title: "2026 JUSTSHOW 盃專業口布摺疊技能競賽"
 description: "高中職及五專餐飲、觀光科學生個人摺疊指定款與創意造型口布成品，由評審評分。"
 appliesTo: "2026 這一屆"
 caveat: "報名已於 2026-11-22 截止。"
-lastVerified: 2026-12-01
+lastVerified: 2026-12-02
 kind: "contest"
 deadline: "2026-11-22"
 sources:

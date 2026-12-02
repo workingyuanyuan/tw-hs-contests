@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "id": "2026-shs-small-thesis",
-  "title": "全國高級中等學校小論文寫作比賽",
+  "title": "115學年度全國高級中等學校小論文寫作比賽",
   "edition": "115 學年度",
-  "summary": "全國高中職學生個人或同校同年級 3 人內小組，就 21 類主題之一以中文或英文撰寫小論文。",
+  "summary": "全國高中職學生個人或 3 人以內同校同年級小組，就 21 類主題之一以中文或英文撰寫小論文。",
   "organizers": [
     {
       "name": "教育部國民及學前教育署",
@@ -11,7 +11,7 @@
     },
     {
       "name": "全國高級中等學校圖書館輔導團（國立中興高級中學）",
-      "role": "主辦"
+      "role": "承辦"
     },
     {
       "name": "國立中興大學附屬高級中學",
@@ -33,7 +33,7 @@
     "nomination": "school",
     "team_min": 1,
     "team_max": 3,
-    "teacher": "required",
+    "teacher": "unknown",
     "basis": "quote",
     "evidence": [
       {
@@ -47,10 +47,6 @@
       {
         "url": "https://www.cksh.tp.edu.tw/wp-content/uploads/doc/cg252/115學年度全國高級中等學校小論文寫作比賽實施計畫.pdf",
         "quote": "個人或小組參賽皆可，惟小組成員須同校同年級（可不同班），且最多3人為一小組。"
-      },
-      {
-        "url": "https://www.cksh.tp.edu.tw/wp-content/uploads/doc/cg252/115學年度全國高級中等學校小論文寫作比賽實施計畫.pdf",
-        "quote": "參賽學校於校內初選階段應透過指導教師與學生討論之方式，確認文章內容並無由AI工具生成。"
       }
     ]
   },
@@ -60,7 +56,7 @@
       "label": "第一學期梯次投稿截止",
       "date": "2026-10-15",
       "time": "12:00",
-      "original": "115年10月15日中午12時",
+      "original": "115年9月1日（星期二）起至10月15日（星期四）中午12時止",
       "basis": "quote",
       "evidence": [
         {
@@ -71,7 +67,7 @@
     },
     {
       "kind": "result_announcement",
-      "label": "第一學期梯次得獎名單公布",
+      "label": "第一學期梯次於中學生網站公布得獎名單",
       "date": "2026-11-26",
       "time": null,
       "original": "115-11-26前",
@@ -80,20 +76,10 @@
         {
           "url": "https://www.cksh.tp.edu.tw/wp-content/uploads/doc/cg252/115學年度全國高級中等學校小論文寫作比賽實施計畫.pdf",
           "quote": "115-11-26前"
-        }
-      ]
-    },
-    {
-      "kind": "other",
-      "label": "第一學期梯次獎狀寄送（預計）",
-      "date": "2026-12-26",
-      "time": null,
-      "original": "115-12-26 前",
-      "basis": "quote",
-      "evidence": [
+        },
         {
-          "url": "https://www.cksh.tp.edu.tw/wp-content/uploads/doc/cg252/115學年度全國高級中等學校小論文寫作比賽實施計畫.pdf",
-          "quote": "115-12-26 前"
+          "url": "https://www.shs.edu.tw",
+          "quote": "第1151015梯次小論文寫作比賽成績已公布"
         }
       ]
     },
@@ -102,7 +88,7 @@
       "label": "第二學期梯次投稿截止",
       "date": "2027-03-15",
       "time": "12:00",
-      "original": "116年3月15日中午12時",
+      "original": "116年2月1日（星期一）起至3月15日（星期一）中午12時止",
       "basis": "quote",
       "evidence": [
         {
@@ -113,7 +99,7 @@
     },
     {
       "kind": "result_announcement",
-      "label": "第二學期梯次得獎名單公布",
+      "label": "第二學期梯次於中學生網站公布得獎名單",
       "date": "2027-04-26",
       "time": null,
       "original": "116-04-26 前",
@@ -124,31 +110,17 @@
           "quote": "116-04-26 前"
         }
       ]
-    },
-    {
-      "kind": "other",
-      "label": "第二學期梯次獎狀寄送（預計）",
-      "date": "2027-05-26",
-      "time": null,
-      "original": "116-05-26 前",
-      "basis": "quote",
-      "evidence": [
-        {
-          "url": "https://www.cksh.tp.edu.tw/wp-content/uploads/doc/cg252/115學年度全國高級中等學校小論文寫作比賽實施計畫.pdf",
-          "quote": "116-05-26 前"
-        }
-      ]
     }
   ],
   "deliverables": [
     {
       "stage": "投稿",
-      "what": "A4 直式 4 至 10 頁、不含封面的 PDF 檔（5MB 內），依前言至參考文獻六大架構撰寫，參考文獻至少 3 篇",
+      "what": "A4 直式 4 至 10 頁小論文 PDF 檔（無封面，含圖檔不超過 5MB），依六大架構撰寫，參考文獻至少 3 篇",
       "how": "online"
     },
     {
       "stage": "投稿",
-      "what": "每篇（組）簽立切結書一張，交學校留存",
+      "what": "學生簽立的切結書，交由學校留存",
       "how": "unknown"
     }
   ],
@@ -159,9 +131,6 @@
     "evidence": [
       {
         "url": "https://www.cksh.tp.edu.tw/wp-content/uploads/doc/cg252/115學年度全國高級中等學校小論文寫作比賽實施計畫.pdf"
-      },
-      {
-        "url": "https://www.cksh.tp.edu.tw/news/113%e5%ad%b8%e5%b9%b4%e5%ba%a6%e7%ac%ac1131015%e6%a2%af%e6%ac%a1%e5%85%a8%e5%9c%8b%e9%ab%98%e7%b4%9a%e4%b8%ad%e7%ad%89%e5%ad%b8%e6%a0%a1%e5%b0%8f%e8%ab%96%e6%96%87%e5%af%ab%e4%bd%9c%e6%af%94%e8%b3%bd/"
       }
     ]
   },
@@ -172,9 +141,6 @@
     "evidence": [
       {
         "url": "https://www.cksh.tp.edu.tw/wp-content/uploads/doc/cg252/115學年度全國高級中等學校小論文寫作比賽實施計畫.pdf"
-      },
-      {
-        "url": "https://www.cksh.tp.edu.tw/news/113%e5%ad%b8%e5%b9%b4%e5%ba%a6%e7%ac%ac1131015%e6%a2%af%e6%ac%a1%e5%85%a8%e5%9c%8b%e9%ab%98%e7%b4%9a%e4%b8%ad%e7%ad%89%e5%ad%b8%e6%a0%a1%e5%b0%8f%e8%ab%96%e6%96%87%e5%af%ab%e4%bd%9c%e6%af%94%e8%b3%bd/"
       }
     ]
   },
@@ -188,7 +154,7 @@
       },
       {
         "url": "https://www.cksh.tp.edu.tw/wp-content/uploads/doc/cg252/115學年度全國高級中等學校小論文寫作比賽實施計畫.pdf",
-        "quote": "總得獎率不超過50%，各獎項依每梯次之分數分布，得獎比例由輔導團依特優<優等<甲等之原則訂定之。"
+        "quote": "總得獎率不超過50%"
       }
     ]
   },
@@ -203,25 +169,39 @@
     ]
   },
   "links": {
-    "official": null,
+    "official": "https://www.shs.edu.tw/Customer/Information/EssayIndex",
     "rules": [
       {
-        "title": "115學年度全國高級中等學校小論文寫作比賽實施計畫（PDF）",
+        "title": "115學年度實施計畫",
         "url": "https://www.cksh.tp.edu.tw/wp-content/uploads/doc/cg252/115學年度全國高級中等學校小論文寫作比賽實施計畫.pdf"
+      },
+      {
+        "title": "格式說明暨評審要點",
+        "url": "https://www.cksh.tp.edu.tw/wp-content/uploads/doc/cg252/全國高級中等學校小論文寫作比賽格式說明暨評審要點.pdf"
+      },
+      {
+        "title": "引註及參考文獻格式範例",
+        "url": "https://www.cksh.tp.edu.tw/wp-content/uploads/doc/cg252/全國高級中等學校小論文寫作比賽引註及參考文獻格式範例.pdf"
       }
     ],
     "registration": "https://www.shs.edu.tw"
   },
   "found_via": [
     {
+      "name": "www.cksh.tp.edu.tw",
+      "url": "https://www.cksh.tp.edu.tw/wp-content/uploads/doc/cg252/115學年度全國高級中等學校小論文寫作比賽實施計畫.pdf"
+    },
+    {
       "name": "成功高中 活動競賽",
       "url": "https://www.cksh.tp.edu.tw/news/113%e5%ad%b8%e5%b9%b4%e5%ba%a6%e7%ac%ac1131015%e6%a2%af%e6%ac%a1%e5%85%a8%e5%9c%8b%e9%ab%98%e7%b4%9a%e4%b8%ad%e7%ad%89%e5%ad%b8%e6%a0%a1%e5%b0%8f%e8%ab%96%e6%96%87%e5%af%ab%e4%bd%9c%e6%af%94%e8%b3%bd/"
     }
   ],
   "verification": {
-    "last_verified": "2026-12-01",
+    "last_verified": "2026-12-02",
     "method": "dual",
-    "unread": [],
+    "unread": [
+      "中學生網站常見問題「如何投稿」"
+    ],
     "note": null,
     "readers": [
       "claude-opus-5-5",
@@ -229,7 +209,8 @@
     ]
   },
   "first_seen": "2026-11-24",
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
+  "conflict": "實施計畫將教育部國民及學前教育署列為指導單位，中學生網站頁尾則將其列為主辦單位。",
   "level": "verified",
   "url": "https://yuanaruru.com/tw-hs-contests/contests/2026-shs-small-thesis/",
   "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2026-shs-small-thesis.md"

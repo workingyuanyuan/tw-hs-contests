@@ -3,7 +3,7 @@ title: "「縣長盃」硬筆書法比賽"
 description: "在雲林縣設籍、工作或就學者，以黑色硬筆用楷書直式書寫品德教育經典詞句作品。"
 appliesTo: "115 年 這一屆"
 caveat: "須由學校推薦或薦送，學生不能自行報名。"
-lastVerified: 2026-12-01
+lastVerified: 2026-12-02
 kind: "contest"
 deadline: "2026-12-03"
 sources:

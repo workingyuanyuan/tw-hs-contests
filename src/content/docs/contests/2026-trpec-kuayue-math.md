@@ -3,7 +3,7 @@ title: "2027第3屆跨越盃全國數學能力競賽"
 description: "國小至高中學生（含學測重考生）個人報名，在線上監考下作答數學能力測驗，依總分排名。"
 appliesTo: "第 3 屆 這一屆"
 caveat: "報名須繳費：380 元。"
-lastVerified: 2026-12-01
+lastVerified: 2026-12-02
 kind: "contest"
 deadline: "2026-12-31"
 sources:

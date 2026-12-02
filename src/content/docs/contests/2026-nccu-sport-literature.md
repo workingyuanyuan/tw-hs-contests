@@ -26,7 +26,7 @@ sources:
 | 地區 | 全國 |
 | 隊伍 | 1 人 |
 | 主辦 | 國立政治大學運動產業與文化學士學位學程 |
-| 類別 | [語文與寫作](/subjects/language-and-writing/)、體育 |
+| 類別 | [語文與寫作](/subjects/language-and-writing/)、[體育](/subjects/sports/) |
 
 ## 要交什麼
 

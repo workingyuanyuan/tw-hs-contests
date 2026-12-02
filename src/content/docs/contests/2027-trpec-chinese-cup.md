@@ -3,7 +3,7 @@ title: "2027 國語文跨越盃 全國國語文競賽"
 description: "國小至高中職學生個人報名，在線上監考下作答國語文測驗，依總分排名獲獎。"
 appliesTo: "2027 這一屆"
 caveat: "報名須繳費：580 元。"
-lastVerified: 2026-12-01
+lastVerified: 2026-12-02
 kind: "contest"
 deadline: "2027-02-11"
 sources:

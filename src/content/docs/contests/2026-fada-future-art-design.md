@@ -3,7 +3,7 @@ title: "英國未來藝術與設計獎"
 description: "不限年齡的創作者或公司以設計、繪畫、影像、雕塑等藝術或設計作品申請參賽。"
 appliesTo: "2026年冬季賽 這一屆"
 caveat: "報名已於 2026-11-30 截止。"
-lastVerified: 2026-12-01
+lastVerified: 2026-12-02
 kind: "contest"
 deadline: "2026-11-30"
 sources:

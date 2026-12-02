@@ -3,7 +3,7 @@ title: "華人資訊語文競技與創意設計大賞─2026-2027年度（第十
 description: "國中至大專學生及教師分組應考專業英（日）文詞彙、聽寫或英文口說測驗。"
 appliesTo: "第十五屆（2026-2027年度） 這一屆"
 caveat: "須由學校推薦或薦送，學生不能自行報名。"
-lastVerified: 2026-12-01
+lastVerified: 2026-12-02
 kind: "contest"
 sources:
   - title: "官方頁面"
