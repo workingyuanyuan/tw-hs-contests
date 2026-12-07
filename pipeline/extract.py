@@ -20,7 +20,8 @@ A contest is read twice, each time in a fresh context, at the first and at a lat
   fact is left out)
   first reading says skip                            -> status "skipped"; a record it read again
                                                         moves to data/stale/ (no page) unless "dual"
-  first reading asks for documents ({"need": [...]}) -> read again with them, once
+  first reading asks for documents ({"need": [...]}) -> read again with them, once; the second
+                                                        reading gets them too (keep_asked)
   otherwise                                          -> status "failed", tried again later
 A candidate whose documents could not be fetched, whose readings failed MAX_ATTEMPTS times, or
 whose record lacks a checked deadline or eligibility is searched for once (pipeline/search.py:
@@ -882,6 +883,19 @@ def check_written(rec):
     return check(path, Cache(strict=True))
 
 
+def keep_asked(cand, asked, folder: Path):
+    """Add the documents a reader asked for, and the folder got, to the candidate's links, as search.finish
+    adds what it found: a later reading (the second, a retry, a reread) has them without asking again."""
+    if not asked:
+        return
+    got = set(json.loads((folder / "task.json").read_text(encoding="utf-8"))["docs"])
+    have = {cq.same_url(u["url"]) for u in cand["urls"]}
+    for url in dict.fromkeys(asked):
+        if url in got and cq.same_url(url) not in have:
+            have.add(cq.same_url(url))
+            cand["urls"].append({"url": url, "role": "rules", "name": ""})
+
+
 def finish_first(cand, folder: Path) -> str:
     """Settle a first reading in the candidate (changed in place). Returns a line for the log."""
     result = judge(folder)
@@ -890,7 +904,7 @@ def finish_first(cand, folder: Path) -> str:
     if result[0] == "need":
         cand["need"] = result[1]
         return f"asks for {len(cand['need'])} more documents"
-    cand.pop("need", None)
+    keep_asked(cand, cand.pop("need", None), folder)
     cand["attempts"] = cand.get("attempts", 0) + 1
     cand["tried"] = TODAY
     if result[0] == "record" and not result[2]:
@@ -938,7 +952,7 @@ def finish_second(cand, folder: Path) -> str:
     if result[0] == "need":
         second["need"] = result[1]
         return f"asks for {len(second['need'])} more documents"
-    second.pop("need", None)
+    keep_asked(cand, second.pop("need", None), folder)
     second["attempts"] += 1
     second["tried"] = TODAY
     path = CONTESTS / f"{task['record']}.json"
