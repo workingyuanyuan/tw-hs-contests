@@ -133,6 +133,17 @@ def levels_text(levels) -> str:
 REGION_WHO = r"(?:的|各|轄內|所屬|公私立)*(?:國小|國中|高中|高職|五專|大專|大學|學生|在學|在籍|設籍)"
 
 
+def summary_names_regions(rec) -> bool:
+    """Whether the answer line limits who enters to every region, a list of them included
+    ("新北市、台北市高中及國中學生")."""
+    regions = rec["eligibility"]["regions"]
+    one = "|".join(map(re.escape, regions))
+    named = set()
+    for m in re.finditer(rf"(?:{one})(?:[、及與和](?:{one}))*{REGION_WHO}", rec["summary"]):
+        named.update(r for r in regions if r in m.group(0))
+    return named >= set(regions)
+
+
 def mixed_with(levels) -> str:
     """Who a senior-high entrant is judged with. The levels say who may enter the contest, not who is in
     one division: only a contest that no older entrant may enter says the younger pupils by name."""
@@ -149,7 +160,7 @@ def caveat(rec) -> str:
         main = f"報名已於 {deadline_text(rec)} 截止。"
     elif e["nomination"] == "school":
         main = "須由學校推薦或薦送，學生不能自行報名。"
-    elif e["regions"] and e["regions"] != ["全國"] and not all(re.search(re.escape(r) + REGION_WHO, rec["summary"]) for r in e["regions"]):
+    elif e["regions"] and e["regions"] != ["全國"] and not summary_names_regions(rec):
         # an answer line that limits who enters to the regions already says it; the next qualifier is the caveat
         main = f"只限{'、'.join(e['regions'])}的學生參加。"
     elif e["division"] == "mixed":
@@ -244,9 +255,11 @@ def contest_page(rec, linked_subjects=frozenset(SUBJECT_SLUGS), shared=frozenset
     body = ["## 重點", "", "| 項目 | 內容 |", "| --- | --- |"]
     body += [f"| {k} | {cell(v)} |" for k, v in rows]
 
-    if rec["deliverables"]:
+    # A deliverable the answer line names already, with no way of handing it in, adds nothing: one fact appears once.
+    deliverables = [x for x in rec["deliverables"] if x["how"] != "unknown" or x["what"] not in rec["summary"]]
+    if deliverables:
         body += ["", "## 要交什麼", ""]
-        for x in rec["deliverables"]:
+        for x in deliverables:
             how = f"（{HOW_TEXT[x['how']]}）" if HOW_TEXT[x["how"]] else ""
             body.append(f"- {x['stage']}：{x['what']}{how}")
 
