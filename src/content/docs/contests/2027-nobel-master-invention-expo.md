@@ -3,7 +3,7 @@ title: "2027諾貝爾大師國際發明展"
 description: "學生或師生團隊以發明構想、研究成果或創意作品參展，由國內外學者專家評審。"
 appliesTo: "2027 這一屆"
 caveat: "日期與時間都是臺灣時間。"
-lastVerified: 2026-12-02
+lastVerified: 2026-12-07
 kind: "contest"
 deadline: "2027-02-15"
 sources:

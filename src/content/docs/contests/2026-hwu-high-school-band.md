@@ -3,7 +3,7 @@ title: "醒聲而起，吾樂不止｜全國高中熱音大賽"
 description: "全國高中生報名參加熱音比賽，經選拔入選者參加決賽演出。"
 appliesTo: "2026 這一屆"
 caveat: "報名已於 2026-11-30 23:59 截止。"
-lastVerified: 2026-12-02
+lastVerified: 2026-12-07
 kind: "contest"
 deadline: "2026-11-30"
 sources:

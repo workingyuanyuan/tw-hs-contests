@@ -3,7 +3,7 @@ title: "第三屆橫山書藝獎"
 description: "個人或團體以橫山書法藝術館全館展廳為展示空間，提出書法藝術展覽或表現企劃書。"
 appliesTo: "第三屆 這一屆"
 caveat: "報名已於 2026-11-30 17:00 截止。簡章（PDF 及 2026.06.12 最新消息頁）規定企劃書 Word 檔及 PDF 檔各限 10MB、合併之同意書等 PDF 檔限 10MB；報名說明頁則寫各檔案限 15MB。"
-lastVerified: 2026-12-02
+lastVerified: 2026-12-07
 kind: "contest"
 deadline: "2026-11-30"
 sources:

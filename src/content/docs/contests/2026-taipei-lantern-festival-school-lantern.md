@@ -3,7 +3,7 @@ title: "2027台北燈節全國各級學校花燈競賽"
 description: "各級學校師生及社會人士以羊、臺北城市特色或元宵燈謎為題製作花燈，於台北燈節競賽燈區評審展出。"
 appliesTo: "2027 這一屆"
 caveat: "須由學校推薦或薦送，學生不能自行報名。"
-lastVerified: 2026-12-02
+lastVerified: 2026-12-07
 kind: "contest"
 deadline: "2026-12-07"
 sources:

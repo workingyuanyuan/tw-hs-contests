@@ -1,0 +1,236 @@
+{
+  "schema": 1,
+  "id": "2027-asia-agentic-ai-design",
+  "title": "智創未來：2027 Agentic AI創意設計競賽",
+  "edition": "2027",
+  "summary": "大專及高中職學生組隊，以生成式 AI 與 AI Agent 解決校園、醫護與生活問題的作品參賽。",
+  "organizers": [
+    {
+      "name": "亞洲大學",
+      "role": "主辦"
+    },
+    {
+      "name": "教育部",
+      "role": "指導"
+    }
+  ],
+  "categories": [
+    "資訊與 AI",
+    "設計"
+  ],
+  "eligibility": {
+    "levels": [
+      "高中",
+      "高職",
+      "大專"
+    ],
+    "division": "separate",
+    "regions": [
+      "全國"
+    ],
+    "nomination": "none",
+    "team_min": null,
+    "team_max": null,
+    "teacher": "unknown",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/28918/%E5%85%AC%E6%96%87.pdf",
+        "quote": "二、本競賽邀請全國大專校院及高中職學生組隊參加"
+      },
+      {
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/28918/%E6%B5%B7%E5%A0%B1.pdf",
+        "quote": "對象：全國大專院校學生、國際生、高中（職）學生"
+      },
+      {
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/28918/%E6%B5%B7%E5%A0%B1.pdf",
+        "quote": "AI創作作品、專題與我的第一個 AI助理"
+      },
+      {
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/28918/%E6%B5%B7%E5%A0%B1.pdf",
+        "quote": "2027/3/19 中午 12 點前填妥線上報名表·並上傳"
+      }
+    ]
+  },
+  "dates": [
+    {
+      "kind": "registration_deadline",
+      "label": "線上報名及上傳海報與解說影片截止",
+      "date": "2027-03-19",
+      "time": "12:00",
+      "original": "2027/3/19 中午 12 點前",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/28918/%E5%85%AC%E6%96%87.pdf",
+          "quote": "(一)報名期間：116年1月1日至3月19日。"
+        },
+        {
+          "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/28918/%E6%B5%B7%E5%A0%B1.pdf",
+          "quote": "2027/3/19 中午 12 點前填妥線上報名表·並上傳"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "初審評選作業結束",
+      "date": "2027-04-15",
+      "time": null,
+      "original": "116年3月21日至4月15日",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/28918/%E5%85%AC%E6%96%87.pdf",
+          "quote": "(二)初審評選作業：116年3月21日至4月15日。"
+        }
+      ]
+    },
+    {
+      "kind": "shortlist_announcement",
+      "label": "決賽入圍公告",
+      "date": "2027-04-16",
+      "time": null,
+      "original": "116年4月16",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/28918/%E5%85%AC%E6%96%87.pdf",
+          "quote": "(三)決賽入圍公告：116年4月16。"
+        }
+      ]
+    },
+    {
+      "kind": "final_event",
+      "label": "決賽暨創新應用論壇",
+      "date": "2027-06-05",
+      "time": null,
+      "original": "116年6月5日",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/28918/%E5%85%AC%E6%96%87.pdf",
+          "quote": "(四)決賽暨創新應用論壇：116年6月5日。"
+        }
+      ]
+    }
+  ],
+  "deliverables": [
+    {
+      "stage": "報名",
+      "what": "線上報名表、作品海報與解說影片",
+      "how": "online"
+    }
+  ],
+  "attendance": {
+    "value": "finalists",
+    "where": null,
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/28918/%E5%85%AC%E6%96%87.pdf",
+        "quote": "(三)決賽入圍公告：116年4月16。"
+      },
+      {
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/28918/%E5%85%AC%E6%96%87.pdf",
+        "quote": "(四)決賽暨創新應用論壇：116年6月5日。"
+      }
+    ]
+  },
+  "fee": {
+    "value": "unknown",
+    "amount": null,
+    "basis": "unread",
+    "evidence": []
+  },
+  "prizes": {
+    "text": "設總冠軍（獎金新臺幣 10 萬元）、亞軍，各組金、銀、銅獎及佳作，另有人氣獎與企業特別獎。",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/28918/%E5%85%AC%E6%96%87.pdf",
+        "quote": "四、本競賽總獎金豐厚，除設有總冠軍、亞軍、金獎、銀獎、"
+      },
+      {
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/28918/%E5%85%AC%E6%96%87.pdf",
+        "quote": "銅獎及人氣獎等獎項，以鼓勵學生發揮創意與實作成果。"
+      },
+      {
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/28918/%E6%B5%B7%E5%A0%B1.pdf",
+        "quote": "各組金、銀、銅獎及佳作，另及人氣與企業特別獎"
+      },
+      {
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/28918/%E6%B5%B7%E5%A0%B1.pdf",
+        "quote": "(總冠軍獎金 10 萬)"
+      }
+    ]
+  },
+  "ai_policy": {
+    "value": "unknown",
+    "basis": "unread",
+    "evidence": []
+  },
+  "links": {
+    "official": null,
+    "rules": [
+      {
+        "title": "亞洲大學函（競賽活動資訊）",
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/28918/%E5%85%AC%E6%96%87.pdf"
+      },
+      {
+        "title": "競賽海報",
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/28918/%E6%B5%B7%E5%A0%B1.pdf"
+      }
+    ],
+    "registration": "https://asia-aicontest2027.mystrikingly.com"
+  },
+  "found_via": [
+    {
+      "name": "北一女中 最新消息",
+      "url": "https://www.fg.tp.edu.tw/news/%e6%99%ba%e5%89%b5%e6%9c%aa%e4%be%86%ef%bc%9a2027-agentic-ai%e5%89%b5%e6%84%8f%e8%a8%ad%e8%a8%88%e7%ab%b6%e8%b3%bd/"
+    },
+    {
+      "name": "錦和高中 學生競賽",
+      "url": "https://www.jhsh.ntpc.edu.tw/p/406-1000-21494,r51.php?Lang=zh-tw"
+    },
+    {
+      "name": "苗栗農工 處室公告",
+      "url": "https://www.mlaivs.mlc.edu.tw/ischool/public/news_view/show.php?nid=27339"
+    },
+    {
+      "name": "高師大附中 校外競賽與活動",
+      "url": "https://www.nknush.kh.edu.tw/announcement/24210/%e4%ba%9e%e6%b4%b2%e5%a4%a7%e5%ad%b8%e3%80%8c%e6%99%ba%e5%89%b5%e6%9c%aa%e4%be%86%ef%bc%9a2027-agentic-ai%e5%89%b5%e6%84%8f%e8%a8%ad%e8%a8%88%e7%ab%b6%e8%b3%bd%e3%80%8d/"
+    },
+    {
+      "name": "暨大附中 學生研習與競賽活動",
+      "url": "https://www.pshs.ntct.edu.tw/ischool/public/news_view/show.php?nid=34251"
+    },
+    {
+      "name": "三重商工 學生事務公告",
+      "url": "https://www.scvs.ntpc.edu.tw/p/406-1000-16124,r28.php"
+    },
+    {
+      "name": "苗栗高中 學生校外營隊、活動、比賽",
+      "url": "https://www.mlsh.mlc.edu.tw/ischool/public/news_view/show.php?nid=28918"
+    },
+    {
+      "name": "臺南女中 學生競賽",
+      "url": "https://www.tngs.tn.edu.tw/2026/12/03/%e4%ba%9e%e6%b4%b2%e5%a4%a7%e5%ad%b8%e8%be%a6%e7%90%86%e3%80%8c%e6%99%ba%e5%89%b5%e6%9c%aa%e4%be%86%ef%bc%9a2027-agentic-ai%e5%89%b5%e6%84%8f%e8%a8%ad%e8%a8%88%e7%ab%b6%e8%b3%bd%e3%80%8d/"
+    },
+    {
+      "name": "大同高中 學生競賽活動",
+      "url": "https://www.ttsh.tp.edu.tw/news/%e6%94%bf%e6%b2%bb%e5%a4%a7%e5%ad%b8%e3%80%8c115%e5%ad%b8%e5%b9%b4%e5%ba%a6%e5%85%a8%e5%9c%8b%e4%ba%ba%e6%96%87%e7%a4%be%e6%9c%83%e6%b0%b8%e7%ba%8c%e8%a1%8c%e5%8b%95%e5%89%b5%e6%96%b0%e6%87%89-2/"
+    }
+  ],
+  "verification": {
+    "last_verified": "2026-12-07",
+    "method": "dual",
+    "unread": [],
+    "note": "兩次讀取不一致，未列出：AI 規定：required 對 allowed",
+    "readers": [
+      "claude-opus-5-5",
+      "claude-opus-5-5"
+    ]
+  },
+  "first_seen": "2026-12-07",
+  "updated": "2026-12-07"
+}

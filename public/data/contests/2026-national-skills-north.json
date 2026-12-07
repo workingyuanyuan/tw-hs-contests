@@ -3,16 +3,8 @@
   "id": "2026-national-skills-north",
   "title": "第57屆全國技能競賽北區分區技能競賽",
   "edition": "第 57 屆",
-  "summary": "北區8縣市單位推薦的青年組與青少年組選手，依所報職類實地操作技能，爭取名次與晉級全國賽。",
+  "summary": "北區 8 縣市單位推薦的青年與青少年選手，擇一職類以實地技能操作比賽。",
   "organizers": [
-    {
-      "name": "勞動部",
-      "role": "指導"
-    },
-    {
-      "name": "勞動部勞動力發展署",
-      "role": "指導"
-    },
     {
       "name": "勞動部勞動力發展署技能檢定中心",
       "role": "主辦"
@@ -44,6 +36,14 @@
     {
       "name": "中華學校財團法人中華科技大學",
       "role": "協辦"
+    },
+    {
+      "name": "勞動部",
+      "role": "指導"
+    },
+    {
+      "name": "勞動部勞動力發展署",
+      "role": "指導"
     }
   ],
   "categories": [
@@ -53,7 +53,6 @@
   ],
   "eligibility": {
     "levels": [
-      "國小",
       "國中",
       "高中",
       "高職",
@@ -88,7 +87,7 @@
       },
       {
         "url": "https://www.csghs.tp.edu.tw/wp-content/uploads/doc/zs2221/北區分區技能競賽簡章.pdf",
-        "quote": "選手由單一提名單位推薦，提名單位限設於新北市、臺北市、桃園市、基隆市、宜蘭縣、花蓮縣、金門縣及連江縣等8 縣（市）行政轄區內"
+        "quote": "選手由單一提名單位推薦，提名單位限設於新北市、臺北市、桃園市、基隆市、宜蘭縣、花蓮縣、金門縣及連江縣等8 縣（市）行政轄區內："
       },
       {
         "url": "https://www.csghs.tp.edu.tw/wp-content/uploads/doc/zs2221/北區分區技能競賽簡章.pdf",
@@ -96,31 +95,17 @@
       },
       {
         "url": "https://www.csghs.tp.edu.tw/wp-content/uploads/doc/zs2221/北區分區技能競賽簡章.pdf",
-        "quote": "機電整合(2 人1 組)"
+        "quote": "機電整合(2 人1 組)、電氣裝配、工業控制"
       }
     ]
   },
   "dates": [
     {
-      "kind": "other",
-      "label": "網路報名開始",
-      "date": "2026-11-24",
-      "time": "09:00",
-      "original": "115 年11 月24 日(星期二)上午9 時",
-      "basis": "quote",
-      "evidence": [
-        {
-          "url": "https://www.csghs.tp.edu.tw/wp-content/uploads/doc/zs2221/北區分區技能競賽簡章.pdf",
-          "quote": "自民國115 年11 月24 日(星期二)上午9 時起至115 年12 月7 日(星期一)24 時止。"
-        }
-      ]
-    },
-    {
       "kind": "registration_deadline",
       "label": "網路報名截止",
       "date": "2026-12-07",
       "time": null,
-      "original": "115 年12 月7 日(星期一)24 時止",
+      "original": "115 年12 月7 日（星期一）24 時止",
       "basis": "quote",
       "evidence": [
         {
@@ -131,21 +116,21 @@
     },
     {
       "kind": "registration_deadline",
-      "label": "書面報名資料掛號寄出截止（郵戳為憑）",
+      "label": "報名表件、證明文件及匯票掛號郵寄截止（郵戳為憑）",
       "date": "2026-12-08",
       "time": null,
-      "original": "115 年12 月8 日(星期二)前",
+      "original": "115 年12 月8 日(星期二)以前(含當日，以郵戳為憑)",
       "basis": "quote",
       "evidence": [
         {
           "url": "https://www.csghs.tp.edu.tw/wp-content/uploads/doc/zs2221/北區分區技能競賽簡章.pdf",
-          "quote": "※ 書面報名資料請於115 年12 月8 日(星期二)前寄出(郵戳為憑)。"
+          "quote": "並於115 年12 月8 日(星期二)以前(含當日，以郵戳為憑)，以掛號郵寄"
         }
       ]
     },
     {
       "kind": "other",
-      "label": "青年組中餐烹飪、西點製作、麵包製作選手補正技術士證影本截止",
+      "label": "青年組中餐烹飪、西點製作、麵包製作職類技術士證影本補正截止",
       "date": "2026-12-15",
       "time": null,
       "original": "115 年12 月15 日(星期二)前",
@@ -158,44 +143,16 @@
       ]
     },
     {
-      "kind": "other",
-      "label": "團體組合職類申請遞補選手截止",
-      "date": "2027-02-19",
-      "time": null,
-      "original": "116 年2 月19 日前",
-      "basis": "quote",
-      "evidence": [
-        {
-          "url": "https://www.csghs.tp.edu.tw/wp-content/uploads/doc/zs2221/北區分區技能競賽簡章.pdf",
-          "quote": "得於競賽30 日前(116 年2 月19 日前)，向承辦單位申請再推薦符合資格選手遞補，但以一人次為限。"
-        }
-      ]
-    },
-    {
-      "kind": "other",
-      "label": "無法參賽選手書面請假截止",
-      "date": "2027-03-08",
-      "time": null,
-      "original": "116 年3 月8 日前",
-      "basis": "quote",
-      "evidence": [
-        {
-          "url": "https://www.csghs.tp.edu.tw/wp-content/uploads/doc/zs2221/北區分區技能競賽簡章.pdf",
-          "quote": "應於競賽2 週前(即116 年3 月8 日前)以書面向北區承辦單位-勞動部勞動力發展署桃竹苗分署辦理請假"
-        }
-      ]
-    },
-    {
       "kind": "final_event",
-      "label": "青少年組報到、熟悉場地及競賽",
+      "label": "青少年組報到、熟悉場地、競賽",
       "date": "2027-03-22",
       "time": null,
-      "original": "116年3月22日（星期一）",
+      "original": "116 年3 月22 日(星期一)",
       "basis": "quote",
       "evidence": [
         {
-          "url": "https://www.csghs.tp.edu.tw/news/%e3%80%8c%e7%ac%ac57%e5%b1%86%e5%85%a8%e5%9c%8b%e6%8a%80%e8%83%bd%e7%ab%b6%e8%b3%bd%e5%8c%97%e5%8d%80%e5%88%86%e5%8d%80%e6%8a%80%e8%83%bd%e7%ab%b6%e8%b3%bd%e3%80%8d%e7%b0%a1%e7%ab%a0%e9%9b%bb%e5%ad%90/",
-          "quote": "１、116年3月22日（星期一）報到、熟悉場地、競賽。"
+          "url": "https://www.csghs.tp.edu.tw/wp-content/uploads/doc/zs2221/北區分區技能競賽簡章.pdf",
+          "quote": "116 年3 月22 日(星期一)報到、熟悉場地、競賽；3 月23 日(星期二)競賽及評分，3 月24 日(星期三)上午10 時30 分公告英雄榜"
         }
       ]
     },
@@ -204,12 +161,12 @@
       "label": "青少年組競賽及評分",
       "date": "2027-03-23",
       "time": null,
-      "original": "116年3月23日（星期二）",
+      "original": "3 月23 日(星期二)",
       "basis": "quote",
       "evidence": [
         {
-          "url": "https://www.csghs.tp.edu.tw/news/%e3%80%8c%e7%ac%ac57%e5%b1%86%e5%85%a8%e5%9c%8b%e6%8a%80%e8%83%bd%e7%ab%b6%e8%b3%bd%e5%8c%97%e5%8d%80%e5%88%86%e5%8d%80%e6%8a%80%e8%83%bd%e7%ab%b6%e8%b3%bd%e3%80%8d%e7%b0%a1%e7%ab%a0%e9%9b%bb%e5%ad%90/",
-          "quote": "２、116年3月23日（星期二）競賽及評分。"
+          "url": "https://www.csghs.tp.edu.tw/wp-content/uploads/doc/zs2221/北區分區技能競賽簡章.pdf",
+          "quote": "116 年3 月22 日(星期一)報到、熟悉場地、競賽；3 月23 日(星期二)競賽及評分，3 月24 日(星期三)上午10 時30 分公告英雄榜"
         }
       ]
     },
@@ -218,26 +175,26 @@
       "label": "青少年組公告英雄榜",
       "date": "2027-03-24",
       "time": "10:30",
-      "original": "116年3月24日（星期三）10時30分",
+      "original": "3 月24 日(星期三)上午10 時30 分",
       "basis": "quote",
       "evidence": [
         {
-          "url": "https://www.csghs.tp.edu.tw/news/%e3%80%8c%e7%ac%ac57%e5%b1%86%e5%85%a8%e5%9c%8b%e6%8a%80%e8%83%bd%e7%ab%b6%e8%b3%bd%e5%8c%97%e5%8d%80%e5%88%86%e5%8d%80%e6%8a%80%e8%83%bd%e7%ab%b6%e8%b3%bd%e3%80%8d%e7%b0%a1%e7%ab%a0%e9%9b%bb%e5%ad%90/",
-          "quote": "３、116年3月24日（星期三）10時30分於勞發署技能檢定中心及本分署網站公告英雄榜。"
+          "url": "https://www.csghs.tp.edu.tw/wp-content/uploads/doc/zs2221/北區分區技能競賽簡章.pdf",
+          "quote": "116 年3 月22 日(星期一)報到、熟悉場地、競賽；3 月23 日(星期二)競賽及評分，3 月24 日(星期三)上午10 時30 分公告英雄榜"
         }
       ]
     },
     {
       "kind": "final_event",
-      "label": "青年組報到、熟悉場地及競賽",
+      "label": "青年組報到、熟悉場地、競賽",
       "date": "2027-03-25",
       "time": null,
-      "original": "116年3月25日（星期四）",
+      "original": "116 年3 月25 日(星期四)",
       "basis": "quote",
       "evidence": [
         {
-          "url": "https://www.csghs.tp.edu.tw/news/%e3%80%8c%e7%ac%ac57%e5%b1%86%e5%85%a8%e5%9c%8b%e6%8a%80%e8%83%bd%e7%ab%b6%e8%b3%bd%e5%8c%97%e5%8d%80%e5%88%86%e5%8d%80%e6%8a%80%e8%83%bd%e7%ab%b6%e8%b3%bd%e3%80%8d%e7%b0%a1%e7%ab%a0%e9%9b%bb%e5%ad%90/",
-          "quote": "１、116年3月25日（星期四）報到、熟悉場地及競賽。"
+          "url": "https://www.csghs.tp.edu.tw/wp-content/uploads/doc/zs2221/北區分區技能競賽簡章.pdf",
+          "quote": "116 年3 月25 日(星期四)報到、熟悉場地、競賽；3 月26 日(星期五)競賽及評分，3 月27 日(星期六)上午10 時30 分公告英雄榜"
         }
       ]
     },
@@ -246,12 +203,12 @@
       "label": "青年組競賽及評分",
       "date": "2027-03-26",
       "time": null,
-      "original": "116年3月26日（星期五）",
+      "original": "3 月26 日(星期五)",
       "basis": "quote",
       "evidence": [
         {
-          "url": "https://www.csghs.tp.edu.tw/news/%e3%80%8c%e7%ac%ac57%e5%b1%86%e5%85%a8%e5%9c%8b%e6%8a%80%e8%83%bd%e7%ab%b6%e8%b3%bd%e5%8c%97%e5%8d%80%e5%88%86%e5%8d%80%e6%8a%80%e8%83%bd%e7%ab%b6%e8%b3%bd%e3%80%8d%e7%b0%a1%e7%ab%a0%e9%9b%bb%e5%ad%90/",
-          "quote": "２、116年3月26日（星期五）競賽及評分。"
+          "url": "https://www.csghs.tp.edu.tw/wp-content/uploads/doc/zs2221/北區分區技能競賽簡章.pdf",
+          "quote": "116 年3 月25 日(星期四)報到、熟悉場地、競賽；3 月26 日(星期五)競賽及評分，3 月27 日(星期六)上午10 時30 分公告英雄榜"
         }
       ]
     },
@@ -260,12 +217,12 @@
       "label": "青年組公告英雄榜",
       "date": "2027-03-27",
       "time": "10:30",
-      "original": "116年3月27日（星期六）10時30分",
+      "original": "3 月27 日(星期六)上午10 時30 分",
       "basis": "quote",
       "evidence": [
         {
-          "url": "https://www.csghs.tp.edu.tw/news/%e3%80%8c%e7%ac%ac57%e5%b1%86%e5%85%a8%e5%9c%8b%e6%8a%80%e8%83%bd%e7%ab%b6%e8%b3%bd%e5%8c%97%e5%8d%80%e5%88%86%e5%8d%80%e6%8a%80%e8%83%bd%e7%ab%b6%e8%b3%bd%e3%80%8d%e7%b0%a1%e7%ab%a0%e9%9b%bb%e5%ad%90/",
-          "quote": "３、116年3月27日（星期六）10時30分於勞發署技能檢定中心及本分署網站公告英雄榜。"
+          "url": "https://www.csghs.tp.edu.tw/wp-content/uploads/doc/zs2221/北區分區技能競賽簡章.pdf",
+          "quote": "116 年3 月25 日(星期四)報到、熟悉場地、競賽；3 月26 日(星期五)競賽及評分，3 月27 日(星期六)上午10 時30 分公告英雄榜"
         }
       ]
     }
@@ -273,18 +230,23 @@
   "deliverables": [
     {
       "stage": "報名",
-      "what": "網路報名後列印的報名表（蓋提名單位印信）、身分及學籍或投保證明影本、報名費郵政匯票",
+      "what": "網路報名後列印的報名表（蓋提名單位印信）、證明文件影本與 400 元郵政匯票",
       "how": "mail"
     },
     {
-      "stage": "分區競賽",
-      "what": "依所報職類技能範圍實地操作；報名人數超過場地容量的職類先辦筆試或技能測驗",
+      "stage": "擇優（報名人數超過場地容量的職類）",
+      "what": "筆試或技能測驗",
+      "how": "unknown"
+    },
+    {
+      "stage": "競賽",
+      "what": "依職類技能範圍進行實地技能操作，兩天內完成競賽及評分",
       "how": "onsite"
     }
   ],
   "attendance": {
     "value": "all",
-    "where": "桃竹苗分署桃園職業訓練場、幼獅職業訓練場、木柵高工、南港高工、三重商工、泰山高中、萬能科技大學、中華科技大學，依職類而定",
+    "where": "桃竹苗分署桃園、幼獅職業訓練場，萬能科技大學、中華科技大學及臺北市、新北市協辦高中職等場地（依職類）",
     "basis": "quote",
     "evidence": [
       {
@@ -293,13 +255,17 @@
       },
       {
         "url": "https://www.csghs.tp.edu.tw/wp-content/uploads/doc/zs2221/北區分區技能競賽簡章.pdf",
-        "quote": "勞動部勞動力發展署桃竹苗分署桃園職業訓練場(地址：桃園市楊梅區秀才路851 號)"
+        "quote": "勞動部勞動力發展署桃竹苗分署桃園職業訓練場(地址：桃園市楊梅區秀才路851 號)：電氣裝配、工業控制、漆作裝潢、花藝、平面設計技術、3D 數位遊戲藝術等6 職類。"
+      },
+      {
+        "url": "https://thmr.wda.gov.tw/News_Content.aspx?n=DE4C0FE1DE37E6E0&sms=6A5E82A16F18A41D&s=298789631B124AAA",
+        "quote": "美髮、美容等2職類：萬能科技大學 (桃園市中壢區萬能路1號)。"
       }
     ]
   },
   "fee": {
     "value": "required",
-    "amount": "每人新臺幣 400 元（郵政匯票）",
+    "amount": "每人 400 元（郵政匯票）",
     "basis": "quote",
     "evidence": [
       {
@@ -309,12 +275,16 @@
     ]
   },
   "prizes": {
-    "text": "每職類取前 5 名優勝（參賽不足 10 人或組時取半數），超過 10 人或組得取佳作。青年組第 1 名獎金 12,000 元、第 2 名 6,000 元、第 3 名 4,000 元，青少年組第 1 名 3,000 元、第 2 名 1,500 元、第 3 名 1,000 元，前 3 名另有金、銀、銅牌與獎狀；第 4、5 名與佳作頒獎狀。各職類前 5 名晉級全國技能競賽。",
+    "text": "每職類取前 5 名（參賽不足 10 人或組時取半數，無條件進位），超過 10 人或組得取佳作。青年組第 1 名獎金 12,000 元、金牌、獎狀，第 2 名 6,000 元、銀牌、獎狀，第 3 名 4,000 元、銅牌、獎狀；青少年組第 1 名 3,000 元、第 2 名 1,500 元、第 3 名 1,000 元，各附獎牌與獎狀；第 4、5 名及佳作頒獎狀。各職類前 5 名推薦晉級全國技能競賽；前 3 名 3 年內參加相關職類丙級或單一級技能檢定得申請免術科測試。",
     "basis": "quote",
     "evidence": [
       {
         "url": "https://www.csghs.tp.edu.tw/wp-content/uploads/doc/zs2221/北區分區技能競賽簡章.pdf",
         "quote": "獎勵：每1 職類取前5 名優勝選手，參賽人數不足10 人或10 組時，優勝人數取參賽人數二分之一比例"
+      },
+      {
+        "url": "https://www.csghs.tp.edu.tw/wp-content/uploads/doc/zs2221/北區分區技能競賽簡章.pdf",
+        "quote": "另各職類參賽人數超過10 人或10 組時，得取佳作數名"
       },
       {
         "url": "https://www.csghs.tp.edu.tw/wp-content/uploads/doc/zs2221/北區分區技能競賽簡章.pdf",
@@ -346,45 +316,62 @@
       },
       {
         "url": "https://www.csghs.tp.edu.tw/wp-content/uploads/doc/zs2221/北區分區技能競賽簡章.pdf",
-        "quote": "當年度分區技能競賽各區承辦單位推薦每一職類之前5 名晉級全國技能競賽"
+        "quote": "晉級全國技能競賽：當年度分區技能競賽各區承辦單位推薦每一職類之前5 名晉級全國技能競賽"
+      },
+      {
+        "url": "https://www.csghs.tp.edu.tw/wp-content/uploads/doc/zs2221/北區分區技能競賽簡章.pdf",
+        "quote": "分區技能競賽獲得前3 名選手，自獲獎日起3 年內，參加相關職類丙級或單一級技能檢定時，得向主辦單位申請技能檢定免術科測試證明。"
       }
     ]
   },
   "ai_policy": {
-    "value": "unknown",
-    "basis": "unread",
-    "evidence": []
+    "value": "allowed",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.csghs.tp.edu.tw/wp-content/uploads/doc/zs2221/北區分區技能競賽簡章.pdf",
+        "quote": "使用AI 工具輔助系統分析、程式設計時，能夠評估、驗證、管理其正確性，並進行必要的修正。"
+      },
+      {
+        "url": "https://www.csghs.tp.edu.tw/wp-content/uploads/doc/zs2221/北區分區技能競賽簡章.pdf",
+        "quote": "AI 在3D 建模的輔助應用。"
+      }
+    ]
   },
   "links": {
-    "official": null,
+    "official": "https://thmr.wda.gov.tw/News_Content.aspx?n=DE4C0FE1DE37E6E0&sms=6A5E82A16F18A41D&s=C479519942B20C55",
     "rules": [
       {
-        "title": "第57屆全國技能競賽北區分區技能競賽簡章（PDF）",
-        "url": "https://www.csghs.tp.edu.tw/wp-content/uploads/doc/zs2221/北區分區技能競賽簡章.pdf"
+        "title": "第57屆分區競賽簡章（公告）",
+        "url": "https://ws.wda.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMzA5L3JlbGZpbGUvOTI1My8xOTY0ODcvYjQyYmJiNmEtMmFkNi00M2Q4LThlMWYtMzU2ODA3N2Y5ZjgyLnBkZg%3d%3d&n=56ysNTflsYbliIbljYDnq7bos73nsKHnq6Ao5YWs5ZGKKS5wZGY%3d"
       }
     ],
-    "registration": "https://thmr.wda.gov.tw/"
+    "registration": "https://thmr.wda.gov.tw/News_Content.aspx?n=DE4C0FE1DE37E6E0&sms=6A5E82A16F18A41D&s=A91A1C889561353E"
   },
   "found_via": [
+    {
+      "name": "thmr.wda.gov.tw",
+      "url": "https://thmr.wda.gov.tw/"
+    },
     {
       "name": "中山女高 最新消息",
       "url": "https://www.csghs.tp.edu.tw/news/%e3%80%8c%e7%ac%ac57%e5%b1%86%e5%85%a8%e5%9c%8b%e6%8a%80%e8%83%bd%e7%ab%b6%e8%b3%bd%e5%8c%97%e5%8d%80%e5%88%86%e5%8d%80%e6%8a%80%e8%83%bd%e7%ab%b6%e8%b3%bd%e3%80%8d%e7%b0%a1%e7%ab%a0%e9%9b%bb%e5%ad%90/"
     }
   ],
   "verification": {
-    "last_verified": "2026-12-02",
+    "last_verified": "2026-12-07",
     "method": "dual",
     "unread": [
       "各職類競賽試題（技能檢定中心技能競賽專區）"
     ],
-    "note": "兩次讀取不一致，未列出：AI 規定：allowed 對 not_mentioned",
+    "note": null,
     "readers": [
       "claude-opus-5-5",
       "claude-opus-5-5"
     ]
   },
   "first_seen": "2026-11-24",
-  "updated": "2026-11-24",
+  "updated": "2026-12-07",
   "level": "verified",
   "url": "https://yuanaruru.com/tw-hs-contests/contests/2026-national-skills-north/",
   "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2026-national-skills-north.md"

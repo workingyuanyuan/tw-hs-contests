@@ -1,0 +1,173 @@
+{
+  "schema": 1,
+  "id": "2027-metamanga-ai-manga-2",
+  "title": "AI 創作漫畫大賽",
+  "edition": "2026-2027",
+  "summary": "參賽者創作故事完整的單篇漫畫，分兒童、少年、青年、成人四組，以讀者有效支持金額為重要評選依據。",
+  "organizers": [
+    {
+      "name": "漫界 MetaManga",
+      "role": "主辦"
+    }
+  ],
+  "categories": [
+    "美術"
+  ],
+  "eligibility": {
+    "levels": [
+      "國小",
+      "國中",
+      "高中",
+      "高職",
+      "五專",
+      "大專",
+      "社會人士"
+    ],
+    "division": "mixed",
+    "regions": [
+      "全國"
+    ],
+    "nomination": "none",
+    "team_min": null,
+    "team_max": null,
+    "teacher": "unknown",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.metamanga.ai/contest",
+        "quote": "所有人都可以參賽"
+      },
+      {
+        "url": "https://www.metamanga.ai/contest",
+        "quote": "組別是指作品閱讀對象、內容分級與作品取向，不是創作者本人的年齡。成人創作者也可以投稿兒童組作品。"
+      },
+      {
+        "url": "https://www.metamanga.ai/contest",
+        "quote": "四個組別之註冊與投稿方式一致，皆採平台會員登入與手機驗證。"
+      }
+    ]
+  },
+  "dates": [
+    {
+      "kind": "other",
+      "label": "平台網站上線，開放上傳參賽作品",
+      "date": "2026-07-15",
+      "time": null,
+      "original": "7 月 15 日",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.metamanga.ai/contest",
+          "quote": "平台網站上線 7 月 15 日 創作者可自平台上線日起上傳作品參與比賽。"
+        }
+      ]
+    },
+    {
+      "kind": "submission_deadline",
+      "label": "作品截稿",
+      "date": "2027-02-15",
+      "time": null,
+      "original": "2 月 15 日",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.metamanga.ai/contest",
+          "quote": "作品截稿日期 2 月 15 日"
+        },
+        {
+          "url": "https://www.metamanga.ai/contest",
+          "quote": "投稿時間7/15 → 2/15平台上線後開放投稿，截稿日期以公告為準"
+        }
+      ]
+    }
+  ],
+  "deliverables": [
+    {
+      "stage": "投稿",
+      "what": "單篇完結漫畫作品（手繪、數位繪圖或 AI 輔助皆可；紙本手繪轉為數位檔），每部最多建立 V1、V2、V3 三個版本",
+      "how": "online"
+    }
+  ],
+  "attendance": {
+    "value": "none",
+    "where": null,
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://www.metamanga.ai/contest"
+      }
+    ]
+  },
+  "fee": {
+    "value": "none",
+    "amount": null,
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://www.metamanga.ai/contest"
+      }
+    ]
+  },
+  "prizes": {
+    "text": "四個組別各設基本獎金 5 萬元，合計 20 萬元；作品累積的有效斗內支持金另計，扣除平台服務費、金流處理費、稅費等後發放；另有人氣留言、官方加碼、特別獎或合作獎項。",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.metamanga.ai/contest",
+        "quote": "本屆大賽設有基本官方獎金：四個組別各 5 萬元，四組合計基本 20 萬元。除此之外，作品累積斗內金額另計，讓總獎金有機會持續往上增加。"
+      },
+      {
+        "url": "https://www.metamanga.ai/contest",
+        "quote": "人氣留言、官方加碼、特別獎或合作獎項"
+      },
+      {
+        "url": "https://www.metamanga.ai/contest",
+        "quote": "會員支持金或作品支持獎勵實際發放時，平台得依活動規則扣除平台服務費、金流處理費、稅費、匯款成本、退款、折讓及必要營運成本後，再依活動規則發放予符合資格之創作者或得獎者。"
+      },
+      {
+        "url": "https://www.metamanga.ai/contest",
+        "quote": "獲得最多有效支持，且符合內容規範、參賽資格與防弊規則之作品，將有機會成為該組別優勝作品。"
+      }
+    ]
+  },
+  "ai_policy": {
+    "value": "allowed",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.metamanga.ai/contest",
+        "quote": "本次競賽不限創作方式，無論是傳統手繪、數位繪圖或 AI 輔助創作完成的漫畫作品，皆歡迎參賽。參賽者無須使用 AI 工具，可以自由選擇適合自己的創作方式。"
+      }
+    ]
+  },
+  "links": {
+    "official": "https://www.metamanga.ai/contest",
+    "rules": [],
+    "registration": null
+  },
+  "found_via": [
+    {
+      "name": "MetaManga 官方競賽網站",
+      "url": "https://www.metamanga.ai/contest"
+    },
+    {
+      "name": "錦和高中轉發公告",
+      "url": "https://www.jhsh.ntpc.edu.tw/p/406-1000-21103,r51.php?Lang=zh-tw"
+    }
+  ],
+  "verification": {
+    "last_verified": "2026-12-07",
+    "method": "dual",
+    "unread": [
+      "大賽章程",
+      "平台正式公告與最終活動辦法"
+    ],
+    "note": null,
+    "readers": [
+      "claude-opus-5-5",
+      "claude-opus-5-5"
+    ]
+  },
+  "first_seen": "2026-11-24",
+  "updated": "2026-12-07"
+}

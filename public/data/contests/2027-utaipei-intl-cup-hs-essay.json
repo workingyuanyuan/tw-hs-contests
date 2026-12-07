@@ -1,0 +1,137 @@
+{
+  "schema": 1,
+  "id": "2027-utaipei-intl-cup-hs-essay",
+  "title": "2026國際盃高中生小論文競賽",
+  "edition": "2026",
+  "summary": "高級中等學校學生與僑生投稿小論文，由臺北市立大學評選頒發獎金與獎狀。",
+  "organizers": [
+    {
+      "name": "臺北市立大學教育行政與評鑑研究所",
+      "role": "主辦"
+    }
+  ],
+  "categories": [
+    "語文與寫作",
+    "社會人文"
+  ],
+  "eligibility": {
+    "levels": [
+      "高中",
+      "高職",
+      "五專"
+    ],
+    "division": "hs_only",
+    "regions": [
+      "全國"
+    ],
+    "nomination": "unknown",
+    "team_min": null,
+    "team_max": null,
+    "teacher": "unknown",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.kmsh.km.edu.tw/ischool/public/news_view/show.php?nid=22885",
+        "quote": "參賽對象：國內公私立高級中等學校在學學生（含五專及高級中等教育階段非學校型態實驗教育學生）或僑生身分之學生（含僑校及非僑校）。"
+      }
+    ]
+  },
+  "dates": [
+    {
+      "kind": "submission_deadline",
+      "label": "投稿截止",
+      "date": "2027-03-31",
+      "time": "12:00",
+      "original": "116年3月31日中午12時",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.kmsh.km.edu.tw/ischool/public/news_view/show.php?nid=22885",
+          "quote": "投稿時間：自115年11月30日起至116年3月31日中午12時止。"
+        }
+      ]
+    },
+    {
+      "kind": "result_announcement",
+      "label": "得獎結果公告（5 月中旬）",
+      "date": null,
+      "time": null,
+      "original": "116年5月中旬",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.kmsh.km.edu.tw/ischool/public/news_view/show.php?nid=22885",
+          "quote": "得獎結果公告：116年5月中旬。"
+        }
+      ]
+    }
+  ],
+  "deliverables": [
+    {
+      "stage": "投稿",
+      "what": "小論文",
+      "how": "unknown"
+    }
+  ],
+  "attendance": {
+    "value": "unknown",
+    "where": null,
+    "basis": "unread",
+    "evidence": []
+  },
+  "fee": {
+    "value": "unknown",
+    "amount": null,
+    "basis": "unread",
+    "evidence": []
+  },
+  "prizes": {
+    "text": "特優每件 10,000 元、優等每件 6,000 元、甲等每件 2,000 元，皆附每人獎狀；佳作每人獎狀；每位參賽者皆頒電子參加證明。",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.kmsh.km.edu.tw/ischool/public/news_view/show.php?nid=22885",
+        "quote": "１、特優：每件新臺幣10,000元及每人獎狀乙紙。２、優等：每件新臺幣6,000元及每人獎狀乙紙。"
+      },
+      {
+        "url": "https://www.kmsh.km.edu.tw/ischool/public/news_view/show.php?nid=22885",
+        "quote": "３、甲等：每件新臺幣2,000元及每人獎狀乙紙。 ４、佳作：每人獎狀乙紙。"
+      },
+      {
+        "url": "https://www.kmsh.km.edu.tw/ischool/public/news_view/show.php?nid=22885",
+        "quote": "５、每位參賽者皆頒予電子參加證明。"
+      }
+    ]
+  },
+  "ai_policy": {
+    "value": "unknown",
+    "basis": "unread",
+    "evidence": []
+  },
+  "links": {
+    "official": null,
+    "rules": [],
+    "registration": null
+  },
+  "found_via": [
+    {
+      "name": "金門高中 最新消息",
+      "url": "https://www.kmsh.km.edu.tw/ischool/public/news_view/show.php?nid=22885"
+    }
+  ],
+  "verification": {
+    "last_verified": "2026-12-07",
+    "method": "dual",
+    "unread": [],
+    "note": null,
+    "readers": [
+      "claude-opus-5-5",
+      "claude-opus-5-5"
+    ]
+  },
+  "first_seen": "2026-12-07",
+  "updated": "2026-12-07",
+  "level": "verified",
+  "url": "https://yuanaruru.com/tw-hs-contests/contests/2027-utaipei-intl-cup-hs-essay/",
+  "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2027-utaipei-intl-cup-hs-essay.md"
+}

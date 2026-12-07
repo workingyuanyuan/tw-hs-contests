@@ -2,9 +2,13 @@
   "schema": 1,
   "id": "2027-start-ai-smart-car",
   "title": "2027 START! AI 智慧小車全國競賽",
-  "edition": "2027",
-  "summary": "國小至高中學生 2 至 4 人組隊，以 AI 技術製作智慧小車或 AI 專題作品參賽。",
+  "edition": "第八屆",
+  "summary": "國小至高中學生 2 至 4 人組隊，設計製作 AI 智慧小車或機器人作品，參加專題評比與實測競賽。",
   "organizers": [
+    {
+      "name": "教育部國民及學前教育署",
+      "role": "指導"
+    },
     {
       "name": "國立臺灣師範大學（科技應用與人力資源發展學系）",
       "role": "主辦"
@@ -16,10 +20,6 @@
     {
       "name": "臺北市立南門國民中學",
       "role": "承辦"
-    },
-    {
-      "name": "教育部國民及學前教育署",
-      "role": "指導"
     },
     {
       "name": "財團法人恒大文教基金會",
@@ -83,8 +83,8 @@
         "quote": "(二)競賽組及創意組每隊參賽選手至少二人、至多四人（鼓勵不同性別學生組團）；聯盟組每隊參賽選手以二至三人為限。各組指導老師一至兩位，可跨校指導。"
       },
       {
-        "url": "https://www.taivs.tp.edu.tw/content?a=T0RESVRWUlplazFFWnpOT1ZFRTk0RkVSTkp6YTY1RWUwc0dWaW50ZWx5",
-        "quote": "２、創意組分高中、國中及國小組，計45隊。"
+        "url": "https://www.cksh.tp.edu.tw/wp-content/uploads/doc/cg214/2027 START! AI智慧小車全國競賽實施計畫.pdf",
+        "quote": "創意組高中組15 隊、國中組15 隊、國小組15 隊，以及聯盟組A 組24 隊、B 組24 隊報名為原則。"
       },
       {
         "url": "https://www.cksh.tp.edu.tw/wp-content/uploads/doc/cg214/2027 START! AI智慧小車全國競賽實施計畫.pdf",
@@ -92,64 +92,40 @@
       },
       {
         "url": "https://www.cksh.tp.edu.tw/wp-content/uploads/doc/cg214/2027 START! AI智慧小車全國競賽實施計畫.pdf",
-        "quote": "(二)請參考附件1 競賽報名表、附件2 肖像權使用同意書，填寫報名資料並完成核章後，掃描上傳至START! AI 智慧小車官方網站之報名表單"
+        "quote": "(三)每個競賽組別限制每校至多報名兩隊。"
+      },
+      {
+        "url": "https://www.cksh.tp.edu.tw/wp-content/uploads/doc/cg214/2027 START! AI智慧小車全國競賽實施計畫.pdf",
+        "quote": "(二)請參考附件1 競賽報名表、附件2 肖像權使用同意書，填寫報名資料並完成核章後，掃描上傳至START! AI 智慧小車官方網站之報名表單，網址："
       }
     ]
   },
   "dates": [
     {
       "kind": "other",
-      "label": "競賽題目公布",
+      "label": "競賽題目公告",
       "date": "2026-12-01",
       "time": null,
-      "original": "115 年12 月1 日",
+      "original": "115年12月1日（星期二）",
       "basis": "quote",
       "evidence": [
         {
-          "url": "https://www.cksh.tp.edu.tw/wp-content/uploads/doc/cg214/2027 START! AI智慧小車全國競賽實施計畫.pdf",
-          "quote": "競賽題目預計於115 年12 月1 日公布於競賽網頁"
+          "url": "https://www.taivs.tp.edu.tw/content?a=T0RESVRWUlplazFFWnpOT1ZFRTk0RkVSTkp6YTY1RWUwc0dWaW50ZWx5",
+          "quote": "１、競賽題目公告：於115年12月1日（星期二）公告試 題，並於115年12月11日（星期五）辦理線上試題說明 會。"
         }
       ]
     },
     {
       "kind": "other",
-      "label": "競賽組線上試題說明會",
+      "label": "線上試題說明會",
       "date": "2026-12-11",
-      "time": "10:00",
-      "original": "115 年12 月11 日（五） 10:00",
+      "time": null,
+      "original": "115年12月11日（星期五）",
       "basis": "quote",
       "evidence": [
         {
-          "url": "https://www.cksh.tp.edu.tw/wp-content/uploads/doc/cg214/2027 START! AI智慧小車全國競賽實施計畫.pdf",
-          "quote": "1. 競賽組：115 年12 月11 日（五） 10:00。"
-        }
-      ]
-    },
-    {
-      "kind": "other",
-      "label": "創意組線上試題說明會",
-      "date": "2026-12-11",
-      "time": "10:30",
-      "original": "115 年12 月11 日（五） 10:30",
-      "basis": "quote",
-      "evidence": [
-        {
-          "url": "https://www.cksh.tp.edu.tw/wp-content/uploads/doc/cg214/2027 START! AI智慧小車全國競賽實施計畫.pdf",
-          "quote": "2. 創意組：115 年12 月11 日（五） 10:30。"
-        }
-      ]
-    },
-    {
-      "kind": "other",
-      "label": "聯盟組線上試題說明會",
-      "date": "2026-12-11",
-      "time": "11:00",
-      "original": "115 年12 月11 日（五） 11:00",
-      "basis": "quote",
-      "evidence": [
-        {
-          "url": "https://www.cksh.tp.edu.tw/wp-content/uploads/doc/cg214/2027 START! AI智慧小車全國競賽實施計畫.pdf",
-          "quote": "3. 聯盟組：115 年12 月11 日（五） 11:00。"
+          "url": "https://www.taivs.tp.edu.tw/content?a=T0RESVRWUlplazFFWnpOT1ZFRTk0RkVSTkp6YTY1RWUwc0dWaW50ZWx5",
+          "quote": "１、競賽題目公告：於115年12月1日（星期二）公告試 題，並於115年12月11日（星期五）辦理線上試題說明 會。"
         }
       ]
     },
@@ -158,13 +134,9 @@
       "label": "報名截止",
       "date": "2027-02-26",
       "time": "17:00",
-      "original": "116年2月26日 （星期五）下午5時止",
+      "original": "116 年2 月26 日（星期五）下午五時",
       "basis": "quote",
       "evidence": [
-        {
-          "url": "https://www.taivs.tp.edu.tw/content?a=T0RESVRWUlplazFFWnpOT1ZFRTk0RkVSTkp6YTY1RWUwc0dWaW50ZWx5",
-          "quote": "２、報名期程：115年12月1日（星期二）至116年2月26日 （星期五）下午5時止。"
-        },
         {
           "url": "https://www.cksh.tp.edu.tw/wp-content/uploads/doc/cg214/2027 START! AI智慧小車全國競賽實施計畫.pdf",
           "quote": "2. 報名：115 年12 月1 日（星期二）起，至116 年2 月26 日（星期五）下午五時止。"
@@ -187,52 +159,24 @@
     },
     {
       "kind": "other",
-      "label": "競賽組正取隊伍指導老師線上領隊會議",
+      "label": "線上領隊會議（正取隊伍指導老師）",
       "date": "2027-03-17",
-      "time": "13:00",
-      "original": "116 年3 月17 日（三） 13:00",
+      "time": null,
+      "original": "116年3月17日（星期三）",
       "basis": "quote",
       "evidence": [
         {
-          "url": "https://www.cksh.tp.edu.tw/wp-content/uploads/doc/cg214/2027 START! AI智慧小車全國競賽實施計畫.pdf",
-          "quote": "1. 競賽組：116 年3 月17 日（三） 13:00。"
-        }
-      ]
-    },
-    {
-      "kind": "other",
-      "label": "創意組正取隊伍指導老師線上領隊會議",
-      "date": "2027-03-17",
-      "time": "14:00",
-      "original": "116 年3 月17 日（三） 14:00",
-      "basis": "quote",
-      "evidence": [
-        {
-          "url": "https://www.cksh.tp.edu.tw/wp-content/uploads/doc/cg214/2027 START! AI智慧小車全國競賽實施計畫.pdf",
-          "quote": "2. 創意組：116 年3 月17 日（三） 14:00。"
-        }
-      ]
-    },
-    {
-      "kind": "other",
-      "label": "聯盟組正取隊伍指導老師線上領隊會議",
-      "date": "2027-03-17",
-      "time": "15:00",
-      "original": "116 年3 月17 日（三） 15:00",
-      "basis": "quote",
-      "evidence": [
-        {
-          "url": "https://www.cksh.tp.edu.tw/wp-content/uploads/doc/cg214/2027 START! AI智慧小車全國競賽實施計畫.pdf",
-          "quote": "3. 聯盟組：116 年3 月17 日（三） 15:00。"
+          "url": "https://www.taivs.tp.edu.tw/content?a=T0RESVRWUlplazFFWnpOT1ZFRTk0RkVSTkp6YTY1RWUwc0dWaW50ZWx5",
+          "quote": "３、線上領隊會議：116年3月17日（星期三）召開線上會 議。"
         }
       ]
     },
     {
       "kind": "final_event",
-      "label": "決賽（南門國中）",
+      "label": "決賽",
       "date": "2027-03-20",
-      "time": "09:00",
-      "original": "116 年3 月20 日（星期六）上午9 時至下午5 時30 分",
+      "time": null,
+      "original": "116 年3 月20 日（星期六）",
       "basis": "quote",
       "evidence": [
         {
@@ -245,38 +189,33 @@
   "deliverables": [
     {
       "stage": "報名",
-      "what": "核章後的競賽報名表與肖像權使用同意書掃描檔",
+      "what": "競賽報名表與肖像權使用同意書（完成核章後掃描）",
       "how": "online"
     },
     {
-      "stage": "競賽組",
-      "what": "作品構想書、初賽解題錄影",
-      "how": "unknown"
+      "stage": "創意組初賽",
+      "what": "「智慧管家」主題作品構想書（4 頁內）與作品運行過程錄影檔，隨報名送出",
+      "how": "online"
     },
     {
-      "stage": "競賽組決賽",
-      "what": "攜帶實體小車實測",
-      "how": "onsite"
-    },
-    {
-      "stage": "創意組",
-      "what": "作品構想書、專題作品運行過程錄影",
-      "how": "unknown"
+      "stage": "聯盟組初賽",
+      "what": "作品構想書（得分策略、溝通策略、硬體設計，4 頁內）與 10～60 秒小車運行錄影檔，隨報名送出",
+      "how": "online"
     },
     {
       "stage": "創意組決賽",
-      "what": "攜帶實體作品，口頭報告與評審詢答",
+      "what": "攜帶實體作品，口頭報告 3 分鐘、評審問答 2 分鐘",
       "how": "onsite"
-    },
-    {
-      "stage": "聯盟組",
-      "what": "作品構想書、機器人運行過程錄影",
-      "how": "unknown"
     },
     {
       "stage": "聯盟組決賽",
-      "what": "攜帶實體機器人參加聯盟積分賽與淘汰賽",
+      "what": "攜帶小車參加聯盟積分賽、自選聯盟與聯盟淘汰賽",
       "how": "onsite"
+    },
+    {
+      "stage": "競賽組（國中、國小）",
+      "what": "作品構想書、初賽解題錄影與決賽實測",
+      "how": "unknown"
     }
   ],
   "attendance": {
@@ -285,16 +224,20 @@
     "basis": "quote",
     "evidence": [
       {
+        "url": "https://sites.google.com/a/go.pymhs.tyc.edu.tw/startlearning/competition/competition_8st/competiton/creat/創意組-決賽",
+        "quote": "報名初賽之國小、國中 及 高中 組，各篩選 15 隊進入決賽。"
+      },
+      {
         "url": "https://www.cksh.tp.edu.tw/wp-content/uploads/doc/cg214/2027 START! AI智慧小車全國競賽實施計畫.pdf",
         "quote": "(1) 本競賽以「攜帶實體作品至競賽地點」為主。"
       },
       {
         "url": "https://www.cksh.tp.edu.tw/wp-content/uploads/doc/cg214/2027 START! AI智慧小車全國競賽實施計畫.pdf",
-        "quote": "錄取隊伍名單將於116 年3 月5 日（星期五）下午五時前於智慧小車官網公告。"
+        "quote": "(二)創意組：臺北市立南門國民中學忠孝樓一樓（視覺藝術教室）。"
       },
       {
         "url": "https://www.cksh.tp.edu.tw/wp-content/uploads/doc/cg214/2027 START! AI智慧小車全國競賽實施計畫.pdf",
-        "quote": "(二)創意組：臺北市立南門國民中學忠孝樓一樓（視覺藝術教室）。"
+        "quote": "(三)聯盟組：臺北市立南門國民中學仁愛樓二樓（重熙學堂、樂研軒）。"
       }
     ]
   },
@@ -307,22 +250,14 @@
         "url": "https://www.cksh.tp.edu.tw/wp-content/uploads/doc/cg214/2027 START! AI智慧小車全國競賽實施計畫.pdf"
       },
       {
-        "url": "https://www.taivs.tp.edu.tw/content?a=T0RESVRWUlplazFFWnpOT1ZFRTk0RkVSTkp6YTY1RWUwc0dWaW50ZWx5"
+        "url": "https://sites.google.com/a/go.pymhs.tyc.edu.tw/startlearning/competition/competition_8st/competiton"
       }
     ]
   },
   "prizes": {
-    "text": "競賽組（國中組、國小組）：特優、優勝各三組每組 3000 元禮券，佳作三組每組 1000 元禮券，最佳造型獎、最佳潛力獎、最佳創意獎各兩組與國際交流獎一組每組 500 元禮券。創意組（高中組、國中組、國小組）：特優一組、優勝兩組每組 3000 元禮券，佳作三組每組 1000 元禮券，最佳造型獎、最佳潛力獎、最佳創意獎各兩組與國際交流獎一組每組 500 元禮券。聯盟組（B 組國高中組、A 組國小組）：特優二組、優勝四組每組 3000 元禮券，佳作六組每組 1000 元禮券，全能獎、策略獎、大使獎、國際交流獎各一組每組 500 元禮券。禮券可為等值禮品；得獎學生每人獎狀乙紙，競賽組與創意組特優另有企業獎項；另設偏鄉學校鼓勵獎。",
+    "text": "創意組高中組：特優 1 組（每組 3000 元禮券或等值禮品與企業獎項）、優勝 2 組（每組 3000 元禮券）、佳作 3 組（每組 1000 元禮券），最佳造型獎、最佳潛力獎、最佳創意獎各 2 組與國際交流獎 1 組（每組 500 元禮券）。聯盟組 B 組（國高中組）：特優 2 組、優勝 4 組（每組 3000 元禮券）、佳作 6 組（每組 1000 元禮券），全能獎、策略獎、大使獎、國際交流獎各 1 組（每組 500 元禮券）。得獎學生每人獎狀乙紙；另設偏鄉學校鼓勵獎，競賽組國中、國小組另有獎項。",
     "basis": "quote",
     "evidence": [
-      {
-        "url": "https://www.cksh.tp.edu.tw/wp-content/uploads/doc/cg214/2027 START! AI智慧小車全國競賽實施計畫.pdf",
-        "quote": "(1) 特優：國中組、國小組各三組。參賽學生每人獎狀乙紙、每組3000 元禮券（或等值禮品）與企業獎項。"
-      },
-      {
-        "url": "https://www.cksh.tp.edu.tw/wp-content/uploads/doc/cg214/2027 START! AI智慧小車全國競賽實施計畫.pdf",
-        "quote": "(3) 佳作：國中組、國小組各三組。參賽學生每人獎狀乙紙、每組1000 元禮券（或等值禮品）。"
-      },
       {
         "url": "https://www.cksh.tp.edu.tw/wp-content/uploads/doc/cg214/2027 START! AI智慧小車全國競賽實施計畫.pdf",
         "quote": "(1) 特優：高中組、國中組、國小組各一組。參賽學生每人獎狀乙紙、每組3000 元禮券（或等值禮品）與企業獎項。"
@@ -360,27 +295,58 @@
         "quote": "(4) 全能獎：B 組國高中組、A 組國小組各一組。參賽學生每人獎狀乙紙、每組500元禮券（或等值禮品）。"
       },
       {
-        "url": "https://www.taivs.tp.edu.tw/content?a=T0RESVRWUlplazFFWnpOT1ZFRTk0RkVSTkp6YTY1RWUwc0dWaW50ZWx5",
-        "quote": "(五)獎勵方式：由本局核予獲獎學生及指導教師獎狀，並依 獲獎名次頒發等值禮券或禮品，另設偏鄉學校鼓勵獎。"
+        "url": "https://www.cksh.tp.edu.tw/wp-content/uploads/doc/cg214/2027 START! AI智慧小車全國競賽實施計畫.pdf",
+        "quote": "(5) 策略獎：B 組國高中組、A 組國小組各一組。參賽學生每人獎狀乙紙、每組500 元禮券（或等值禮品）。"
+      },
+      {
+        "url": "https://www.cksh.tp.edu.tw/wp-content/uploads/doc/cg214/2027 START! AI智慧小車全國競賽實施計畫.pdf",
+        "quote": "(6) 大使獎：B 組國高中組、A 組國小組各一組。參賽學生每人獎狀乙紙、每組500 元禮券（或等值禮品）。"
+      },
+      {
+        "url": "https://www.cksh.tp.edu.tw/wp-content/uploads/doc/cg214/2027 START! AI智慧小車全國競賽實施計畫.pdf",
+        "quote": "(1) 符合各縣市偏遠地區高級中等與國民中小學名冊，參賽學生每人獎狀乙紙、與企業獎項。"
       }
     ]
   },
   "ai_policy": {
-    "value": "unknown",
-    "basis": "unread",
-    "evidence": []
+    "value": "not_mentioned",
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://www.cksh.tp.edu.tw/wp-content/uploads/doc/cg214/2027 START! AI智慧小車全國競賽實施計畫.pdf"
+      },
+      {
+        "url": "https://sites.google.com/a/go.pymhs.tyc.edu.tw/startlearning/competition/competition_8st/competiton/creat"
+      },
+      {
+        "url": "https://sites.google.com/a/go.pymhs.tyc.edu.tw/startlearning/competition/competition_8st/competiton/creat/創意組-初賽"
+      },
+      {
+        "url": "https://sites.google.com/a/go.pymhs.tyc.edu.tw/startlearning/competition/competition_8st/competiton/creat/創意組-決賽"
+      },
+      {
+        "url": "https://sites.google.com/a/go.pymhs.tyc.edu.tw/startlearning/competition/competition_8st/competiton/聯盟組/聯盟組-初賽"
+      },
+      {
+        "url": "https://sites.google.com/a/go.pymhs.tyc.edu.tw/startlearning/competition/competition_8st/competiton/聯盟組/聯盟組-決賽"
+      }
+    ]
   },
   "links": {
-    "official": "https://sites.google.com/a/go.pymhs.tyc.edu.tw/startlearning/",
+    "official": "https://sites.google.com/a/go.pymhs.tyc.edu.tw/startlearning/competition/competition_8st/competiton",
     "rules": [
       {
-        "title": "2027 START! AI智慧小車全國競賽實施計畫（PDF）",
+        "title": "2027 START! AI 智慧小車全國競賽實施計畫",
         "url": "https://www.cksh.tp.edu.tw/wp-content/uploads/doc/cg214/2027 START! AI智慧小車全國競賽實施計畫.pdf"
       }
     ],
-    "registration": "https://sites.google.com/a/go.pymhs.tyc.edu.tw/startlearning/"
+    "registration": "https://docs.google.com/forms/d/e/1FAIpQLSdMshdjBPMkNH9aVpIOdfnSn7mLGjVZjjO-UUavu1GiEDFitg/viewform?usp=publish-editor"
   },
   "found_via": [
+    {
+      "name": "sites.google.com",
+      "url": "https://sites.google.com/a/go.pymhs.tyc.edu.tw/startlearning/"
+    },
     {
       "name": "成功高中 活動競賽",
       "url": "https://www.cksh.tp.edu.tw/news/%e3%80%90%e8%bd%89%e7%9f%a5%e3%80%912027-start-ai%e6%99%ba%e6%85%a7%e5%b0%8f%e8%bb%8a%e5%85%a8%e5%9c%8b%e7%ab%b6%e8%b3%bd%e5%af%a6%e6%96%bd%e8%a8%88%e7%95%ab/"
@@ -391,20 +357,21 @@
     }
   ],
   "verification": {
-    "last_verified": "2026-12-02",
+    "last_verified": "2026-12-07",
     "method": "dual",
     "unread": [
-      "競賽官網公告之競賽題目與計分項目",
-      "競賽官網公告之詳細競賽辦法及評分規定"
+      "競賽組初賽、決賽說明頁",
+      "聯盟組決賽規則（競賽通則、賽季規則）",
+      "作品構想書範例"
     ],
-    "note": "兩次讀取不一致，未列出：AI 規定：required 對 not_mentioned",
+    "note": null,
     "readers": [
       "claude-opus-5-5",
       "claude-opus-5-5"
     ]
   },
   "first_seen": "2026-12-01",
-  "updated": "2026-12-01",
+  "updated": "2026-12-07",
   "level": "verified",
   "url": "https://yuanaruru.com/tw-hs-contests/contests/2027-start-ai-smart-car/",
   "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2027-start-ai-smart-car.md"

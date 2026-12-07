@@ -3,7 +3,7 @@ title: "2027年歐洲女子資訊奧林匹亞競賽選訓營初選"
 description: "符合資格的女學生參加 C++ 程式設計上機測驗，爭取 EGOI 選訓營名額。"
 appliesTo: "2027 這一屆"
 caveat: "須由學校推薦或薦送，學生不能自行報名。"
-lastVerified: 2026-12-02
+lastVerified: 2026-12-07
 kind: "contest"
 deadline: "2026-12-23"
 sources:

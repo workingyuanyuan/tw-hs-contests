@@ -3,7 +3,7 @@ title: "2027 世界機關王大賽 臺中市賽"
 description: "臺中市國小至高中職學生組隊，以積木製作機關整合作品或任務機器人，於競賽中評比名次。"
 appliesTo: "2027 這一屆"
 caveat: "須由學校推薦或薦送，學生不能自行報名。"
-lastVerified: 2026-12-02
+lastVerified: 2026-12-07
 kind: "contest"
 deadline: "2027-01-25"
 sources:

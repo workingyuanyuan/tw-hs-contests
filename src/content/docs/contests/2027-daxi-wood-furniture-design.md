@@ -3,7 +3,7 @@ title: "第三屆大溪國際木家具工藝設計競賽"
 description: "個人或團體以「坐具」為題，設計並製作以木質材料為主體的家具作品。"
 appliesTo: "第三屆 這一屆"
 caveat: "高中職學生與大專生或社會人士同組評比。"
-lastVerified: 2026-12-02
+lastVerified: 2026-12-07
 kind: "contest"
 deadline: "2027-02-15"
 sources:

@@ -3,7 +3,7 @@ title: "SDGs 飛英任務 - 飛英高手風雲榜"
 description: "全國中小學與高中職學生參加英語口說及寫作活動，完成每月場次的任務。"
 appliesTo: "2026 這一屆"
 caveat: "日期與時間都是臺灣時間。"
-lastVerified: 2026-12-02
+lastVerified: 2026-12-07
 kind: "contest"
 deadline: "2026-12-21"
 sources:

@@ -3,7 +3,7 @@
   "id": "2026-frc-taipei-regional",
   "title": "2027 FRC 機器人區域大賽 Taipei City Regional",
   "edition": "2027",
-  "summary": "全國高中職以校為單位組隊，依 FRC 2027 賽季任務設計、製作並以程式控制工業規模機器人參賽。",
+  "summary": "全國高中職學生以校組隊，依年度任務設計製作工業級機器人，參加三隊聯盟形式的區域賽。",
   "organizers": [
     {
       "name": "臺北市政府教育局",
@@ -35,7 +35,7 @@
     "regions": [
       "全國"
     ],
-    "nomination": "school",
+    "nomination": "none",
     "team_min": 10,
     "team_max": 30,
     "teacher": "required",
@@ -50,7 +50,11 @@
         "quote": "２、以校為單位組隊，每隊至少10位以上至30人不等（含帶隊教師及在學學生為主）。"
       },
       {
-        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27900/%E3%80%8C2027FRC%E6%A9%9F%E5%99%A8%E4%BA%BA%E5%8D%80%E5%9F%9F%E5%A4%A7%E8%B3%BDNewTaipeiCityRegional%E5%AF%A6%E6%96%BD%E8%A8%88%E7%95%AB%E3%80%8D%E8%A8%88%E7%95%AB%E5%85%A7%E5%AE%B9.pdf",
+        "url": "https://www.hgsh.hc.edu.tw/news/2027-frc%e6%a9%9f%e5%99%a8%e4%ba%ba%e5%8d%80%e5%9f%9f%e5%a4%a7%e8%b3%bd-new-taipei-city-regional-%e6%b4%bb%e5%8b%95/",
+        "quote": "１、倘有興趣組隊報名，需於FRC競賽官方網站（https://www.firstinspires.org/）註冊，並取得該隊伍之專用帳號及隊伍編號。"
+      },
+      {
+        "url": "https://www.mlsh.tp.edu.tw/uploads/1788739465297JgXZqXx0.pdf",
         "quote": "2 名以上指導老師"
       }
     ]
@@ -72,7 +76,7 @@
     },
     {
       "kind": "registration_deadline",
-      "label": "第二階段報名截止（第一階段臺灣隊伍未達 36 隊時）",
+      "label": "第二階段報名截止（第一階段臺灣隊伍報名達 36 隊即不再受理）",
       "date": "2026-10-22",
       "time": null,
       "original": "115年10月15日至10月22日",
@@ -84,13 +88,13 @@
         },
         {
           "url": "https://www.hgsh.hc.edu.tw/news/2027-frc%e6%a9%9f%e5%99%a8%e4%ba%ba%e5%8d%80%e5%9f%9f%e5%a4%a7%e8%b3%bd-new-taipei-city-regional-%e6%b4%bb%e5%8b%95/",
-          "quote": "倘第一階段臺灣隊伍報名達36隊，即為額滿，第二階段將不再接受報名（除特殊原因）。"
+          "quote": "(３)前述兩階段皆能報名，倘第一階段臺灣隊伍報名達36隊，即為額滿，第二階段將不再接受報名（除特殊原因）。"
         }
       ]
     },
     {
       "kind": "other",
-      "label": "Kickoff 揭曉 2027 賽季任務、場地、機器人規格及競賽規則",
+      "label": "Kickoff 揭曉競賽完整任務、場地、機器人規格及競賽規則",
       "date": "2027-01-10",
       "time": "01:00",
       "original": "臺灣時間1月10日1:00am",
@@ -98,35 +102,63 @@
       "evidence": [
         {
           "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27900/%E3%80%8C2027FRC%E6%A9%9F%E5%99%A8%E4%BA%BA%E5%8D%80%E5%9F%9F%E5%A4%A7%E8%B3%BDNewTaipeiCityRegional%E5%AF%A6%E6%96%BD%E8%A8%88%E7%95%AB%E3%80%8D%E8%A8%88%E7%95%AB%E5%85%A7%E5%AE%B9.pdf",
-          "quote": "12:00pm(臺灣時間1月10日1:00am)舉行 Kickoff 並正式揭曉競賽主題"
+          "quote": "站:https://www.firstinspires.org/於美國東部時間2027年1月9日 12:00pm(臺灣時間1月10日1:00am)舉行 Kickoff 並正式揭曉競賽主題"
         }
       ]
     },
     {
       "kind": "other",
-      "label": "區域賽開始：隊伍代表進場、PIT 區建置",
+      "label": "隊伍代表進場、PIT 區建置",
       "date": "2027-03-11",
       "time": null,
-      "original": "116年3月11日（星期四）",
+      "original": "116/03/11（星期四）",
       "basis": "quote",
       "evidence": [
         {
-          "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27900/%E3%80%8C2027FRC%E6%A9%9F%E5%99%A8%E4%BA%BA%E5%8D%80%E5%9F%9F%E5%A4%A7%E8%B3%BDNewTaipeiCityRegional%E5%AF%A6%E6%96%BD%E8%A8%88%E7%95%AB%E3%80%8D%E8%A8%88%E7%95%AB%E5%85%A7%E5%AE%B9.pdf",
-          "quote": "四、活動日期：116年3月11日（星期四）至3月14日（星期日）。"
+          "url": "https://www.mlsh.tp.edu.tw/uploads/1788739465297JgXZqXx0.pdf",
+          "quote": "116/03/11（星期四） 6 Team Reps to Load-in / Set up Pits"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "隊伍報到、機器人檢錄、練習賽",
+      "date": "2027-03-12",
+      "time": null,
+      "original": "116/03/12（星期五）",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.mlsh.tp.edu.tw/uploads/1788739465297JgXZqXx0.pdf",
+          "quote": "116/03/12（星期五） Team Registration / Robot Inspection / Practice Matches"
         }
       ]
     },
     {
       "kind": "final_event",
-      "label": "聯盟選拔、半決賽及決賽、頒獎及閉幕典禮",
-      "date": "2027-03-14",
+      "label": "開幕典禮、資格賽、評審面談",
+      "date": "2027-03-13",
       "time": null,
-      "original": "3月14日（星期日）",
+      "original": "116/03/13（星期六）",
       "basis": "quote",
       "evidence": [
         {
-          "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27900/%E3%80%8C2027FRC%E6%A9%9F%E5%99%A8%E4%BA%BA%E5%8D%80%E5%9F%9F%E5%A4%A7%E8%B3%BDNewTaipeiCityRegional%E5%AF%A6%E6%96%BD%E8%A8%88%E7%95%AB%E3%80%8D%E8%A8%88%E7%95%AB%E5%85%A7%E5%AE%B9.pdf",
-          "quote": "四、活動日期：116年3月11日（星期四）至3月14日（星期日）。"
+          "url": "https://www.mlsh.tp.edu.tw/uploads/1788739465297JgXZqXx0.pdf",
+          "quote": "116/03/13（星期六） Opening Ceremony / Qualification Matches / Judge Interviews"
+        }
+      ]
+    },
+    {
+      "kind": "final_event",
+      "label": "資格賽、評審面談、聯盟選拔、半決賽及決賽、頒獎及閉幕典禮",
+      "date": "2027-03-14",
+      "time": null,
+      "original": "116/03/14（星期日）",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.mlsh.tp.edu.tw/uploads/1788739465297JgXZqXx0.pdf",
+          "quote": "116/03/14（星期日） Qualification Matches / Judge Interviews / Alliance Selection / Playoff Matches /Awards Ceremony"
         }
       ]
     }
@@ -134,12 +166,17 @@
   "deliverables": [
     {
       "stage": "報名",
-      "what": "在 FIRST 官網註冊隊伍，於 DashBoard 選擇 Taipei City Regional 報名並繳費",
+      "what": "在 FRC 官方網站註冊隊伍，於 DashBoard 的 Team Events 選擇 Taipei City Regional 並繳交報名費",
       "how": "online"
     },
     {
       "stage": "區域賽",
-      "what": "機器人檢錄、練習賽、資格賽（每隊 8 至 10 場）、聯盟選拔及淘汰賽，另有評審面談",
+      "what": "機器人檢錄、練習賽、每隊 8 至 10 場資格賽，再經聯盟選拔進行半決賽及決賽",
+      "how": "onsite"
+    },
+    {
+      "stage": "評審",
+      "what": "裁判、評審於賽場或 PIT 進行的訪談",
       "how": "onsite"
     }
   ],
@@ -149,12 +186,12 @@
     "basis": "quote",
     "evidence": [
       {
-        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27900/%E3%80%8C2027FRC%E6%A9%9F%E5%99%A8%E4%BA%BA%E5%8D%80%E5%9F%9F%E5%A4%A7%E8%B3%BDNewTaipeiCityRegional%E5%AF%A6%E6%96%BD%E8%A8%88%E7%95%AB%E3%80%8D%E8%A8%88%E7%95%AB%E5%85%A7%E5%AE%B9.pdf",
-        "quote": "五、活動地點：臺北和平籃球館（臺北市敦南街76巷28號）。"
+        "url": "https://www.hgsh.hc.edu.tw/news/2027-frc%e6%a9%9f%e5%99%a8%e4%ba%ba%e5%8d%80%e5%9f%9f%e5%a4%a7%e8%b3%bd-new-taipei-city-regional-%e6%b4%bb%e5%8b%95/",
+        "quote": "(二)活動地點：臺北和平籃球館（臺北市敦南街76巷28號）。"
       },
       {
-        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27900/%E3%80%8C2027FRC%E6%A9%9F%E5%99%A8%E4%BA%BA%E5%8D%80%E5%9F%9F%E5%A4%A7%E8%B3%BDNewTaipeiCityRegional%E5%AF%A6%E6%96%BD%E8%A8%88%E7%95%AB%E3%80%8D%E8%A8%88%E7%95%AB%E5%85%A7%E5%AE%B9.pdf",
-        "quote": "每隊需比8至10場積分賽事"
+        "url": "https://www.mlsh.tp.edu.tw/uploads/1788739465297JgXZqXx0.pdf",
+        "quote": "2.區域賽包含機器人檢錄、練習、資格賽、聯盟選拔及淘汰賽。"
       }
     ]
   },
@@ -170,84 +207,57 @@
     ]
   },
   "prizes": {
-    "text": "評審獎項依 FIRST 官方分類，包含機器特質獎、團隊特質獎及提報獎項；場上表現獎項包括 Winner、Finalist 等；實際頒發項目依 2027 官方獎項頁面與手冊。",
+    "text": "評審獎項依 FIRST 官方分類，包含機器特質獎、團隊特質獎及提報獎項；場上表現獎項包括 Winner、Finalist 等。各項獎項依 2027 官方獎項頁面與手冊頒發。",
     "basis": "quote",
     "evidence": [
       {
-        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27900/%E3%80%8C2027FRC%E6%A9%9F%E5%99%A8%E4%BA%BA%E5%8D%80%E5%9F%9F%E5%A4%A7%E8%B3%BDNewTaipeiCityRegional%E5%AF%A6%E6%96%BD%E8%A8%88%E7%95%AB%E3%80%8D%E8%A8%88%E7%95%AB%E5%85%A7%E5%AE%B9.pdf",
-        "quote": "評審獎項依FIRST官方分類，包含機器特質"
+        "url": "https://www.mlsh.tp.edu.tw/uploads/1788739465297JgXZqXx0.pdf",
+        "quote": "評審獎項依 FIRST 官方分類，包含機器特質獎、團隊特質獎及提報獎項"
+      },
+      {
+        "url": "https://www.mlsh.tp.edu.tw/uploads/1788739465297JgXZqXx0.pdf",
+        "quote": "場上表現獎項包括 Winner、Finalist 等"
       },
       {
         "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27900/%E3%80%8C2027FRC%E6%A9%9F%E5%99%A8%E4%BA%BA%E5%8D%80%E5%9F%9F%E5%A4%A7%E8%B3%BDNewTaipeiCityRegional%E5%AF%A6%E6%96%BD%E8%A8%88%E7%95%AB%E3%80%8D%E8%A8%88%E7%95%AB%E5%85%A7%E5%AE%B9.pdf",
-        "quote": "獎、團隊特質獎及提報獎項；各區域賽實際頒發項目依2027官方獎項頁面與手冊辦理。"
-      },
-      {
-        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27900/%E3%80%8C2027FRC%E6%A9%9F%E5%99%A8%E4%BA%BA%E5%8D%80%E5%9F%9F%E5%A4%A7%E8%B3%BDNewTaipeiCityRegional%E5%AF%A6%E6%96%BD%E8%A8%88%E7%95%AB%E3%80%8D%E8%A8%88%E7%95%AB%E5%85%A7%E5%AE%B9.pdf",
-        "quote": "場上表現獎項包括Winner、Finalist等"
+        "quote": "發項目依2027官方獎項頁面與手冊辦理。"
       }
     ]
   },
   "ai_policy": {
-    "value": "not_mentioned",
-    "basis": "absent",
-    "evidence": [
-      {
-        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27900/%E3%80%8C2027FRC%E6%A9%9F%E5%99%A8%E4%BA%BA%E5%8D%80%E5%9F%9F%E5%A4%A7%E8%B3%BDNewTaipeiCityRegional%E5%AF%A6%E6%96%BD%E8%A8%88%E7%95%AB%E3%80%8D%E8%A8%88%E7%95%AB%E5%85%A7%E5%AE%B9.pdf"
-      },
-      {
-        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27900/%E3%80%8C2027FRC%E6%A9%9F%E5%99%A8%E4%BA%BA%E5%8D%80%E5%9F%9F%E5%A4%A7%E8%B3%BDNewTaipeiCityRegional%E5%AF%A6%E6%96%BD%E8%A8%88%E7%95%AB%E3%80%8D.pdf"
-      }
-    ]
+    "value": "unknown",
+    "basis": "unread",
+    "evidence": []
   },
   "links": {
     "official": null,
     "rules": [
       {
         "title": "2027 FRC 機器人區域大賽 Taipei City Regional 實施計畫",
-        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27900/%E3%80%8C2027FRC%E6%A9%9F%E5%99%A8%E4%BA%BA%E5%8D%80%E5%9F%9F%E5%A4%A7%E8%B3%BDNewTaipeiCityRegional%E5%AF%A6%E6%96%BD%E8%A8%88%E7%95%AB%E3%80%8D%E8%A8%88%E7%95%AB%E5%85%A7%E5%AE%B9.pdf"
+        "url": "https://www.mlsh.tp.edu.tw/uploads/1788739465297JgXZqXx0.pdf"
       },
       {
-        "title": "教育部國民及學前教育署轉知函",
-        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27900/%E3%80%8C2027FRC%E6%A9%9F%E5%99%A8%E4%BA%BA%E5%8D%80%E5%9F%9F%E5%A4%A7%E8%B3%BDNewTaipeiCityRegional%E5%AF%A6%E6%96%BD%E8%A8%88%E7%95%AB%E3%80%8D.pdf"
+        "title": "臺北市機器人嘉年華實施計畫",
+        "url": "https://www.fg.tp.edu.tw/view-doc/26/臺北市機器人嘉年華實施計畫.pdf"
       }
     ],
     "registration": "https://www.firstinspires.org/"
   },
   "found_via": [
     {
-      "name": "高師大附中 校外競賽與活動",
-      "url": "https://www.nknush.kh.edu.tw/announcement/high-school-news/19512/%e5%85%ac%e5%91%8a2027-frc%e6%a9%9f%e5%99%a8%e4%ba%ba%e5%8d%80%e5%9f%9f%e5%a4%a7%e8%b3%bd-new-taipei-city-regional-%e5%af%a6%e6%96%bd%e8%a8%88%e7%95%ab%e8%a8%ad%e5%82%99%e7%b5%84/"
+      "name": "www.fg.tp.edu.tw",
+      "url": "https://www.fg.tp.edu.tw/view-doc/26/臺北市機器人嘉年華實施計畫.pdf"
     },
     {
-      "name": "新竹女中 活動研習",
-      "url": "https://www.hgsh.hc.edu.tw/news/2027-frc%e6%a9%9f%e5%99%a8%e4%ba%ba%e5%8d%80%e5%9f%9f%e5%a4%a7%e8%b3%bd-new-taipei-city-regional-%e6%b4%bb%e5%8b%95/"
-    },
-    {
-      "name": "潮州高中 學生課外活動",
-      "url": "https://www.ccsh.ptc.edu.tw/data.php?id=18955&tpl=27"
-    },
-    {
-      "name": "鳳新高中 營隊競賽",
-      "url": "https://www.fhsh.khc.edu.tw/aa/news-aa/20260909/45959"
-    },
-    {
-      "name": "暨大附中 學生研習與競賽活動",
-      "url": "https://www.pshs.ntct.edu.tw/ischool/public/news_view/show.php?nid=33575"
-    },
-    {
-      "name": "苗栗農工 處室公告",
-      "url": "https://www.mlaivs.mlc.edu.tw/ischool/public/news_view/show.php?nid=26293"
-    },
-    {
-      "name": "苗栗高中 學生校外營隊、活動、比賽",
-      "url": "https://www.mlsh.mlc.edu.tw/ischool/public/news_view/show.php?nid=27900"
+      "name": "北一女中 最新消息",
+      "url": "https://www.fg.tp.edu.tw/news/%e8%87%ba%e5%8c%97%e5%b8%82%e6%a9%9f%e5%99%a8%e4%ba%ba%e5%98%89%e5%b9%b4%e8%8f%af%e6%b4%bb%e5%8b%95%e8%b3%87%e8%a8%8a%ef%bc%8c%e6%ad%a1%e8%bf%8e%e5%b8%ab%e7%94%9f%e8%b8%b4%e8%ba%8d%e5%8f%83%e8%88%87/"
     }
   ],
   "verification": {
-    "last_verified": "2026-11-26",
+    "last_verified": "2026-12-07",
     "method": "single",
     "unread": [
-      "2027 Competition Manual（競賽手冊）",
+      "2027 Competition Manual",
       "Team Updates",
       "2027 官方獎項頁面"
     ],
@@ -257,6 +267,6 @@
     ]
   },
   "first_seen": "2026-11-24",
-  "updated": "2026-11-26",
-  "conflict": "教育部國民及學前教育署轉知函主旨稱「2027 FRC機器人區域大賽 New Taipei City Regional」，臺北市政府教育局實施計畫標題稱「Taipei City Regional」，兩份文件的報名說明皆選擇「Taipei City Regional（Regional）」。"
+  "updated": "2026-12-07",
+  "conflict": "《2027 FRC 機器人區域大賽 Taipei City Regional 實施計畫》列臺北市立第一女子高級中學、臺北市立建國高級中學為協辦學校；《臺北市機器人嘉年華實施計畫》另列臺北市立成功高級中學、臺北市立大安高級工業職業學校為協辦單位。"
 }

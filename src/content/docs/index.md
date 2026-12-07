@@ -1,9 +1,9 @@
 ---
 title: "高中職競賽目錄"
-description: "臺灣高中職學生現在可以報名的比賽 141 則，33 則在 14 天內截止。"
-appliesTo: "資料更新至 2026-12-02"
+description: "臺灣高中職學生現在可以報名的比賽 138 則，28 則在 14 天內截止。"
+appliesTo: "資料更新至 2026-12-07"
 caveat: "日期皆為臺灣時間 (UTC+8)；截止日是新參賽者報名的最後一天。"
-lastVerified: 2026-12-02
+lastVerified: 2026-12-07
 kind: "page"
 sources:
   - title: "所有比賽的完整資料"
@@ -14,21 +14,21 @@ sources:
 
 | 截止日 | 比賽 |
 | --- | --- |
-| 2026-12-04 | [115 年度全國高中職校際「AI × 日語創意行銷」競賽](/contests/2026-cute-ai-japanese-marketing/) |
-| 2026-12-04 16:30 | [IdeaX創星季•創新挑戰賽](/contests/2026-ideax-star-challenge/) |
-| 2026-12-04 21:00 | [2026寶之川－麻辣創意健康料理大賽](/contests/2026-ctust-paochung-spicy-cuisine/) |
-| 2026-12-06 23:59 | [2026《NEXT IDOL》KPOP偶像舞蹈大賽](/contests/2026-cufa-next-idol/) |
 | 2026-12-09 12:00 | [2027大甲媽原創音樂](/contests/2026-dajiamazu-original-music/) |
-| 2026-12-10 | [中華民國高中地理奧林匹亞競賽](/contests/2026-geography-olympiad/) |
 | 2026-12-15 | [第39屆信誼幼兒文學獎](/contests/2026-hsinyi-children-literature-award/) |
+| 2026-12-15 | [115 年度原住民族政治受難者口述歷史影像改編漫畫徵件活動](/contests/2026-indigenous-oral-history-comic/) |
 | 2026-12-16 | [2027大台南國際音樂大賽](/contests/2026-cheer100-tainan-music/) |
+| 2026-12-17 | [115學年度原住民族文化與科學展覽會](/contests/2026-indigenous-science-fair/) |
+| 2026-12-18 23:59 | [《第九造物》遊戲狂潮設計](/contests/2026-igd-ninth-creation/) |
+| 2026-12-21 | [第二十四屆「人間有情-關懷癲癇」徵文比賽](/contests/2026-epilepsy-essay/) |
+| 2026-12-21 12:00 | [2026農田水利之美 全國攝影大賽](/contests/2026-ia-camera/) |
 
 ## 截止月份
 
-- [2026 年 12 月](/deadlines/2026-12/)：60 則
-- [2027 年 1 月](/deadlines/2027-01/)：31 則
-- [2027 年 2 月](/deadlines/2027-02/)：19 則
-- [2027 年 3 月](/deadlines/2027-03/)：17 則
+- [2026 年 12 月](/deadlines/2026-12/)：47 則
+- [2027 年 1 月](/deadlines/2027-01/)：35 則
+- [2027 年 2 月](/deadlines/2027-02/)：20 則
+- [2027 年 3 月](/deadlines/2027-03/)：22 則
 - [2027 年 4 月](/deadlines/2027-04/)：3 則
 - [2027 年 5 月](/deadlines/2027-05/)：2 則
 - [2027 年 6 月](/deadlines/2027-06/)：1 則
@@ -37,31 +37,31 @@ sources:
 
 ## 類別
 
-- [資訊與 AI](/subjects/ai-and-computing/)：20 則
-- [自然科學](/subjects/science/)：13 則
+- [資訊與 AI](/subjects/ai-and-computing/)：18 則
+- [自然科學](/subjects/science/)：15 則
 - [數學](/subjects/math/)：3 則
-- [語文與寫作](/subjects/language-and-writing/)：25 則
-- [外語](/subjects/foreign-languages/)：14 則
-- [社會人文](/subjects/humanities/)：17 則
-- [商管與行銷](/subjects/business/)：9 則
-- [創業與企劃](/subjects/entrepreneurship/)：12 則
-- [設計](/subjects/design/)：19 則
-- [美術](/subjects/fine-arts/)：24 則
-- [影音](/subjects/video/)：25 則
+- [語文與寫作](/subjects/language-and-writing/)：28 則
+- [外語](/subjects/foreign-languages/)：13 則
+- [社會人文](/subjects/humanities/)：20 則
+- [商管與行銷](/subjects/business/)：7 則
+- [創業與企劃](/subjects/entrepreneurship/)：9 則
+- [設計](/subjects/design/)：20 則
+- [美術](/subjects/fine-arts/)：21 則
+- [影音](/subjects/video/)：26 則
 - [音樂](/subjects/music/)：11 則
-- [表演藝術](/subjects/performing-arts/)：11 則
+- [表演藝術](/subjects/performing-arts/)：12 則
 - [體育](/subjects/sports/)：1 則
-- [技藝與技能](/subjects/skills/)：12 則
-- [餐旅](/subjects/hospitality/)：3 則
+- [技藝與技能](/subjects/skills/)：9 則
+- [餐旅](/subjects/hospitality/)：4 則
 - [工程與製造](/subjects/engineering/)：15 則
-- [農業與環境](/subjects/agriculture-and-environment/)：6 則
-- [醫護與照顧](/subjects/health-and-care/)：5 則
+- [農業與環境](/subjects/agriculture-and-environment/)：7 則
+- [醫護與照顧](/subjects/health-and-care/)：4 則
 - [其他](/subjects/other/)：2 則
 
 ## 封存
 
-- [2026 年 12 月截止](/archive/2026-12/)：2 則
-- [2026 年 11 月截止](/archive/2026-11/)：84 則
+- [2026 年 12 月截止](/archive/2026-12/)：12 則
+- [2026 年 11 月截止](/archive/2026-11/)：85 則
 - [2026 年 10 月截止](/archive/2026-10/)：87 則
 - [2026 年 9 月截止](/archive/2026-09/)：80 則
 - [2026 年 8 月截止](/archive/2026-08/)：14 則

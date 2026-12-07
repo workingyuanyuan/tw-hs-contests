@@ -3,7 +3,7 @@ title: "115年度生成式AI演算法認證暨競賽"
 description: "高中職學生應考生成式 AI 演算法的學科認證，合格者再參加實作競賽。"
 appliesTo: "115 年度 這一屆"
 caveat: "報名已於 2026-11-30 截止。活動網站（https://reurl.cc/omV4d3）的表格寫 L2 競賽「符合資格者無需另外報名」，中華民國資訊聯盟協進會 115 年 11 月 4 日函則寫 L1 合格者於 11 月 30 日前報名 L2 認證暨競賽。"
-lastVerified: 2026-12-02
+lastVerified: 2026-12-07
 kind: "contest"
 deadline: "2026-11-30"
 sources:

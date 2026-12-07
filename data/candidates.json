@@ -745,14 +745,14 @@
   "deadline": "2026-11-25",
   "urls": [
    {
-    "url": "https://www.tccs.org.tw/contest",
+    "url": "https://forms.gle/1NzWpKnGavLitFpz6",
     "role": "rules",
-    "name": "台灣文化創意學會競賽頁"
+    "name": ""
    },
    {
-    "url": "https://www.tccs.org.tw/contest",
-    "role": "registration",
-    "name": "台灣文化創意學會競賽頁"
+    "url": "https://tccs.org.tw/wp-content/uploads/2026/08/authority_letter.pdf",
+    "role": "rules",
+    "name": ""
    },
    {
     "url": "https://www.tccs.org.tw/contest",
@@ -766,7 +766,9 @@
   "status": "done",
   "attempts": 1,
   "record": "2026-tccs-little-influencer",
-  "note": "dual, verified"
+  "note": "single, checked",
+  "change": "9ce0eac5e89525c6",
+  "tried": "2026-12-07"
  },
  {
   "key": "c0023",
@@ -774,8 +776,13 @@
   "deadline": "2026-11-25",
   "urls": [
    {
-    "url": "https://bhuntr.com/tw/competitions/mrlqqv9gpa1vplh923",
+    "url": "https://shuqilin.blogspot.com/2026/07/2026_0337696560.html",
     "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://bhuntr.com/tw/competitions/mrlqqv9gpa1vplh923",
+    "role": "announcement",
     "name": "獎金獵人刊登頁"
    }
   ],
@@ -785,7 +792,9 @@
   "status": "done",
   "attempts": 1,
   "record": "2026-hsinchu-photography-award",
-  "note": "dual, verified"
+  "note": "single, checked",
+  "change": "07d24f5b55218da8",
+  "tried": "2026-12-07"
  },
  {
   "key": "c0024",
@@ -878,8 +887,8 @@
   "urls": [
    {
     "url": "https://filmfreeway.com/2027ThreeMinutesVideoCompetition",
-    "role": "rules",
-    "name": ""
+    "role": "announcement",
+    "name": "filmfreeway.com"
    },
    {
     "url": "https://www.tngs.tn.edu.tw/2026/11/05/2027%e5%98%89%e7%be%a9%e5%b8%82%e5%9c%8b%e9%9a%9b%e4%b8%89%e5%88%86%e9%90%98%e5%bd%b1%e7%89%87%e5%a4%a7%e8%b3%bd/",
@@ -893,7 +902,9 @@
   "status": "done",
   "attempts": 1,
   "record": "2026-chiayi-3min-video",
-  "note": "single"
+  "note": "single, checked",
+  "change": "1757b8555d19d74c",
+  "tried": "2026-12-07"
  },
  {
   "key": "c0028",
@@ -1827,13 +1838,8 @@
   "urls": [
    {
     "url": "https://www.metamanga.ai/contest",
-    "role": "registration",
-    "name": "MetaManga 官方競賽網站"
-   },
-   {
-    "url": "https://www.metamanga.ai/contest",
     "role": "announcement",
-    "name": "MetaManga 競賽官網"
+    "name": "MetaManga 官方競賽網站"
    },
    {
     "url": "https://www.jhsh.ntpc.edu.tw/p/406-1000-21103,r51.php?Lang=zh-tw",
@@ -1846,13 +1852,15 @@
   "last_seen": "2026-11-20",
   "status": "done",
   "attempts": 1,
-  "record": "2027-metamanga-ai-manga",
-  "note": "single (gpt-6.1-sol did not pass: gemini-4-hydrogen-medium: record; gpt-6.1-sol: none (no valid out.json: [Errno 2] No such file or directory: '/ho))",
+  "record": "2027-metamanga-ai-manga-2",
+  "note": "joined 2027-metamanga-ai-manga-2; its reading kept (checked)",
   "second": {
    "attempts": 1,
    "tried": "2026-11-24",
    "note": "dual"
-  }
+  },
+  "tried": "2026-12-07",
+  "joined": true
  },
  {
   "key": "c0058",
@@ -2620,9 +2628,19 @@
   "deadline": "2026-11-30",
   "urls": [
    {
+    "url": "https://dmetextile.ksu.edu.tw",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://drive.google.com/file/d/1w0NlZYz7BLmEAWloVBhpnTH5IE9hNy1u/view?usp=drive_link",
+    "role": "rules",
+    "name": ""
+   },
+   {
     "url": "https://www.ksvs.kh.edu.tw/v4/cpsub/article.php?id=12610",
     "role": "announcement",
-    "name": ""
+    "name": "www.ksvs.kh.edu.tw"
    }
   ],
   "seen_in": "❌ 已排除 ·【需實體製作】（26 則）",
@@ -2631,7 +2649,9 @@
   "status": "done",
   "attempts": 1,
   "record": "2026-ksu-smart-maker",
-  "note": "single"
+  "note": "single, checked",
+  "change": "35f1d734b234b296",
+  "tried": "2026-12-07"
  },
  {
   "key": "c0084",
@@ -6261,6 +6281,16 @@
   "deadline": null,
   "urls": [
    {
+    "url": "https://thmr.wda.gov.tw/",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://www.csghs.tp.edu.tw/wp-content/uploads/doc/zs2221/北區分區技能競賽簡章.pdf",
+    "role": "rules",
+    "name": ""
+   },
+   {
     "url": "https://www.csghs.tp.edu.tw/news/%e3%80%8c%e7%ac%ac57%e5%b1%86%e5%85%a8%e5%9c%8b%e6%8a%80%e8%83%bd%e7%ab%b6%e8%b3%bd%e5%8c%97%e5%8d%80%e5%88%86%e5%8d%80%e6%8a%80%e8%83%bd%e7%ab%b6%e8%b3%bd%e3%80%8d%e7%b0%a1%e7%ab%a0%e9%9b%bb%e5%ad%90/",
     "role": "announcement",
     "name": "中山女高 最新消息"
@@ -6273,10 +6303,11 @@
   "attempts": 1,
   "record": "2026-national-skills-north",
   "note": "single, checked",
-  "tried": "2026-11-24",
+  "tried": "2026-12-07",
+  "change": "8b37c4bf44c173a7",
   "second": {
    "attempts": 1,
-   "tried": "2026-11-25",
+   "tried": "2026-12-07",
    "note": "dual"
   }
  },
@@ -8114,7 +8145,8 @@
   "attempts": 1,
   "record": "2026-tnu-genai-cad-cam",
   "note": "single, checked",
-  "tried": "2026-11-25"
+  "tried": "2026-11-25",
+  "joined": true
  },
  {
   "key": "c0250",
@@ -8805,7 +8837,7 @@
   "deadline": null,
   "urls": [
    {
-    "url": "https://enger.thu.edu.tw/info-on-home-page/2026%e6%99%ba%e6%85%a7%e6%b0%b8%e7%ba%8c%e5%be%aa%e7%92%b0%e6%8a%80%e8%a1%93%e7%a0%94%e8%a8%8e%e6%9c%83%e6%9a%a8%e5%b0%88%e9%a1%8c%e7%ab%b6%e8%b3%bd/",
+    "url": "https://enger.thu.edu.tw/wp-content/uploads/論文延伸摘要撰寫格式.docx",
     "role": "rules",
     "name": ""
    },
@@ -8815,14 +8847,14 @@
     "name": ""
    },
    {
-    "url": "https://ithu.tw/qygjw",
+    "url": "https://www.nknush.kh.edu.tw/wp-content/uploads/sites/129/2026/10/「2026智慧永續循環技術研討會暨專題競賽」競賽資訊.pdf",
     "role": "rules",
     "name": ""
    },
    {
-    "url": "https://www.nknush.kh.edu.tw/wp-content/uploads/sites/129/2026/10/「2026智慧永續循環技術研討會暨專題競賽」競賽資訊.pdf",
-    "role": "rules",
-    "name": ""
+    "url": "https://enger.thu.edu.tw/info-on-home-page/2026%e6%99%ba%e6%85%a7%e6%b0%b8%e7%ba%8c%e5%be%aa%e7%92%b0%e6%8a%80%e8%a1%93%e7%a0%94%e8%a8%8e%e6%9c%83%e6%9a%a8%e5%b0%88%e9%a1%8c%e7%ab%b6%e8%b3%bd/",
+    "role": "announcement",
+    "name": "enger.thu.edu.tw"
    },
    {
     "url": "https://www.hgsh.hc.edu.tw/news/2026%e6%99%ba%e6%85%a7%e6%b0%b8%e7%ba%8c%e5%be%aa%e7%92%b0%e6%8a%80%e8%a1%93%e7%a0%94%e8%a8%8e%e6%9c%83%e6%9a%a8%e5%b0%88%e9%a1%8c%e7%ab%b6%e8%b3%bd/",
@@ -8882,13 +8914,8 @@
   "attempts": 1,
   "record": "2026-thu-smart-sustainability",
   "note": "single, checked",
-  "tried": "2026-12-01",
-  "change": "11395edd11e16e68",
-  "second": {
-   "attempts": 1,
-   "tried": "2026-12-01",
-   "note": "disputed"
-  }
+  "tried": "2026-12-07",
+  "change": "35d4207d60e9b3c0"
  },
  {
   "key": "c0269",
@@ -8916,14 +8943,14 @@
   "deadline": null,
   "urls": [
    {
-    "url": "https://www.nkhs.tp.edu.tw/ischool/public/news_view/show.php?nid=34965",
+    "url": "https://www.metamanga.ai/contest",
     "role": "announcement",
-    "name": "南港高工 重要資訊"
+    "name": "MetaManga 官方競賽網站"
    },
    {
-    "url": "https://dlsh.tc.edu.tw/p/406-1068-641898,r2145.php",
+    "url": "https://www.jhsh.ntpc.edu.tw/p/406-1000-21103,r51.php?Lang=zh-tw",
     "role": "announcement",
-    "name": "大里高中 校外活動與競賽"
+    "name": "錦和高中轉發公告"
    }
   ],
   "seen_in": "discover",
@@ -8931,12 +8958,13 @@
   "last_seen": "2026-11-25",
   "status": "done",
   "attempts": 1,
-  "record": "2027-metamanga-ai-manga",
+  "record": "2027-metamanga-ai-manga-2",
   "note": "single, checked",
-  "tried": "2026-11-25",
+  "tried": "2026-12-07",
+  "change": "aa21e840c22bdd08",
   "second": {
    "attempts": 1,
-   "tried": "2026-11-25",
+   "tried": "2026-12-07",
    "note": "dual"
   }
  },
@@ -9182,6 +9210,26 @@
   "deadline": "2026-12-04",
   "urls": [
    {
+    "url": "https://reurl.cc/EYD9YR",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://www.nknush.kh.edu.tw/wp-content/uploads/sites/129/2026/10/「2026寶之川－麻辣創意健康料理大賽」活動.pdf",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://www.nknush.kh.edu.tw/wp-content/uploads/sites/129/2026/10/「2026寶之川－麻辣創意健康料理大賽」活動1.pdf",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://www.sssh.tyc.edu.tw/view-doc/35/1151201835_1_2026寶川盃簡章0922.pdf",
+    "role": "rules",
+    "name": ""
+   },
+   {
     "url": "https://www.hccvs.hc.edu.tw/ischool/public/news_view/show.php?nid=26499",
     "role": "announcement",
     "name": "新竹高商 消息公佈欄"
@@ -9212,14 +9260,11 @@
   "last_seen": "2026-11-24",
   "status": "done",
   "attempts": 1,
-  "record": "2026-ctust-paochung-spicy-cuisine",
+  "record": "2026-paochung-cup-spicy-cuisine",
   "note": "single, checked",
-  "tried": "2026-11-24",
-  "second": {
-   "attempts": 1,
-   "tried": "2026-11-24",
-   "note": "dual"
-  }
+  "tried": "2026-12-07",
+  "change": "00d04da1bf1b97ce",
+  "joined": true
  },
  {
   "key": "c0281",
@@ -10657,11 +10702,6 @@
   "deadline": null,
   "urls": [
    {
-    "url": "https://ws.wda.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMzMxL3JlbGZpbGUvMTAyNDgvMTk2NTQyL2VjMDBmOGZmLTAxMGUtNGQzNy05ZDFjLWExYjU1YTAzNDM3ZC5wZGY%3d&n=56ysNTflsYblhajlnIvmioDog73nq7bos73ljJfljYDliIbljYDmioDog73nq7bos73nsKHnq6AucGRm",
-    "role": "rules",
-    "name": ""
-   },
-   {
     "url": "https://ws.wda.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMzMxL3JlbGZpbGUvMTAyNDgvMTk2NTQyL2YzODY0NTFkLTEzZTMtNGJmMS1iYTA4LTU1OGVhZTE1ZmZhMC5wZGY%3d&n=56ysNTflsYblhajlnIvmioDog73nq7bos73ljZfljYDliIbljYDmioDog73nq7bos73nsKHnq6AucGRm",
     "role": "rules",
     "name": ""
@@ -10680,6 +10720,21 @@
     "url": "https://www.wdasec.gov.tw/News_Content.aspx?n=BD34663BD4EC9F4C&sms=535E01AC52EFB5A7&s=F1CB56AB3FF4270F",
     "role": "rules",
     "name": ""
+   },
+   {
+    "url": "https://www.wdasec.gov.tw/News_Content.aspx?n=F240F6BB01FE46BA&sms=DD855C7DF840A224&s=882902DA0B0ABE68",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://www.wdasec.gov.tw/cp.aspx?n=22F8F9B0FC303AA3",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://ws.wda.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMzMxL3JlbGZpbGUvMTAyNDgvMTk2NTQyL2VjMDBmOGZmLTAxMGUtNGQzNy05ZDFjLWExYjU1YTAzNDM3ZC5wZGY%3d&n=56ysNTflsYblhajlnIvmioDog73nq7bos73ljJfljYDliIbljYDmioDog73nq7bos73nsKHnq6AucGRm",
+    "role": "announcement",
+    "name": "ws.wda.gov.tw"
    },
    {
     "url": "https://www.wdasec.gov.tw/News_Content.aspx?n=F240F6BB01FE46BA&sms=DD855C7DF840A224&s=2E98B26912AA4F97",
@@ -10704,12 +10759,12 @@
   "attempts": 1,
   "record": "2027-national-skills-competition",
   "note": "single, checked",
-  "tried": "2026-12-02",
+  "tried": "2026-12-07",
   "searched": "2026-11-26",
-  "change": "fbaccc4aa04a9c03",
+  "change": "d4f71e463d5b9b7b",
   "second": {
    "attempts": 1,
-   "tried": "2026-12-02",
+   "tried": "2026-12-07",
    "note": "dual"
   }
  },
@@ -10818,9 +10873,10 @@
   "note": "single, checked",
   "tried": "2026-11-24",
   "second": {
-   "attempts": 2,
+   "attempts": 0,
    "tried": "2026-11-26",
-   "note": "dual"
+   "note": "dual",
+   "retried": "2026-12-07"
   }
  },
  {
@@ -12387,7 +12443,7 @@
   "deadline": null,
   "urls": [
    {
-    "url": "https://sites.google.com/view/ntseccompetition/",
+    "url": "https://drive.google.com/file/d/1wCKI_i3GbXiSBX1nL6d6xrTaCxLZL9Gd/view?usp=sharing",
     "role": "rules",
     "name": ""
    },
@@ -12395,6 +12451,11 @@
     "url": "https://www.hccvs.hc.edu.tw/ischool/news/attached/26251/2026_%E5%B9%B4%E7%AC%AC%E4%B8%83%E5%B1%86%E7%A7%91%E5%AD%B8%E8%88%87%E7%A7%91%E6%99%AE%E5%B0%88%E6%A5%AD%E8%8B%B1%E6%96%87(ESP)%E8%83%BD%E5%8A%9B%E5%A4%A7%E8%B3%BD%E5%AF%A6%E6%96%BD%E8%A8%88%E7%95%AB.pdf",
     "role": "rules",
     "name": ""
+   },
+   {
+    "url": "https://sites.google.com/view/ntseccompetition/",
+    "role": "announcement",
+    "name": "sites.google.com"
    },
    {
     "url": "https://www.ccsh.ptc.edu.tw/data.php?id=19013&tpl=5",
@@ -12494,8 +12555,13 @@
   "attempts": 1,
   "record": "2026-ntsec-science-esp",
   "note": "single, checked",
-  "tried": "2026-11-30",
-  "change": "117cab2e0caf1b95"
+  "tried": "2026-12-07",
+  "change": "86681dd6db5b112c",
+  "second": {
+   "attempts": 1,
+   "tried": "2026-12-07",
+   "note": "single"
+  }
  },
  {
   "key": "c0375",
@@ -13758,7 +13824,8 @@
   "attempts": 1,
   "record": "2026-frc-taipei-regional",
   "note": "single, checked",
-  "tried": "2026-11-26"
+  "tried": "2026-11-26",
+  "joined": true
  },
  {
   "key": "c0413",
@@ -14769,12 +14836,12 @@
   "deadline": null,
   "urls": [
    {
-    "url": "http://trpec.com.tw",
+    "url": "http://trpec.com.tw/sign-up.php?id=37",
     "role": "rules",
     "name": ""
    },
    {
-    "url": "https://trpec.com.tw/",
+    "url": "http://trpec.com.tw/view-reg.php?id=37",
     "role": "rules",
     "name": ""
    },
@@ -14782,6 +14849,11 @@
     "url": "https://www.cksh.tp.edu.tw/wp-content/uploads/doc/cg214/2027 第3屆跨越盃數學競賽簡章.pdf",
     "role": "rules",
     "name": ""
+   },
+   {
+    "url": "http://trpec.com.tw",
+    "role": "announcement",
+    "name": "trpec.com.tw"
    },
    {
     "url": "https://www.cksh.tp.edu.tw/news/%e3%80%90%e8%bd%89%e7%9f%a5%e3%80%91%e8%87%ba%e7%81%a3%e6%8e%a2%e7%a9%b6%e8%88%87%e5%af%a6%e4%bd%9c%e6%95%99%e8%82%b2%e5%ad%b8%e6%9c%83%e8%be%a6%e7%90%86%e3%80%8c2027%e7%ac%ac3%e5%b1%86%e8%b7%a8/",
@@ -14796,11 +14868,11 @@
   "attempts": 1,
   "record": "2026-trpec-kuayue-math",
   "note": "single, checked",
-  "tried": "2026-12-01",
-  "change": "18160c1015a36bf2",
+  "tried": "2026-12-07",
+  "change": "431f2b7652fd5b3e",
   "second": {
    "attempts": 1,
-   "tried": "2026-12-01",
+   "tried": "2026-12-07",
    "note": "dual"
   }
  },
@@ -16628,6 +16700,21 @@
   "deadline": null,
   "urls": [
    {
+    "url": "https://drive.google.com/file/d/1ZBwmbn5_W_ZPTLodJ4z7FiQgRY2iN5kP/view?usp=sharing",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://sites.google.com/view/gladworldcontest",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27012/a115003658.pdf",
+    "role": "rules",
+    "name": ""
+   },
+   {
     "url": "https://www.nkhs.tp.edu.tw/ischool/public/news_view/show.php?nid=34336",
     "role": "announcement",
     "name": "南港高工 重要資訊"
@@ -16675,12 +16762,8 @@
   "attempts": 1,
   "record": "2026-esp-vocabulary-listening-speaking",
   "note": "single, checked",
-  "tried": "2026-12-01",
-  "second": {
-   "attempts": 1,
-   "tried": "2026-12-01",
-   "note": "dual"
-  }
+  "tried": "2026-12-07",
+  "change": "2489e11631812069"
  },
  {
   "key": "c0510",
@@ -17967,7 +18050,12 @@
   "deadline": null,
   "urls": [
    {
-    "url": "https://www.cksh.tp.edu.tw/wp-content/uploads/doc/cg252/115學年度全國高級中等學校小論文寫作比賽實施計畫.pdf",
+    "url": "https://www.cksh.tp.edu.tw/wp-content/uploads/doc/cg252/全國高級中等學校小論文寫作比賽引註及參考文獻格式範例.pdf",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://www.cksh.tp.edu.tw/wp-content/uploads/doc/cg252/全國高級中等學校小論文寫作比賽格式說明暨評審要點.pdf",
     "role": "rules",
     "name": ""
    },
@@ -17975,6 +18063,16 @@
     "url": "https://www.shs.edu.tw",
     "role": "rules",
     "name": ""
+   },
+   {
+    "url": "https://www.shs.edu.tw/Customer/Information/EssayIndex",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://www.cksh.tp.edu.tw/wp-content/uploads/doc/cg252/115學年度全國高級中等學校小論文寫作比賽實施計畫.pdf",
+    "role": "announcement",
+    "name": "www.cksh.tp.edu.tw"
    },
    {
     "url": "https://www.cksh.tp.edu.tw/news/113%e5%ad%b8%e5%b9%b4%e5%ba%a6%e7%ac%ac1131015%e6%a2%af%e6%ac%a1%e5%85%a8%e5%9c%8b%e9%ab%98%e7%b4%9a%e4%b8%ad%e7%ad%89%e5%ad%b8%e6%a0%a1%e5%b0%8f%e8%ab%96%e6%96%87%e5%af%ab%e4%bd%9c%e6%af%94%e8%b3%bd/",
@@ -17989,11 +18087,11 @@
   "attempts": 1,
   "record": "2026-shs-small-thesis",
   "note": "single, checked",
-  "tried": "2026-12-02",
-  "change": "4d0b027ee732a137",
+  "tried": "2026-12-07",
+  "change": "000680f8f363e748",
   "second": {
    "attempts": 1,
-   "tried": "2026-12-02",
+   "tried": "2026-12-07",
    "note": "dual"
   }
  },
@@ -21034,6 +21132,41 @@
   "deadline": null,
   "urls": [
    {
+    "url": "https://www.cheer100music.com",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://www.cheer100music.com/applicationForm.php",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://www.cheer100music.com/applicationForm_en.php",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://www.cheer100music.com/info.php",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://www.cheer100music.com/news-content.php?N_Id=509",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://www.cheer100music.com/news-content.php?N_Id=510",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://www.cheer100music.com/qnalist.php",
+    "role": "rules",
+    "name": ""
+   },
+   {
     "url": "https://bhuntr.com/tw/competitions/28o7gk201wre3mu5g0",
     "role": "announcement",
     "name": "獎金獵人 競賽平台"
@@ -21046,10 +21179,11 @@
   "attempts": 1,
   "record": "2026-cheer100-tainan-music",
   "note": "single, checked",
-  "tried": "2026-12-01",
+  "tried": "2026-12-07",
+  "change": "2e48ada150bb5f61",
   "second": {
    "attempts": 1,
-   "tried": "2026-12-01",
+   "tried": "2026-12-07",
    "note": "dual"
   }
  },
@@ -21305,6 +21439,21 @@
   "deadline": null,
   "urls": [
    {
+    "url": "https://alphauniverse.sony.com.tw/Doc/Sony%20%E8%82%96%E5%83%8F%E8%88%87%E5%BD%B1%E5%83%8F%E6%8E%88%E6%AC%8A%E5%90%8C%E6%84%8F%E6%9B%B8_AU%20%E5%BD%B1%E5%83%8F%E5%8B%9F%E9%9B%86-6.pdf",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://alphauniverse.sony.com.tw/campaign/06",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://alphauniverse.sony.com.tw/terms",
+    "role": "rules",
+    "name": ""
+   },
+   {
     "url": "https://bhuntr.com/tw/competitions/77xxfrpn9eufhquyf2",
     "role": "announcement",
     "name": "獎金獵人 競賽平台"
@@ -21317,7 +21466,8 @@
   "attempts": 1,
   "record": "2026-sony-story-feathers",
   "note": "single, checked",
-  "tried": "2026-12-01"
+  "tried": "2026-12-07",
+  "change": "b1616ef91d214664"
  },
  {
   "key": "c0687",
@@ -21666,11 +21816,6 @@
   "deadline": null,
   "urls": [
    {
-    "url": "https://reurl.cc/k9bKnr",
-    "role": "rules",
-    "name": ""
-   },
-   {
     "url": "https://ws.tycg.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMTExL3JlbGZpbGUvMTI3MTkvMTkwOTAwMC83ZDk1MmM0MC1kYmZkLTRjMTMtOTc5OS1lZDYwMWM3Mjk3ZmEuZG9jeA%3d%3d&n=MjAyN%2bahg%2bWckumWqeWNl%2baWh%2bWMluevgOOAjOWcsOaWueWPg%2biIh%2biXnemWo%2bi4qeihl%2bWFseWJteihjOWLleOAjeW%2bteS7tuewoeeroCjmoLjlrprniYgpLmRvY3g%3d",
     "role": "rules",
     "name": ""
@@ -21679,6 +21824,11 @@
     "url": "https://ws.tycg.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMTExL3JlbGZpbGUvMTI3MTkvMTkwOTAwMC83ZDk1MmM0MC1kYmZkLTRjMTMtOTc5OS1lZDYwMWM3Mjk3ZmEucGRm&n=MjAyN%2bahg%2bWckumWqeWNl%2baWh%2bWMluevgOOAjOWcsOaWueWPg%2biIh%2biXnemWo%2bi4qeihl%2bWFseWJteihjOWLleOAjeW%2bteS7tuewoeeroCjmoLjlrprniYgpLnBkZg%3d%3d",
     "role": "rules",
     "name": ""
+   },
+   {
+    "url": "https://reurl.cc/k9bKnr",
+    "role": "announcement",
+    "name": "reurl.cc"
    },
    {
     "url": "https://culture.tycg.gov.tw/News_Content.aspx?n=8812&s=1909000",
@@ -21698,12 +21848,12 @@
   "attempts": 1,
   "record": "2026-taoyuan-yige-parade",
   "note": "single, checked",
-  "tried": "2026-12-02",
-  "change": "1bf0b8701c424ed3",
+  "tried": "2026-12-07",
+  "change": "1ca5159b2bb37e1c",
   "second": {
    "attempts": 1,
-   "tried": "2026-12-02",
-   "note": "dual"
+   "tried": "2026-12-07",
+   "note": "disputed"
   }
  },
  {
@@ -22215,11 +22365,6 @@
   "deadline": null,
   "urls": [
    {
-    "url": "https://docs.google.com/forms/d/1uumwWS-AB08EsSLXNxL3if-XYlZffxHBZ0sRiIlVQvQ/edit",
-    "role": "rules",
-    "name": ""
-   },
-   {
     "url": "https://www.penghu.gov.tw/edu/home.jsp?id=93&act=view&dataserno=202611020009&mserno=201707110001&fbclid=IwY2xjawVqT61leHRuA2FlbQIxMQBwZG9mBWJyaWQRMWNvT0k3SXUwSEtXRjhWTHpzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEf-MGKrgHgtnpPElZ1FoKBsFPEamuitm91mPZKhCMlv7545upJWAlo9ROCYcU_aem_AxV3UgE7sfSqoRPmF4BAdA",
     "role": "rules",
     "name": ""
@@ -22235,6 +22380,11 @@
     "name": ""
    },
    {
+    "url": "https://docs.google.com/forms/d/1uumwWS-AB08EsSLXNxL3if-XYlZffxHBZ0sRiIlVQvQ/edit",
+    "role": "announcement",
+    "name": "docs.google.com"
+   },
+   {
     "url": "https://bhuntr.com/tw/competitions/sghvw8nhz0lwf0jz0o",
     "role": "announcement",
     "name": "獎金獵人 競賽平台"
@@ -22247,11 +22397,11 @@
   "attempts": 1,
   "record": "2026-penghu-rotary-calligraphy",
   "note": "single, checked",
-  "tried": "2026-12-02",
-  "change": "699ea4a8fb3ca5df",
+  "tried": "2026-12-07",
+  "change": "d18226e3b31974c3",
   "second": {
    "attempts": 1,
-   "tried": "2026-12-02",
+   "tried": "2026-12-07",
    "note": "dual"
   }
  },
@@ -22765,6 +22915,21 @@
   "deadline": null,
   "urls": [
    {
+    "url": "https://forms.gle/bZyZzFRtwspUFumCA",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://www.sssh.tyc.edu.tw/view-doc/13/115年度心三美典範遴選活動實施計畫.pdf",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://www.sssh.tyc.edu.tw/view-doc/13/桃園市115年度心三美典範遴選活動實施計畫.pdf",
+    "role": "rules",
+    "name": ""
+   },
+   {
     "url": "https://www.sssh.tyc.edu.tw/news/115%e5%b9%b4%e5%ba%a6%e5%bf%83%e4%b8%89%e7%be%8e%e5%85%b8%e7%af%84%e9%81%b4%e9%81%b8%e6%b4%bb%e5%8b%95%e5%af%a6%e6%96%bd%e8%a8%88%e7%95%ab/",
     "role": "announcement",
     "name": "壽山高中 校外競賽"
@@ -22777,10 +22942,11 @@
   "attempts": 1,
   "record": "2027-taoyuan-xinsanmei-video",
   "note": "single, checked",
-  "tried": "2026-12-01",
+  "tried": "2026-12-07",
+  "change": "729ea5c97251c684",
   "second": {
    "attempts": 1,
-   "tried": "2026-12-01",
+   "tried": "2026-12-07",
    "note": "dual"
   }
  },
@@ -22791,8 +22957,8 @@
   "urls": [
    {
     "url": "https://www.ttsh.tp.edu.tw/view-doc/15/第26屆校內地理奧林匹亞實施辦法暨報名表.pdf",
-    "role": "rules",
-    "name": ""
+    "role": "announcement",
+    "name": "www.ttsh.tp.edu.tw"
    },
    {
     "url": "https://www.ttsh.tp.edu.tw/news/%e7%ac%ac26%e5%b1%86%e5%9c%b0%e7%90%86%e5%a5%a7%e6%9e%97%e5%8c%b9%e4%ba%9e%e6%a0%a1%e5%85%a7%e5%88%9d%e9%81%b8%e6%9a%a8%e5%a0%b1%e5%90%8d/",
@@ -22803,12 +22969,12 @@
   "seen_in": "discover",
   "first_seen": "2026-11-24",
   "last_seen": "2026-11-24",
-  "status": "done",
+  "status": "skipped",
   "attempts": 1,
   "record": "2026-geography-olympiad",
-  "note": "single, checked",
-  "tried": "2026-12-02",
-  "change": "6ac738475165ab2c",
+  "note": "文件皆為臺北市立大同高級中學「第二十六屆高中地理奧林匹亞競賽」校內報名與甄選辦法，參賽對象限該校高一、高二學生，屬單一學校校內選拔；全國高中地理奧林匹亞競賽本身的簡章（全國報名、賽程、評審）不在文件中。",
+  "tried": "2026-12-07",
+  "change": "f173cb77b3ab83a2",
   "second": {
    "attempts": 2,
    "tried": "2026-12-02",
@@ -22889,11 +23055,11 @@
   "attempts": 1,
   "record": "2026-yda-youth-volunteer",
   "note": "single, checked",
-  "change": "5e8dada5caf0d27c",
-  "tried": "2026-12-02",
+  "change": "a76ac3c18000dda1",
+  "tried": "2026-12-07",
   "second": {
    "attempts": 1,
-   "tried": "2026-12-02",
+   "tried": "2026-12-07",
    "note": "dual"
   }
  },
@@ -23224,11 +23390,11 @@
   "attempts": 1,
   "record": "2026-national-skills-south-57",
   "note": "single, checked",
-  "tried": "2026-12-02",
-  "change": "18a8ce540339ab02",
+  "tried": "2026-12-07",
+  "change": "ad937cf10be86f11",
   "second": {
    "attempts": 1,
-   "tried": "2026-12-02",
+   "tried": "2026-12-07",
    "note": "dual"
   }
  },
@@ -23298,6 +23464,26 @@
   "deadline": null,
   "urls": [
    {
+    "url": "https://drive.google.com/file/d/1FSXbXk1O7OJd9DrdpCiu_x_V2EcBSJPy/view?usp=sharing",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://drive.google.com/file/d/1LYGiICTVydkKaC7yBttuvp-ZI_2td-IO/view?usp=sharing",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://drive.google.com/file/d/1VBhU5R7evootuNsESQ2e3VynleA0BRt8/view?usp=sharing",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://drive.google.com/file/d/1pec80qQqaUyc_TJzrKDow9xI3WdD5syb/view?usp=sharing",
+    "role": "rules",
+    "name": ""
+   },
+   {
     "url": "https://www.tlsh.ylc.edu.tw/2026/10/21/68296/",
     "role": "announcement",
     "name": "斗六高中 營隊研習競賽"
@@ -23310,12 +23496,8 @@
   "attempts": 1,
   "record": "2026-yunlin-magistrate-cup-pen-calligraphy",
   "note": "single, checked",
-  "tried": "2026-12-01",
-  "second": {
-   "attempts": 1,
-   "tried": "2026-12-01",
-   "note": "dual"
-  }
+  "tried": "2026-12-07",
+  "change": "c5bd8215a1915f27"
  },
  {
   "key": "c0765",
@@ -23627,6 +23809,36 @@
   "deadline": null,
   "urls": [
    {
+    "url": "https://dlsh.tc.edu.tw/app/index.php?Action=downloadfile&file=THRtNmx5UTRSU2xBQjJieHVYQjFud3ZTaHduZ016TXNnaHlYUUdPTnJSQ0JoUjFIMzJBdm5TWXNzNkIreHJtYjJpaFJjWGluSzI4eWs4aTVZUVAxSUNsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=cGZKanRkMWlKQ0hYemhneEh5ZHJUaWxVSCtJVFlYQTZaUEp4QUhIMVpCaz0=",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://dlsh.tc.edu.tw/app/index.php?Action=downloadfile&file=THRtNmx5UTRSU2xBQjJieHVYQjFud3ZTaHduZ016TXNnaHlYUUdPTnJSQjVLcWFFRUxSZENXSUVSWkFhN0NrYWlGMU45aUtGTWxpRS9URGNjaGp2Y3pMcHdWVnQxbTNyamZBbkNUZHhsMVk9&fname=NmVrQXRkNURhYy9lTnhQNmQ0VFBlVExwd1ZWdDFtM3JqZkFuQ1RkeGwxWT0=",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://docs.google.com/forms/d/e/1FAIpQLSe4S__rnMaEcB2nBBSPE604yTeCG_-TJHzAb33X1J2oUo6cAg/viewform",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://phpweb4.nutn.edu.tw/ilt/wordpress/?page_id=4308",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://phpweb4.nutn.edu.tw/ilt/wordpress/wp-content/uploads/2026/08/ooo%E7%B5%84%E7%B5%84%E5%88%A5-ooo%E7%B5%84%E7%B5%84%E5%90%8D-ooo%E7%B5%84%E9%95%B7-%E5%88%87%E7%B5%90%E6%9B%B81150817.docx",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://phpweb4.nutn.edu.tw/ilt/wordpress/wp-content/uploads/2026/10/%E9%99%84%E8%A1%A8V1%EF%BC%9A%E6%AD%A3%E9%9D%A2%E8%A1%A8%E5%88%97.pdf",
+    "role": "rules",
+    "name": ""
+   },
+   {
     "url": "https://dlsh.tc.edu.tw/p/406-1068-622452,r2145.php",
     "role": "announcement",
     "name": "大里高中 校外活動與競賽"
@@ -23639,12 +23851,8 @@
   "attempts": 1,
   "record": "2026-nutn-ai-project",
   "note": "single, checked",
-  "tried": "2026-12-01",
-  "second": {
-   "attempts": 1,
-   "tried": "2026-12-01",
-   "note": "dual"
-  }
+  "tried": "2026-12-07",
+  "change": "42b12f595c2309ac"
  },
  {
   "key": "c0780",
@@ -24356,6 +24564,16 @@
   "deadline": null,
   "urls": [
    {
+    "url": "https://sites.google.com/a/go.pymhs.tyc.edu.tw/startlearning/",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://www.cksh.tp.edu.tw/wp-content/uploads/doc/cg214/2027 START! AI智慧小車全國競賽實施計畫.pdf",
+    "role": "rules",
+    "name": ""
+   },
+   {
     "url": "https://www.cksh.tp.edu.tw/news/%e3%80%90%e8%bd%89%e7%9f%a5%e3%80%912027-start-ai%e6%99%ba%e6%85%a7%e5%b0%8f%e8%bb%8a%e5%85%a8%e5%9c%8b%e7%ab%b6%e8%b3%bd%e5%af%a6%e6%96%bd%e8%a8%88%e7%95%ab/",
     "role": "announcement",
     "name": "成功高中 活動競賽"
@@ -24373,10 +24591,11 @@
   "attempts": 1,
   "record": "2027-start-ai-smart-car",
   "note": "single, checked",
-  "tried": "2026-12-01",
+  "tried": "2026-12-07",
+  "change": "a669337a507a5828",
   "second": {
    "attempts": 1,
-   "tried": "2026-12-01",
+   "tried": "2026-12-07",
    "note": "dual"
   }
  },
@@ -24602,6 +24821,26 @@
   "deadline": null,
   "urls": [
    {
+    "url": "https://cdn.bountyhunter.co/file-presign/85e83e1e-3a21-409c-8535-15f0dbb87a6e.docx?dl=6.%E5%8F%83%E5%B1%95%E5%90%8C%E6%84%8F%E6%9B%B8(%E7%B0%BD%E5%90%8D%E5%BE%8C%E5%9B%9E%E5%82%B3).docx",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://www.csghs.tp.edu.tw/wp-content/uploads/doc/zs8112/轉知中華創新發明學會，「2027第三十屆俄羅斯阿基米德國際發明 展」.pdf",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://www.innosociety.org/bin/downloadfile.php?file=WVhSMFlXTm9Memc1TDNCMFlWODVPVEUyWHpZMU9EazBNVGRmT1RNMk1EUXVjR1Jt&fname=KLRPVXOPHCOPHCOPIHSTHC5515VTCDB1JDVTUWEH35YXTWCHSXFDEDCHKLIHCDEDHD01CHOPKLOPZXB5B1MLGDOP45VTCDVXSXJHSXFHMLOP45QLRLIH40B5KLIHDDSXGHRPHD45HDZXFHA5B1EDHDQPA5OP4550HD01ZX4545QPGD55SXRPRLOLB1MLDG50HDJHEDCHJDA5GHQLRLMLKOVX",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://www.innosociety.org/m/404-1649-120854.php?Lang=zh-tw",
+    "role": "rules",
+    "name": ""
+   },
+   {
     "url": "https://www.csghs.tp.edu.tw/news/%e8%bd%89%e7%9f%a5%e4%b8%ad%e8%8f%af%e5%89%b5%e6%96%b0%e7%99%bc%e6%98%8e%e5%ad%b8%e6%9c%83%ef%bc%8c%e3%80%8c2027%e7%ac%ac%e4%b8%89%e5%8d%81%e5%b1%86%e4%bf%84%e7%be%85%e6%96%af%e9%98%bf%e5%9f%ba/",
     "role": "announcement",
     "name": "中山女高 最新消息"
@@ -24619,11 +24858,12 @@
   "attempts": 1,
   "record": "2027-moscow-archimedes-invention",
   "note": "single, checked",
-  "tried": "2026-12-02",
+  "tried": "2026-12-07",
+  "change": "f763298000c3b86a",
   "second": {
    "attempts": 1,
-   "tried": "2026-12-02",
-   "note": "dual"
+   "tried": "2026-12-07",
+   "note": "single"
   }
  },
  {
@@ -24832,6 +25072,21 @@
   "deadline": null,
   "urls": [
    {
+    "url": "https://cdn.bountyhunter.co/file-presign/d51d8497-41b8-4bdc-a38e-39a5b07ca83e.pdf?dl=JUMP_STAR_%E5%A0%B1%E5%90%8D%E5%90%8D%E5%86%8A%E8%88%87%E9%80%90%E4%BA%BA%E5%90%8C%E6%84%8F%E6%96%87%E4%BB%B6.pdf",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://cdn.bountyhunter.co/file-presign/d6c69e42-f929-4f54-81ba-b3d60f3834de.pdf?dl=JUMP_STAR_%E5%85%AC%E9%96%8B%E7%AB%B6%E8%B3%BD%E8%BE%A6%E6%B3%95.pdf",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://docs.google.com/forms/d/e/1FAIpQLSeETLnTEas7Kng7AditWRMFEpw9lbr5XjgwyLBEgjBWEADeqg/viewform",
+    "role": "rules",
+    "name": ""
+   },
+   {
     "url": "https://bhuntr.com/tw/competitions/g9yvcl0c3dhuosizaq",
     "role": "announcement",
     "name": "獎金獵人 競賽平台"
@@ -24842,12 +25097,13 @@
   "last_seen": "2026-12-02",
   "status": "done",
   "attempts": 1,
-  "record": "2027-gcma-jump-star-dance",
+  "record": "2027-gcma-jump-star-dance-2",
   "note": "single, checked",
-  "tried": "2026-12-02",
+  "tried": "2026-12-07",
+  "change": "61bfd670a32496e9",
   "second": {
    "attempts": 1,
-   "tried": "2026-12-02",
+   "tried": "2026-12-07",
    "note": "dual"
   }
  },
@@ -24895,5 +25151,654 @@
    "tried": "2026-12-02",
    "note": "dual"
   }
+ },
+ {
+  "key": "c0830",
+  "title": "2027大南方觀光餐旅學術研討會",
+  "deadline": null,
+  "urls": [
+   {
+    "url": "https://www.cksh.tp.edu.tw/news/%e3%80%90%e8%bd%89%e7%9f%a5%e3%80%91%e5%9c%8b%e7%ab%8b%e9%ab%98%e9%9b%84%e7%a7%91%e6%8a%80%e5%a4%a7%e5%ad%b8-2027%e5%a4%a7%e5%8d%97%e6%96%b9%e8%a7%80%e5%85%89%e9%a4%90%e6%97%85%e5%ad%b8%e8%a1%93/",
+    "role": "announcement",
+    "name": "成功高中 活動競賽"
+   },
+   {
+    "url": "https://www.hgsh.hc.edu.tw/news/%e5%9c%8b%e7%ab%8b%e9%ab%98%e9%9b%84%e7%a7%91%e6%8a%80%e5%a4%a7%e5%ad%b8%e8%be%a6%e7%90%86-%e3%80%8c2027%e5%a4%a7%e5%8d%97%e6%96%b9%e8%a7%80%e5%85%89%e9%a4%90%e6%97%85%e5%ad%b8%e8%a1%93%e7%a0%94/",
+    "role": "announcement",
+    "name": "新竹女中 活動研習"
+   },
+   {
+    "url": "https://www.mlaivs.mlc.edu.tw/ischool/public/news_view/show.php?nid=27336",
+    "role": "announcement",
+    "name": "苗栗農工 處室公告"
+   },
+   {
+    "url": "https://www.mlsh.mlc.edu.tw/ischool/public/news_view/show.php?nid=28917",
+    "role": "announcement",
+    "name": "苗栗高中 學生校外營隊、活動、比賽"
+   }
+  ],
+  "seen_in": "discover",
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "status": "done",
+  "attempts": 1,
+  "record": "2027-nkust-scth-tourism",
+  "note": "single, checked",
+  "tried": "2026-12-07",
+  "second": {
+   "attempts": 1,
+   "tried": "2026-12-07",
+   "note": "dual"
+  }
+ },
+ {
+  "key": "c0831",
+  "title": "2027年「故事開演啦！」全國大專暨高中職繪本創意說演競賽",
+  "deadline": null,
+  "urls": [
+   {
+    "url": "https://www.cygsh.cy.edu.tw/p/406-1013-187407,r679.php",
+    "role": "announcement",
+    "name": "嘉義女中 競賽與投稿"
+   },
+   {
+    "url": "https://www.ntsh.ntct.edu.tw/ischool/public/news_view/show.php?nid=23564",
+    "role": "announcement",
+    "name": "南投高中 最新消息"
+   },
+   {
+    "url": "https://www.jhsh.ntpc.edu.tw/p/406-1000-21495,r51.php?Lang=zh-tw",
+    "role": "announcement",
+    "name": "錦和高中 學生競賽"
+   },
+   {
+    "url": "https://www.mlaivs.mlc.edu.tw/ischool/public/news_view/show.php?nid=27338",
+    "role": "announcement",
+    "name": "苗栗農工 處室公告"
+   },
+   {
+    "url": "https://www.nknush.kh.edu.tw/announcement/24199/%e5%bc%98%e5%85%89%e7%a7%91%e6%8a%80%e5%a4%a7%e5%ad%b8%e3%80%8c2027%e5%b9%b4%e3%80%8e%e6%95%85%e4%ba%8b%e9%96%8b%e6%bc%94%e5%95%a6%ef%bc%81%e3%80%8f%e5%85%a8%e5%9c%8b%e5%a4%a7%e5%b0%88%e6%9a%a8/",
+    "role": "announcement",
+    "name": "高師大附中 校外競賽與活動"
+   },
+   {
+    "url": "https://www.mlsh.mlc.edu.tw/ischool/public/news_view/show.php?nid=28923",
+    "role": "announcement",
+    "name": "苗栗高中 學生校外營隊、活動、比賽"
+   }
+  ],
+  "seen_in": "discover",
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "status": "done",
+  "attempts": 1,
+  "record": "2027-hk-picture-book-storytelling",
+  "note": "single, checked",
+  "tried": "2026-12-07",
+  "second": {
+   "attempts": 1,
+   "tried": "2026-12-07",
+   "note": "dual"
+  }
+ },
+ {
+  "key": "c0832",
+  "title": "116年度「外交小尖兵—世界領航營」",
+  "deadline": null,
+  "urls": [
+   {
+    "url": "https://www.ntsh.ntct.edu.tw/ischool/public/news_view/show.php?nid=23561",
+    "role": "announcement",
+    "name": "南投高中 最新消息"
+   }
+  ],
+  "seen_in": "discover",
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "status": "skipped",
+  "attempts": 1,
+  "record": null,
+  "note": "此為教育部與外交部合辦的營隊活動（活動採營隊形式辦理），以報名錄取學員參加營隊並擇優遴選赴國外參訪，非評審作品並頒發名次、獎項或獎狀的競賽。",
+  "tried": "2026-12-07"
+ },
+ {
+  "key": "c0833",
+  "title": "關鍵聲音與行動思辨｜青少年CRC公共倡導行動計畫",
+  "deadline": null,
+  "urls": [
+   {
+    "url": "https://www.ntsh.ntct.edu.tw/ischool/public/news_view/show.php?nid=23563",
+    "role": "announcement",
+    "name": "南投高中 最新消息"
+   },
+   {
+    "url": "https://www.mlsh.mlc.edu.tw/ischool/public/news_view/show.php?nid=28920",
+    "role": "announcement",
+    "name": "苗栗高中 學生校外營隊、活動、比賽"
+   }
+  ],
+  "seen_in": "discover",
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "status": "skipped",
+  "attempts": 1,
+  "record": null,
+  "note": "此為社團法人台灣少年權益與福利促進聯盟辦理的青少年CRC公共倡導培力活動，於115年12月5日、6日及12日在臺中市辦理3場次，文件僅載活動日期、參加對象與地點，未描述作品評審或名次、獎項，屬活動而非競賽。",
+  "tried": "2026-12-07"
+ },
+ {
+  "key": "c0834",
+  "title": "2026國際盃高中生小論文競賽",
+  "deadline": null,
+  "urls": [
+   {
+    "url": "https://www.kmsh.km.edu.tw/ischool/public/news_view/show.php?nid=22885",
+    "role": "announcement",
+    "name": "金門高中 最新消息"
+   }
+  ],
+  "seen_in": "discover",
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "status": "done",
+  "attempts": 1,
+  "record": "2027-utaipei-intl-cup-hs-essay",
+  "note": "single, checked",
+  "tried": "2026-12-07",
+  "second": {
+   "attempts": 1,
+   "tried": "2026-12-07",
+   "note": "dual"
+  }
+ },
+ {
+  "key": "c0835",
+  "title": "磺溪文學第35輯-彰化縣作家作品集",
+  "deadline": null,
+  "urls": [
+   {
+    "url": "https://www.chsh.chc.edu.tw/p/406-1009-197358,r70.php?Lang=zh-tw",
+    "role": "announcement",
+    "name": "彰化高中 競賽公告"
+   }
+  ],
+  "seen_in": "discover",
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "status": "done",
+  "attempts": 1,
+  "record": "2027-changhua-writers-collection",
+  "note": "single, checked",
+  "tried": "2026-12-07",
+  "second": {
+   "attempts": 1,
+   "tried": "2026-12-07",
+   "note": "dual"
+  }
+ },
+ {
+  "key": "c0836",
+  "title": "智創未來：2027 Agentic AI創意設計競賽",
+  "deadline": null,
+  "urls": [
+   {
+    "url": "https://www.fg.tp.edu.tw/news/%e6%99%ba%e5%89%b5%e6%9c%aa%e4%be%86%ef%bc%9a2027-agentic-ai%e5%89%b5%e6%84%8f%e8%a8%ad%e8%a8%88%e7%ab%b6%e8%b3%bd/",
+    "role": "announcement",
+    "name": "北一女中 最新消息"
+   },
+   {
+    "url": "https://www.jhsh.ntpc.edu.tw/p/406-1000-21494,r51.php?Lang=zh-tw",
+    "role": "announcement",
+    "name": "錦和高中 學生競賽"
+   },
+   {
+    "url": "https://www.mlaivs.mlc.edu.tw/ischool/public/news_view/show.php?nid=27339",
+    "role": "announcement",
+    "name": "苗栗農工 處室公告"
+   },
+   {
+    "url": "https://www.nknush.kh.edu.tw/announcement/24210/%e4%ba%9e%e6%b4%b2%e5%a4%a7%e5%ad%b8%e3%80%8c%e6%99%ba%e5%89%b5%e6%9c%aa%e4%be%86%ef%bc%9a2027-agentic-ai%e5%89%b5%e6%84%8f%e8%a8%ad%e8%a8%88%e7%ab%b6%e8%b3%bd%e3%80%8d/",
+    "role": "announcement",
+    "name": "高師大附中 校外競賽與活動"
+   },
+   {
+    "url": "https://www.pshs.ntct.edu.tw/ischool/public/news_view/show.php?nid=34251",
+    "role": "announcement",
+    "name": "暨大附中 學生研習與競賽活動"
+   },
+   {
+    "url": "https://www.scvs.ntpc.edu.tw/p/406-1000-16124,r28.php",
+    "role": "announcement",
+    "name": "三重商工 學生事務公告"
+   },
+   {
+    "url": "https://www.mlsh.mlc.edu.tw/ischool/public/news_view/show.php?nid=28918",
+    "role": "announcement",
+    "name": "苗栗高中 學生校外營隊、活動、比賽"
+   },
+   {
+    "url": "https://www.tngs.tn.edu.tw/2026/12/03/%e4%ba%9e%e6%b4%b2%e5%a4%a7%e5%ad%b8%e8%be%a6%e7%90%86%e3%80%8c%e6%99%ba%e5%89%b5%e6%9c%aa%e4%be%86%ef%bc%9a2027-agentic-ai%e5%89%b5%e6%84%8f%e8%a8%ad%e8%a8%88%e7%ab%b6%e8%b3%bd%e3%80%8d/",
+    "role": "announcement",
+    "name": "臺南女中 學生競賽"
+   },
+   {
+    "url": "https://www.ttsh.tp.edu.tw/news/%e6%94%bf%e6%b2%bb%e5%a4%a7%e5%ad%b8%e3%80%8c115%e5%ad%b8%e5%b9%b4%e5%ba%a6%e5%85%a8%e5%9c%8b%e4%ba%ba%e6%96%87%e7%a4%be%e6%9c%83%e6%b0%b8%e7%ba%8c%e8%a1%8c%e5%8b%95%e5%89%b5%e6%96%b0%e6%87%89-2/",
+    "role": "announcement",
+    "name": "大同高中 學生競賽活動"
+   }
+  ],
+  "seen_in": "discover",
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "status": "done",
+  "attempts": 1,
+  "record": "2027-asia-agentic-ai-design",
+  "note": "single, checked",
+  "tried": "2026-12-07",
+  "second": {
+   "attempts": 1,
+   "tried": "2026-12-07",
+   "note": "dual"
+  }
+ },
+ {
+  "key": "c0837",
+  "title": "第28屆砂城文學獎暨全國青春詩獎",
+  "deadline": null,
+  "urls": [
+   {
+    "url": "https://www.jhsh.ntpc.edu.tw/p/406-1000-21485,r51.php?Lang=zh-tw",
+    "role": "announcement",
+    "name": "錦和高中 學生競賽"
+   },
+   {
+    "url": "https://dlsh.tc.edu.tw/p/406-1068-654892,r2145.php?Lang=zh-tw",
+    "role": "announcement",
+    "name": "大里高中 校外活動與競賽"
+   }
+  ],
+  "seen_in": "discover",
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-nttu-shacheng-literature",
+  "note": "joined 2026-nttu-shacheng-literature; its reading kept (verified)",
+  "tried": "2026-12-07",
+  "joined": true
+ },
+ {
+  "key": "c0838",
+  "title": "第28屆金陵文藝獎徵文比賽",
+  "deadline": null,
+  "urls": [
+   {
+    "url": "https://www.jhsh.ntpc.edu.tw/p/406-1000-21497,r51.php?Lang=zh-tw",
+    "role": "announcement",
+    "name": "錦和高中 學生競賽"
+   },
+   {
+    "url": "https://www.cksh.tp.edu.tw/news/%e3%80%90%e8%bd%89%e7%9f%a5%e3%80%91%e7%ac%ac28%e5%b1%86%e9%87%91%e9%99%b5%e6%96%87%e8%97%9d%e7%8d%8e%e5%be%b5%e6%96%87%e6%af%94%e8%b3%bd/",
+    "role": "announcement",
+    "name": "成功高中 活動競賽"
+   },
+   {
+    "url": "https://www.csghs.tp.edu.tw/news/%e7%ac%ac28%e5%b1%86%e9%87%91%e9%99%b5%e6%96%87%e8%97%9d%e7%8d%8e%e5%be%b5%e6%96%87%e6%af%94%e8%b3%bd/",
+    "role": "announcement",
+    "name": "中山女高 最新消息"
+   },
+   {
+    "url": "https://www.ttsh.tp.edu.tw/news/%e7%ac%ac28%e5%b1%86%e9%87%91%e9%99%b5%e6%96%87%e8%97%9d%e7%8d%8e%e5%be%b5%e6%96%87%e6%af%94%e8%b3%bd/",
+    "role": "announcement",
+    "name": "大同高中 學生競賽活動"
+   }
+  ],
+  "seen_in": "discover",
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "status": "done",
+  "attempts": 1,
+  "record": "2027-glghs-jinling-literary-award",
+  "note": "single, checked",
+  "tried": "2026-12-07",
+  "second": {
+   "attempts": 1,
+   "tried": "2026-12-07",
+   "note": "dual"
+  }
+ },
+ {
+  "key": "c0839",
+  "title": "第廿七屆花樣年華全國青少年戲劇節",
+  "deadline": null,
+  "urls": [
+   {
+    "url": "https://www.nknush.kh.edu.tw/announcement/24215/%e9%9d%92%e5%b0%91%e5%b9%b4%e8%a1%a8%e6%bc%94%e8%97%9d%e8%a1%93%e8%81%af%e7%9b%9f%e8%be%a6%e7%90%86%e3%80%8c%e7%ac%ac%e5%bb%bf%e4%b8%83%e5%b1%86%e8%8a%b1%e6%a8%a3%e5%b9%b4%e8%8f%af%e5%85%a8%e5%9c%8b/",
+    "role": "announcement",
+    "name": "高師大附中 校外競賽與活動"
+   }
+  ],
+  "seen_in": "discover",
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "status": "done",
+  "attempts": 1,
+  "record": "2027-whatsyoung-drama-festival",
+  "note": "single, checked",
+  "tried": "2026-12-07",
+  "second": {
+   "attempts": 1,
+   "tried": "2026-12-07",
+   "note": "dual"
+  }
+ },
+ {
+  "key": "c0840",
+  "title": "從搜尋到代理：AI 代理時代的觀光餐旅",
+  "deadline": null,
+  "urls": [
+   {
+    "url": "https://www.nknush.kh.edu.tw/announcement/24271/%e6%b4%bb%e5%8b%95%e5%be%9e%e6%90%9c%e5%b0%8b%e5%88%b0%e4%bb%a3%e7%90%86%ef%bc%9aai-%e4%bb%a3%e7%90%86%e6%99%82%e4%bb%a3%e7%9a%84%e8%a7%80%e5%85%89%e9%a4%90%e6%97%85%e6%95%99%e5%8b%99%e8%99%95/",
+    "role": "announcement",
+    "name": "高師大附中 校外競賽與活動"
+   }
+  ],
+  "seen_in": "discover",
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "status": "done",
+  "attempts": 1,
+  "record": "2027-nkust-scth-tourism",
+  "note": "single, checked",
+  "tried": "2026-12-07",
+  "joined": true
+ },
+ {
+  "key": "c0841",
+  "title": "第四屆《永續家園・共好世界》行動計畫",
+  "deadline": null,
+  "urls": [
+   {
+    "url": "https://www.nknush.kh.edu.tw/announcement/high-school-news/24236/%e6%b4%bb%e5%8b%95%e7%ac%ac%e5%9b%9b%e5%b1%86%e3%80%8a%e6%b0%b8%e7%ba%8c%e5%ae%b6%e5%9c%92%e3%83%bb%e5%85%b1%e5%a5%bd%e4%b8%96%e7%95%8c%e3%80%8b%e8%a1%8c%e5%8b%95%e8%a8%88%e7%95%ab%e6%95%99%e5%8b%99/",
+    "role": "announcement",
+    "name": "高師大附中 校外競賽與活動"
+   },
+   {
+    "url": "https://www.cygsh.cy.edu.tw/p/406-1013-187392,r679.php",
+    "role": "announcement",
+    "name": "嘉義女中 競賽與投稿"
+   },
+   {
+    "url": "https://www.fhsh.khc.edu.tw/aa/news-aa/20261203/47818",
+    "role": "announcement",
+    "name": "鳳新高中 營隊競賽"
+   },
+   {
+    "url": "https://tcfsh.tc.edu.tw/p/406-1076-655357,r4385.php",
+    "role": "announcement",
+    "name": "臺中一中 校外活動"
+   }
+  ],
+  "seen_in": "discover",
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "status": "done",
+  "attempts": 1,
+  "record": "2027-seasonarts-sustainable-home",
+  "note": "single, checked",
+  "tried": "2026-12-07",
+  "second": {
+   "attempts": 1,
+   "tried": "2026-12-07",
+   "note": "dual"
+  }
+ },
+ {
+  "key": "c0842",
+  "title": "116年新店裕隆城 3F黑盒子藝術種子計畫",
+  "deadline": null,
+  "urls": [
+   {
+    "url": "https://www.scvs.ntpc.edu.tw/p/406-1000-16130,r28.php",
+    "role": "announcement",
+    "name": "三重商工 學生事務公告"
+   }
+  ],
+  "seen_in": "discover",
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "status": "skipped",
+  "attempts": 1,
+  "record": null,
+  "note": "此為新北市政府文化局與新店裕隆城合作的展演場地媒合計畫，提供新北市各級學校藝術科班或社團申請裕隆城3樓黑盒子展演檔期，無評審、名次、獎項或獎狀，非競賽。",
+  "tried": "2026-12-07"
+ },
+ {
+  "key": "c0843",
+  "title": "教育部海洋教育推手獎",
+  "deadline": null,
+  "urls": [
+   {
+    "url": "https://www.cksh.tp.edu.tw/news/%e3%80%90%e8%bd%89%e7%9f%a5%e3%80%91%e6%95%99%e8%82%b2%e9%83%a8%e6%b5%b7%e6%b4%8b%e6%95%99%e8%82%b2%e6%8e%a8%e6%89%8b%e7%8d%8e%e9%81%b4%e9%81%b8%e5%8f%8a%e8%a1%a8%e6%8f%9a%e8%a8%88%e7%95%ab%ef%bc%8c/",
+    "role": "announcement",
+    "name": "成功高中 活動競賽"
+   },
+   {
+    "url": "https://www.csghs.tp.edu.tw/news/%e6%95%99%e8%82%b2%e9%83%a8%e6%b5%b7%e6%b4%8b%e6%95%99%e8%82%b2%e6%8e%a8%e6%89%8b%e7%8d%8e%e9%81%b4%e9%81%b8%e5%8f%8a%e8%a1%a8%e6%8f%9a%e8%a8%88%e7%95%ab/",
+    "role": "announcement",
+    "name": "中山女高 最新消息"
+   }
+  ],
+  "seen_in": "discover",
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "status": "skipped",
+  "attempts": 1,
+  "record": null,
+  "note": "這是教育部表揚推動海洋教育有貢獻之團體、個人、地方政府及高級中等以下學校教師課程教學團隊的推手獎，由政府機關、學校或國教署推薦，並非供高中職學生參加的競賽。",
+  "tried": "2026-12-07"
+ },
+ {
+  "key": "c0844",
+  "title": "臺北市機器人嘉年華",
+  "deadline": null,
+  "urls": [
+   {
+    "url": "https://www.fg.tp.edu.tw/view-doc/26/臺北市機器人嘉年華實施計畫.pdf",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://www.firstinspires.org/",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://www.mlsh.tp.edu.tw/uploads/1788739465297JgXZqXx0.pdf",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://www.fg.tp.edu.tw/news/%e8%87%ba%e5%8c%97%e5%b8%82%e6%a9%9f%e5%99%a8%e4%ba%ba%e5%98%89%e5%b9%b4%e8%8f%af%e6%b4%bb%e5%8b%95%e8%b3%87%e8%a8%8a%ef%bc%8c%e6%ad%a1%e8%bf%8e%e5%b8%ab%e7%94%9f%e8%b8%b4%e8%ba%8d%e5%8f%83%e8%88%87/",
+    "role": "announcement",
+    "name": "北一女中 最新消息"
+   }
+  ],
+  "seen_in": "discover",
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-frc-taipei-regional",
+  "note": "single, checked",
+  "tried": "2026-12-07",
+  "searched": "2026-12-07"
+ },
+ {
+  "key": "c0845",
+  "title": "崇右K-POP舞蹈競賽",
+  "deadline": null,
+  "urls": [
+   {
+    "url": "https://dlsh.tc.edu.tw/p/406-1068-654599,r2145.php?Lang=zh-tw",
+    "role": "announcement",
+    "name": "大里高中 校外活動與競賽"
+   }
+  ],
+  "seen_in": "discover",
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "status": "skipped",
+  "attempts": 1,
+  "record": null,
+  "note": "所給文件沒有描述此競賽：學校公告只有雲端資料夾連結，資料夾僅列出檔名，簡章內容未取得；另一份文件是家長會設置辦法，與競賽無關。",
+  "tried": "2026-12-07"
+ },
+ {
+  "key": "c0846",
+  "title": "生成式AI結合電腦輔助設計製造競賽",
+  "deadline": null,
+  "urls": [
+   {
+    "url": "https://www.tlsh.ylc.edu.tw/2026/10/27/68459/",
+    "role": "announcement",
+    "name": "斗六高中 營隊研習競賽"
+   }
+  ],
+  "seen_in": "discover",
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-tnu-genai-cad-cam",
+  "note": "single, checked",
+  "tried": "2026-12-07"
+ },
+ {
+  "key": "c0847",
+  "title": "Cardif InsurHack 第四屆法國巴黎人壽校園黑客松商業競賽",
+  "deadline": null,
+  "urls": [
+   {
+    "url": "https://bhuntr.com/tw/competitions/2026_cardif_insurhack",
+    "role": "announcement",
+    "name": "獎金獵人 競賽平台"
+   }
+  ],
+  "seen_in": "discover",
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "status": "skipped",
+  "attempts": 1,
+  "record": null,
+  "note": "本競賽限全台大專院校大一至碩二學生參加，高中職學生不得報名。",
+  "tried": "2026-12-07"
+ },
+ {
+  "key": "c0848",
+  "title": "世界蔬食挑戰5.0",
+  "deadline": null,
+  "urls": [
+   {
+    "url": "https://bhuntr.com/tw/competitions/6s1dr5soh5qco5dmmm",
+    "role": "announcement",
+    "name": "獎金獵人 競賽平台"
+   }
+  ],
+  "seen_in": "discover",
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "status": "skipped",
+  "attempts": 1,
+  "record": null,
+  "note": "這是社群打卡積分活動：參加者完成蔬食任務（看影片、吃蔬食餐、逛市集等）發文並填表回報，依固定任務表累計積分排名，並以按讚數決定同分名次、抽選參加獎，沒有評審評選作品，不屬本目錄收錄的競賽。",
+  "tried": "2026-12-07"
+ },
+ {
+  "key": "c0849",
+  "title": "2027 第一屆台灣設計與插畫競賽展",
+  "deadline": null,
+  "urls": [
+   {
+    "url": "https://bhuntr.com/tw/competitions/dtpa17sh7qhjdpgtm7",
+    "role": "announcement",
+    "name": "獎金獵人 競賽平台"
+   }
+  ],
+  "seen_in": "discover",
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "status": "done",
+  "attempts": 1,
+  "record": "2027-taiwan-design-illustration-awards",
+  "note": "single, checked",
+  "tried": "2026-12-07",
+  "second": {
+   "attempts": 1,
+   "tried": "2026-12-07",
+   "note": "dual"
+  }
+ },
+ {
+  "key": "c0850",
+  "title": "2027成功台語講智識競賽",
+  "deadline": null,
+  "urls": [
+   {
+    "url": "https://bhuntr.com/tw/competitions/nkppjiembel3enrk7g",
+    "role": "announcement",
+    "name": "獎金獵人 競賽平台"
+   }
+  ],
+  "seen_in": "discover",
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "status": "done",
+  "attempts": 1,
+  "record": "2027-ncku-taigi-knowledge-talk",
+  "note": "single, checked",
+  "tried": "2026-12-07",
+  "second": {
+   "attempts": 1,
+   "tried": "2026-12-07",
+   "note": "dual"
+  }
+ },
+ {
+  "key": "c0851",
+  "title": "JUMP STAR 跳繩創意舞蹈大賽",
+  "deadline": null,
+  "seen_in": "set aside",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-07",
+  "record": "2027-gcma-jump-star-dance-2",
+  "status": "done",
+  "attempts": 1,
+  "urls": [
+   {
+    "url": "https://cdn.bountyhunter.co/file-presign/d51d8497-41b8-4bdc-a38e-39a5b07ca83e.pdf?dl=JUMP_STAR_%E5%A0%B1%E5%90%8D%E5%90%8D%E5%86%8A%E8%88%87%E9%80%90%E4%BA%BA%E5%90%8C%E6%84%8F%E6%96%87%E4%BB%B6.pdf",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://cdn.bountyhunter.co/file-presign/d6c69e42-f929-4f54-81ba-b3d60f3834de.pdf?dl=JUMP_STAR_%E5%85%AC%E9%96%8B%E7%AB%B6%E8%B3%BD%E8%BE%A6%E6%B3%95.pdf",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://docs.google.com/forms/d/e/1FAIpQLSeETLnTEas7Kng7AditWRMFEpw9lbr5XjgwyLBEgjBWEADeqg/viewform",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://bhuntr.com/tw/competitions/g9yvcl0c3dhuosizaq",
+    "role": "announcement",
+    "name": "獎金獵人 競賽平台"
+   }
+  ],
+  "note": "joined 2027-gcma-jump-star-dance-2; its reading kept (checked)",
+  "tried": "2026-12-07",
+  "joined": true
  }
 ]

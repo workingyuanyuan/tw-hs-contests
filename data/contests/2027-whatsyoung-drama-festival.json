@@ -1,0 +1,348 @@
+{
+  "schema": 1,
+  "id": "2027-whatsyoung-drama-festival",
+  "title": "第廿七屆花樣年華全國青少年戲劇節",
+  "edition": "第 27 屆",
+  "summary": "高中生 6 人以上可跨校組隊，以「時間」為主題創作原創戲劇，入選 10 組受培訓後登台演出。",
+  "organizers": [
+    {
+      "name": "青少年表演藝術聯盟",
+      "role": "主辦"
+    },
+    {
+      "name": "臺北市政府青年局",
+      "role": "協辦"
+    }
+  ],
+  "categories": [
+    "表演藝術"
+  ],
+  "eligibility": {
+    "levels": [
+      "高中"
+    ],
+    "division": "hs_only",
+    "regions": [
+      "全國"
+    ],
+    "nomination": "none",
+    "team_min": 6,
+    "team_max": null,
+    "teacher": "unknown",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://reurl.cc/90jAMj",
+        "quote": "不限國籍之年滿15歲~未滿19歲高中生"
+      },
+      {
+        "url": "https://reurl.cc/90jAMj",
+        "quote": "可跨校組隊，每團須至少6位(含)以上成員"
+      },
+      {
+        "url": "https://reurl.cc/90jAMj",
+        "quote": "填表上傳：前往【Google 線上報名表單】（點擊下方連結），填寫團隊資料並上傳上述檔案。"
+      }
+    ]
+  },
+  "dates": [
+    {
+      "kind": "registration_deadline",
+      "label": "線上報名截止",
+      "date": "2027-01-03",
+      "time": "23:59",
+      "original": "2026/11/16 (一) 20:00 ~ 2027/01/03 (日) 23:59",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://reurl.cc/90jAMj",
+          "quote": "2026/11/16 (一) 20:00 ~ 2027/01/03 (日) 23:59 (UTC+8)"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "實體說明會（國立臺灣藝術教育館南海劇場）",
+      "date": "2026-12-05",
+      "time": "14:00",
+      "original": "2026/12/05 (六) 14:00-16:30 (13:30開始報到)",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://reurl.cc/90jAMj",
+          "quote": "活動時間｜2026/12/05 (六) 14:00-16:30 (13:30開始報到)"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "以電子郵件寄送面談通知",
+      "date": "2027-01-05",
+      "time": null,
+      "original": "2027/1/05(二)",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://drive.google.com/file/d/1QBgf9sDUO1GIDq3oiHUQ2jsIWn4gVIYO/view?usp=drive_link",
+          "quote": "2027/1/05(二) 寄送 面談通知"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "線上面談（2027-01-09 起）",
+      "date": "2027-01-10",
+      "time": null,
+      "original": "2027/1/9(六)-2027/1/10(日)",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://drive.google.com/file/d/1QBgf9sDUO1GIDq3oiHUQ2jsIWn4gVIYO/view?usp=drive_link",
+          "quote": "2027/1/9(六)-2027/1/10(日) 線上面談"
+        }
+      ]
+    },
+    {
+      "kind": "shortlist_announcement",
+      "label": "以電子郵件通知入選",
+      "date": "2027-01-13",
+      "time": null,
+      "original": "2027/1/13(三)",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://drive.google.com/file/d/1QBgf9sDUO1GIDq3oiHUQ2jsIWn4gVIYO/view?usp=drive_link",
+          "quote": "2027/1/13(三) 通知入選 以電子郵件寄送入選通知"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "入選團隊回覆參與意願截止",
+      "date": "2027-01-15",
+      "time": null,
+      "original": "1/15(五)前",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://drive.google.com/file/d/1QBgf9sDUO1GIDq3oiHUQ2jsIWn4gVIYO/view?usp=drive_link",
+          "quote": "2027/1/13(三) 通知入選 以電子郵件寄送入選通知，團隊 需於1/15(五)前回覆參與意願"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "入選團隊繳交保證金截止",
+      "date": "2027-01-22",
+      "time": null,
+      "original": "2027/1/16(六)-2027/1/22(五)",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://drive.google.com/file/d/1QBgf9sDUO1GIDq3oiHUQ2jsIWn4gVIYO/view?usp=drive_link",
+          "quote": "2027/1/16(六)-2027/1/22(五) 繳交 保證金"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "入選團隊劇本共創工作坊開始（至 2027-01-29）",
+      "date": "2027-01-28",
+      "time": null,
+      "original": "2027年01月28日 星期四 至 2027年01月29日 星期五",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://reurl.cc/90jAMj",
+          "quote": "活動時間｜2027年01月28日 星期四 至 2027年01月29日 星期五"
+        }
+      ]
+    },
+    {
+      "kind": "submission_deadline",
+      "label": "入選團隊肖像權及法定代理人同意書紙本正本送達截止",
+      "date": "2027-01-30",
+      "time": null,
+      "original": "2027/01/30(六)前",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://reurl.cc/90jAMj",
+          "quote": "於2027/01/30(六)前將正本以掛號方式郵寄或親送至青藝盟"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "入選團隊階段性展演",
+      "date": "2027-04-17",
+      "time": null,
+      "original": "2027年04月17日 星期六",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://reurl.cc/90jAMj",
+          "quote": "活動時間｜2027年04月17日 星期六"
+        }
+      ]
+    },
+    {
+      "kind": "final_event",
+      "label": "決賽演出開始（各團演出日期不同，07-07 至 07-11 及 07-14 至 07-18）",
+      "date": "2027-07-07",
+      "time": null,
+      "original": "2027年07月07日 星期三 至 07月11日 星期日、2027年07月14日 星期三 至 07月18日 星期日",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://reurl.cc/90jAMj",
+          "quote": "活動時間｜2027年07月07日 星期三 至 07月11日 星期日、2027年07月14日 星期三 至 07月18日 星期日"
+        }
+      ]
+    },
+    {
+      "kind": "result_announcement",
+      "label": "頒獎典禮",
+      "date": "2027-07-24",
+      "time": null,
+      "original": "2027年07月24日 星期六",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://reurl.cc/90jAMj",
+          "quote": "活動時間｜2027年07月24日 星期六"
+        }
+      ]
+    }
+  ],
+  "deliverables": [
+    {
+      "stage": "報名",
+      "what": "團隊企畫書（限公版架構）、每位團員的肖像權同意書、未滿 18 歲者的法定代理人同意書",
+      "how": "online"
+    },
+    {
+      "stage": "線上面談",
+      "what": "以 Google Meet 面談 30 分鐘，7 成以上團員參與，準備約 5 分鐘團隊介紹",
+      "how": "online"
+    },
+    {
+      "stage": "入選後",
+      "what": "親筆簽名的肖像權同意書及法定代理人同意書正本，掛號郵寄或親送",
+      "how": "mail"
+    },
+    {
+      "stage": "階段性展演",
+      "what": "60 分鐘原創劇本的 1/2 內容，並演出劇本內約 10 至 12 分鐘段落",
+      "how": "onsite"
+    },
+    {
+      "stage": "決賽演出",
+      "what": "完整演出 60 分鐘原創劇本",
+      "how": "onsite"
+    }
+  ],
+  "attendance": {
+    "value": "finalists",
+    "where": "國立臺灣藝術教育館南海劇場（臺北市中正區南海路47號）",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://drive.google.com/file/d/1QBgf9sDUO1GIDq3oiHUQ2jsIWn4gVIYO/view?usp=drive_link",
+        "quote": "每團正式登台，完整演出60分鐘原創劇本。"
+      },
+      {
+        "url": "https://reurl.cc/90jAMj",
+        "quote": "活動地點｜國立臺灣藝術教育館 南海劇場（臺北市中正區南海路47號）"
+      }
+    ]
+  },
+  "fee": {
+    "value": "deposit",
+    "amount": "報名免費；正式入選的 10 組團隊每團繳交保證金 6,000 元，完成課程出席要求後全額退還",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://drive.google.com/file/d/1QBgf9sDUO1GIDq3oiHUQ2jsIWn4gVIYO/view?usp=drive_link",
+        "quote": "報名時不須繳交任何費用"
+      },
+      {
+        "url": "https://drive.google.com/file/d/1QBgf9sDUO1GIDq3oiHUQ2jsIWn4gVIYO/view?usp=drive_link",
+        "quote": "正式入選之10組團隊須於確認參與後繳交6,000元"
+      },
+      {
+        "url": "https://drive.google.com/file/d/1QBgf9sDUO1GIDq3oiHUQ2jsIWn4gVIYO/view?usp=drive_link",
+        "quote": "完成課程出席要求並符合相關規定後，保證金將全額 退還團隊。"
+      }
+    ]
+  },
+  "prizes": {
+    "text": "頒獎典禮頒發 20 個獎項：最佳造型、最佳燈光、最佳音樂、最佳舞台、最佳女主角、最佳男主角、最佳女配角、最佳男配角、創意劇本、最佳劇本、最佳導演、最佳舞台監督、最佳宣傳、最佳行政團隊、花樣人氣獎、網路人氣獎、最佳技術團隊、最佳表演團隊、全國第一、評審團特別大獎。入圍或得獎團隊可申請電子檔證明書。",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://drive.google.com/file/d/1QBgf9sDUO1GIDq3oiHUQ2jsIWn4gVIYO/view?usp=drive_link",
+        "quote": "頒發20個獎項，給予團隊肯定。"
+      },
+      {
+        "url": "https://drive.google.com/file/d/1QBgf9sDUO1GIDq3oiHUQ2jsIWn4gVIYO/view?usp=drive_link",
+        "quote": "最佳造型 最佳燈光 最佳音樂 最佳舞台 最佳女主角 最佳男主角 最佳女配角 最佳男配角 創意劇本 最佳劇本 最佳導演 最佳舞台監督"
+      },
+      {
+        "url": "https://drive.google.com/file/d/1QBgf9sDUO1GIDq3oiHUQ2jsIWn4gVIYO/view?usp=drive_link",
+        "quote": "最佳宣傳 最佳行政團隊 花樣人氣獎 網路人氣獎 最佳技術團隊 最佳表演團隊 全國第一 評審團特別大獎"
+      },
+      {
+        "url": "https://drive.google.com/file/d/1QBgf9sDUO1GIDq3oiHUQ2jsIWn4gVIYO/view?usp=drive_link",
+        "quote": "青藝盟僅提供電子檔證明書，不另行核發紙本證明。"
+      },
+      {
+        "url": "https://drive.google.com/file/d/1QBgf9sDUO1GIDq3oiHUQ2jsIWn4gVIYO/view?usp=drive_link",
+        "quote": "本證明僅限第廿七屆花樣戲劇節入圍或得獎之團隊申請，"
+      }
+    ]
+  },
+  "ai_policy": {
+    "value": "not_mentioned",
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://drive.google.com/file/d/1QBgf9sDUO1GIDq3oiHUQ2jsIWn4gVIYO/view?usp=drive_link"
+      },
+      {
+        "url": "https://reurl.cc/90jAMj"
+      }
+    ]
+  },
+  "links": {
+    "official": "https://reurl.cc/90jAMj",
+    "rules": [
+      {
+        "title": "第廿七屆花樣戲劇節《時間》報名簡章",
+        "url": "https://drive.google.com/file/d/1QBgf9sDUO1GIDq3oiHUQ2jsIWn4gVIYO/view?usp=drive_link"
+      }
+    ],
+    "registration": "https://docs.google.com/forms/d/e/1FAIpQLScklpoWpBstjvH5Tx4lVGMYioSkQotgmEEBqpzxjY2eagtC4w/viewform?usp=header"
+  },
+  "found_via": [
+    {
+      "name": "高師大附中 校外競賽與活動",
+      "url": "https://www.nknush.kh.edu.tw/announcement/24215/%e9%9d%92%e5%b0%91%e5%b9%b4%e8%a1%a8%e6%bc%94%e8%97%9d%e8%a1%93%e8%81%af%e7%9b%9f%e8%be%a6%e7%90%86%e3%80%8c%e7%ac%ac%e5%bb%bf%e4%b8%83%e5%b1%86%e8%8a%b1%e6%a8%a3%e5%b9%b4%e8%8f%af%e5%85%a8%e5%9c%8b/"
+    }
+  ],
+  "verification": {
+    "last_verified": "2026-12-07",
+    "method": "dual",
+    "unread": [
+      "團隊企畫書範本"
+    ],
+    "note": null,
+    "readers": [
+      "claude-opus-5-5",
+      "claude-opus-5-5"
+    ]
+  },
+  "first_seen": "2026-12-07",
+  "updated": "2026-12-07",
+  "conflict": "報名 DM 寫階段性展演與專業培訓課程在臺北市青年局，報名頁面與報名簡章寫這兩項的場地待定。"
+}

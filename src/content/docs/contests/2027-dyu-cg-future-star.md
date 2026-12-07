@@ -3,7 +3,7 @@ title: "2027葉總繪盃全國高中職電腦繪圖競賽之未來之星"
 description: "高中職學生個人以主題不限的電腦繪圖（CG 插畫）原創作品參賽。"
 appliesTo: "2027 這一屆"
 caveat: "日期與時間都是臺灣時間。"
-lastVerified: 2026-12-02
+lastVerified: 2026-12-07
 kind: "contest"
 deadline: "2027-03-18"
 sources:

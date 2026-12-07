@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "id": "2026-thu-smart-sustainability",
-  "title": "2026智慧永續循環技術論文暨專題競賽",
+  "title": "2026智慧永續循環技術研討會暨專題競賽",
   "edition": "2026",
-  "summary": "大專與高中職學生1至5人組隊，以智慧永續相關專題投稿短文，入選者到東海大學發表。",
+  "summary": "高中職及大專學生 1 至 5 人組隊，以運用智慧科技解決永續發展問題的專題研究參賽。",
   "organizers": [
     {
       "name": "東海大學工學院",
@@ -11,9 +11,9 @@
     }
   ],
   "categories": [
+    "農業與環境",
     "工程與製造",
-    "資訊與 AI",
-    "農業與環境"
+    "資訊與 AI"
   ],
   "eligibility": {
     "levels": [
@@ -51,8 +51,8 @@
   },
   "dates": [
     {
-      "kind": "submission_deadline",
-      "label": "報名及短文投稿截止",
+      "kind": "registration_deadline",
+      "label": "報名暨短文投稿截止",
       "date": "2026-11-22",
       "time": null,
       "original": "2026/11/22",
@@ -83,8 +83,8 @@
       ]
     },
     {
-      "kind": "registration_deadline",
-      "label": "入選團隊與會者當日活動報名截止",
+      "kind": "other",
+      "label": "入選團隊當日活動報名截止",
       "date": "2026-12-04",
       "time": null,
       "original": "2026/12/04",
@@ -93,24 +93,20 @@
         {
           "url": "https://enger.thu.edu.tw/info-on-home-page/2026%e6%99%ba%e6%85%a7%e6%b0%b8%e7%ba%8c%e5%be%aa%e7%92%b0%e6%8a%80%e8%a1%93%e7%a0%94%e8%a8%8e%e6%9c%83%e6%9a%a8%e5%b0%88%e9%a1%8c%e7%ab%b6%e8%b3%bd/",
           "quote": "當日活動報名截止：2026/12/04"
-        },
-        {
-          "url": "https://enger.thu.edu.tw/info-on-home-page/2026%e6%99%ba%e6%85%a7%e6%b0%b8%e7%ba%8c%e5%be%aa%e7%92%b0%e6%8a%80%e8%a1%93%e7%a0%94%e8%a8%8e%e6%9c%83%e6%9a%a8%e5%b0%88%e9%a1%8c%e7%ab%b6%e8%b3%bd/",
-          "quote": "請當日要參與的與會者每個人各自填寫報名表：當日活動報名表(12/4截止報名)"
         }
       ]
     },
     {
       "kind": "final_event",
-      "label": "決賽暨頒獎",
+      "label": "專題競賽決賽暨頒獎（東海大學人文大樓茂榜廳）",
       "date": "2026-12-12",
       "time": null,
-      "original": "2026/12/12",
+      "original": "2026/12/12（六）",
       "basis": "quote",
       "evidence": [
         {
           "url": "https://enger.thu.edu.tw/info-on-home-page/2026%e6%99%ba%e6%85%a7%e6%b0%b8%e7%ba%8c%e5%be%aa%e7%92%b0%e6%8a%80%e8%a1%93%e7%a0%94%e8%a8%8e%e6%9c%83%e6%9a%a8%e5%b0%88%e9%a1%8c%e7%ab%b6%e8%b3%bd/",
-          "quote": "論文發表及專題競賽決賽： 2026/12/12"
+          "quote": "日期：2026/12/12（六）"
         },
         {
           "url": "https://www.nknush.kh.edu.tw/wp-content/uploads/sites/129/2026/10/「2026智慧永續循環技術研討會暨專題競賽」競賽資訊.pdf",
@@ -121,24 +117,24 @@
   ],
   "deliverables": [
     {
-      "stage": "投稿",
-      "what": "5 頁內 PDF 短文（研究背景與動機、欲解決的問題、主要方法、實驗結果），報名時選口頭發表組或海報展演組",
+      "stage": "報名／初審",
+      "what": "5 頁內 PDF 短文（延伸摘要），說明研究背景與動機、欲解決的問題、主要方法及實驗結果",
       "how": "online"
     },
     {
-      "stage": "決賽（入選口頭發表組）",
-      "what": "10 分鐘口頭簡報與 2 分鐘評選委員提問，自備 PowerPoint",
+      "stage": "決賽（口頭發表組）",
+      "what": "PowerPoint 簡報 10 分鐘及評選委員提問 2 分鐘",
       "how": "onsite"
     },
     {
-      "stage": "決賽（入選海報展演組）",
-      "what": "A1 直式海報自行輸出張貼，並派員現場解說",
+      "stage": "決賽（海報展演組）",
+      "what": "A1 直式海報張貼及現場解說",
       "how": "onsite"
     }
   ],
   "attendance": {
     "value": "finalists",
-    "where": "東海大學茂榜廳",
+    "where": "東海大學人文大樓茂榜廳",
     "basis": "quote",
     "evidence": [
       {
@@ -151,7 +147,7 @@
       },
       {
         "url": "https://enger.thu.edu.tw/info-on-home-page/2026%e6%99%ba%e6%85%a7%e6%b0%b8%e7%ba%8c%e5%be%aa%e7%92%b0%e6%8a%80%e8%a1%93%e7%a0%94%e8%a8%8e%e6%9c%83%e6%9a%a8%e5%b0%88%e9%a1%8c%e7%ab%b6%e8%b3%bd/",
-        "quote": "會議地點：東海大學茂榜廳"
+        "quote": "地點：東海大學人文大樓茂榜廳"
       }
     ]
   },
@@ -169,7 +165,7 @@
     ]
   },
   "prizes": {
-    "text": "口頭發表組（大專組、高中職組分別評選）：金獎 1 名 10,000 元、銀獎 1 名 8,000 元、銅獎 1 名 5,000 元、優選 2 名各 2,000 元、佳作若干名，每位隊員獎狀 1 紙。海報展演組只頒獎狀，無獎金。",
+    "text": "口頭發表組大專組、高中職組分別評選：金獎 1 名新台幣 10,000 元、銀獎 1 名 8,000 元、銅獎 1 名 5,000 元、優選 2 名各 2,000 元，均附獎狀；佳作若干名獎狀。海報展演組大專組、高中組分別頒優選 2 名、佳作 3 名獎狀，無獎金。",
     "basis": "quote",
     "evidence": [
       {
@@ -177,24 +173,24 @@
         "quote": "口頭發表組（大專組、高中職組分別評選頒發）："
       },
       {
-        "url": "https://www.nknush.kh.edu.tw/wp-content/uploads/sites/129/2026/10/「2026智慧永續循環技術研討會暨專題競賽」競賽資訊.pdf",
-        "quote": "(一)金獎頒發獎金新臺幣10,000 元及每位隊員獎狀1紙。"
+        "url": "https://enger.thu.edu.tw/info-on-home-page/2026%e6%99%ba%e6%85%a7%e6%b0%b8%e7%ba%8c%e5%be%aa%e7%92%b0%e6%8a%80%e8%a1%93%e7%a0%94%e8%a8%8e%e6%9c%83%e6%9a%a8%e5%b0%88%e9%a1%8c%e7%ab%b6%e8%b3%bd/",
+        "quote": "金獎：1名，新台幣10,000元，獎狀乙紙"
       },
       {
-        "url": "https://www.nknush.kh.edu.tw/wp-content/uploads/sites/129/2026/10/「2026智慧永續循環技術研討會暨專題競賽」競賽資訊.pdf",
-        "quote": "(二)銀獎頒發獎金新臺幣8,000 元及每位隊員獎狀1紙。"
+        "url": "https://enger.thu.edu.tw/info-on-home-page/2026%e6%99%ba%e6%85%a7%e6%b0%b8%e7%ba%8c%e5%be%aa%e7%92%b0%e6%8a%80%e8%a1%93%e7%a0%94%e8%a8%8e%e6%9c%83%e6%9a%a8%e5%b0%88%e9%a1%8c%e7%ab%b6%e8%b3%bd/",
+        "quote": "銀獎：1名，新台幣8,000元，獎狀乙紙"
       },
       {
-        "url": "https://www.nknush.kh.edu.tw/wp-content/uploads/sites/129/2026/10/「2026智慧永續循環技術研討會暨專題競賽」競賽資訊.pdf",
-        "quote": "(三)銅獎頒發獎金新臺幣5,000 元及每位隊員獎狀1紙。"
+        "url": "https://enger.thu.edu.tw/info-on-home-page/2026%e6%99%ba%e6%85%a7%e6%b0%b8%e7%ba%8c%e5%be%aa%e7%92%b0%e6%8a%80%e8%a1%93%e7%a0%94%e8%a8%8e%e6%9c%83%e6%9a%a8%e5%b0%88%e9%a1%8c%e7%ab%b6%e8%b3%bd/",
+        "quote": "銅獎：1名，新台幣5,000元，獎狀乙紙"
       },
       {
-        "url": "https://www.nknush.kh.edu.tw/wp-content/uploads/sites/129/2026/10/「2026智慧永續循環技術研討會暨專題競賽」競賽資訊.pdf",
-        "quote": "(四)優選二名頒發新臺幣2,000元及每位隊員獎狀1紙。"
+        "url": "https://enger.thu.edu.tw/info-on-home-page/2026%e6%99%ba%e6%85%a7%e6%b0%b8%e7%ba%8c%e5%be%aa%e7%92%b0%e6%8a%80%e8%a1%93%e7%a0%94%e8%a8%8e%e6%9c%83%e6%9a%a8%e5%b0%88%e9%a1%8c%e7%ab%b6%e8%b3%bd/",
+        "quote": "優選：2名，各新台幣2,000元，獎狀乙紙"
       },
       {
-        "url": "https://www.nknush.kh.edu.tw/wp-content/uploads/sites/129/2026/10/「2026智慧永續循環技術研討會暨專題競賽」競賽資訊.pdf",
-        "quote": "(五)佳作每位隊員獎狀1紙。"
+        "url": "https://enger.thu.edu.tw/info-on-home-page/2026%e6%99%ba%e6%85%a7%e6%b0%b8%e7%ba%8c%e5%be%aa%e7%92%b0%e6%8a%80%e8%a1%93%e7%a0%94%e8%a8%8e%e6%9c%83%e6%9a%a8%e5%b0%88%e9%a1%8c%e7%ab%b6%e8%b3%bd/",
+        "quote": "佳作：若干名，獎狀乙紙"
       },
       {
         "url": "https://enger.thu.edu.tw/info-on-home-page/2026%e6%99%ba%e6%85%a7%e6%b0%b8%e7%ba%8c%e5%be%aa%e7%92%b0%e6%8a%80%e8%a1%93%e7%a0%94%e8%a8%8e%e6%9c%83%e6%9a%a8%e5%b0%88%e9%a1%8c%e7%ab%b6%e8%b3%bd/",
@@ -225,6 +221,10 @@
     "registration": "https://forms.gle/qmqabiSE6hfRKnoy6"
   },
   "found_via": [
+    {
+      "name": "enger.thu.edu.tw",
+      "url": "https://enger.thu.edu.tw/wp-content/uploads/論文延伸摘要撰寫格式.docx"
+    },
     {
       "name": "enger.thu.edu.tw",
       "url": "https://enger.thu.edu.tw/info-on-home-page/2026%e6%99%ba%e6%85%a7%e6%b0%b8%e7%ba%8c%e5%be%aa%e7%92%b0%e6%8a%80%e8%a1%93%e7%a0%94%e8%a8%8e%e6%9c%83%e6%9a%a8%e5%b0%88%e9%a1%8c%e7%ab%b6%e8%b3%bd/"
@@ -271,18 +271,15 @@
     }
   ],
   "verification": {
-    "last_verified": "2026-12-02",
-    "method": "disputed",
-    "unread": [
-      "論文延伸摘要撰寫格式（docx）"
-    ],
-    "note": "兩次讀取的關鍵事實不一致：截止日：2026-12-04 對 2026-11-22",
+    "last_verified": "2026-12-07",
+    "method": "single",
+    "unread": [],
+    "note": null,
     "readers": [
-      "claude-opus-5-5",
       "claude-opus-5-5"
     ]
   },
   "first_seen": "2026-11-16",
-  "updated": "2026-12-01",
-  "conflict": "東海大學工學院競賽頁的重要日程列初審結果通知為 2026/11/27，同頁入選公告標示為 11/30 公告。同頁海報展演組獎項寫優選2名、佳作3名，海報注意事項則寫選出前三名及佳作數名。"
+  "updated": "2026-12-07",
+  "conflict": "東海大學工學院競賽網頁的「獎項及獎金」寫海報展演組各組頒優選2名、佳作3名，同頁「海報展演組 注意事項」則寫審查委員評比選出前三名及佳作數名，給予獎狀。"
 }

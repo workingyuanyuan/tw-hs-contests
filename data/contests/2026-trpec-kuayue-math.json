@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "id": "2026-trpec-kuayue-math",
-  "title": "2027第3屆跨越盃全國數學能力競賽",
-  "edition": "第 3 屆",
-  "summary": "國小至高中學生（含學測重考生）個人報名，在線上監考下作答數學能力測驗，依總分排名。",
+  "title": "2027第3屆跨越盃 全國數學能力競賽",
+  "edition": "第3屆",
+  "summary": "國小至高中（職）學生個人報名，在線上監考下參加數學能力測驗。",
   "organizers": [
     {
       "name": "臺灣探究與實作教育學會",
@@ -32,7 +32,7 @@
     "evidence": [
       {
         "url": "https://www.cksh.tp.edu.tw/wp-content/uploads/doc/cg214/2027 第3屆跨越盃數學競賽簡章.pdf",
-        "quote": "凡全國公私立國民小學、國民中學、高級中等學校（普通高中、綜合高中、技術型高中）在學學生，以及高中畢業之學測重考生，均可依規定報名參加本競賽。"
+        "quote": "凡全國公私立國民小學、國民中學、高級中等學校（普 \n 通高中、綜合高中、技術型高中）在學學生，以及 \n 高中畢業之學測重考生，均可依規定報名參加本競賽。"
       },
       {
         "url": "https://www.cksh.tp.edu.tw/wp-content/uploads/doc/cg214/2027 第3屆跨越盃數學競賽簡章.pdf",
@@ -47,8 +47,8 @@
         "quote": "採學生個人網路報名方式，不需由學校統一辦理報名作業。"
       },
       {
-        "url": "http://trpec.com.tw/view-reg.php?id=37",
-        "quote": "[報名個人資訊請填寫考生姓名，勿填寫家長、指導老師姓名]"
+        "url": "https://www.cksh.tp.edu.tw/wp-content/uploads/doc/cg214/2027 第3屆跨越盃數學競賽簡章.pdf",
+        "quote": "報名資料請填寫考生本人資訊，不得填寫家長、監護人或指導老師姓名。"
       }
     ]
   },
@@ -58,31 +58,27 @@
       "label": "網路報名及繳費截止",
       "date": "2026-12-31",
       "time": null,
-      "original": "115 年12 月31 日(四)",
+      "original": "115年12月31日(星期四)",
       "basis": "quote",
       "evidence": [
         {
-          "url": "https://www.cksh.tp.edu.tw/wp-content/uploads/doc/cg214/2027 第3屆跨越盃數學競賽簡章.pdf",
-          "quote": "二、報名日期：即日起～115 年12 月31 日(四)"
+          "url": "http://trpec.com.tw/view-reg.php?id=37",
+          "quote": "報名開始：即日起~ 115年12月31日(星期四)截止。"
         },
         {
           "url": "https://www.cksh.tp.edu.tw/wp-content/uploads/doc/cg214/2027 第3屆跨越盃數學競賽簡章.pdf",
-          "quote": "進行繳費(繳費期限最晚為115 年12 月31 日晚上12 點)→完成報名。"
+          "quote": "二、報名日期：即日起～115 年12 月31 日(四)"
         }
       ]
     },
     {
       "kind": "final_event",
-      "label": "線上監考競賽",
+      "label": "線上競賽",
       "date": "2027-01-10",
       "time": "09:00",
-      "original": "116 年1 月10 日（日）",
+      "original": "116年01月10日（星期日)上午9：00至11：00（國小組到10：30）",
       "basis": "quote",
       "evidence": [
-        {
-          "url": "https://www.cksh.tp.edu.tw/wp-content/uploads/doc/cg214/2027 第3屆跨越盃數學競賽簡章.pdf",
-          "quote": "三、競賽日期：116 年1 月10 日（日）"
-        },
         {
           "url": "http://trpec.com.tw/view-reg.php?id=37",
           "quote": "競賽日期：116年01月10日（星期日)上午9：00至11：00（國小組到10：30）"
@@ -91,16 +87,12 @@
     },
     {
       "kind": "result_announcement",
-      "label": "公布前 10 位獲獎名單",
+      "label": "公布競賽前10位獲獎名單",
       "date": "2027-01-22",
       "time": null,
-      "original": "116/1/22(日)",
+      "original": "116年01月22日",
       "basis": "quote",
       "evidence": [
-        {
-          "url": "https://www.cksh.tp.edu.tw/wp-content/uploads/doc/cg214/2027 第3屆跨越盃數學競賽簡章.pdf",
-          "quote": "成績公布：將在116/1/22(日)於競賽官網公布前10 位獲獎名單。"
-        },
         {
           "url": "http://trpec.com.tw/view-reg.php?id=37",
           "quote": "將於116年01月22日公布競賽前10位獲獎名單。"
@@ -110,13 +102,13 @@
   ],
   "deliverables": [
     {
-      "stage": "設備測試",
-      "what": "報名成功後依測試連結完成測試流程，確認設備及系統",
+      "stage": "賽前",
+      "what": "以應試設備完成測試流程，確認設備及系統運作正常",
       "how": "online"
     },
     {
       "stage": "競賽",
-      "what": "國小組 40 題選擇題（90 分鐘）；國中組 40 題選擇題、高中組 40 題單複選題（各 120 分鐘），閉卷並全程開啟攝影機",
+      "what": "閉卷作答 40 題（國小、國中組選擇題，高中組單複選題），國小組 90 分鐘、國中與高中組 120 分鐘，全程開啟攝影機",
       "how": "online"
     }
   ],
@@ -179,36 +171,35 @@
         "quote": "參賽證書：未得以上獎項者。"
       },
       {
-        "url": "https://www.cksh.tp.edu.tw/wp-content/uploads/doc/cg214/2027 第3屆跨越盃數學競賽簡章.pdf",
+        "url": "http://trpec.com.tw/view-reg.php?id=37",
         "quote": "以上獎狀均為精美紙本，由主辦單位印製並寄發，印製費用及郵資由主辦單位負擔。"
       }
     ]
   },
   "ai_policy": {
-    "value": "banned",
-    "basis": "quote",
-    "evidence": [
-      {
-        "url": "https://www.cksh.tp.edu.tw/wp-content/uploads/doc/cg214/2027 第3屆跨越盃數學競賽簡章.pdf",
-        "quote": "本競賽為閉卷測驗，不得查閱書籍、講義、網路資料或任何電子資訊。"
-      },
-      {
-        "url": "https://www.cksh.tp.edu.tw/wp-content/uploads/doc/cg214/2027 第3屆跨越盃數學競賽簡章.pdf",
-        "quote": "3. 考生不得使用第二螢幕或其他電子輔助設備。"
-      }
-    ]
+    "value": "unknown",
+    "basis": "unread",
+    "evidence": []
   },
   "links": {
-    "official": "http://trpec.com.tw/view-reg.php?id=37",
+    "official": "https://trpec.com.tw/view-reg.php?id=37",
     "rules": [
       {
-        "title": "2027 第3屆跨越盃數學競賽簡章",
+        "title": "2027 第3屆跨越盃數學競賽簡章（PDF，學會網站）",
+        "url": "https://trpec.com.tw/upload/files/20260805_075224.pdf"
+      },
+      {
+        "title": "2027 第3屆跨越盃數學競賽簡章（PDF，成功高中轉知）",
         "url": "https://www.cksh.tp.edu.tw/wp-content/uploads/doc/cg214/2027 第3屆跨越盃數學競賽簡章.pdf"
       }
     ],
-    "registration": "http://trpec.com.tw/sign-up.php?id=37"
+    "registration": "https://trpec.com.tw/sign-up.php?id=37"
   },
   "found_via": [
+    {
+      "name": "trpec.com.tw",
+      "url": "http://trpec.com.tw/sign-up.php?id=37"
+    },
     {
       "name": "trpec.com.tw",
       "url": "http://trpec.com.tw"
@@ -219,15 +210,16 @@
     }
   ],
   "verification": {
-    "last_verified": "2026-12-02",
+    "last_verified": "2026-12-07",
     "method": "dual",
     "unread": [],
-    "note": null,
+    "note": "兩次讀取不一致，未列出：AI 規定：not_mentioned 對 banned",
     "readers": [
       "claude-opus-5-5",
       "claude-opus-5-5"
     ]
   },
   "first_seen": "2026-11-24",
-  "updated": "2026-12-01"
+  "updated": "2026-12-07",
+  "conflict": "簡章與學會活動頁將普通高中、綜合高中及技術型高中學生同列高中組；學會報名頁的報名組別則把高中組（含大學重考生）與高職組分列兩組。"
 }

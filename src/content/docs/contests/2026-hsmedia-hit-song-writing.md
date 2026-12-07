@@ -3,7 +3,7 @@ title: "第十四屆「夯歌妙曲」2026年華語台語英語日語流行音�
 description: "詞曲創作者以華語、台語、英語或日語創作流行歌曲，投稿作詞作曲並含伴奏及演唱的整首歌曲。"
 appliesTo: "第十四屆 這一屆"
 caveat: "高中職學生與大專生或社會人士同組評比。"
-lastVerified: 2026-12-02
+lastVerified: 2026-12-07
 kind: "contest"
 deadline: "2026-12-31"
 sources:

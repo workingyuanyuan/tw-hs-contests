@@ -3,7 +3,7 @@ title: "第一屆仲海獅子盃全國書法比賽"
 description: "國小學生至社會人士依身分及學籍分六組，每人以一件親筆書寫的書法作品參賽。"
 appliesTo: "第一屆 這一屆"
 caveat: "報名已於 2026-11-26 截止。"
-lastVerified: 2026-12-02
+lastVerified: 2026-12-07
 kind: "contest"
 deadline: "2026-11-26"
 sources:

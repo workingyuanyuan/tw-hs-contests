@@ -3,7 +3,7 @@ title: "銘傳文藝獎高中職中文散文競賽"
 description: "全國高中職及五專前三年學生，個人撰寫一篇主題不限的中文散文參賽。"
 appliesTo: "第 38 屆 這一屆"
 caveat: "日期與時間都是臺灣時間。"
-lastVerified: 2026-12-02
+lastVerified: 2026-12-07
 kind: "contest"
 deadline: "2027-01-22"
 sources:
