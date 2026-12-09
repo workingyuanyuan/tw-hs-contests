@@ -3,7 +3,7 @@ title: "磺溪文學第35輯―彰化縣作家作品集"
 description: "與彰化縣有淵源或書寫彰化風土民情的作者，投稿未結集出版的現代文學或傳統詩作品集書稿。"
 appliesTo: "第35輯 這一屆"
 caveat: "高中職學生與大專生或社會人士同組評比。"
-lastVerified: 2026-12-07
+lastVerified: 2026-12-09
 kind: "contest"
 deadline: "2027-02-15"
 sources:

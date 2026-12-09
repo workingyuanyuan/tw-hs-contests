@@ -3,7 +3,7 @@ title: "砂城文學獎暨全國青春詩獎"
 description: "高中職與五專一至三年級學生投稿中文小品文、英文自創句圖文或中文新詩。"
 appliesTo: "第 28 屆 這一屆"
 caveat: "日期與時間都是臺灣時間。"
-lastVerified: 2026-12-07
+lastVerified: 2026-12-09
 kind: "contest"
 deadline: "2026-12-31"
 sources:

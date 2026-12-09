@@ -3,7 +3,7 @@ title: "智創未來：2027 Agentic AI創意設計競賽"
 description: "大專及高中職學生組隊，以生成式 AI 與 AI Agent 解決校園、醫護與生活問題的作品參賽。"
 appliesTo: "2027 這一屆"
 caveat: "日期與時間都是臺灣時間。"
-lastVerified: 2026-12-07
+lastVerified: 2026-12-09
 kind: "contest"
 deadline: "2027-03-19"
 sources:

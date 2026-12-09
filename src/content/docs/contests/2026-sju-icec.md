@@ -1,9 +1,9 @@
 ---
 title: "2026全國高中職創新創意與創業競賽"
-description: "高中職學生組隊提出樂齡生活創新方案或創意動漫角色設計，入圍者到聖約翰科技大學發表。"
+description: "高中職學生組隊就樂齡生活創新方案或創意動漫角色提出設計，繳交企畫書或簡報。"
 appliesTo: "2026 這一屆"
-caveat: "報名已於 2026-12-03 截止。"
-lastVerified: 2026-12-07
+caveat: "報名已於 2026-12-03 截止。活動簡章列各分項競賽皆設金、銀、銅獎各 1 隊與優選獎若干名；聖約翰盃匹克球邀請賽競賽規程則依報名隊數取前三至前八名，第一名 3,000 元、第二名 2,000 元、第三名 1,000 元、第 5 至 8 名 500 元。"
+lastVerified: 2026-12-09
 kind: "contest"
 deadline: "2026-12-03"
 sources:
@@ -12,19 +12,21 @@ sources:
   - title: "報名頁面"
     url: "https://forms.gle/ZKXQUQxxhBuMcqrCA"
   - title: "活動簡章"
-    url: "http://cld.sju.edu.tw/assets/2026全國高中職創新創意與創業競賽(活動簡章).pdf"
-  - title: "企畫書（樂齡生活創新方案設計）"
-    url: "http://cld.sju.edu.tw/assets/(樂齡生活創新方案設計)_2026全國高中職創新創意與創業競賽.docx"
-  - title: "企畫書（聖約翰盃匹克球邀請賽）"
-    url: "http://cld.sju.edu.tw/assets/(聖約翰盃匹克球邀請賽)_2026全國高中職創新創意與創業競賽.docx"
-  - title: "企畫書（創意動漫角色設計）"
-    url: "http://cld.sju.edu.tw/assets/(創意動漫角色設計)_2026全國高中職創新創意與創業競賽.docx"
-  - title: "轉發公告：苗栗農工 處室公告"
-    url: "https://www.mlaivs.mlc.edu.tw/ischool/public/news_view/show.php?nid=27208"
-  - title: "轉發公告：羅東高工 最新消息"
-    url: "https://www.ltivs.ilc.edu.tw/p/406-1000-5455,r12.php?Lang=zh-tw"
+    url: "http://cld.sju.edu.tw/ICEC2026/assets/2026全國高中職創新創意與創業競賽(活動簡章).pdf"
+  - title: "樂齡生活創新方案設計企畫書格式"
+    url: "http://cld.sju.edu.tw/ICEC2026/assets/(樂齡生活創新方案設計)_2026全國高中職創新創意與創業競賽.docx"
+  - title: "聖約翰盃匹克球邀請賽競賽規程"
+    url: "http://cld.sju.edu.tw/ICEC2026/assets/(聖約翰盃匹克球邀請賽)_2026全國高中職創新創意與創業競賽.docx"
+  - title: "創意動漫角色設計繳交須知"
+    url: "http://cld.sju.edu.tw/ICEC2026/assets/(創意動漫角色設計)_2026全國高中職創新創意與創業競賽.docx"
   - title: "轉發公告：三重商工 學生事務公告"
     url: "https://www.scvs.ntpc.edu.tw/p/406-1000-16076,r28.php"
+  - title: "轉發公告：cld.sju.edu.tw"
+    url: "http://cld.sju.edu.tw/assets/(創意動漫角色設計)_2026全國高中職創新創意與創業競賽.docx"
+  - title: "轉發公告：羅東高工 最新消息"
+    url: "https://www.ltivs.ilc.edu.tw/p/406-1000-5455,r12.php?Lang=zh-tw"
+  - title: "轉發公告：苗栗農工 處室公告"
+    url: "https://www.mlaivs.mlc.edu.tw/ischool/public/news_view/show.php?nid=27208"
 ---
 
 ## 重點
@@ -40,18 +42,19 @@ sources:
 
 ## 要交什麼
 
-- 報名：企畫書（依各分項競賽的格式檔）（線上繳交）
+- 報名（樂齡生活創新方案設計）：企畫書：計畫摘要、目標、顧客市場評析、創新重點、產業競爭力、財務規畫、預期效益等（線上繳交）
+- 報名（創意動漫角色設計）：PDF 簡報：設計概念、設計過程與工具應用、角色設計圖、附圖與附件（線上繳交）
 - 決選（入圍團隊）：公開現場發表（現場）
-- 聖約翰盃匹克球邀請賽（受邀學校）：男子雙打與女子雙打，預賽分組循環、決賽單敗淘汰（現場）
 
 ## 獎項
 
-各分項競賽：金獎 1 隊 3,000 元等值獎勵、銀獎 1 隊 2,000 元等值獎勵、銅獎 1 隊 1,000 元等值獎勵、優選獎若干名各 500 元等值獎勵，皆附獎狀。
+各分項競賽：金獎 1 隊 NT$3,000 元、銀獎 1 隊 NT$2,000 元、銅獎 1 隊 NT$1,000 元、優選獎若干名 NT$500 元，皆為等值獎勵並附獎狀。
 
 ## 時程
 
 | 日期 | 事項 |
 | --- | --- |
-| 2026-12-03 | 競賽線上報名截止（延後） |
+| 2026-12-03 | 競賽線上報名截止 |
 | 2026-12-07 | 初選書面審查結果通知 |
-| 2026-12-17 10:00 | 決選發表 |
+| 2026-12-10 14:00 | 聖約翰盃匹克球邀請賽領隊暨抽籤會議 |
+| 2026-12-17 10:00 | 決選發表與頒獎 |

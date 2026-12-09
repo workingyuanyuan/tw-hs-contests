@@ -3,10 +3,10 @@
   "id": "2026-lhu-2050-short-video",
   "title": "全國大專校院暨高中職「2050 永續生活願景」短影音行銷競賽",
   "edition": "2026",
-  "summary": "大專校院及高中職生 1 至 6 人組隊，運用生成式 AI 製作 30 至 60 秒永續生活短影音，線上繳交影片、15 頁簡報與 AI 紀錄。",
+  "summary": "大專校院及高中職學生個人或組隊，運用生成式 AI 創作 2050 永續生活願景主題的行銷短影音。",
   "organizers": [
     {
-      "name": "龍華科技大學 數位行銷暨跨境商務系",
+      "name": "龍華科技大學數位行銷暨跨境商務系",
       "role": "主辦"
     }
   ],
@@ -56,7 +56,7 @@
   "dates": [
     {
       "kind": "registration_deadline",
-      "label": "報名及資料上傳截止",
+      "label": "報名及資料、作品上傳截止",
       "date": "2026-11-27",
       "time": "23:59",
       "original": "2026/11/27 (五) 23:59",
@@ -64,7 +64,11 @@
       "evidence": [
         {
           "url": "https://mindnodeai.github.io/2025_K30DMCCVideoCompetition",
-          "quote": "報名及資料上傳截止\n 2026/11/27 (五)\n 23:59"
+          "quote": "報名及資料上傳截止 2026/11/27 (五) 23:59"
+        },
+        {
+          "url": "https://mindnodeai.github.io/2025_K30DMCCVideoCompetition",
+          "quote": "只要於 2026/11/27 23:59 截止前，隨時皆可登入補齊或更新所有資料、證明文件及作品檔案。"
         }
       ]
     },
@@ -78,40 +82,59 @@
       "evidence": [
         {
           "url": "https://mindnodeai.github.io/2025_K30DMCCVideoCompetition",
-          "quote": "得獎結果公告\n 2026/12/07 (一)"
+          "quote": "得獎結果公告 2026/12/07 (一)"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "獲獎隊伍寄送領獎資料截止",
+      "date": "2026-12-09",
+      "time": "12:00",
+      "original": "2026/12/09（三）中午 12:00 前",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://mindnodeai.github.io/2025_K30DMCCVideoCompetition",
+          "quote": "截止時間 2026/12/09（三）中午 12:00 前"
         }
       ]
     }
   ],
   "deliverables": [
     {
-      "stage": "報名及資料上傳",
+      "stage": "報名",
+      "what": "30–60 秒 MP4 短影音，並上傳 YouTube 設為不公開",
+      "how": "online"
+    },
+    {
+      "stage": "報名",
+      "what": "15 頁作品介紹簡報（PDF）",
+      "how": "online"
+    },
+    {
+      "stage": "報名",
+      "what": "至少 3 組生成式 AI 使用紀錄（工具名稱、技術類型、提示詞、產出內容與運用方式）",
+      "how": "online"
+    },
+    {
+      "stage": "報名",
       "what": "全體參賽成員學生證或在學證明",
-      "how": "online"
-    },
-    {
-      "stage": "報名及資料上傳",
-      "what": "30–60 秒短影音作品（MP4 原始檔及 YouTube 不公開連結）",
-      "how": "online"
-    },
-    {
-      "stage": "報名及資料上傳",
-      "what": "15 頁作品介紹簡報（PDF 檔）",
-      "how": "online"
-    },
-    {
-      "stage": "報名及資料上傳",
-      "what": "至少 3 組生成式 AI 使用紀錄",
       "how": "online"
     }
   ],
   "attendance": {
     "value": "none",
     "where": null,
-    "basis": "absent",
+    "basis": "quote",
     "evidence": [
       {
-        "url": "https://mindnodeai.github.io/2025_K30DMCCVideoCompetition"
+        "url": "https://mindnodeai.github.io/2025_K30DMCCVideoCompetition",
+        "quote": "※ 採一次投稿、一次評選，無第二階段評選。"
+      },
+      {
+        "url": "https://mindnodeai.github.io/2025_K30DMCCVideoCompetition",
+        "quote": "本競賽一律採線上報名，無須寄送紙本或 E-mail。"
       }
     ]
   },
@@ -122,11 +145,14 @@
     "evidence": [
       {
         "url": "https://mindnodeai.github.io/2025_K30DMCCVideoCompetition"
+      },
+      {
+        "url": "https://dmcc.lhu.edu.tw/p/406-1028-39251,r11.php?Lang=zh-tw"
       }
     ]
   },
   "prizes": {
-    "text": "大專校院組及高中職組分別敘獎：第一名各組 1 隊 5,000 元、第二名各組 1 隊 4,000 元、第三名各組 1 隊 3,000 元、佳作各組 8 隊各 1,000 元，獲獎團隊每位隊員及指導老師各頒電子獎狀 1 張。",
+    "text": "大專校院組、高中職組分別評選：第一名 1 隊 NT$5,000、第二名 1 隊 NT$4,000、第三名 1 隊 NT$3,000、佳作 8 隊 NT$1,000，皆附電子獎狀；各獎項得從缺。獲獎團隊每位隊員及指導老師各得電子獎狀 1 張。",
     "basis": "quote",
     "evidence": [
       {
@@ -135,23 +161,23 @@
       },
       {
         "url": "https://mindnodeai.github.io/2025_K30DMCCVideoCompetition",
-        "quote": "第一名 (各組 1 隊)\nNT$ 5,000\n及電子獎狀"
+        "quote": "第一名 (各組 1 隊) NT$ 5,000 及電子獎狀"
       },
       {
         "url": "https://mindnodeai.github.io/2025_K30DMCCVideoCompetition",
-        "quote": "第二名 (各組 1 隊)\nNT$ 4,000\n及電子獎狀"
+        "quote": "第二名 (各組 1 隊) NT$ 4,000 及電子獎狀"
       },
       {
         "url": "https://mindnodeai.github.io/2025_K30DMCCVideoCompetition",
-        "quote": "第三名 (各組 1 隊)\nNT$ 3,000\n及電子獎狀"
+        "quote": "第三名 (各組 1 隊) NT$ 3,000 及電子獎狀"
       },
       {
         "url": "https://mindnodeai.github.io/2025_K30DMCCVideoCompetition",
-        "quote": "佳作 (各組 8 隊)\nNT$ 1,000\n及電子獎狀"
+        "quote": "佳作 (各組 8 隊) NT$ 1,000 及電子獎狀"
       },
       {
         "url": "https://mindnodeai.github.io/2025_K30DMCCVideoCompetition",
-        "quote": "獎勵金由每隊隊長代表領取。獲獎團隊之每位隊員及指導老師，各頒發電子獎狀 1 張。"
+        "quote": "獲獎團隊之每位隊員及指導老師，各頒發電子獎狀 1 張。"
       }
     ]
   },
@@ -171,13 +197,18 @@
   },
   "links": {
     "official": "https://mindnodeai.github.io/2025_K30DMCCVideoCompetition",
-    "rules": [],
-    "registration": "https://mindnodeai.github.io/registration.html"
+    "rules": [
+      {
+        "title": "活動簡章（PDF）",
+        "url": "https://dmcc.lhu.edu.tw/app/index.php?Action=downloadfile&file=aDIzZDlYaUJVVjE4K0xQek1nTkhlWjZuM1N6dUhPWFIyVFhJN1RZbTNlUTZvZlhtNUk0N3VTVUh2QkNDWTNKeC8wNVcyNk9jTjhsYy9xSW12L2hjWFRMcHdWVnQxbTNyamZBbkNUZHhsMVk9&fname=ekxSM2RSZlAzR0Mzb0xkdXdhcTM5YnlZT1BRbU5xUkRTUmY3bjJYb1V5SXBWQi9pRTJGd09tVHljUUJ4OVdRWg==&cg=82"
+      }
+    ],
+    "registration": "https://mindnodeai.github.io/2025_K30DMCCVideoCompetition/registration.html"
   },
   "found_via": [
     {
-      "name": "競賽官網",
-      "url": "https://mindnodeai.github.io/2025_K30DMCCVideoCompetition"
+      "name": "mindnodeai.github.io",
+      "url": "https://mindnodeai.github.io/registration.html"
     },
     {
       "name": "競賽官網",
@@ -185,18 +216,19 @@
     }
   ],
   "verification": {
-    "last_verified": "2026-12-07",
-    "method": "dual",
-    "unread": [],
+    "last_verified": "2026-12-09",
+    "method": "single",
+    "unread": [
+      "活動簡章.pdf"
+    ],
     "note": null,
     "readers": [
-      "gemini-4-hydrogen-medium",
-      "gpt-6.1-sol"
+      "claude-opus-5-5"
     ]
   },
   "first_seen": "2026-11-16",
-  "updated": "2026-11-21",
-  "level": "verified",
+  "updated": "2026-12-09",
+  "level": "checked",
   "url": "https://yuanaruru.com/tw-hs-contests/contests/2026-lhu-2050-short-video/",
   "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2026-lhu-2050-short-video.md"
 }

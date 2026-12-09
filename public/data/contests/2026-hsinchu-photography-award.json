@@ -3,7 +3,7 @@
   "id": "2026-hsinchu-photography-award",
   "title": "2026第二屆新竹攝影獎",
   "edition": "第二屆",
-  "summary": "海內外攝影愛好者以最近五年內拍攝、未曾公開發表的不限題材攝影作品參賽。",
+  "summary": "攝影愛好者以 2022 年後拍攝、未公開發表的照片參賽，題材與地區不限。",
   "organizers": [
     {
       "name": "新竹縣樹杞林攝影學會",
@@ -11,8 +11,8 @@
     }
   ],
   "categories": [
-    "美術",
-    "影音"
+    "影音",
+    "美術"
   ],
   "eligibility": {
     "levels": [
@@ -29,8 +29,8 @@
       "全國"
     ],
     "nomination": "none",
-    "team_min": 1,
-    "team_max": 1,
+    "team_min": null,
+    "team_max": null,
     "teacher": "unknown",
     "basis": "quote",
     "evidence": [
@@ -39,36 +39,18 @@
         "quote": "1、參賽資格:凡愛好攝影的海内外人士均可參加"
       },
       {
-        "url": "https://bhuntr.com/tw/competitions/mrlqqv9gpa1vplh923",
-        "quote": "參賽資格凡愛好攝影的海內外人士均可參加。不限國籍。"
-      },
-      {
         "url": "https://shuqilin.blogspot.com/2026/07/2026_0337696560.html",
-        "quote": "4、參賽張數:每人最多10張"
+        "quote": "7、參賽費用:參加者會員每人新台幣500元、非會員每人新台幣700元"
       }
     ]
   },
   "dates": [
     {
-      "kind": "other",
-      "label": "開始收件",
-      "date": "2026-09-10",
-      "time": null,
-      "original": "2026年9月10日",
-      "basis": "quote",
-      "evidence": [
-        {
-          "url": "https://shuqilin.blogspot.com/2026/07/2026_0337696560.html",
-          "quote": "5、收件日期:2026年9月10日〜11月25日止(送達為止)"
-        }
-      ]
-    },
-    {
       "kind": "submission_deadline",
-      "label": "收件截止（以送達為準）",
+      "label": "收件截止（送達為止）",
       "date": "2026-11-25",
       "time": null,
-      "original": "11月25日止(送達為止)",
+      "original": "2026年9月10日〜11月25日止(送達為止)",
       "basis": "quote",
       "evidence": [
         {
@@ -79,7 +61,7 @@
     },
     {
       "kind": "other",
-      "label": "評審（預定）",
+      "label": "評審",
       "date": "2026-12-05",
       "time": null,
       "original": "預定2026年12月5日(六)",
@@ -92,29 +74,51 @@
       ]
     },
     {
-      "kind": "other",
-      "label": "頒獎（預定）",
-      "date": "2026-12-19",
+      "kind": "result_announcement",
+      "label": "公布獲獎名單",
+      "date": "2026-12-08",
       "time": null,
-      "original": "預定2026年12月19日(六)",
+      "original": "2026年12月8日 星期二",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://shuqilin.blogspot.com/2026/12/blog-post_08.html",
+          "quote": "2026年12月8日 星期二"
+        },
+        {
+          "url": "https://shuqilin.blogspot.com/2026/12/blog-post_08.html",
+          "quote": "第二屆新竹攝影獎比賽獲獎名單"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "頒獎",
+      "date": "2026-12-19",
+      "time": "09:00",
+      "original": "預定2026年12月19日(六)；今年十二月十九日上午九點",
       "basis": "quote",
       "evidence": [
         {
           "url": "https://shuqilin.blogspot.com/2026/07/2026_0337696560.html",
           "quote": "六、頒獎日期:預定2026年12月19日(六)第四次理、監事會暨新竹攝影獎頒獎"
+        },
+        {
+          "url": "https://shuqilin.blogspot.com/2026/12/blog-post_08.html",
+          "quote": "將於今年十二月十九日上午九點第四次理、監事會時假新竹縣原住民族文化教育產業推廣中心二樓(竹東鎮鷄林里中山路85號)頒獎"
         }
       ]
     }
   ],
   "deliverables": [
     {
-      "stage": "收件",
-      "what": "8X12 吋彩色或黑白相片，每人最多 10 張，不得裝裱、不留白邊，背面貼參賽表（題名表）",
+      "stage": "送件",
+      "what": "8X12 吋彩色或黑白相片，不裝裱、不留白邊，每人最多 10 張，背面貼參賽表（題名表）",
       "how": "mail"
     },
     {
-      "stage": "入選以上",
-      "what": "調整前原始檔（限 RAW）與調整後作品檔（TIFF 或 JPG）電子檔，至少 1200 萬像素",
+      "stage": "入選以上作品",
+      "what": "調整前原始檔（限 RAW）與調整後作品檔（TIFF 或 JPG），1200 萬像素以上",
       "how": "online"
     }
   ],
@@ -128,9 +132,6 @@
       },
       {
         "url": "https://bhuntr.com/tw/competitions/mrlqqv9gpa1vplh923"
-      },
-      {
-        "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhWwBMXZz_oti5GLgVCyuebLXEwNA965y-Ri9GZG6XjIyZBwKrYxSdy6GUjRiZNnhSOE1OxpBDx1nI2uoyyUQxHEj4ZKlHc_0YdVHO8be4_aPhbLgCYr89kYGdovv_DXO_EFK-Uk4LDwPO-RMG3zk7gIrHm8dnaKUVhFKVREbaY5cCAgrTszLFfrCoeY3xu/s3543/2026%E6%96%B0%E7%AB%B9%E6%94%9D%E5%BD%B1%E7%8D%8E%20.jpg"
       }
     ]
   },
@@ -150,7 +151,7 @@
     ]
   },
   "prizes": {
-    "text": "新竹攝影獎 1 名：獎狀、獎金新台幣 30,000 元；優選獎 1 名：獎狀、5,000 元；佳作獎 3 名：各獎狀、2,000 元；入選獎 9 名：各獎狀、1,000 元。佳作獎以上另贈學會年費一年資格，入選獎以上加贈贊助廠商禮品及學會年鑑（須繳製版費七百元）。",
+    "text": "新竹攝影獎 1 名獎金新台幣 30,000 元、優選獎 1 名 5,000 元、佳作獎 3 名各 2,000 元、入選獎 9 名各 1,000 元，皆附獎狀；入選獎以上另贈贊助廠商禮品一份。",
     "basis": "quote",
     "evidence": [
       {
@@ -171,11 +172,7 @@
       },
       {
         "url": "https://shuqilin.blogspot.com/2026/07/2026_0337696560.html",
-        "quote": "佳作獎以上得獎者不能重複，致贈:新竹縣樹杞林攝影學會年費一年資格(年費1500元，非會員請缴入會費300元)"
-      },
-      {
-        "url": "https://shuqilin.blogspot.com/2026/07/2026_0337696560.html",
-        "quote": "入選獎以上得獎者加贈:贊助廠商致贈的禮品一份及新竹縣樹杞林攝影學會年鑑乙本(須繳優惠製版費用七百元，未繳者恕不贈送)"
+        "quote": "入選獎以上得獎者每人加贈:贊助廠商致贈的禮品一份(不重複領)"
       }
     ]
   },
@@ -184,8 +181,8 @@
     "basis": "quote",
     "evidence": [
       {
-        "url": "https://bhuntr.com/tw/competitions/mrlqqv9gpa1vplh923",
-        "quote": "不得翻拍、複製、簽名、重曝及各類美工合成等方式處理影像、亦不得使用AI生成之圖像後製軟體合成及改造(包含增加或減少原始影像的元素)。"
+        "url": "https://shuqilin.blogspot.com/2026/07/2026_0337696560.html",
+        "quote": "亦不得使用AI生成之圖像後製軟體合成"
       }
     ]
   },
@@ -193,17 +190,21 @@
     "official": "https://shuqilin.blogspot.com/2026/07/2026_0337696560.html",
     "rules": [
       {
-        "title": "2026新竹攝影獎簡章海報",
+        "title": "2026新竹攝影獎簡章（圖檔）",
         "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhWwBMXZz_oti5GLgVCyuebLXEwNA965y-Ri9GZG6XjIyZBwKrYxSdy6GUjRiZNnhSOE1OxpBDx1nI2uoyyUQxHEj4ZKlHc_0YdVHO8be4_aPhbLgCYr89kYGdovv_DXO_EFK-Uk4LDwPO-RMG3zk7gIrHm8dnaKUVhFKVREbaY5cCAgrTszLFfrCoeY3xu/s3543/2026%E6%96%B0%E7%AB%B9%E6%94%9D%E5%BD%B1%E7%8D%8E%20.jpg"
       },
       {
-        "title": "新竹攝影獎題名表",
+        "title": "題名表（參賽表）",
         "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiscox-OuFDl92JxBrN_n1L-vzS-c63Ei7adH5SlqrdjdfWJDA9h3_Z51ZTxJYt40mV1xRoRN0JA-4Isxd7EqSR8hnf_uxR9ADA4EacxzN0nM8ItBRRb8BfplWELerQWNuDeBqgdRc4U_LqkwZ6DLNprpAd48PnDtnzqz_P5nVFsZYyrsNHxAh2bttRUvUq/s532/%E6%96%B0%E7%AB%B9%E6%94%9D%E5%BD%B1%E7%8D%8E%E9%A1%8C%E5%90%8D%E8%A1%A8.jpg"
       }
     ],
     "registration": null
   },
   "found_via": [
+    {
+      "name": "blogger.googleusercontent.com",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhWwBMXZz_oti5GLgVCyuebLXEwNA965y-Ri9GZG6XjIyZBwKrYxSdy6GUjRiZNnhSOE1OxpBDx1nI2uoyyUQxHEj4ZKlHc_0YdVHO8be4_aPhbLgCYr89kYGdovv_DXO_EFK-Uk4LDwPO-RMG3zk7gIrHm8dnaKUVhFKVREbaY5cCAgrTszLFfrCoeY3xu/s3543/2026%E6%96%B0%E7%AB%B9%E6%94%9D%E5%BD%B1%E7%8D%8E%20.jpg"
+    },
     {
       "name": "shuqilin.blogspot.com",
       "url": "https://shuqilin.blogspot.com/2026/07/2026_0337696560.html"
@@ -214,7 +215,7 @@
     }
   ],
   "verification": {
-    "last_verified": "2026-12-07",
+    "last_verified": "2026-12-09",
     "method": "single",
     "unread": [],
     "note": null,
@@ -223,7 +224,7 @@
     ]
   },
   "first_seen": "2026-11-20",
-  "updated": "2026-12-07",
+  "updated": "2026-12-09",
   "level": "checked",
   "url": "https://yuanaruru.com/tw-hs-contests/contests/2026-hsinchu-photography-award/",
   "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2026-hsinchu-photography-award.md"

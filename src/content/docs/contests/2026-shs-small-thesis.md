@@ -3,7 +3,7 @@ title: "全國高級中等學校小論文寫作比賽"
 description: "高中職學生個人或同校同年級至多 3 人一組，就 21 類主題擇一撰寫中文或英文小論文。"
 appliesTo: "115 學年度 這一屆"
 caveat: "須由學校推薦或薦送，學生不能自行報名。實施計畫列教育部國民及學前教育署為指導單位，中學生網站頁尾則列其為主辦單位。"
-lastVerified: 2026-12-07
+lastVerified: 2026-12-09
 kind: "contest"
 deadline: "2027-03-15"
 sources:

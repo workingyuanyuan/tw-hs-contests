@@ -3,7 +3,7 @@ title: "IdeaX創星季•創新挑戰賽"
 description: "不限身分者個人或 1 至 5 人組隊，提出生活痛點或創新解方企劃，經大眾模擬募資與專家評選。"
 appliesTo: "2026 這一屆"
 caveat: "報名已於 2026-12-04 16:30 截止。"
-lastVerified: 2026-12-07
+lastVerified: 2026-12-09
 kind: "contest"
 deadline: "2026-12-04"
 sources:

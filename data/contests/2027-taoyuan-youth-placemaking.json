@@ -1,0 +1,154 @@
+{
+  "schema": 1,
+  "id": "2027-taoyuan-youth-placemaking",
+  "title": "桃園市116年青年創生發展行動計畫",
+  "edition": "116年",
+  "summary": "桃園市 15 至 45 歲青年組成行動團隊，提出在本市各地執行的地方創生計畫。",
+  "organizers": [
+    {
+      "name": "桃園市政府青年事務局",
+      "role": "主辦"
+    }
+  ],
+  "categories": [
+    "創業與企劃",
+    "社會人文"
+  ],
+  "eligibility": {
+    "levels": [
+      "國中",
+      "高中",
+      "高職",
+      "五專",
+      "大專",
+      "社會人士"
+    ],
+    "division": "mixed",
+    "regions": [
+      "桃園市"
+    ],
+    "nomination": "none",
+    "team_min": 2,
+    "team_max": null,
+    "teacher": "unknown",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://bhuntr.com/tw/competitions/r9rjnl33xbpoyoenda",
+        "quote": "（一）計畫定義之青年須為 15 歲至 45 歲（民國 71 年 01 月 01 日(含)後出生者至民國 101 年 12 月 31 日(含)前出生者），且於本市設籍、就學或就業之人。"
+      },
+      {
+        "url": "https://bhuntr.com/tw/competitions/r9rjnl33xbpoyoenda",
+        "quote": "（二）青年須佔行動團隊總人數二分之一以上，且行動團隊至少有 2 位青年"
+      },
+      {
+        "url": "https://bhuntr.com/tw/competitions/r9rjnl33xbpoyoenda",
+        "quote": "一、須組成行動團隊，以團體參與提案。"
+      }
+    ]
+  },
+  "dates": [
+    {
+      "kind": "registration_deadline",
+      "label": "線上申請提案截止",
+      "date": "2027-01-20",
+      "time": "17:00",
+      "original": "116 年 1 月 20 日 17:00",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://bhuntr.com/tw/competitions/r9rjnl33xbpoyoenda",
+          "quote": "一、申請時間：即日起至 116 年 1 月 20 日 17:00 止。"
+        }
+      ]
+    }
+  ],
+  "deliverables": [
+    {
+      "stage": "線上初審",
+      "what": "提案計畫書與應備文件，擇「青年創生行動」或「特定議題專案」一類或跨兩類提案",
+      "how": "online"
+    },
+    {
+      "stage": "簡報複審",
+      "what": "向專家學者評審會議簡報並答詢",
+      "how": "unknown"
+    }
+  ],
+  "attendance": {
+    "value": "finalists",
+    "where": null,
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://bhuntr.com/tw/competitions/r9rjnl33xbpoyoenda",
+        "quote": "二、簡報複審：專家學者召開評審會議進行答詢。"
+      }
+    ]
+  },
+  "fee": {
+    "value": "unknown",
+    "amount": null,
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://bhuntr.com/tw/competitions/r9rjnl33xbpoyoenda"
+      }
+    ]
+  },
+  "prizes": {
+    "text": "預計核定至多 10 組行動團隊（含特定議題專案類別原則 3 組），每組獎勵金最高新臺幣 100 萬元；精進獎勵金：企業 ESG 合作每案 1 萬元、至多 5 組，國際交流每案 2 萬元、至多 5 組。",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://bhuntr.com/tw/competitions/r9rjnl33xbpoyoenda",
+        "quote": "一、獲選組數：預計核定至多 10 組行動團隊（含特定議題專案類別原則 3 組）。"
+      },
+      {
+        "url": "https://bhuntr.com/tw/competitions/r9rjnl33xbpoyoenda",
+        "quote": "二、獲選獎勵金：每組獎勵金最高為新臺幣 100 萬元。"
+      },
+      {
+        "url": "https://bhuntr.com/tw/competitions/r9rjnl33xbpoyoenda",
+        "quote": "（一）企業 ESG 合作：每案獎勵 1 萬元，至多 5 組。"
+      },
+      {
+        "url": "https://bhuntr.com/tw/competitions/r9rjnl33xbpoyoenda",
+        "quote": "（二）國際交流：每案獎勵 2 萬元，至多 5 組。"
+      }
+    ]
+  },
+  "ai_policy": {
+    "value": "unknown",
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://bhuntr.com/tw/competitions/r9rjnl33xbpoyoenda"
+      }
+    ]
+  },
+  "links": {
+    "official": "https://youth.tycg.gov.tw/News_Content.aspx?n=5622&s=1988751",
+    "rules": [],
+    "registration": "https://taidi.tycg.gov.tw"
+  },
+  "found_via": [
+    {
+      "name": "獎金獵人 競賽平台",
+      "url": "https://bhuntr.com/tw/competitions/r9rjnl33xbpoyoenda"
+    }
+  ],
+  "verification": {
+    "last_verified": "2026-12-09",
+    "method": "single",
+    "unread": [
+      "桃園市政府青年事務局網站之計畫公告"
+    ],
+    "note": null,
+    "readers": [
+      "claude-opus-5-5"
+    ]
+  },
+  "first_seen": "2026-12-09",
+  "updated": "2026-12-09"
+}

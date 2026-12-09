@@ -3,7 +3,7 @@ title: "2027嘉義市國際三分鐘影片大賽"
 description: "不限年齡與國籍的個人或團隊，以主題不拘、片長三分多鐘的原創極短片參賽。"
 appliesTo: "2027 這一屆"
 caveat: "報名已於 2026-11-30 截止。"
-lastVerified: 2026-12-07
+lastVerified: 2026-12-09
 kind: "contest"
 deadline: "2026-11-30"
 sources:

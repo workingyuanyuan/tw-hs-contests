@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "id": "2026-neimen-creative-songjiang",
-  "title": "2027全國創意宋江陣頭大賽",
+  "title": "2027 全國創意宋江陣頭大賽",
   "edition": "2027",
-  "summary": "學校或民間團隊編創融合舞蹈、音樂等新元素的宋江陣，到高雄內門現場展演競賽。",
+  "summary": "學校、校內社團或民間團隊編創融合傳統陣法與多元表演元素的創意宋江陣展演。",
   "organizers": [
     {
       "name": "交通部觀光署",
@@ -59,19 +59,15 @@
       },
       {
         "url": "https://khh.travel/file/6703/",
-        "quote": "不限高中職及大專院校，號召陣頭文化愛好者編創、"
-      },
-      {
-        "url": "https://khh.travel/file/6703/",
         "quote": "跑陣人數至少24 人。人數不足者，扣總分1 分。"
       },
       {
         "url": "https://khh.travel/file/6703/",
-        "quote": "請參加團隊了解參與方式，再填寫相關資料及完成報名手續。"
+        "quote": "每隊上場參賽名單以外之人員(帶隊老師、教練、工作團隊等)至多15 人。"
       },
       {
         "url": "https://khh.travel/file/6703/",
-        "quote": "每隊上場參賽名單以外之人員(帶隊老師、教練、工作團隊等)至多15 人。"
+        "quote": "請參加團隊了解參與方式，再填寫相關資料及完成報名手續。"
       }
     ]
   },
@@ -81,7 +77,7 @@
       "label": "報名截止（以電子郵件寄送時間為準）",
       "date": "2026-12-31",
       "time": null,
-      "original": "2026 年12 月31 日(四)",
+      "original": "即日起至2026 年12 月31 日(四)止",
       "basis": "quote",
       "evidence": [
         {
@@ -92,15 +88,29 @@
     },
     {
       "kind": "other",
-      "label": "初賽（3 月 27、28 日兩日進行，各隊出賽其中 1 日）",
+      "label": "初賽第 1 日（隊伍僅出席 1 天 1 場次）",
       "date": "2027-03-27",
       "time": null,
-      "original": "116 年3 月27 日(六)、28 日(日)",
+      "original": "116 年3 月27 日(六)",
       "basis": "quote",
       "evidence": [
         {
           "url": "https://khh.travel/file/6703/",
-          "quote": "(一)初賽：116 年3 月27 日(六)、28 日(日)，分2 日進行，參賽隊伍僅須出席1 天1 場次。"
+          "quote": "(一)初賽：116 年3 月27 日(六)、28 日(日)，分2 日進行，參賽隊伍僅須"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "初賽第 2 日（隊伍僅出席 1 天 1 場次）",
+      "date": "2027-03-28",
+      "time": null,
+      "original": "116‑03‑27（六）、03‑28（日）",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://bhuntr.com/tw/competitions/wn2pjqltpemniynk78",
+          "quote": "初賽116‑03‑27（六）、03‑28（日）隊伍僅參加其中1天場次"
         }
       ]
     },
@@ -126,17 +136,12 @@
       "how": "online"
     },
     {
-      "stage": "領隊會議",
-      "what": "提供展演所含陣法名稱（至少 3 種）",
-      "how": "onsite"
-    },
-    {
       "stage": "初賽",
-      "what": "20 至 25 分鐘宋江陣展演，跑陣至少 24 人",
+      "what": "20 至 25 分鐘宋江陣展演，至少包含 3 陣法，陣法名稱於領隊會議提供",
       "how": "onsite"
     },
     {
-      "stage": "決賽（初賽 75 分以上晉級）",
+      "stage": "決賽（初賽達晉級標準者）",
       "what": "20 至 25 分鐘宋江陣展演",
       "how": "onsite"
     }
@@ -152,7 +157,7 @@
       },
       {
         "url": "https://khh.travel/file/6703/",
-        "quote": "(一)初賽：116 年3 月27 日(六)、28 日(日)，分2 日進行，參賽隊伍僅須出席1 天1 場次。"
+        "quote": "評分原則以75 分為晉級決賽標準"
       }
     ]
   },
@@ -163,11 +168,14 @@
     "evidence": [
       {
         "url": "https://khh.travel/file/6703/"
+      },
+      {
+        "url": "https://khh.travel/zh-tw/event/news/8192/"
       }
     ]
   },
   "prizes": {
-    "text": "第一名新台幣 83 萬元（含教練團獎勵金 3 萬元）、第二名 62 萬元（含 2 萬元）、第三名 41 萬元（含 1 萬元）、優勝 2 名各 10 萬元、佳作 2 名各 5 萬元；另發參賽補助款，前三名每隊 8 萬元、其餘隊伍每隊 12 萬元，新竹以北縣市另補助交通費每隊最高 4 萬元。",
+    "text": "第一名 83 萬元（含教練團獎勵金 3 萬元）、第二名 62 萬元（含 2 萬元）、第三名 41 萬元（含 1 萬元）、優勝 2 名各 10 萬元、佳作 2 名各 5 萬元；另有參賽補助款，前三名每隊 8 萬元、其餘隊伍每隊 12 萬元，新竹以北縣市另補助交通費每隊最高 4 萬元。",
     "basis": "quote",
     "evidence": [
       {
@@ -210,6 +218,9 @@
     "evidence": [
       {
         "url": "https://khh.travel/file/6703/"
+      },
+      {
+        "url": "https://khh.travel/zh-tw/event/news/8192/"
       }
     ]
   },
@@ -221,7 +232,7 @@
         "url": "https://khh.travel/file/6703/"
       },
       {
-        "title": "報名表（.odt）",
+        "title": "報名表（ODT）",
         "url": "https://khh.travel/file/6704/"
       }
     ],
@@ -229,12 +240,16 @@
   },
   "found_via": [
     {
+      "name": "khh.travel",
+      "url": "https://khh.travel/file/6703/"
+    },
+    {
       "name": "獎金獵人 競賽平台",
       "url": "https://bhuntr.com/tw/competitions/wn2pjqltpemniynk78"
     }
   ],
   "verification": {
-    "last_verified": "2026-12-07",
+    "last_verified": "2026-12-09",
     "method": "dual",
     "unread": [
       "附件1-報名表-2027宋江陣_空白(.odt)"
@@ -246,7 +261,7 @@
     ]
   },
   "first_seen": "2026-11-24",
-  "updated": "2026-12-01",
+  "updated": "2026-12-09",
   "level": "verified",
   "url": "https://yuanaruru.com/tw-hs-contests/contests/2026-neimen-creative-songjiang/",
   "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2026-neimen-creative-songjiang.md"

@@ -3,7 +3,7 @@ title: "「小網紅大夢想」第五屆環境永續數位生活短片選拔活
 description: "幼兒園至大專學生個人或團體，以一項 SDGs 為主題拍攝短影片參加選拔。"
 appliesTo: "第五屆 這一屆"
 caveat: "報名已於 2026-11-25 12:00 截止。"
-lastVerified: 2026-12-07
+lastVerified: 2026-12-09
 kind: "contest"
 deadline: "2026-11-25"
 sources:

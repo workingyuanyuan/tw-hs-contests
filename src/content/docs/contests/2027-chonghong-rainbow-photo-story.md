@@ -3,7 +3,7 @@ title: "〈彩虹之境．光影故事〉攝影徵件"
 description: "不限年齡的個人或單位以臺灣生物或動物巢穴為題，投稿自然攝影照片與文字介紹。"
 appliesTo: "2027 第二屆 這一屆"
 caveat: "高中職學生與大專生或社會人士同組評比。"
-lastVerified: 2026-12-07
+lastVerified: 2026-12-09
 kind: "contest"
 deadline: "2027-01-31"
 sources:

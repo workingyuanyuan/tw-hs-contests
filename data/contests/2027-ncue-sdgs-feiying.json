@@ -1,0 +1,461 @@
+{
+  "schema": 1,
+  "id": "2027-ncue-sdgs-feiying",
+  "title": "116年 SDGs 飛英任務 - 飛英高手風雲榜",
+  "edition": "116年",
+  "summary": "中小學及高中職學生個人參加，每月挑戰英語口說與寫作學習遊戲的指定關卡，依排行榜名次獲獎。",
+  "organizers": [
+    {
+      "name": "國立彰化師範大學英語學系",
+      "role": "主辦"
+    },
+    {
+      "name": "教育部",
+      "role": "指導"
+    }
+  ],
+  "categories": [
+    "外語"
+  ],
+  "eligibility": {
+    "levels": [
+      "國小",
+      "國中",
+      "高中",
+      "高職"
+    ],
+    "division": "mixed",
+    "regions": [
+      "全國"
+    ],
+    "nomination": "none",
+    "team_min": 1,
+    "team_max": 1,
+    "teacher": "unknown",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://docs.google.com/document/d/1aPtl3X4M-y3ItsYZvYh76FDG5gwgk-1r/edit",
+        "quote": "全國公私立中小學、高級中學 (含普高、技高、綜合型高中) 學生。"
+      },
+      {
+        "url": "https://docs.google.com/document/d/1aPtl3X4M-y3ItsYZvYh76FDG5gwgk-1r/edit",
+        "quote": "一律以個人為單位報名參與。"
+      },
+      {
+        "url": "https://docs.google.com/document/d/1aPtl3X4M-y3ItsYZvYh76FDG5gwgk-1r/edit",
+        "quote": "每月 務必點選當月報名表單完成報名 後，再進入任務連結。"
+      }
+    ]
+  },
+  "dates": [
+    {
+      "kind": "registration_deadline",
+      "label": "1月份報名及排行榜截止",
+      "date": "2027-01-25",
+      "time": "07:00",
+      "original": "116年01月25日 (一) 上午7:00 止",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://docs.google.com/document/d/1aPtl3X4M-y3ItsYZvYh76FDG5gwgk-1r/edit",
+          "quote": "116年01月04日 (一) 中午12:00 起 至 116年01月25日 (一) 上午7:00 止。"
+        }
+      ]
+    },
+    {
+      "kind": "result_announcement",
+      "label": "1月份獲獎名單公告",
+      "date": "2027-02-15",
+      "time": "17:00",
+      "original": "116年02月15日 (一) 下午 17:00",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://docs.google.com/document/d/1aPtl3X4M-y3ItsYZvYh76FDG5gwgk-1r/edit",
+          "quote": "116年02月15日 (一) 下午 17:00"
+        }
+      ]
+    },
+    {
+      "kind": "registration_deadline",
+      "label": "2月份報名及排行榜截止",
+      "date": "2027-02-22",
+      "time": "07:00",
+      "original": "116年02月22日 (一) 上午7:00 止",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://docs.google.com/document/d/1aPtl3X4M-y3ItsYZvYh76FDG5gwgk-1r/edit",
+          "quote": "116年02月01日 (一) 中午12:00 起 至 116年02月22日 (一) 上午7:00 止。"
+        }
+      ]
+    },
+    {
+      "kind": "result_announcement",
+      "label": "2月份獲獎名單公告",
+      "date": "2027-03-08",
+      "time": "17:00",
+      "original": "116年03月08日 (一) 下午 17:00",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://docs.google.com/document/d/1aPtl3X4M-y3ItsYZvYh76FDG5gwgk-1r/edit",
+          "quote": "116年03月08日 (一) 下午 17:00"
+        }
+      ]
+    },
+    {
+      "kind": "registration_deadline",
+      "label": "3月份報名及排行榜截止",
+      "date": "2027-03-29",
+      "time": "07:00",
+      "original": "116年03月29日 (一) 上午7:00 止",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://docs.google.com/document/d/1aPtl3X4M-y3ItsYZvYh76FDG5gwgk-1r/edit",
+          "quote": "116年03月08日 (一) 中午12:00 起 至 116年03月29日 (一) 上午7:00 止。"
+        }
+      ]
+    },
+    {
+      "kind": "result_announcement",
+      "label": "3月份獲獎名單公告",
+      "date": "2027-04-12",
+      "time": "17:00",
+      "original": "116年04月12日 (一) 下午 17:00",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://docs.google.com/document/d/1aPtl3X4M-y3ItsYZvYh76FDG5gwgk-1r/edit",
+          "quote": "116年04月12日 (一) 下午 17:00"
+        }
+      ]
+    },
+    {
+      "kind": "registration_deadline",
+      "label": "4月份報名及排行榜截止",
+      "date": "2027-04-26",
+      "time": "07:00",
+      "original": "116年04月26日 (一) 上午7:00 止",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://docs.google.com/document/d/1aPtl3X4M-y3ItsYZvYh76FDG5gwgk-1r/edit",
+          "quote": "116年04月12日 (一) 中午12:00 起 至 116年04月26日 (一) 上午7:00 止。"
+        }
+      ]
+    },
+    {
+      "kind": "result_announcement",
+      "label": "4月份獲獎名單公告",
+      "date": "2027-05-10",
+      "time": "17:00",
+      "original": "116年05月10日 (一) 下午 17:00",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://docs.google.com/document/d/1aPtl3X4M-y3ItsYZvYh76FDG5gwgk-1r/edit",
+          "quote": "116年05月10日 (一) 下午 17:00"
+        }
+      ]
+    },
+    {
+      "kind": "registration_deadline",
+      "label": "5月份報名及排行榜截止",
+      "date": "2027-05-24",
+      "time": "07:00",
+      "original": "116年05月24日 (一) 上午7:00 止",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://docs.google.com/document/d/1aPtl3X4M-y3ItsYZvYh76FDG5gwgk-1r/edit",
+          "quote": "116年05月03日 (一) 中午12:00 起 至 116年05月24日 (一) 上午7:00 止。"
+        }
+      ]
+    },
+    {
+      "kind": "result_announcement",
+      "label": "5月份獲獎名單公告",
+      "date": "2027-06-07",
+      "time": "17:00",
+      "original": "116年06月07日 (一) 下午 17:00",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://docs.google.com/document/d/1aPtl3X4M-y3ItsYZvYh76FDG5gwgk-1r/edit",
+          "quote": "116年06月07日 (一) 下午 17:00"
+        }
+      ]
+    },
+    {
+      "kind": "registration_deadline",
+      "label": "6月份報名及排行榜截止",
+      "date": "2027-06-28",
+      "time": "07:00",
+      "original": "116年06月28日 (一) 上午7:00 止",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://docs.google.com/document/d/1aPtl3X4M-y3ItsYZvYh76FDG5gwgk-1r/edit",
+          "quote": "116年06月07日 (一) 中午12:00 起 至 116年06月28日 (一) 上午7:00 止。"
+        }
+      ]
+    },
+    {
+      "kind": "result_announcement",
+      "label": "6月份獲獎名單公告",
+      "date": "2027-07-12",
+      "time": "17:00",
+      "original": "116年07月12日 (一) 下午 17:00",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://docs.google.com/document/d/1aPtl3X4M-y3ItsYZvYh76FDG5gwgk-1r/edit",
+          "quote": "116年07月12日 (一) 下午 17:00"
+        }
+      ]
+    },
+    {
+      "kind": "registration_deadline",
+      "label": "7月份報名及排行榜截止",
+      "date": "2027-07-26",
+      "time": "07:00",
+      "original": "116年07月26日 (一) 上午7:00 止",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://docs.google.com/document/d/1aPtl3X4M-y3ItsYZvYh76FDG5gwgk-1r/edit",
+          "quote": "116年07月05日 (一) 中午12:00 起 至 116年07月26日 (一) 上午7:00 止。"
+        }
+      ]
+    },
+    {
+      "kind": "result_announcement",
+      "label": "7月份獲獎名單公告",
+      "date": "2027-08-09",
+      "time": "17:00",
+      "original": "116年08月09日 (一) 下午 17:00",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://docs.google.com/document/d/1aPtl3X4M-y3ItsYZvYh76FDG5gwgk-1r/edit",
+          "quote": "116年08月09日 (一) 下午 17:00"
+        }
+      ]
+    },
+    {
+      "kind": "registration_deadline",
+      "label": "8月份報名及排行榜截止",
+      "date": "2027-08-23",
+      "time": "07:00",
+      "original": "116年08月23日 (一) 上午7:00 止",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://docs.google.com/document/d/1aPtl3X4M-y3ItsYZvYh76FDG5gwgk-1r/edit",
+          "quote": "116年08月02日 (一) 中午12:00 起 至 116年08月23日 (一) 上午7:00 止。"
+        }
+      ]
+    },
+    {
+      "kind": "result_announcement",
+      "label": "8月份獲獎名單公告",
+      "date": "2027-09-06",
+      "time": "17:00",
+      "original": "116年09月06日 (一) 下午 17:00",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://docs.google.com/document/d/1aPtl3X4M-y3ItsYZvYh76FDG5gwgk-1r/edit",
+          "quote": "116年09月06日 (一) 下午 17:00"
+        }
+      ]
+    },
+    {
+      "kind": "registration_deadline",
+      "label": "9月份報名及排行榜截止",
+      "date": "2027-09-27",
+      "time": "07:00",
+      "original": "116年09月27日 (一) 上午7:00 止",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://docs.google.com/document/d/1aPtl3X4M-y3ItsYZvYh76FDG5gwgk-1r/edit",
+          "quote": "116年09月06日 (一) 中午12:00 起 至 116年09月27日 (一) 上午7:00 止。"
+        }
+      ]
+    },
+    {
+      "kind": "result_announcement",
+      "label": "9月份獲獎名單公告",
+      "date": "2027-10-12",
+      "time": "17:00",
+      "original": "116年10月12日 (二) 下午 17:00",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://docs.google.com/document/d/1aPtl3X4M-y3ItsYZvYh76FDG5gwgk-1r/edit",
+          "quote": "116年10月12日 (二) 下午 17:00"
+        }
+      ]
+    }
+  ],
+  "deliverables": [
+    {
+      "stage": "每月報名",
+      "what": "以因材網帳號登入並創建遊戲角色，填寫當月報名表單",
+      "how": "online"
+    },
+    {
+      "stage": "每月任務",
+      "what": "完成當月指定的三個任務關卡，以各關最後一次挑戰分數總和排名",
+      "how": "online"
+    }
+  ],
+  "attendance": {
+    "value": "none",
+    "where": null,
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://www.cksh.tp.edu.tw/wp-content/uploads/doc/cg317/「116年 SDGs 飛英任務 - 飛英高手風雲榜」活動辦法.pdf"
+      },
+      {
+        "url": "https://docs.google.com/document/d/1aPtl3X4M-y3ItsYZvYh76FDG5gwgk-1r/edit"
+      }
+    ]
+  },
+  "fee": {
+    "value": "none",
+    "amount": null,
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://www.cksh.tp.edu.tw/wp-content/uploads/doc/cg317/「116年 SDGs 飛英任務 - 飛英高手風雲榜」活動辦法.pdf"
+      },
+      {
+        "url": "https://docs.google.com/document/d/1aPtl3X4M-y3ItsYZvYh76FDG5gwgk-1r/edit"
+      }
+    ]
+  },
+  "prizes": {
+    "text": "每月依任務排行榜頒獎 20 名：第 1 至 5 名銀河金星獎，現金禮券 1,000 元；第 6 至 10 名銀河銀星獎，現金禮券 500 元；第 11 至 20 名銀河銅星獎，現金禮券 300 元。1 至 9 月共 180 名，每位參賽者最多可獲獎 9 次。",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://docs.google.com/document/d/1aPtl3X4M-y3ItsYZvYh76FDG5gwgk-1r/edit",
+        "quote": "每月排行榜獲獎名額與獎項內容，每月共計 20 位獲獎名額。"
+      },
+      {
+        "url": "https://docs.google.com/document/d/1aPtl3X4M-y3ItsYZvYh76FDG5gwgk-1r/edit",
+        "quote": "銀河金星獎 (5位) 第1名~第5名 現金禮券1,000元整"
+      },
+      {
+        "url": "https://docs.google.com/document/d/1aPtl3X4M-y3ItsYZvYh76FDG5gwgk-1r/edit",
+        "quote": "銀河銀星獎 (5位) 第6名~第10名 現金禮券500元整"
+      },
+      {
+        "url": "https://docs.google.com/document/d/1aPtl3X4M-y3ItsYZvYh76FDG5gwgk-1r/edit",
+        "quote": "銀河銅星獎 (10位) 第11名~第20名 現金禮券300元整"
+      },
+      {
+        "url": "https://docs.google.com/document/d/1aPtl3X4M-y3ItsYZvYh76FDG5gwgk-1r/edit",
+        "quote": "本活動辦理期間為 116年 1 月至 9 月，共計 9 個月份，共計 180 位獲獎名額。"
+      },
+      {
+        "url": "https://docs.google.com/document/d/1aPtl3X4M-y3ItsYZvYh76FDG5gwgk-1r/edit",
+        "quote": "本活動期間 (1月份~9月份)，每位參賽者不限獲獎次數，最高可獲獎 9 次。"
+      }
+    ]
+  },
+  "ai_policy": {
+    "value": "not_mentioned",
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://www.cksh.tp.edu.tw/wp-content/uploads/doc/cg317/「116年 SDGs 飛英任務 - 飛英高手風雲榜」活動辦法.pdf"
+      },
+      {
+        "url": "https://docs.google.com/document/d/1aPtl3X4M-y3ItsYZvYh76FDG5gwgk-1r/edit"
+      }
+    ]
+  },
+  "links": {
+    "official": null,
+    "rules": [
+      {
+        "title": "活動獎勵辦法",
+        "url": "https://docs.google.com/document/d/1aPtl3X4M-y3ItsYZvYh76FDG5gwgk-1r/edit"
+      },
+      {
+        "title": "國立彰化師範大學函",
+        "url": "https://www.cksh.tp.edu.tw/wp-content/uploads/doc/cg317/「116年 SDGs 飛英任務 - 飛英高手風雲榜」活動辦法.pdf"
+      }
+    ],
+    "registration": null
+  },
+  "found_via": [
+    {
+      "name": "彰化高中 競賽公告",
+      "url": "https://www.chsh.chc.edu.tw/p/406-1009-197444,r70.php?Lang=zh-tw"
+    },
+    {
+      "name": "成功高中 活動競賽",
+      "url": "https://www.cksh.tp.edu.tw/news/%e3%80%90%e8%bd%89%e7%9f%a5%e3%80%91%e5%9c%8b%e7%ab%8b%e5%bd%b0%e5%8c%96%e5%b8%ab%e7%af%84%e5%a4%a7%e5%ad%b8%e8%be%a6%e7%90%86%e4%b9%8b%e3%80%8c116%e5%b9%b4-sdgs-%e9%a3%9b%e8%8b%b1%e4%bb%bb%e5%8b%99/"
+    },
+    {
+      "name": "北一女中 最新消息",
+      "url": "https://www.fg.tp.edu.tw/news/%e5%9c%8b%e7%ab%8b%e5%bd%b0%e5%8c%96%e5%b8%ab%e7%af%84%e5%a4%a7%e5%ad%b8%e8%be%a6%e7%90%86%e3%80%8c116%e5%b9%b4-sdgs-%e9%a3%9b%e8%8b%b1%e4%bb%bb%e5%8b%99-%e9%a3%9b%e8%8b%b1%e9%ab%98%e6%89%8b/"
+    },
+    {
+      "name": "羅東高工 最新消息",
+      "url": "https://www.ltivs.ilc.edu.tw/p/406-1000-5563,r12.php?Lang=zh-tw"
+    },
+    {
+      "name": "苗栗農工 處室公告",
+      "url": "https://www.mlaivs.mlc.edu.tw/ischool/public/news_view/show.php?nid=27372"
+    },
+    {
+      "name": "苗栗高中 學生校外營隊、活動、比賽",
+      "url": "https://www.mlsh.mlc.edu.tw/ischool/public/news_view/show.php?nid=28977"
+    },
+    {
+      "name": "高師大附中 校外競賽與活動",
+      "url": "https://www.nknush.kh.edu.tw/announcement/24490/%e6%b4%bb%e5%8b%95%e5%9c%8b%e7%ab%8b%e5%bd%b0%e5%8c%96%e5%b8%ab%e7%af%84%e5%a4%a7%e5%ad%b8%e8%88%89%e8%be%a6%e3%80%8c116%e5%b9%b4-sdgs-%e9%a3%9b%e8%8b%b1%e4%bb%bb%e5%8b%99-%e9%a3%9b%e8%8b%b1/"
+    },
+    {
+      "name": "金門高中 最新消息",
+      "url": "https://www.kmsh.km.edu.tw/ischool/public/news_view/show.php?nid=22900"
+    },
+    {
+      "name": "高雄高工 競賽公告",
+      "url": "https://www.ksvs.kh.edu.tw/v4/cpsub/article.php?id=12859"
+    },
+    {
+      "name": "苗栗農工 處室公告",
+      "url": "https://www.mlaivs.mlc.edu.tw/ischool/public/news_view/show.php?nid=27361"
+    },
+    {
+      "name": "大同高中 學生競賽活動",
+      "url": "https://www.ttsh.tp.edu.tw/news/116%e5%b9%b4sdgs%e9%a3%9b%e8%8b%b1%e4%bb%bb%e5%8b%99-%e9%a3%9b%e8%8b%b1%e9%ab%98%e6%89%8b%e9%a2%a8%e9%9b%b2%e6%a6%9c/"
+    }
+  ],
+  "verification": {
+    "last_verified": "2026-12-09",
+    "method": "dual",
+    "unread": [
+      "每月報名表單與任務連結（因材網首頁最新消息）",
+      "因材網學生帳號申請表",
+      "任務排行榜圖示"
+    ],
+    "note": null,
+    "readers": [
+      "claude-opus-5-5",
+      "claude-opus-5-5"
+    ]
+  },
+  "first_seen": "2026-12-09",
+  "updated": "2026-12-09"
+}

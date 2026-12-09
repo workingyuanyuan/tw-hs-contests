@@ -3,7 +3,7 @@ title: "2026全國智慧科技創客挑戰賽"
 description: "大專院校以下學生至多 4 人組隊，操作智慧小車或旋翼式無人機進行競速挑戰。"
 appliesTo: "2026 這一屆"
 caveat: "報名已於 2026-11-30 截止。"
-lastVerified: 2026-12-07
+lastVerified: 2026-12-09
 kind: "contest"
 deadline: "2026-11-30"
 sources:

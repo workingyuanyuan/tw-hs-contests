@@ -3,7 +3,7 @@ title: "第六屆慈濟 × PaGamO 環保防災勇士 PK 賽｜國際盃環境教
 description: "國小學生至社會人士個人在 PaGamO 平台答環保防災知識題目，依積分排名。"
 appliesTo: "第六屆 這一屆"
 caveat: "高中職學生與大專生或社會人士同組評比。"
-lastVerified: 2026-12-07
+lastVerified: 2026-12-09
 kind: "contest"
 deadline: "2027-01-20"
 sources:

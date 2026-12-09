@@ -3,7 +3,7 @@ title: "2027 IFA國際時尚美學創意競賽"
 description: "美容美髮等相關科系學生與美業人士，以彩妝、髮型、美甲、服裝等 11 項美學創作參賽。"
 appliesTo: "2027 這一屆"
 caveat: "報名須繳費：高中.職組：個人 TWD 1,800；六人以下團體 TWD 900｜USD 65 / 件（大專.院校組 TWD 3,000／1,500，社會組 TWD 3,600／1,800）。"
-lastVerified: 2026-12-07
+lastVerified: 2026-12-09
 kind: "contest"
 deadline: "2027-04-26"
 sources:

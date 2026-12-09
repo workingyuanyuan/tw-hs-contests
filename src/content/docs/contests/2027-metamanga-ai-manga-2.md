@@ -3,7 +3,7 @@ title: "AI 創作漫畫大賽"
 description: "參賽者創作故事完整的單篇漫畫，分兒童、少年、青年、成人四組，以讀者有效支持金額為重要評選依據。"
 appliesTo: "2026-2027 這一屆"
 caveat: "高中職學生與大專生或社會人士同組評比。"
-lastVerified: 2026-12-07
+lastVerified: 2026-12-09
 kind: "contest"
 deadline: "2027-02-15"
 sources:

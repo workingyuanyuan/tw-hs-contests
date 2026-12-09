@@ -3,7 +3,7 @@ title: "2026國際盃高中生小論文競賽"
 description: "高級中等學校學生與僑生投稿小論文，由臺北市立大學評選頒發獎金與獎狀。"
 appliesTo: "2026 這一屆"
 caveat: "日期與時間都是臺灣時間。"
-lastVerified: 2026-12-07
+lastVerified: 2026-12-09
 kind: "contest"
 deadline: "2027-03-31"
 sources:

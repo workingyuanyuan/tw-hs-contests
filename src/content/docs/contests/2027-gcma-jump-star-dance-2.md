@@ -3,7 +3,7 @@ title: "JUMP STAR 跳繩創意舞蹈大賽"
 description: "18 歲以下 2 至 10 人隊伍創作融入實體跳繩的舞蹈作品，分兒童組與青少年組評選。"
 appliesTo: "2027 這一屆"
 caveat: "高中職學生與國小、國中學生同組評比。"
-lastVerified: 2026-12-07
+lastVerified: 2026-12-09
 kind: "contest"
 deadline: "2027-01-15"
 sources:

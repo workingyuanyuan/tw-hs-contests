@@ -3,7 +3,7 @@
   "id": "2026-esp-vocabulary-listening-speaking",
   "title": "華人資訊語文競技與創意設計大賞─2026-2027年度（第十五屆）專業英（日）文(ESP)詞彙與聽寫說能力大賽",
   "edition": "第十五屆（2026-2027年度）",
-  "summary": "國中至大專學生與教師擇一類科，在電腦上作答專業英文詞彙、聽寫、口說、文法、單字或日文單詞測驗。",
+  "summary": "國中至大專學生與教師以電腦即測即評作答專業英日文詞彙、聽寫、文法或口說測驗。",
   "organizers": [
     {
       "name": "國立臺灣師範大學",
@@ -132,7 +132,7 @@
     "basis": "quote",
     "evidence": [
       {
-        "url": "https://www.tlsh.ylc.edu.tw/2026/06/18/64296/",
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27012/a115003658.pdf",
         "quote": "三、參賽對象與資格：就讀大學（專）院校、高中職（含技術型高中）、國中之在學學生（每位參賽學生均需有指導老師）及現任學校教師。"
       },
       {
@@ -149,35 +149,31 @@
       },
       {
         "url": "https://drive.google.com/file/d/1ZBwmbn5_W_ZPTLodJ4z7FiQgRY2iN5kP/view?usp=sharing",
-        "quote": "（三） 為提升區決賽品質，報名參加區決賽選手必須具備英（日）文國際認證之水準相關證明，限制取證年份為本屆（2026 年）往前推算兩年（2024、2025）內"
+        "quote": "區決賽獎勵方式分為個人獎（含金腦獎）、成功參賽獎及教師指導獎，共三種。"
       },
       {
-        "url": "https://drive.google.com/file/d/1ZBwmbn5_W_ZPTLodJ4z7FiQgRY2iN5kP/view?usp=sharing",
-        "quote": "※每位選手只能報考一個類科。"
-      },
-      {
-        "url": "https://drive.google.com/file/d/1ZBwmbn5_W_ZPTLodJ4z7FiQgRY2iN5kP/view?usp=sharing",
-        "quote": "（一）個人獎獲獎名額：冠軍一名、亞軍二名、季軍三名。"
+        "url": "https://sites.google.com/view/gladworldcontest/faq",
+        "quote": "A6：所有的學生都僅限報考一科，不得多報或者重複報。"
       }
     ]
   },
   "dates": [
     {
       "kind": "other",
-      "label": "校內賽開始受理各校申請",
+      "label": "校內賽開始受理申請",
       "date": "2026-09-01",
       "time": null,
       "original": "115年9月1日",
       "basis": "quote",
       "evidence": [
         {
-          "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27012/a115003658.pdf",
-          "quote": "(一)校內賽於115年9月1日起由各校逕向大賽工作小組提出申請始得辦理，辦理時間依各地區域賽截止日而定。"
+          "url": "https://www.nkhs.tp.edu.tw/ischool/public/news_view/show.php?nid=34336",
+          "quote": "(一)校內賽：115年9月1日起開放各校（系科）申請辦理。"
         }
       ]
     },
     {
-      "kind": "registration_deadline",
+      "kind": "other",
       "label": "東區校內賽辦理截止",
       "date": "2026-10-25",
       "time": null,
@@ -186,13 +182,13 @@
       "evidence": [
         {
           "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27012/a115003658.pdf",
-          "quote": "１、東區：國立宜蘭大學，訂於115年11月14日（星期六）競賽，該區校內賽115年10月25日截止辦理，115年10月30日區域賽截止報名。"
+          "quote": "該區校內賽115年10月25日截止辦理"
         }
       ]
     },
     {
       "kind": "registration_deadline",
-      "label": "東區區決賽報名截止（校內賽推薦晉級選手）",
+      "label": "東區區決賽報名截止",
       "date": "2026-10-30",
       "time": null,
       "original": "115年10月30日",
@@ -200,12 +196,12 @@
       "evidence": [
         {
           "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27012/a115003658.pdf",
-          "quote": "１、東區：國立宜蘭大學，訂於115年11月14日（星期六）競賽，該區校內賽115年10月25日截止辦理，115年10月30日區域賽截止報名。"
+          "quote": "115年10月30日區域賽截止報名"
         }
       ]
     },
     {
-      "kind": "other",
+      "kind": "final_event",
       "label": "東區區決賽（國立宜蘭大學）",
       "date": "2026-11-14",
       "time": null,
@@ -214,12 +210,12 @@
       "evidence": [
         {
           "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27012/a115003658.pdf",
-          "quote": "１、東區：國立宜蘭大學，訂於115年11月14日（星期六）競賽，該區校內賽115年10月25日截止辦理，115年10月30日區域賽截止報名。"
+          "quote": "東區：國立宜蘭大學，訂於115年11月14日（星期六）"
         }
       ]
     },
     {
-      "kind": "registration_deadline",
+      "kind": "other",
       "label": "中區校內賽辦理截止",
       "date": "2026-11-01",
       "time": null,
@@ -227,27 +223,27 @@
       "basis": "quote",
       "evidence": [
         {
-          "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27012/a115003658.pdf",
-          "quote": "２、中區：中臺科技大學，訂於115年11月21日（星期六）競賽，該區校內賽115年11月1日截止辦理，115年11月6日區域賽截止報名。"
+          "url": "https://www.tlsh.ylc.edu.tw/2026/06/18/64296/",
+          "quote": "該區校內賽115年11月1日截止辦理"
         }
       ]
     },
     {
       "kind": "registration_deadline",
-      "label": "中區區決賽報名截止（校內賽推薦晉級選手）",
+      "label": "中區區決賽報名截止",
       "date": "2026-11-06",
       "time": null,
       "original": "115年11月6日",
       "basis": "quote",
       "evidence": [
         {
-          "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27012/a115003658.pdf",
-          "quote": "２、中區：中臺科技大學，訂於115年11月21日（星期六）競賽，該區校內賽115年11月1日截止辦理，115年11月6日區域賽截止報名。"
+          "url": "https://www.tlsh.ylc.edu.tw/2026/06/18/64296/",
+          "quote": "115年11月6日區域賽截止報名"
         }
       ]
     },
     {
-      "kind": "other",
+      "kind": "final_event",
       "label": "中區區決賽（中臺科技大學）",
       "date": "2026-11-21",
       "time": null,
@@ -255,13 +251,13 @@
       "basis": "quote",
       "evidence": [
         {
-          "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27012/a115003658.pdf",
-          "quote": "２、中區：中臺科技大學，訂於115年11月21日（星期六）競賽，該區校內賽115年11月1日截止辦理，115年11月6日區域賽截止報名。"
+          "url": "https://www.tlsh.ylc.edu.tw/2026/06/18/64296/",
+          "quote": "中區：中臺科技大學，訂於115年11月21日（星期六）競賽"
         }
       ]
     },
     {
-      "kind": "registration_deadline",
+      "kind": "other",
       "label": "北一區校內賽辦理截止",
       "date": "2026-11-15",
       "time": null,
@@ -270,13 +266,13 @@
       "evidence": [
         {
           "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27012/a115003658.pdf",
-          "quote": "３、北一區：東南科技大學，訂於115年12月5日（星期六）競賽，該區校內賽115年11月15日截止辦理， 115年11月20日區域賽截止報名。"
+          "quote": "該區校內賽115年11月15日截止辦理"
         }
       ]
     },
     {
       "kind": "registration_deadline",
-      "label": "北一區區決賽報名截止（校內賽推薦晉級選手）",
+      "label": "北一區區決賽報名截止",
       "date": "2026-11-20",
       "time": null,
       "original": "115年11月20日",
@@ -284,12 +280,12 @@
       "evidence": [
         {
           "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27012/a115003658.pdf",
-          "quote": "３、北一區：東南科技大學，訂於115年12月5日（星期六）競賽，該區校內賽115年11月15日截止辦理， 115年11月20日區域賽截止報名。"
+          "quote": "115年11月20日區域賽截止報名"
         }
       ]
     },
     {
-      "kind": "other",
+      "kind": "final_event",
       "label": "北一區區決賽（東南科技大學）",
       "date": "2026-12-05",
       "time": null,
@@ -298,12 +294,12 @@
       "evidence": [
         {
           "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27012/a115003658.pdf",
-          "quote": "３、北一區：東南科技大學，訂於115年12月5日（星期六）競賽，該區校內賽115年11月15日截止辦理， 115年11月20日區域賽截止報名。"
+          "quote": "北一區：東南科技大學，訂於115年12月5日（星期六）競賽"
         }
       ]
     },
     {
-      "kind": "registration_deadline",
+      "kind": "other",
       "label": "北二區校內賽辦理截止",
       "date": "2026-11-22",
       "time": null,
@@ -312,13 +308,13 @@
       "evidence": [
         {
           "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27012/a115003658.pdf",
-          "quote": "４、北二區：健行科技大學，訂於115年12月12日（星期六）競賽，該區校內賽115年11月22日截止辦理，115年11月27日區域賽截止報名。"
+          "quote": "該區校內賽115年11月22日截止辦理"
         }
       ]
     },
     {
       "kind": "registration_deadline",
-      "label": "北二區區決賽報名截止（校內賽推薦晉級選手）",
+      "label": "北二區區決賽報名截止",
       "date": "2026-11-27",
       "time": null,
       "original": "115年11月27日",
@@ -326,12 +322,12 @@
       "evidence": [
         {
           "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27012/a115003658.pdf",
-          "quote": "４、北二區：健行科技大學，訂於115年12月12日（星期六）競賽，該區校內賽115年11月22日截止辦理，115年11月27日區域賽截止報名。"
+          "quote": "115年11月27日區域賽截止報名"
         }
       ]
     },
     {
-      "kind": "other",
+      "kind": "final_event",
       "label": "北二區區決賽（健行科技大學）",
       "date": "2026-12-12",
       "time": null,
@@ -340,12 +336,12 @@
       "evidence": [
         {
           "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27012/a115003658.pdf",
-          "quote": "４、北二區：健行科技大學，訂於115年12月12日（星期六）競賽，該區校內賽115年11月22日截止辦理，115年11月27日區域賽截止報名。"
+          "quote": "北二區：健行科技大學，訂於115年12月12日（星期六）競賽"
         }
       ]
     },
     {
-      "kind": "registration_deadline",
+      "kind": "other",
       "label": "南區校內賽辦理截止",
       "date": "2026-11-29",
       "time": null,
@@ -353,27 +349,27 @@
       "basis": "quote",
       "evidence": [
         {
-          "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27012/a115003658.pdf",
-          "quote": "競賽，該區校內賽115年11月29日截止辦理，115年12月4日區域賽截止報名。"
+          "url": "https://www.nknush.kh.edu.tw/wp-content/uploads/sites/129/2026/06/2.華人資訊語文競技與創意設計大賞.pdf",
+          "quote": "該區校內賽115年11月29日截止辦理"
         }
       ]
     },
     {
       "kind": "registration_deadline",
-      "label": "南區區決賽報名截止（校內賽推薦晉級選手）",
+      "label": "南區區決賽報名截止",
       "date": "2026-12-04",
       "time": null,
       "original": "115年12月4日",
       "basis": "quote",
       "evidence": [
         {
-          "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27012/a115003658.pdf",
-          "quote": "競賽，該區校內賽115年11月29日截止辦理，115年12月4日區域賽截止報名。"
+          "url": "https://www.nknush.kh.edu.tw/wp-content/uploads/sites/129/2026/06/2.華人資訊語文競技與創意設計大賞.pdf",
+          "quote": "115年12月4日區域賽截止報名"
         }
       ]
     },
     {
-      "kind": "other",
+      "kind": "final_event",
       "label": "南區區決賽（正修科技大學）",
       "date": "2026-12-19",
       "time": null,
@@ -381,8 +377,8 @@
       "basis": "quote",
       "evidence": [
         {
-          "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27012/a115003658.pdf",
-          "quote": "５、南區：正修科技大學，訂於115年12月19日（星期六）"
+          "url": "https://www.nknush.kh.edu.tw/wp-content/uploads/sites/129/2026/06/2.華人資訊語文競技與創意設計大賞.pdf",
+          "quote": "南區：正修科技大學，訂於115年12月19日（星期六）"
         }
       ]
     },
@@ -391,12 +387,12 @@
       "label": "全國總決賽（暫定）",
       "date": "2027-01-26",
       "time": null,
-      "original": "116年1月26日",
+      "original": "2027年1月26日",
       "basis": "quote",
       "evidence": [
         {
-          "url": "https://www.tlsh.ylc.edu.tw/2026/09/03/66733/",
-          "quote": "(三)全國總決賽預定於116年1月26日（星期二）辦理，相關資訊將另行公告於活動網站。"
+          "url": "https://sites.google.com/view/gladworldcontest",
+          "quote": "（二）競賽日期：預定2027年1月26日(星期二)辦理(暫定)。"
         }
       ]
     }
@@ -404,29 +400,25 @@
   "deliverables": [
     {
       "stage": "校內賽",
-      "what": "在本校電腦教室完成所報類科的各項必考測驗，即測即評",
+      "what": "於各校電腦教室以測評系統作答所報類科的各項測驗；各校依參賽人數推派晉級區決賽者",
       "how": "onsite"
     },
     {
-      "stage": "區決賽（學校推薦且具英日文國際認證者）",
-      "what": "在分區承辦大學完成同一類科測驗；口說測驗組另考 50 題口說",
+      "stage": "區決賽",
+      "what": "晉級者到所屬區域承辦學校作答測驗，並於報名時提供同類科英（日）文國際認證證明",
       "how": "onsite"
     },
     {
-      "stage": "全國總決賽（區決賽冠、亞軍）",
-      "what": "同一類科測驗，另加考看中文寫英（日）文、聽寫或譯寫等書寫項目",
+      "stage": "全國總決賽",
+      "what": "各區冠亞軍作答測驗，加考看中文寫英（日）文、聽寫、譯寫等拼寫項目",
       "how": "onsite"
     }
   ],
   "attendance": {
     "value": "all",
-    "where": "校內賽在各校電腦教室；區決賽在國立宜蘭大學、中臺科技大學、東南科技大學、健行科技大學、正修科技大學；總決賽在黎明技術學院、國立臺灣師範大學或指定地點",
+    "where": "校內賽在各校電腦教室；區決賽在各區承辦大學；全國總決賽在黎明技術學院、國立臺灣師範大學或指定地點",
     "basis": "quote",
     "evidence": [
-      {
-        "url": "https://drive.google.com/file/d/1ZBwmbn5_W_ZPTLodJ4z7FiQgRY2iN5kP/view?usp=sharing",
-        "quote": "由各校擇定適當日期（請參照下表之校內賽辦理截止日）與場所，自行舉辦校內賽。"
-      },
       {
         "url": "https://drive.google.com/file/d/1ZBwmbn5_W_ZPTLodJ4z7FiQgRY2iN5kP/view?usp=sharing",
         "quote": "一、每梯次在電腦教室進行線上測驗。"
@@ -436,31 +428,23 @@
         "quote": "本賽事不受理遠距視訊應考／監考方式，故報名校內賽考生若因病無法到校，一律以棄賽論處且無法安排補考。"
       },
       {
-        "url": "https://drive.google.com/file/d/1ZBwmbn5_W_ZPTLodJ4z7FiQgRY2iN5kP/view?usp=sharing",
-        "quote": "競賽當天請攜帶下列應考所需物品，包括："
-      },
-      {
-        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27012/a115003658.pdf",
-        "quote": "１、東區：國立宜蘭大學，訂於115年11月14日（星期六）競賽，該區校內賽115年10月25日截止辦理，115年10月30日區域賽截止報名。"
-      },
-      {
-        "url": "https://drive.google.com/file/d/1ZBwmbn5_W_ZPTLodJ4z7FiQgRY2iN5kP/view?usp=sharing",
+        "url": "https://sites.google.com/view/gladworldcontest",
         "quote": "（一）全國總決賽地點：黎明技術學院、國立臺灣師範大學或指定地點。"
       }
     ]
   },
   "fee": {
     "value": "required",
-    "amount": "區決賽每人工本事務費 50 元（口說測驗組 100 元）；校內賽報名費由各校自訂；總決賽免報名費，口說測驗組仍收工本事務費 100 元",
+    "amount": "區決賽工本事務費每人 50 元（專業英文口說測驗組 100 元），不退費；校內賽報名費由各校自訂；總決賽免報名費，口說測驗組仍收工本事務費 100 元",
     "basis": "quote",
     "evidence": [
       {
-        "url": "https://drive.google.com/file/d/1ZBwmbn5_W_ZPTLodJ4z7FiQgRY2iN5kP/view?usp=sharing",
-        "quote": "為永續服務與維護競賽品質，基於使用者付費原則，各校辦理校內賽得請自訂報名費用收取機制，可參照下列原則編列監評與試務費用。"
+        "url": "https://sites.google.com/view/gladworldcontest",
+        "quote": "每位報名本屆區決賽之選手須酌收工本事務費50元；若為報名參賽專業英文口說測驗(Speaking Tests)組，則酌收工本事務費100元，無論競賽當天是否到考，皆不予退費。"
       },
       {
         "url": "https://drive.google.com/file/d/1ZBwmbn5_W_ZPTLodJ4z7FiQgRY2iN5kP/view?usp=sharing",
-        "quote": "（二）有鑑於歷屆缺考問題導致資源耗損，每位報名本屆區決賽之選手須酌收工本事務費50 元；若為報名參賽專業英文口說測驗(Speaking Tests)組，則酌收工本事務費100 元，無論競賽當天是否到考，皆不予退費。"
+        "quote": "為永續服務與維護競賽品質，基於使用者付費原則，各校辦理校內賽得請自訂報名費用收取機制"
       },
       {
         "url": "https://drive.google.com/file/d/1ZBwmbn5_W_ZPTLodJ4z7FiQgRY2iN5kP/view?usp=sharing",
@@ -469,20 +453,16 @@
     ]
   },
   "prizes": {
-    "text": "區決賽與總決賽各組頒個人獎冠軍 1 名、亞軍 2 名、季軍 3 名，第四名起成績前百分之二十頒金腦獎，全程參賽者頒參賽證書；各區冠、亞軍可報名總決賽。總決賽另頒團體獎冠軍 1 名、亞軍 2 名、季軍 3 名；個人獎冠軍獲獎牌與獎狀，其他獎次僅頒獎狀。高中職組、國中組日文單詞組以外各科目總決賽冠軍，獲補助免費參加當年度 Ivy Cup 國際口語大賽初賽一次。",
+    "text": "區決賽與總決賽各組個人獎：冠軍 1 名、亞軍 2 名、季軍 3 名；第四名起成績前 20% 頒金腦獎；全程參賽者頒參賽證書；指導學生獲前三名或金腦獎之教師頒教師指導獎證書。總決賽另有團體獎（冠軍 1、亞軍 2、季軍 3）與團體優勝獎；總決賽個人獎冠軍頒獎牌與獎狀，其他獎次僅頒獎狀。高中職組、國中組各科目總決賽冠軍可獲補助免費參加 Ivy Cup 國際口語大賽初賽一次。",
     "basis": "quote",
     "evidence": [
-      {
-        "url": "https://drive.google.com/file/d/1ZBwmbn5_W_ZPTLodJ4z7FiQgRY2iN5kP/view?usp=sharing",
-        "quote": "參賽選手以各區區決賽之成績高低進行該區區決賽排序，區決賽獎勵方式分為個人獎（含金腦獎）、成功參賽獎及教師指導獎，共三種。"
-      },
       {
         "url": "https://drive.google.com/file/d/1ZBwmbn5_W_ZPTLodJ4z7FiQgRY2iN5kP/view?usp=sharing",
         "quote": "（一）個人獎獲獎名額：冠軍一名、亞軍二名、季軍三名。"
       },
       {
         "url": "https://drive.google.com/file/d/1ZBwmbn5_W_ZPTLodJ4z7FiQgRY2iN5kP/view?usp=sharing",
-        "quote": "（二）個人金腦獎獲獎名額：各組從第四名次開始計算，依成績排名前百分之二十"
+        "quote": "（二）個人金腦獎獲獎名額：各組從第四名次開始計算，依成績排名前百分之二十（大會得依參賽人數與表現作調整）。"
       },
       {
         "url": "https://drive.google.com/file/d/1ZBwmbn5_W_ZPTLodJ4z7FiQgRY2iN5kP/view?usp=sharing",
@@ -490,7 +470,7 @@
       },
       {
         "url": "https://drive.google.com/file/d/1ZBwmbn5_W_ZPTLodJ4z7FiQgRY2iN5kP/view?usp=sharing",
-        "quote": "獲得本屆（2026 年）各區區決賽個人獎前二名（冠軍、亞軍）之選手"
+        "quote": "（四）教師指導獎獲獎名額：凡所指導學生獲得個人獎前三名或金腦獎，即頒予教師指導獎證書。"
       },
       {
         "url": "https://drive.google.com/file/d/1ZBwmbn5_W_ZPTLodJ4z7FiQgRY2iN5kP/view?usp=sharing",
@@ -502,11 +482,7 @@
       },
       {
         "url": "https://drive.google.com/file/d/1ZBwmbn5_W_ZPTLodJ4z7FiQgRY2iN5kP/view?usp=sharing",
-        "quote": "（七） 高中職組、國中組之專業英文詞彙組、專業英文口說測驗(Speaking Tests)組、"
-      },
-      {
-        "url": "https://drive.google.com/file/d/1ZBwmbn5_W_ZPTLodJ4z7FiQgRY2iN5kP/view?usp=sharing",
-        "quote": "專業/實用英文聽寫能力組、英語文文法聽寫能力組、一般英文單字組各科目總決賽第一名冠軍選手，可獲得補助免費參加(當年度)Ivy Cup (常春藤大學聯盟)國際口語大賽初賽(全球海選賽)乙次。"
+        "quote": "總決賽第一名冠軍選手，可獲得補助免費參加(當年度)Ivy Cup (常春藤大學聯盟)國際口語大賽初賽(全球海選賽)乙次。"
       }
     ]
   },
@@ -526,17 +502,17 @@
     "official": "https://sites.google.com/view/gladworldcontest",
     "rules": [
       {
-        "title": "2026-2027 專業英日文(ESP)詞彙與聽寫說能力大賽實施要點",
+        "title": "實施要點（PDF）",
         "url": "https://drive.google.com/file/d/1ZBwmbn5_W_ZPTLodJ4z7FiQgRY2iN5kP/view?usp=sharing"
-      },
-      {
-        "title": "國立臺灣師範大學函（115年6月2日）",
-        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/27012/a115003658.pdf"
       }
     ],
     "registration": null
   },
   "found_via": [
+    {
+      "name": "sites.google.com",
+      "url": "https://sites.google.com/view/gladworldcontest"
+    },
     {
       "name": "drive.google.com",
       "url": "https://drive.google.com/file/d/1ZBwmbn5_W_ZPTLodJ4z7FiQgRY2iN5kP/view?usp=sharing"
@@ -575,21 +551,25 @@
     }
   ],
   "verification": {
-    "last_verified": "2026-12-07",
-    "method": "single",
+    "last_verified": "2026-12-09",
+    "method": "dual",
     "unread": [
+      "附件一：校內賽申請表（Excel）",
+      "附件二：校內賽參賽學生名單（Excel）",
+      "附件三：區決賽申請表（Excel）",
+      "附件四：區決賽參賽學生名單（Excel）",
       "公文函_教師參賽報名網址、教師研習報名網址更正.pdf",
-      "各區區決賽活動流程公告"
+      "第十五屆大賽 DM（PDF）"
     ],
     "note": null,
     "readers": [
+      "claude-opus-5-5",
       "claude-opus-5-5"
     ]
   },
   "first_seen": "2026-11-24",
-  "updated": "2026-12-07",
-  "conflict": "國立臺灣師範大學115年6月2日函寫由校內賽參賽選手中遴選10%的名額晉級區決賽；實施要點寫依實際全程參賽人數每10人取2名晉級區決賽。",
-  "level": "checked",
+  "updated": "2026-12-09",
+  "level": "verified",
   "url": "https://yuanaruru.com/tw-hs-contests/contests/2026-esp-vocabulary-listening-speaking/",
   "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2026-esp-vocabulary-listening-speaking.md"
 }

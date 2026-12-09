@@ -3,7 +3,7 @@ title: "2027台灣燈會在苗栗－全國花燈競賽"
 description: "全國各級學校師生及民眾依組別創作花燈，線上報名並上傳圖檔及核章確認單後，親自送件至苗栗展覽區參賽。"
 appliesTo: "2027 這一屆"
 caveat: "報名已於 2026-12-04 23:59 截止。"
-lastVerified: 2026-12-07
+lastVerified: 2026-12-09
 kind: "contest"
 deadline: "2026-12-04"
 sources:

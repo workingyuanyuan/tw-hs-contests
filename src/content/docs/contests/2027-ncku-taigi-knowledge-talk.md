@@ -3,7 +3,7 @@ title: "2027 成功台語講智識競賽"
 description: "個人或至多 5 人隊伍以台語在舞台上講述一項知識或技能，演出 5 至 7 分鐘。"
 appliesTo: "2027 這一屆"
 caveat: "高中職學生與大專生或社會人士同組評比。"
-lastVerified: 2026-12-07
+lastVerified: 2026-12-09
 kind: "contest"
 deadline: "2027-03-19"
 sources:

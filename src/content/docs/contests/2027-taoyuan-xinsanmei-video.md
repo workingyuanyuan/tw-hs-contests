@@ -3,7 +3,7 @@ title: "115年度心三美典範遴選活動"
 description: "桃園市高中職、國中小師生與家長以問安、感謝、做好事為主題拍攝紀錄片或創意影片參選。"
 appliesTo: "115 年度 這一屆"
 caveat: "高中職學生與大專生或社會人士同組評比。線上繳件表單網址不一致：教育局函（115年度心三美典範遴選活動實施計畫.pdf）與學校公告頁寫 https://forms.gle/3LXhRLoYFdLJZxTt5，實施計畫（桃園市115年度心三美典範遴選活動實施計畫.pdf）寫 https://forms.gle/bZyZzFRtwspUFumCA。"
-lastVerified: 2026-12-07
+lastVerified: 2026-12-09
 kind: "contest"
 deadline: "2027-01-22"
 sources:

@@ -3,7 +3,7 @@ title: "第 2 屆王源林美術獎"
 description: "具中華民國國籍的油畫創作者，以台灣意象為元素創作油彩或壓克力畫作參賽。"
 appliesTo: "第 2 屆 這一屆"
 caveat: "報名已於 2026-12-04 截止。"
-lastVerified: 2026-12-07
+lastVerified: 2026-12-09
 kind: "contest"
 deadline: "2026-12-04"
 sources:

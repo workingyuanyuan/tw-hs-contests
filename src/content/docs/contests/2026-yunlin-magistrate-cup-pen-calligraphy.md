@@ -3,7 +3,7 @@ title: "「縣長盃」硬筆書法比賽"
 description: "雲林縣學生、教師、公務人員與民眾以硬筆楷書書寫主辦單位指定的品德教育經典詞句。"
 appliesTo: "115 年 這一屆"
 caveat: "報名已於 2026-12-03 16:00 截止。"
-lastVerified: 2026-12-07
+lastVerified: 2026-12-09
 kind: "contest"
 deadline: "2026-12-03"
 sources:

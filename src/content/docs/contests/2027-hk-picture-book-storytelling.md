@@ -3,7 +3,7 @@ title: "2027年「故事開演啦！」全國大專暨高中職繪本創意說�
 description: "大專及高中職學生個人或 2 至 5 人組隊，以中文或英文繪本創作故事說演影片參賽。"
 appliesTo: "2027 這一屆"
 caveat: "日期與時間都是臺灣時間。"
-lastVerified: 2026-12-07
+lastVerified: 2026-12-09
 kind: "contest"
 deadline: "2027-01-30"
 sources:

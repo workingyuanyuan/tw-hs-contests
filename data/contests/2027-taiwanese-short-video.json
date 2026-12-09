@@ -1,0 +1,255 @@
+{
+  "schema": 1,
+  "id": "2027-taiwanese-short-video",
+  "title": "2026–2027 全國學生臺語短影音創作徵集",
+  "edition": "2026–2027",
+  "summary": "全國在學學生個人或團隊以臺語拍攝短影音，講述一個與臺灣有關的故事。",
+  "organizers": [
+    {
+      "name": "台北天母扶輪社",
+      "role": "主辦"
+    },
+    {
+      "name": "美哉福爾摩沙委員會",
+      "role": "主辦"
+    }
+  ],
+  "categories": [
+    "影音",
+    "語文與寫作"
+  ],
+  "eligibility": {
+    "levels": [
+      "國小",
+      "國中",
+      "高中",
+      "高職",
+      "五專",
+      "大專"
+    ],
+    "division": "mixed",
+    "regions": [
+      "全國"
+    ],
+    "nomination": "none",
+    "team_min": 1,
+    "team_max": null,
+    "teacher": "unknown",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://park.lukemedia.com.tw/taiwanese-short-video/rules",
+        "quote": "全國在學學生，個人或團隊皆可投稿。"
+      },
+      {
+        "url": "https://park.lukemedia.com.tw/taiwanese-short-video/rules",
+        "quote": "15歲以下組：截止日年齡15歲（含）以下"
+      },
+      {
+        "url": "https://park.lukemedia.com.tw/taiwanese-short-video/rules",
+        "quote": "16歲以上組：截止日年齡16歲（含）以上"
+      },
+      {
+        "url": "https://park.lukemedia.com.tw/taiwanese-short-video/rules",
+        "quote": "第一階段「簡易報名」：先填寫創作者、分組及聯絡資料，即可取得報名編號與不可公開分享的專屬補件連結；此階段不必先有影片。"
+      }
+    ]
+  },
+  "dates": [
+    {
+      "kind": "other",
+      "label": "開始徵件",
+      "date": "2026-09-01",
+      "time": "00:00",
+      "original": "2026年9月1日00:00",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://bhuntr.com/tw/competitions/rguunzkvreraq6b44x",
+          "quote": "開始徵件：2026年9月1日00:00"
+        }
+      ]
+    },
+    {
+      "kind": "registration_deadline",
+      "label": "簡易報名截止",
+      "date": "2027-03-10",
+      "time": "23:59",
+      "original": "2026年9月1日00:00起至2027年3月10日23:59止",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://park.lukemedia.com.tw/taiwanese-short-video/rules",
+          "quote": "2026年9月1日00:00起至2027年3月10日23:59止，均以臺灣時間為準。"
+        }
+      ]
+    },
+    {
+      "kind": "submission_deadline",
+      "label": "作品補件截止",
+      "date": "2027-03-10",
+      "time": "23:59",
+      "original": "2027年3月10日23:59",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://park.lukemedia.com.tw/taiwanese-short-video/",
+          "quote": "最晚於2027年3月10日23:59前補齊作品資料，才會正式進入評選。"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "資格審查及評選",
+      "date": "2027-03-31",
+      "time": null,
+      "original": "2027年3月11日至3月31日",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://bhuntr.com/tw/competitions/rguunzkvreraq6b44x",
+          "quote": "資格審查及評選：2027年3月11日至3月31日"
+        }
+      ]
+    },
+    {
+      "kind": "result_announcement",
+      "label": "結果公告（預定）",
+      "date": "2027-04-15",
+      "time": null,
+      "original": "預定2027年4月15日",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://bhuntr.com/tw/competitions/rguunzkvreraq6b44x",
+          "quote": "結果公告：預定2027年4月15日"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "獎金及獎狀寄發完成（預定）",
+      "date": "2027-05-15",
+      "time": null,
+      "original": "預定2027年5月15日前完成",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://bhuntr.com/tw/competitions/rguunzkvreraq6b44x",
+          "quote": "獎金及獎狀寄發：預定2027年5月15日前完成"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "YouTube 觀看權限須維持「公開」或「不公開」至此日",
+      "date": "2027-06-30",
+      "time": null,
+      "original": "2027年6月30日",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://park.lukemedia.com.tw/taiwanese-short-video/rules",
+          "quote": "作品須上傳至YouTube，觀看權限維持「公開」或「不公開」至2027年6月30日；私人影片不予受理。"
+        }
+      ]
+    }
+  ],
+  "deliverables": [
+    {
+      "stage": "簡易報名",
+      "what": "創作者、分組及聯絡資料，取得報名編號與專屬補件連結（不必先有影片）",
+      "how": "online"
+    },
+    {
+      "stage": "作品補件",
+      "what": "30–90 秒臺語短影音（直式或橫式）上傳 YouTube，設為「公開」或「不公開」，再以專屬補件連結填寫影片網址、作品資料、協助與素材揭露及投稿聲明",
+      "how": "online"
+    }
+  ],
+  "attendance": {
+    "value": "none",
+    "where": null,
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://park.lukemedia.com.tw/taiwanese-short-video/rules"
+      },
+      {
+        "url": "https://park.lukemedia.com.tw/taiwanese-short-video/"
+      },
+      {
+        "url": "https://bhuntr.com/tw/competitions/rguunzkvreraq6b44x"
+      }
+    ]
+  },
+  "fee": {
+    "value": "none",
+    "amount": null,
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://park.lukemedia.com.tw/taiwanese-short-video/rules"
+      },
+      {
+        "url": "https://park.lukemedia.com.tw/taiwanese-short-video/"
+      },
+      {
+        "url": "https://bhuntr.com/tw/competitions/rguunzkvreraq6b44x"
+      }
+    ]
+  },
+  "prizes": {
+    "text": "15歲以下組與16歲以上組各頒第一名 1 名 10,000 元、第二名 2 名各 5,000 元、優選獎 10 名各 1,000 元，總獎金 60,000 元；所有得獎學生均頒發實體獎狀及電子獎狀。",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://park.lukemedia.com.tw/taiwanese-short-video/rules",
+        "quote": "兩組各編列新臺幣30,000元，獎項與金額完全相同；兩組各有新臺幣10,000元首獎。"
+      },
+      {
+        "url": "https://bhuntr.com/tw/competitions/rguunzkvreraq6b44x",
+        "quote": "第一名：1名，每名新臺幣10,000元 第二名：2名，每名新臺幣5,000元 優選獎：10名，每名新臺幣1,000元"
+      },
+      {
+        "url": "https://park.lukemedia.com.tw/taiwanese-short-video/rules",
+        "quote": "兩組共26個獎項、總獎金新臺幣60,000元；所有得獎學生均頒發實體獎狀及電子獎狀。"
+      }
+    ]
+  },
+  "ai_policy": {
+    "value": "unknown",
+    "basis": "unread",
+    "evidence": []
+  },
+  "links": {
+    "official": "https://park.lukemedia.com.tw/taiwanese-short-video/",
+    "rules": [
+      {
+        "title": "徵集辦法",
+        "url": "https://park.lukemedia.com.tw/taiwanese-short-video/rules"
+      }
+    ],
+    "registration": "https://park.lukemedia.com.tw/taiwanese-short-video/apply"
+  },
+  "found_via": [
+    {
+      "name": "獎金獵人 競賽平台",
+      "url": "https://bhuntr.com/tw/competitions/rguunzkvreraq6b44x"
+    }
+  ],
+  "verification": {
+    "last_verified": "2026-12-09",
+    "method": "dual",
+    "unread": [
+      "個人資料蒐集、處理及利用告知事項"
+    ],
+    "note": "兩次讀取不一致，未列出：AI 規定：allowed 對 restricted",
+    "readers": [
+      "claude-opus-5-5",
+      "claude-opus-5-5"
+    ]
+  },
+  "first_seen": "2026-12-09",
+  "updated": "2026-12-09"
+}

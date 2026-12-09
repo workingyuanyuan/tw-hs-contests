@@ -3,7 +3,7 @@ title: "第四屆《永續家園・共好世界》行動計畫"
 description: "高中職、大專學生或教師個人或組隊，在地社區執行對應 SDGs 的永續行動計畫並提交成果。"
 appliesTo: "第四屆 這一屆"
 caveat: "高中職學生與大專生或社會人士同組評比。"
-lastVerified: 2026-12-07
+lastVerified: 2026-12-09
 kind: "contest"
 deadline: "2027-01-03"
 sources:

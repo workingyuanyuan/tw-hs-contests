@@ -3,7 +3,7 @@ title: "結合少樣本學習、資料生成與多模態視覺語言模型（VLM
 description: "高中職以上學生與社會人士組隊，以 AI 模型偵測太陽能板影像瑕疵位置並生成根因說明。"
 appliesTo: "AI CUP 2026 秋季賽 這一屆"
 caveat: "報名已於 2026-11-30 23:59 截止。"
-lastVerified: 2026-12-07
+lastVerified: 2026-12-09
 kind: "contest"
 deadline: "2026-11-30"
 sources:

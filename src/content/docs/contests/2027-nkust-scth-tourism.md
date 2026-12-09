@@ -3,7 +3,7 @@ title: "2027 大南方觀光餐旅學術研討會"
 description: "高中生、大學生與碩博士生分組投稿觀光餐旅研究（高中組為小論文），入選者在研討會發表並評獎。"
 appliesTo: "2027 這一屆"
 caveat: "日期與時間都是臺灣時間。"
-lastVerified: 2026-12-07
+lastVerified: 2026-12-09
 kind: "contest"
 deadline: "2027-03-26"
 sources:

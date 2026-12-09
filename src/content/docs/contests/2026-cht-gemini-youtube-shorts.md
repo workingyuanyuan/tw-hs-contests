@@ -3,7 +3,7 @@ title: "Gemini超行 精采玩大的！YouTube Shorts 創作大賽"
 description: "年滿 18 歲的中華民國國民用 Google AI 生成工具創作自訂主題的 AI 短影片。"
 appliesTo: "2026 這一屆"
 caveat: "報名已於 2026-11-30 18:00 截止。"
-lastVerified: 2026-12-07
+lastVerified: 2026-12-09
 kind: "contest"
 deadline: "2026-11-30"
 sources:

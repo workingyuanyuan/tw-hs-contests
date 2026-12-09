@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "id": "2026-ntsec-science-esp",
-  "title": "2026 年第七屆科學與科普專業英文(ESP)能力大賽",
-  "edition": "2026 年第七屆",
-  "summary": "高中職、大專學生與教師在電腦上作答科學或科普專業英文詞彙測驗，依成績排名。",
+  "title": "2026年第七屆科學與科普專業英文(ESP)能力大賽",
+  "edition": "第七屆",
+  "summary": "高中職、大專學生與教師應考科學或科普專業英文詞彙測驗，依成績排名。",
   "organizers": [
     {
       "name": "教育部",
@@ -113,8 +113,8 @@
       "全國"
     ],
     "nomination": "school",
-    "team_min": 1,
-    "team_max": 1,
+    "team_min": null,
+    "team_max": null,
     "teacher": "required",
     "basis": "quote",
     "evidence": [
@@ -136,18 +136,18 @@
       },
       {
         "url": "https://drive.google.com/file/d/1wCKI_i3GbXiSBX1nL6d6xrTaCxLZL9Gd/view?usp=sharing",
-        "quote": "每班至多薦派15 位選手參加，每校不超過40 人，"
+        "quote": "每班至多薦派15 位選手參加，每校不超過40 人"
       },
       {
         "url": "https://drive.google.com/file/d/1wCKI_i3GbXiSBX1nL6d6xrTaCxLZL9Gd/view?usp=sharing",
-        "quote": "每位選手須有一位指導教師。指導教師請主動參加大賽研習會。"
+        "quote": "每位選手須有一位指導教師。"
       }
     ]
   },
   "dates": [
     {
       "kind": "other",
-      "label": "北一區校內賽會考檢測辦理截止",
+      "label": "北一區校內賽會考檢測辦理截止（辦理校內賽之學校）",
       "date": "2026-10-11",
       "time": null,
       "original": "10/11(日)",
@@ -172,32 +172,14 @@
           "quote": "北一區 新北市立 三重商工 11/07(六) 10/16(五) 10/11(日)"
         },
         {
-          "url": "https://dlsh.tc.edu.tw/p/406-1068-628369,r2145.php?Lang=zh-tw",
-          "quote": "競賽時間：115年11月7日（週六），10月16日（週五）截止報名。"
-        }
-      ]
-    },
-    {
-      "kind": "final_event",
-      "label": "北一區區決賽",
-      "date": "2026-11-07",
-      "time": null,
-      "original": "11/07(六)",
-      "basis": "quote",
-      "evidence": [
-        {
-          "url": "https://drive.google.com/file/d/1wCKI_i3GbXiSBX1nL6d6xrTaCxLZL9Gd/view?usp=sharing",
-          "quote": "北一區 新北市立 三重商工 11/07(六) 10/16(五) 10/11(日)"
-        },
-        {
-          "url": "https://dlsh.tc.edu.tw/p/406-1068-628369,r2145.php?Lang=zh-tw",
-          "quote": "競賽時間：115年11月7日（週六），10月16日（週五）截止報名。"
+          "url": "https://www.ntsh.ntct.edu.tw/ischool/public/news_view/show.php?nid=22673",
+          "quote": "２、競賽時間：115年11月7日（週六），10月16日（週五）截止報名。"
         }
       ]
     },
     {
       "kind": "other",
-      "label": "東區校內賽會考檢測辦理截止",
+      "label": "東區校內賽會考檢測辦理截止（辦理校內賽之學校）",
       "date": "2026-10-18",
       "time": null,
       "original": "10/18(日)",
@@ -222,32 +204,14 @@
           "quote": "東區 國立宜蘭大學 11/14(六) 10/23(五) 10/18(日)"
         },
         {
-          "url": "https://dlsh.tc.edu.tw/p/406-1068-628369,r2145.php?Lang=zh-tw",
-          "quote": "競賽時間：115年11月14日（週六），10月23日（週五）截止報名。"
-        }
-      ]
-    },
-    {
-      "kind": "final_event",
-      "label": "東區區決賽",
-      "date": "2026-11-14",
-      "time": null,
-      "original": "11/14(六)",
-      "basis": "quote",
-      "evidence": [
-        {
-          "url": "https://drive.google.com/file/d/1wCKI_i3GbXiSBX1nL6d6xrTaCxLZL9Gd/view?usp=sharing",
-          "quote": "東區 國立宜蘭大學 11/14(六) 10/23(五) 10/18(日)"
-        },
-        {
-          "url": "https://dlsh.tc.edu.tw/p/406-1068-628369,r2145.php?Lang=zh-tw",
-          "quote": "競賽時間：115年11月14日（週六），10月23日（週五）截止報名。"
+          "url": "https://www.ntsh.ntct.edu.tw/ischool/public/news_view/show.php?nid=22673",
+          "quote": "２、競賽時間：115年11月14日（週六），10月23日（週五）截止報名。"
         }
       ]
     },
     {
       "kind": "other",
-      "label": "中區校內賽會考檢測辦理截止",
+      "label": "中區校內賽會考檢測辦理截止（辦理校內賽之學校）",
       "date": "2026-10-25",
       "time": null,
       "original": "10/25(日)",
@@ -272,32 +236,50 @@
           "quote": "中區 中臺科技大學 11/21(六) 10/30(五) 10/25(日)"
         },
         {
-          "url": "https://dlsh.tc.edu.tw/p/406-1068-628369,r2145.php?Lang=zh-tw",
-          "quote": "競賽時間：115年11月21日（週六），10月30日（週五）截止報名。"
+          "url": "https://www.ntsh.ntct.edu.tw/ischool/public/news_view/show.php?nid=22673",
+          "quote": "２、競賽時間：115年11月21日（週六），10月30日（週五）截止報名。"
         }
       ]
     },
     {
       "kind": "final_event",
-      "label": "中區區決賽",
-      "date": "2026-11-21",
+      "label": "北一區區決賽",
+      "date": "2026-11-07",
       "time": null,
-      "original": "11/21(六)",
+      "original": "11/07(六)",
       "basis": "quote",
       "evidence": [
         {
           "url": "https://drive.google.com/file/d/1wCKI_i3GbXiSBX1nL6d6xrTaCxLZL9Gd/view?usp=sharing",
-          "quote": "中區 中臺科技大學 11/21(六) 10/30(五) 10/25(日)"
+          "quote": "北一區 新北市立 三重商工 11/07(六) 10/16(五) 10/11(日)"
         },
         {
-          "url": "https://dlsh.tc.edu.tw/p/406-1068-628369,r2145.php?Lang=zh-tw",
-          "quote": "競賽時間：115年11月21日（週六），10月30日（週五）截止報名。"
+          "url": "https://www.ntsh.ntct.edu.tw/ischool/public/news_view/show.php?nid=22673",
+          "quote": "２、競賽時間：115年11月7日（週六），10月16日（週五）截止報名。"
+        }
+      ]
+    },
+    {
+      "kind": "final_event",
+      "label": "東區區決賽",
+      "date": "2026-11-14",
+      "time": null,
+      "original": "11/14(六)",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://drive.google.com/file/d/1wCKI_i3GbXiSBX1nL6d6xrTaCxLZL9Gd/view?usp=sharing",
+          "quote": "東區 國立宜蘭大學 11/14(六) 10/23(五) 10/18(日)"
+        },
+        {
+          "url": "https://www.ntsh.ntct.edu.tw/ischool/public/news_view/show.php?nid=22673",
+          "quote": "２、競賽時間：115年11月14日（週六），10月23日（週五）截止報名。"
         }
       ]
     },
     {
       "kind": "other",
-      "label": "北二區校內賽會考檢測辦理截止",
+      "label": "北二區校內賽會考檢測辦理截止（辦理校內賽之學校）",
       "date": "2026-11-15",
       "time": null,
       "original": "11/15(日)",
@@ -322,32 +304,32 @@
           "quote": "北二區 健行科技大學 12/12(六) 11/20(五) 11/15(日)"
         },
         {
-          "url": "https://dlsh.tc.edu.tw/p/406-1068-628369,r2145.php?Lang=zh-tw",
-          "quote": "競賽時間：115年12月12日（週六），11月20日（週五）截止報名。"
+          "url": "https://www.ntsh.ntct.edu.tw/ischool/public/news_view/show.php?nid=22673",
+          "quote": "４、競賽時間：115年12月12日（週六），11月20日（週五）截止報名。"
         }
       ]
     },
     {
       "kind": "final_event",
-      "label": "北二區區決賽",
-      "date": "2026-12-12",
+      "label": "中區區決賽",
+      "date": "2026-11-21",
       "time": null,
-      "original": "12/12(六)",
+      "original": "11/21(六)",
       "basis": "quote",
       "evidence": [
         {
           "url": "https://drive.google.com/file/d/1wCKI_i3GbXiSBX1nL6d6xrTaCxLZL9Gd/view?usp=sharing",
-          "quote": "北二區 健行科技大學 12/12(六) 11/20(五) 11/15(日)"
+          "quote": "中區 中臺科技大學 11/21(六) 10/30(五) 10/25(日)"
         },
         {
-          "url": "https://dlsh.tc.edu.tw/p/406-1068-628369,r2145.php?Lang=zh-tw",
-          "quote": "競賽時間：115年12月12日（週六），11月20日（週五）截止報名。"
+          "url": "https://www.ntsh.ntct.edu.tw/ischool/public/news_view/show.php?nid=22673",
+          "quote": "２、競賽時間：115年11月21日（週六），10月30日（週五）截止報名。"
         }
       ]
     },
     {
       "kind": "other",
-      "label": "南區校內賽會考檢測辦理截止",
+      "label": "南區校內賽會考檢測辦理截止（辦理校內賽之學校）",
       "date": "2026-11-22",
       "time": null,
       "original": "11/22(日)",
@@ -372,8 +354,26 @@
           "quote": "南區 正修科技大學 12/19(六) 11/27(五) 11/22(日)"
         },
         {
-          "url": "https://dlsh.tc.edu.tw/p/406-1068-628369,r2145.php?Lang=zh-tw",
-          "quote": "競賽時間：115年12月19日（週六），11月27日（週五）截止報名。"
+          "url": "https://www.ntsh.ntct.edu.tw/ischool/public/news_view/show.php?nid=22673",
+          "quote": "２、競賽時間：115年12月19日（週六），11月27日（週五）截止報名。"
+        }
+      ]
+    },
+    {
+      "kind": "final_event",
+      "label": "北二區區決賽",
+      "date": "2026-12-12",
+      "time": null,
+      "original": "12/12(六)",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://drive.google.com/file/d/1wCKI_i3GbXiSBX1nL6d6xrTaCxLZL9Gd/view?usp=sharing",
+          "quote": "北二區 健行科技大學 12/12(六) 11/20(五) 11/15(日)"
+        },
+        {
+          "url": "https://www.ntsh.ntct.edu.tw/ischool/public/news_view/show.php?nid=22673",
+          "quote": "４、競賽時間：115年12月12日（週六），11月20日（週五）截止報名。"
         }
       ]
     },
@@ -390,56 +390,14 @@
           "quote": "南區 正修科技大學 12/19(六) 11/27(五) 11/22(日)"
         },
         {
-          "url": "https://dlsh.tc.edu.tw/p/406-1068-628369,r2145.php?Lang=zh-tw",
-          "quote": "競賽時間：115年12月19日（週六），11月27日（週五）截止報名。"
-        }
-      ]
-    },
-    {
-      "kind": "result_announcement",
-      "label": "北一區區決賽獲獎名單公告",
-      "date": "2026-11-16",
-      "time": null,
-      "original": "2026-11-16",
-      "basis": "quote",
-      "evidence": [
-        {
-          "url": "https://sites.google.com/view/ntseccompetition/",
-          "quote": "[2026-11-16] [獲獎名單] 2026年第七屆科學與科普專業英文(ESP)能力大賽 【北一區 區決賽】獲獎名單"
-        }
-      ]
-    },
-    {
-      "kind": "result_announcement",
-      "label": "東區區決賽獲獎名單公告",
-      "date": "2026-11-24",
-      "time": null,
-      "original": "2026-11-24",
-      "basis": "quote",
-      "evidence": [
-        {
-          "url": "https://sites.google.com/view/ntseccompetition/",
-          "quote": "[2026-11-24] [獲獎名單] 2026年第七屆科學與科普專業英文(ESP)能力大賽 【東區 區決賽】獲獎名單"
-        }
-      ]
-    },
-    {
-      "kind": "result_announcement",
-      "label": "中區區決賽獲獎名單公告",
-      "date": "2026-12-03",
-      "time": null,
-      "original": "2026-12-03",
-      "basis": "quote",
-      "evidence": [
-        {
-          "url": "https://sites.google.com/view/ntseccompetition/",
-          "quote": "[2026-12-03] [獲獎名單] 2026年第七屆科學與科普專業英文(ESP)能力大賽 【中區 區決賽】獲獎名單"
+          "url": "https://www.ntsh.ntct.edu.tw/ischool/public/news_view/show.php?nid=22673",
+          "quote": "２、競賽時間：115年12月19日（週六），11月27日（週五）截止報名。"
         }
       ]
     },
     {
       "kind": "other",
-      "label": "口說測驗組線上報名時間暫定公告（限入圍總決賽者）",
+      "label": "口說測驗組線上報名時間公告（暫定）",
       "date": "2027-01-04",
       "time": null,
       "original": "2027 年1 月4 日(一)",
@@ -447,13 +405,13 @@
       "evidence": [
         {
           "url": "https://drive.google.com/file/d/1wCKI_i3GbXiSBX1nL6d6xrTaCxLZL9Gd/view?usp=sharing",
-          "quote": "【口說測驗組】額外開放線上報名時間，暫定於：2027 年1 月4 日(一)公告至活動網站"
+          "quote": "3. 【口說測驗組】額外開放線上報名時間，暫定於：2027 年1 月4 日(一)公告至活動網站"
         }
       ]
     },
     {
       "kind": "final_event",
-      "label": "總決賽（限區決賽各類科前三名）",
+      "label": "總決賽（區決賽各類科前三名）",
       "date": "2027-03-20",
       "time": null,
       "original": "116 年3 月20 日（星期六）",
@@ -468,29 +426,29 @@
   ],
   "deliverables": [
     {
-      "stage": "校內賽會考檢測（學校自行申辦，可增加區決賽名額）",
-      "what": "在校內電腦教室以競賽軟體作答測驗二至測驗六",
+      "stage": "校內賽會考檢測（學校自行申辦，非必要）",
+      "what": "專業英文詞彙測驗二至六，用以增加區決賽可推派人數",
       "how": "onsite"
     },
     {
       "stage": "區決賽",
-      "what": "電腦線上即測即評測驗二至測驗六（看英文選中文、聽英文選中文、聽英文選英文、看中文聽選發音、看英文選發音），各 100 題",
+      "what": "在電腦教室線上作答測驗二至六（看英文選中文、聽英文選中文、聽英文選英文、看中文聽選發音、看英文選發音），各 100 題",
       "how": "onsite"
     },
     {
-      "stage": "總決賽",
-      "what": "電腦線上測驗一至測驗六，加考看中文寫英文 100 題",
+      "stage": "總決賽（區決賽各類科前三名）",
+      "what": "測驗一至六，加考看中文寫英文",
       "how": "onsite"
     },
     {
-      "stage": "總決賽口說測驗組（自願加報）",
+      "stage": "口說測驗組（總決賽入圍者自由加報）",
       "what": "口說測驗 50 題，依題意說出正確英文",
       "how": "onsite"
     }
   ],
   "attendance": {
     "value": "all",
-    "where": "區決賽於新北市立三重商工、國立宜蘭大學、中臺科技大學、健行科技大學、正修科技大學五區；總決賽於國立臺灣科學教育館",
+    "where": "區決賽：新北市立三重商工、國立宜蘭大學、中臺科技大學、健行科技大學、正修科技大學；總決賽：國立臺灣科學教育館",
     "basis": "quote",
     "evidence": [
       {
@@ -499,7 +457,7 @@
       },
       {
         "url": "https://drive.google.com/file/d/1wCKI_i3GbXiSBX1nL6d6xrTaCxLZL9Gd/view?usp=sharing",
-        "quote": "區決賽分為五個區域，各區時間和地點如下表。如有變動則以本活動網站公告為主。"
+        "quote": "區決賽分為五個區域，各區時間和地點如下表。"
       },
       {
         "url": "https://drive.google.com/file/d/1wCKI_i3GbXiSBX1nL6d6xrTaCxLZL9Gd/view?usp=sharing",
@@ -509,12 +467,12 @@
   },
   "fee": {
     "value": "required",
-    "amount": "校內賽與區決賽免報名費；總決賽及加報口說測驗組需繳報名費，金額待活動網站公告",
+    "amount": "校內賽、區決賽免費；總決賽及加報口說測驗組需繳報名費，金額待活動網站公告",
     "basis": "quote",
     "evidence": [
       {
         "url": "https://drive.google.com/file/d/1wCKI_i3GbXiSBX1nL6d6xrTaCxLZL9Gd/view?usp=sharing",
-        "quote": "本次科學與科普專業英文(ESP)能力大賽校內賽與區決賽完全免收報名費用。唯進入總決賽及加報口說測驗組除外。"
+        "quote": "一、 本次科學與科普專業英文(ESP)能力大賽校內賽與區決賽完全免收報名費用。唯進入總決賽及加報口說測驗組除外。"
       },
       {
         "url": "https://drive.google.com/file/d/1wCKI_i3GbXiSBX1nL6d6xrTaCxLZL9Gd/view?usp=sharing",
@@ -523,7 +481,7 @@
     ]
   },
   "prizes": {
-    "text": "各組個人獎取冠軍、亞軍、季軍及金腦獎若干名（第四名起成績前 20%）；團體獎取前三名及優勝獎若干名；學生獲個人獎前三名或金腦獎者，指導教師獲教師指導獎證書。高中、高職學生組各科目總決賽冠軍可獲補助免費參加 Ivy Cup 國際口語大賽初賽一次。",
+    "text": "各組各類科個人獎取前三名（冠軍、亞軍、季軍）及金腦獎（第四名起成績前 20%）；團體獎取前三名及優勝獎若干名；指導學生獲個人獎者頒教師指導獎證書。高中、高職學生組各科目總決賽冠軍可獲補助免費參加當年度 Ivy Cup 國際口語大賽初賽一次。",
     "basis": "quote",
     "evidence": [
       {
@@ -560,7 +518,7 @@
     "official": "https://sites.google.com/view/ntseccompetition/",
     "rules": [
       {
-        "title": "2026-2027年第七屆科學科普專業英文(ESP)能力大賽實施計畫（20260904 更新）",
+        "title": "2026-2027年第七屆科學科普專業英文(ESP)能力大賽實施計畫（20260904更新）",
         "url": "https://drive.google.com/file/d/1wCKI_i3GbXiSBX1nL6d6xrTaCxLZL9Gd/view?usp=sharing"
       }
     ],
@@ -649,16 +607,18 @@
     }
   ],
   "verification": {
-    "last_verified": "2026-12-07",
-    "method": "single",
-    "unread": [],
-    "note": "第二次讀取沒有確認：截止日",
+    "last_verified": "2026-12-09",
+    "method": "dual",
+    "unread": [
+      "實施計畫總決賽競賽日期調整公告（活動網站 2026-09-04 最新消息）",
+      "口說測驗相關測驗內容（活動網站）"
+    ],
+    "note": null,
     "readers": [
       "claude-opus-5-5",
       "claude-opus-5-5"
     ]
   },
   "first_seen": "2026-11-24",
-  "updated": "2026-12-07",
-  "conflict": "國立臺灣科學教育館 115 年 9 月 3 日函（各校轉知）寫總決賽地點待確認，於國立臺灣科學教育館或邀請之學校辦理；20260904 更新之實施計畫寫地點為國立臺灣科學教育館。"
+  "updated": "2026-12-09"
 }

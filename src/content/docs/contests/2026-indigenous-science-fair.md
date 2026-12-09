@@ -3,7 +3,7 @@ title: "115學年度原住民族文化與科學展覽會"
 description: "高級中等以下學校學生組隊（半數以上具原住民身分），就原住民族文化與科學的對話進行科學研究並參加科展。"
 appliesTo: "115 學年度 這一屆"
 caveat: "須由學校推薦或薦送，學生不能自行報名。"
-lastVerified: 2026-12-07
+lastVerified: 2026-12-09
 kind: "contest"
 deadline: "2026-12-17"
 sources:

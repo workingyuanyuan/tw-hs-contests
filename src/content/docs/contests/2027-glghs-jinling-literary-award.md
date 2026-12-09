@@ -3,7 +3,7 @@ title: "金陵文藝獎徵文比賽"
 description: "新北市、台北市高中及國中學生以自訂題目創作語體文散文或新詩投稿。"
 appliesTo: "第 28 屆 這一屆"
 caveat: "日期與時間都是臺灣時間。"
-lastVerified: 2026-12-07
+lastVerified: 2026-12-09
 kind: "contest"
 deadline: "2027-03-05"
 sources:

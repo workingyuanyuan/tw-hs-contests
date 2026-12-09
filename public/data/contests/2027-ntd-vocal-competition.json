@@ -3,7 +3,7 @@
   "id": "2027-ntd-vocal-competition",
   "title": "全世界華人美聲唱法聲樂大賽",
   "edition": "第十一屆",
-  "summary": "18 至 50 歲的聲樂演唱者以美聲唱法演唱大賽指定的中文歌曲，分男聲組、女聲組評比。",
+  "summary": "18 至 50 歲聲樂演唱者演唱指定中文藝術歌曲或神韻原創歌曲，分男聲組、女聲組競賽。",
   "organizers": [
     {
       "name": "新唐人電視台",
@@ -25,8 +25,8 @@
       "全國"
     ],
     "nomination": "none",
-    "team_min": 1,
-    "team_max": 1,
+    "team_min": null,
+    "team_max": null,
     "teacher": "unknown",
     "basis": "quote",
     "evidence": [
@@ -48,31 +48,27 @@
       },
       {
         "url": "https://www.tlsh.ylc.edu.tw/2026/12/02/69677/",
-        "quote": "敬請貴校協助轉知優秀師生，並推薦具備聲樂專長、對中文藝術歌曲有興趣的優秀學生參賽"
+        "quote": "敬請貴校協助轉知優秀師生，並推薦具備聲樂專長、對中文藝術歌曲有興趣的優秀學生參賽，登上國際舞台，與各地華人聲樂家交流切磋。"
       },
       {
         "url": "https://vocal.ntdtv.com/",
-        "quote": "比賽分男聲組和女聲組。"
+        "quote": "比賽分男聲組和女聲組。每組各設金獎 1 名、銀獎 1 名、銅獎 2 名，大賽另設優秀演唱獎若干名。"
       },
       {
-        "url": "https://vocal.ntdtv.com/rules.html",
-        "quote": "報名參賽之選手，請於報名同時上傳初賽、複賽和決賽之演唱曲目，以供主辦單位審閱。"
+        "url": "https://vocal.ntdtv.com/faq.html",
+        "quote": "建議提早報名，以免於截止日前夕因系統繁忙或材料準備不及而錯失機會。請立即線上報名。"
       }
     ]
   },
   "dates": [
     {
       "kind": "other",
-      "label": "早鳥優惠截止（使用優惠碼報名享 50% 優惠）",
+      "label": "早鳥優惠截止（以優惠碼完成報名享報名費 50% 優惠）",
       "date": "2027-03-31",
       "time": null,
-      "original": "116年3月31日前",
+      "original": "2027 年 3 月 31 日前",
       "basis": "quote",
       "evidence": [
-        {
-          "url": "https://www.tlsh.ylc.edu.tw/2026/12/02/69677/",
-          "quote": "於116年3月31日前使用優惠碼VOCAL2027完成報名，即享50%優惠。"
-        },
         {
           "url": "https://vocal.ntdtv.com/",
           "quote": "2027 年 3 月 31 日前使用優惠碼VOCAL2027完成報名，即享 50% 優惠。"
@@ -81,61 +77,61 @@
     },
     {
       "kind": "registration_deadline",
-      "label": "報名與演唱影片提交截止",
+      "label": "報名與影片提交截止",
       "date": "2027-07-06",
       "time": null,
       "original": "2027 年 7 月 6 日",
       "basis": "quote",
       "evidence": [
         {
-          "url": "https://vocal.ntdtv.com/rules.html",
-          "quote": "報名與影片提交截止日期：2027 年 7 月 6 日。"
+          "url": "https://vocal.ntdtv.com/faq.html",
+          "quote": "報名與影片提交截止日期為 2027 年 7 月 6 日。所有申請材料需於此日期前提交，逾時或不完整的申請將不被接受。"
         },
         {
           "url": "https://www.tlsh.ylc.edu.tw/2026/12/02/69677/",
-          "quote": "報名截止日期為116年7月6日"
+          "quote": "四、報名截止日期為116年7月6日；於116年3月31日前使用優惠碼VOCAL2027完成報名，即享50%優惠。"
         }
       ]
     },
     {
       "kind": "other",
-      "label": "初賽",
+      "label": "初賽（美國紐約）",
       "date": "2027-08-06",
       "time": null,
       "original": "2027 年 8 月 6 日",
       "basis": "quote",
       "evidence": [
         {
-          "url": "https://vocal.ntdtv.com/",
-          "quote": "初賽 2027 年 8 月 6 日"
+          "url": "https://vocal.ntdtv.com/rules.html",
+          "quote": "初賽\n2027 年 8 月 6 日"
         }
       ]
     },
     {
       "kind": "other",
-      "label": "複賽",
+      "label": "複賽（美國紐約）",
       "date": "2027-08-07",
       "time": null,
       "original": "2027 年 8 月 7 日",
       "basis": "quote",
       "evidence": [
         {
-          "url": "https://vocal.ntdtv.com/",
-          "quote": "複賽 / 決賽 2027 年 8 月 7 日 / 8 月 8 日"
+          "url": "https://vocal.ntdtv.com/rules.html",
+          "quote": "複賽 / 決賽\n2027 年 8 月 7 日 / 8 月 8 日"
         }
       ]
     },
     {
       "kind": "final_event",
-      "label": "決賽",
+      "label": "決賽（美國紐約曼哈頓音樂廳）",
       "date": "2027-08-08",
       "time": null,
       "original": "8 月 8 日",
       "basis": "quote",
       "evidence": [
         {
-          "url": "https://vocal.ntdtv.com/",
-          "quote": "複賽 / 決賽 2027 年 8 月 7 日 / 8 月 8 日"
+          "url": "https://vocal.ntdtv.com/rules.html",
+          "quote": "複賽 / 決賽\n2027 年 8 月 7 日 / 8 月 8 日"
         }
       ]
     }
@@ -143,7 +139,7 @@
   "deliverables": [
     {
       "stage": "報名",
-      "what": "最近錄製、未經修飾或剪輯的演唱影片，以及初賽、複賽、決賽演唱曲目的歌譜、中文歌詞與鋼琴伴奏譜",
+      "what": "最近錄製、未經修飾或剪輯的演唱影片，以及初賽、複賽、決賽演唱曲目的歌譜、中文歌詞與鋼琴伴奏譜（PDF）",
       "how": "online"
     },
     {
@@ -158,7 +154,7 @@
     },
     {
       "stage": "決賽",
-      "what": "在紐約曼哈頓音樂廳演唱兩首指定中文曲目，可與初賽或複賽相同",
+      "what": "演唱兩首指定中文曲目，可與初賽或複賽相同",
       "how": "onsite"
     }
   ],
@@ -174,16 +170,12 @@
       {
         "url": "https://vocal.ntdtv.com/faq.html",
         "quote": "總決賽：美國紐約市曼哈頓音樂廳。"
-      },
-      {
-        "url": "https://vocal.ntdtv.com/rules.html",
-        "quote": "參賽選手及陪同人員的旅費、食宿費和交通費等一律自理。"
       }
     ]
   },
   "fee": {
     "value": "required",
-    "amount": "報名費 USD 120，恕不退還；2027 年 3 月 31 日前使用優惠碼報名享 50% 優惠；報到時補付者加收 USD 20 延遲費",
+    "amount": "USD $120，不退還；2027 年 3 月 31 日前以優惠碼完成報名享 50% 優惠",
     "basis": "quote",
     "evidence": [
       {
@@ -193,15 +185,11 @@
       {
         "url": "https://vocal.ntdtv.com/",
         "quote": "2027 年 3 月 31 日前使用優惠碼VOCAL2027完成報名，即享 50% 優惠。"
-      },
-      {
-        "url": "https://vocal.ntdtv.com/faq.html",
-        "quote": "報到時補付者須加收 USD $20 延遲費。"
       }
     ]
   },
   "prizes": {
-    "text": "男聲組、女聲組各設金獎 1 名 USD 10,000、銀獎 1 名 USD 3,000、銅獎 2 名各 USD 1,000，另設優秀演唱獎若干名；獲獎者獲獎金、正式證書，並參加紐約音樂廳的獲獎選手演唱會。獲獎者須親自出席頒獎典禮領獎，非美國居民的獎金扣繳 30% 稅金。",
+    "text": "男聲組、女聲組各設金獎 1 名 USD $10,000、銀獎 1 名 USD $3,000、銅獎 2 名各 USD $1,000，另設優秀演唱獎若干名；獲獎者得獎金與正式證書，須親自出席紐約頒獎典禮領獎。非美國居民獎金扣繳 30% 稅金。",
     "basis": "quote",
     "evidence": [
       {
@@ -265,6 +253,10 @@
   },
   "found_via": [
     {
+      "name": "reg.ntd.com",
+      "url": "https://reg.ntd.com/b5/?for=vocal"
+    },
+    {
       "name": "斗六高中 營隊研習競賽",
       "url": "https://www.tlsh.ylc.edu.tw/2026/12/02/69677/"
     },
@@ -274,11 +266,12 @@
     }
   ],
   "verification": {
-    "last_verified": "2026-12-07",
+    "last_verified": "2026-12-09",
     "method": "dual",
     "unread": [
       "當年度報名簡章",
-      "指定曲目清單"
+      "指定曲目清單",
+      "公文附件 2027聲樂大賽_DM"
     ],
     "note": null,
     "readers": [
@@ -287,7 +280,7 @@
     ]
   },
   "first_seen": "2026-12-02",
-  "updated": "2026-12-02",
+  "updated": "2026-12-09",
   "level": "verified",
   "url": "https://yuanaruru.com/tw-hs-contests/contests/2027-ntd-vocal-competition/",
   "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2027-ntd-vocal-competition.md"
