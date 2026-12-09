@@ -130,7 +130,7 @@ def levels_text(levels) -> str:
 
 
 # A region named as who enters ("臺北市國小至高中職學生"), not as a subject ("以臺北市為主題").
-REGION_WHO = r"(?:的|各|轄內|所屬|公私立)*(?:國小|國中|高中|高職|五專|大專|大學|學生|在學|在籍|設籍)"
+REGION_WHO = r"(?:的|各|轄內|所屬|公私立)*(?:國小|國中|高中|高職|五專|大專|大學|學生|在學|在籍|設籍|高級中等|國民中小學|中小學|學校)"
 
 
 def summary_names_regions(rec) -> bool:
