@@ -6,7 +6,8 @@
 //  2. Clean Markdown: no JSX, no MDX imports, no `:::` directives.
 //  3. First 5,000 characters: the answer, scope and caveat appear within the first
 //     5,000 characters of the Markdown twin and of the text extracted from the HTML.
-//  4. Equivalence: headings and code blocks extracted from the HTML match the twin.
+//  4. Equivalence: headings and code blocks extracted from the HTML match the twin, and so do
+//     the headings a readability-style extractor keeps.
 //  5. No decoration leak: marks the skin draws with CSS must not appear in the
 //     text extracted from the HTML.
 //  6. Index coverage: the home page links every index page within its
@@ -153,6 +154,15 @@ function checkPageHtml({ id, data, sections, others }) {
 		.map((h) => normalize(h.replace(/\\/g, '').replace(/`/g, '')));
 	if (JSON.stringify(wantHeadings) !== JSON.stringify(gotHeadings)) {
 		fail(id, `headings differ between HTML and Markdown twin\n    md:   ${wantHeadings.join(' | ')}\n    html: ${gotHeadings.join(' | ')}`);
+	}
+	// The same headings on the article a readability-style extractor keeps: a heading it
+	// drops leaves the rows below it under the previous heading (Starlight's anchor label as
+	// link text did this to short headings; src/lib/anchor-label.mjs moves it to aria-label).
+	const keptHeadings = article ? headings(turndown.turndown(article.content))
+		.filter((h) => !h.startsWith('1 '))
+		.map((h) => normalize(h.replace(/\\/g, '').replace(/`/g, ''))) : [];
+	if (JSON.stringify(wantHeadings) !== JSON.stringify(keptHeadings)) {
+		fail(id, `a readability-style extractor drops headings\n    md:   ${wantHeadings.join(' | ')}\n    kept: ${keptHeadings.join(' | ')}`);
 	}
 	const wantCode = codeBlocks(mdBody).map(normalize);
 	const gotCode = [...mainEl.querySelectorAll('pre')].map((pre) => {
