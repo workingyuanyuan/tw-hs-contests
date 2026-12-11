@@ -106,12 +106,12 @@ function sentences(text) {
 export function unitsOf(doc, page, names = nameMasker([page])) {
 	const skip = (site.skip?.(page.path, page.lang) || []).map(squash).filter((s) => s.length > 1).sort((a, b) => b.length - a.length);
 	const out = [];
-	const push = (kind, raw) => {
+	const push = (kind, raw, head) => {
 		let text = squash(raw || '');
 		for (const s of skip) if (text.includes(s)) text = squash(text.split(s).join(' '));
 		const masked = mask(text, names);
 		if (size(masked.replace(/⟨[名引]⟩/g, '')) < (kind === 'cell' ? 8 : 3)) return;
-		out.push({ kind, text, key: sha(masked) });
+		out.push(head ? { kind, text, key: sha(masked), head } : { kind, text, key: sha(masked) });
 	};
 	push('title', page.title);
 	push('answer', page.answer);
@@ -130,7 +130,11 @@ export function unitsOf(doc, page, names = nameMasker([page])) {
 		const tag = el.tagName.toLowerCase();
 		if (/^h\d$/.test(tag)) push('heading', el.textContent);
 		else if (tag === 'tr') push('table head', [...el.children].map((c) => squash(c.textContent)).join(' | '));
-		else if (tag === 'td') push('cell', el.textContent);
+		else if (tag === 'td') {
+			// a cell is read with its table's header row, which can name whose words the cells hold
+			const head = el.closest('table')?.querySelector('thead tr');
+			push('cell', el.textContent, head ? [...head.children].map((c) => squash(c.textContent)).join(' | ') : undefined);
+		}
 		else {
 			if (el.closest('li') && el.closest('li') !== el) continue;
 			const own = el.cloneNode(true);
@@ -303,7 +307,7 @@ async function run(args) {
 	let done = 0;
 	let failed = 0;
 	const work = async (batch) => {
-		const items = batch.map((u, i) => ({ i, page: u.page, title: u.title, answer: u.answer, before: u.prev, kind: u.kind, text: u.text }));
+		const items = batch.map((u, i) => ({ i, page: u.page, title: u.title, answer: u.answer, before: u.prev, ...(u.head ? { table_head: u.head } : {}), kind: u.kind, text: u.text }));
 		const prompt = `${rules}\n\n## Units\n\n${JSON.stringify(items, null, 1)}\n`;
 		let answers;
 		for (let attempt = 0; attempt < 2 && !answers; attempt++) {
