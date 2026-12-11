@@ -275,6 +275,10 @@ def finish(_args):
     results = []
     for t in todo["tasks"]:
         folder = ROOT / t["folder"]
+        if "applied" in t:  # by a finish that stopped before its end: applying it again would count it twice
+            print(f"[{folder.name}] applied earlier: {t['applied']}", flush=True)
+            results.append({"task": folder.name, "result": t["applied"]})
+            continue
         cand = by_key.get(t.get("key"))
         counted = (cand or {}).get("attempts"), ((cand or {}).get("second") or {}).get("attempts")
         try:
@@ -301,6 +305,15 @@ def finish(_args):
                 second["note"] = line[:200]
         print(f"[{folder.name}] {line}", flush=True)
         results.append({"task": folder.name, "result": line})
+        # Each task is kept as soon as it is applied (the records it wrote, the queue, the announcements and
+        # its mark in todo.json), so a finish that stops midway and runs again applies none twice: a second
+        # reading would add its reader to the record again.
+        t["applied"] = line
+        cq.save(queue)
+        triage.save_discovered(discovered)
+        tmp = TODO_JSON.with_suffix(".tmp")
+        tmp.write_text(json.dumps(todo, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+        tmp.replace(TODO_JSON)
     try:
         merged = extract.merge_duplicates(queue)
     except Exception as e:  # noqa: BLE001  a record that cannot be compared must not stop the round

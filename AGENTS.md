@@ -44,7 +44,7 @@ Not decided by the owner; change them when the work calls for it.
 - A record with no link at all is an error. An entry with no URL is not a record; it waits as a candidate until its page is found again.
 - Do not copy personal contact details (contact person, phone, e-mail) into a record. Link the official page instead.
 - The pages, `src/content/docs/`, `public/data/` and `data/moved.json` are written by `pnpm pages` from the records. Do not edit them by hand; change the record or the generator.
-- A page that is gone keeps its address when it lives on elsewhere (a record merged or renamed, a deadline month archived): `data/moved.json` maps it, and the build writes a page there that sends the reader on. A page with no successor answers 404 (agent, 2026-11-30).
+- A page that is gone keeps its address when it lives on elsewhere (a record merged or renamed, a deadline month archived): `data/moved.json` maps it, and the build writes a page there that sends the reader on. A page with no successor answers 404; a record set aside in `data/stale/` looks for one on every build (agent, 2026-11-30).
 - Other programs read `/data/contests.json` and write nothing in this repository; the catalogue reads nothing from them.
 
 ## Commands

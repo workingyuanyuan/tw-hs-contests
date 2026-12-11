@@ -18,11 +18,20 @@ if ! pnpm -s verify; then
 fi
 
 git add data upstream/manifest.json src/content/docs public/data reviews/prose-ledger.json
-if git diff --cached --quiet; then
+if ! git diff --cached --quiet; then
+	git commit -q -m "data: daily update $today"
+fi
+# A commit that an earlier run could not push is pushed now: "no change" only when nothing is ahead.
+if ! ahead=$(git rev-list --count '@{u}..HEAD'); then
+	echo "not published: the branch has no upstream to compare with"
+	exit 1
+fi
+if [ "$ahead" -eq 0 ]; then
 	echo "no change: $today"
 	exit 0
 fi
-git commit -q -m "data: daily update $today"
+echo "commits to push:"
+git log --oneline '@{u}..HEAD'
 if ! git pull --rebase -q; then
 	git rebase --abort 2>/dev/null
 	echo "not published: git pull --rebase failed (the commit is kept locally)"
@@ -32,4 +41,4 @@ if ! git push -q; then
 	echo "not published: git push failed (the commit is kept locally)"
 	exit 1
 fi
-echo "published: daily update $today (summary in data/runs/$today.json)"
+echo "published: daily update $today, $ahead commit(s) pushed (summary in data/runs/$today.json)"

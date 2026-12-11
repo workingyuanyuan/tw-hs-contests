@@ -14,7 +14,8 @@ Writes, replacing what was there:
 A page that is gone keeps its address when it lives on elsewhere (update_moved): a contest whose
 record took another id or merged into another, or a deadline month moved into the archive.
 src/pages/[folder]/[old].astro writes a page there that sends the reader on. A page with no
-successor (its record lost its page or left the catalogue) is gone: a 404 is the right answer.
+successor (its record lost its page or left the catalogue) is gone: a 404 is the right answer. A
+record set aside in data/stale/ looks for its successor on every build, until it has one.
 
 A record with an error is left out and named on stderr; the exit code is then 1.
 A record whose key facts are not checked gets no page: it is in contests.json only.
@@ -29,6 +30,7 @@ import json
 import re
 import os
 import shutil
+import unicodedata
 import sys
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -352,8 +354,8 @@ def page_links(text: str) -> set:
     return {cq.same_url(json.loads(u)) for u in re.findall(r"^    url: (.+)$", head, re.M)}
 
 
-def successor(path: str, text: str, written: set, queue) -> str | None:
-    """Where a page that is gone now lives, or None.
+def successor(path: str, links: set, written: set, queue) -> str | None:
+    """Where a page that is gone now lives, or None. `links`: the source links the page had.
 
     A contest page: the candidates that share a link with it name the record they now read into.
     Exactly one record other than its own, with a page, is its successor (a renamed or merged
@@ -363,7 +365,6 @@ def successor(path: str, text: str, written: set, queue) -> str | None:
         return f"archive/{name}" if f"archive/{name}" in written else None
     if folder != "contests":
         return None
-    links = page_links(text)
     records = {c.get("record") for c in queue if {cq.same_url(u["url"]) for u in c["urls"]} & links}
     records.discard(None)
     if name in records:
@@ -372,19 +373,48 @@ def successor(path: str, text: str, written: set, queue) -> str | None:
     return pages.pop() if len(records) == 1 and len(pages) == 1 else None
 
 
+def edition_overlaps(extract, a, b) -> bool:
+    """The same ordinal, or (with no ordinal on one side, or none on both) a year in common."""
+    ea, eb = (re.sub(r"\s+", "", unicodedata.normalize("NFKC", r.get("edition") or "")) for r in (a, b))
+    oa, ob = extract.ordinal(ea), extract.ordinal(eb)
+    if oa is not None and ob is not None:
+        return oa == ob
+    return bool(extract.years(ea) & extract.years(eb))
+
+
 def update_moved(before: dict, written: set) -> dict:
     """Record in data/moved.json the pages that are gone and live on elsewhere. Returns the old
     addresses that get a page now, each with the page it sends the reader to.
 
     `moves` keeps every move as found, so that a page whose new address loses its own page for a
     while gets its redirect back when that page returns; an old address that is a page again
-    leaves it. `live` is what the build writes: moves of moves followed to a page that exists."""
+    leaves it. `live` is what the build writes: moves of moves followed to a page that exists.
+
+    A record can lose its page before its successor has one: set aside in data/stale/, its reading
+    again became a record of its own (another edition string, a `-2` id). Every build looks again
+    for the successor of each record of data/stale/ that has no page and no move, from the record's
+    links; one that is the same contest (extract.same_contest_by_title: the same title and organizer)
+    in the same edition by a looser test than same_edition (the same ordinal, or a year in common:
+    「2027」 and 「2026-2027」) becomes its move, so that its address, and any older address that moved
+    to it, lead there once it has a page. Another edition of the contest is never its successor."""
+    import extract  # noqa: PLC0415  only here: build_pages runs without it otherwise
     data = json.loads(MOVED.read_text(encoding="utf-8")) if MOVED.exists() else {}
     moves = data.get("moves", {})
     queue = cq.load()
     for path, text in before.items():
-        if path not in written and (to := successor(path, text, written, queue)):
+        if path not in written and (to := successor(path, page_links(text), written, queue)):
             moves[path] = to
+    for stale in sorted((ROOT / "data/stale").glob("*.json")):
+        path = f"contests/{stale.stem}"
+        if path in written or path in moves:
+            continue
+        rec = json.loads(stale.read_text(encoding="utf-8"))
+        to = successor(path, {cq.same_url(u) for u in cq.record_urls(rec)}, written, queue)
+        new = ROOT / "data/contests" / f"{to.split('/', 1)[1]}.json" if to else None
+        if new and new.exists():
+            other = json.loads(new.read_text(encoding="utf-8"))
+            if extract.same_contest_by_title(rec, other) and edition_overlaps(extract, rec, other):
+                moves[path] = to
     moves = {old: to for old, to in moves.items() if old not in written}
     live = {}
     for old, to in moves.items():
