@@ -9,17 +9,34 @@
 
 import { readFileSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
-import { JSDOM } from 'jsdom';
+import { createRequire } from 'node:module';
 import { SITE, LOCALES, localeOf, idInLocale, htmlPath, isoDate } from '../src/lib/site.mjs';
+
+/** What check a reads from a page's <head>: title, description, canonical and hreflang links. */
+export function headFacts(head) {
+	return {
+		title: head.querySelector('title')?.textContent.trim(),
+		description: head.querySelector('meta[name="description"]')?.getAttribute('content')?.trim(),
+		canonical: head.querySelector('link[rel="canonical"]')?.getAttribute('href'),
+		hreflang: [...head.querySelectorAll('link[rel="alternate"][hreflang]')].map((link) => [link.getAttribute('hreflang'), link.getAttribute('href')]),
+	};
+}
+
+/** The <head> of a page's HTML, parsed alone. */
+function parseHead(html) {
+	const { JSDOM } = createRequire(import.meta.url)('jsdom');
+	return new JSDOM(html.slice(0, html.indexOf('</head>') + '</head>'.length)).window.document.head;
+}
 
 /**
  * @param {string} DIST the built site
  * @param {{ id: string, data: Record<string, any> }[]} pages every page, as readPages() gives them
  * @param {(page: string, message: string) => void} fail records one problem
- * @param {{ mayShareDescription?: (page: { id: string, data: Record<string, any> }) => boolean }} [options]
- *   pages whose description another page may repeat (their titles must still differ)
+ * @param {{ mayShareDescription?: (page: { id: string, data: Record<string, any> }) => boolean, heads?: Map<string, ReturnType<typeof headFacts>> }} [options]
+ *   mayShareDescription: pages whose description another page may repeat (their titles must still differ);
+ *   heads: headFacts of pages already parsed, by page id, so they are not parsed again
  */
-export function checkFound(DIST, pages, fail, { mayShareDescription = () => false } = {}) {
+export function checkFound(DIST, pages, fail, { mayShareDescription = () => false, heads = new Map() } = {}) {
 	const read = (path) => readFileSync(join(DIST, path), 'utf8');
 
 	// a. Head
@@ -28,12 +45,8 @@ export function checkFound(DIST, pages, fail, { mayShareDescription = () => fals
 		const { id } = page;
 		const file = (htmlPath(id) + 'index.html').slice(1);
 		if (!existsSync(join(DIST, file))) continue; // check-dist.mjs reports the missing page
-		const html = read(file);
-		const head = new JSDOM(html.slice(0, html.indexOf('</head>') + '</head>'.length)).window.document;
-		const own = {
-			title: head.querySelector('title')?.textContent.trim(),
-			description: head.querySelector('meta[name="description"]')?.getAttribute('content')?.trim(),
-		};
+		const facts = heads.get(id) ?? headFacts(parseHead(read(file)));
+		const own = { title: facts.title, description: facts.description };
 		for (const [name, text] of Object.entries(own)) {
 			if (!text) {
 				fail(id, `no ${name} in <head>`);
@@ -44,13 +57,14 @@ export function checkFound(DIST, pages, fail, { mayShareDescription = () => fals
 			if (seen[name].has(key)) fail(id, `same ${name} as ${seen[name].get(key)}: ${text}`);
 			else seen[name].set(key, id);
 		}
-		if (head.querySelector('link[rel="canonical"]')?.getAttribute('href') !== SITE + htmlPath(id)) {
+		if (facts.canonical !== SITE + htmlPath(id)) {
 			fail(id, 'canonical link missing or not the page itself');
 		}
 		if (LOCALES.length > 1) {
 			for (const other of LOCALES) {
-				const link = head.querySelector(`link[rel="alternate"][hreflang="${other.lang}"]`);
-				if (link?.getAttribute('href') !== SITE + htmlPath(idInLocale(id, other))) {
+				// A selector matches hreflang values whatever their case, as the old query did.
+				const link = facts.hreflang.find(([lang]) => lang?.toLowerCase() === other.lang.toLowerCase());
+				if (link?.[1] !== SITE + htmlPath(idInLocale(id, other))) {
 					fail(id, `no hreflang link to the ${other.label} version`);
 				}
 			}

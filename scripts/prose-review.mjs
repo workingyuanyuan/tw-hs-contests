@@ -28,11 +28,10 @@
 import { readFileSync, writeFileSync, existsSync, mkdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { spawn } from 'node:child_process';
-import { Worker, isMainThread, parentPort, workerData } from 'node:worker_threads';
-import { availableParallelism } from 'node:os';
+import { createRequire } from 'node:module';
 import { createHash } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
-import { JSDOM, VirtualConsole } from 'jsdom';
+import { runPool, servePool, poolTask, PageCache, hash, fileHash, codeHash } from './check-pool.mjs';
 import site from './prose-site.mjs';
 
 const ROOT = fileURLToPath(new URL('../', import.meta.url));
@@ -139,9 +138,10 @@ export function unitsOf(doc, page, names = nameMasker([page])) {
 	return out;
 }
 
+// jsdom takes a quarter of a second to load; a run whose pages are all cached does without it.
 function jsdom(html) {
-	const virtualConsole = new VirtualConsole();
-	return new JSDOM(html, { virtualConsole });
+	const { JSDOM, VirtualConsole } = createRequire(import.meta.url)('jsdom');
+	return new JSDOM(html, { virtualConsole: new VirtualConsole() });
 }
 
 function loadLedger() {
@@ -157,51 +157,56 @@ function saveLedger(rubric, read, accepted) {
 	writeFileSync(LEDGER, JSON.stringify(body, null, '\t') + '\n');
 }
 
-/** The units of some pages, in order: [[page index, units], ...]. */
-function unitsOfPages(dist, from, to) {
-	const all = sitePages(dist);
-	const names = nameMasker(all);
-	const pages = all.filter((p) => !derived(p.path));
-	const out = [];
-	for (let i = from; i < Math.min(to, pages.length); i++) {
-		const file = join(dist, pages[i].path, 'index.html');
-		if (!existsSync(file)) continue;
-		const dom = jsdom(readFileSync(file, 'utf8'));
-		out.push([i, unitsOf(dom.window.document, pages[i], names)]);
-		dom.window.close();
+/** One page's units: the page's file in dist/, read with the names of every page masked. */
+let unitContext;
+function unitsOfPage(dist, i) {
+	if (unitContext?.dist !== dist) {
+		const all = sitePages(dist);
+		unitContext = { dist, names: nameMasker(all), pages: all.filter((p) => !derived(p.path)) };
 	}
-	return out;
+	const page = unitContext.pages[i];
+	const dom = jsdom(readFileSync(join(dist, page.path, 'index.html'), 'utf8'));
+	const units = unitsOf(dom.window.document, page, unitContext.names);
+	dom.window.close();
+	return units;
 }
 
-// jsdom keeps about 1 MB of every window it made, closed or not, until the thread ends: a site of
-// 10,000 pages ran out of an 8 GB heap. Each batch of pages is read in a worker thread of its own,
-// whose memory goes when it exits.
-const PER_WORKER = 400;
-
-/** Every page's units, with the page they first appear on. */
+/**
+ * Every page's units, with the page they first appear on. Pages are read in worker threads
+ * (scripts/check-pool.mjs); a page's units are kept in a cache under a hash of its HTML, its
+ * index.json entry, the text it shows as given, the names of every page and these scripts.
+ */
 async function allUnits(dist = DIST) {
-	const pages = sitePages(dist).filter((p) => !derived(p.path));
-	const ranges = [];
-	for (let i = 0; i < pages.length; i += PER_WORKER) ranges.push([i, i + PER_WORKER]);
-	const results = [];
-	const queue = [...ranges];
-	await Promise.all(
-		Array.from({ length: Math.max(1, Math.min(availableParallelism() - 1, 4)) }, async () => {
-			while (queue.length) {
-				const [from, to] = queue.shift();
-				results.push(
-					await new Promise((resolve, reject) => {
-						const w = new Worker(new URL(import.meta.url), { workerData: { proseUnits: { dist, from, to } } });
-						w.once('message', resolve);
-						w.once('error', reject);
-						w.once('exit', (code) => code && reject(new Error(`prose worker exited ${code}`)));
-					})
-				);
-			}
-		})
+	const all = sitePages(dist);
+	const pages = all.filter((p) => !derived(p.path));
+	const cache = new PageCache(ROOT, 'prose-units');
+	const common = hash(
+		codeHash(ROOT),
+		all.map((p) => [p.title, p.aliases || []])
 	);
+	const lists = new Array(pages.length);
+	const skipHashes = new Map();
+	const todo = [];
+	pages.forEach((page, i) => {
+		const file = join(dist, page.path, 'index.html');
+		if (!existsSync(file)) return;
+		// A site whose skip() is slow (it parses the page) names what skip() reads in skipKey() instead.
+		const skipped = site.skipKey ? site.skipKey(page.path, page.lang) : (site.skip?.(page.path, page.lang) ?? null);
+		// skip() often returns one large list for every page of a language: hash each list once.
+		if (skipped && typeof skipped === 'object' && !skipHashes.has(skipped)) skipHashes.set(skipped, hash(skipped));
+		const key = hash(common, page, skipHashes.get(skipped) ?? skipped, fileHash(file));
+		if (cache.has(key)) lists[i] = cache.get(key);
+		else todo.push({ i, key });
+	});
+	const done = await runPool(new URL(import.meta.url), 'prose-units', todo.map(({ i }) => ({ dist, i })));
+	todo.forEach(({ i, key }, n) => {
+		lists[i] = done[n];
+		cache.set(key, done[n]);
+	});
+	cache.save();
 	const units = new Map();
-	for (const [i, list] of results.flat().sort((a, b) => a[0] - b[0])) {
+	lists.forEach((list, i) => {
+		if (!list) return;
 		const page = pages[i];
 		let prev = '';
 		for (const u of list) {
@@ -209,7 +214,7 @@ async function allUnits(dist = DIST) {
 			units.get(u.key).pages++;
 			prev = u.text;
 		}
-	}
+	});
 	return units;
 }
 
@@ -302,9 +307,8 @@ async function run(args) {
 	if (failed) process.exitCode = 1;
 }
 
-if (!isMainThread && workerData?.proseUnits) {
-	const { dist, from, to } = workerData.proseUnits;
-	parentPort.postMessage(unitsOfPages(dist, from, to));
+if (poolTask('prose-units')) {
+	await servePool(({ dist, i }) => unitsOfPage(dist, i));
 } else if (process.argv[1] === fileURLToPath(import.meta.url)) {
 	const [cmd, ...args] = process.argv.slice(2);
 	if (cmd === 'status') {
