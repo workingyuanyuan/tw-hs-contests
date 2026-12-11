@@ -4,7 +4,9 @@
 // Rules about page text that need judgment (text about the page or the site, a sentence that
 // restates another, prose that names its source as the speaker) have no fixed wording, so a
 // pattern catches only the phrasings already seen. A reader reads each unit of
-// the site's own prose once; the units it passes are recorded, hashed, in reviews/prose-ledger.json.
+// the site's own prose once; the units it passes are recorded, hashed, in reviews/prose-ledger.json,
+// and so are the units it flags, which `run` does not send again: a flagged unit passes only when its
+// wording changes or it is accepted, never by asking again until a reader lets it through.
 // `pnpm verify` fails for a unit that is not in the ledger, so new or changed wording cannot go
 // live unread. The deploy needs no model: it only compares hashes.
 //
@@ -20,12 +22,15 @@
 //   node scripts/prose-review.mjs run [--jobs 4] [--limit N]   a reader reads them; passes are recorded
 //   node scripts/prose-review.mjs accept <hash> <reason>       record a unit the reader flagged wrongly
 //
+// Each save merges with the ledger as it is on disk at that moment, so runs and accepts of other
+// sessions on the same checkout are kept.
+//
 // `run` prints each flagged unit with its page and the rule; fix the page, build, and run again.
 // The reader is the shell command in PROSE_READER: it gets the prompt on stdin and prints its
 // answer on stdout. Which model reads is the choice of the agent that runs it. A batch whose reader
 // fails (a quota, a timeout) stays unread; run again later and only the unread units are read.
 
-import { readFileSync, writeFileSync, existsSync, mkdirSync } from 'node:fs';
+import { readFileSync, writeFileSync, existsSync, mkdirSync, renameSync, rmSync } from 'node:fs';
 import { join } from 'node:path';
 import { spawn } from 'node:child_process';
 import { createRequire } from 'node:module';
@@ -144,17 +149,41 @@ function jsdom(html) {
 	return new JSDOM(html, { virtualConsole: new VirtualConsole() });
 }
 
-function loadLedger() {
-	const rubric = sha(readFileSync(RUBRIC, 'utf8'));
-	const ledger = existsSync(LEDGER) ? JSON.parse(readFileSync(LEDGER, 'utf8')) : { rubric, read: [], accepted: {} };
-	const current = ledger.rubric === rubric;
-	return { rubric, ledger, known: new Set(current ? [...ledger.read, ...Object.keys(ledger.accepted || {})] : []) };
+/** The ledger's entries under the current rubric: every one is dropped when the rubric changed. */
+function current(rubric) {
+	const ledger = existsSync(LEDGER) ? JSON.parse(readFileSync(LEDGER, 'utf8')) : {};
+	if (ledger.rubric !== rubric) return { read: [], accepted: {}, flagged: {} };
+	return { read: ledger.read || [], accepted: ledger.accepted || {}, flagged: ledger.flagged || {} };
 }
 
-function saveLedger(rubric, read, accepted) {
+function loadLedger() {
+	const rubric = sha(readFileSync(RUBRIC, 'utf8'));
+	const ledger = current(rubric);
+	return { rubric, ledger, known: new Set([...ledger.read, ...Object.keys(ledger.accepted)]) };
+}
+
+/**
+ * Adds to the ledger on disk: units read, accepted and flagged. A unit read or accepted is no longer
+ * flagged; `live`, when given, drops the flags of units no page has any more.
+ */
+function saveLedger(rubric, add, live) {
 	mkdirSync(join(ROOT, 'reviews'), { recursive: true });
-	const body = { rubric, read: [...new Set(read)].sort(), accepted: Object.fromEntries(Object.entries(accepted).sort()) };
-	writeFileSync(LEDGER, JSON.stringify(body, null, '\t') + '\n');
+	const now = current(rubric);
+	const read = [...new Set([...now.read, ...(add.read || [])])].sort();
+	const accepted = { ...now.accepted, ...(add.accepted || {}) };
+	const passed = new Set([...read, ...Object.keys(accepted)]);
+	const flagged = Object.fromEntries(Object.entries({ ...now.flagged, ...(add.flagged || {}) })
+		.filter(([k]) => !passed.has(k) && (!live || live.has(k))).sort());
+	const body = { rubric, read, accepted: Object.fromEntries(Object.entries(accepted).sort()) };
+	if (Object.keys(flagged).length) body.flagged = flagged;
+	// Beside the ledger, so the rename never crosses file systems; removed when the save fails.
+	const tmp = `${LEDGER}.${process.pid}.tmp`;
+	try {
+		writeFileSync(tmp, JSON.stringify(body, null, '\t') + '\n');
+		renameSync(tmp, LEDGER);
+	} finally {
+		rmSync(tmp, { force: true });
+	}
 }
 
 /** One page's units: the page's file in dist/, read with the names of every page masked. */
@@ -261,10 +290,12 @@ async function run(args) {
 	const jobs = Number(args[args.indexOf('--jobs') + 1]) || 4;
 	const limit = args.includes('--limit') ? Number(args[args.indexOf('--limit') + 1]) : Infinity;
 	const { rubric, ledger, known } = loadLedger();
-	const read = ledger.rubric === rubric ? [...ledger.read] : [];
-	const accepted = ledger.rubric === rubric ? { ...(ledger.accepted || {}) } : {};
-	const pending = [...(await allUnits()).values()].filter((u) => !known.has(u.key)).slice(0, limit);
-	console.log(`${pending.length} unit(s) to read`);
+	const units = await allUnits();
+	const unread = [...units.values()].filter((u) => !known.has(u.key));
+	// Flagged by an earlier run: listed again, not read again.
+	const earlier = unread.filter((u) => ledger.flagged[u.key]).map((u) => ({ ...u, ...ledger.flagged[u.key], earlier: true }));
+	const pending = unread.filter((u) => !ledger.flagged[u.key]).slice(0, limit);
+	console.log(`${pending.length} unit(s) to read${earlier.length ? `, ${earlier.length} flagged earlier (fix the page, or accept)` : ''}`);
 	const rules = readFileSync(RUBRIC, 'utf8');
 	const batches = [];
 	for (let i = 0; i < pending.length; i += 80) batches.push(pending.slice(i, i + 80));
@@ -285,24 +316,31 @@ async function run(args) {
 				}
 			}
 		}
+		const read = [];
+		const flagged = {};
 		if (answers) {
 			batch.forEach((u, i) => {
 				const a = answers[i];
 				if (a?.ok === true) read.push(u.key);
-				else if (a) flags.push({ ...u, rule: a.rule, why: a.why });
+				else if (a) {
+					flags.push({ ...u, rule: a.rule, why: a.why });
+					flagged[u.key] = { rule: a.rule, why: a.why };
+				}
 			});
 		}
 		done += batch.length;
-		saveLedger(rubric, read, accepted);
+		saveLedger(rubric, { read, flagged });
 		console.log(`${done}/${pending.length} done: ${done - failed - flags.length} passed, ${flags.length} flagged, ${failed} failed`);
 	};
 	const queue = [...batches];
 	await Promise.all(Array.from({ length: jobs }, async () => {
 		while (queue.length) await work(queue.shift());
 	}));
+	saveLedger(rubric, {}, new Set(units.keys()));
+	flags.push(...earlier);
 	mkdirSync(DIST, { recursive: true });
 	writeFileSync(join(DIST, 'prose-flags.json'), JSON.stringify(flags, null, 1));
-	for (const f of flags) console.log(`- ${f.page} [${f.rule}] ${f.text}\n  ${f.why} (${f.key}, on ${f.pages} page(s))`);
+	for (const f of flags) console.log(`- ${f.page} [${f.rule}]${f.earlier ? ' (flagged earlier)' : ''} ${f.text}\n  ${f.why} (${f.key}, on ${f.pages} page(s))`);
 	console.log(`${flags.length} flagged, ${failed} not read (reader failed); the list is in dist/prose-flags.json`);
 	if (failed) process.exitCode = 1;
 }
@@ -312,16 +350,17 @@ if (poolTask('prose-units')) {
 } else if (process.argv[1] === fileURLToPath(import.meta.url)) {
 	const [cmd, ...args] = process.argv.slice(2);
 	if (cmd === 'status') {
-		const { known } = loadLedger();
+		const { ledger, known } = loadLedger();
 		const units = [...(await allUnits()).values()];
 		const unread = units.filter((u) => !known.has(u.key));
-		console.log(`${units.length} units, ${unread.length} unread`);
-		for (const u of unread.slice(0, 20)) console.log(`- ${u.page} [${u.kind}] ${u.text.slice(0, 100)}`);
+		const flagged = unread.filter((u) => ledger.flagged[u.key]);
+		console.log(`${units.length} units, ${unread.length} unread, ${flagged.length} of them flagged (fix the page, or accept)`);
+		for (const u of [...flagged, ...unread.filter((u) => !ledger.flagged[u.key])].slice(0, 20)) console.log(`- ${u.page} [${ledger.flagged[u.key] ? `flagged: ${ledger.flagged[u.key].rule}` : u.kind}] ${u.text.slice(0, 100)}`);
 	} else if (cmd === 'run') {
 		await run(args);
 	} else if (cmd === 'accept' && args.length >= 2) {
-		const { rubric, ledger } = loadLedger();
-		saveLedger(rubric, ledger.rubric === rubric ? ledger.read : [], { ...(ledger.rubric === rubric ? ledger.accepted : {}), [args[0]]: args.slice(1).join(' ') });
+		const { rubric } = loadLedger();
+		saveLedger(rubric, { accepted: { [args[0]]: args.slice(1).join(' ') } });
 		console.log(`accepted ${args[0]}`);
 	} else {
 		console.error('usage: node scripts/prose-review.mjs status | run [--jobs N] [--limit N] | accept <hash> <reason>');

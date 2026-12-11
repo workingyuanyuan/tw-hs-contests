@@ -77,25 +77,29 @@ const choices = [
 		}
 	}
 
-	/** Sets the page theme, the pressed button in every copy of the control, and the stored choice. */
-	function applyTheme(theme: Theme): void {
+	/**
+	 * Sets the page theme and the pressed button in every copy of the control; stores the choice only
+	 * when the reader made one (a click), since every site on this origin reads the same key.
+	 */
+	function applyTheme(theme: Theme, store = true): void {
 		document.querySelectorAll<HTMLButtonElement>('theme-buttons button').forEach((button) => {
 			button.setAttribute('aria-pressed', String(button.dataset.choice === theme));
 		});
 		document.documentElement.dataset.theme = theme === 'auto' ? systemTheme() : theme;
+		if (!store) return;
 		try {
 			localStorage.setItem(storageKey, theme === 'auto' ? '' : theme);
 		} catch {}
 	}
 
 	matchMedia('(prefers-color-scheme: light)').addEventListener('change', () => {
-		if (loadTheme() === 'auto') applyTheme('auto');
+		if (loadTheme() === 'auto') applyTheme('auto', false);
 	});
 
 	class ThemeButtons extends HTMLElement {
 		constructor() {
 			super();
-			applyTheme(loadTheme());
+			applyTheme(loadTheme(), false);
 			this.addEventListener('click', (event) => {
 				const button = event.target instanceof Element ? event.target.closest<HTMLButtonElement>('button[data-choice]') : null;
 				if (button) applyTheme(parseTheme(button.dataset.choice));

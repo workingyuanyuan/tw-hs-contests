@@ -18,7 +18,7 @@ jobs:
   build:
     runs-on: ubuntu-latest
     outputs:
-      indexnow: ${{ steps.indexnow.outputs.body }}
+      indexnow: ${{ steps.indexnow.outputs.changed }}
     steps:
       - uses: actions/checkout@v7
       - uses: pnpm/action-setup@v6
@@ -31,13 +31,33 @@ jobs:
       - run: pnpm install --frozen-lockfile
       # Build, then run the acceptance checks. A failed check stops the deploy.
       - run: pnpm verify
-      # Compare each page's Markdown twin with the live one, before the deploy replaces it.
-      # A failed comparison shows as a warning and submits nothing; it does not block the deploy.
+      # The URLs an earlier deploy did not get submitted (.indexnow/pending.json, saved by the
+      # indexnow job below; the newest cache whose key starts with indexnow-).
+      - uses: actions/cache/restore@v6
+        with:
+          path: .indexnow
+          key: indexnow-${{ github.run_id }}
+          restore-keys: indexnow-
+      # Compare each page's Markdown twin with the live one, before the deploy replaces it
+      # (scripts/indexnow.mjs). A failure here shows as a warning; it does not block the deploy.
+      # The body goes as an artifact: with thousands of URLs it is too large for a job output.
       - id: indexnow
         continue-on-error: true
+        env:
+          INDEXNOW_STATE: .indexnow
         run: |
-          body=$(node scripts/indexnow.mjs)
-          printf 'body=%s\n' "$body" >> "$GITHUB_OUTPUT"
+          mkdir -p .indexnow
+          node scripts/indexnow.mjs > .indexnow/body.json
+          if [ -s .indexnow/body.json ]; then echo 'changed=yes' >> "$GITHUB_OUTPUT"; fi
+      - if: steps.indexnow.outputs.changed == 'yes'
+        uses: actions/upload-artifact@v7
+        with:
+          name: indexnow
+          path: |
+            .indexnow/body.json
+            .indexnow/rest.json
+          include-hidden-files: true
+          retention-days: 1
       - uses: actions/upload-pages-artifact@v5
         with:
           path: dist
@@ -53,15 +73,37 @@ jobs:
         uses: actions/deploy-pages@v5
 
   # Tell IndexNow search engines (Bing, Yandex and others; not Google) which pages changed.
+  # What is not submitted waits in the cache for the next deploy: the URLs past the first 10,000,
+  # and every URL of the body when the request failed.
   indexnow:
     needs: [build, deploy]
-    if: needs.build.outputs.indexnow != ''
+    if: needs.build.outputs.indexnow == 'yes'
     runs-on: ubuntu-latest
     steps:
-      - env:
-          BODY: ${{ needs.build.outputs.indexnow }}
+      - uses: actions/download-artifact@v8
+        with:
+          name: indexnow
+          path: .indexnow
+      - id: submit
         run: >
           curl --silent --show-error --fail-with-body -X POST
           -H 'Content-Type: application/json; charset=utf-8'
-          --data "$BODY" https://api.indexnow.org/indexnow
+          --data-binary @.indexnow/body.json https://api.indexnow.org/indexnow
           -w 'IndexNow HTTP %{http_code}\n'
+      # Saved only when the list could be made: a cache saved without it would hide the older one.
+      - id: pending
+        if: always()
+        env:
+          SUBMITTED: ${{ steps.submit.outcome }}
+        run: |
+          if [ "$SUBMITTED" = success ]; then jq -c . .indexnow/rest.json > .indexnow/pending.tmp
+          else jq -c '.urlList + input' .indexnow/body.json .indexnow/rest.json > .indexnow/pending.tmp; fi
+          jq -e 'type == "array"' .indexnow/pending.tmp > /dev/null
+          mv .indexnow/pending.tmp .indexnow/pending.json
+          echo "pending: $(jq length .indexnow/pending.json) URL(s)"
+          echo 'made=yes' >> "$GITHUB_OUTPUT"
+      - if: always() && steps.pending.outputs.made == 'yes'
+        uses: actions/cache/save@v6
+        with:
+          path: .indexnow
+          key: indexnow-${{ github.run_id }}
