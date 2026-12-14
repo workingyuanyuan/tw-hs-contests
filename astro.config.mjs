@@ -13,8 +13,12 @@ export default defineConfig({
 	site: ORIGIN,
 	base: BASE || undefined,
 	trailingSlash: 'always',
-	// Content links are written without the sub-path; this adds it in the HTML.
-	markdown: { processor: satteri({ hastPlugins: [hastBase, hastFootnotes] }) },
+	markdown: {
+		// Content links are written without the sub-path; this adds it in the HTML.
+		processor: satteri({ hastPlugins: [hastBase, hastFootnotes] }),
+		// Straight quotes stay as the sources give them (STACK.md, smart quotes).
+		smartypants: false,
+	},
 	integrations: [
 		// Added here so that it takes options; Starlight then leaves its own copy out.
 		sitemap(sitemapOptions()),
