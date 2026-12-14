@@ -1,9 +1,9 @@
 ---
 title: "類別：技藝與技能"
 description: "技藝與技能類的比賽 5 則，最早在 2026-12-14 截止。"
-appliesTo: "資料更新至 2026-12-09"
+appliesTo: "資料更新至 2026-12-14"
 caveat: "截止日指新參賽者報名的最後一天，以臺灣時間計。"
-lastVerified: 2026-12-09
+lastVerified: 2026-12-14
 kind: "index"
 sidebar:
   label: "技藝與技能"

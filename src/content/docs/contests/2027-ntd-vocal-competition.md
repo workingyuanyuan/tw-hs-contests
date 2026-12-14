@@ -3,7 +3,7 @@ title: "全世界華人美聲唱法聲樂大賽"
 description: "18 至 50 歲聲樂演唱者演唱指定中文藝術歌曲或神韻原創歌曲，分男聲組、女聲組競賽。"
 appliesTo: "第十一屆 這一屆"
 caveat: "高中職學生與大專生或社會人士同組評比。"
-lastVerified: 2026-12-09
+lastVerified: 2026-12-14
 kind: "contest"
 deadline: "2027-07-06"
 sources:

@@ -3,7 +3,7 @@ title: "第七屆日台高校程式工作坊及競賽"
 description: "高中職生 1 至 3 人組隊參加賽前培訓與程式競賽，依臺灣區排名賽名次晉級日台高校聯合決賽。"
 appliesTo: "第七屆 這一屆"
 caveat: "靜宜大學函寫報名資格「每隊3人」，所附活動海報寫「每隊1~3人」。"
-lastVerified: 2026-12-09
+lastVerified: 2026-12-14
 kind: "contest"
 deadline: "2027-01-10"
 sources:

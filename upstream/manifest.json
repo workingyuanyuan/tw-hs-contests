@@ -115,19 +115,18 @@
   },
   "2026-aicup-solar-defect": {
    "https://www.aidea-web.tw/topic/3c8ec48b-0dff-4b14-9b5e-d91bbb98c699": {
-    "fingerprint": "b3b0e401bff3b1f9e3b68f904e6f882c827556cc0b46368df0b3c4dd0c255263",
-    "chars": 5087,
+    "fingerprint": "28dd3f5fcb5a5283f07c4d7aaa86c16f426c162f66ff8acf5c34da2f829a035b",
+    "chars": 5001,
     "facts": [
      "0a889c88c3237e1b",
      "0f1ec4204a589817",
      "20085279b5afeaa8",
      "2799f97345395441",
-     "2ec0bfe6d88a25a0",
-     "31776999b7ad4b6e",
+     "2de8217cc1e18fbb",
+     "3222ef8aa9f69c5c",
      "35fe1a735cb26658",
      "3d331cfe3d472fc0",
      "3ddb243e310a4826",
-     "4a967fe34c8cdcec",
      "509046b1b2960520",
      "57fd61c7dfccc706",
      "58e3f8a7cc92bc07",
@@ -140,13 +139,12 @@
      "a7191a76408d4f1e",
      "a71da26aee766914",
      "adbc01a0d2028776",
-     "b3a4c4d7d2a7e121",
-     "b71a19b371a346d0",
      "bf977157db41f1a5",
      "cc3e2a1a7c95c445",
      "cde056aebd331861",
      "ecae8094417fd1ab",
      "ed46f45e54b0a831",
+     "f430f2c2eec35738",
      "f9abe840375a4b5f",
      "fb540d63731ac4b9"
     ],
@@ -191,29 +189,32 @@
   },
   "2026-cheer100-tainan-music": {
    "https://www.cheer100music.com": {
-    "fingerprint": "e205c985dd55e72bea8dd03bdcdef7657576b939968e69830e4ebe14df3094f4",
-    "chars": 1725,
+    "fingerprint": "ea2ea6f0b9fc67a128217f3d6182970ad9f04f485ed491ad12d6dc9d1ffbec4c",
+    "chars": 1748,
     "facts": [
      "02b061ec3f67817a",
      "0612bf54f17f599c",
+     "207d92634e2d312f",
      "293bdf11c43daf79",
-     "4534d848a5724417",
+     "490ac63d84eae16b",
      "550ede60eeae79e9",
      "5b8deb434785640f",
      "6f7794831f4fc5f5",
      "8a9e3a8a7c03fdea",
-     "9802c88bdb5b249d",
+     "94139ead326a766d",
      "a3c2a502bb55303b",
      "cb377837061e51a8",
      "d0a9c314a6156512",
      "d2ae0598ac82ea01",
      "d878060c15eaf257",
-     "ef0c75bd02f6d767"
+     "e1db544745bc28bb"
     ],
-    "corrections": []
+    "corrections": [
+     "3b0bcecbb5641514"
+    ]
    },
    "https://www.cheer100music.com/applicationForm.php": {
-    "fingerprint": "7c8ba56fc2942f88c18345fac80f4145a6f646e3e5374bc5f84e102db867b21f",
+    "fingerprint": "737303fd28837deff31cf9f2cb375ed2f2bfa4828137e87278b41a3532121b3a",
     "chars": 5466,
     "facts": [
      "007096ba340f952f",
@@ -224,12 +225,12 @@
      "10d0720c8bd457ea",
      "19ffcd2279e557b7",
      "1cb0225beb13dcef",
+     "207d92634e2d312f",
      "208b25566ee5504c",
      "26f82103f8f9a5a5",
      "2f5a41aeb0bb0b80",
      "32c4c45a6d1c7ebd",
      "3cd359de4ce17ddb",
-     "4534d848a5724417",
      "49a402834fd5eba8",
      "4d128c92b09f51a0",
      "550ede60eeae79e9",
@@ -257,34 +258,16 @@
     ],
     "corrections": []
    },
-   "https://www.cheer100music.com/applicationForm_en.php": {
-    "fingerprint": "26a152a2f7ecaac158b33d0c0368acad7c0b148ff63c40b55e59707d444f76ff",
-    "chars": 9966,
-    "facts": [
-     "06a33e9e2967a0ba",
-     "0a79e4cf26880107",
-     "312d06b4ffeecf0d",
-     "4354fc8f2b489d3f",
-     "4534d848a5724417",
-     "50b0910d3acba41b",
-     "550ede60eeae79e9",
-     "76d33e9a6827ee18",
-     "7b5fc8b4a51d632b",
-     "a3c2a502bb55303b",
-     "d2ae0598ac82ea01"
-    ],
-    "corrections": []
-   },
    "https://www.cheer100music.com/news-content.php?N_Id=509": {
-    "fingerprint": "1a6a4187cc516ec3d405e44954400c460677a1173bfa1bfaf74d29694980e97d",
+    "fingerprint": "d8a23c6d4fad8a70451d09cd68afdcb9f39faf64f89530a436348b415d1b490c",
     "chars": 1072,
     "facts": [
      "0157e3cf09032d40",
      "04825a7c8c59f41a",
+     "207d92634e2d312f",
      "2b62bb115132df01",
      "31500666d358556e",
      "31be3df04fc1ac13",
-     "4534d848a5724417",
      "550ede60eeae79e9",
      "67f2b9fb868c42d6",
      "715741de1ac71f22",
@@ -302,11 +285,11 @@
     "corrections": []
    },
    "https://www.cheer100music.com/news-content.php?N_Id=510": {
-    "fingerprint": "b3d85ee9aadb2337c7f5dbe46b49268ea920533c184dcc7054504d0e3733c36a",
-    "chars": 960,
+    "fingerprint": "d327d796ade19b24dd6e0685cefe7e386d185e9574c1190cad22aeb75a071a4f",
+    "chars": 972,
     "facts": [
+     "207d92634e2d312f",
      "3c389104751b2873",
-     "4534d848a5724417",
      "550ede60eeae79e9",
      "8a9e3a8a7c03fdea",
      "a3c2a502bb55303b",
@@ -315,8 +298,66 @@
     ],
     "corrections": []
    },
+   "https://www.cheer100music.com/news-content.php?N_Id=511": {
+    "fingerprint": "fb5792980d633090c4f52b0da548b3d69bce803f69cf1c2040e9554a3438f105",
+    "chars": 861,
+    "facts": [
+     "207d92634e2d312f",
+     "2c47e267f584aca9",
+     "550ede60eeae79e9",
+     "94139ead326a766d",
+     "a3c2a502bb55303b",
+     "d2ae0598ac82ea01",
+     "eaf798ea4762a938"
+    ],
+    "corrections": []
+   },
+   "https://www.cheer100music.com/notice.php": {
+    "fingerprint": "3c8210007891956bb1c257da3b65fbf50e359de601721af7487551a3e8811df6",
+    "chars": 5780,
+    "facts": [
+     "0014a0dff1bd53e7",
+     "007096ba340f952f",
+     "0443c7cd208627fe",
+     "0b694ab7db026405",
+     "0b9397e338830396",
+     "0d0fdee1a9957117",
+     "10d0720c8bd457ea",
+     "19ffcd2279e557b7",
+     "207d92634e2d312f",
+     "208b25566ee5504c",
+     "26f82103f8f9a5a5",
+     "2f5a41aeb0bb0b80",
+     "32c4c45a6d1c7ebd",
+     "3cd359de4ce17ddb",
+     "49a402834fd5eba8",
+     "550ede60eeae79e9",
+     "6437c25927af73df",
+     "74870ef0b1d1df3f",
+     "7775b42baa9438ab",
+     "7915d6605cc3da68",
+     "82d91eb2c3c8e116",
+     "93340a2395ddf704",
+     "a150cd4756f67fca",
+     "a3c2a502bb55303b",
+     "b2f96cd0a2a579f7",
+     "bd82b6429eb4dbe6",
+     "bdb7bd78ba670371",
+     "c60988d04f2926f0",
+     "c84e41021d09af9d",
+     "d2ae0598ac82ea01",
+     "d309d246965b82e5",
+     "d39639906234a564",
+     "d7d67d2cd4aa65b0",
+     "e9392b71ee61cad4",
+     "f385e27788a07896",
+     "f713fbbd8bc97322",
+     "fbd4c0a017960541"
+    ],
+    "corrections": []
+   },
    "https://www.cheer100music.com/qnalist.php": {
-    "fingerprint": "643d59cd5a7ac1d3ebf1aa131acbf70957f2883fa61d63839775d4d88d26baa1",
+    "fingerprint": "79519c9385a2cacc23762652cd84689ec1e5a8e162d2518deff47b55979cd6e0",
     "chars": 3012,
     "facts": [
      "02b061ec3f67817a",
@@ -324,11 +365,11 @@
      "0ad627cb3084c9b4",
      "0c6a17935487b065",
      "19f397afe799f63b",
+     "207d92634e2d312f",
      "23d65b5735f7d409",
      "2698ed163db4120b",
      "293bdf11c43daf79",
      "3ecea268a782116a",
-     "4534d848a5724417",
      "550ede60eeae79e9",
      "5b8deb434785640f",
      "80d8851e7c4d1063",
@@ -348,8 +389,8 @@
   },
   "2026-chiayi-3min-video": {
    "https://filmfreeway.com/2027ThreeMinutesVideoCompetition": {
-    "fingerprint": "9cf230c7c1ac0c0716f1b1ef8b7fb2dae74a5c8e9e98114e9f1dabd3dd4209a9",
-    "chars": 12960,
+    "fingerprint": "23f13f03d1ac1562ad905bc3773d505740653b7e2f846906de5d7d43a3443c78",
+    "chars": 12947,
     "facts": [
      "04199e813ef53940",
      "1d317f28b5be6100",
@@ -372,8 +413,8 @@
     "corrections": []
    },
    "https://www.tngs.tn.edu.tw/2026/11/05/2027%e5%98%89%e7%be%a9%e5%b8%82%e5%9c%8b%e9%9a%9b%e4%b8%89%e5%88%86%e9%90%98%e5%bd%b1%e7%89%87%e5%a4%a7%e8%b3%bd/": {
-    "fingerprint": "2055b57acf9c8b122d73fdbeba1af36612a5e9a070f456234337b96df0c35271",
-    "chars": 1510,
+    "fingerprint": "7633e731fb90fe428ce6b50c324d24dedeb99d6f6665700108e1eafed1603fac",
+    "chars": 1504,
     "facts": [
      "e543b099388fb3f5",
      "f440d7efa0ce94a5"
@@ -551,8 +592,8 @@
   },
   "2026-cufa-next-idol": {
    "https://www.taivs.tp.edu.tw/content?a=T0RESVQwUkZlazVVYTNoTmFsRTl3c21lT0J6YTY1RWUwc0dWaW50ZWx5": {
-    "fingerprint": "0e2ca496a09a385814d0e955b332bca81b28bbc2a33e24de22037ac3b2fd7d09",
-    "chars": 1946,
+    "fingerprint": "1711ff08ff771cc95f09b37fc7a089b9ad6b29d99fb10279eaa548736e1cd78d",
+    "chars": 1940,
     "facts": [
      "1f92e7a4bbc87282",
      "3b60d15a83ff5427",
@@ -917,16 +958,17 @@
     "corrections": []
    },
    "https://fdes.chc.edu.tw/posts/8045": {
-    "fingerprint": "7f15150d3bc1ba931420240223f93a0cd0cef1642c15828782be28350bddb362",
-    "chars": 1890,
+    "fingerprint": "59f9a372f1f6388e4988e1345e334a73462326a4ea59a9236dfff589a2b193c4",
+    "chars": 1910,
     "facts": [
+     "059da136dbf487af",
      "0fa0fa53d8540ca2",
      "2cd0f3be8738a86c",
      "441894e994ef5ac5",
      "5699ccf3c924af53",
      "60b36a51c6e63126",
-     "6f7794831f4fc5f5",
      "749763b3c8999e0b",
+     "772ec56887c924a0",
      "7b72f7006c62ce6e",
      "87069b0c5b390896",
      "a0792f22071bc544",
@@ -934,7 +976,6 @@
      "abb32119a9aa0dca",
      "af40659fc9f7a95a",
      "d20dad354b41c43a",
-     "d66834b1e2633b31",
      "e472dc53b936ab40",
      "f09b63beda3ca17a",
      "fe1be3706fd95bb5"
@@ -1061,14 +1102,15 @@
     "corrections": []
    },
    "https://sites.google.com/view/gladworldcontest": {
-    "fingerprint": "ea6c48d2b42976d3fcc80c95109e12412311e79fc32892414018f0e894d4ca96",
-    "chars": 8793,
+    "fingerprint": "95fcbc6af0e740016e3d29557702b7310fa8fd64a5f617849a908250294d875f",
+    "chars": 8986,
     "facts": [
      "09ddfae6a0ffa463",
      "183aad297346e036",
      "19856b803885da7c",
      "229e69dd4cd26713",
      "26d8c24a9d576118",
+     "277ecbec329d37d1",
      "2d9fc198b3c1d86e",
      "303dd87bad2d2967",
      "3085800fb6831fd5",
@@ -1080,14 +1122,15 @@
      "3ce116027bc08bb7",
      "40e8c5684ab99f32",
      "4442d81e29357d25",
-     "4505611f1a0a1552",
      "46c82f2543891f59",
+     "479e03b9aea38cb0",
      "4bd1a5bed0cfd10a",
      "4bee5933a9defa0d",
      "4d0701d04eabe0ab",
      "4fdb82ac8394dcb9",
      "539a0d1de6403139",
      "56bee14905fb1538",
+     "58ba674538a14e1b",
      "621765c33817b1f9",
      "64bf27e0f6b02a9e",
      "722158a234cc1b12",
@@ -1098,6 +1141,7 @@
      "7f14f8fceb44d400",
      "7f1a3b431e615d85",
      "7f7d7cb1da225987",
+     "80a9799f937d8296",
      "82a5863d2332976f",
      "83478f7f26db762a",
      "8367dc40cccadd9e",
@@ -1105,6 +1149,7 @@
      "88afb0cf0bc1899e",
      "8bb4e5a0f750b311",
      "8d4a100f424a964e",
+     "962ed54c82017139",
      "9d05d570e518b3e9",
      "a8853a3167421c3d",
      "a8eff0e213c1e567",
@@ -1129,7 +1174,6 @@
      "e2f1260f34c96dfe",
      "e34f541219b7855b",
      "e8d1392cd43527b1",
-     "f69696a76fd951f4",
      "f74b29a8c1e8579e",
      "f77b298d813c774a",
      "fdad8649f588637c"
@@ -1138,20 +1182,12 @@
      "d23564ba443795ca"
     ]
    },
-   "https://sites.google.com/view/gladworldcontest/faq": {
-    "fingerprint": "69c3d7f6a1599b5a674a98af341d47d3aaa30885fe9cefdf0384bacb211a5621",
-    "chars": 5987,
+   "https://sites.google.com/view/gladworldcontest/競賽辦法/競賽評選規則": {
+    "fingerprint": "27d541aa2d6384a075d5dc750439ebdeab157068d5998a5268a39bd0a53064b5",
+    "chars": 3177,
     "facts": [
-     "119a39e471ec3c68",
      "3ce116027bc08bb7",
-     "3d4e7693bc7ad36f",
-     "4a0a3fd559e28e84",
-     "6214b95509bcbb65",
-     "82f01d1e9b86528e",
      "87c8c4ba338f2804",
-     "8830d3676b394ae8",
-     "b1a53cf455ffa7b7",
-     "b5c4d5081b205f94",
      "e8d1392cd43527b1"
     ],
     "corrections": []
@@ -1251,23 +1287,6 @@
      "dcd64bbb75d9bc10"
     ],
     "corrections": []
-   },
-   "https://www.tlsh.ylc.edu.tw/2026/06/18/64296/": {
-    "fingerprint": "3c98a13b42d92d2a74c7cadc79606647b1b2a2db2b20e9a4e5ae35172ef20d06",
-    "chars": 2638,
-    "facts": [
-     "0e0c0e4765bb4ac6",
-     "177619831d3a09aa",
-     "3869f914cddc0730",
-     "42998b0f170d0764",
-     "44c2f8e5a17f1d36",
-     "7045614d35fbdf31",
-     "88b5dfa3327d8040",
-     "ba579b120f80ed65",
-     "bff2910d94bd37c8",
-     "d5ffae0325170a81"
-    ],
-    "corrections": []
    }
   },
   "2026-fada-future-art-design": {
@@ -1292,14 +1311,14 @@
     "corrections": []
    },
    "https://web.archive.org/web/20261012022732/https://www.fadauk.com/zh/award": {
-    "fingerprint": "b4a08ad6ca35088510f61fe40688d3f9ec0f0d2e0d8fb240c00b03153ff7d876",
-    "chars": 1915,
+    "fingerprint": "a3ecd88070f054a2f86fbc30403b3088f0ff9a3b9e6fe07cac93a6f83299b4b5",
+    "chars": 1935,
     "facts": [],
     "corrections": []
    },
    "https://web.archive.org/web/20261012022732/https://www.fadauk.com/zh/categories": {
-    "fingerprint": "43b2fe77ee84f1ccb46921b132a2376aa9dd09a0d81b73c3c1a5c22e5953603d",
-    "chars": 2133,
+    "fingerprint": "fed84158100c806944657ebb714a4f4a3d7529a1d205e944b63c8ffc28369e48",
+    "chars": 2237,
     "facts": [
      "b7f8b6822ce29212"
     ],
@@ -1417,66 +1436,6 @@
      "ef8ef5423639b7c8",
      "fcd7217e3d1958d0",
      "fe09916f7234bfe2"
-    ],
-    "corrections": []
-   }
-  },
-  "2026-fy-h-inno": {
-   "https://bhuntr.com/tw/competitions/jpcxzvdk0mborgad2d": {
-    "fingerprint": "ab98fa648403d6fec4af1c75b1eee23972f9520fb12c5c9881131b7fe7bb37ce",
-    "chars": 795,
-    "facts": [
-     "105fadef4ca399cd",
-     "6309c0b9cf69a0e5"
-    ],
-    "corrections": []
-   },
-   "https://ehba.fy.edu.tw/app/index.php?Action=downloadfile&file=WVhSMFlXTm9Memt5TDNCMFlWODJPVGs0T1Y4eE1EUTFORFpmTkRRd01qSXVjR1Jt&fname=US54USOKYW10PP00LOEGWW14VWB4B4LKQOQKXS2041GDLKTSUWTSOPUWLO10KLOKZTPOWW01A404GDXTRKPKTSIGDGB0LKXWVXYTXWTSSWMKGHVWUSGG45PKWWXW11ZXDGA050TXRKPK352050B0QKXSUT35QPVWUSECYSUWIGA401USA4XWUXYX44LKYSGDTWB4MOKK20ROTWWSVXVX04A014YW20DG0054GHQKRK4041YXEDEGRO24KONKZTWW34B0MPNPIHUXWWB5USUSLOUWCCKKJGSWNO00XTIHJC04MOXSMK30MOMKUSIC10WSA1VXROB0WSECJGB0FH10HHTT": {
-    "fingerprint": "388faceeb7d17c7fd82daf34280218c9efa94118668b4bbe1d61140d7aa3b32f",
-    "chars": 3285,
-    "facts": [
-     "0bb0efec3474809c",
-     "0c5d4f04cef473bf",
-     "130710bf85816410",
-     "1ce4d7b9f4129896",
-     "2ce232001883ae51",
-     "2d834c678b817add",
-     "382b84be882b9deb",
-     "569fd676e8371a41",
-     "5b8db6a2335fe68e",
-     "60fe4889c491dd23",
-     "62c85e581aa9fdc9",
-     "6a5c9c9a6d8ec15d",
-     "72235fe11e4f7e7c",
-     "960488a62b7f2ebc",
-     "961f900ead27fb68",
-     "9972225931211762",
-     "a05677ff4f8c6245",
-     "a4dc5b822c3c0529",
-     "b89b91142a553644",
-     "c5d9d4be651bab48",
-     "c6896da1be3ccbb3",
-     "d03f5021e7b0c50b",
-     "d45785548751555c",
-     "dcb2a537e1ff47b3",
-     "f4eddac2265a4553",
-     "f9fd013ef855b6ac",
-     "fd7871efb7994d39"
-    ],
-    "corrections": []
-   },
-   "https://ehba.fy.edu.tw/p/406-1105-77110,r1898.php?Lang=zh-tw": {
-    "fingerprint": "5663563510bd3315f63c8842ccee77f529a1b5f4aa8caf653985e52f409c8ef5",
-    "chars": 1503,
-    "facts": [
-     "2519222da2d0e16c",
-     "2bc12378eaeaeabe",
-     "58e3dc6c65c76a20",
-     "682b8a9fde13b039",
-     "6a9f81d571a12eeb",
-     "88a4a742fe0d80a7",
-     "ad9f0939289801c3",
-     "c4e6cab1fc0f3450"
     ],
     "corrections": []
    }
@@ -1691,61 +1650,6 @@
     "corrections": []
    }
   },
-  "2026-hsinchu-photography-award": {
-   "https://bhuntr.com/tw/competitions/mrlqqv9gpa1vplh923": {
-    "fingerprint": "dd8f841fee4a783cced9254606129efb464ad37ee2c2e7426599f6cb59541e45",
-    "chars": 2919,
-    "facts": [
-     "605f2a1d56d64cbe",
-     "61d4001d6ca2ac2d",
-     "95e838c5b68b7312"
-    ],
-    "corrections": []
-   },
-   "https://shuqilin.blogspot.com/2026/07/2026_0337696560.html": {
-    "fingerprint": "b12b048d4fee363f32fb245df26857fbaaa0e6af7b6c17f5ac2ad48f8d8cdc23",
-    "chars": 7796,
-    "facts": [
-     "072934037791e20c",
-     "330b07ba4daaa418",
-     "393e50677b43d18c",
-     "60b3e0c1328df2dc",
-     "691a96fdcd27f2e4",
-     "715cd7beb11325b4",
-     "897ceb6441cf1f1e",
-     "935e9e8fafa6dbe8",
-     "a10bfe45af41c4f4",
-     "b460d6c1ec032232",
-     "bba2c9a754d4f2aa",
-     "c3cf305e1fa51705",
-     "cad6c0f7bcf28fd4",
-     "e1b481577701919e",
-     "e822acbd885c60bb",
-     "e8cf9cae41b74744",
-     "f0b377aa65fc19d4"
-    ],
-    "corrections": [
-     "424b38a8ea3cb6a1"
-    ]
-   },
-   "https://shuqilin.blogspot.com/2026/12/blog-post_08.html": {
-    "fingerprint": "5dfbf67bd8f1d60c7c9d275de9308da3230b9a90a7e03be705ead80b6c0977c0",
-    "chars": 6577,
-    "facts": [
-     "2999ee4ad7de5c9e",
-     "330b07ba4daaa418",
-     "897ceb6441cf1f1e",
-     "9c72a8bec66c376e",
-     "bba2c9a754d4f2aa",
-     "c3cf305e1fa51705",
-     "e8cf9cae41b74744",
-     "f0b377aa65fc19d4"
-    ],
-    "corrections": [
-     "424b38a8ea3cb6a1"
-    ]
-   }
-  },
   "2026-hsinyi-children-literature-award": {
    "https://bhuntr.com/tw/competitions/fjgoynhxiyj6a2fp3d": {
     "fingerprint": "caa1535b61a28da8feffee4a3fb31760ed6741f3d36c6606aa7e409b0b63a44e",
@@ -1881,8 +1785,8 @@
     "corrections": []
    },
    "https://theme.ia.gov.tw/camera/": {
-    "fingerprint": "a7967052354a85d6aeb9d8f93a792730200988bbac1843f91ed32bc629b8e6e6",
-    "chars": 1064,
+    "fingerprint": "57ad7a8be598c2b568a697c5b3ba6209f8333363514bdc5d066a2236470d13b7",
+    "chars": 1052,
     "facts": [
      "1f517c17e80ae199",
      "a569aa7a38f2f1d7",
@@ -2211,7 +2115,7 @@
    },
    "https://www.tlsh.ylc.edu.tw/2026/10/25/68390/": {
     "fingerprint": "7980c03b265e13ffb3dffa86edbf1ef4c1374df7b8bab8b24289ec43eb831ea9",
-    "chars": 1745,
+    "chars": 1746,
     "facts": [
      "302e96090be01d1f",
      "5657fb1f75a03d06",
@@ -2288,8 +2192,8 @@
   },
   "2026-ksu-smart-maker": {
    "https://dmetextile.ksu.edu.tw": {
-    "fingerprint": "0dd021fcae3c012b01f2495ea4c0ac6100b92a40c8c6ffc4331a25dfd4bb9f03",
-    "chars": 1398,
+    "fingerprint": "11300ccf92c4eac44e77f77133fe884baf4c64530a484a76aba8e08f8ca9e354",
+    "chars": 1532,
     "facts": [
      "04c17ac53fcbb205",
      "0612bf54f17f599c",
@@ -2318,8 +2222,8 @@
     "corrections": []
    },
    "https://dmetextile.ksu.edu.tw/news.aspx?id=85": {
-    "fingerprint": "d9357413d35711920b16a3ee49b68f5508b02efb1581695288626cc02dbc3536",
-    "chars": 1151,
+    "fingerprint": "126fd6e7c2ba92217f016c2a70003acf39aa8e5bd67c740d718bf8ba91799f40",
+    "chars": 1209,
     "facts": [
      "0c532f0e8c78a160",
      "18b3ef71b0c9ab19",
@@ -2362,52 +2266,6 @@
     "corrections": []
    }
   },
-  "2026-lhu-2050-short-video": {
-   "https://dmcc.lhu.edu.tw/p/406-1028-39251,r11.php?Lang=zh-tw": {
-    "fingerprint": "db283a25a57b59b63d7f37b32004b4a0ffa8d2ae480964f8bc5c1c15ff46b5b5",
-    "chars": 1115,
-    "facts": [
-     "02e0950080039e94",
-     "089e3699fe7f6a61",
-     "283dcdc05e67ce1d",
-     "74b7762e2606b182",
-     "d4a556f7dbf159f1",
-     "d614afedde6341d3",
-     "e742f9ebc862d909"
-    ],
-    "corrections": []
-   },
-   "https://mindnodeai.github.io/2025_K30DMCCVideoCompetition": {
-    "fingerprint": "483ee457bca8e6910e3654b75117c13be86c3ca2fbb2d09faa202787c5c62797",
-    "chars": 3512,
-    "facts": [
-     "123f49f140b62548",
-     "2137e95e78d47131",
-     "252722e511e9c921",
-     "4605f3ef6b4ae275",
-     "58076203fc035da8",
-     "5ce40a2b38000ad5",
-     "6043b8b4bc2a0e3d",
-     "627b2a3c90191d8b",
-     "6873e9a42f6df33e",
-     "6ad737341dba4140",
-     "7b85793c21464055",
-     "80350a0f577caae5",
-     "8342e8f50ca61c41",
-     "85ae380944c1c769",
-     "9c5f47226e3be84a",
-     "a05875bb633098ac",
-     "cc196e0835042600",
-     "cfe2129f60005ec8",
-     "d9a89e6b696d43e0",
-     "df519038121c02aa",
-     "e3ea371b51eb614f",
-     "e993b5ddbd7b2319",
-     "f7d4318eabf57231"
-    ],
-    "corrections": []
-   }
-  },
   "2026-linteng-cup-intelligent-ironman": {
    "https://www.ltivs.ilc.edu.tw/app/index.php?Action=downloadfile&file=U2F5VkQ5TDAzc2xKVEljcU5RcmpPb1BTZVN5VUdJZHZOZUFaTnVTc01ZRDVmRUl1TTZGMytUQTFlKzNwTEdMQ0FQVDN6WVArbEpYNFVaWWVEa3pDOUNsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=RVRWdlBVc2I1eGxsZ3F5NzBVTUVCS0JwWDRlUFVvQXNDemtWc1ZvNkNQWXBWQi9pRTJGd09tVHljUUJ4OVdRWg==": {
     "fingerprint": "c73f0e8f519eb9c7437ba2f0c8815381e2e8213c7863963aa82265e4fb735e7d",
@@ -2429,41 +2287,6 @@
      "c0f370731720b34a",
      "cad4b7976fd64416",
      "e78abe00b852857d"
-    ],
-    "corrections": []
-   }
-  },
-  "2026-lions-zhonghai-calligraphy": {
-   "https://bhuntr.com/tw/competitions/zjy0h6mr12nvt8ijox": {
-    "fingerprint": "fb0d645f31f0722346d89948d2ef2a6f7d2412c14b456f8a4aa1d8a5bba07f1d",
-    "chars": 1326,
-    "facts": [
-     "a500186e48e699a7"
-    ],
-    "corrections": []
-   },
-   "https://www.cyc.edu.tw/modules/tadnews/index.php?op=tufdl&files_sn=83234&fn=第一屆仲海獅子盃全國書法比賽辦法.pdf": {
-    "fingerprint": "39930c5dfad5710681b3bd4dfebdafdc349655de5941de7162c5330b930e0c29",
-    "chars": 2103,
-    "facts": [
-     "08e714efedeee904",
-     "0f3957711895b888",
-     "1da1856914d54586",
-     "23dde1d01a1ee970",
-     "283bd5d253fc5a97",
-     "345c6197b0a35503",
-     "4fbfe90bd7e4f9fb",
-     "67385c526c4e377c",
-     "68d2738d930dbb3e",
-     "6e5647286b131300",
-     "965143822c080c3e",
-     "9fd8c8fc7324f62f",
-     "ba9d95be1478cda4",
-     "d05319f0168de92c",
-     "dc6475cd20806b93",
-     "de927e977878e92e",
-     "e690d38e5f8e7dd4",
-     "f75900a0cb992c1d"
     ],
     "corrections": []
    }
@@ -2741,17 +2564,17 @@
   },
   "2026-national-skills-north": {
    "https://thmr.wda.gov.tw/News_Content.aspx?n=1A79903405D714E4&sms=6789F97D2E2677C3&s=8C6D8177B491C6BE": {
-    "fingerprint": "92544fb056f6c3ee99bb5162175b78908d97eb4d215e90c91154195f9c739982",
+    "fingerprint": "7e9df03665e409431702946678cf1759c9e5b548fd0d5ad712d7e347f8bd015d",
     "chars": 3096,
     "facts": [
+     "120ddcf52cde658c",
      "1f7625447a3be471",
      "2d4153d4adebb50c",
      "37af799a04162032",
      "49f0948282cb3f08",
      "5a9104b766815e85",
-     "5ee3a624c454c021",
      "7de92360062c5102",
-     "a51871fdc9980bee",
+     "a7be162324d62256",
      "edab6d97944a19e6"
     ],
     "corrections": []
@@ -3080,9 +2903,10 @@
     "corrections": []
    },
    "https://yct168.wda.gov.tw/News_Content.aspx?n=3457B06B7217EC61&sms=9F8CD839BDD2F62F&s=9A67E9544D330F61": {
-    "fingerprint": "1b73d93623e6daf0de62c4656571ef075d8a0a3a69381165fe5b195580b75730",
+    "fingerprint": "934e33a2c661f4d570bae2e9f90ccec0413dd52e71937388aca2a7db943e6e2c",
     "chars": 3397,
     "facts": [
+     "120ddcf52cde658c",
      "23b8c3d483e6b4c0",
      "2c56369c0b1ba361",
      "438ec21f88f81d3e",
@@ -3090,7 +2914,6 @@
      "5862e804b97c6c0c",
      "5a9104b766815e85",
      "5b152c99ffa3866c",
-     "5ee3a624c454c021",
      "648f960bce41920e",
      "65e2deb4c73d46d0",
      "6c7f0d0eb5214209",
@@ -3111,26 +2934,7 @@
    }
   },
   "2026-national-student-art": {
-   "https://web.arte.gov.tw/nsac/index_news.aspx": {
-    "fingerprint": "1bddcad45fa1b0a592f1db2b84f1f8ab5b7ed86e9dc57f0f7f194b641f7f197e",
-    "chars": 636,
-    "facts": [
-     "1099033b9c9a7142",
-     "23630ebee66537fb",
-     "2f9922931ae41b39",
-     "3b24828beb207ab7",
-     "65b450c655e09660",
-     "a776d546f31832a2",
-     "ad26b290aae68a86",
-     "ae9119952c637867",
-     "c27fe7d2655bd2f4",
-     "ca2554f060cf3001",
-     "de1e65c274be6bec",
-     "e48ef95073050596"
-    ],
-    "corrections": []
-   },
-   "https://www.ykvs.ntpc.edu.tw/app/index.php?Action=downloadfile&file=WVhSMFlXTm9Mell5TDNCMFlWOHlNekF3TjE4NE5qTXlOall3WHpZek5UVXpMbkJrWmc9PQ==&fname=WW54RPOKIC4441MPHCLKRKZWQOTWWT14QO3435HGTX25LK40FCNKA054WW54KLOKZTPOWW01A404GDXTRKPKTSIG34B0NOYSVXVXDCTSWSB0VSOKUSKKYWFCNO10PL15HCA0UWIGVWSWDC2550B044NKGGGDUTOO34B4HCOKIGSW45US444421XX44LKYSGDTWB4LO35WSROFHRLVXNP04B514YWJGUSWSKKDGA0WWQOPP1000ZSIGMOIGDGJDLO": {
+   "https://web.arte.gov.tw/NSAC/upfile/115/115學年度全國學生美術比賽實施要點(公告版).pdf": {
     "fingerprint": "a2be0b41cae83fc4522e0173a2ad8073b548f6f28710118571672053360633f4",
     "chars": 16358,
     "facts": [
@@ -3206,6 +3010,60 @@
      "ee6253a0e61371d7",
      "f4bcb30fe6605737",
      "fa4c6555cc2c3bf5"
+    ],
+    "corrections": []
+   },
+   "https://web.arte.gov.tw/nsac/index_news.aspx": {
+    "fingerprint": "1bddcad45fa1b0a592f1db2b84f1f8ab5b7ed86e9dc57f0f7f194b641f7f197e",
+    "chars": 636,
+    "facts": [
+     "1099033b9c9a7142",
+     "23630ebee66537fb",
+     "2f9922931ae41b39",
+     "3b24828beb207ab7",
+     "65b450c655e09660",
+     "a776d546f31832a2",
+     "ad26b290aae68a86",
+     "ae9119952c637867",
+     "c27fe7d2655bd2f4",
+     "ca2554f060cf3001",
+     "de1e65c274be6bec",
+     "e48ef95073050596"
+    ],
+    "corrections": []
+   },
+   "https://web.arte.gov.tw/nsac/news_show.aspx?page=1": {
+    "fingerprint": "fb23cfe355f61671ce5e854d37ffe22d2dd727852bbcca5d1c03ad2a950de41f",
+    "chars": 419,
+    "facts": [
+     "87bb070c4a62d8cf",
+     "de1e65c274be6bec",
+     "efdbd4ba78bb0516"
+    ],
+    "corrections": []
+   },
+   "https://web.arte.gov.tw/nsac/news_show.aspx?page=2": {
+    "fingerprint": "d785553af0a89cf0bdd5fb1f0e6ba39050e2dd043e12183a38cfec9a62b71853",
+    "chars": 532,
+    "facts": [
+     "aaba84c3fd5d8dbb",
+     "de1e65c274be6bec",
+     "e8abe5e4f8829976"
+    ],
+    "corrections": []
+   },
+   "https://web.arte.gov.tw/nsac/news_show.aspx?page=3": {
+    "fingerprint": "16e7d8f21eef71a5c0c9d7b190c38c67147ce5e076eb0e3ecf2645324ab9c77b",
+    "chars": 549,
+    "facts": [
+     "6c1284b0b62f4015",
+     "83356993938e3434",
+     "964a22352a66c13e",
+     "9bda756d0b049c12",
+     "a776d546f31832a2",
+     "cc3fb72f74238aaf",
+     "de1e65c274be6bec",
+     "f8507d4832eba8be"
     ],
     "corrections": []
    }
@@ -3626,7 +3484,7 @@
     "corrections": []
    },
    "https://khh.travel/zh-tw/event/news/8192/": {
-    "fingerprint": "0b727ad8dad5cd83856919c5f62ee2bc7a75c910f174977ff0ba2869daa41b1d",
+    "fingerprint": "0f35ac3b1919ea27bce48be08d4eb9578db2011bbededd6b2b2eb9f1ffd2327a",
     "chars": 1165,
     "facts": [
      "24d8162fe3c02b01",
@@ -3729,27 +3587,6 @@
     "corrections": []
    }
   },
-  "2026-nkut-elderly-lohas-lifestory": {
-   "https://drive.google.com/file/d/1EbWWdAuBmfnjnYhGskyfXA1cOPTpu42V/view": {
-    "fingerprint": "a76cbd844916dc851e57ee9b5730af1ced9ace2602b4e0a6e037265b342358bf",
-    "chars": 3040,
-    "facts": [
-     "0a69515d6b8e7f5e",
-     "202af4dbd6551d2f",
-     "3e8a6ed40e1236f6",
-     "54d3bfc441f1b96b",
-     "5eb90f406edbdf9c",
-     "6b1c4116fb486fb3",
-     "988c99d12b11625a",
-     "c8ec402c6f56908f",
-     "cab29931377a0ad9",
-     "cca93a33c9cc8b12",
-     "d968b5250e30a0ec",
-     "f0765ec4ca69761e"
-    ],
-    "corrections": []
-   }
-  },
   "2026-nkut-innovative-marketing": {
    "https://nkmlm.nkut.edu.tw/download.php?dir=news&filename=9fa9c3bd9b78a32d76a33e0e4c5c5ae7.jpg&title=活動海報": {
     "fingerprint": "58bf42388083abd192ba27c381ebff1ff6ab83da22c492d76e06dc90fcebbcdd",
@@ -3771,19 +3608,40 @@
     "corrections": []
    },
    "https://nkmlm.nkut.edu.tw/front/news/news.php?ID=bmt1dF9tbG0mbmV3cw==&Sn=431": {
-    "fingerprint": "5070576a380e76170a816806b3732456b7d9503badc07fbd9fb781cfbe3b64a6",
-    "chars": 1399,
+    "fingerprint": "85b70ddd4c3a109919c6b52a076af67106d7897e8116affb059ab1d8741129d8",
+    "chars": 1478,
     "facts": [
+     "2b7342dd959bbbdd",
      "3f0e1185912dcf1a",
+     "947326cd1601c3f7",
      "a8c50f2d904786b1",
-     "c5d4cdf3fa92b1c0",
-     "ca3621ae1eff62c1",
-     "cd3f455f3dfc60e1"
+     "c5d4cdf3fa92b1c0"
     ],
     "corrections": []
    }
   },
   "2026-nkut-sustainable-travel-ai-image": {
+   "https://sustaintravelai.nkut.net/": {
+    "fingerprint": "6eb175cf7a38197fafaa3b705b6929aec922cfc5e78fd616734bc027590106d7",
+    "chars": 1109,
+    "facts": [
+     "0552dbb4aa5d461e",
+     "06ca9423e74cf877",
+     "4380e3c8f14c5613",
+     "4c5feae08c47976b",
+     "5248342948746432",
+     "7c4f73e91fbfe2da",
+     "9648ac2d15961469",
+     "b143fdfeccced6e4",
+     "bb83554d2c49ccc5",
+     "e773a80b35748a2d",
+     "e81c48b7a5028e70",
+     "ea07eafbc714fa73",
+     "f0cc5af343f0d129",
+     "f67af4ef7a09a5c8"
+    ],
+    "corrections": []
+   },
    "https://www.ltivs.ilc.edu.tw/app/index.php?Action=downloadfile&file=MUpvTmFnbnZnNERWSVlmejk1cVhmYTlGdGlFOFFhVHl2SENMS3gzR3c0V3QzQUNvM3lkMEdYNUNPNlZ1MlFYS1pQWjdIdDhEYWFCVEtPUkJReVJQWmlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=NnlHV0NqdWRpRnAyR2Z6SEFhZG5pakxwd1ZWdDFtM3JqZkFuQ1RkeGwxWT0=": {
     "fingerprint": "115a7aa419f79687c65922d035eea644d12e02025432d9ac1a77da0d19fecb5b",
     "chars": 3721,
@@ -4010,8 +3868,8 @@
     "corrections": []
    },
    "https://sites.google.com/view/ntseccompetition/": {
-    "fingerprint": "8d3d33d6dc757e87a79cac18846835107a326c55a6273452b43eb3cb2f14b616",
-    "chars": 8463,
+    "fingerprint": "8f0a0247d42092df49e6707b0c0c6ec7773a284cd80653a568990f9fdbbbaedf",
+    "chars": 8525,
     "facts": [
      "03ddf181a942b3e2",
      "0703f980d6dc7678",
@@ -4044,6 +3902,7 @@
      "64c8672e99c6ec85",
      "6c98639479959295",
      "7103b04234a68b06",
+     "78373dda8e9bdbe1",
      "7f63547479e8fe84",
      "82f07b10c58ed572",
      "8340598720be44ad",
@@ -4053,13 +3912,13 @@
      "998f49e6cfb2d6de",
      "9d5acbcbeb137f79",
      "9f765fef4771cf12",
-     "a329f3f9fc179638",
      "a5aea84740133d38",
      "a65c5ee820eaff7f",
      "aac497e8f5afc8ba",
      "b00cac4314eaaba2",
      "b258fc30524fc109",
      "b635f90d73de7842",
+     "bc1cb23f23e4ba2b",
      "be6550f1bdf7031f",
      "c30242273ae68053",
      "c4008047cae2b0f1",
@@ -4138,38 +3997,27 @@
     ],
     "corrections": []
    },
-   "https://dlsh.tc.edu.tw/p/406-1068-622452,r2145.php": {
-    "fingerprint": "8f05c8588cfa0ec7bdf8cb558f29f3428f0f9e35a4fb6692e1fe8f1585fc464f",
-    "chars": 1549,
-    "facts": [
-     "355cbdec03a3fff1",
-     "4d7b166e6cbc593a",
-     "83fecb55ad30ba54",
-     "9bd3cd1c9d32976b"
-    ],
-    "corrections": []
-   },
    "https://phpweb4.nutn.edu.tw/ilt/wordpress/?page_id=4308": {
-    "fingerprint": "180fa124e07e400d32636385088b1c701d3b8aa5ff1a75a502c9dc0a44d16a17",
-    "chars": 7467,
+    "fingerprint": "82eb2f056032a90950d09cde200f69f85971b76fc6d5e39436fd4c635fef2a20",
+    "chars": 6948,
     "facts": [
      "02ad64149cadf251",
+     "129ada22c30fe8d1",
      "137bfb6e7fc09c81",
      "13f6d0d022ad4e81",
      "14df21c5dc0a9d19",
+     "152484572b3f75d1",
      "190831bbe504daa9",
      "1f7264e509188241",
+     "2afce4941f1949a4",
      "2b2abbcb15fc2020",
      "2cbfcf5bdb4cc045",
      "2fbcb096ef721a0f",
      "313953fc9ec3f052",
-     "3f43de58fa94e2a8",
-     "40243ea193aea0a0",
      "4b048256872e1e8c",
      "4b1a05eaa134bf59",
      "4fd05fd5093cc399",
      "51ee085ce022ef1a",
-     "579b6f2413e904b4",
      "59c6833be1b2d162",
      "5dffefd2556b48c3",
      "605fd4503474a143",
@@ -4177,38 +4025,27 @@
      "6a65c97c1582410e",
      "73724053ff6272fb",
      "7963343e7f5a4281",
-     "7a47eb8ca7399579",
      "7a6047a86f907621",
      "81d819efa7be811b",
-     "847468cbd9647e81",
      "88356ce56311e4ba",
      "8a839234823d74cb",
-     "90baccaa9660ee9c",
      "911c778c38b5be69",
      "98e77028cb0b5b29",
      "a06cb9411edac4d8",
      "a0cf2a2819a72e3a",
      "ad2b14d9ba36e9f7",
      "afbbaddb2f4128c2",
-     "b18e4ca7db070fa1",
      "b53fa1fbdecac590",
-     "b65822bbb71f75b3",
-     "b6758418b7beee7a",
-     "b8074da53a56a5f6",
-     "bb74c34b2a7b9e8c",
      "bbbc1971289cbcde",
      "be80435d11f2014c",
      "c3fbd3016dd3e306",
-     "c9739dd0025850d4",
-     "ca25effa585a298a",
      "cad812bfafd5daa4",
      "d30cc531800887fb",
      "d93edd5ff7ed5b3d",
      "d9b2ee3f58381308",
      "dbda0c5bcb883a36",
-     "dbdf09044f42ce3d",
-     "e17745cf542505e5",
      "e213f2dd649454c4",
+     "e47ad3f47997d015",
      "e81c48b7a5028e70",
      "e9cb8960bb8ea3ff",
      "f2f8f5a30849a598"
@@ -4399,23 +4236,6 @@
    }
   },
   "2026-penghu-rotary-calligraphy": {
-   "https://www.penghu.gov.tw/edu/home.jsp?id=93&act=view&dataserno=202611020009&mserno=201707110001&fbclid=IwY2xjawVqT61leHRuA2FlbQIxMQBwZG9mBWJyaWQRMWNvT0k3SXUwSEtXRjhWTHpzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEf-MGKrgHgtnpPElZ1FoKBsFPEamuitm91mPZKhCMlv7545upJWAlo9ROCYcU_aem_AxV3UgE7sfSqoRPmF4BAdA": {
-    "fingerprint": "f9333aedcee481826d88777ecc07240ad8addfc47ffe6d31de0ca9c1f6824d83",
-    "chars": 3035,
-    "facts": [
-     "30d55dc6f5e00cfc",
-     "3c2e095b62bf7fe2",
-     "921b62a73bdac2a0",
-     "c19b46d7b9c57808",
-     "d52cec7955d76730",
-     "d6ee3f6daa3e8857",
-     "e5b872a69cf546c1",
-     "f7b08638163793e9"
-    ],
-    "corrections": [
-     "f0afb45c2ad5f05d"
-    ]
-   },
    "https://www.penghu.gov.tw/uploaddowndoc?file=msg/202611021052210.docx&filedisplay=2026%E5%B9%B4%E6%BE%8E%E6%B9%96%E7%B8%A3%E3%80%8C%E6%BE%8E%E6%B9%96%E6%89%B6%E8%BC%AA%E7%A4%BE%E7%9B%83%E3%80%8D%E7%AC%AC%E4%B8%83%E5%B1%86%E6%9B%B8%E6%B3%95%E6%AF%94%E8%B3%BD%E5%AF%A6%E6%96%BD%E8%A8%88%E7%95%AB-%E7%B5%A6%E7%B8%A3%E5%BA%9C.docx&flag=doc": {
     "fingerprint": "b2f2506b7760430c5d75a71e6f2cacbd8189931ad4bc537391b72d1164517b0d",
     "chars": 1123,
@@ -4557,6 +4377,62 @@
     "corrections": []
    }
   },
+  "2026-puli-sparrow-sketch": {
+   "https://www.mlsh.mlc.edu.tw/ischool/news/attached/28989/%E5%A0%B1%E5%90%8D%E7%B0%A1%E7%AB%A0.pdf": {
+    "fingerprint": "51408758cdc246d9d801bd76e0b4227ec1df1bea5b96b7fd70157f60985f53ee",
+    "chars": 6467,
+    "facts": [
+     "06d8a27e429693f7",
+     "11be26264b0b410a",
+     "182ec902032f13d6",
+     "19589173f555d694",
+     "19e44085c802e73f",
+     "1e653eb17dd5e0cf",
+     "2358f1b8b4477bd4",
+     "29f95bd2842066c5",
+     "30a679ea82260b9d",
+     "35ae6da2f01c6d15",
+     "3c3317e8dba855f0",
+     "3c9ba440d1b865dc",
+     "3ef7dcbec93920d4",
+     "4932ee1596905cc4",
+     "4eb08135a923e9b5",
+     "5409f2c86f8d10bf",
+     "6184512f74d3b55e",
+     "62ea41c65ff8cb43",
+     "7f3c409806cc9917",
+     "841dd39efabeb24b",
+     "8642fd476da17f6c",
+     "882c288e21ea6516",
+     "9b18981f48329a26",
+     "a3dc8de2ae7d2e22",
+     "b2c423f3763872ab",
+     "ba3c4bcb5b47a840",
+     "be4919c54bd57f44",
+     "cc67e3f95a42ed51",
+     "d8ae6a02fb0b1964",
+     "e8610c5c2aaf1f65",
+     "ea9ac2d8f26893d6",
+     "ec5f1bb62da186c3",
+     "edb17d36b7568a0b",
+     "ee077bfdbfc9bbb8",
+     "f7825ac5704c6409",
+     "fa95bd99b801ad30"
+    ],
+    "corrections": []
+   },
+   "https://www.tlsh.ylc.edu.tw/2026/12/10/69962/": {
+    "fingerprint": "7a2953f2ddc00c1d193f4e370a04642996b3768991cef4c5da8f47272d4e84a9",
+    "chars": 1420,
+    "facts": [
+     "5b803fb91cb56e7e",
+     "631059c9587bfadb",
+     "c098db5a5220c1bb",
+     "ed5da522b30f0041"
+    ],
+    "corrections": []
+   }
+  },
   "2026-saylingwen-essay": {
    "https://www.chsh.chc.edu.tw/p/406-1009-185041,r70.php?Lang=zh-tw": {
     "fingerprint": "c841cb8a6c5f229d373c86098724cc0b2ae7c7de60ae2eb7e5a0a46132674e5d",
@@ -4664,7 +4540,7 @@
   },
   "2026-shilin-chrysanthemum-photo": {
    "https://bhuntr.com/tw/competitions/pb7f5lsrccr153rxc2": {
-    "fingerprint": "a710f0fb2b112a86095512d8c0ffafcf3cff4cd2b3cfb3aba216cf18345fb01a",
+    "fingerprint": "7c4aacda70c782f721682df2afdc984dcda7c24965e728d599efdf154d45d314",
     "chars": 1970,
     "facts": [
      "37b053cfb12524dc",
@@ -4700,7 +4576,7 @@
     "corrections": []
    },
    "https://contest.bhuntr.com/tw/pb7f5lsrccr153rxc2": {
-    "fingerprint": "a710f0fb2b112a86095512d8c0ffafcf3cff4cd2b3cfb3aba216cf18345fb01a",
+    "fingerprint": "7c4aacda70c782f721682df2afdc984dcda7c24965e728d599efdf154d45d314",
     "chars": 1970,
     "facts": [
      "37b053cfb12524dc",
@@ -4990,7 +4866,7 @@
    },
    "https://www.shs.edu.tw/Customer/Information/EssayIndex": {
     "fingerprint": "ead9a4f4bf011e75de9045aefb74e7583578db450d61b1b886ae449955ac9258",
-    "chars": 1323,
+    "chars": 1324,
     "facts": [
      "101a4355506e9953",
      "24970ce7bcfced53",
@@ -5085,138 +4961,6 @@
     "chars": 1088,
     "facts": [
      "e4b114f7ac72d35f"
-    ],
-    "corrections": []
-   }
-  },
-  "2026-smartreading-science-reading": {
-   "https://contest.smartreading.net/contest2026/tw/info_schedule.html": {
-    "fingerprint": "f0863697bf279d16baefadd257e8f1bb4bd7cbb29dfbb7782a03b81513eab74e",
-    "chars": 484,
-    "facts": [
-     "29755d0cd617131e",
-     "4a197a81e51679c8",
-     "68938472ce29e36f",
-     "6c0430c887d0ac0a",
-     "6c6b6ef70fe74b60",
-     "b4d152f0c9b4c7a2",
-     "c2d61658661a9fd4",
-     "e4fd8269b504ec6f"
-    ],
-    "corrections": []
-   },
-   "https://www.hccvs.hc.edu.tw/ischool/news/attached/26365/%E3%80%8C2026-2027%E7%AC%AC%E5%85%AB%E5%B1%86%E7%A7%91%E6%99%AE%E9%96%B1%E8%AE%80%E5%8A%9B%E5%A4%A7%E8%B3%BD%E3%80%8D%E4%B9%8B%E7%AB%B6%E8%B3%BD%E6%B4%BB%E5%8B%95%E8%BE%A6%E6%B3%95.pdf": {
-    "fingerprint": "25bb341fe742e2aed3aebb04fe1a8641c66eb510939890392e571c8c9b94a842",
-    "chars": 13099,
-    "facts": [
-     "031d1a016c317864",
-     "046fea7513e350c1",
-     "07689e9b6eb84307",
-     "12980b531f246da9",
-     "1788ce0d02a4b91c",
-     "1b2c04ca0363fd59",
-     "204e5f9ea88b1891",
-     "26ad7be82a5c479e",
-     "2b467e2a3b95867d",
-     "2c961b3ad56852dd",
-     "2f2291520d7b1267",
-     "317a90ef684f2709",
-     "31b6790724766c6f",
-     "3572200c205c5ed1",
-     "373de2bd2412f8fd",
-     "3e642c13d3f26596",
-     "439a1189dac338ca",
-     "46744096fd6981a3",
-     "48d74291dd0990d5",
-     "4a765da164f6f77f",
-     "568cbe7630036105",
-     "5eac6a13bd2b56f2",
-     "621c9648153c5322",
-     "65e83e5fca11f878",
-     "69aad71198e5c6d1",
-     "70d0c1b33626ba4b",
-     "7314af07142c600c",
-     "761270cf292f22fc",
-     "83563d96b5f4c70b",
-     "88dd79378d98b574",
-     "97835d49f2654f0b",
-     "9a52946572dadc88",
-     "a19109349ce7c192",
-     "b1503a02a468ff24",
-     "b1a0e224976ad2e8",
-     "b1fb1daeaffb3a94",
-     "b418c4201dac64f9",
-     "b5698563938e3480",
-     "b61eac38d43bc84c",
-     "b65c9ab7d44bc2ca",
-     "b6ff35fcf75dc3b4",
-     "bbd6507a762eb3bd",
-     "c0f6750c9e9bab12",
-     "c2f0b28a52766911",
-     "c353009d51bbf563",
-     "c93a51df5a76fd83",
-     "d1a0570dc4f780da",
-     "d91194844e1c15eb",
-     "dbef7fdfeb5b53db",
-     "df722cc8ad0b5172",
-     "e06ba0e6bf611cca",
-     "e0e05deb3ae136f3",
-     "e5fc11d0822e6fd5",
-     "e9856202030b09f2",
-     "ee14bf8ec775ef5f",
-     "f05ecf5500c74e6d",
-     "f06328b6a79bada4",
-     "f159825f7fec2628",
-     "f2ea6fa759f4dee8",
-     "fa6c1ef635508d19",
-     "fb64791936d74ef3"
-    ],
-    "corrections": []
-   }
-  },
-  "2026-sony-story-feathers": {
-   "https://alphauniverse.sony.com.tw/campaign/06": {
-    "fingerprint": "ee24076bbd800d8f366b031a74cbe39bbeb42ea463ce52f9178eab826b1ffed3",
-    "chars": 3702,
-    "facts": [
-     "0b76cf54d32a96bd",
-     "0d5a33243c3f7cd9",
-     "19d0a2de470feed2",
-     "1a128fecb0219ada",
-     "3a82df1d5dfe52b9",
-     "45a35ca6ceb8bb3c",
-     "4f932e50e612474e",
-     "621a0437e99c44b8",
-     "7633f323282d94b9",
-     "836b24b88979cc0e",
-     "a4483394103982e1",
-     "b929d85fcc811428",
-     "c4df675a7c122b83",
-     "e96d6a1d67e596eb",
-     "f628424cbefb62e8"
-    ],
-    "corrections": []
-   },
-   "https://alphauniverse.sony.com.tw/terms": {
-    "fingerprint": "328779d293d61ac3c58db7fdab692ac8d4068b164b282a40c106b890ac93d16d",
-    "chars": 1045,
-    "facts": [
-     "5b37c795b7e584b0",
-     "7633f323282d94b9",
-     "8050d3652078e076",
-     "879c5f63e3c5862a",
-     "b3d8e5ec7fd4d99d",
-     "bf0f6c271c9b07b9",
-     "dbfd1d283c8b5d79",
-     "f94ca2c519fa227e"
-    ],
-    "corrections": []
-   },
-   "https://bhuntr.com/tw/competitions/77xxfrpn9eufhquyf2": {
-    "fingerprint": "14b8526e4116936caf8cd74fcfd4a1c5159632f9263da12319b7120dd31dab40",
-    "chars": 1275,
-    "facts": [
-     "8fac61629fd39277"
     ],
     "corrections": []
    }
@@ -5423,62 +5167,6 @@
     "corrections": []
    }
   },
-  "2026-taipei-five-senses-video": {
-   "https://2026videocompetiti.com.tw/index.html": {
-    "fingerprint": "10545e2f10db209cf0dda4f565c4620e0490a5e73bae17ba0cc28d4cfd44874a",
-    "chars": 2676,
-    "facts": [
-     "0d928972b7ad6cb4",
-     "25f97fdfb5ff541b",
-     "3908872075b23e39",
-     "4605f3ef6b4ae275",
-     "78ce776a8c9f5166",
-     "791afce0ccaa83a7",
-     "9a96b91bf688047e",
-     "a4371da1147f50b1",
-     "a64ae445d8942d05",
-     "b2768e80ddb44ddd",
-     "c9f8bc433a7f589e",
-     "cb9dc7798aff70d3",
-     "e1e25169e86ec3fe",
-     "e570e6d19674906b"
-    ],
-    "corrections": []
-   },
-   "https://cdn.bountyhunter.co/file-presign/96b38552-b237-4060-860c-7ed5fd9af675.pdf?dl=115%E5%B9%B4%E5%AA%92%E9%AB%94%E8%BF%91%E7%94%A8%E5%BD%B1%E7%89%87%E5%BE%B5%E9%81%B8%E7%AB%B6%E8%B3%BD%E3%80%8C%E4%BA%94%E6%84%9F%E6%BC%AB%E9%81%8A%20%E5%9F%8E%E5%B8%82%E5%8F%B0%E5%8C%97%E3%80%8D_%E5%A0%B1%E5%90%8D%E7%B0%A1%E7%AB%A0_%E5%BB%B6%E6%9C%9F.pdf": {
-    "fingerprint": "524f9d4739f55fda1c0613c5ce9ff3c84eaf920c9606a0bb9a6330727238b7bd",
-    "chars": 6732,
-    "facts": [
-     "15cd884a72719826",
-     "2586e2be7677d6da",
-     "299dd57de416873d",
-     "31e3c95883696f1a",
-     "3bed8dba4252d371",
-     "4e7d00a5bbf7704d",
-     "5b59d1de80eb8e3d",
-     "5e31e12c1c92ca0a",
-     "7601e70f668ffdf7",
-     "77510c660a98eaad",
-     "824f47a171ad36de",
-     "93569da9ac51c146",
-     "aa2e7226ef8d1cca",
-     "b46f5ab3d88ef35d",
-     "c366f47daef3ab9b",
-     "c867e511f8eb7dfb",
-     "c949e7f861c5b86a",
-     "c9d051d316aeb5b9",
-     "cfb0196545ddafb6",
-     "d034e81fe304bf75",
-     "e6bff1a5781de37c",
-     "eb438f6a5e7155b9",
-     "f44131153b9a9ef4",
-     "f5184fbfb6274355",
-     "f98545cbb2e0e3ab",
-     "fd488ec857283d78"
-    ],
-    "corrections": []
-   }
-  },
   "2026-taipei-lantern-festival-school-lantern": {
    "https://reurl.cc/yWpq5M": {
     "fingerprint": "e28e9274b084aa7df9c4a1823b771ae31d5af9c621b58363e7be0a7e0ea79fcf",
@@ -5646,8 +5334,8 @@
     "corrections": []
    },
    "http://www.wlsh.tyc.edu.tw/p/406-1000-43594,r83.php?Lang=zh-tw": {
-    "fingerprint": "0d7590b2cb0f5d0a2eeefc04d7946ecc010a2ab5ecf8866e24bad0aaa61c7151",
-    "chars": 859,
+    "fingerprint": "89a092c62d9da87148e548eca7d7d2906545f9f1a93f0ec3168d725448eeadd4",
+    "chars": 958,
     "facts": [
      "6a81fbf03a338902",
      "a8ed4620d4027850"
@@ -5842,8 +5530,8 @@
   },
   "2026-tasa-asian-try-zero-g": {
    "https://atzg2027.ncku.edu.tw/": {
-    "fingerprint": "242d579a4a9db92cb8ed9632c5e0a905f0139f9597c8718070b87f75b6b9bbd5",
-    "chars": 1954,
+    "fingerprint": "f1c898baa43bf22e4d1c2afc46301fd11061014270d3193c511f389ee6d85cb7",
+    "chars": 2027,
     "facts": [
      "084745f3f0f5c350",
      "0b4dcaed6467d352",
@@ -5852,7 +5540,7 @@
      "43a975c545827af5",
      "43fb276a5f5d0df0",
      "9230e46169debc17",
-     "b1349e7478e68e35",
+     "98d9fdddc61cda05",
      "f329c79932e3cb0a"
     ],
     "corrections": []
@@ -5890,67 +5578,6 @@
     "fingerprint": "3bd093d56c780775c15583e7c9f6aa3b1896212b68b1bc177205fb1216d7dc9a",
     "chars": 16083,
     "facts": [],
-    "corrections": []
-   }
-  },
-  "2026-tccs-little-influencer": {
-   "https://tccs.org.tw/wp-content/uploads/2026/08/authority_letter.pdf": {
-    "fingerprint": "c88c003a8cfb9debfbc67e73ca5fdc32bb2fc97132c77c0aa34f63fa177598fe",
-    "chars": 4248,
-    "facts": [
-     "1ba55d9d1f17fc17",
-     "1c6ceacd4c498804",
-     "4b29dec2ae4796cb",
-     "57879987dfefb1a0",
-     "5b94484d432bf4d3",
-     "5c0cb04a712f782c",
-     "605f6c7d970f70c3",
-     "63bfcffd8ef22486",
-     "6452c3dc8e0a23f3",
-     "7207d1940abd7ee9",
-     "7ae4ef929be6aeb5",
-     "7df130dc38cd5b61",
-     "81edb71a59152c60",
-     "948eb3e5d76f25d3",
-     "99590a0f491b48a1",
-     "9e8548a5eb677032",
-     "ba97434c66b57a25",
-     "ccedd5fb45ac1b97",
-     "d3ed0a79973d48c6",
-     "d931afc4dd184d04",
-     "deef3d638cd39fe7",
-     "df2d747df41b2690",
-     "e0e98676b078109c",
-     "fc2cff0bb5e63f52",
-     "fc5b46cede1459f4"
-    ],
-    "corrections": []
-   },
-   "https://www.tccs.org.tw/contest/": {
-    "fingerprint": "66c1efc313358dd68025a1ec556441b1302cf553508399dceff1293834e89158",
-    "chars": 3998,
-    "facts": [
-     "1fc9175e0d94c713",
-     "38d6044d1d95462c",
-     "3e78f7580acf00e4",
-     "44700a79bdc20f5b",
-     "44fb033867617032",
-     "473de548373da5c4",
-     "6b3fa87fd4382278",
-     "6c6b6ef70fe74b60",
-     "84200fe2e0043d3d",
-     "87dab7d54a84538e",
-     "8ac3d1c606ae0b7c",
-     "9fe5d84a70cb2385",
-     "a914ccf1c9788174",
-     "addc8091e6d6d25e",
-     "b2e708be8bd79edc",
-     "da8b6bfd5386098b",
-     "daa741b971e20260",
-     "e9e480ba8eae46c4",
-     "ef9c264ce288bbbc",
-     "fc3cf1fc8f534301"
-    ],
     "corrections": []
    }
   },
@@ -6008,8 +5635,8 @@
   },
   "2026-tirt-robot": {
    "http://www.wlsh.tyc.edu.tw/p/406-1000-42893,r83.php?Lang=zh-tw": {
-    "fingerprint": "da5733885a11c2c47154116307d3ac92ffb45a01ae104e669a81b892bbc17bcc",
-    "chars": 818,
+    "fingerprint": "9d40f3d7a3bcfdbc1b558e30455990fca1f92f81b54b59e2e3a23de6722a019c",
+    "chars": 917,
     "facts": [
      "ddd763848674c33b",
      "de59408af0473273"
@@ -6228,44 +5855,7 @@
     ],
     "corrections": []
    },
-   "https://trpec.com.tw/view-reg.php?id=37": {
-    "fingerprint": "96c38708a6aefa01b1d2114802060870cd2dc51988cd841a404cb4856db168d0",
-    "chars": 902,
-    "facts": [
-     "0908b03b2fa51373",
-     "0a18b0f1810507a0",
-     "15dcf1a0653dd5c2",
-     "256bed158699a239",
-     "6fc7196a5b7db4fd",
-     "945d98ed881352a2",
-     "9d850e08a2a7759d",
-     "b0ebac4918843059",
-     "c288ec20e5ca9760",
-     "e40fcbfba83096fd",
-     "fcc49dfacbac6cc8"
-    ],
-    "corrections": []
-   },
-   "https://www.cksh.tp.edu.tw/news/%e3%80%90%e8%bd%89%e7%9f%a5%e3%80%91%e8%87%ba%e7%81%a3%e6%8e%a2%e7%a9%b6%e8%88%87%e5%af%a6%e4%bd%9c%e6%95%99%e8%82%b2%e5%ad%b8%e6%9c%83%e8%be%a6%e7%90%86%e3%80%8c2027%e7%ac%ac3%e5%b1%86%e8%b7%a8/": {
-    "fingerprint": "2047a898a2415453767daf05fc50d679e73fd2a2721a4cf18469dc2a1067c313",
-    "chars": 2707,
-    "facts": [
-     "492336058e0ed379",
-     "4e9c38edd9fe3c0b",
-     "56fe3a07c792ee3c",
-     "5bb377e1514fdadb",
-     "a159d7b0f5623c4b",
-     "ae9001b8923b7265",
-     "af40659fc9f7a95a",
-     "bd88575437bb13dd",
-     "c0fbeb5078d4b7e2",
-     "d66834b1e2633b31",
-     "e0b7c44611a45c9d",
-     "e90c73e27bd79b14"
-    ],
-    "corrections": []
-   },
-   "https://www.cksh.tp.edu.tw/wp-content/uploads/doc/cg214/2027 第3屆跨越盃數學競賽簡章.pdf": {
+   "https://trpec.com.tw/upload/files/20260805_075224.pdf": {
     "fingerprint": "1630e8a285bc1e8c4238a9ea3e5f9a669ff25428cab34bb9354919d7f3fac023",
     "chars": 3747,
     "facts": [
@@ -6308,28 +5898,41 @@
      "fb6e66481b2c21b7"
     ],
     "corrections": []
-   }
-  },
-  "2026-tsmc-calligraphy-seal-carving": {
-   "https://www.dsm.kh.edu.tw/upload/315/101_47691/1016%20%E7%AC%AC%E5%8D%81%E4%B9%9D%E5%B1%86%E5%8F%B0%E7%A9%8D%E9%9B%BB%E9%9D%92%E5%B9%B4%E6%9B%B8%E6%B3%95%E6%9A%A8%E7%AF%86%E5%88%BB%E5%A4%A7%E8%B3%9E.pdf": {
-    "fingerprint": "2ff6eb3a2063c125d7d6a3a3821d5d70136293010726110cf0f6cc1c298359a3",
-    "chars": 2719,
+   },
+   "https://trpec.com.tw/view-reg.php?id=37": {
+    "fingerprint": "96c38708a6aefa01b1d2114802060870cd2dc51988cd841a404cb4856db168d0",
+    "chars": 902,
     "facts": [
-     "0517f9812e2a3a83",
-     "215dcded89c803b3",
-     "35f161e2d5b8f9a3",
-     "4e3ccc0fd8b53fd2",
-     "570dc137365dff8b",
-     "5e3aff78d9d6ef4f",
-     "6332931856f99917",
-     "72d82531c7f49799",
-     "78f8b1a8694c4e73",
-     "7d8cbca7256b16ad",
-     "86605645b14c8608",
-     "8e94a1628dffefa4",
-     "bf8a3a644cae99c7",
-     "db0b7a2e154eb53d",
-     "edeee5c8817288ca"
+     "0908b03b2fa51373",
+     "0a18b0f1810507a0",
+     "15dcf1a0653dd5c2",
+     "256bed158699a239",
+     "6fc7196a5b7db4fd",
+     "945d98ed881352a2",
+     "9d850e08a2a7759d",
+     "b0ebac4918843059",
+     "c288ec20e5ca9760",
+     "e40fcbfba83096fd",
+     "fcc49dfacbac6cc8"
+    ],
+    "corrections": []
+   },
+   "https://www.cksh.tp.edu.tw/news/%e3%80%90%e8%bd%89%e7%9f%a5%e3%80%91%e8%87%ba%e7%81%a3%e6%8e%a2%e7%a9%b6%e8%88%87%e5%af%a6%e4%bd%9c%e6%95%99%e8%82%b2%e5%ad%b8%e6%9c%83%e8%be%a6%e7%90%86%e3%80%8c2027%e7%ac%ac3%e5%b1%86%e8%b7%a8/": {
+    "fingerprint": "664a688ebd68f22eb60104765c0cde606a4fbb36da0c25554ba21be3b739d5a5",
+    "chars": 2699,
+    "facts": [
+     "492336058e0ed379",
+     "4e9c38edd9fe3c0b",
+     "56fe3a07c792ee3c",
+     "5bb377e1514fdadb",
+     "8cf7e84e772af381",
+     "a159d7b0f5623c4b",
+     "ae9001b8923b7265",
+     "af40659fc9f7a95a",
+     "bd88575437bb13dd",
+     "c0fbeb5078d4b7e2",
+     "e0b7c44611a45c9d",
+     "e90c73e27bd79b14"
     ],
     "corrections": []
    }
@@ -6427,35 +6030,6 @@
     "corrections": []
    }
   },
-  "2026-vnu-beauty-next": {
-   "https://drive.google.com/file/d/1uPFm1bGd5Mia6lqeVIqcWtCPRjp58PMq/view?usp=sharing": {
-    "fingerprint": "7dee1bbaf2cd2d2b9073025747a72f93facbeadc1d0cb720aa575a69e7dd9190",
-    "chars": 5828,
-    "facts": [
-     "01cd4a95e494dd0d",
-     "024f422ead9c7d83",
-     "15820551d51e97c1",
-     "179636a26699bc9b",
-     "415faa0701dd7d15",
-     "52cbb34406240a78",
-     "52d64c8c7e0553e2",
-     "67f842366d1f33f7",
-     "6b6b9a34299c323d",
-     "70ced2fb77b3e03c",
-     "72098114d5d88a79",
-     "81255f87670da4c7",
-     "848d17ea1b3b89d8",
-     "8b3c487ac0109875",
-     "ba656cab886f0752",
-     "bf89377ae1457eef",
-     "c42fd1049e376911",
-     "f6ca10afc4a41cda",
-     "f8fa70a061a0a2bd",
-     "fc98f50fea41d566"
-    ],
-    "corrections": []
-   }
-  },
   "2026-vnu-cosmetics-formulation": {
    "https://www.nknush.kh.edu.tw/wp-content/uploads/sites/129/2026/09/「2026全國新穎化妝品調製競賽」.pdf": {
     "fingerprint": "b454140b6627a6677c184f84a8ab1aeb019b723a2eb4b2b7b0c2de68b9d3413c",
@@ -6484,7 +6058,7 @@
   "2026-vocational-project-creativity": {
    "https://vtedu.k12ea.gov.tw/nss/p/0601": {
     "fingerprint": "975d7d76b6dce0b10a16f318de16541f0996e613ed34260f2cd0cb68db2d2d85",
-    "chars": 929,
+    "chars": 928,
     "facts": [
      "024f2bd2b6e602e1",
      "1cacc58d79d7bca7",
@@ -6640,8 +6214,8 @@
   },
   "2026-wang-yuanlin-art-award": {
    "https://wylf.org.tw/the-2st-wang-yuanlin-art-award/": {
-    "fingerprint": "7471b3083ab37ee263936c04df46a5b8962e4e9f45346cd1f0de67dea7dc61df",
-    "chars": 3003,
+    "fingerprint": "4b88536ef05db1fc48a9c2ccadf40db3c23a442d4987dba784e7cd2f4cb853b5",
+    "chars": 3010,
     "facts": [
      "2c3890cead67ce6e",
      "3188b94a38f9a4ca",
@@ -6963,16 +6537,15 @@
     "corrections": []
    },
    "https://youthvolunteer.yda.gov.tw/": {
-    "fingerprint": "502b9df4c1767fc37772c4c9ce98f25c2a7f14c09c7a84509eea82416c7f2e10",
-    "chars": 5774,
+    "fingerprint": "bbaf9d736ffa87157760f93a859c7bca1df0d7290ca9e5d0e5f910bae0e072c7",
+    "chars": 1779,
     "facts": [
      "1835931d8b1b587c",
+     "1fa2d30b1dd63a63",
      "35e0165d2a0e6d6e",
      "43db3cb95c2941e2",
-     "5384338babbdd3dc",
+     "8cf7e84e772af381",
      "9c3fe64333de2639",
-     "a433c8ba83101c75",
-     "b90a0e1b6b84f3d9",
      "e39095f3e0511fd9"
     ],
     "corrections": []
@@ -7225,8 +6798,8 @@
   },
   "2027-bahamut-acg-award": {
    "https://forum.gamer.com.tw/C.php?bsn=60550&snA=96&tnum=1": {
-    "fingerprint": "c8806c468c068e40fe0f02047be4736f059cefb89f7d5f905ac29af890df5d1e",
-    "chars": 9734,
+    "fingerprint": "61db72bf593992373089d33ed6960937a826f08f82c0fca0781d99ae8646adb3",
+    "chars": 10053,
     "facts": [
      "0424ac6b79517527",
      "0792054987a9b448",
@@ -7256,6 +6829,7 @@
      "50df56e3316cc5a8",
      "51cc86bff3eadc3e",
      "52965598d45bde6b",
+     "530f940bf438770c",
      "534998d43d751eaf",
      "59d9055a3246468d",
      "5d9fc004f3cd9397",
@@ -7542,8 +7116,29 @@
    }
   },
   "2027-cgb-thanks-creation": {
+   "https://www.cgb.com.tw/j2j0n/ActivityNews/preview/5J780YHQPKH_4140.do": {
+    "fingerprint": "1620eee256daedcd1ed0b1fd4e706390930a3f9b88700ab72c6318a89242256e",
+    "chars": 1014,
+    "facts": [
+     "1010a48410dee8fe",
+     "308303a18337de43",
+     "53c0d32eb9e39d24",
+     "5c627837659a087e",
+     "5d0fee614fa8f4ca",
+     "740d1bbb62daf57c",
+     "8596803a4e9fc1f8",
+     "8598a50162012deb",
+     "a3945d1f9f9f2ac1",
+     "a9005b9594759f3a",
+     "b7ac96883f3570de",
+     "ce6b9fec29709a59",
+     "e2340b9af34de50a",
+     "e69e4389cf430698"
+    ],
+    "corrections": []
+   },
    "https://www.cgb.com.tw/j2j0n/ThanksActivity.do": {
-    "fingerprint": "f532ecab105366631521543cf47006cdbb272c3e5387006cc0e54bfbeb570a96",
+    "fingerprint": "08304735bbc84ffdfa4081aeab2f8266853d4c7feb0976b8ffdff46b9b90d8ac",
     "chars": 6665,
     "facts": [
      "04ec075accb8e011",
@@ -7566,12 +7161,12 @@
      "942dd7dd7c11f022",
      "947c41e771cb6abc",
      "97d33de833d73ed2",
-     "9e00920723a55f6d",
      "a3945d1f9f9f2ac1",
      "a7a1f605e961ea18",
      "b2ebe97c9dc65815",
      "b7dafe0f5717681a",
      "c3e9d438cc7da418",
+     "ce6b9fec29709a59",
      "cfabb7acb21da77e",
      "d4eb1d8dc801ee5d",
      "ebc4418275b05fc3",
@@ -7658,16 +7253,62 @@
    }
   },
   "2027-coolenglish-presentation": {
+   "https://drive.google.com/file/d/18G7WjMQ85W-uY8R2jEMaAlNMXAF5Losj/view": {
+    "fingerprint": "91a52a4f41ddbdb5f0b15a79a7ee02dee8d45210279e48e5db6840699acfedb6",
+    "chars": 1557,
+    "facts": [
+     "2f93d7bcff93754a",
+     "45db0382eb1024e1",
+     "4d9015784623ecea",
+     "58fcb0b479ab9b52",
+     "81ccc99cc74028ca",
+     "c133cfb29304a469",
+     "df913d84d0131af6",
+     "e66f779845c75a23",
+     "f1e7655ad19c6715"
+    ],
+    "corrections": []
+   },
+   "https://drive.google.com/file/d/1sOILs06-QbUqRwQ8IJ9k22x7EeSO0JBJ/view": {
+    "fingerprint": "f7477df3d6d87baab1e782baee8031666e9fbe943ccdd488e1e14bb7e27055f4",
+    "chars": 6711,
+    "facts": [
+     "07d58ce0fe1f7ebb",
+     "1f49f81e810ba0dc",
+     "2b8c7896043e5884",
+     "3975e962e425c1fd",
+     "5675ee3085c95411",
+     "5dc21ae54f4e44e3",
+     "6f39aa87ea9acb89",
+     "735c163dd08532d7",
+     "7b22d18fe0f8fbb0",
+     "85d5be2d23125440",
+     "886ea9833e51660f",
+     "923ebbb489374005",
+     "a0b8af9ae6ff60c3",
+     "a47317a364f1b64e",
+     "bb3820c7f1065fb5",
+     "bc6e8bf147cee2e6",
+     "ce23584259bb7737",
+     "d927002506e24e3d",
+     "d9f697c4ca24de71",
+     "e35439c7f270d281",
+     "eaec2dba774f1107",
+     "f048a24ebc74731e",
+     "f1fe2008f35352fd",
+     "f661bda1a6181f19"
+    ],
+    "corrections": []
+   },
    "https://www.coolenglish.edu.tw/forum/discuss.php?d=806&tag=0": {
-    "fingerprint": "a8935962843af76acff209e5ef0415c1e64f7ebe2aa7931220ab3f48d5c261f6",
-    "chars": 36281,
+    "fingerprint": "73454373d041bae3887d26cc927448389b511bbb8a82feaf8874d809ba933d6d",
+    "chars": 36362,
     "facts": [
      "2cd0f3be8738a86c",
-     "49fb7854e686c4c3",
+     "39c8518c6df3447e",
+     "62b40886be53628e",
      "6b0d5259ea56408a",
-     "73edc944dfc0fa30",
-     "e24921ac0cec47c5",
-     "e9d200a78eb16534"
+     "73edc944dfc0fa30"
     ],
     "corrections": []
    }
@@ -8138,6 +7779,14 @@
      "4ce4ed3fbc799f75"
     ],
     "corrections": []
+   },
+   "https://www.fabmall.com.tw/activity-detail/331/": {
+    "fingerprint": "9380e86b316ba38fb53592c8dc51ec290ccecd418650e499f15a473041e20774",
+    "chars": 854,
+    "facts": [
+     "e52a3ed734b442f4"
+    ],
+    "corrections": []
    }
   },
   "2027-ganjingworld-kindness-tw": {
@@ -8156,8 +7805,8 @@
     "corrections": []
    },
    "https://www.ganjingworld.com/s/3R4W9AypXb": {
-    "fingerprint": "bd97f9853854bd460244c6b3a06ef55e8e054a08886f86267a3d5dae1d55bb17",
-    "chars": 5884,
+    "fingerprint": "cac4cca3e6676f7e118a0d964920c501c896e3236b4cf8aca7b3f8a34f4599e2",
+    "chars": 6830,
     "facts": [
      "3622ab77e3609183",
      "3c5b590c978bd7c9",
@@ -8180,8 +7829,8 @@
     "corrections": []
    },
    "https://www.ganjingworld.com/video/%E7%AC%AC%E5%9B%9B%E5%B1%86-%E5%96%84%E5%BF%B5%E9%BB%9E%E4%BA%AE%E5%8F%B0%E7%81%A3-%E5%96%84%E5%BF%B5%E6%8E%A5%E5%8A%9B-%E8%AE%93%E4%B8%96%E7%95%8C%E6%94%B9%E8%AE%8A/1iu1arje06q8eReUOVPpgug971im1c": {
-    "fingerprint": "a42945babcbaab106cc60b910e370492d96d5cac8a91586dcb76c39b994bc8d6",
-    "chars": 2688,
+    "fingerprint": "993edaad9e8a1b108485b064b1243e36d896e5dec6502d601734307393299a6c",
+    "chars": 2540,
     "facts": [
      "0f9ba5d0b05c4d1f",
      "36c239489dd41cb7",
@@ -8734,7 +8383,7 @@
     "corrections": []
    },
    "https://icook.tw/campaigns/mizkan": {
-    "fingerprint": "e73d2c1ca67678104eeb5ec6829718b167d459a4391be9440c47d2279504ac83",
+    "fingerprint": "07ebf6847f732a2163c8566173eb6c9168325cd63bf13d37ffa96d38d2f7bfa9",
     "chars": 5113,
     "facts": [
      "0395fc52fa828cf6",
@@ -8933,6 +8582,26 @@
      "eab285b46bfe9055",
      "ed3e65d27ffa20d4"
     ],
+    "corrections": []
+   }
+  },
+  "2027-kimhit-ai-drama": {
+   "https://bhuntr.com/tw/competitions/v2v5kci22g6kpex3mj": {
+    "fingerprint": "be1119e00b00a757f9882a097a351a4aedb8cf732995f618ab4983e8c66a2656",
+    "chars": 5208,
+    "facts": [
+     "2ff53ee0a3aea49b",
+     "3e1c1f04f6c0f5f1",
+     "564b6172685f879d",
+     "65155f713d0b62fe",
+     "927db981bd9fbcb6"
+    ],
+    "corrections": []
+   },
+   "https://kimhit.heph-ai.com/e/ai-drama-contest": {
+    "fingerprint": "6f341b70f18cc34f87d1f02be242784f7f18aeaf0b1c1910dc43a8c563f8a3c5",
+    "chars": 22,
+    "facts": [],
     "corrections": []
    }
   },
@@ -9548,7 +9217,7 @@
     "corrections": []
    },
    "https://www.csghs.tp.edu.tw/news/%e8%bd%89%e7%9f%a5%e4%b8%ad%e8%8f%af%e5%89%b5%e6%96%b0%e7%99%bc%e6%98%8e%e5%ad%b8%e6%9c%83%ef%bc%8c%e3%80%8c2027%e7%ac%ac%e4%b8%89%e5%8d%81%e5%b1%86%e4%bf%84%e7%be%85%e6%96%af%e9%98%bf%e5%9f%ba/": {
-    "fingerprint": "11acf9f8ca127d4d63d94c8514b6a9154334b117708dc0b94c941bcad1367292",
+    "fingerprint": "a75d67157995b456bda3e2cee0d9d62b1e86d04f67ba757474c15572393255d0",
     "chars": 1921,
     "facts": [
      "3efe4bf19de852e6",
@@ -9616,6 +9285,354 @@
    }
   },
   "2027-national-skills-competition": {
+   "https://drive.google.com/file/d/1B5p4Ox1_IMgnntwz5mfPq_rvZ9TI59Tw/view?usp=sharing": {
+    "fingerprint": "81630fdda4380c8d2c6f0357f2d5bfae5084d079e77e57c9a1079456162f3f0f",
+    "chars": 3782,
+    "facts": [
+     "016684c5f7da554d",
+     "0298262d3507f4b4",
+     "0cff864a9824bd62",
+     "11b58b6705a0f3c7",
+     "475ed91553c4c100",
+     "4f98d56df0832bcf",
+     "61930e0e17942afe",
+     "6a6504b243a475df",
+     "7ed7a02d38863222",
+     "80238eee0b28c00f",
+     "8a4d96462721ca5c",
+     "9f67b989e02b9b6a",
+     "a773931e7441af95",
+     "bc6a213b85aff127",
+     "c04188d66e8c9bcb",
+     "cedf40b35c785903",
+     "d2939abb797168ef",
+     "db06eb94c83f55b8",
+     "f76ca56de7a64518",
+     "fde3047a1d89e288"
+    ],
+    "corrections": []
+   },
+   "https://ws.wda.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMzMxL3JlbGZpbGUvMTAyNDgvMTk2NTQyL2VjMDBmOGZmLTAxMGUtNGQzNy05ZDFjLWExYjU1YTAzNDM3ZC5wZGY%3d&n=56ysNTflsYblhajlnIvmioDog73nq7bos73ljJfljYDliIbljYDmioDog73nq7bos73nsKHnq6AucGRm": {
+    "fingerprint": "c39a6a857bf7daa08c36b7da8accb95c29d42e5113d2467cda1511d9f5f5945b",
+    "chars": 54074,
+    "facts": [
+     "00f7f7b0c4ade26a",
+     "014282ee83666d7c",
+     "0198679da529207b",
+     "02b23de6f59299a6",
+     "041d91ffe130cb4e",
+     "042e3f1933aff357",
+     "073d69946ed4e6dc",
+     "09bfb7d45dfaadfe",
+     "0af8f17c36c636e7",
+     "0afab9e7a74b4874",
+     "10d27bad6f016ea4",
+     "10e7cae77fdd6674",
+     "1160230776fbcf1b",
+     "1383d5041f6931ae",
+     "14b5867124b70dee",
+     "16020054c39099aa",
+     "18901790a60d79fb",
+     "19b8f4a3518b4e71",
+     "1a772ca878c64049",
+     "1b1788e95c69e6ca",
+     "1b20ef8702b99621",
+     "1c51f5d08488a967",
+     "1c668f310eb16c47",
+     "1df8ab2c806b132c",
+     "1ef484efb3c173f1",
+     "20020113b0cdb677",
+     "21711cc3455f4b25",
+     "223ac9dd3904612b",
+     "23962bdfb3776e6e",
+     "250891c1899b0802",
+     "29d9674e2d357095",
+     "2c1c94d5c8b85127",
+     "2de83a9fae07c238",
+     "35b21492187933ff",
+     "35dfeeb4789ff82d",
+     "38f1f1e5f2380f95",
+     "3a5b13d1599bdebc",
+     "3d675a506c8db4d1",
+     "3f1a6ff11babf58b",
+     "40e7d34445983108",
+     "411e119ffeee43db",
+     "440127978468b035",
+     "460ee952969095e9",
+     "4676c28514a82cea",
+     "47b1a2983bc6aabe",
+     "484f50d3cf548938",
+     "4a262eaffd9f7130",
+     "4af54e7a411fe237",
+     "4b3b7cdca4b1bf9a",
+     "4bb50c6feac79abc",
+     "4c51d02de7c166aa",
+     "4eba13b784eef3e3",
+     "4f4da23c9309a788",
+     "4f8ddcca4706c0b0",
+     "5018584ecfb754fe",
+     "5046e468e4c8c814",
+     "508cede5c8f5092d",
+     "5291309990ccd78b",
+     "531d826a204473c4",
+     "5328f422edce2821",
+     "537b22c70563f2f6",
+     "53e812bde20effaa",
+     "554a376c772400a6",
+     "5745fc27e27c5cee",
+     "5945d9fd80eb292b",
+     "5d882924014389ec",
+     "60164f9ad9a9da96",
+     "60413e8a6dfa7115",
+     "60af20c9ef02e5fa",
+     "61eaffabd025d935",
+     "63d365d04e0d317b",
+     "6740033b23650937",
+     "687efca88dbbafa8",
+     "6b4384137c122a18",
+     "6ca1630636867afd",
+     "6cbcf673067d1d2f",
+     "6d974261a90f7480",
+     "767f6c97477cd5e6",
+     "78c97b7b3a4ba8e6",
+     "7e400e9b295359c0",
+     "7e85093ebe5d0eb3",
+     "7fe0ea2e40b49f02",
+     "80636c88cd10b2f4",
+     "841ac1ba1fc2d915",
+     "849341a378799d63",
+     "87bae8c7e48f2474",
+     "87d84aebe233a2a8",
+     "8b0be5e77072285a",
+     "8bd23d3db2593b2d",
+     "8c75d9e6c042fcd4",
+     "8d68eed8ec7066c4",
+     "8ed8259fdbb90928",
+     "8edbc67c1fc3b42c",
+     "9854ed3bfd3d9f68",
+     "995e14f46200d2e2",
+     "9b35a6501dbf0527",
+     "9b46879eb81056ee",
+     "9b78af9a76a1f3c1",
+     "a113b8b666e4fed5",
+     "a1b7256ab5cfbf35",
+     "a1bf6dbe5e372554",
+     "a405673d63f2be35",
+     "a410b22c61f582e3",
+     "a6f8e56558264199",
+     "a922922f017a1fc4",
+     "a95b3ea5ac0abee4",
+     "aa04d8102a2a21c7",
+     "ab19891578169e5d",
+     "abc491ff6614a4b9",
+     "acad31a81f5a4b81",
+     "ae1321cb531f396b",
+     "b31f34f8e9da042a",
+     "b39ef2f893c54638",
+     "b5f87436e6764c27",
+     "b77699149bc00ad6",
+     "be71fe441c2ef60f",
+     "bfec8579e891eae0",
+     "c44df1863042df9f",
+     "c4bcd38241d70a2e",
+     "c5a0d3718d828924",
+     "c7b7fa55c2b37d65",
+     "c83e664b6f2a7975",
+     "c8409c8a2dc363c2",
+     "cb401ff0caacf7d5",
+     "cd257037dbd6b5c7",
+     "ce3e197f63cc74e0",
+     "d49f5a2af804d575",
+     "db9b038330d54b0b",
+     "dee9c617ea89ef20",
+     "e0bc4de039d246c1",
+     "e3d862872f144968",
+     "e5378603f5cd484e",
+     "e674a7e5bf0b55cb",
+     "ea7226268af38c93",
+     "edd13fd9f163c0e1",
+     "f0b558d115934e9f",
+     "f284b6225cec55f2",
+     "f2a053132a2a9436",
+     "f2ca87ca785e3e04",
+     "f4ce960e3be79707",
+     "f5c8bb5da88b4d8c",
+     "f706a7ba86f2558c",
+     "faa4b327e7cd09f5",
+     "fab9348a5be9e1de",
+     "fbdd4f2fdf44008b",
+     "fc46ba559d801e94",
+     "fc652d463b9a3baa",
+     "fdd00adc95abdfe5",
+     "fddbc864d6a8a895",
+     "fe0de4341a3567a6"
+    ],
+    "corrections": []
+   },
+   "https://ws.wda.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMzMxL3JlbGZpbGUvMTAyNDgvMTk2NTQyL2YzODY0NTFkLTEzZTMtNGJmMS1iYTA4LTU1OGVhZTE1ZmZhMC5wZGY%3d&n=56ysNTflsYblhajlnIvmioDog73nq7bos73ljZfljYDliIbljYDmioDog73nq7bos73nsKHnq6AucGRm": {
+    "fingerprint": "b790e4c773a7560374bfb1ca640aa854e463c7c0e4a5903b103521fd4a6d9499",
+    "chars": 53828,
+    "facts": [
+     "0042f6002e91f1e6",
+     "00a4d9829e7de086",
+     "00f7f7b0c4ade26a",
+     "014282ee83666d7c",
+     "0232d29af33419d0",
+     "02b23de6f59299a6",
+     "042e3f1933aff357",
+     "06138b5ab3e691df",
+     "0785342c0cc05458",
+     "081df8fe17073485",
+     "0afab9e7a74b4874",
+     "0eda7e5f7da25377",
+     "115adf736e83037d",
+     "1160230776fbcf1b",
+     "122f0cd9c40e39ab",
+     "149de560939f2cb1",
+     "1a2f109b7f8eb78f",
+     "1b20ef8702b99621",
+     "1b4f70f484aa034c",
+     "1c1a4baa90db59ee",
+     "1da14a37e80a17f0",
+     "1df8ab2c806b132c",
+     "1e4dd3b2b54a09f7",
+     "1f51103da2c0618c",
+     "205875aaa0de7ad8",
+     "20b95a16a418c518",
+     "21711cc3455f4b25",
+     "223ac9dd3904612b",
+     "23962bdfb3776e6e",
+     "24c03ea61d3ff958",
+     "250891c1899b0802",
+     "27eaec2f71299163",
+     "283386b88364f7b8",
+     "2da94c53d1a4dfd6",
+     "3342ba7b408e925e",
+     "378b053467f362b3",
+     "399b6f2a1ef06cb3",
+     "3a5b13d1599bdebc",
+     "3d675a506c8db4d1",
+     "3e612a9f2fb60163",
+     "3f1a6ff11babf58b",
+     "3f5eb58c6a85a6ad",
+     "434acb5d3dc42033",
+     "44da3926ac0fa8cf",
+     "484f50d3cf548938",
+     "4eba13b784eef3e3",
+     "4f290174e92af8b7",
+     "4f8ddcca4706c0b0",
+     "5018584ecfb754fe",
+     "508cede5c8f5092d",
+     "524a004c68851c29",
+     "5291309990ccd78b",
+     "52ba654b64ebcf7b",
+     "531d826a204473c4",
+     "5328f422edce2821",
+     "5390c6bfc9fce7b6",
+     "54b932cdd7497d2d",
+     "565baf8d7278abf8",
+     "58787113d728fd42",
+     "5945d9fd80eb292b",
+     "5a3e882f1cb9be07",
+     "5ac25a3c20c440df",
+     "5d882924014389ec",
+     "5f506a99a6ae91eb",
+     "5ff2bcbc064de515",
+     "6399b679503b6b2a",
+     "63c1333667b64b69",
+     "6459997743a4a01a",
+     "6740033b23650937",
+     "6d974261a90f7480",
+     "729ccd095b3f7807",
+     "749bed3d137c8183",
+     "76e159388d762bc8",
+     "790ebb147c28e923",
+     "7997e0ebf8b91607",
+     "79bf6126f1505461",
+     "7a093d45bf8b89b3",
+     "7b096cc1c76626e2",
+     "7daebe9b5c02e237",
+     "7ec19b36c7499ab3",
+     "801804d70c966901",
+     "838bd6360b119830",
+     "841ac1ba1fc2d915",
+     "849341a378799d63",
+     "85358e10de118e4f",
+     "85361516aec020e4",
+     "8626576d546619cd",
+     "866c707feef44e21",
+     "86a48a65bee9a8e6",
+     "88793042ffb739d7",
+     "889b88f0ce39122a",
+     "8a086ba12e09b430",
+     "8b0be5e77072285a",
+     "8b0ed930a541e5a4",
+     "8ba9d24b958f1429",
+     "8c75d9e6c042fcd4",
+     "8c92294a7d3969c7",
+     "8ca3c5d39e2eaf0a",
+     "8ed8259fdbb90928",
+     "90dc6214ea2e647d",
+     "92768c1eed217f9f",
+     "93e42f03f1894a01",
+     "9633514431e4eb6c",
+     "96f9003beb61c91a",
+     "976f9454be505bf7",
+     "990483c2c7cf0d75",
+     "995e14f46200d2e2",
+     "9b46879eb81056ee",
+     "9b9af01a093305a3",
+     "a113b8b666e4fed5",
+     "a14b299e9f68e63c",
+     "a253ea6303b76ce1",
+     "a405673d63f2be35",
+     "a410b22c61f582e3",
+     "a45a558bd121dc08",
+     "a46cb4bd05316537",
+     "a675d6bd6d433f91",
+     "a7310ea793e31b95",
+     "a7f4f73c25142840",
+     "abb9761c36938fbe",
+     "abc491ff6614a4b9",
+     "ae1321cb531f396b",
+     "b085083fe0101c1f",
+     "b28ab059e90c70af",
+     "b39ef2f893c54638",
+     "b591a5dd179d0051",
+     "b649c6d2e5d35142",
+     "b72e00feebf56f71",
+     "b774939324cac824",
+     "b77699149bc00ad6",
+     "be2189920ab8c781",
+     "c0256df5b28082d1",
+     "c31901a049ba2bf2",
+     "c44df1863042df9f",
+     "cb19abc1140eafaf",
+     "cb401ff0caacf7d5",
+     "cc7157e57d04c4b5",
+     "cd257037dbd6b5c7",
+     "cd3e4f11560f39be",
+     "ce93d6b055c001c4",
+     "d00a468e837e0e8a",
+     "d326793b8284ea51",
+     "d80f134982878760",
+     "dee9c617ea89ef20",
+     "dfadad6fb5171469",
+     "dff800ecba2bf2bd",
+     "e18509c2492859ed",
+     "e5378603f5cd484e",
+     "ea7226268af38c93",
+     "edd13fd9f163c0e1",
+     "efcd96be3d0b8783",
+     "f0aebc9a4f2ff74d",
+     "f2a053132a2a9436",
+     "f5d6c2a0712a120e",
+     "f88ea7ffacdcca54",
+     "fc652d463b9a3baa",
+     "fd51f012e4ed190f"
+    ],
+    "corrections": []
+   },
    "https://ws.wda.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMzMxL3JlbGZpbGUvMTAyNDgvMTk2NTQyLzMxZGJiMDc5LTgyMTAtNGRiYi04MGNkLTMxZjQ4ZGE4YWRmNi5wZGY%3d&n=56ysNTflsYblhajlnIvmioDog73nq7bos73kuK3ljYDliIbljYDmioDog73nq7bos73nsKHnq6AucGRm": {
     "fingerprint": "2b7b06dd2ee4b7a11ac12c093a16f4ae391acb9d4f720a85cf3ac661f9776720",
     "chars": 53616,
@@ -9763,57 +9780,51 @@
     ],
     "corrections": []
    },
-   "https://ws.wda.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMzMxL3JlbGZpbGUvOTc2Ny8xOTQ5NDMvMTg3MTMyZDMtMDkwYS00NWYxLTk3YTAtYTEyYWE2NWUxYjQ5LnBkZg%3d%3d&n=MTE25bm05bqm5YWo5ZyL5oqA6IO956u26LO95a%2bm5pa96KiI55WrLnBkZg%3d%3d": {
-    "fingerprint": "fb1f8ea245972bdfc395b61fc8674c5c8ab3d97832f2c6149a299da03e0636c1",
-    "chars": 3621,
+   "https://www.wdasec.gov.tw/News_Content.aspx?n=F240F6BB01FE46BA&sms=DD855C7DF840A224&s=882902DA0B0ABE68": {
+    "fingerprint": "09d3271e1cf43885cdbe05cec70458b83f2683d8422918afc92e51198261e4f5",
+    "chars": 3959,
     "facts": [
-     "0298262d3507f4b4",
-     "2cc17b57abf540d1",
-     "475ed91553c4c100",
-     "4f98d56df0832bcf",
-     "500414e2e8b9d0c0",
-     "5c760fa6ba8e314a",
-     "61930e0e17942afe",
-     "6a6504b243a475df",
-     "7ed7a02d38863222",
-     "9e577f02211d0830",
-     "9f67b989e02b9b6a",
-     "ae55a8e01ee9f531",
-     "c04188d66e8c9bcb",
-     "cedf40b35c785903",
-     "d2939abb797168ef",
-     "d3aae2937fd1a8de",
-     "d7b89a23cb307288",
-     "ec338cc52780581a",
-     "f1735750f53364a7",
-     "fde3047a1d89e288"
-    ],
-    "corrections": []
-   },
-   "https://www.wdasec.gov.tw/News_Content.aspx?n=BD34663BD4EC9F4C&sms=535E01AC52EFB5A7&s=F1CB56AB3FF4270F": {
-    "fingerprint": "0e8a47c0ff811f65793c979b00ed0ff1dc1f79d8865306a8fabf6f9263b17b4c",
-    "chars": 2959,
-    "facts": [
+     "054a6543b1aa0551",
+     "120ddcf52cde658c",
+     "17a11baf0a88bd2d",
+     "2093331c6bbf22c8",
+     "333b39eabaa9a40e",
      "4383f114b8f7e4b6",
+     "43d8cbe2e74253cd",
+     "4799293ad126eb90",
+     "4bfcab08e83685fb",
      "5a9104b766815e85",
-     "5ee3a624c454c021",
+     "756b207c3a2e1b9d",
+     "7ac1f5cdcf846fed",
      "7de92360062c5102",
+     "8a1fc08b785b9a93",
+     "8f761aa2409688cc",
      "9f086d4e9dfa9f3b",
+     "a78b393b577cbb35",
      "b3819943498238b0",
      "b4a2ad12493cd5d9",
+     "b4e89567eca1cadb",
+     "bad13a90b414c755",
      "c2f1e293947a7f90",
-     "fc3c7b567fc951e5"
+     "c762eee748f0e785",
+     "d3311e8216bb46ac",
+     "d9d25e84d400a1b6",
+     "df567a2c68851074",
+     "e1a2f0fe218ad169",
+     "e7c6d53e7f01f5e9",
+     "eb0b6fdcc772fd05",
+     "f304a5c4e0c905ad"
     ],
     "corrections": [
      "554f45629c4f25ef"
     ]
    },
    "https://www.wdasec.gov.tw/cp.aspx?n=22F8F9B0FC303AA3": {
-    "fingerprint": "250f257c5d4601f539b21f850aa18850733d78de41140b026ee064c4af11da6c",
+    "fingerprint": "964e2437d75123aa0b61ad087318db0433ded859ae2b3b2d30a65a23f80d167e",
     "chars": 4212,
     "facts": [
+     "120ddcf52cde658c",
      "4383f114b8f7e4b6",
-     "5ee3a624c454c021",
      "9f086d4e9dfa9f3b",
      "b3819943498238b0",
      "c2f1e293947a7f90",
@@ -10114,10 +10125,27 @@
     "corrections": []
    }
   },
+  "2027-nkust-electronic-design": {
+   "https://www.mlsh.mlc.edu.tw/ischool/news/attached/29008/%E5%85%AC%E6%96%87.pdf": {
+    "fingerprint": "e7d176fa148c74748fad4cd92cee38dcbca72dd1c7733dc5380efa8e5b8cbf10",
+    "chars": 1307,
+    "facts": [
+     "105a3ac6ae204178",
+     "1c0c7356033f52b3",
+     "1fb7327fd1c25ec6",
+     "2c5c42043d247af9",
+     "73320dfeb86aa6d7",
+     "ba895f279a159169",
+     "bffbe5e321dd110d",
+     "c65d8a322f14d526"
+    ],
+    "corrections": []
+   }
+  },
   "2027-nkust-scth-tourism": {
    "https://evanptho.wixsite.com/2027scth": {
-    "fingerprint": "8baed72c2369b00e319aa9c0df2fa03a87ed12bff2381aa2709869a290975fd9",
-    "chars": 1039,
+    "fingerprint": "f02448ae5f9cc65827672eaee5543627fa098f8edf8e0b678063ed74cf81d407",
+    "chars": 1057,
     "facts": [
      "a28a422a6ed47017",
      "b84a5ac0146029e3"
@@ -10172,6 +10200,87 @@
      "e7fb94340be34cf7",
      "ed93bc423e5dfc05",
      "fc7e2d290bf7d5ef"
+    ],
+    "corrections": []
+   },
+   "https://www.nobelinvention.com/awards.html": {
+    "fingerprint": "2ace1c95b3818cadd5ec576958dc3cf19e69b8765910adc3c741f6c20ad67ab7",
+    "chars": 36798,
+    "facts": [
+     "002fde4775937978",
+     "02c0fe8fbd3fa7ae",
+     "0b759fbc3f6817a2",
+     "0ca492439db2cf68",
+     "0d0c32909b860cad",
+     "0d17b3742e6cbdac",
+     "13e73fc15b2205cb",
+     "151e85f6a8e488b9",
+     "1803a1d716cc64e0",
+     "18a010079b027618",
+     "19bd9dd8b47206fb",
+     "1b2d9a60c8c65816",
+     "20604f0f15ccea52",
+     "3240e469c13087c2",
+     "32a4eaa340f6681f",
+     "3a208d69cdf06b7b",
+     "3cf5985841bd3123",
+     "3e7dba41026e7730",
+     "3fb9a324247b57d3",
+     "457da300683ba4c2",
+     "481144f0c48e47ef",
+     "4abac7cb82412884",
+     "4c2ae2c52e76f794",
+     "52b6071afdc27c9a",
+     "53577338c08b4834",
+     "547b3dbc78ace0a3",
+     "5c6c2ef4467c3886",
+     "5ca9c199c3f47917",
+     "5dda1c473f45a8df",
+     "60556e38abf3e2b1",
+     "65365ed113fa1541",
+     "6a98d2efc72215bc",
+     "6b74b3b544de1fd4",
+     "6caa301443f32a74",
+     "6d33f23c6ea37430",
+     "712ebe54f4a1f3fe",
+     "754fa12c7eadfc76",
+     "782d4d08e634bb0f",
+     "7a3aaf693f3f6633",
+     "7a74ab40cce12863",
+     "7f2e08c380d98adb",
+     "81b741ec4b9a541d",
+     "82b511743310b205",
+     "89ce50a4081c8f32",
+     "8b9f389f5bfda272",
+     "917d73a44cccfb61",
+     "9c2542d1d536acc5",
+     "9e64db7e11598770",
+     "a379d5c383bbb738",
+     "a8c8cc240a68c5e1",
+     "abd3a28f1c833854",
+     "ac05acca9b24a8a4",
+     "ae52f02b17981f88",
+     "b40cac199db509da",
+     "b552d63a396951b7",
+     "b62fc8607f9a5db5",
+     "be60316ce56c571e",
+     "c357645824b83631",
+     "ca3dfd31b4ac5076",
+     "ce21378a98697fde",
+     "ce2f3764ddf04b9c",
+     "d04460fc04bc8224",
+     "d56ce1ae8c5a0e6e",
+     "d5aa662a7522b4d6",
+     "d5d6f2e3f335405d",
+     "d7e76ba2d0a964c2",
+     "dd53b9b93ad7b173",
+     "dece2f7beba6b84f",
+     "df0bddfc809fae29",
+     "e233ce830c945d42",
+     "e327d2043c0e54e4",
+     "f3f9f025d6b47b4c",
+     "fb225d925e1e0582",
+     "fd0eb622a274423a"
     ],
     "corrections": []
    },
@@ -10746,7 +10855,7 @@
    }
   },
   "2027-ntpc-gains-learning-portfolio": {
-   "https://www.ykvs.ntpc.edu.tw/app/index.php?Action=downloadfile&file=WG5maXlKUFNJdGJNcFVWNUc4ZWw0bnBnU29BQ1dqbUNlKytHd3N5Si80aTZMSGtZV2lNaGp1QkVuS0dWdlhENU90M01SbDB4RE12OURBR3JpZU1QeXpMcHdWVnQxbTNyamZBbkNUZHhsMVk9&fname=SVYxMHgvYVlacHlHeEFMM1ZGdzk0ZmRvTnRXRWdwY244WEtJaGFuYWo1aE50bHRUMVVSZnJuaGxSbkRTUWN1ZUFrRGRjd1RvN2M0c2FBajVZTGg0ci9FbHdKVzlWeVpLOGZZRXV4ZzYrZzlXd3JKcVBVQlVNZDdLNzlhTUZCR1loaFhUTG9mTkI2VU9qNjdHNTN0SWQyVFBDVXRHSitrQklwZEdtMHBwTm4wd2VneitGQk5UeG1kTVFFY1hBSEdjNFZlMFIrM1k5UGtzcFlHWHlJUjI2YUVGQm9qR0MyaVNUVUk1d2h2YjF1eWdhVitIajFLQUxBczVGYkZhT2dqMktWUWY0aE5oY0RwazhuRUFjZlZrR1E9PQ==": {
+   "https://www.ykvs.ntpc.edu.tw/app/index.php?Action=downloadfile&file=WG5maXlKUFNJdGJNcFVWNUc4ZWw0bnBnU29BQ1dqbUNlKytHd3N5Si80aTZMSGtZV2lNaGp1QkVuS0dWdlhENU90M01SbDB4RE12OURBR3JpZU1QeXpMcHdWVnQxbTNyamZBbkNUZHhsMVk9&fname=SVYxMHgvYVlacHlHeEFMM1ZGdzk0ZmRvTnRXRWdwY244WEtJaGFuYWo1aE50bHRUMVVSZnJuaGxSbkRTUWN1ZUFrRGRjd1RvN2M0c2FBajVZTGg0ci9FbHdKVzlWeVpLOGZZRXV4ZzYrZzlXd3JKcVBVQlVNZDdLNzlhTUZCR1loaFhUTG9mTkI2VU9qNjdHNTN0SWQyVFBDVXRHSitrQklwZEdtMHBwTm4wd2VneitGQk5UeG1kTVFFY1hBSEdjNFZlMFIrM1k5UGtzcFlHWHlJUjI2YUVGQm9qR0MyaVNUVUk1d2h2YjF1eWdhVitIajFLQUxBczVGYkZhT2dqMktWUWY0aE5oY0RwazhuRUFjZlZrR1E9PQ==&cg=789": {
     "fingerprint": "25e6441830389f28d7429210b0d6f03852ea11cf5d7f4183b383088dd046adb6",
     "chars": 3367,
     "facts": [
@@ -10779,7 +10888,7 @@
      "b3fda1cb65a3bcbf"
     ],
     "corrections": [
-     "d856b4972f969067"
+     "d5714854eaaadf2a"
     ]
    }
   },
@@ -11028,30 +11137,24 @@
    }
   },
   "2027-royal-canin-ai-for-pets": {
-   "https://bhuntr.com/tw/competitions/AIforPets": {
-    "fingerprint": "308e5444a72e69fdf185cc6d0254aa40c1e8b311665b554735b5c733ad9f0141",
-    "chars": 3096,
+   "https://cdn.bountyhunter.co/file-presign/14da42bd-a167-45d4-95bc-6d687ec3e41d.pdf?dl=%E6%B3%95%E5%9C%8B%E7%9A%87%E5%AE%B6%20AI%20for%20Pets%20%E5%89%B5%E6%96%B0%E5%BE%B5%E4%BB%B6%E8%A8%88%E7%95%AB%EF%BC%BF%E5%80%8B%E4%BA%BA%E8%B3%87%E6%96%99%E8%92%90%E9%9B%86%E5%91%8A%E7%9F%A5%E4%BA%8B%E9%A0%85.pdf": {
+    "fingerprint": "1423d622eeb0c5e4b8dbb6363bbd81ba697be7aa7ce87d7e7f82bfcb52a7ca54",
+    "chars": 2261,
     "facts": [
-     "0582b8d5d380d98f",
-     "36cfacdf30337347",
-     "4fa9d8cf717e6430",
-     "9117543811d6b4cb",
-     "9396409a8f2a2d5a",
-     "9698afb53d297524",
-     "a6cfeee8f00d594a",
-     "d03c12266a466a58",
-     "f2a4419a5d8e4a9b"
-    ],
-    "corrections": []
-   },
-   "https://cdn.bountyhunter.co/file-presign/c3330c71-e4d8-4497-adca-d34a366b8cec.pptx?dl=2026%E6%B3%95%E5%9C%8B%E7%9A%87%E5%AE%B6%20AI%20for%20Pets%20%E5%89%B5%E6%96%B0%E5%BE%B5%E4%BB%B6%E8%A8%88%E7%95%AB%EF%BC%BF%E5%88%9D%E8%B3%BD%E6%8F%90%E6%A1%88%E6%A8%A1%E6%9D%BF.pptx": {
-    "fingerprint": "9e37ad5092cd3abfe1ca50881b704faea92f410c7c0e0a3e8ab7d9e7d465974b",
-    "chars": 1396,
-    "facts": [
-     "1cebfd3af2f260d7",
-     "76904477f63446a2",
-     "9ca6fc1b92859444",
-     "ac92184a0115a970"
+     "08027b84e726ab57",
+     "0fa30a8a6d39eef2",
+     "137dbbc2c10b0c80",
+     "1cb75905312fbcdd",
+     "20a982c48be10a3a",
+     "21c6fa80d0cce394",
+     "52976647619c772d",
+     "81f6974f17421b2f",
+     "9a85ce2f81786570",
+     "af6220f3e92fadf6",
+     "c2223b11518f9c7d",
+     "c94f0f03bedd94db",
+     "e2dbb0c63d41cb18",
+     "f93b98513086b249"
     ],
     "corrections": []
    },
@@ -11089,7 +11192,7 @@
     "corrections": []
    },
    "https://contest.bhuntr.com/tw/AIforPets": {
-    "fingerprint": "308e5444a72e69fdf185cc6d0254aa40c1e8b311665b554735b5c733ad9f0141",
+    "fingerprint": "2da3013ebf339344e870e988a6156cfd871d11dfe39fbc7be820d054ae847320",
     "chars": 3096,
     "facts": [
      "0582b8d5d380d98f",
@@ -11099,8 +11202,8 @@
      "9396409a8f2a2d5a",
      "9698afb53d297524",
      "a6cfeee8f00d594a",
-     "d03c12266a466a58",
-     "f2a4419a5d8e4a9b"
+     "b403353313ad5f78",
+     "d03c12266a466a58"
     ],
     "corrections": []
    }
@@ -11329,7 +11432,7 @@
    },
    "https://www.shs.edu.tw/Customer/Home/ShowMessage?id=641": {
     "fingerprint": "d9b19634d69ef80960b6b3578a4c6c92507771a37e65fa4fe8249c523d00db37",
-    "chars": 753,
+    "chars": 754,
     "facts": [
      "bc3fde801e1bb8ed"
     ],
@@ -11338,8 +11441,8 @@
   },
   "2027-start-ai-smart-car": {
    "https://sites.google.com/a/go.pymhs.tyc.edu.tw/startlearning/competition/competition_8st/competiton": {
-    "fingerprint": "3b136c2558c70004daa4d9831315cdc33550a9badf482b3e63368c576f785d47",
-    "chars": 2383,
+    "fingerprint": "c21e54e047007788cbc3386072cffeb80e2505751c749b11e85cf27ab76c6a6e",
+    "chars": 2789,
     "facts": [
      "09c8b6c029f69eaf",
      "29ebd28f392dbbcd",
@@ -11348,7 +11451,9 @@
      "45eccb61a90dc6d4",
      "627d5785f97b6094",
      "7d5f2bf60291f1cb",
-     "d31acf0adc0d1e25",
+     "a1aaa570d7f37c77",
+     "a3a286d370b9e2a6",
+     "b5092312e1912c79",
      "db68be867f5f918a",
      "e8f42d00e35ed553"
     ],
@@ -11448,26 +11553,12 @@
      "f3058a3dd4a0150b"
     ],
     "corrections": []
-   },
-   "https://www.taivs.tp.edu.tw/content?a=T0RESVRWUlplazFFWnpOT1ZFRTk0RkVSTkp6YTY1RWUwc0dWaW50ZWx5": {
-    "fingerprint": "5d5de474e27306279fbe168ef4b8171ddeb376f272134613ebd57994d7649dbe",
-    "chars": 2378,
-    "facts": [
-     "42a71774353e3d7e",
-     "5a358e1953c08b29",
-     "5cd5f5b9e7893afa",
-     "6034c572d9c73132",
-     "9b93ca82febcdb52",
-     "9d50e03fbe49bfb6",
-     "b8ce896cd771ed06"
-    ],
-    "corrections": []
    }
   },
   "2027-stust-kamishibai": {
    "https://japan.stust.edu.tw/": {
-    "fingerprint": "f12189c4e3b2a516f2c5c6ae3a2590eb3e03dd74e65ab5d35abf5c3a25aad039",
-    "chars": 5106,
+    "fingerprint": "309f67253f0b637d8a0bb8035e1b8aa0b8f4f3e7381286f75a5b4052168bf4b1",
+    "chars": 5078,
     "facts": [
      "23a6e1b8342f7035",
      "263b7eaea8488831",
@@ -11483,7 +11574,7 @@
      "7f09cc43a7ef6221",
      "9258b12a613704b6",
      "a900f7460b596354",
-     "b6cf97a17a046bcc",
+     "ca25effa585a298a",
      "cceda65f760cb464",
      "d7e37e13e153e441",
      "e0de6bad1a801bf9",
@@ -11495,8 +11586,8 @@
     "corrections": []
    },
    "https://www.taivs.tp.edu.tw/content?a=T0RESVRsUnJlVTlVVFROT2FrVTl3RUZWUHAzYTY1RWUwc0dWaW50ZWx5": {
-    "fingerprint": "f2155d46bccda36c0745237051ea764455f8f23f7cdfa23085d5336cd75c184d",
-    "chars": 1661,
+    "fingerprint": "0dc7146e61d1c5ea906ead954dce46c9b9b15c42f3d7acd780e4666476b8a10a",
+    "chars": 1656,
     "facts": [
      "118877ee57b4a866",
      "3c2afd8789e2c12a",
@@ -11547,6 +11638,23 @@
      "909252d38555e94b",
      "94f59854760ae46b",
      "aeac39480c3d80f2"
+    ],
+    "corrections": []
+   },
+   "https://www.taivs.tp.edu.tw/static/webroot/G156956170803920/application/NN179394480803654.pdf": {
+    "fingerprint": "7497ace9a4750435e60dc6c252b0e7777270da7e93d219b7a708286a51d0ef05",
+    "chars": 335,
+    "facts": [
+     "2e27e14089132e37"
+    ],
+    "corrections": []
+   },
+   "https://www.taivs.tp.edu.tw/static/webroot/G156956170803920/application/NN179394481399785.pdf": {
+    "fingerprint": "3dea583eda7d880dc9e3f9d8ae24e6d26370470547b37a169ab328806f6d6e01",
+    "chars": 720,
+    "facts": [
+     "5ec77a26aacef683",
+     "75d706dff1384310"
     ],
     "corrections": []
    }
@@ -11801,7 +11909,7 @@
   },
   "2027-taoyuan-xinsanmei-video": {
    "https://www.sssh.tyc.edu.tw/news/115%e5%b9%b4%e5%ba%a6%e5%bf%83%e4%b8%89%e7%be%8e%e5%85%b8%e7%af%84%e9%81%b4%e9%81%b8%e6%b4%bb%e5%8b%95%e5%af%a6%e6%96%bd%e8%a8%88%e7%95%ab/": {
-    "fingerprint": "ffca7d7902edbc10bb31f0091a1fc66af01f45824dfcb79ac80c5e9ac1a2c8b1",
+    "fingerprint": "fc6b222f26b01e7fb1d001ae212adb7a988b572743a87262e30b31416e369941",
     "chars": 2820,
     "facts": [
      "0066b048f71cc969",
@@ -11915,6 +12023,54 @@
      "ba324055ce8b3902",
      "cb883b93008a9085",
      "d5d6c68f82bccfd1"
+    ],
+    "corrections": []
+   }
+  },
+  "2027-tnfsh-sdgs-inquiry-conference": {
+   "https://www.fg.tp.edu.tw/view-doc/9/「2027高中生面對永續發展目標SDGs探究與實作學習成果國際研討會」.pdf": {
+    "fingerprint": "255ee839c8fdc3737bf7c2651dcb880caeb28bc83989095d181fbb0437ed9482",
+    "chars": 15226,
+    "facts": [
+     "05421db50a26f510",
+     "0813058193c9fb7a",
+     "09a754f5b68d8c6b",
+     "09f5aa27ee8d34ed",
+     "1063b22a87412f38",
+     "1996a820960f75dc",
+     "1c46267279a0d27a",
+     "28c82d80dada06a0",
+     "29c15bc0522baa18",
+     "35992505f4ed309e",
+     "3b39aa281cb6b7a7",
+     "4aefc88c6eaf2803",
+     "62b90ce72a2789aa",
+     "675eb8bf990f39ab",
+     "6f4e8371036afcd8",
+     "7d91d3680bdc4430",
+     "82b50ff718bfe5ea",
+     "84c0b4dd6183b83a",
+     "87365ddc4a50f1ce",
+     "8b69de9c1e120d2b",
+     "9518f7be7f5cf351",
+     "953919d1402e0edb",
+     "969ce1a821639243",
+     "9717f13a4cf08346",
+     "a771da12cbc4e0f6",
+     "ad7a87eda5b4d2ed",
+     "bd1b084cb60e2a5a",
+     "c8109c002634a28d",
+     "c97cda97c2c8d6c1",
+     "ccce73f01a18f461",
+     "cd0bdf895899f34c",
+     "d057e06bf40a259a",
+     "d632e8402c6177d7",
+     "e564cf87203084b1",
+     "ebbd6c9195d0b85b",
+     "f1e3b871368fc027",
+     "f2d01c335bf82bda",
+     "f80487cd7b47cb5c",
+     "f90d63eef650d5bb"
     ],
     "corrections": []
    }
@@ -12419,7 +12575,7 @@
     "corrections": []
    },
    "https://esports.pagamo.org/register/2026tzuchi_ep_worldcup_taiwan/information": {
-    "fingerprint": "5f4fd4d83bda8cc3c414dd71d5827de0d13717f766a008b3ba177656fb4a4038",
+    "fingerprint": "d772a2d05ebe6cdc00c50fced9c9088425701c494f2009bce3cdabc9842d50b5",
     "chars": 502,
     "facts": [
      "2337eb564062dc4e",
@@ -12612,6 +12768,147 @@
      "cc25f87facec16f7",
      "d00d4ae00c148fda",
      "d5523480bb45cc4f"
+    ],
+    "corrections": []
+   }
+  },
+  "2027-yda-youth-travel-touching-map": {
+   "https://www.hccvs.hc.edu.tw/ischool/public/news_view/show.php?nid=26844": {
+    "fingerprint": "e7ebc5f7b5475fd682dbab8c6de391bdabc4059791f30a22f73e16810d7a9b82",
+    "chars": 1267,
+    "facts": [
+     "4d087d54f04d5fc9",
+     "78237f06912b8c40",
+     "994a92da69ec86b5",
+     "a2a3fde62010a3db",
+     "f7f583bd5a375fec"
+    ],
+    "corrections": []
+   },
+   "https://www.hgsh.hc.edu.tw/view-doc/14/實施計畫.pdf": {
+    "fingerprint": "6fa872146d2edd9e96a51b0da1b7990ad44f26016da82278be4fbc43e7ea87e1",
+    "chars": 21838,
+    "facts": [
+     "03eacb1e138f3f7b",
+     "046ea9541c1b620e",
+     "058348f2ac2620db",
+     "05939aae39b8237f",
+     "07ff385aa35be805",
+     "096d0382aaab88d0",
+     "0d92abfd327afa11",
+     "10f434e0d80b32c1",
+     "116bb476c7264034",
+     "12a0ca15e6cad455",
+     "13a5e5cc7e06a564",
+     "145eb9f92947f5c7",
+     "15a84b36cffc917d",
+     "163f52673f4314f2",
+     "180578819f19435c",
+     "18b628d5b5a63279",
+     "19647973fc6ffc21",
+     "1d045fe53f6a0e4e",
+     "224cb5cd211b1ccb",
+     "245b415efbb122e0",
+     "283e7b76c58d0bb8",
+     "285256f4809b8864",
+     "2bc1dd387d1af425",
+     "2be1c60c6f6ab8c4",
+     "2e3e3bbe0e16f17f",
+     "315e9e6882055068",
+     "32bdb5796daa4846",
+     "32c52532a261ce36",
+     "338c101884364643",
+     "35319105cd69690c",
+     "363dac8ccedacc4f",
+     "391ac826da4ece4d",
+     "3cffd0cb95c52a31",
+     "3eaa768b5853c17f",
+     "3f212854adb299e5",
+     "4211c15106d8a69d",
+     "42c57a96e1886620",
+     "42db73b09db60c2d",
+     "4433c5d0611ba7e2",
+     "455751ab8cb8b7b6",
+     "4895080d6ddbb20d",
+     "4a35a81b0ab5c2c9",
+     "4ce4b3c8f499da43",
+     "4e99e2db57f50410",
+     "4ed4c30e40c55df7",
+     "52d69fbbcc41705c",
+     "54b7ef97b020735e",
+     "562b3e617ff3817c",
+     "58e0aa33da2b6d4b",
+     "59a70e31ee41d91c",
+     "5ad864dd855e6034",
+     "5ccc8589ae0bbe62",
+     "5d5a5d1ec2bf76a1",
+     "5f6b509e0b864106",
+     "6215883a86f84c5f",
+     "62acabf4deeac5bd",
+     "6417f65bccda15e3",
+     "646ce98531e642ef",
+     "659cce2a07898420",
+     "69a73948deffa715",
+     "6d63e7cb0f0a2f34",
+     "6f20ccdf11734a33",
+     "6f4a9be0db94987a",
+     "70d45e501f6e3fb6",
+     "779185b8b6850b89",
+     "7d111b9056856807",
+     "7e3bf74c9ca837a8",
+     "8003695240c63a72",
+     "8528324f50b49020",
+     "858b344ce8e358b9",
+     "879a1fadd0e79af3",
+     "8989c6b6355e6cec",
+     "89a58a551969708f",
+     "8a521088f1b6a83a",
+     "91875ad8ef245233",
+     "91908bd016c9d41a",
+     "92b8ef5a3d9b249b",
+     "93b49b4c0639638f",
+     "94dc3765939848cc",
+     "95a3651332098d4e",
+     "95d2c0e6a5989db5",
+     "9672aed44754aa76",
+     "994a30577bfaeac8",
+     "9b43243674d07ef9",
+     "9d7c5a413c76d30d",
+     "a129498f98a5f6e9",
+     "a2089a76d88245b0",
+     "a3a9525073be7655",
+     "a4d67c153f6b8af6",
+     "a60957b5650922ac",
+     "a96928b633bf4f13",
+     "a9b560a032a80582",
+     "aa3d2ff40142b762",
+     "ab4a5fc32622232c",
+     "ae40eb01fa423b41",
+     "b0abb3d45193afe5",
+     "b39f9fb667682b78",
+     "b534f5bb30358396",
+     "b77f4b1b5aa08f2a",
+     "b7d8206ef22b0007",
+     "b8ef4c0e28599ed8",
+     "bd4c08e5dbc19ea0",
+     "bda65f74222718d1",
+     "be974f215a61ef6f",
+     "bfd11bc8661825e5",
+     "c8370871334d4923",
+     "d11c272ee9613863",
+     "d261a66352e6a32e",
+     "d4527b7c168a218a",
+     "e2c33d8efcc81a4e",
+     "e37d64f73b32c2e7",
+     "e589621e35db42b2",
+     "ea31b76ae1fcfa41",
+     "ef125e93b5abf849",
+     "f2b2ee5e9c56ed43",
+     "f2d19c9a77e0d8b4",
+     "f4d7bd888480cd20",
+     "fc22f48588d8ff47",
+     "fe61a067bfa37e58",
+     "ff4d8019520eb838"
     ],
     "corrections": []
    }

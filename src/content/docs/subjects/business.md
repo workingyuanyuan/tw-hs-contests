@@ -1,9 +1,9 @@
 ---
 title: "類別：商管與行銷"
 description: "商管與行銷類的比賽 7 則，最早在 2026-12-25 截止。"
-appliesTo: "資料更新至 2026-12-09"
+appliesTo: "資料更新至 2026-12-14"
 caveat: "截止日指新參賽者報名的最後一天，以臺灣時間計。"
-lastVerified: 2026-12-09
+lastVerified: 2026-12-14
 kind: "index"
 sidebar:
   label: "商管與行銷"

@@ -1,9 +1,9 @@
 ---
 title: "2027 國際太空站(ISS)零重力實驗提案比賽"
-description: "臺灣各級學校學生個人或組隊，以英文提出在國際太空站希望號實驗艙內執行的零重力物理實驗構想。"
+description: "臺灣在學學生個人或 2 至 5 人團隊，設計在國際太空站希望號艙內進行的零重力物理實驗並提出英文提案。"
 appliesTo: "2027 這一屆"
-caveat: "報名已於 2026-12-07 截止。國家太空中心簡章（Google Drive PDF）寫報名至 2026 年 11 月 30 日、提案檔案繳交至 12 月 7 日，初賽地點為成功校區大格致廳；成大競賽網站首頁與提案須知頁寫報名延長至 12 月 7 日、檔案繳交延長至 12 月 10 日，首頁並寫初選地點為光復校區管理學院地下一樓演講廳。"
-lastVerified: 2026-12-09
+caveat: "報名已於 2026-12-07 截止。比賽簡章 PDF 寫報名至 2026 年 11 月 30 日、提案檔案繳交至 12 月 7 日，初賽在成功校區大格致廳；活動網站首頁公告報名延長至 12 月 7 日、檔案繳交延長至 12 月 10 日，初選在光復校區管理學院地下一樓演講廳。提案須知寫 JAXA 複選在 2027 年 2 月，JAXA 指南則寫 2027 年 1 月上中旬選定。"
+lastVerified: 2026-12-14
 kind: "contest"
 deadline: "2026-12-07"
 sources:
@@ -11,12 +11,12 @@ sources:
     url: "https://atzg2027.ncku.edu.tw/"
   - title: "報名頁面"
     url: "https://docs.google.com/forms/u/2/d/e/1FAIpQLSc5_qpSE8UPChL59j-LPjyJL5vSFiu1H74TWkjJuKqUsrMK1w/viewform?usp=dialog"
-  - title: "2027 國際太空站(ISS)零重力實驗提案比賽簡章"
+  - title: "比賽簡章"
     url: "https://drive.google.com/file/d/14H9bY7e-nKoQ3VsKvEM4HexxzvvocJy9/view?usp=sharing"
-  - title: "Asian Try Zero-G 2027 Application Guidelines（JAXA 官方指南）"
-    url: "https://humans-in-space.jaxa.jp/en/biz-lab/news/item/006119/guidelines_en.pdf"
   - title: "提案須知"
     url: "https://atzg2027.ncku.edu.tw/提案須知"
+  - title: "JAXA Application Guidelines（英文）"
+    url: "https://humans-in-space.jaxa.jp/en/biz-lab/news/item/006119/guidelines_en.pdf"
   - title: "轉發公告：斗六高中轉發公告"
     url: "https://www.tlsh.ylc.edu.tw/2026/10/28/68550/"
 ---
@@ -35,11 +35,11 @@ sources:
 ## 要交什麼
 
 - 提案：英文實驗提案文件（申請人資訊、實驗主題、約 200 字摘要、假設與理論、所需物品、含預估時間的實驗步驟），可附補充影片（線上繳交）
-- 臺灣初選：以英文進行 3-5 分鐘口頭簡報，說明實驗動機、設計思路與操作流程（現場）
+- 臺灣初選：以英文進行 3 至 5 分鐘口頭簡報，使用主辦單位的簡報投影片模板（現場）
 
 ## 獎項
 
-臺灣初選：第一名 2 萬元、第二名 1 萬 2 千元、第三名 8 千元，佳作 5-10 組每組 2 千元，並頒獎狀；另設三聯科技感知未來獎 2 隊各 5,000 元；參與口頭簡報的隊伍獲參賽證明。獲 JAXA 選出的個人或團隊獲經費補助（個人最高 25,000 元，團隊最高 100,000 元）前往日本筑波太空中心參與實驗活動。
+臺灣初選：第一名 2 萬元、第二名 1 萬 2 千元、第三名 8 千元，佳作 5 至 10 組各 2 千元，並頒獎狀；另設三聯科技感知未來獎 2 隊各 5,000 元。口頭簡報隊伍獲參賽證明。JAXA 複選獲選者補助前往日本筑波太空中心（個人最高 25,000 元，團隊最高 100,000 元）。
 
 ## 時程
 

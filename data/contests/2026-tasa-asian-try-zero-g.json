@@ -3,7 +3,7 @@
   "id": "2026-tasa-asian-try-zero-g",
   "title": "2027 國際太空站(ISS)零重力實驗提案比賽",
   "edition": "2027",
-  "summary": "臺灣各級學校學生個人或組隊，以英文提出在國際太空站希望號實驗艙內執行的零重力物理實驗構想。",
+  "summary": "臺灣在學學生個人或 2 至 5 人團隊，設計在國際太空站希望號艙內進行的零重力物理實驗並提出英文提案。",
   "organizers": [
     {
       "name": "國家太空中心",
@@ -41,10 +41,6 @@
     "basis": "quote",
     "evidence": [
       {
-        "url": "https://atzg2027.ncku.edu.tw/",
-        "quote": "參賽資格: 各級學校學生、研究所(含)以下 ，可為個人或團隊(2-5人)報名參加"
-      },
-      {
         "url": "https://atzg2027.ncku.edu.tw/提案須知",
         "quote": "各級學校學生、研究所(含)以下 ，可為個人或團隊2-5人，必須在台灣學校就讀"
       },
@@ -64,16 +60,16 @@
       "label": "報名截止",
       "date": "2026-12-07",
       "time": null,
-      "original": "報名時間延長至12月7日",
+      "original": "即日起至2026年11月30日 12月7日",
       "basis": "quote",
       "evidence": [
         {
           "url": "https://atzg2027.ncku.edu.tw/",
-          "quote": "報名時間: 即日起至2026年11月30日 12月7日"
+          "quote": "[最新消息] 報名時間延長至12月7日，檔案繳交時間延長至12月10日"
         },
         {
           "url": "https://atzg2027.ncku.edu.tw/",
-          "quote": "[最新消息] 報名時間延長至12月7日，檔案繳交時間延長至12月10日"
+          "quote": "報名時間: 即日起至2026年11月30日 12月7日"
         }
       ]
     },
@@ -82,7 +78,7 @@
       "label": "實驗提案檔案繳交截止",
       "date": "2026-12-10",
       "time": null,
-      "original": "檔案繳交時間延長至12月10日",
+      "original": "即日起至2026年12月7日 12月10日",
       "basis": "quote",
       "evidence": [
         {
@@ -132,7 +128,7 @@
     },
     {
       "stage": "臺灣初選",
-      "what": "以英文進行 3-5 分鐘口頭簡報，說明實驗動機、設計思路與操作流程",
+      "what": "以英文進行 3 至 5 分鐘口頭簡報，使用主辦單位的簡報投影片模板",
       "how": "onsite"
     }
   ],
@@ -143,7 +139,7 @@
     "evidence": [
       {
         "url": "https://atzg2027.ncku.edu.tw/",
-        "quote": "在初選階段，參賽者需繳交實驗提案文件(相關規定請參考提案須知)並以英文進行3-5分鐘的口頭簡報*"
+        "quote": "在初選階段，參賽者需繳交實驗提案文件(相關規定請參考提案須知)並以英文進行3-5分鐘的口頭簡報"
       },
       {
         "url": "https://atzg2027.ncku.edu.tw/",
@@ -168,7 +164,7 @@
     ]
   },
   "prizes": {
-    "text": "臺灣初選：第一名 2 萬元、第二名 1 萬 2 千元、第三名 8 千元，佳作 5-10 組每組 2 千元，並頒獎狀；另設三聯科技感知未來獎 2 隊各 5,000 元；參與口頭簡報的隊伍獲參賽證明。獲 JAXA 選出的個人或團隊獲經費補助（個人最高 25,000 元，團隊最高 100,000 元）前往日本筑波太空中心參與實驗活動。",
+    "text": "臺灣初選：第一名 2 萬元、第二名 1 萬 2 千元、第三名 8 千元，佳作 5 至 10 組各 2 千元，並頒獎狀；另設三聯科技感知未來獎 2 隊各 5,000 元。口頭簡報隊伍獲參賽證明。JAXA 複選獲選者補助前往日本筑波太空中心（個人最高 25,000 元，團隊最高 100,000 元）。",
     "basis": "quote",
     "evidence": [
       {
@@ -181,7 +177,7 @@
       },
       {
         "url": "https://drive.google.com/file/d/14H9bY7e-nKoQ3VsKvEM4HexxzvvocJy9/view?usp=sharing",
-        "quote": "補助獲選的個人或團隊 (個人最高25,000 元，團隊最高100,000 元），前往日本筑波太空中心參與實驗活動。"
+        "quote": "補助獲選的個人或團隊 (個人最高25,000 元，團隊最高100,000 元），前往日本筑"
       }
     ]
   },
@@ -203,21 +199,25 @@
     "official": "https://atzg2027.ncku.edu.tw/",
     "rules": [
       {
-        "title": "2027 國際太空站(ISS)零重力實驗提案比賽簡章",
+        "title": "比賽簡章",
         "url": "https://drive.google.com/file/d/14H9bY7e-nKoQ3VsKvEM4HexxzvvocJy9/view?usp=sharing"
-      },
-      {
-        "title": "Asian Try Zero-G 2027 Application Guidelines（JAXA 官方指南）",
-        "url": "https://humans-in-space.jaxa.jp/en/biz-lab/news/item/006119/guidelines_en.pdf"
       },
       {
         "title": "提案須知",
         "url": "https://atzg2027.ncku.edu.tw/提案須知"
+      },
+      {
+        "title": "JAXA Application Guidelines（英文）",
+        "url": "https://humans-in-space.jaxa.jp/en/biz-lab/news/item/006119/guidelines_en.pdf"
       }
     ],
     "registration": "https://docs.google.com/forms/u/2/d/e/1FAIpQLSc5_qpSE8UPChL59j-LPjyJL5vSFiu1H74TWkjJuKqUsrMK1w/viewform?usp=dialog"
   },
   "found_via": [
+    {
+      "name": "humans-in-space.jaxa.jp",
+      "url": "https://humans-in-space.jaxa.jp/en/biz-lab/news/item/006119/guidelines_en.pdf"
+    },
     {
       "name": "drive.google.com",
       "url": "https://drive.google.com/file/d/14H9bY7e-nKoQ3VsKvEM4HexxzvvocJy9/view?usp=sharing"
@@ -240,22 +240,22 @@
     }
   ],
   "verification": {
-    "last_verified": "2026-12-09",
-    "method": "dual",
+    "last_verified": "2026-12-14",
+    "method": "single",
     "unread": [
-      "歷屆實驗報告（附件2）",
+      "可用物品清單",
+      "提案範例",
+      "提案文件（提案模板）",
       "影片清單",
-      "可用物品清單（附件3）",
-      "提案範例（附件4）",
-      "提案模板（附件5）"
+      "簡報投影片模板",
+      "議程表及口頭報告順序檔案"
     ],
     "note": null,
     "readers": [
-      "claude-opus-5-5",
       "claude-opus-5-5"
     ]
   },
   "first_seen": "2026-11-20",
-  "updated": "2026-12-02",
-  "conflict": "國家太空中心簡章（Google Drive PDF）寫報名至 2026 年 11 月 30 日、提案檔案繳交至 12 月 7 日，初賽地點為成功校區大格致廳；成大競賽網站首頁與提案須知頁寫報名延長至 12 月 7 日、檔案繳交延長至 12 月 10 日，首頁並寫初選地點為光復校區管理學院地下一樓演講廳。"
+  "updated": "2026-12-14",
+  "conflict": "比賽簡章 PDF 寫報名至 2026 年 11 月 30 日、提案檔案繳交至 12 月 7 日，初賽在成功校區大格致廳；活動網站首頁公告報名延長至 12 月 7 日、檔案繳交延長至 12 月 10 日，初選在光復校區管理學院地下一樓演講廳。提案須知寫 JAXA 複選在 2027 年 2 月，JAXA 指南則寫 2027 年 1 月上中旬選定。"
 }

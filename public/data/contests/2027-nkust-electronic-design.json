@@ -1,0 +1,148 @@
+{
+  "schema": 1,
+  "id": "2027-nkust-electronic-design",
+  "title": "2027年第二十三屆全國電子設計創意競賽",
+  "edition": "第二十三屆",
+  "summary": "大專校院及高中職學生至多 8 人組隊，參加電子設計創意競賽。",
+  "organizers": [
+    {
+      "name": "國立高雄科技大學",
+      "role": "主辦"
+    }
+  ],
+  "categories": [
+    "工程與製造"
+  ],
+  "eligibility": {
+    "levels": [
+      "高中",
+      "高職",
+      "大專"
+    ],
+    "division": "unknown",
+    "regions": [
+      "全國"
+    ],
+    "nomination": "none",
+    "team_min": null,
+    "team_max": 8,
+    "teacher": "unknown",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/29008/%E5%85%AC%E6%96%87.pdf",
+        "quote": "報名資格僅限在學大專校院生及高中職生，每隊人數至多8名。"
+      },
+      {
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/29008/%E5%85%AC%E6%96%87.pdf",
+        "quote": "請 貴校轉知所屬單位師生踴躍組隊報名參加"
+      }
+    ]
+  },
+  "dates": [
+    {
+      "kind": "registration_deadline",
+      "label": "報名截止",
+      "date": "2027-03-02",
+      "time": "16:00",
+      "original": "116年3月2日下午16時",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/29008/%E5%85%AC%E6%96%87.pdf",
+          "quote": "報名期間自即日起至116年3月2日下午16時止，請於報名截止時間內完成報名程序"
+        }
+      ]
+    },
+    {
+      "kind": "final_event",
+      "label": "競賽（建工校區資訊工業大樓）",
+      "date": "2027-03-27",
+      "time": null,
+      "original": "116年3月27日(星期六)",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/29008/%E5%85%AC%E6%96%87.pdf",
+          "quote": "茲訂於116年3月27日(星期六)於本校建工校區資訊工業大樓舉辦「2027年第二十三屆全國電子設計創意競賽」"
+        }
+      ]
+    }
+  ],
+  "deliverables": [
+    {
+      "stage": "報名",
+      "what": "隊伍報名資料，報名成功後不接受變更",
+      "how": "unknown"
+    },
+    {
+      "stage": "複賽（入圍隊伍）",
+      "what": "到國立高雄科技大學建工校區參加複賽",
+      "how": "onsite"
+    }
+  ],
+  "attendance": {
+    "value": "finalists",
+    "where": "國立高雄科技大學建工校區資訊工業大樓",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/29008/%E5%85%AC%E6%96%87.pdf",
+        "quote": "入圍複賽名單請依本校電子系網站公告為準。"
+      },
+      {
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/29008/%E5%85%AC%E6%96%87.pdf",
+        "quote": "凡至本校參加複賽者，請 貴校允以公假為荷。"
+      }
+    ]
+  },
+  "fee": {
+    "value": "unknown",
+    "amount": null,
+    "basis": "unread",
+    "evidence": []
+  },
+  "prizes": {
+    "text": null,
+    "basis": "unread",
+    "evidence": []
+  },
+  "ai_policy": {
+    "value": "unknown",
+    "basis": "unread",
+    "evidence": []
+  },
+  "links": {
+    "official": "https://nedcc.nkust.edu.tw/",
+    "rules": [],
+    "registration": null
+  },
+  "found_via": [
+    {
+      "name": "錦和高中 學生競賽",
+      "url": "https://www.jhsh.ntpc.edu.tw/p/406-1000-21555,r51.php?Lang=zh-tw"
+    },
+    {
+      "name": "苗栗高中 學生校外營隊、活動、比賽",
+      "url": "https://www.mlsh.mlc.edu.tw/ischool/public/news_view/show.php?nid=29008"
+    }
+  ],
+  "verification": {
+    "last_verified": "2026-12-14",
+    "method": "single",
+    "unread": [
+      "公文附件海報 23屆電子創意競賽2027OK.JPG",
+      "國立高雄科技大學電子工程系網站的競賽資訊公告"
+    ],
+    "note": "第二次讀取沒有確認：分組",
+    "readers": [
+      "claude-opus-5-5",
+      "claude-opus-5-5"
+    ]
+  },
+  "first_seen": "2026-12-14",
+  "updated": "2026-12-14",
+  "level": "checked",
+  "url": "https://yuanaruru.com/tw-hs-contests/contests/2027-nkust-electronic-design/",
+  "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2027-nkust-electronic-design.md"
+}
