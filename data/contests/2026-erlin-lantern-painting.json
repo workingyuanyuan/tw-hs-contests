@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "id": "2026-erlin-lantern-painting",
-  "title": "2027 二林鎮創意花燈彩繪比賽及展覽",
+  "title": "2027 二林鎮創意花燈彩繪比賽",
   "edition": "2027",
-  "summary": "學生與民眾以生肖羊、過年元宵或二林特色為主題彩繪燈籠，送交花燈作品參加評選與展覽。",
+  "summary": "高中職以上民眾、國中小學生與幼兒園童以生肖羊、過年元宵或二林特色為題彩繪花燈。",
   "organizers": [
     {
       "name": "二林鎮公所",
@@ -15,6 +15,10 @@
     },
     {
       "name": "彰化縣香草藝文推展協會",
+      "role": "協辦"
+    },
+    {
+      "name": "二林鎮各級公私立學校、各機關、社區及民間團體",
       "role": "協辦"
     }
   ],
@@ -41,8 +45,8 @@
     "basis": "quote",
     "evidence": [
       {
-        "url": "https://fdes.chc.edu.tw/posts/8045",
-        "quote": "本比賽競賽組別分為社會組（含高中職以上及機關、社區、民間團體等）、國中組、國小中高年組（4-6年級）、國小低中年組（1-3年級）及幼兒園組等5組"
+        "url": "https://bhuntr.com/tw/competitions/jvfs5t6rur5v6wfjko",
+        "quote": "社會組：高中職以上及機關、社區、民間團體國中組國小中高年組（4–6年級）國小低中年組（1–3年級）幼兒園組"
       },
       {
         "url": "https://bhuntr.com/tw/competitions/jvfs5t6rur5v6wfjko",
@@ -60,50 +64,64 @@
       "basis": "quote",
       "evidence": [
         {
-          "url": "https://fdes.chc.edu.tw/posts/8045",
-          "quote": "本活動報名時間自即日起至115年12月13日止。"
+          "url": "https://bhuntr.com/tw/competitions/jvfs5t6rur5v6wfjko",
+          "quote": "報名日期：即日起至115年12月13日止"
         }
       ]
     },
     {
       "kind": "submission_deadline",
-      "label": "參賽花燈收件截止",
+      "label": "作品收件截止",
       "date": "2026-12-31",
       "time": "17:00",
-      "original": "115年12月16日（三）至12月31日（四）每日上午9時至下午5時止",
+      "original": "115/12/16（三）～12/31（四），每日09:00–17:00",
       "basis": "quote",
       "evidence": [
         {
-          "url": "https://fdes.chc.edu.tw/posts/8045",
-          "quote": "參賽花燈收件時間自115年12月16日（三）至12月31日（四）每日上午9時至下午5時止"
+          "url": "https://bhuntr.com/tw/competitions/jvfs5t6rur5v6wfjko",
+          "quote": "收件時間：115/12/16（三）～12/31（四），每日09:00–17:00"
         }
       ]
     },
     {
       "kind": "other",
-      "label": "頒獎典禮暨花燈啟用儀式（二林鎮立圖書館）",
+      "label": "頒獎典禮暨花燈啟用儀式",
       "date": "2027-01-22",
       "time": "19:00",
-      "original": "116年1月22日（五）晚間7：00",
+      "original": "116年1月22日（五）晚間7:00",
       "basis": "quote",
       "evidence": [
         {
-          "url": "https://fdes.chc.edu.tw/posts/8045",
-          "quote": "並訂116年1月22日（五）晚間7：00於本鎮立圖書館舉行頒獎典禮"
+          "url": "https://bhuntr.com/tw/competitions/jvfs5t6rur5v6wfjko",
+          "quote": "頒獎典禮暨花燈啟用儀式：116年1月22日（五）晚間7:00，二林鎮立圖書館。"
         }
       ]
     },
     {
       "kind": "other",
-      "label": "參賽花燈於圖書館廣場展示結束",
-      "date": "2027-02-21",
+      "label": "花燈展示開始",
+      "date": "2027-01-22",
       "time": null,
-      "original": "116年1月22日至2月21日",
+      "original": "116/01/22～02/21",
       "basis": "quote",
       "evidence": [
         {
-          "url": "https://fdes.chc.edu.tw/posts/8045",
-          "quote": "同時參賽花燈將自116年1月22日至2月21日展示於圖書館廣場。"
+          "url": "https://bhuntr.com/tw/competitions/jvfs5t6rur5v6wfjko",
+          "quote": "展示期間：116/01/22～02/21"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "花燈展示結束",
+      "date": "2027-02-21",
+      "time": null,
+      "original": "116/01/22～02/21",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://bhuntr.com/tw/competitions/jvfs5t6rur5v6wfjko",
+          "quote": "展示期間：116/01/22～02/21"
         }
       ]
     }
@@ -111,12 +129,17 @@
   "deliverables": [
     {
       "stage": "報名",
-      "what": "報名表，以手機掃描活動 QR Code 填寫表單，或送至二林鎮立圖書館服務台",
+      "what": "報名表（掃描 QR Code 填寫表單，或將報名表件送至二林鎮立圖書館服務台）",
       "how": "online"
     },
     {
-      "stage": "收件",
-      "what": "噴上保護漆的彩繪花燈；國中、國小、幼兒園組用主辦單位提供的素面燈籠，社會組為寬30–60cm、高60–90cm、長90cm以內的圓形或方形吊掛燈籠，送至二林鎮立圖書館服務台",
+      "stage": "收件（國中、國小、幼兒園組）",
+      "what": "以鎮公所提供之素面燈籠彩繪完成的花燈，送至二林鎮立圖書館服務台",
+      "how": "onsite"
+    },
+    {
+      "stage": "收件（社會組）",
+      "what": "圓形或方形吊掛燈籠，寬 30–60cm、高 60–90cm、長 90cm 以內，完成後自行噴保護漆，送至二林鎮立圖書館服務台",
       "how": "onsite"
     }
   ],
@@ -126,10 +149,10 @@
     "basis": "absent",
     "evidence": [
       {
-        "url": "https://fdes.chc.edu.tw/posts/8045"
+        "url": "https://bhuntr.com/tw/competitions/jvfs5t6rur5v6wfjko"
       },
       {
-        "url": "https://bhuntr.com/tw/competitions/jvfs5t6rur5v6wfjko"
+        "url": "https://fdes.chc.edu.tw/posts/8045"
       }
     ]
   },
@@ -139,15 +162,15 @@
     "basis": "absent",
     "evidence": [
       {
-        "url": "https://fdes.chc.edu.tw/posts/8045"
+        "url": "https://bhuntr.com/tw/competitions/jvfs5t6rur5v6wfjko"
       },
       {
-        "url": "https://bhuntr.com/tw/competitions/jvfs5t6rur5v6wfjko"
+        "url": "https://fdes.chc.edu.tw/posts/8045"
       }
     ]
   },
   "prizes": {
-    "text": "各組第一名1名3,000元、第二名2名2,000元、第三名3名1,000元、佳作10名500元、入選20名獎狀1張；參賽作品少於30件的組別不予評分，但得選出若干優選獎。",
+    "text": "第一名 1 名 3,000 元、第二名 2 名 2,000 元、第三名 3 名 1,000 元、佳作 10 名 500 元、入選 20 名獎狀 1 張；各組參賽作品少於 30 件時不予評分，但得選出若干優選獎。",
     "basis": "quote",
     "evidence": [
       {
@@ -155,12 +178,8 @@
         "quote": "第一名1名3,000元第二名2名2,000元第三名3名1,000元佳作10名500元入選20名獎狀1張"
       },
       {
-        "url": "https://fdes.chc.edu.tw/posts/8045",
-        "quote": "各組擇優錄取第一名各1名、第二名各2名、第三名各3名、佳作各10名、入選各20名"
-      },
-      {
-        "url": "https://fdes.chc.edu.tw/posts/8045",
-        "quote": "如各組別參賽作品不足30件，則以件數不足，不予評分，但得選出若干名優選獎，以茲鼓勵。"
+        "url": "https://bhuntr.com/tw/competitions/jvfs5t6rur5v6wfjko",
+        "quote": "各組參賽作品若少於30件，件數不足不予評分，但得選出若干優選獎鼓勵。"
       }
     ]
   },
@@ -169,10 +188,10 @@
     "basis": "absent",
     "evidence": [
       {
-        "url": "https://fdes.chc.edu.tw/posts/8045"
+        "url": "https://bhuntr.com/tw/competitions/jvfs5t6rur5v6wfjko"
       },
       {
-        "url": "https://bhuntr.com/tw/competitions/jvfs5t6rur5v6wfjko"
+        "url": "https://fdes.chc.edu.tw/posts/8045"
       }
     ]
   },
@@ -192,10 +211,10 @@
     }
   ],
   "verification": {
-    "last_verified": "2026-12-14",
+    "last_verified": "2026-12-15",
     "method": "single",
     "unread": [
-      "活動 QR Code 報名表單"
+      "報名表（活動 QR Code 表單）"
     ],
     "note": null,
     "readers": [
@@ -203,5 +222,5 @@
     ]
   },
   "first_seen": "2026-12-09",
-  "updated": "2026-12-14"
+  "updated": "2026-12-15"
 }

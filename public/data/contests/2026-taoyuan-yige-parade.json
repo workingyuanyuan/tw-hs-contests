@@ -1,14 +1,10 @@
 {
   "schema": 1,
   "id": "2026-taoyuan-yige-parade",
-  "title": "2027桃園閩南文化節「藝閣踩街共創行動」",
+  "title": "2027桃園閩南文化節「藝閣踩街共創行動」徵件",
   "edition": "2027",
-  "summary": "桃園市內社區組織、學校等團隊提案製作藝閣車，入選者製作藝閣車並組隊踩街表演競賽。",
+  "summary": "桃園市社區組織、團體、宮廟與學校組隊製作藝閣車，並組成踩街隊伍遊行及定點表演。",
   "organizers": [
-    {
-      "name": "桃園市政府文化局",
-      "role": "主辦"
-    },
     {
       "name": "桃園市政府",
       "role": "指導"
@@ -16,6 +12,10 @@
     {
       "name": "桃園市議會",
       "role": "指導"
+    },
+    {
+      "name": "桃園市政府文化局",
+      "role": "主辦"
     }
   ],
   "categories": [
@@ -37,7 +37,7 @@
     "regions": [
       "桃園市"
     ],
-    "nomination": "none",
+    "nomination": "unknown",
     "team_min": 16,
     "team_max": null,
     "teacher": "unknown",
@@ -49,14 +49,42 @@
       },
       {
         "url": "https://ws.tycg.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMTExL3JlbGZpbGUvMTI3MTkvMTkwOTAwMC83ZDk1MmM0MC1kYmZkLTRjMTMtOTc5OS1lZDYwMWM3Mjk3ZmEuZG9jeA%3d%3d&n=MjAyN%2bahg%2bWckumWqeWNl%2baWh%2bWMluevgOOAjOWcsOaWueWPg%2biIh%2biXnemWo%2bi4qeihl%2bWFseWJteihjOWLleOAjeW%2bteS7tuewoeeroCjmoLjlrprniYgpLmRvY3g%3d",
-        "quote": "每隊成員至少16人，根據藝閣車創作主題故事進行故事角色扮裝、或穿搭具閩南、民俗特色之服飾或道具，組成 踩街隊伍，全程跟隨藝閣車，以移動式歌舞、戲劇等動態形式進行踩街遊行競賽。"
+        "quote": "每隊成員至少16人，根據藝閣車創作主題故事進行故事角色扮裝、或穿搭具閩南、民俗特色之服飾或道具"
       }
     ]
   },
   "dates": [
     {
+      "kind": "other",
+      "label": "藝閣踩街徵件工作坊",
+      "date": "2026-11-11",
+      "time": null,
+      "original": "115年11月11日",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://ws.tycg.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMTExL3JlbGZpbGUvMTI3MTkvMTkwOTAwMC83ZDk1MmM0MC1kYmZkLTRjMTMtOTc5OS1lZDYwMWM3Mjk3ZmEuZG9jeA%3d%3d&n=MjAyN%2bahg%2bWckumWqeWNl%2baWh%2bWMluevgOOAjOWcsOaWueWPg%2biIh%2biXnemWo%2bi4qeihl%2bWFseWJteihjOWLleOAjeW%2bteS7tuewoeeroCjmoLjlrprniYgpLmRvY3g%3d",
+          "quote": "115年11月11日及11月14日"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "藝閣踩街徵件工作坊",
+      "date": "2026-11-14",
+      "time": null,
+      "original": "11月14日",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://ws.tycg.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMTExL3JlbGZpbGUvMTI3MTkvMTkwOTAwMC83ZDk1MmM0MC1kYmZkLTRjMTMtOTc5OS1lZDYwMWM3Mjk3ZmEuZG9jeA%3d%3d&n=MjAyN%2bahg%2bWckumWqeWNl%2baWh%2bWMluevgOOAjOWcsOaWueWPg%2biIh%2biXnemWo%2bi4qeihl%2bWFseWJteihjOWLleOAjeW%2bteS7tuewoeeroCjmoLjlrprniYgpLmRvY3g%3d",
+          "quote": "115年11月11日及11月14日"
+        }
+      ]
+    },
+    {
       "kind": "registration_deadline",
-      "label": "徵件報名截止（線上及紙本）",
+      "label": "報名截止（線上及紙本）",
       "date": "2026-12-15",
       "time": "23:59",
       "original": "115年12月15日23:59",
@@ -73,25 +101,11 @@
       ]
     },
     {
-      "kind": "shortlist_announcement",
-      "label": "初審結果公布決賽名單",
-      "date": null,
-      "time": null,
-      "original": "116年1月",
-      "basis": "quote",
-      "evidence": [
-        {
-          "url": "https://ws.tycg.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMTExL3JlbGZpbGUvMTI3MTkvMTkwOTAwMC83ZDk1MmM0MC1kYmZkLTRjMTMtOTc5OS1lZDYwMWM3Mjk3ZmEuZG9jeA%3d%3d&n=MjAyN%2bahg%2bWckumWqeWNl%2baWh%2bWMluevgOOAjOWcsOaWueWPg%2biIh%2biXnemWo%2bi4qeihl%2bWFseWJteihjOWLleOAjeW%2bteS7tuewoeeroCjmoLjlrprniYgpLmRvY3g%3d",
-          "quote": "初審預計選出共25組團隊進入決賽，結果預計於116年1月公布決賽名單於以下網頁："
-        }
-      ]
-    },
-    {
       "kind": "other",
-      "label": "藝閣車開始展示",
+      "label": "藝閣車展示開始",
       "date": "2027-06-07",
       "time": null,
-      "original": "116年6月7日(星期一)",
+      "original": "116年6月7日",
       "basis": "quote",
       "evidence": [
         {
@@ -102,7 +116,7 @@
     },
     {
       "kind": "other",
-      "label": "彩排",
+      "label": "入選團隊彩排",
       "date": "2027-06-11",
       "time": null,
       "original": "116年6月11日",
@@ -110,53 +124,53 @@
       "evidence": [
         {
           "url": "https://ws.tycg.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMTExL3JlbGZpbGUvMTI3MTkvMTkwOTAwMC83ZDk1MmM0MC1kYmZkLTRjMTMtOTc5OS1lZDYwMWM3Mjk3ZmEuZG9jeA%3d%3d&n=MjAyN%2bahg%2bWckumWqeWNl%2baWh%2bWMluevgOOAjOWcsOaWueWPg%2biIh%2biXnemWo%2bi4qeihl%2bWFseWJteihjOWLleOAjeW%2bteS7tuewoeeroCjmoLjlrprniYgpLmRvY3g%3d",
-          "quote": "彩排\n116年6月11日"
+          "quote": "116年6月11日"
         }
       ]
     },
     {
       "kind": "final_event",
-      "label": "藝閣踩街演出及決賽評審",
+      "label": "藝閣踩街、定點表演暨決賽",
       "date": "2027-06-12",
       "time": null,
-      "original": "116年6月12日（六）",
+      "original": "116年6月12日",
       "basis": "quote",
       "evidence": [
         {
           "url": "https://ws.tycg.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMTExL3JlbGZpbGUvMTI3MTkvMTkwOTAwMC83ZDk1MmM0MC1kYmZkLTRjMTMtOTc5OS1lZDYwMWM3Mjk3ZmEuZG9jeA%3d%3d&n=MjAyN%2bahg%2bWckumWqeWNl%2baWh%2bWMluevgOOAjOWcsOaWueWPg%2biIh%2biXnemWo%2bi4qeihl%2bWFseWJteihjOWLleOAjeW%2bteS7tuewoeeroCjmoLjlrprniYgpLmRvY3g%3d",
-          "quote": "預訂於116年6月12日（六）進行藝閣踩街及定點表演，並辦理決賽評審。"
+          "quote": "本次活動暫訂於116年6月12日(星期六)，於桃園大湳森林公園園區及周邊道路進行藝閣踩街，並且每隊於園區內進行3分鐘定點演出。"
         }
       ]
     },
     {
-      "kind": "other",
+      "kind": "result_announcement",
       "label": "頒獎典禮",
       "date": "2027-06-26",
       "time": null,
-      "original": "116年6月26日(星期六)",
+      "original": "116年6月26日",
       "basis": "quote",
       "evidence": [
         {
           "url": "https://ws.tycg.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMTExL3JlbGZpbGUvMTI3MTkvMTkwOTAwMC83ZDk1MmM0MC1kYmZkLTRjMTMtOTc5OS1lZDYwMWM3Mjk3ZmEuZG9jeA%3d%3d&n=MjAyN%2bahg%2bWckumWqeWNl%2baWh%2bWMluevgOOAjOWcsOaWueWPg%2biIh%2biXnemWo%2bi4qeihl%2bWFseWJteihjOWLleOAjeW%2bteS7tuewoeeroCjmoLjlrprniYgpLmRvY3g%3d",
-          "quote": "頒獎典禮預定於116年6月26日(星期六)舉行，各組獲獎前三名的藝閣車(共計6台)，將留置八塊厝民俗藝術村工藝文創館展示一年，得獎團隊須配合移置車輛並配合展場空間佈置。"
+          "quote": "頒獎典禮預定於116年6月26日(星期六)舉行"
         }
       ]
     }
   ],
   "deliverables": [
     {
-      "stage": "徵件初審",
-      "what": "報名表、提案計畫書（藝閣車主題設計與材質工法、踩街表演內容、單位簡介與近年成果、經費計畫書）及參考圖片，經線上表單上傳",
+      "stage": "初審（線上報名）",
+      "what": "填寫報名表單並上傳相關圖檔",
       "how": "online"
     },
     {
-      "stage": "徵件初審",
-      "what": "同上資料裝入同一信封，以掛號郵寄或親送",
+      "stage": "初審（紙本報名，掛號郵寄或親送）",
+      "what": "報名表及聲明書、提案計畫書（藝閣車設計與材質工法、踩街表演內容、單位簡介）、經費支出表、參考圖片",
       "how": "mail"
     },
     {
       "stage": "決賽",
-      "what": "團隊共同製作、具動力機構與夜間照明的藝閣車，16 人以上扮裝踩街遊行及 3 分鐘定點演出",
+      "what": "團隊自製的藝閣車（至少一項動力機構、夜間照明），與至少16人的踩街隊伍及3分鐘定點演出",
       "how": "onsite"
     }
   ],
@@ -189,12 +203,20 @@
     ]
   },
   "prizes": {
-    "text": "藝閣製作獎傳統造型組、創新造型組各設金獎 1 名 10 萬元、銀獎 1 名 5 萬元、銅獎 1 名 3 萬元、佳作 6 名各 5,000 元；踩街及定點表演獎金獎 1 名 8 萬元、銀獎 1 名 3 萬元、銅獎 2 名 1 萬元、佳作 6 名各 5,000 元；另有最佳在地故事獎 2 名、永續精神獎 2 名各 1 萬元，新銳獎 2 名各 5,000 元，皆附獎座。入選團隊每隊另獲經費 13 萬 5,000 元。",
+    "text": "傳統造型組、創新造型組藝閣製作獎各設金獎1名10萬元、銀獎1名5萬元、銅獎1名3萬元、佳作6名各5,000元；踩街及定點表演獎金獎1名8萬元、銀獎1名3萬元、銅獎2名1萬元、佳作6名各5,000元；另設最佳在地故事獎2名、永續精神獎2名各1萬元，新銳獎2名各5,000元，皆附獎座。入選團隊每隊另獲經費13萬5,000元。",
     "basis": "quote",
     "evidence": [
       {
         "url": "https://ws.tycg.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMTExL3JlbGZpbGUvMTI3MTkvMTkwOTAwMC83ZDk1MmM0MC1kYmZkLTRjMTMtOTc5OS1lZDYwMWM3Mjk3ZmEuZG9jeA%3d%3d&n=MjAyN%2bahg%2bWckumWqeWNl%2baWh%2bWMluevgOOAjOWcsOaWueWPg%2biIh%2biXnemWo%2bi4qeihl%2bWFseWJteihjOWLleOAjeW%2bteS7tuewoeeroCjmoLjlrprniYgpLmRvY3g%3d",
         "quote": "金獎1名，獎金新臺幣10萬元，獎座1座。"
+      },
+      {
+        "url": "https://ws.tycg.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMTExL3JlbGZpbGUvMTI3MTkvMTkwOTAwMC83ZDk1MmM0MC1kYmZkLTRjMTMtOTc5OS1lZDYwMWM3Mjk3ZmEuZG9jeA%3d%3d&n=MjAyN%2bahg%2bWckumWqeWNl%2baWh%2bWMluevgOOAjOWcsOaWueWPg%2biIh%2biXnemWo%2bi4qeihl%2bWFseWJteihjOWLleOAjeW%2bteS7tuewoeeroCjmoLjlrprniYgpLmRvY3g%3d",
+        "quote": "銀獎1名，獎金新臺幣5萬元，獎座1座。"
+      },
+      {
+        "url": "https://ws.tycg.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMTExL3JlbGZpbGUvMTI3MTkvMTkwOTAwMC83ZDk1MmM0MC1kYmZkLTRjMTMtOTc5OS1lZDYwMWM3Mjk3ZmEuZG9jeA%3d%3d&n=MjAyN%2bahg%2bWckumWqeWNl%2baWh%2bWMluevgOOAjOWcsOaWueWPg%2biIh%2biXnemWo%2bi4qeihl%2bWFseWJteihjOWLleOAjeW%2bteS7tuewoeeroCjmoLjlrprniYgpLmRvY3g%3d",
+        "quote": "銅獎1名，獎金新臺幣3萬元，獎座1座。"
       },
       {
         "url": "https://ws.tycg.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMTExL3JlbGZpbGUvMTI3MTkvMTkwOTAwMC83ZDk1MmM0MC1kYmZkLTRjMTMtOTc5OS1lZDYwMWM3Mjk3ZmEuZG9jeA%3d%3d&n=MjAyN%2bahg%2bWckumWqeWNl%2baWh%2bWMluevgOOAjOWcsOaWueWPg%2biIh%2biXnemWo%2bi4qeihl%2bWFseWJteihjOWLleOAjeW%2bteS7tuewoeeroCjmoLjlrprniYgpLmRvY3g%3d",
@@ -211,6 +233,10 @@
       {
         "url": "https://ws.tycg.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMTExL3JlbGZpbGUvMTI3MTkvMTkwOTAwMC83ZDk1MmM0MC1kYmZkLTRjMTMtOTc5OS1lZDYwMWM3Mjk3ZmEuZG9jeA%3d%3d&n=MjAyN%2bahg%2bWckumWqeWNl%2baWh%2bWMluevgOOAjOWcsOaWueWPg%2biIh%2biXnemWo%2bi4qeihl%2bWFseWJteihjOWLleOAjeW%2bteS7tuewoeeroCjmoLjlrprniYgpLmRvY3g%3d",
         "quote": "藝閣製作1名，獎金新臺幣1萬元，獎座1座。"
+      },
+      {
+        "url": "https://ws.tycg.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMTExL3JlbGZpbGUvMTI3MTkvMTkwOTAwMC83ZDk1MmM0MC1kYmZkLTRjMTMtOTc5OS1lZDYwMWM3Mjk3ZmEuZG9jeA%3d%3d&n=MjAyN%2bahg%2bWckumWqeWNl%2baWh%2bWMluevgOOAjOWcsOaWueWPg%2biIh%2biXnemWo%2bi4qeihl%2bWFseWJteihjOWLleOAjeW%2bteS7tuewoeeroCjmoLjlrprniYgpLmRvY3g%3d",
+        "quote": "踩街及定點表演1名，獎金新臺幣1萬元，獎座1座。"
       },
       {
         "url": "https://ws.tycg.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMTExL3JlbGZpbGUvMTI3MTkvMTkwOTAwMC83ZDk1MmM0MC1kYmZkLTRjMTMtOTc5OS1lZDYwMWM3Mjk3ZmEuZG9jeA%3d%3d&n=MjAyN%2bahg%2bWckumWqeWNl%2baWh%2bWMluevgOOAjOWcsOaWueWPg%2biIh%2biXnemWo%2bi4qeihl%2bWFseWJteihjOWLleOAjeW%2bteS7tuewoeeroCjmoLjlrprniYgpLmRvY3g%3d",
@@ -239,20 +265,24 @@
     ]
   },
   "links": {
-    "official": "https://culture.tycg.gov.tw/News_Content.aspx?n=8812&s=1909000",
+    "official": null,
     "rules": [
       {
-        "title": "徵件簡章（docx）",
-        "url": "https://ws.tycg.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMTExL3JlbGZpbGUvMTI3MTkvMTkwOTAwMC83ZDk1MmM0MC1kYmZkLTRjMTMtOTc5OS1lZDYwMWM3Mjk3ZmEuZG9jeA%3d%3d&n=MjAyN%2bahg%2bWckumWqeWNl%2baWh%2bWMluevgOOAjOWcsOaWueWPg%2biIh%2biXnemWo%2bi4qeihl%2bWFseWJteihjOWLleOAjeW%2bteS7tuewoeeroCjmoLjlrprniYgpLmRvY3g%3d"
+        "title": "徵件簡章（PDF，核定版）",
+        "url": "https://ws.tycg.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMTExL3JlbGZpbGUvMTI3MTkvMTkwOTAwMC83ZDk1MmM0MC1kYmZkLTRjMTMtOTc5OS1lZDYwMWM3Mjk3ZmEucGRm&n=MjAyN%2bahg%2bWckumWqeWNl%2baWh%2bWMluevgOOAjOWcsOaWueWPg%2biIh%2biXnemWo%2bi4qeihl%2bWFseWJteihjOWLleOAjeW%2bteS7tuewoeeroCjmoLjlrprniYgpLnBkZg%3d%3d"
       },
       {
-        "title": "徵件簡章（PDF）",
-        "url": "https://ws.tycg.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMTExL3JlbGZpbGUvMTI3MTkvMTkwOTAwMC83ZDk1MmM0MC1kYmZkLTRjMTMtOTc5OS1lZDYwMWM3Mjk3ZmEucGRm&n=MjAyN%2bahg%2bWckumWqeWNl%2baWh%2bWMluevgOOAjOWcsOaWueWPg%2biIh%2biXnemWo%2bi4qeihl%2bWFseWJteihjOWLleOAjeW%2bteS7tuewoeeroCjmoLjlrprniYgpLnBkZg%3d%3d"
+        "title": "徵件簡章（Word，核定版）",
+        "url": "https://ws.tycg.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMTExL3JlbGZpbGUvMTI3MTkvMTkwOTAwMC83ZDk1MmM0MC1kYmZkLTRjMTMtOTc5OS1lZDYwMWM3Mjk3ZmEuZG9jeA%3d%3d&n=MjAyN%2bahg%2bWckumWqeWNl%2baWh%2bWMluevgOOAjOWcsOaWueWPg%2biIh%2biXnemWo%2bi4qeihl%2bWFseWJteihjOWLleOAjeW%2bteS7tuewoeeroCjmoLjlrprniYgpLmRvY3g%3d"
       }
     ],
     "registration": "https://reurl.cc/k9bKnr"
   },
   "found_via": [
+    {
+      "name": "ws.tycg.gov.tw",
+      "url": "https://ws.tycg.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMTExL3JlbGZpbGUvMTI3MTkvMTkwOTAwMC83ZDk1MmM0MC1kYmZkLTRjMTMtOTc5OS1lZDYwMWM3Mjk3ZmEucGRm&n=MjAyN%2bahg%2bWckumWqeWNl%2baWh%2bWMluevgOOAjOWcsOaWueWPg%2biIh%2biXnemWo%2bi4qeihl%2bWFseWJteihjOWLleOAjeW%2bteS7tuewoeeroCjmoLjlrprniYgpLnBkZg%3d%3d"
+    },
     {
       "name": "ws.tycg.gov.tw",
       "url": "https://ws.tycg.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMTExL3JlbGZpbGUvMTI3MTkvMTkwOTAwMC83ZDk1MmM0MC1kYmZkLTRjMTMtOTc5OS1lZDYwMWM3Mjk3ZmEuZG9jeA%3d%3d&n=MjAyN%2bahg%2bWckumWqeWNl%2baWh%2bWMluevgOOAjOWcsOaWueWPg%2biIh%2biXnemWo%2bi4qeihl%2bWFseWJteihjOWLleOAjeW%2bteS7tuewoeeroCjmoLjlrprniYgpLmRvY3g%3d"
@@ -271,18 +301,20 @@
     }
   ],
   "verification": {
-    "last_verified": "2026-12-07",
-    "method": "disputed",
-    "unread": [],
-    "note": "兩次讀取的關鍵事實不一致：推薦：none 對 school",
+    "last_verified": "2026-12-15",
+    "method": "single",
+    "unread": [
+      "線上報名表單"
+    ],
+    "note": "第二次讀取沒有確認：推薦",
     "readers": [
       "claude-opus-5-5",
       "claude-opus-5-5"
     ]
   },
   "first_seen": "2026-11-24",
-  "updated": "2026-12-07",
-  "level": "unverified",
-  "url": null,
-  "markdown": null
+  "updated": "2026-12-15",
+  "level": "checked",
+  "url": "https://yuanaruru.com/tw-hs-contests/contests/2026-taoyuan-yige-parade/",
+  "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2026-taoyuan-yige-parade.md"
 }

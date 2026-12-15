@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "id": "2027-nobel-master-invention-expo",
-  "title": "2027諾貝爾大師國際發明展",
+  "title": "2027 諾貝爾大師國際發明展",
   "edition": "2027",
-  "summary": "學生、個人、企業與研發團隊以近年完成的原創發明作品參展，依組別接受評審角逐獎牌。",
+  "summary": "國中小、高中職、大專以上及企業機構分三組，以近年完成的原創發明作品參展評審。",
   "organizers": [
     {
       "name": "諾貝爾國際發明協會",
@@ -83,10 +83,6 @@
     "evidence": [
       {
         "url": "https://www.nobelinvention.com/files/2027-nobel-exhibitor-manual.pdf",
-        "quote": "1、國中小組:國小、國中學生。"
-      },
-      {
-        "url": "https://www.nobelinvention.com/files/2027-nobel-exhibitor-manual.pdf",
         "quote": "2、高中組:高中、高職學生。"
       },
       {
@@ -94,24 +90,24 @@
         "quote": "3、大專以上及企業機構組:大專院校以上學生、社會人士、企業及研究機構。"
       },
       {
-        "url": "https://www.nobelinvention.com/files/2027-nobel-exhibitor-manual.pdf",
-        "quote": "本屆分為三組，依參展者身分認定，各組分開評審"
+        "url": "https://www.nobelinvention.com/awards.html",
+        "quote": "本屆共分三組，依參展者身分認定，各組分開評審，並各設 1～2 名大會特別大獎（實際名額由大會決定）。"
       },
       {
-        "url": "https://www.nobelinvention.com/files/2027-nobel-exhibitor-manual.pdf",
-        "quote": "參展對象：全球各國家/地區之學生(國小、國中、高中、大專院校以上)、企業、個人或研發團隊均可報名"
+        "url": "https://www.nobelinvention.com/awards.html",
+        "quote": "作品須為近 2 年內完成，發明人以 7 人為上限"
       },
       {
-        "url": "https://www.nobelinvention.com/files/2027-nobel-exhibitor-manual.pdf",
-        "quote": "1、限學生團隊、各級學校及教師指導之創新作品報名。"
+        "url": "https://www.nobelinvention.com/awards.html",
+        "quote": "學生團隊、學校或教師指導之創新作品"
       },
       {
-        "url": "https://www.nobelinvention.com/files/2027-nobel-exhibitor-manual.pdf",
-        "quote": "3、每件作品之發明人以7人為上限。"
+        "url": "https://www.nobelinvention.com/",
+        "quote": "對象Open to全球企業、個人、研發與學生團隊（每件作品發明人 ≤ 7 位，現場代表 2–3 人）"
       },
       {
         "url": "https://www.pshs.ntct.edu.tw/ischool/news/attached/34189/SCAN20261127103347.pdf",
-        "quote": "有意報名之學生、家長及指導教師，可至網站查詢活動內容、參賽資格及報名資訊，並依網站公告辦理。"
+        "quote": "有意報名之學生、家長及指導教師，可至網站查詢活動內容、參賽資格及報名資訊"
       }
     ]
   },
@@ -125,14 +121,18 @@
       "basis": "quote",
       "evidence": [
         {
-          "url": "https://www.nobelinvention.com/awards.html#rules",
+          "url": "https://www.nobelinvention.com/awards.html",
           "quote": "報名至 2027/2/15 18:00，額滿提前截止。"
+        },
+        {
+          "url": "https://www.nobelinvention.com/news.html#news-schekman-gz",
+          "quote": "報名截止Deadline臺灣時間 2027年2月15日 18:00（額滿提前截止）"
         }
       ]
     },
     {
       "kind": "other",
-      "label": "佈展",
+      "label": "布展",
       "date": "2027-03-08",
       "time": "14:30",
       "original": "2027年3月8日 14:30~17:00",
@@ -140,21 +140,11 @@
       "evidence": [
         {
           "url": "https://www.nobelinvention.com/files/2027-nobel-exhibitor-manual.pdf",
-          "quote": "布展作業2027年3月8日 14:30~17:00參展者進場佈置"
-        }
-      ]
-    },
-    {
-      "kind": "other",
-      "label": "展出開始（展期至 3 月 11 日）",
-      "date": "2027-03-09",
-      "time": null,
-      "original": "2027年3月9日~3月11日",
-      "basis": "quote",
-      "evidence": [
+          "quote": "2027年3月8日 14:30~17:00"
+        },
         {
-          "url": "https://www.nobelinvention.com/files/2027-nobel-exhibitor-manual.pdf",
-          "quote": "展出日期2027年3月9日~3月11日"
+          "url": "https://www.nobelinvention.com/news.html#news-schekman-gz",
+          "quote": "展出日期Dates2027年3月9日–3月11日（3月8日佈展）"
         }
       ]
     },
@@ -163,12 +153,12 @@
       "label": "現場評審",
       "date": "2027-03-09",
       "time": "10:30",
-      "original": "2027年3月9日 10:30~17:00",
+      "original": "2027.03.09 · 10:30–17:00",
       "basis": "quote",
       "evidence": [
         {
-          "url": "https://www.nobelinvention.com/files/2027-nobel-exhibitor-manual.pdf",
-          "quote": "評審作業2027年3月9日 10:30~17:00"
+          "url": "https://www.nobelinvention.com/",
+          "quote": "現場評審On-site judging2027.03.09 · 10:30–17:00"
         }
       ]
     },
@@ -188,28 +178,28 @@
     },
     {
       "kind": "other",
-      "label": "頒獎典禮（與閉幕典禮同時舉行）",
+      "label": "頒獎典禮暨閉幕",
       "date": "2027-03-11",
       "time": "09:00",
-      "original": "2027年3月11日 9:00~12:00",
+      "original": "2027年3月11日 9:00–12:00",
       "basis": "quote",
       "evidence": [
         {
-          "url": "https://www.nobelinvention.com/files/2027-nobel-exhibitor-manual.pdf",
-          "quote": "頒獎典禮2027年3月11日 9:00~12:00閉幕典禮同步舉行"
+          "url": "https://www.nobelinvention.com/news.html#news-schekman-gz",
+          "quote": "頒獎典禮Ceremony2027年3月11日 9:00–12:00"
         }
       ]
     }
   ],
   "deliverables": [
     {
-      "stage": "線上報名",
-      "what": "填寫組別、專利資訊、發明人名單與作品簡介，並上傳專利證書影本、作品照片、授權文件；每件作品單獨建檔",
+      "stage": "報名",
+      "what": "每件作品一份報名資料：作品簡介、發明人名單、專利資訊與證明（學生組可選附）、作品照片",
       "how": "online"
     },
     {
-      "stage": "展出與現場評審",
-      "what": "攜帶展品到場實體展出並接受現場評審，說明資料限中文或英文；單人展示攤位須自備海報",
+      "stage": "展出與評審",
+      "what": "實體作品於展位展出並現場說明，或委託大會代展",
       "how": "onsite"
     }
   ],
@@ -219,35 +209,39 @@
     "basis": "quote",
     "evidence": [
       {
-        "url": "https://www.nobelinvention.com/files/2027-nobel-exhibitor-manual.pdf",
-        "quote": "參展方式：本屆展會僅採實體展出形式，發明人須攜帶展品至現場參展"
-      },
-      {
-        "url": "https://www.nobelinvention.com/files/2027-nobel-exhibitor-manual.pdf",
-        "quote": "展會現場出席代表以每件作品2~3人為限，不得超過(發明人7位者亦同)。"
-      },
-      {
-        "url": "https://www.nobelinvention.com/awards.html#rules",
+        "url": "https://www.nobelinvention.com/awards.html",
         "quote": "形式FORMAT僅實體展出，須攜展品到場，或委託大會代展"
       },
       {
-        "url": "https://www.nobelinvention.com/awards.html#rules",
+        "url": "https://www.nobelinvention.com/files/2027-nobel-exhibitor-manual.pdf",
+        "quote": "2、展期間不得提前撤展，須全程參與展出至閉幕。"
+      },
+      {
+        "url": "https://www.nobelinvention.com/awards.html",
         "quote": "新竹縣體育館（竹北巨蛋） · 新竹縣竹北市福興東路一段197號"
       }
     ]
   },
   "fee": {
     "value": "required",
-    "amount": "單人展示攤位 NT$26,000、標準展示攤位 NT$52,000（各含 1 件作品；標準展位加購每件 NT$10,000，諾貝爾大道升級展位 NT$58,000），三組適用",
+    "amount": "每一展位含 1 件作品：單人展示攤位 NT$26,000；標準展示攤位 NT$52,000（諾貝爾大道升級展位 NT$58,000），標準展位每加購 1 件作品 NT$10,000",
     "basis": "quote",
     "evidence": [
       {
-        "url": "https://www.nobelinvention.com/news.html#news-schekman-gz",
-        "quote": "單人展示攤位 NT$26,000／標準展示攤位 NT$52,000，每一展位含 1 件作品；標準展位加購每件 NT$10,000。"
+        "url": "https://www.nobelinvention.com/fees.html",
+        "quote": "單人展示攤位Single display boothNT$26,000 · 不可加購"
       },
       {
-        "url": "https://www.nobelinvention.com/news.html#news-schekman-gz",
-        "quote": "升級費用為 NT$6,000（US$200／RMB 1,300），即每個展位 NT$58,000。"
+        "url": "https://www.nobelinvention.com/fees.html",
+        "quote": "標準展示攤位Standard boothNT$52,000 · 可加購"
+      },
+      {
+        "url": "https://www.nobelinvention.com/fees.html",
+        "quote": "諾貝爾大道Nobel Avenue升級展位 3 × 3 mUpgrade booth 3 × 3 mNT$58,000"
+      },
+      {
+        "url": "https://www.nobelinvention.com/fees.html",
+        "quote": "可加購作品。每加購 1 件 NT$10,000，最多展出 3 件（含費用內 1 件）。"
       },
       {
         "url": "https://www.nobelinvention.com/fees.html",
@@ -260,32 +254,32 @@
     ]
   },
   "prizes": {
-    "text": "三組分開評審：大會特別大獎各組 1～2 名，由諾貝爾獎得主頒發；達各級評分門檻者頒金、銀、銅牌獎獎牌及證書；另有國際特別獎、青少年創新獎（國中小組與高中組）、優秀組織獎（單一單位 10 件以上）及優秀輔導教師獎（指導金獎作品之教師）。",
+    "text": "各組大會特別大獎 1～2 名（由諾貝爾獎得主頒發）；國際特別獎；青少年創新獎（自國中小組與高中組提名）；作品達評分門檻者頒金、銀、銅牌獎獎牌及證書；優秀組織獎（單一單位組團 10 件以上）；優秀輔導教師獎（指導作品獲金獎之教師）。",
     "basis": "quote",
     "evidence": [
       {
-        "url": "https://www.nobelinvention.com/awards.html#rules",
+        "url": "https://www.nobelinvention.com/awards.html",
         "quote": "三組各設 1～2 名（實際名額由大會決定）。由評審團自各組遴選最具創新性、技術價值與國際潛力之作品，並由諾貝爾獎得主親自頒發。"
+      },
+      {
+        "url": "https://www.nobelinvention.com/awards.html",
+        "quote": "由各國合作發明組織頒予表現特優之作品。"
+      },
+      {
+        "url": "https://www.nobelinvention.com/awards.html",
+        "quote": "評審團自國中小組與高中組提名最具創新潛力之作品。"
       },
       {
         "url": "https://www.nobelinvention.com/files/2027-nobel-exhibitor-manual.pdf",
         "quote": "參展作品經評審達各級評分門檻者，分別頒發金、銀、銅獎獎牌及獲獎證書各乙紙。"
       },
       {
-        "url": "https://www.nobelinvention.com/files/2027-nobel-exhibitor-manual.pdf",
-        "quote": "由各國組織頒予表現特優之作品，企業、個人、學生均具參評資格。"
+        "url": "https://www.nobelinvention.com/awards.html",
+        "quote": "單一單位組團參展達 10 件以上"
       },
       {
-        "url": "https://www.nobelinvention.com/awards.html#rules",
-        "quote": "評審團自國中小組與高中組提名最具創新潛力之作品。"
-      },
-      {
-        "url": "https://www.nobelinvention.com/files/2027-nobel-exhibitor-manual.pdf",
-        "quote": "單一單位組團參展作品達 10 件（含）以上者，頒發優秀組織獎證書乙紙。"
-      },
-      {
-        "url": "https://www.nobelinvention.com/files/2027-nobel-exhibitor-manual.pdf",
-        "quote": "指導作品榮獲金獎之輔導教師，頒發優秀輔導教師證書乙紙，於會後統一核發。"
+        "url": "https://www.nobelinvention.com/awards.html",
+        "quote": "指導作品獲金獎之教師，會後核發證書"
       }
     ]
   },
@@ -294,13 +288,16 @@
     "basis": "absent",
     "evidence": [
       {
-        "url": "https://www.nobelinvention.com/files/2027-nobel-exhibitor-manual.pdf"
-      },
-      {
-        "url": "https://www.nobelinvention.com/awards.html#rules"
+        "url": "https://www.nobelinvention.com/awards.html"
       },
       {
         "url": "https://www.nobelinvention.com/fees.html"
+      },
+      {
+        "url": "https://www.nobelinvention.com/files/2027-nobel-exhibitor-manual.pdf"
+      },
+      {
+        "url": "https://www.nobelinvention.com/register.html"
       }
     ]
   },
@@ -317,6 +314,10 @@
   "found_via": [
     {
       "name": "www.nobelinvention.com",
+      "url": "https://www.nobelinvention.com/awards.html"
+    },
+    {
+      "name": "www.nobelinvention.com",
       "url": "https://www.nobelinvention.com/"
     },
     {
@@ -329,9 +330,13 @@
     }
   ],
   "verification": {
-    "last_verified": "2026-12-14",
+    "last_verified": "2026-12-15",
     "method": "dual",
-    "unread": [],
+    "unread": [
+      "線上報名指南（PDF）",
+      "參展契約書",
+      "大會公告之退費標準"
+    ],
     "note": null,
     "readers": [
       "claude-opus-5-5",
@@ -339,8 +344,8 @@
     ]
   },
   "first_seen": "2026-11-30",
-  "updated": "2026-12-09",
-  "conflict": "協會公文附件海報寫佈展為 3 月 8 日 14:00 起，參展手冊與「參展與獎項」頁寫 14:30–17:00。參展手冊寫發明人須攜帶展品至現場參展，「參展與獎項」頁則另列可委託大會代展。",
+  "updated": "2026-12-15",
+  "conflict": "諾貝爾國際發明協會函所附海報寫布展為 3.8（週一）14:00 起，官網參展與獎項頁與 2027 參展手冊寫 3 月 8 日 14:30–17:00。2027 參展手冊寫報名繳費後非因大會因素無法參展者已繳費用概不退還，官網展位與費用頁寫依大會公告之退費標準辦理並扣除已發生費用。",
   "level": "verified",
   "url": "https://yuanaruru.com/tw-hs-contests/contests/2027-nobel-master-invention-expo/",
   "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2027-nobel-master-invention-expo.md"

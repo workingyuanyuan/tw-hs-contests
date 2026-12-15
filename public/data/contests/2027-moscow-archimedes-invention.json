@@ -3,7 +3,7 @@
   "id": "2027-moscow-archimedes-invention",
   "title": "2027第三十屆俄羅斯莫斯科阿基米德國際發明展",
   "edition": "第三十屆",
-  "summary": "發明人以發明作品報名參加莫斯科阿基米德國際發明展，由大會評審團評鑑後頒發獎牌。",
+  "summary": "發明人以發明作品參加莫斯科阿基米德國際發明展，由大會評審團評鑑後頒發獎牌。",
   "organizers": [
     {
       "name": "中華創新發明學會",
@@ -20,13 +20,10 @@
   ],
   "categories": [
     "工程與製造",
-    "設計"
+    "自然科學"
   ],
   "eligibility": {
-    "levels": [
-      "高中",
-      "社會人士"
-    ],
+    "levels": [],
     "division": "unknown",
     "regions": [
       "全國"
@@ -42,16 +39,8 @@
         "quote": "報名至2月03(三)止，敬邀各界參加。"
       },
       {
-        "url": "https://www.csghs.tp.edu.tw/news/%e8%bd%89%e7%9f%a5%e4%b8%ad%e8%8f%af%e5%89%b5%e6%96%b0%e7%99%bc%e6%98%8e%e5%ad%b8%e6%9c%83%ef%bc%8c%e3%80%8c2027%e7%ac%ac%e4%b8%89%e5%8d%81%e5%b1%86%e4%bf%84%e7%be%85%e6%96%af%e9%98%bf%e5%9f%ba/",
-        "quote": "最新消息, 學生專區"
-      },
-      {
         "url": "https://www.innosociety.org/m/404-1649-120854.php?Lang=zh-tw",
-        "quote": "請下載中英文報名表及摘要,填寫後回傳"
-      },
-      {
-        "url": "https://cdn.bountyhunter.co/file-presign/85e83e1e-3a21-409c-8535-15f0dbb87a6e.docx?dl=6.%E5%8F%83%E5%B1%95%E5%90%8C%E6%84%8F%E6%9B%B8(%E7%B0%BD%E5%90%8D%E5%BE%8C%E5%9B%9E%E5%82%B3).docx",
-        "quote": "所有參賽者姓名："
+        "quote": "請先E-mail報名表，送出報名表後一星期內將參展(賽)同意書及匯款收據拍照或掃描傳至"
       },
       {
         "url": "https://cdn.bountyhunter.co/file-presign/85e83e1e-3a21-409c-8535-15f0dbb87a6e.docx?dl=6.%E5%8F%83%E5%B1%95%E5%90%8C%E6%84%8F%E6%9B%B8(%E7%B0%BD%E5%90%8D%E5%BE%8C%E5%9B%9E%E5%82%B3).docx",
@@ -65,21 +54,25 @@
       "label": "報名截止（報名表及中英文摘要）",
       "date": "2027-02-03",
       "time": null,
-      "original": "2027年2月03日（三）前",
+      "original": "即日起至2027年2月03日（三）前截止",
       "basis": "quote",
       "evidence": [
         {
           "url": "https://www.innosociety.org/m/404-1649-120854.php?Lang=zh-tw",
-          "quote": "報名日期：即日起至2027年2月03日（三）前截止"
+          "quote": "報名日期：即日起至2027年2月03日（三）前截止(因逢農曆春節，可先填報名表,海報及影片於年後2/19補齊)"
+        },
+        {
+          "url": "https://www.innosociety.org/bin/downloadfile.php?file=WVhSMFlXTm9Memc1TDNCMFlWODVPVEUyWHpZMU9EazBNVGRmT1RNMk1EUXVjR1Jt&fname=KLRPVXOPHCOPHCOPIHSTHC5515VTCDB1JDVTUWEH35YXTWCHSXFDEDCHKLIHCDEDHD01CHOPKLOPZXB5B1MLGDOP45VTCDVXSXJHSXFHMLOP45QLRLIH40B5KLIHDDSXGHRPHD45HDZXFHA5B1EDHDQPA5OP4550HD01ZX4545QPGD55SXRPRLOLB1MLDG50HDJHEDCHJDA5GHQLRLMLKOVX",
+          "quote": "五、 報名日期：即日起至2027 年2 月3 日（三）前截止"
         }
       ]
     },
     {
       "kind": "submission_deadline",
-      "label": "海報、影片及補件資料繳交截止",
+      "label": "海報及影片補齊截止",
       "date": "2027-02-19",
       "time": null,
-      "original": "2027 年2 月19 日（五）前",
+      "original": "2027 年2 月19 日（五）前繳齊",
       "basis": "quote",
       "evidence": [
         {
@@ -90,19 +83,15 @@
     },
     {
       "kind": "final_event",
-      "label": "發明展開幕，大會評審團於 3 月 16 日至 18 日展期間評鑑",
+      "label": "莫斯科展覽及大會評鑑（3 月 16 日至 18 日）",
       "date": "2027-03-16",
       "time": null,
-      "original": "2027年3月16日（二）～18日（四）",
+      "original": "2027年3月16日（二）～18日（四），共三天",
       "basis": "quote",
       "evidence": [
         {
           "url": "https://www.innosociety.org/m/404-1649-120854.php?Lang=zh-tw",
           "quote": "展覽日期：2027年3月16日（二）～18日（四），共三天"
-        },
-        {
-          "url": "https://www.innosociety.org/m/404-1649-120854.php?Lang=zh-tw",
-          "quote": "大會評審團於參展期間進行評鑑"
         }
       ]
     }
@@ -110,44 +99,38 @@
   "deliverables": [
     {
       "stage": "報名",
-      "what": "中英文報名表及摘要（Word 檔）",
-      "how": "online"
-    },
-    {
-      "stage": "報名",
-      "what": "英文作品海報 PDF 檔（70cm x 90cm，解析度 200dpi 以上）",
-      "how": "online"
-    },
-    {
-      "stage": "報名",
-      "what": "作品照片 2 張",
-      "how": "online"
-    },
-    {
-      "stage": "報名",
-      "what": "英文作品介紹影片或簡報（約 2 分鐘，mp4 格式）",
+      "what": "中英文報名表及摘要（word）、作品照片 2 張，以 E-mail 寄送",
       "how": "online"
     },
     {
       "stage": "送出報名表後一星期內",
-      "what": "簽名的參展(賽)同意書及匯款收據，拍照或掃描",
+      "what": "簽名的參展同意書及匯款收據（拍照或掃描）",
+      "how": "online"
+    },
+    {
+      "stage": "2 月 19 日前補齊",
+      "what": "英文作品海報 PDF（70 cm x 90 cm，200dpi 以上）、英文作品介紹影片或簡報（約 2 分鐘，mp4）",
       "how": "online"
     }
   ],
   "attendance": {
-    "value": "all",
-    "where": "莫斯科 Amber Plaza 展覽中心，海外人士線上參加",
+    "value": "none",
+    "where": null,
     "basis": "quote",
     "evidence": [
       {
         "url": "https://www.innosociety.org/m/404-1649-120854.php?Lang=zh-tw",
         "quote": "展覽地點：莫斯科 Amber Plaza 展覽中心 ( 海外人士線上參加)"
+      },
+      {
+        "url": "https://www.innosociety.org/m/404-1649-120854.php?Lang=zh-tw",
+        "quote": "3.請提供 作品介紹影片或簡報（英文，約2分鐘）提供評審參考。"
       }
     ]
   },
   "fee": {
     "value": "required",
-    "amount": "NT 45,000 / 每件參展作品",
+    "amount": "NT 45,000／每件參展作品",
     "basis": "quote",
     "evidence": [
       {
@@ -157,7 +140,7 @@
     ]
   },
   "prizes": {
-    "text": "大會評審團依評鑑等級頒發金牌、銀牌、銅牌等獎項。",
+    "text": "大會評審團於參展期間評鑑，優異者依評鑑等級頒發金牌、銀牌、銅牌等獎項。",
     "basis": "quote",
     "evidence": [
       {
@@ -182,13 +165,17 @@
     "official": "https://www.innosociety.org/m/404-1649-120854.php?Lang=zh-tw",
     "rules": [
       {
-        "title": "2027莫斯科阿基米德-參展辦法",
+        "title": "2027莫斯科阿基米德-參展辦法（PDF）",
         "url": "https://www.innosociety.org/bin/downloadfile.php?file=WVhSMFlXTm9Memc1TDNCMFlWODVPVEUyWHpZMU9EazBNVGRmT1RNMk1EUXVjR1Jt&fname=KLRPVXOPHCOPHCOPIHSTHC5515VTCDB1JDVTUWEH35YXTWCHSXFDEDCHKLIHCDEDHD01CHOPKLOPZXB5B1MLGDOP45VTCDVXSXJHSXFHMLOP45QLRLIH40B5KLIHDDSXGHRPHD45HDZXFHA5B1EDHDQPA5OP4550HD01ZX4545QPGD55SXRPRLOLB1MLDG50HDJHEDCHJDA5GHQLRLMLKOVX"
       }
     ],
     "registration": null
   },
   "found_via": [
+    {
+      "name": "www.innosociety.org",
+      "url": "https://www.innosociety.org/bin/downloadfile.php?file=WVhSMFlXTm9Memc1TDNCMFlWODVPVEUyWHpZMU9EazBNVGRmT1RNMk1EUXVjR1Jt&fname=KLRPVXOPHCOPHCOPIHSTHC5515VTCDB1JDVTUWEH35YXTWCHSXFDEDCHKLIHCDEDHD01CHOPKLOPZXB5B1MLGDOP45VTCDVXSXJHSXFHMLOP45QLRLIH40B5KLIHDDSXGHRPHD45HDZXFHA5B1EDHDQPA5OP4550HD01ZX4545QPGD55SXRPRLOLB1MLDG50HDJHEDCHJDA5GHQLRLMLKOVX"
+    },
     {
       "name": "cdn.bountyhunter.co",
       "url": "https://cdn.bountyhunter.co/file-presign/85e83e1e-3a21-409c-8535-15f0dbb87a6e.docx?dl=6.%E5%8F%83%E5%B1%95%E5%90%8C%E6%84%8F%E6%9B%B8(%E7%B0%BD%E5%90%8D%E5%BE%8C%E5%9B%9E%E5%82%B3).docx"
@@ -203,24 +190,23 @@
     }
   ],
   "verification": {
-    "last_verified": "2026-12-14",
-    "method": "single",
+    "last_verified": "2026-12-15",
+    "method": "dual",
     "unread": [
       "2.2027莫斯科阿基米德-中文報名表.doc",
       "3.2027莫斯科阿基米德-英文報名表.doc",
       "4.2027莫斯科阿基米德-摘要說明.doc",
       "5.2027莫斯科阿基米德-海報尺寸70x90cm.pptx"
     ],
-    "note": "第二次讀取沒有確認：參賽對象",
+    "note": null,
     "readers": [
       "claude-opus-5-5",
       "claude-opus-5-5"
     ]
   },
   "first_seen": "2026-12-02",
-  "updated": "2026-12-07",
-  "conflict": "中華創新發明學會網站的活動頁寫本展名列經濟部智慧財產局115年著名國際發明展，同一網站下載的參展辦法 PDF 寫114年。",
-  "level": "checked",
+  "updated": "2026-12-15",
+  "level": "verified",
   "url": "https://yuanaruru.com/tw-hs-contests/contests/2027-moscow-archimedes-invention/",
   "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2027-moscow-archimedes-invention.md"
 }

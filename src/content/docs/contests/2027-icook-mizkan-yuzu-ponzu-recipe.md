@@ -3,7 +3,7 @@ title: "味滋康鮮藏柚子醋，冷拌熱烹都對味"
 description: "台澎金馬居民以味滋康鮮藏果香柚子醋醬汁入菜，創作圖文食譜投稿參加評選。"
 appliesTo: "2026–2027 這一屆"
 caveat: "高中職學生與大專生或社會人士同組評比。"
-lastVerified: 2026-12-14
+lastVerified: 2026-12-15
 kind: "contest"
 deadline: "2027-01-07"
 sources:

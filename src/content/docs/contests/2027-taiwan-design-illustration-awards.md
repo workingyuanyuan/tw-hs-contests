@@ -3,7 +3,7 @@ title: "2027 第一屆台灣設計與插畫競賽展"
 description: "個人或團隊以台灣形象與地標為題，繳交產品、文創、海報視覺設計、AI 創意或兒童插畫作品。"
 appliesTo: "2027（第一屆） 這一屆"
 caveat: "高中職學生與大專生或社會人士同組評比。"
-lastVerified: 2026-12-14
+lastVerified: 2026-12-15
 kind: "contest"
 deadline: "2027-01-31"
 sources:

@@ -476,8 +476,8 @@
   "attempts": 1,
   "record": "2026-nkut-innovative-marketing",
   "note": "single, checked",
-  "change": "110265739ceef8ea",
-  "tried": "2026-12-14"
+  "change": "ffa86b309653e0d6",
+  "tried": "2026-12-15"
  },
  {
   "key": "c0015",
@@ -6348,14 +6348,14 @@
   "deadline": null,
   "urls": [
    {
-    "url": "https://thmr.wda.gov.tw/News_Content.aspx?n=1A79903405D714E4&sms=6789F97D2E2677C3&s=8C6D8177B491C6BE",
+    "url": "https://ws.wda.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMzA5L3JlbGZpbGUvOTI1My8xOTY0ODcvYjQyYmJiNmEtMmFkNi00M2Q4LThlMWYtMzU2ODA3N2Y5ZjgyLnBkZg%3d%3d&n=56ysNTflsYbliIbljYDnq7bos73nsKHnq6Ao5YWs5ZGKKS5wZGY%3d",
     "role": "rules",
     "name": ""
    },
    {
-    "url": "https://ws.wda.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMzA5L3JlbGZpbGUvOTI1My8xOTY0ODcvYjQyYmJiNmEtMmFkNi00M2Q4LThlMWYtMzU2ODA3N2Y5ZjgyLnBkZg%3d%3d&n=56ysNTflsYbliIbljYDnq7bos73nsKHnq6Ao5YWs5ZGKKS5wZGY%3d",
-    "role": "rules",
-    "name": ""
+    "url": "https://thmr.wda.gov.tw/News_Content.aspx?n=1A79903405D714E4&sms=6789F97D2E2677C3&s=8C6D8177B491C6BE",
+    "role": "announcement",
+    "name": "thmr.wda.gov.tw"
    },
    {
     "url": "https://thmr.wda.gov.tw/News_Content.aspx?n=DE4C0FE1DE37E6E0&sms=6A5E82A16F18A41D&s=298789631B124AAA",
@@ -6380,8 +6380,8 @@
   "attempts": 1,
   "record": "2026-national-skills-north",
   "note": "single, checked",
-  "tried": "2026-12-14",
-  "change": "ddbc6dab10be4209"
+  "tried": "2026-12-15",
+  "change": "07b283f3bf2770bd"
  },
  {
   "key": "c0198",
@@ -8407,6 +8407,31 @@
   "deadline": null,
   "urls": [
    {
+    "url": "https://forms.gle/HnDJeEjY8zKDGKAQA",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://ioltw.github.io/zh",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://www.fg.tp.edu.tw/view-doc/11/2027年國際語言學奧林匹亞競賽臺灣代表隊選拔賽複賽之學校推薦辦法.pdf",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://www.fg.tp.edu.tw/view-doc/11/TOL 2027_國際語言學奧林匹亞競賽臺灣國手選拔賽說明簡章.pdf",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/28337/%E5%85%AC%E6%96%87.pdf",
+    "role": "rules",
+    "name": ""
+   },
+   {
     "url": "https://www.fg.tp.edu.tw/news/2027%e5%b9%b4%e5%ba%a6%e5%9c%8b%e9%9a%9b%e8%aa%9e%e8%a8%80%e5%ad%b8%e5%a5%a7%e6%9e%97%e5%8c%b9%e4%ba%9e%e7%ab%b6%e8%b3%bd%e8%87%ba%e7%81%a3%e4%bb%a3%e8%a1%a8%e9%9a%8a%e9%81%b8%e6%8b%94%e8%b3%bd/",
     "role": "announcement",
     "name": "北一女中 最新消息"
@@ -8459,11 +8484,12 @@
   "attempts": 1,
   "record": "2027-iol-taiwan-selection",
   "note": "single, checked",
-  "tried": "2026-11-25",
+  "tried": "2026-12-15",
+  "change": "68e647dcf18641f1",
   "second": {
    "attempts": 1,
-   "tried": "2026-11-25",
-   "note": "dual"
+   "tried": "2026-12-15",
+   "note": "disputed"
   }
  },
  {
@@ -10774,16 +10800,6 @@
   "deadline": null,
   "urls": [
    {
-    "url": "https://ws.wda.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMzMxL3JlbGZpbGUvOTc2Ny8xOTQ5NDMvMTg3MTMyZDMtMDkwYS00NWYxLTk3YTAtYTEyYWE2NWUxYjQ5LnBkZg%3d%3d&n=MTE25bm05bqm5YWo5ZyL5oqA6IO956u26LO95a%2bm5pa96KiI55WrLnBkZg%3d%3d",
-    "role": "rules",
-    "name": ""
-   },
-   {
-    "url": "https://www.wdasec.gov.tw/News_Content.aspx?n=BD34663BD4EC9F4C&sms=535E01AC52EFB5A7&s=F1CB56AB3FF4270F",
-    "role": "rules",
-    "name": ""
-   },
-   {
     "url": "https://www.wdasec.gov.tw/News_Content.aspx?n=F240F6BB01FE46BA&sms=DD855C7DF840A224&s=882902DA0B0ABE68",
     "role": "rules",
     "name": ""
@@ -10792,6 +10808,11 @@
     "url": "https://www.wdasec.gov.tw/cp.aspx?n=22F8F9B0FC303AA3",
     "role": "rules",
     "name": ""
+   },
+   {
+    "url": "https://ws.wda.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMzMxL3JlbGZpbGUvOTc2Ny8xOTQ5NDMvMTg3MTMyZDMtMDkwYS00NWYxLTk3YTAtYTEyYWE2NWUxYjQ5LnBkZg%3d%3d&n=MTE25bm05bqm5YWo5ZyL5oqA6IO956u26LO95a%2bm5pa96KiI55WrLnBkZg%3d%3d",
+    "role": "announcement",
+    "name": "ws.wda.gov.tw"
    },
    {
     "url": "https://ws.wda.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMzMxL3JlbGZpbGUvMTAyNDgvMTk2NTQyLzMxZGJiMDc5LTgyMTAtNGRiYi04MGNkLTMxZjQ4ZGE4YWRmNi5wZGY%3d&n=56ysNTflsYblhajlnIvmioDog73nq7bos73kuK3ljYDliIbljYDmioDog73nq7bos73nsKHnq6AucGRm",
@@ -10831,9 +10852,9 @@
   "attempts": 1,
   "record": "2027-national-skills-competition",
   "note": "single, checked",
-  "tried": "2026-12-14",
+  "tried": "2026-12-15",
   "searched": "2026-11-26",
-  "change": "bf1069f0a06c34bc"
+  "change": "71f68eb4fded72d2"
  },
  {
   "key": "c0323",
@@ -12617,11 +12638,11 @@
   "attempts": 1,
   "record": "2026-ntsec-science-esp",
   "note": "single, checked",
-  "tried": "2026-12-14",
-  "change": "862ad1204652276f",
+  "tried": "2026-12-15",
+  "change": "41a1b3d4fddd70bd",
   "second": {
    "attempts": 1,
-   "tried": "2026-12-14",
+   "tried": "2026-12-15",
    "note": "dual"
   }
  },
@@ -16777,7 +16798,7 @@
   "deadline": null,
   "urls": [
    {
-    "url": "https://sites.google.com/view/gladworldcontest/faq",
+    "url": "https://sites.google.com/view/gladworldcontest/競賽辦法/競賽評選規則",
     "role": "rules",
     "name": ""
    },
@@ -16790,6 +16811,11 @@
     "url": "https://www.nknush.kh.edu.tw/wp-content/uploads/sites/129/2026/06/2.華人資訊語文競技與創意設計大賞.pdf",
     "role": "rules",
     "name": ""
+   },
+   {
+    "url": "https://sites.google.com/view/gladworldcontest/faq",
+    "role": "announcement",
+    "name": "sites.google.com"
    },
    {
     "url": "https://sites.google.com/view/gladworldcontest",
@@ -16849,11 +16875,11 @@
   "attempts": 1,
   "record": "2026-esp-vocabulary-listening-speaking",
   "note": "single, checked",
-  "tried": "2026-12-14",
-  "change": "5f09156ede4501d2",
+  "tried": "2026-12-15",
+  "change": "a952e7e796805701",
   "second": {
    "attempts": 1,
-   "tried": "2026-12-14",
+   "tried": "2026-12-15",
    "note": "dual"
   }
  },
@@ -21945,14 +21971,14 @@
   "deadline": null,
   "urls": [
    {
-    "url": "https://ws.tycg.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMTExL3JlbGZpbGUvMTI3MTkvMTkwOTAwMC83ZDk1MmM0MC1kYmZkLTRjMTMtOTc5OS1lZDYwMWM3Mjk3ZmEuZG9jeA%3d%3d&n=MjAyN%2bahg%2bWckumWqeWNl%2baWh%2bWMluevgOOAjOWcsOaWueWPg%2biIh%2biXnemWo%2bi4qeihl%2bWFseWJteihjOWLleOAjeW%2bteS7tuewoeeroCjmoLjlrprniYgpLmRvY3g%3d",
+    "url": "https://ws.tycg.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMTExL3JlbGZpbGUvMTI3MTkvMTkwOTAwMC83ZDk1MmM0MC1kYmZkLTRjMTMtOTc5OS1lZDYwMWM3Mjk3ZmEucGRm&n=MjAyN%2bahg%2bWckumWqeWNl%2baWh%2bWMluevgOOAjOWcsOaWueWPg%2biIh%2biXnemWo%2bi4qeihl%2bWFseWJteihjOWLleOAjeW%2bteS7tuewoeeroCjmoLjlrprniYgpLnBkZg%3d%3d",
     "role": "rules",
     "name": ""
    },
    {
-    "url": "https://ws.tycg.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMTExL3JlbGZpbGUvMTI3MTkvMTkwOTAwMC83ZDk1MmM0MC1kYmZkLTRjMTMtOTc5OS1lZDYwMWM3Mjk3ZmEucGRm&n=MjAyN%2bahg%2bWckumWqeWNl%2baWh%2bWMluevgOOAjOWcsOaWueWPg%2biIh%2biXnemWo%2bi4qeihl%2bWFseWJteihjOWLleOAjeW%2bteS7tuewoeeroCjmoLjlrprniYgpLnBkZg%3d%3d",
-    "role": "rules",
-    "name": ""
+    "url": "https://ws.tycg.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMTExL3JlbGZpbGUvMTI3MTkvMTkwOTAwMC83ZDk1MmM0MC1kYmZkLTRjMTMtOTc5OS1lZDYwMWM3Mjk3ZmEuZG9jeA%3d%3d&n=MjAyN%2bahg%2bWckumWqeWNl%2baWh%2bWMluevgOOAjOWcsOaWueWPg%2biIh%2biXnemWo%2bi4qeihl%2bWFseWJteihjOWLleOAjeW%2bteS7tuewoeeroCjmoLjlrprniYgpLmRvY3g%3d",
+    "role": "announcement",
+    "name": "ws.tycg.gov.tw"
    },
    {
     "url": "https://reurl.cc/k9bKnr",
@@ -21977,12 +22003,12 @@
   "attempts": 1,
   "record": "2026-taoyuan-yige-parade",
   "note": "single, checked",
-  "tried": "2026-12-07",
-  "change": "1ca5159b2bb37e1c",
+  "tried": "2026-12-15",
+  "change": "d40761eb60d532f4",
   "second": {
    "attempts": 1,
-   "tried": "2026-12-07",
-   "note": "disputed"
+   "tried": "2026-12-15",
+   "note": "single"
   }
  },
  {
@@ -23539,8 +23565,8 @@
   "attempts": 1,
   "record": "2026-national-skills-south-57",
   "note": "single, checked",
-  "tried": "2026-12-14",
-  "change": "5c558b74ca751f5c"
+  "tried": "2026-12-15",
+  "change": "ba53f5bfc8e133d4"
  },
  {
   "key": "c0761",
@@ -23953,11 +23979,6 @@
   "deadline": null,
   "urls": [
    {
-    "url": "https://docs.google.com/forms/d/e/1FAIpQLSe4S__rnMaEcB2nBBSPE604yTeCG_-TJHzAb33X1J2oUo6cAg/viewform",
-    "role": "rules",
-    "name": ""
-   },
-   {
     "url": "https://phpweb4.nutn.edu.tw/ilt/wordpress/?page_id=4308",
     "role": "rules",
     "name": ""
@@ -23966,6 +23987,11 @@
     "url": "https://phpweb4.nutn.edu.tw/ilt/wordpress/wp-content/uploads/2026/10/%E9%99%84%E8%A1%A8V1%EF%BC%9A%E6%AD%A3%E9%9D%A2%E8%A1%A8%E5%88%97.pdf",
     "role": "rules",
     "name": ""
+   },
+   {
+    "url": "https://docs.google.com/forms/d/e/1FAIpQLSe4S__rnMaEcB2nBBSPE604yTeCG_-TJHzAb33X1J2oUo6cAg/viewform",
+    "role": "announcement",
+    "name": "docs.google.com"
    },
    {
     "url": "https://dlsh.tc.edu.tw/app/index.php?Action=downloadfile&file=THRtNmx5UTRSU2xBQjJieHVYQjFud3ZTaHduZ016TXNnaHlYUUdPTnJSQjVLcWFFRUxSZENXSUVSWkFhN0NrYWlGMU45aUtGTWxpRS9URGNjaGp2Y3pMcHdWVnQxbTNyamZBbkNUZHhsMVk9&fname=NmVrQXRkNURhYy9lTnhQNmQ0VFBlVExwd1ZWdDFtM3JqZkFuQ1RkeGwxWT0=",
@@ -23990,8 +24016,8 @@
   "attempts": 1,
   "record": "2026-nutn-ai-project",
   "note": "single, checked",
-  "tried": "2026-12-14",
-  "change": "ed8c907f3f6b0672"
+  "tried": "2026-12-15",
+  "change": "a4cd1f95ea54e16b"
  },
  {
   "key": "c0780",
@@ -24235,11 +24261,6 @@
   "deadline": null,
   "urls": [
    {
-    "url": "https://tpmso.k12ea.gov.tw/toi/index.php/2026/11/24/9818/",
-    "role": "rules",
-    "name": ""
-   },
-   {
     "url": "https://tpmso.k12ea.gov.tw/toi/index.php/egoi/",
     "role": "rules",
     "name": ""
@@ -24250,9 +24271,9 @@
     "name": ""
    },
    {
-    "url": "https://www.fg.tp.edu.tw/view-doc/26/TGOI初選報名流程.pdf",
-    "role": "rules",
-    "name": ""
+    "url": "https://tpmso.k12ea.gov.tw/toi/index.php/2026/11/24/9818/",
+    "role": "announcement",
+    "name": "tpmso.k12ea.gov.tw"
    },
    {
     "url": "https://www.hccvs.hc.edu.tw/ischool/public/news_view/show.php?nid=26796",
@@ -24322,11 +24343,11 @@
   "attempts": 1,
   "record": "2026-egoi-tgoi-preliminary",
   "note": "single, checked",
-  "tried": "2026-12-09",
-  "change": "a1d690551135744c",
+  "tried": "2026-12-15",
+  "change": "4d60527d292c9376",
   "second": {
    "attempts": 1,
-   "tried": "2026-12-09",
+   "tried": "2026-12-15",
    "note": "dual"
   }
  },
@@ -24367,24 +24388,14 @@
   "deadline": null,
   "urls": [
    {
-    "url": "https://www.nobelinvention.com/",
+    "url": "https://www.nobelinvention.com/awards.html",
     "role": "rules",
     "name": ""
    },
    {
-    "url": "https://www.pshs.ntct.edu.tw/ischool/news/attached/34189/SCAN20261127103347.pdf",
+    "url": "https://www.nobelinvention.com/awards.html#rules",
     "role": "rules",
     "name": ""
-   },
-   {
-    "url": "https://www.pshs.ntct.edu.tw/ischool/public/news_view/show.php?nid=34189",
-    "role": "announcement",
-    "name": "暨大附中 學生研習與競賽活動"
-   },
-   {
-    "url": "https://dlsh.tc.edu.tw/p/406-1068-654349,r2145.php",
-    "role": "announcement",
-    "name": "大里高中 校外活動與競賽"
    },
    {
     "url": "https://www.nobelinvention.com/fees.html",
@@ -24395,6 +24406,36 @@
     "url": "https://www.nobelinvention.com/files/2027-nobel-exhibitor-manual.pdf",
     "role": "rules",
     "name": ""
+   },
+   {
+    "url": "https://www.nobelinvention.com/news.html#news-schekman-gz",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://www.nobelinvention.com/register.html",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://www.pshs.ntct.edu.tw/ischool/news/attached/34189/SCAN20261127103347.pdf",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://www.nobelinvention.com/",
+    "role": "announcement",
+    "name": "www.nobelinvention.com"
+   },
+   {
+    "url": "https://www.pshs.ntct.edu.tw/ischool/public/news_view/show.php?nid=34189",
+    "role": "announcement",
+    "name": "暨大附中 學生研習與競賽活動"
+   },
+   {
+    "url": "https://dlsh.tc.edu.tw/p/406-1068-654349,r2145.php",
+    "role": "announcement",
+    "name": "大里高中 校外活動與競賽"
    }
   ],
   "seen_in": "discover",
@@ -24404,11 +24445,11 @@
   "attempts": 1,
   "record": "2027-nobel-master-invention-expo",
   "note": "single, checked",
-  "tried": "2026-12-09",
-  "change": "a4fc43b35f10fed2",
+  "tried": "2026-12-15",
+  "change": "1ccbb5d0be31610a",
   "second": {
    "attempts": 1,
-   "tried": "2026-12-09",
+   "tried": "2026-12-15",
    "note": "dual"
   }
  },
@@ -24977,14 +25018,14 @@
   "deadline": null,
   "urls": [
    {
-    "url": "https://www.cgb.com.tw/j2j0n/ActivityNews/preview/5J780YHQPKH_4140.do",
+    "url": "https://www.cgb.com.tw/j2j0n/ThanksActivity.do",
     "role": "rules",
     "name": ""
    },
    {
-    "url": "https://www.cgb.com.tw/j2j0n/ThanksActivity.do",
-    "role": "rules",
-    "name": ""
+    "url": "https://www.cgb.com.tw/j2j0n/ActivityNews/preview/5J780YHQPKH_4140.do",
+    "role": "announcement",
+    "name": "www.cgb.com.tw"
    },
    {
     "url": "https://www.chsh.chc.edu.tw/p/406-1009-197305,r70.php?Lang=zh-tw",
@@ -24999,12 +25040,12 @@
   "attempts": 1,
   "record": "2027-cgb-thanks-creation",
   "note": "single, checked",
-  "tried": "2026-12-14",
-  "change": "e245e0ca15a58189",
+  "tried": "2026-12-15",
+  "change": "68210ba6555ecbe1",
   "second": {
    "attempts": 1,
-   "tried": "2026-12-14",
-   "note": "dual"
+   "tried": "2026-12-15",
+   "note": "disputed"
   }
  },
  {
@@ -25048,16 +25089,6 @@
   "deadline": null,
   "urls": [
    {
-    "url": "https://cdn.bountyhunter.co/file-presign/85e83e1e-3a21-409c-8535-15f0dbb87a6e.docx?dl=6.%E5%8F%83%E5%B1%95%E5%90%8C%E6%84%8F%E6%9B%B8(%E7%B0%BD%E5%90%8D%E5%BE%8C%E5%9B%9E%E5%82%B3).docx",
-    "role": "rules",
-    "name": ""
-   },
-   {
-    "url": "https://www.csghs.tp.edu.tw/wp-content/uploads/doc/zs8112/轉知中華創新發明學會，「2027第三十屆俄羅斯阿基米德國際發明 展」.pdf",
-    "role": "rules",
-    "name": ""
-   },
-   {
     "url": "https://www.innosociety.org/bin/downloadfile.php?file=WVhSMFlXTm9Memc1TDNCMFlWODVPVEUyWHpZMU9EazBNVGRmT1RNMk1EUXVjR1Jt&fname=KLRPVXOPHCOPHCOPIHSTHC5515VTCDB1JDVTUWEH35YXTWCHSXFDEDCHKLIHCDEDHD01CHOPKLOPZXB5B1MLGDOP45VTCDVXSXJHSXFHMLOP45QLRLIH40B5KLIHDDSXGHRPHD45HDZXFHA5B1EDHDQPA5OP4550HD01ZX4545QPGD55SXRPRLOLB1MLDG50HDJHEDCHJDA5GHQLRLMLKOVX",
     "role": "rules",
     "name": ""
@@ -25066,6 +25097,11 @@
     "url": "https://www.innosociety.org/m/404-1649-120854.php?Lang=zh-tw",
     "role": "rules",
     "name": ""
+   },
+   {
+    "url": "https://cdn.bountyhunter.co/file-presign/85e83e1e-3a21-409c-8535-15f0dbb87a6e.docx?dl=6.%E5%8F%83%E5%B1%95%E5%90%8C%E6%84%8F%E6%9B%B8(%E7%B0%BD%E5%90%8D%E5%BE%8C%E5%9B%9E%E5%82%B3).docx",
+    "role": "announcement",
+    "name": "cdn.bountyhunter.co"
    },
    {
     "url": "https://www.csghs.tp.edu.tw/news/%e8%bd%89%e7%9f%a5%e4%b8%ad%e8%8f%af%e5%89%b5%e6%96%b0%e7%99%bc%e6%98%8e%e5%ad%b8%e6%9c%83%ef%bc%8c%e3%80%8c2027%e7%ac%ac%e4%b8%89%e5%8d%81%e5%b1%86%e4%bf%84%e7%be%85%e6%96%af%e9%98%bf%e5%9f%ba/",
@@ -25085,12 +25121,12 @@
   "attempts": 1,
   "record": "2027-moscow-archimedes-invention",
   "note": "single, checked",
-  "tried": "2026-12-07",
-  "change": "f763298000c3b86a",
+  "tried": "2026-12-15",
+  "change": "9e07a4632611ec61",
   "second": {
    "attempts": 1,
-   "tried": "2026-12-07",
-   "note": "single"
+   "tried": "2026-12-15",
+   "note": "dual"
   }
  },
  {
@@ -26798,8 +26834,8 @@
   "urls": [
    {
     "url": "https://fdes.chc.edu.tw/posts/8045",
-    "role": "rules",
-    "name": ""
+    "role": "announcement",
+    "name": "fdes.chc.edu.tw"
    },
    {
     "url": "https://bhuntr.com/tw/competitions/jvfs5t6rur5v6wfjko",
@@ -26814,8 +26850,8 @@
   "attempts": 1,
   "record": "2026-erlin-lantern-painting",
   "note": "single, checked",
-  "tried": "2026-12-14",
-  "change": "1f3de481870fb03b"
+  "tried": "2026-12-15",
+  "change": "3bd408a1b3abc4f5"
  },
  {
   "key": "c0871",
@@ -27498,5 +27534,90 @@
   ],
   "note": "single, checked",
   "tried": "2026-12-14"
+ },
+ {
+  "key": "c0896",
+  "title": "《中原盃》第三十屆全國書法比賽",
+  "deadline": null,
+  "urls": [
+   {
+    "url": "https://www.chsh.chc.edu.tw/p/406-1009-197556,r70.php?Lang=zh-tw",
+    "role": "announcement",
+    "name": "彰化高中 競賽公告"
+   }
+  ],
+  "seen_in": "discover",
+  "first_seen": "2026-12-15",
+  "last_seen": "2026-12-15",
+  "status": "done",
+  "attempts": 1,
+  "record": "2027-zhongyuan-cup-calligraphy",
+  "note": "single, checked",
+  "tried": "2026-12-15",
+  "second": {
+   "attempts": 1,
+   "tried": "2026-12-15",
+   "note": "dual"
+  }
+ },
+ {
+  "key": "c0897",
+  "title": "家家有個小書房",
+  "deadline": null,
+  "urls": [
+   {
+    "url": "https://tcfsh.tc.edu.tw/p/406-1076-658402,r4385.php",
+    "role": "announcement",
+    "name": "臺中一中 校外活動"
+   },
+   {
+    "url": "https://gov.tw/wcq",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://www.library.taichung.gov.tw/theme/content/index?Parser=1,51,137",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://www.library.taichung.gov.tw/df_ufiles/136/s_2026家家有個小書房-a4_工作區域 1(1).jpg",
+    "role": "rules",
+    "name": ""
+   }
+  ],
+  "seen_in": "discover",
+  "first_seen": "2026-12-15",
+  "last_seen": "2026-12-15",
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-tcl-family-reading-room",
+  "note": "single, checked",
+  "tried": "2026-12-15",
+  "second": {
+   "attempts": 1,
+   "tried": "2026-12-15",
+   "note": "dual"
+  }
+ },
+ {
+  "key": "c0898",
+  "title": "國立暨縣（市）公私立高級中等學校分區科學展覽會",
+  "deadline": null,
+  "urls": [
+   {
+    "url": "https://www.pshs.ntct.edu.tw/ischool/public/news_view/show.php?nid=34328",
+    "role": "announcement",
+    "name": "暨大附中 學生研習與競賽活動"
+   }
+  ],
+  "seen_in": "discover",
+  "first_seen": "2026-12-15",
+  "last_seen": "2026-12-15",
+  "status": "skipped",
+  "attempts": 1,
+  "record": null,
+  "note": "唯一文件是彰化女中設備組轉知科展人類研究倫理審查措施、要求校內於12月21日繳交提報表與名冊的公告，未描述分區科學展覽會本身的參賽資格、報名、評審或獎項，也無可請求的簡章連結。",
+  "tried": "2026-12-15"
  }
 ]

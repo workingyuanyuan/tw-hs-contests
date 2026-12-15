@@ -3,7 +3,7 @@ title: "爐源寺第九屆全國書法比賽"
 description: "全國國小至高中職學生書寫內容自選的書法作品，分中學、高小、初小三組評比。"
 appliesTo: "第 9 屆 這一屆"
 caveat: "高中職學生與國小、國中學生同組評比。"
-lastVerified: 2026-12-14
+lastVerified: 2026-12-15
 kind: "contest"
 deadline: "2027-01-11"
 sources:

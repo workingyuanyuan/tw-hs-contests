@@ -3,7 +3,7 @@ title: "AI+P 跨域學檔Gains 成果競賽"
 description: "新北市專業群科學生經學校薦送，以一門課程的個人學習成果撰寫報告參賽，入選者再作口頭報告。"
 appliesTo: "115 學年度 這一屆"
 caveat: "須由學校推薦或薦送，學生不能自行報名。"
-lastVerified: 2026-12-14
+lastVerified: 2026-12-15
 kind: "contest"
 deadline: "2027-03-03"
 sources:

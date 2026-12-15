@@ -2,8 +2,8 @@
   "schema": 1,
   "id": "2026-national-skills-south-57",
   "title": "第57屆全國技能競賽南區分區技能競賽",
-  "edition": "第57屆",
-  "summary": "南區7縣市單位推薦的選手，依所報職類在競賽場地實地操作技能，爭取名次並晉級全國技能競賽。",
+  "edition": "第 57 屆",
+  "summary": "南區7縣市單位推薦的青年組、青少年組選手，在各職類以實地技能操作競技，爭取晉級全國賽。",
   "organizers": [
     {
       "name": "勞動部",
@@ -90,19 +90,15 @@
       },
       {
         "url": "https://ws.wda.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMzExL3JlbGZpbGUvOTMzOC8xOTY1MjkvMjZkMzA1NGUtOGJhMC00ZmE2LWE3ZjMtN2E1ZDQ0Y2Q5NWQ3LnBkZg%3d%3d&n=MDEu6ZmE5Lu2NC3nrKw1N%2bWxhuWFqOWci%2baKgOiDveertuizveWNl%2bWNgOWIhuWNgOaKgOiDveertuizveewoeeroC5wZGY%3d",
-        "quote": "選手由單一提名單位推薦，提名單位限設於嘉義縣、嘉義市、臺南市、高雄市、屏東縣、臺東縣、澎湖縣等7 縣（市）行政轄區內"
+        "quote": "選手由單一提名單位推薦，提名單位限設於嘉義縣、嘉義市、臺南市、高雄市、屏東縣、臺東縣、澎湖縣等7 縣（市）行政轄區內："
       },
       {
         "url": "https://ws.wda.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMzExL3JlbGZpbGUvOTMzOC8xOTY1MjkvMjZkMzA1NGUtOGJhMC00ZmE2LWE3ZjMtN2E1ZDQ0Y2Q5NWQ3LnBkZg%3d%3d&n=MDEu6ZmE5Lu2NC3nrKw1N%2bWxhuWFqOWci%2baKgOiDveertuizveWNl%2bWNgOWIhuWNgOaKgOiDveertuizveewoeeroC5wZGY%3d",
         "quote": "選手具學籍者，除下列情形之外，應以就讀學校為提名單位。"
       },
       {
-        "url": "https://yct168.wda.gov.tw/News_Content.aspx?n=3457B06B7217EC61&sms=9F8CD839BDD2F62F&s=9A67E9544D330F61",
-        "quote": "1.本屆分為青年組及青少年組，登入時請確認報名連結頁面組別。"
-      },
-      {
         "url": "https://ws.wda.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMzExL3JlbGZpbGUvOTMzOC8xOTY1MjkvMjZkMzA1NGUtOGJhMC00ZmE2LWE3ZjMtN2E1ZDQ0Y2Q5NWQ3LnBkZg%3d%3d&n=MDEu6ZmE5Lu2NC3nrKw1N%2bWxhuWFqOWci%2baKgOiDveertuizveWNl%2bWNgOWIhuWNgOaKgOiDveertuizveewoeeroC5wZGY%3d",
-        "quote": "青年組共計辦理工業機械、資通訊網路建置、集體創作(2 人1 組)、機電整合(2 人1 組)"
+        "quote": "機電整合(2 人1 組)"
       }
     ]
   },
@@ -111,19 +107,19 @@
       "kind": "registration_deadline",
       "label": "網路報名截止",
       "date": "2026-12-07",
-      "time": null,
-      "original": "12月7日(一)24時止",
+      "time": "24:00",
+      "original": "12 月7 日(星期一)24 時止",
       "basis": "quote",
       "evidence": [
         {
-          "url": "https://yct168.wda.gov.tw/News_Content.aspx?n=3457B06B7217EC61&sms=9F8CD839BDD2F62F&s=9A67E9544D330F61",
-          "quote": "一、報名時間：115年11月24日(二)上午9時至12月7日(一)24時止。"
+          "url": "https://ws.wda.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMzExL3JlbGZpbGUvOTMzOC8xOTY1MjkvMjZkMzA1NGUtOGJhMC00ZmE2LWE3ZjMtN2E1ZDQ0Y2Q5NWQ3LnBkZg%3d%3d&n=MDEu6ZmE5Lu2NC3nrKw1N%2bWxhuWFqOWci%2baKgOiDveertuizveWNl%2bWNgOWIhuWNgOaKgOiDveertuizveewoeeroC5wZGY%3d",
+          "quote": "自民國115 年11 月24 日(星期二)上午9 時起至115 年12 月7 日(星期一)24 時止。"
         }
       ]
     },
     {
-      "kind": "other",
-      "label": "書面報名表件掛號寄出截止（郵戳為憑）",
+      "kind": "submission_deadline",
+      "label": "報名表件、證明文件及報名費匯票掛號寄出截止（郵戳為憑）",
       "date": "2026-12-08",
       "time": null,
       "original": "115 年12 月8 日(星期二)以前(含當日，以郵戳為憑)",
@@ -131,13 +127,13 @@
       "evidence": [
         {
           "url": "https://ws.wda.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMzExL3JlbGZpbGUvOTMzOC8xOTY1MjkvMjZkMzA1NGUtOGJhMC00ZmE2LWE3ZjMtN2E1ZDQ0Y2Q5NWQ3LnBkZg%3d%3d&n=MDEu6ZmE5Lu2NC3nrKw1N%2bWxhuWFqOWci%2baKgOiDveertuizveWNl%2bWNgOWIhuWNgOaKgOiDveertuizveewoeeroC5wZGY%3d",
-          "quote": "並於115 年12 月8 日(星期二)以前(含當日，以郵戳為憑)，以掛號郵寄『勞動部勞動力發展署雲嘉南分署-國手培訓中心』收"
+          "quote": "並於115 年12 月8 日(星期二)以前(含當日，以郵戳為憑)，"
         }
       ]
     },
     {
       "kind": "other",
-      "label": "青年組中餐烹飪、西點製作、麵包製作選手補正技術士證影本截止",
+      "label": "青年組中餐烹飪、西點製作、麵包製作選手技術士證影本補正截止",
       "date": "2026-12-15",
       "time": null,
       "original": "115 年12 月15 日(星期二)前",
@@ -159,7 +155,7 @@
       "evidence": [
         {
           "url": "https://ws.wda.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMzExL3JlbGZpbGUvOTMzOC8xOTY1MjkvMjZkMzA1NGUtOGJhMC00ZmE2LWE3ZjMtN2E1ZDQ0Y2Q5NWQ3LnBkZg%3d%3d&n=MDEu6ZmE5Lu2NC3nrKw1N%2bWxhuWFqOWci%2baKgOiDveertuizveWNl%2bWNgOWIhuWNgOaKgOiDveertuizveewoeeroC5wZGY%3d",
-          "quote": "得於競賽30 日前(116 年2 月19 日前)，向承辦單位申請再推薦符合資格選手遞補，但以一人次為限。"
+          "quote": "得於競賽30 日前(116 年2 月19 日前)，"
         }
       ]
     },
@@ -173,7 +169,7 @@
       "evidence": [
         {
           "url": "https://ws.wda.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMzExL3JlbGZpbGUvOTMzOC8xOTY1MjkvMjZkMzA1NGUtOGJhMC00ZmE2LWE3ZjMtN2E1ZDQ0Y2Q5NWQ3LnBkZg%3d%3d&n=MDEu6ZmE5Lu2NC3nrKw1N%2bWxhuWFqOWci%2baKgOiDveertuizveWNl%2bWNgOWIhuWNgOaKgOiDveertuizveewoeeroC5wZGY%3d",
-          "quote": "應於競賽2 週前(即116 年3 月8 日前)以書面向南區承辦單位-勞動部勞動力發展署雲嘉南分署辦理請假"
+          "quote": "選手預知無法參賽時，應於競賽2 週前(即116 年3 月8 日前)以書面向南區承辦單位-勞動部"
         }
       ]
     },
@@ -182,12 +178,12 @@
       "label": "青少年組報到、熟悉場地及競賽",
       "date": "2027-03-22",
       "time": null,
-      "original": "116年3月22日(一)",
+      "original": "116 年3 月22 日(星期一)",
       "basis": "quote",
       "evidence": [
         {
-          "url": "https://yct168.wda.gov.tw/News_Content.aspx?n=3457B06B7217EC61&sms=9F8CD839BDD2F62F&s=9A67E9544D330F61",
-          "quote": "116年3月22日(一)：報到、熟悉場地及競賽"
+          "url": "https://ws.wda.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMzExL3JlbGZpbGUvOTMzOC8xOTY1MjkvMjZkMzA1NGUtOGJhMC00ZmE2LWE3ZjMtN2E1ZDQ0Y2Q5NWQ3LnBkZg%3d%3d&n=MDEu6ZmE5Lu2NC3nrKw1N%2bWxhuWFqOWci%2baKgOiDveertuizveWNl%2bWNgOWIhuWNgOaKgOiDveertuizveewoeeroC5wZGY%3d",
+          "quote": "116 年3 月22 日(星期一)報到、熟悉場地、競賽；3 月23 日(星期二)競賽"
         }
       ]
     },
@@ -196,12 +192,12 @@
       "label": "青少年組競賽及評分",
       "date": "2027-03-23",
       "time": null,
-      "original": "116年3月23日(二)",
+      "original": "3 月23 日(星期二)",
       "basis": "quote",
       "evidence": [
         {
-          "url": "https://yct168.wda.gov.tw/News_Content.aspx?n=3457B06B7217EC61&sms=9F8CD839BDD2F62F&s=9A67E9544D330F61",
-          "quote": "116年3月23日(二)：競賽及評分"
+          "url": "https://ws.wda.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMzExL3JlbGZpbGUvOTMzOC8xOTY1MjkvMjZkMzA1NGUtOGJhMC00ZmE2LWE3ZjMtN2E1ZDQ0Y2Q5NWQ3LnBkZg%3d%3d&n=MDEu6ZmE5Lu2NC3nrKw1N%2bWxhuWFqOWci%2baKgOiDveertuizveWNl%2bWNgOWIhuWNgOaKgOiDveertuizveewoeeroC5wZGY%3d",
+          "quote": "116 年3 月22 日(星期一)報到、熟悉場地、競賽；3 月23 日(星期二)競賽"
         }
       ]
     },
@@ -224,12 +220,12 @@
       "label": "青年組報到、熟悉場地及競賽",
       "date": "2027-03-25",
       "time": null,
-      "original": "116年3月25日(四)",
+      "original": "116 年3 月25 日(星期四)",
       "basis": "quote",
       "evidence": [
         {
-          "url": "https://yct168.wda.gov.tw/News_Content.aspx?n=3457B06B7217EC61&sms=9F8CD839BDD2F62F&s=9A67E9544D330F61",
-          "quote": "116年3月25日(四)：報到、熟悉場地及競賽"
+          "url": "https://ws.wda.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMzExL3JlbGZpbGUvOTMzOC8xOTY1MjkvMjZkMzA1NGUtOGJhMC00ZmE2LWE3ZjMtN2E1ZDQ0Y2Q5NWQ3LnBkZg%3d%3d&n=MDEu6ZmE5Lu2NC3nrKw1N%2bWxhuWFqOWci%2baKgOiDveertuizveWNl%2bWNgOWIhuWNgOaKgOiDveertuizveewoeeroC5wZGY%3d",
+          "quote": "116 年3 月25 日(星期四)報到、熟悉場地、競賽；3 月26 日(星期五)競賽"
         }
       ]
     },
@@ -238,12 +234,12 @@
       "label": "青年組競賽及評分",
       "date": "2027-03-26",
       "time": null,
-      "original": "116年3月26日(五)",
+      "original": "3 月26 日(星期五)",
       "basis": "quote",
       "evidence": [
         {
-          "url": "https://yct168.wda.gov.tw/News_Content.aspx?n=3457B06B7217EC61&sms=9F8CD839BDD2F62F&s=9A67E9544D330F61",
-          "quote": "116年3月26日(五)：競賽及評分"
+          "url": "https://ws.wda.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMzExL3JlbGZpbGUvOTMzOC8xOTY1MjkvMjZkMzA1NGUtOGJhMC00ZmE2LWE3ZjMtN2E1ZDQ0Y2Q5NWQ3LnBkZg%3d%3d&n=MDEu6ZmE5Lu2NC3nrKw1N%2bWxhuWFqOWci%2baKgOiDveertuizveWNl%2bWNgOWIhuWNgOaKgOiDveertuizveewoeeroC5wZGY%3d",
+          "quote": "116 年3 月25 日(星期四)報到、熟悉場地、競賽；3 月26 日(星期五)競賽"
         }
       ]
     },
@@ -260,56 +256,28 @@
           "quote": "116 年3 月25 日(星期四)報到、熟悉場地、競賽；3 月26 日(星期五)競賽及評分，3 月27 日(星期六)上午10 時30 分公告英雄榜"
         }
       ]
-    },
-    {
-      "kind": "other",
-      "label": "優勝選手繳交獎金領據截止",
-      "date": "2027-04-09",
-      "time": null,
-      "original": "116 年4 月9 日(星期五)前",
-      "basis": "quote",
-      "evidence": [
-        {
-          "url": "https://ws.wda.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMzExL3JlbGZpbGUvOTMzOC8xOTY1MjkvMjZkMzA1NGUtOGJhMC00ZmE2LWE3ZjMtN2E1ZDQ0Y2Q5NWQ3LnBkZg%3d%3d&n=MDEu6ZmE5Lu2NC3nrKw1N%2bWxhuWFqOWci%2baKgOiDveertuizveWNl%2bWNgOWIhuWNgOaKgOiDveertuizveewoeeroC5wZGY%3d",
-          "quote": "請選手親筆簽名填妥資料並黏貼選手本人之帳號存摺封面影本，於116 年4 月9 日(星期五)前"
-        }
-      ]
-    },
-    {
-      "kind": "other",
-      "label": "晉級全國技能競賽之優勝選手的學校或服務、訓練單位申請增列為培訓單位截止",
-      "date": "2027-06-21",
-      "time": null,
-      "original": "116 年6 月21 日(星期一)前",
-      "basis": "quote",
-      "evidence": [
-        {
-          "url": "https://ws.wda.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMzExL3JlbGZpbGUvOTMzOC8xOTY1MjkvMjZkMzA1NGUtOGJhMC00ZmE2LWE3ZjMtN2E1ZDQ0Y2Q5NWQ3LnBkZg%3d%3d&n=MDEu6ZmE5Lu2NC3nrKw1N%2bWxhuWFqOWci%2baKgOiDveertuizveWNl%2bWNgOWIhuWNgOaKgOiDveertuizveewoeeroC5wZGY%3d",
-          "quote": "其就讀學校、服務單位或訓練單位，得於116 年6 月21 日(星期一)前向主辦單位申請增列為培訓單位"
-        }
-      ]
     }
   ],
   "deliverables": [
     {
       "stage": "報名",
-      "what": "網路登錄後列印報名表，連同身分及學籍或投保證明影本、每人400元郵政匯票掛號寄出",
+      "what": "網路登錄選手資料並上傳半身相片",
+      "how": "online"
+    },
+    {
+      "stage": "報名",
+      "what": "報名表件（蓋提名單位印信）、身分證與學生證等證明文件影本、每人400元郵政匯票及選手通知信封",
       "how": "mail"
     },
     {
-      "stage": "初選（報名人數超過場地設備負荷的職類）",
-      "what": "筆試或技能測驗，擇優參加競賽",
-      "how": "unknown"
-    },
-    {
       "stage": "競賽",
-      "what": "依所報職類試題於競賽場地實地操作，完成後當場評分",
+      "what": "依職類試題實地技能操作；報名人數超過場地設備負荷的職類得先辦筆試或技能測驗",
       "how": "onsite"
     }
   ],
   "attendance": {
     "value": "all",
-    "where": "勞動部勞動力發展署雲嘉南分署（臺南市官田區）等8處，依職類而定",
+    "where": "依職類分在勞動部勞動力發展署雲嘉南分署、國立成功大學附屬臺南工業高級中等學校等8處場地",
     "basis": "quote",
     "evidence": [
       {
@@ -321,14 +289,14 @@
         "quote": "勞動部勞動力發展署雲嘉南分署(720201 台南市官田區工業路40 號)："
       },
       {
-        "url": "https://yct168.wda.gov.tw/News_Content.aspx?n=3457B06B7217EC61&sms=9F8CD839BDD2F62F&s=9A67E9544D330F61",
-        "quote": "116年3月25日(四)：報到、熟悉場地及競賽"
+        "url": "https://ws.wda.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMzExL3JlbGZpbGUvOTMzOC8xOTY1MjkvMjZkMzA1NGUtOGJhMC00ZmE2LWE3ZjMtN2E1ZDQ0Y2Q5NWQ3LnBkZg%3d%3d&n=MDEu6ZmE5Lu2NC3nrKw1N%2bWxhuWFqOWci%2baKgOiDveertuizveWNl%2bWNgOWIhuWNgOaKgOiDveertuizveewoeeroC5wZGY%3d",
+        "quote": "國立成功大學附屬臺南工業高級中等學校(710035 台南市永康區中山南路"
       }
     ]
   },
   "fee": {
     "value": "required",
-    "amount": "每人新台幣400元",
+    "amount": "每人新臺幣400元（郵政匯票）",
     "basis": "quote",
     "evidence": [
       {
@@ -338,7 +306,7 @@
     ]
   },
   "prizes": {
-    "text": "每職類取前5名優勝（參賽不足10人或10組時取參賽人數之半，無條件進位），參賽超過10人或10組得取佳作。青年組第1名獎金新臺幣1萬2仟元、第2名6仟元、第3名4仟元；青少年組第1名3仟元、第2名1仟5佰元、第3名1仟元；前3名另頒金、銀、銅牌，前5名及佳作頒獎狀。各職類前5名晉級全國技能競賽；前3名自獲獎日起3年內參加相關職類丙級或單一級技能檢定，可申請免術科測試。",
+    "text": "每職類取前5名（參賽不足10人或10組時取參賽數的一半，無條件進位），另得取佳作。青年組第1名獎金1萬2仟元、第2名6仟元、第3名4仟元，青少年組第1名3仟元、第2名1仟5佰元、第3名1仟元，前3名各附金、銀、銅牌與獎狀；第4、5名及佳作頒獎狀。各職類前5名晉級全國技能競賽；前3名3年內參加相關職類丙級或單一級技能檢定得申請免術科測試。",
     "basis": "quote",
     "evidence": [
       {
@@ -375,7 +343,7 @@
       },
       {
         "url": "https://ws.wda.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMzExL3JlbGZpbGUvOTMzOC8xOTY1MjkvMjZkMzA1NGUtOGJhMC00ZmE2LWE3ZjMtN2E1ZDQ0Y2Q5NWQ3LnBkZg%3d%3d&n=MDEu6ZmE5Lu2NC3nrKw1N%2bWxhuWFqOWci%2baKgOiDveertuizveWNl%2bWNgOWIhuWNgOaKgOiDveertuizveewoeeroC5wZGY%3d",
-        "quote": "當年度分區技能競賽各區承辦單位推薦每一職類之前5 名晉級全國技能競賽"
+        "quote": "晉級全國技能競賽：當年度分區技能競賽各區承辦單位推薦每一職類之前5 名晉級全國技能競賽"
       },
       {
         "url": "https://ws.wda.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMzExL3JlbGZpbGUvOTMzOC8xOTY1MjkvMjZkMzA1NGUtOGJhMC00ZmE2LWE3ZjMtN2E1ZDQ0Y2Q5NWQ3LnBkZg%3d%3d&n=MDEu6ZmE5Lu2NC3nrKw1N%2bWxhuWFqOWci%2baKgOiDveertuizveWNl%2bWNgOWIhuWNgOaKgOiDveertuizveewoeeroC5wZGY%3d",
@@ -394,6 +362,10 @@
       {
         "url": "https://ws.wda.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMzExL3JlbGZpbGUvOTMzOC8xOTY1MjkvMjZkMzA1NGUtOGJhMC00ZmE2LWE3ZjMtN2E1ZDQ0Y2Q5NWQ3LnBkZg%3d%3d&n=MDEu6ZmE5Lu2NC3nrKw1N%2bWxhuWFqOWci%2baKgOiDveertuizveWNl%2bWNgOWIhuWNgOaKgOiDveertuizveewoeeroC5wZGY%3d",
         "quote": "AI 在3D 建模的輔助應用。"
+      },
+      {
+        "url": "https://ws.wda.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMzExL3JlbGZpbGUvOTMzOC8xOTY1MjkvMjZkMzA1NGUtOGJhMC00ZmE2LWE3ZjMtN2E1ZDQ0Y2Q5NWQ3LnBkZg%3d%3d&n=MDEu6ZmE5Lu2NC3nrKw1N%2bWxhuWFqOWci%2baKgOiDveertuizveWNl%2bWNgOWIhuWNgOaKgOiDveertuizveewoeeroC5wZGY%3d",
+        "quote": "另包含運用 AI 輔助工具生成與評估早期設計方案"
       }
     ]
   },
@@ -401,7 +373,7 @@
     "official": "https://yct168.wda.gov.tw/News_Content.aspx?n=3457B06B7217EC61&sms=9F8CD839BDD2F62F&s=9A67E9544D330F61",
     "rules": [
       {
-        "title": "第57屆全國技能競賽南區分區技能競賽簡章",
+        "title": "第57屆全國技能競賽南區分區技能競賽簡章（PDF）",
         "url": "https://ws.wda.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMzExL3JlbGZpbGUvOTMzOC8xOTY1MjkvMjZkMzA1NGUtOGJhMC00ZmE2LWE3ZjMtN2E1ZDQ0Y2Q5NWQ3LnBkZg%3d%3d&n=MDEu6ZmE5Lu2NC3nrKw1N%2bWxhuWFqOWci%2baKgOiDveertuizveWNl%2bWNgOWIhuWNgOaKgOiDveertuizveewoeeroC5wZGY%3d"
       }
     ],
@@ -430,10 +402,10 @@
     }
   ],
   "verification": {
-    "last_verified": "2026-12-14",
+    "last_verified": "2026-12-15",
     "method": "single",
     "unread": [
-      "各職類競賽試題（技能檢定中心技能競賽專區）"
+      "技能檢定中心技能競賽專區網站公告之各職類競賽試題"
     ],
     "note": null,
     "readers": [
@@ -441,7 +413,7 @@
     ]
   },
   "first_seen": "2026-11-24",
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "level": "checked",
   "url": "https://yuanaruru.com/tw-hs-contests/contests/2026-national-skills-south-57/",
   "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2026-national-skills-south-57.md"

@@ -3,7 +3,7 @@
   "id": "2027-iol-taiwan-selection",
   "title": "2027 年國際語言學奧林匹亞競賽臺灣國手選拔賽",
   "edition": "2027",
-  "summary": "國高中生以紙筆測驗解答語言學試題，爭取國際語言學奧林匹亞競賽臺灣國手資格。",
+  "summary": "國高中生作答語言分析與邏輯推理試題，競逐國際語言學奧林匹亞競賽臺灣代表隊國手資格。",
   "organizers": [
     {
       "name": "國立臺灣大學語言學研究所",
@@ -35,14 +35,13 @@
     }
   ],
   "categories": [
-    "語文與寫作",
-    "外語"
+    "外語",
+    "社會人文"
   ],
   "eligibility": {
     "levels": [
       "國中",
-      "高中",
-      "高職"
+      "高中"
     ],
     "division": "mixed",
     "regions": [
@@ -56,11 +55,11 @@
     "evidence": [
       {
         "url": "https://www.fg.tp.edu.tw/view-doc/11/TOL 2027_國際語言學奧林匹亞競賽臺灣國手選拔賽說明簡章.pdf",
-        "quote": "參與資格：全國對語言邏輯有興趣之國高中生，包含政府核准立案之中學、海外僑校、臺商學校與在臺之國際學校之在學學生以及自學生，並且在 2027 年 7 月 1 日前未滿 20 歲。"
+        "quote": "全國對語言邏輯有興趣之國高中生，包含政府核准立案之中學、海外僑校、臺商學校與在臺之國際學校之在學學生以及自學生，並且在 2027 年 7 月 1 日前未滿 20 歲。"
       },
       {
         "url": "https://www.fg.tp.edu.tw/view-doc/11/TOL 2027_國際語言學奧林匹亞競賽臺灣國手選拔賽說明簡章.pdf",
-        "quote": "(1) 初賽成績前 25% 者。"
+        "quote": "https://forms.gle/HnDJeEjY8zKDGKAQA"
       },
       {
         "url": "https://www.fg.tp.edu.tw/view-doc/11/TOL 2027_國際語言學奧林匹亞競賽臺灣國手選拔賽說明簡章.pdf",
@@ -75,10 +74,10 @@
   "dates": [
     {
       "kind": "registration_deadline",
-      "label": "高中推薦複賽人選：學校送交「推薦學生名單」截止",
+      "label": "高中推薦複賽人選：學校寄送推薦學生名單截止",
       "date": "2026-12-15",
       "time": null,
-      "original": "2026 年 12 月 15 日前",
+      "original": "於 2026 年 12 月 15 日前",
       "basis": "quote",
       "evidence": [
         {
@@ -97,13 +96,13 @@
       "evidence": [
         {
           "url": "https://www.fg.tp.edu.tw/view-doc/11/TOL 2027_國際語言學奧林匹亞競賽臺灣國手選拔賽說明簡章.pdf",
-          "quote": "報名期限 2026 年 12 月 7 日至 2027 年 1 月 8 日"
+          "quote": "2026 年 12 月 7 日至 2027 年 1 月 8 日"
         }
       ]
     },
     {
       "kind": "other",
-      "label": "初賽",
+      "label": "國手選拔初賽",
       "date": "2027-01-30",
       "time": "10:00",
       "original": "2027 年 1 月 30 日",
@@ -111,7 +110,7 @@
       "evidence": [
         {
           "url": "https://www.fg.tp.edu.tw/view-doc/11/TOL 2027_國際語言學奧林匹亞競賽臺灣國手選拔賽說明簡章.pdf",
-          "quote": "競賽日期 2027 年 1 月 30 日"
+          "quote": "國手選拔初賽 2027 年 1 月 30 日"
         },
         {
           "url": "https://www.fg.tp.edu.tw/view-doc/11/TOL 2027_國際語言學奧林匹亞競賽臺灣國手選拔賽說明簡章.pdf",
@@ -121,7 +120,7 @@
     },
     {
       "kind": "other",
-      "label": "複賽",
+      "label": "國手選拔複賽",
       "date": "2027-02-20",
       "time": null,
       "original": "2027 年 2 月 20 日",
@@ -134,8 +133,22 @@
       ]
     },
     {
+      "kind": "other",
+      "label": "第一階段國手培訓課程（複賽錄取者）",
+      "date": "2027-03-13",
+      "time": null,
+      "original": "2027 年 3 月 13 日至 14 日",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.fg.tp.edu.tw/view-doc/11/TOL 2027_國際語言學奧林匹亞競賽臺灣國手選拔賽說明簡章.pdf",
+          "quote": "日期：2027 年 3 月 13 日至 14 日"
+        }
+      ]
+    },
+    {
       "kind": "final_event",
-      "label": "決賽／亞太語奧",
+      "label": "國手選拔決賽／亞太語奧",
       "date": null,
       "time": null,
       "original": "2027 年 3 月底至 4 月初（日期待定）",
@@ -151,38 +164,33 @@
   "deliverables": [
     {
       "stage": "初賽",
-      "what": "150 分鐘紙筆測驗，試題正體中文或英文擇一",
+      "what": "150 分鐘紙筆測驗，正體中文或英文試題擇一",
       "how": "onsite"
     },
     {
-      "stage": "複賽（初賽前 25%、科展前八名或高中推薦者）",
-      "what": "複賽測驗，成績前 25% 進入決賽",
-      "how": "onsite"
-    },
-    {
-      "stage": "決賽／亞太語奧（複賽錄取並完成第一階段培訓者）",
-      "what": "決賽測驗，前 8 名為正式國手",
+      "stage": "複賽、決賽（晉級者與受推薦者）",
+      "what": "選拔賽試題作答",
       "how": "unknown"
     }
   ],
   "attendance": {
     "value": "all",
-    "where": "國立臺灣大學、逢甲大學、國立中山大學（初賽）",
+    "where": "初賽：國立臺灣大學、逢甲大學、國立中山大學",
     "basis": "quote",
     "evidence": [
       {
         "url": "https://www.fg.tp.edu.tw/view-doc/11/TOL 2027_國際語言學奧林匹亞競賽臺灣國手選拔賽說明簡章.pdf",
-        "quote": "競賽地點 國立臺灣大學、逢甲大學、國立中山大學"
+        "quote": "國立臺灣大學、逢甲大學、國立中山大學"
       },
       {
         "url": "https://www.fg.tp.edu.tw/view-doc/11/TOL 2027_國際語言學奧林匹亞競賽臺灣國手選拔賽說明簡章.pdf",
-        "quote": "競賽方式 紙筆測驗"
+        "quote": "參賽者請憑身分證或學生證報到入場。"
       }
     ]
   },
   "fee": {
     "value": "required",
-    "amount": "初賽新臺幣 1200 元",
+    "amount": "初賽新臺幣 1200 元整",
     "basis": "quote",
     "evidence": [
       {
@@ -192,7 +200,7 @@
     ]
   },
   "prizes": {
-    "text": "表現優異之學生可獲主辦單位頒發之獎狀；決賽前 8 名為國際語奧臺灣代表隊正式國手，第 9 至 12 名為備取國手。",
+    "text": "表現優異之學生可獲主辦單位頒發之獎狀；決賽成績前 8 名為國際語奧臺灣代表隊正式國手，第 9 至 12 名為備取國手。",
     "basis": "quote",
     "evidence": [
       {
@@ -218,9 +226,6 @@
       },
       {
         "url": "https://www.fg.tp.edu.tw/view-doc/11/2027年國際語言學奧林匹亞競賽臺灣代表隊選拔賽複賽之學校推薦辦法.pdf"
-      },
-      {
-        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/28337/%E5%85%AC%E6%96%87.pdf"
       }
     ]
   },
@@ -228,17 +233,21 @@
     "official": "https://ioltw.github.io/zh",
     "rules": [
       {
-        "title": "臺灣國手選拔賽說明簡章",
+        "title": "國際語言學奧林匹亞競賽臺灣國手選拔賽說明簡章",
         "url": "https://www.fg.tp.edu.tw/view-doc/11/TOL 2027_國際語言學奧林匹亞競賽臺灣國手選拔賽說明簡章.pdf"
       },
       {
-        "title": "複賽之學校推薦辦法",
+        "title": "臺灣代表隊選拔賽複賽之學校推薦辦法",
         "url": "https://www.fg.tp.edu.tw/view-doc/11/2027年國際語言學奧林匹亞競賽臺灣代表隊選拔賽複賽之學校推薦辦法.pdf"
       }
     ],
     "registration": "https://forms.gle/HnDJeEjY8zKDGKAQA"
   },
   "found_via": [
+    {
+      "name": "forms.gle",
+      "url": "https://forms.gle/HnDJeEjY8zKDGKAQA"
+    },
     {
       "name": "北一女中 最新消息",
       "url": "https://www.fg.tp.edu.tw/news/2027%e5%b9%b4%e5%ba%a6%e5%9c%8b%e9%9a%9b%e8%aa%9e%e8%a8%80%e5%ad%b8%e5%a5%a7%e6%9e%97%e5%8c%b9%e4%ba%9e%e7%ab%b6%e8%b3%bd%e8%87%ba%e7%81%a3%e4%bb%a3%e8%a1%a8%e9%9a%8a%e9%81%b8%e6%8b%94%e8%b3%bd/"
@@ -277,22 +286,22 @@
     }
   ],
   "verification": {
-    "last_verified": "2026-12-14",
-    "method": "dual",
+    "last_verified": "2026-12-15",
+    "method": "disputed",
     "unread": [
       "推薦學生名單（附件2）",
       "推薦人數試算表"
     ],
-    "note": null,
+    "note": "兩次讀取的關鍵事實不一致：截止日：2027-01-08 對 2026-12-15",
     "readers": [
       "claude-opus-5-5",
       "claude-opus-5-5"
     ]
   },
   "first_seen": "2026-11-24",
-  "updated": "2026-11-25",
-  "conflict": "學校推薦辦法說學校於 2026 年 12 月 15 日前以電子公文形式寄送「推薦學生名單」至國立臺灣大學語言學研究所；國立臺灣大學 115 年 10 月 13 日函則說以電子郵件方式寄發完成推薦作業。",
-  "level": "verified",
-  "url": "https://yuanaruru.com/tw-hs-contests/contests/2027-iol-taiwan-selection/",
-  "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2027-iol-taiwan-selection.md"
+  "updated": "2026-12-15",
+  "conflict": "國立臺灣大學 115 年 10 月 13 日函請學校以電子郵件寄送推薦學生名單；學校推薦辦法則寫以電子公文形式寄送至國立臺灣大學語言學研究所。",
+  "level": "unverified",
+  "url": null,
+  "markdown": null
 }

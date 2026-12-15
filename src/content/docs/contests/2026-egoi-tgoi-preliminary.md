@@ -1,26 +1,24 @@
 ---
 title: "2027年歐洲女子資訊奧林匹亞競賽(EGOI)初選"
-description: "高級中等以下女學生參加程式設計測驗，依成績擇優錄取 EGOI 選訓營。"
+description: "具APCS或資訊學科能力競賽決賽資格的女學生參加程式設計測驗，爭取進入EGOI選訓營。"
 appliesTo: "2027 這一屆"
 caveat: "須由學校推薦或薦送，學生不能自行報名。"
-lastVerified: 2026-12-14
+lastVerified: 2026-12-15
 kind: "contest"
 deadline: "2026-12-23"
 sources:
   - title: "官方頁面"
     url: "https://tpmso.k12ea.gov.tw/toi/index.php/2026/11/24/9818/"
-  - title: "TGOI初選報名流程說明（PDF）"
+  - title: "TGOI初選報名流程說明"
     url: "https://tpmso.k12ea.gov.tw/toi/wp-content/uploads/2026/11/TGOI初選報名說明_1151120.pdf"
   - title: "EGOI代表隊遴選作業要點"
     url: "https://tpmso.k12ea.gov.tw/toi/index.php/egoi/"
-  - title: "轉發公告：大里高中 校外活動與競賽"
-    url: "https://dlsh.tc.edu.tw/p/406-1068-654106,r2145.php"
-  - title: "轉發公告：新竹女中 活動研習"
-    url: "https://www.hgsh.hc.edu.tw/news/2027%e5%b9%b4%e6%ad%90%e6%b4%b2%e5%a5%b3%e5%ad%90%e8%b3%87%e8%a8%8a%e5%a5%a7%e6%9e%97%e5%8c%b9%e4%ba%9e%e7%ab%b6%e8%b3%bdegoi%e5%88%9d%e9%81%b8-%e6%a0%a1%e5%85%a7%e5%9c%98%e9%ab%94%e5%a0%b1%e5%90%8d/"
-  - title: "轉發公告：新竹高商 消息公佈欄"
-    url: "https://www.hccvs.hc.edu.tw/ischool/public/news_view/show.php?nid=26796"
   - title: "轉發公告：南投高中 最新消息"
     url: "https://www.ntsh.ntct.edu.tw/ischool/public/news_view/show.php?nid=23504"
+  - title: "轉發公告：新竹高商 消息公佈欄"
+    url: "https://www.hccvs.hc.edu.tw/ischool/public/news_view/show.php?nid=26796"
+  - title: "轉發公告：大里高中 校外活動與競賽"
+    url: "https://dlsh.tc.edu.tw/p/406-1068-654106,r2145.php"
   - title: "轉發公告：大安高工 競賽資訊"
     url: "https://www.taivs.tp.edu.tw/content?a=T0RESVRYcFpNMDFVUlhwTmVrRTkwa0ZSUEZ6YTY1RWUwc0dWaW50ZWx5"
   - title: "轉發公告：錦和高中 學生競賽"
@@ -37,6 +35,8 @@ sources:
     url: "https://www.pshs.ntct.edu.tw/ischool/public/news_view/show.php?nid=34202"
   - title: "轉發公告：臺南女中 學生競賽"
     url: "https://www.tngs.tn.edu.tw/2026/11/30/2027%e5%b9%b4%e6%ad%90%e6%b4%b2%e5%a5%b3%e5%ad%90%e8%b3%87%e8%a8%8a%e5%a5%a7%e6%9e%97%e5%8c%b9%e4%ba%9e%e7%ab%b6%e8%b3%bd%e9%81%b8%e8%a8%93%e7%87%9f/"
+  - title: "轉發公告：新竹女中 活動研習"
+    url: "https://www.hgsh.hc.edu.tw/news/2027%e5%b9%b4%e6%ad%90%e6%b4%b2%e5%a5%b3%e5%ad%90%e8%b3%87%e8%a8%8a%e5%a5%a7%e6%9e%97%e5%8c%b9%e4%ba%9e%e7%ab%b6%e8%b3%bdegoi%e5%88%9d%e9%81%b8-%e6%a0%a1%e5%85%a7%e5%9c%98%e9%ab%94%e5%a0%b1%e5%90%8d/"
 ---
 
 ## 重點
@@ -52,16 +52,16 @@ sources:
 
 ## 要交什麼
 
-- 報名：學生報名表，及 APCS 成績證明或資訊學科能力競賽全國決賽參與證明（擇一），由學校或主管機關聯絡人以電子郵件寄送（線上繳交）
-- 初選：到考區參加 3 小時上機程式設計測驗，限用 C++（現場）
+- 報名：學生報名表，以及 APCS 成績證明或資訊學科能力競賽全國決賽參與證明（擇一），由學校或主管機關聯絡人以電子郵件寄送（線上繳交）
+- 初選：C++ 上機程式設計測驗，14:00 至 17:00（現場）
 
 ## 獎項
 
-初選錄取以 25 名為原則，參與後續選訓營培訓；高一（含 9 年級以下）、高二、高三各年級最多先取前四名，其餘名額依總成績擇優錄取。
+初選錄取以 25 名為原則，參與後續培訓（選訓營）：高一（含 9 年級以下）、高二、高三各年級最多先取前 4 名，其餘依總成績擇優錄取；學生另收到成績證明。
 
 ## 時程
 
 | 日期 | 事項 |
 | --- | --- |
 | 2026-12-23 18:00 | 初選報名截止 |
-| 2027-01-09 14:00 | 初選上機實測 |
+| 2027-01-09 13:15 | 初選上機實測（13:15 起報到） |
