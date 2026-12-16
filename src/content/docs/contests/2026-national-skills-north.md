@@ -3,7 +3,7 @@ title: "第57屆全國技能競賽北區分區技能競賽"
 description: "北區8縣市單位推薦的青年組、青少年組選手，在各職類競賽場地進行實地技能操作競賽。"
 appliesTo: "第57屆 這一屆"
 caveat: "報名已於 2026-12-08 截止。"
-lastVerified: 2026-12-15
+lastVerified: 2026-12-16
 kind: "contest"
 deadline: "2026-12-08"
 sources:

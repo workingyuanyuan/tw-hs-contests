@@ -1,0 +1,233 @@
+{
+  "schema": 1,
+  "id": "2027-national-performing-arts-dance",
+  "title": "2027 全國表演藝術大賽暨全國舞臺藝術舞蹈大賽",
+  "edition": "2027",
+  "summary": "個人、雙人或團隊依舞蹈類型分組報名，在臺中市的演藝廳上台比賽舞蹈表演。",
+  "organizers": [
+    {
+      "name": "臺中市政府",
+      "role": "指導"
+    },
+    {
+      "name": "臺中市政府運動局",
+      "role": "主辦"
+    },
+    {
+      "name": "臺中市體育運動與表演藝術文化發展協會",
+      "role": "主辦"
+    },
+    {
+      "name": "臺中市政府文化局",
+      "role": "協辦"
+    },
+    {
+      "name": "中華民國體育運動與表演藝術文化發展協會",
+      "role": "協辦"
+    }
+  ],
+  "categories": [
+    "表演藝術"
+  ],
+  "eligibility": {
+    "levels": [
+      "國小",
+      "國中",
+      "高中",
+      "高職",
+      "五專",
+      "大專",
+      "社會人士"
+    ],
+    "division": "unknown",
+    "regions": [
+      "全國"
+    ],
+    "nomination": "none",
+    "team_min": 1,
+    "team_max": null,
+    "teacher": "unknown",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://bhuntr.com/tw/competitions/bhkjtolx8705ku4sml",
+        "quote": "報名資格 不限，均可以各級學校、舞蹈團體、舞蹈班(系)及舞蹈社或相關社團、俱樂部、公司行號等為單位報名參加比賽。"
+      },
+      {
+        "url": "https://bhuntr.com/tw/competitions/bhkjtolx8705ku4sml",
+        "quote": "學制分齡之組別，檢錄須出示該分級之學生證。"
+      },
+      {
+        "url": "https://bhuntr.com/tw/competitions/bhkjtolx8705ku4sml",
+        "quote": "古典舞組／民族舞組／現代舞組：個人組 3,600元/人；團體小組(3-11人) 2,000元/人；團體組(12人以上) 2,000元/人"
+      }
+    ]
+  },
+  "dates": [
+    {
+      "kind": "registration_deadline",
+      "label": "報名截止",
+      "date": "2027-01-04",
+      "time": "23:59",
+      "original": "116年1月4日(星期一) 23:59",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://bhuntr.com/tw/competitions/bhkjtolx8705ku4sml",
+          "quote": "日期：即日起至 116年1月4日(星期一) 23:59 截止，逾時不予受理。"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "隊伍名稱及報名組別更改截止",
+      "date": "2027-01-07",
+      "time": "23:59",
+      "original": "116年1月7日(星期四) 23:59",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://bhuntr.com/tw/competitions/bhkjtolx8705ku4sml",
+          "quote": "但【隊伍名稱】及【報名組別】於 116年1月7日(星期四) 23:59 後均不得更改。"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "報名網站修改選手資料截止",
+      "date": "2027-01-10",
+      "time": "23:59",
+      "original": "116年1月10日(星期日) 23:59",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://bhuntr.com/tw/competitions/bhkjtolx8705ku4sml",
+          "quote": "報名網站登入修改選手資料截止日期：116年1月10日(星期日) 23:59 截止。"
+        }
+      ]
+    },
+    {
+      "kind": "final_event",
+      "label": "比賽第一天",
+      "date": "2027-01-30",
+      "time": null,
+      "original": "2027年1月30日 (六)",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://bhuntr.com/tw/competitions/bhkjtolx8705ku4sml",
+          "quote": "比賽日期：2027年1月30日 (六)、1月31日 (日)"
+        }
+      ]
+    },
+    {
+      "kind": "final_event",
+      "label": "比賽第二天",
+      "date": "2027-01-31",
+      "time": null,
+      "original": "1月31日 (日)",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://bhuntr.com/tw/competitions/bhkjtolx8705ku4sml",
+          "quote": "比賽日期：2027年1月30日 (六)、1月31日 (日)"
+        }
+      ]
+    }
+  ],
+  "deliverables": [
+    {
+      "stage": "報名",
+      "what": "報名網站填寫隊伍名稱、報名組別與選手資料",
+      "how": "online"
+    },
+    {
+      "stage": "比賽",
+      "what": "古典舞、民族舞、現代舞、芭蕾舞、兒童舞蹈、啦啦舞蹈（爵士、彩球、嘻哈）、當代抒情、百老匯爵士、舞台表演、街舞排舞、MV 等組別的舞蹈演出；檢錄出示學生證或身分證明",
+      "how": "onsite"
+    }
+  ],
+  "attendance": {
+    "value": "all",
+    "where": "臺中市屯區藝文中心演藝廳",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://bhuntr.com/tw/competitions/bhkjtolx8705ku4sml",
+        "quote": "比賽地點：臺中市屯區藝文中心演藝廳（臺中市太平區大興路201號）"
+      },
+      {
+        "url": "https://bhuntr.com/tw/competitions/bhkjtolx8705ku4sml",
+        "quote": "依照分齡組別，比賽當天檢錄須出示相關身分證件證明。"
+      }
+    ]
+  },
+  "fee": {
+    "value": "required",
+    "amount": "依組別每人 1,800 至 3,600 元，雙人組每組 3,600 元",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://bhuntr.com/tw/competitions/bhkjtolx8705ku4sml",
+        "quote": "古典舞組／民族舞組／現代舞組：個人組 3,600元/人；團體小組(3-11人) 2,000元/人；團體組(12人以上) 2,000元/人"
+      },
+      {
+        "url": "https://bhuntr.com/tw/competitions/bhkjtolx8705ku4sml",
+        "quote": "啦啦舞蹈組（彩球／爵士／嘻哈）：個人組 2,800元/人；雙人組 3,600元/組；團體組(3-30人) 1,800元/人"
+      },
+      {
+        "url": "https://bhuntr.com/tw/competitions/bhkjtolx8705ku4sml",
+        "quote": "Mega Team(25人以上) 2,000元/人"
+      }
+    ]
+  },
+  "prizes": {
+    "text": "各組團體賽前三名頒團體獎盃，上場選手各得個人獎盃與參賽獎狀；第四、五名頒團體優等獎獎盃，選手得優等獎牌與參賽獎狀；第一名隊伍另頒最佳指導獎狀。雙人賽與個人賽前三名頒獎盃，第四、五名頒優等獎牌，皆附參賽獎狀。",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://bhuntr.com/tw/competitions/bhkjtolx8705ku4sml",
+        "quote": "各組團體賽：前三名頒發團體獎盃乙座，上場選手頒發個人獎盃一人乙座、參賽獎狀乙份。第四名、第五名頒發團體優等獎獎盃乙座，上場選手優等獎牌一面，選手參賽獎狀乙份。第一名隊伍頒贈最佳指導獎狀乙紙。"
+      },
+      {
+        "url": "https://bhuntr.com/tw/competitions/bhkjtolx8705ku4sml",
+        "quote": "各組雙人賽：前三名頒發上場選手個人獎盃一人乙座，選手參賽獎狀乙份。第四名、第五名頒發優等獎牌一面，選手參賽獎狀乙份。"
+      },
+      {
+        "url": "https://bhuntr.com/tw/competitions/bhkjtolx8705ku4sml",
+        "quote": "各組個人賽：前三名頒發獎盃乙座，選手參賽獎狀乙份。第四名、第五名頒發優等獎牌一面，選手參賽獎狀乙份。"
+      }
+    ]
+  },
+  "ai_policy": {
+    "value": "unknown",
+    "basis": "unread",
+    "evidence": []
+  },
+  "links": {
+    "official": "https://www.facebook.com/NationalPerformanceArtCompetition",
+    "rules": [],
+    "registration": "https://dancer.ex-ce.com/"
+  },
+  "found_via": [
+    {
+      "name": "獎金獵人 競賽平台",
+      "url": "https://bhuntr.com/tw/competitions/bhkjtolx8705ku4sml"
+    }
+  ],
+  "verification": {
+    "last_verified": "2026-12-16",
+    "method": "dual",
+    "unread": [],
+    "note": null,
+    "readers": [
+      "claude-opus-5-5",
+      "claude-opus-5-5"
+    ]
+  },
+  "first_seen": "2026-12-16",
+  "updated": "2026-12-16",
+  "level": "verified",
+  "url": "https://yuanaruru.com/tw-hs-contests/contests/2027-national-performing-arts-dance/",
+  "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2027-national-performing-arts-dance.md"
+}

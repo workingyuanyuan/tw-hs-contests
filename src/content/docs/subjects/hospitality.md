@@ -1,9 +1,9 @@
 ---
 title: "類別：餐旅"
 description: "餐旅類的比賽 4 則，最早在 2026-12-23 23:59 截止。"
-appliesTo: "資料更新至 2026-12-15"
+appliesTo: "資料更新至 2026-12-16"
 caveat: "截止日指新參賽者報名的最後一天，以臺灣時間計。"
-lastVerified: 2026-12-15
+lastVerified: 2026-12-16
 kind: "index"
 sidebar:
   label: "餐旅"

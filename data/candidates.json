@@ -2963,19 +2963,19 @@
   "deadline": "2027-01-15",
   "urls": [
    {
-    "url": "https://efdesign.tw/",
-    "role": "rules",
-    "name": ""
-   },
-   {
     "url": "https://efdesign.tw/docs/2026-2027環境關懷友善設計競賽簡章.pdf",
     "role": "rules",
     "name": ""
    },
    {
-    "url": "https://efdesign.tw/submit",
+    "url": "https://efdesign.tw/register",
     "role": "rules",
     "name": ""
+   },
+   {
+    "url": "https://efdesign.tw/",
+    "role": "announcement",
+    "name": "efdesign.tw"
    },
    {
     "url": "https://efdesign.tw/rules",
@@ -2990,11 +2990,11 @@
   "attempts": 1,
   "record": "2027-moenv-efdesign",
   "note": "single, checked",
-  "change": "44a640bfa2630fb5",
-  "tried": "2026-12-01",
+  "change": "46d45d0f9b8eeca4",
+  "tried": "2026-12-16",
   "second": {
    "attempts": 1,
-   "tried": "2026-12-01",
+   "tried": "2026-12-16",
    "note": "dual"
   }
  },
@@ -21528,6 +21528,26 @@
   "deadline": null,
   "urls": [
    {
+    "url": "https://forms.gle/pVHhgbFk5oZCsVXw7",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://www.fabmall.com.tw/activity-detail/331/",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://www.fabmall.com.tw/upload/download_files/twl_download_26j19_54vjaueuds.pdf",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://www.fabmall.com.tw/upload/download_files/twl_download_26j19_m4zpnxuiup.pdf",
+    "role": "rules",
+    "name": ""
+   },
+   {
     "url": "https://bhuntr.com/tw/competitions/6i0ak3hoe0o5585gob",
     "role": "announcement",
     "name": "獎金獵人 競賽平台"
@@ -21540,10 +21560,11 @@
   "attempts": 1,
   "record": "2027-fab-rising-stars",
   "note": "single, checked",
-  "tried": "2026-12-01",
+  "tried": "2026-12-16",
+  "change": "5d0c5c24933a8cd0",
   "second": {
    "attempts": 1,
-   "tried": "2026-12-01",
+   "tried": "2026-12-16",
    "note": "dual"
   }
  },
@@ -21972,8 +21993,8 @@
   "urls": [
    {
     "url": "https://ws.tycg.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMTExL3JlbGZpbGUvMTI3MTkvMTkwOTAwMC83ZDk1MmM0MC1kYmZkLTRjMTMtOTc5OS1lZDYwMWM3Mjk3ZmEucGRm&n=MjAyN%2bahg%2bWckumWqeWNl%2baWh%2bWMluevgOOAjOWcsOaWueWPg%2biIh%2biXnemWo%2bi4qeihl%2bWFseWJteihjOWLleOAjeW%2bteS7tuewoeeroCjmoLjlrprniYgpLnBkZg%3d%3d",
-    "role": "rules",
-    "name": ""
+    "role": "announcement",
+    "name": "ws.tycg.gov.tw"
    },
    {
     "url": "https://ws.tycg.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMTExL3JlbGZpbGUvMTI3MTkvMTkwOTAwMC83ZDk1MmM0MC1kYmZkLTRjMTMtOTc5OS1lZDYwMWM3Mjk3ZmEuZG9jeA%3d%3d&n=MjAyN%2bahg%2bWckumWqeWNl%2baWh%2bWMluevgOOAjOWcsOaWueWPg%2biIh%2biXnemWo%2bi4qeihl%2bWFseWJteihjOWLleOAjeW%2bteS7tuewoeeroCjmoLjlrprniYgpLmRvY3g%3d",
@@ -22003,13 +22024,8 @@
   "attempts": 1,
   "record": "2026-taoyuan-yige-parade",
   "note": "single, checked",
-  "tried": "2026-12-15",
-  "change": "d40761eb60d532f4",
-  "second": {
-   "attempts": 1,
-   "tried": "2026-12-15",
-   "note": "single"
-  }
+  "tried": "2026-12-16",
+  "change": "af7944301371394c"
  },
  {
   "key": "c0704",
@@ -25019,8 +25035,8 @@
   "urls": [
    {
     "url": "https://www.cgb.com.tw/j2j0n/ThanksActivity.do",
-    "role": "rules",
-    "name": ""
+    "role": "announcement",
+    "name": "www.cgb.com.tw"
    },
    {
     "url": "https://www.cgb.com.tw/j2j0n/ActivityNews/preview/5J780YHQPKH_4140.do",
@@ -25040,12 +25056,12 @@
   "attempts": 1,
   "record": "2027-cgb-thanks-creation",
   "note": "single, checked",
-  "tried": "2026-12-15",
-  "change": "68210ba6555ecbe1",
+  "tried": "2026-12-16",
+  "change": "e245e0ca15a58189",
   "second": {
    "attempts": 1,
-   "tried": "2026-12-15",
-   "note": "disputed"
+   "tried": "2026-12-16",
+   "note": "dual"
   }
  },
  {
@@ -26949,8 +26965,9 @@
   "tried": "2026-12-09",
   "second": {
    "attempts": 2,
-   "tried": "2026-12-09",
-   "note": "skip (這是桃園市政府青年事務局的青年地方創生行動計畫徵選：15 至 45 歲青年組成行動團隊並洽協力單位提案，獲選團隊領取分三期撥付的獎勵金，於 116 年執行一整年)"
+   "tried": "2026-12-16",
+   "note": "skip (這是桃園市政府青年事務局的地方創生行動計畫徵選，屬補助計畫（台地桃園社造資訊網「補助計畫」中的「社群培植」類），獲選行動團隊須於116年執行全年度計畫，獎勵金為)",
+   "retried": "2026-12-16"
   }
  },
  {
@@ -27134,6 +27151,16 @@
   "deadline": "2027-03-31",
   "urls": [
    {
+    "url": "https://www.hgsh.hc.edu.tw/view-doc/14/實施計畫.pdf",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://youthtravel.tw/",
+    "role": "rules",
+    "name": ""
+   },
+   {
     "url": "https://www.hccvs.hc.edu.tw/ischool/public/news_view/show.php?nid=26844",
     "role": "announcement",
     "name": "新竹高商 消息公佈欄"
@@ -27176,10 +27203,11 @@
   "attempts": 1,
   "record": "2027-yda-youth-travel-touching-map",
   "note": "single, checked",
-  "tried": "2026-12-14",
+  "tried": "2026-12-16",
+  "change": "8d66adfc0b13e43e",
   "second": {
    "attempts": 1,
-   "tried": "2026-12-14",
+   "tried": "2026-12-16",
    "note": "dual"
   }
  },
@@ -27619,5 +27647,480 @@
   "record": null,
   "note": "唯一文件是彰化女中設備組轉知科展人類研究倫理審查措施、要求校內於12月21日繳交提報表與名冊的公告，未描述分區科學展覽會本身的參賽資格、報名、評審或獎項，也無可請求的簡章連結。",
   "tried": "2026-12-15"
+ },
+ {
+  "key": "c0899",
+  "title": "2027 COOL酷酷比-我是實業˙城市全國大專校院暨高中職創新創業及創意行銷競賽",
+  "deadline": null,
+  "urls": [
+   {
+    "url": "https://www.jhsh.ntpc.edu.tw/p/406-1000-21570,r51.php?Lang=zh-tw",
+    "role": "announcement",
+    "name": "錦和高中 學生競賽"
+   },
+   {
+    "url": "https://www.mlsh.mlc.edu.tw/ischool/public/news_view/show.php?nid=29040",
+    "role": "announcement",
+    "name": "苗栗高中 學生校外營隊、活動、比賽"
+   },
+   {
+    "url": "https://www.tngs.tn.edu.tw/2026/12/15/%e3%80%8c2027-cool%e9%85%b7%e9%85%b7%e6%af%94-%e6%88%91%e6%98%af%e5%af%a6%e6%a5%ad-%cc%87%e5%9f%8e%e5%b8%82%e5%85%a8%e5%9c%8b%e5%a4%a7%e5%b0%88%e6%a0%a1%e9%99%a2%e6%9a%a8%e9%ab%98%e4%b8%ad%e8%81%b7/",
+    "role": "announcement",
+    "name": "臺南女中 學生競賽"
+   }
+  ],
+  "seen_in": "discover",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "status": "done",
+  "attempts": 1,
+  "record": "2027-tpcu-cool-entrepreneurship",
+  "note": "single, checked",
+  "tried": "2026-12-16",
+  "second": {
+   "attempts": 1,
+   "tried": "2026-12-16",
+   "note": "dual"
+  }
+ },
+ {
+  "key": "c0900",
+  "title": "領導與行動－高中生學習成果發表",
+  "deadline": null,
+  "urls": [
+   {
+    "url": "https://tcfsh.tc.edu.tw/p/406-1076-655272,r4385.php?Lang=zh-tw",
+    "role": "announcement",
+    "name": "臺中一中 校外活動"
+   }
+  ],
+  "seen_in": "discover",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "status": "skipped",
+  "attempts": 1,
+  "record": null,
+  "note": "這是國立成功大學社會科學院與臺南二中、聖功女中、南科實中合辦的高中生學習成果發表會，9組發表題目已排定；轉知公告邀請高中師生報名到場或線上觀摩，文件未提供其他學生報名參賽的方式。",
+  "tried": "2026-12-16"
+ },
+ {
+  "key": "c0901",
+  "title": "116年好政青年培力計畫",
+  "deadline": null,
+  "urls": [
+   {
+    "url": "https://tcfsh.tc.edu.tw/p/406-1076-655274,r4385.php?Lang=zh-tw",
+    "role": "announcement",
+    "name": "臺中一中 校外活動"
+   }
+  ],
+  "seen_in": "discover",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "status": "skipped",
+  "attempts": 1,
+  "record": null,
+  "note": "此為教育部青年發展署補助計畫：由高級中等學校提出申請、以校內學生為對象規劃實作課程，核給經費補助；並非學生參賽、經評審給予名次、獎項或獎狀的競賽。",
+  "tried": "2026-12-16"
+ },
+ {
+  "key": "c0902",
+  "title": "第一屆《推理》短劇改編獎",
+  "deadline": null,
+  "urls": [
+   {
+    "url": "https://bhuntr.com/tw/competitions/09r7m0ramd0e322xih",
+    "role": "announcement",
+    "name": "獎金獵人 競賽平台"
+   }
+  ],
+  "seen_in": "discover",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "status": "done",
+  "attempts": 1,
+  "record": "2027-mystery-drama-adaptation",
+  "note": "single, checked",
+  "tried": "2026-12-16",
+  "second": {
+   "attempts": 1,
+   "tried": "2026-12-16",
+   "note": "dual"
+  }
+ },
+ {
+  "key": "c0903",
+  "title": "2027青春設計節 創意設計競賽",
+  "deadline": null,
+  "urls": [
+   {
+    "url": "https://bhuntr.com/tw/competitions/4u74jk7tf4ed5hf8tz",
+    "role": "announcement",
+    "name": "獎金獵人 競賽平台"
+   }
+  ],
+  "seen_in": "discover",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "status": "skipped",
+  "attempts": 1,
+  "record": null,
+  "note": "2027青春設計節創意設計競賽限國內大專院校大一至碩士班在學學生報名，高中職學生不得參加。",
+  "tried": "2026-12-16"
+ },
+ {
+  "key": "c0904",
+  "title": "2027 LAB X 藝術跨域實驗平台-青年創作工作室 甄選",
+  "deadline": null,
+  "urls": [
+   {
+    "url": "https://bhuntr.com/tw/competitions/50j69mwjpaeiascrh4",
+    "role": "announcement",
+    "name": "獎金獵人 競賽平台"
+   }
+  ],
+  "seen_in": "discover",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "status": "skipped",
+  "attempts": 1,
+  "record": null,
+  "note": "此為臺中國家歌劇院「青年創作工作室」駐館培育計畫的甄選：入選者（至多 2 組）獲研創補助，須全程參加導師會議、培訓工作坊、階段測試與成果分享會，不評名次、不頒獎項或獎狀，屬創作培育計畫而非競賽。",
+  "tried": "2026-12-16"
+ },
+ {
+  "key": "c0905",
+  "title": "2026 第三屆成功永續金質獎",
+  "deadline": null,
+  "urls": [
+   {
+    "url": "https://bhuntr.com/tw/competitions/5inxraoxmjoveyda5y",
+    "role": "announcement",
+    "name": "獎金獵人 競賽平台"
+   }
+  ],
+  "seen_in": "discover",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "status": "skipped",
+  "attempts": 1,
+  "record": null,
+  "note": "成功永續金質獎由國立成功大學智慧永續行動產學聯盟主辦，評選對象為設立於中華民國境內之公民營企業、政府機關或相關組織，不開放高中職學生參加，非本目錄收錄之競賽。",
+  "tried": "2026-12-16"
+ },
+ {
+  "key": "c0906",
+  "title": "2026pixiv台灣學生插畫比賽",
+  "deadline": null,
+  "urls": [
+   {
+    "url": "https://bhuntr.com/tw/competitions/6vxjtl9v5ytk05hx80",
+    "role": "announcement",
+    "name": "獎金獵人 競賽平台"
+   }
+  ],
+  "seen_in": "discover",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "status": "done",
+  "attempts": 1,
+  "record": "2027-pixiv-tw-student-illustration",
+  "note": "single, checked",
+  "tried": "2026-12-16",
+  "second": {
+   "attempts": 1,
+   "tried": "2026-12-16",
+   "note": "dual"
+  }
+ },
+ {
+  "key": "c0907",
+  "title": "2027 L'Oréal Brandstorm 萊雅全球商業競賽｜台灣賽",
+  "deadline": null,
+  "urls": [
+   {
+    "url": "https://bhuntr.com/tw/competitions/8hwcx7lnpg8ithllxh",
+    "role": "announcement",
+    "name": "獎金獵人 競賽平台"
+   },
+   {
+    "url": "https://brandstorm.loreal.com/web/en/terms",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://pse.is/9urtra",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://brandstorm.loreal.com/en/users/sign_up?participate_modal=true&redirect_to=%2Fen%2Fchallenges%2Ftaiwan%3Fparticipate_modal%3Dtrue",
+    "role": "rules",
+    "name": ""
+   }
+  ],
+  "seen_in": "discover",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "status": "done",
+  "attempts": 1,
+  "record": "2027-loreal-brandstorm-taiwan",
+  "note": "single, checked",
+  "tried": "2026-12-16",
+  "second": {
+   "attempts": 1,
+   "tried": "2026-12-16",
+   "note": "dual"
+  }
+ },
+ {
+  "key": "c0908",
+  "title": "2027年第二屆乙臻盃歌唱比賽",
+  "deadline": null,
+  "urls": [
+   {
+    "url": "https://bhuntr.com/tw/competitions/a0860kazp2osw5el3p",
+    "role": "announcement",
+    "name": "獎金獵人 競賽平台"
+   }
+  ],
+  "seen_in": "discover",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-yizhen-cup-singing",
+  "note": "single, checked",
+  "tried": "2026-12-16",
+  "second": {
+   "attempts": 1,
+   "tried": "2026-12-16",
+   "note": "dual"
+  }
+ },
+ {
+  "key": "c0909",
+  "title": "2027 全國表演藝術大賽暨全國舞臺藝術舞蹈大賽",
+  "deadline": null,
+  "urls": [
+   {
+    "url": "https://bhuntr.com/tw/competitions/bhkjtolx8705ku4sml",
+    "role": "announcement",
+    "name": "獎金獵人 競賽平台"
+   },
+   {
+    "url": "https://dancer.ex-ce.com/",
+    "role": "rules",
+    "name": ""
+   }
+  ],
+  "seen_in": "discover",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "status": "done",
+  "attempts": 1,
+  "record": "2027-national-performing-arts-dance",
+  "note": "single, checked",
+  "tried": "2026-12-16",
+  "second": {
+   "attempts": 1,
+   "tried": "2026-12-16",
+   "note": "dual"
+  }
+ },
+ {
+  "key": "c0910",
+  "title": "日台高校AI甲子園工作坊暨預賽",
+  "deadline": null,
+  "urls": [
+   {
+    "url": "https://bhuntr.com/tw/competitions/bqy0suckihje1rlqbx",
+    "role": "announcement",
+    "name": "獎金獵人 競賽平台"
+   }
+  ],
+  "seen_in": "discover",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "status": "done",
+  "attempts": 1,
+  "record": "2027-ai-koshien-taiwan-japan",
+  "note": "single, checked",
+  "tried": "2026-12-16",
+  "second": {
+   "attempts": 1,
+   "tried": "2026-12-16",
+   "note": "dual"
+  }
+ },
+ {
+  "key": "c0911",
+  "title": "今天也要好好說話！徵你最有禮的社交貼圖",
+  "deadline": null,
+  "urls": [
+   {
+    "url": "https://bhuntr.com/tw/competitions/c2ae3zwyi75vrnwxxj",
+    "role": "announcement",
+    "name": "獎金獵人 競賽平台"
+   }
+  ],
+  "seen_in": "discover",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "status": "skipped",
+  "attempts": 1,
+  "record": null,
+  "note": "這是 LINE Creators Market 的貼圖特輯促銷活動：創作者送出全新貼圖，通過一般貼圖審核並上架者可獲橫幅與官方帳號曝光，沒有評審排名，也不頒發獎金、獎項或獎狀。",
+  "tried": "2026-12-16"
+ },
+ {
+  "key": "c0912",
+  "title": "第二屆揚雄畫嘉盃學生繪畫比賽",
+  "deadline": null,
+  "urls": [
+   {
+    "url": "https://bhuntr.com/tw/competitions/god22q5nm5vymyoco1",
+    "role": "announcement",
+    "name": "獎金獵人 競賽平台"
+   }
+  ],
+  "seen_in": "discover",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-zhuqi-yangxiong-painting",
+  "note": "single, checked",
+  "tried": "2026-12-16",
+  "second": {
+   "attempts": 1,
+   "tried": "2026-12-16",
+   "note": "dual"
+  }
+ },
+ {
+  "key": "c0913",
+  "title": "寶吉祥文史教育協會 第五屆中小學生 成語故事徵文比賽",
+  "deadline": null,
+  "urls": [
+   {
+    "url": "https://bhuntr.com/tw/competitions/oqhk0e8iil7mee0066",
+    "role": "announcement",
+    "name": "獎金獵人 競賽平台"
+   }
+  ],
+  "seen_in": "discover",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "status": "done",
+  "attempts": 1,
+  "record": "2027-gloje-idiom-story-essay",
+  "note": "single, checked",
+  "tried": "2026-12-16",
+  "second": {
+   "attempts": 1,
+   "tried": "2026-12-16",
+   "note": "dual"
+  }
+ },
+ {
+  "key": "c0914",
+  "title": "歐洲盃國際音樂藝術大賽 台灣初賽",
+  "deadline": null,
+  "urls": [
+   {
+    "url": "https://bhuntr.com/tw/competitions/qy1h23xf0ijrx21fla",
+    "role": "announcement",
+    "name": "獎金獵人 競賽平台"
+   },
+   {
+    "url": "https://www.kfem.info/歐洲盃-台灣初賽",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://www.kfem.info/歐洲盃德國決賽",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://www.kfem.info/歐洲盃初賽報名簡章",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://www.kfem.info/iemconlinevideosubmissionmode",
+    "role": "rules",
+    "name": ""
+   }
+  ],
+  "seen_in": "discover",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "status": "done",
+  "attempts": 1,
+  "record": "2027-kfem-european-music-taiwan",
+  "note": "single, checked",
+  "tried": "2026-12-16",
+  "second": {
+   "attempts": 1,
+   "tried": "2026-12-16",
+   "note": "single"
+  }
+ },
+ {
+  "key": "c0915",
+  "title": "第七屆集賢文化獎：彩繪永安風情 繪畫徵件比賽",
+  "deadline": null,
+  "urls": [
+   {
+    "url": "https://bhuntr.com/tw/competitions/uoga0q8unkngc2s8h8",
+    "role": "announcement",
+    "name": "獎金獵人 競賽平台"
+   }
+  ],
+  "seen_in": "discover",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-tianwen-jixian-painting",
+  "note": "single, checked",
+  "tried": "2026-12-16",
+  "second": {
+   "attempts": 1,
+   "tried": "2026-12-16",
+   "note": "dual"
+  }
+ },
+ {
+  "key": "c0916",
+  "title": "116 年全國美術展徵件",
+  "deadline": null,
+  "urls": [
+   {
+    "url": "https://bhuntr.com/tw/competitions/zyfad23ohtwhmgkerk",
+    "role": "announcement",
+    "name": "獎金獵人 競賽平台"
+   },
+   {
+    "url": "https://www.ntmofa.gov.tw/News_Actives_photo.aspx?n=1466&sms=11893",
+    "role": "rules",
+    "name": ""
+   }
+  ],
+  "seen_in": "discover",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "status": "done",
+  "attempts": 1,
+  "record": "2027-ntmofa-national-art-exhibition",
+  "note": "single, checked",
+  "tried": "2026-12-16",
+  "second": {
+   "attempts": 1,
+   "tried": "2026-12-16",
+   "note": "dual"
+  }
  }
 ]

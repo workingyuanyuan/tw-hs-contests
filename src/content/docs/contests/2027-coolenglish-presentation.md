@@ -3,7 +3,7 @@ title: "116 年度普技高運用Cool English 自主學習簡報比賽"
 description: "高中職與五專一至三年級學生個人以簡報及解說影片，分享運用酷英平臺自主學習英語的方法與成果。"
 appliesTo: "116 年度 這一屆"
 caveat: "日期與時間都是臺灣時間。"
-lastVerified: 2026-12-15
+lastVerified: 2026-12-16
 kind: "contest"
 deadline: "2027-01-15"
 sources:

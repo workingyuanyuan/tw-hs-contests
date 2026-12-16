@@ -3,7 +3,7 @@ title: "全國創新行銷暨小論文競賽"
 description: "高中職與大學部學生 2 至 6 人組隊，就創新服務、品牌策略、數位社群等行銷主題提出小論文、專題或企劃作品。"
 appliesTo: "2026 這一屆"
 caveat: "報名已於 2026-12-04 截止。"
-lastVerified: 2026-12-15
+lastVerified: 2026-12-16
 kind: "contest"
 deadline: "2026-12-04"
 sources:

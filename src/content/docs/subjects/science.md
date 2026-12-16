@@ -1,9 +1,9 @@
 ---
 title: "類別：自然科學"
 description: "自然科學類的比賽 14 則，最早在 2026-12-17 截止。"
-appliesTo: "資料更新至 2026-12-15"
+appliesTo: "資料更新至 2026-12-16"
 caveat: "截止日指新參賽者報名的最後一天，以臺灣時間計。"
-lastVerified: 2026-12-15
+lastVerified: 2026-12-16
 kind: "index"
 sidebar:
   label: "自然科學"

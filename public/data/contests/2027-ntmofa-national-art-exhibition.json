@@ -1,0 +1,212 @@
+{
+  "schema": 1,
+  "id": "2027-ntmofa-national-art-exhibition",
+  "title": "116年全國美術展",
+  "edition": "116 年",
+  "summary": "個人或團體以水墨、書法、油畫、雕塑、攝影、新媒體藝術等 11 類美術創作參加評選。",
+  "organizers": [
+    {
+      "name": "國立臺灣美術館",
+      "role": "主辦"
+    }
+  ],
+  "categories": [
+    "美術"
+  ],
+  "eligibility": {
+    "levels": [
+      "國小",
+      "國中",
+      "高中",
+      "高職",
+      "五專",
+      "大專",
+      "社會人士"
+    ],
+    "division": "mixed",
+    "regions": [
+      "全國"
+    ],
+    "nomination": "none",
+    "team_min": null,
+    "team_max": null,
+    "teacher": "unknown",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://event.culture.tw/mocweb/reg/NTMOFA/Detail.init.ctr?actId=60181",
+        "quote": "一、具中華民國國籍或持有中華民國居留證之個人或團體，以團體參賽者，需有二分之一以上持有中華民國國籍或在臺居住證明。"
+      },
+      {
+        "url": "https://event.culture.tw/mocweb/reg/NTMOFA/Detail.init.ctr?actId=60181",
+        "quote": "三、不限參賽類別，每人每類以提報一件參賽作品為限，但同一件作品不得同時跨類別參賽。"
+      },
+      {
+        "url": "https://event.culture.tw/mocweb/reg/NTMOFA/Detail.init.ctr?actId=60181",
+        "quote": "一、本屆一律採「線上報名」，報名期間為116年1月6日至1月20日止"
+      }
+    ]
+  },
+  "dates": [
+    {
+      "kind": "registration_deadline",
+      "label": "線上報名截止",
+      "date": "2027-01-20",
+      "time": "17:00",
+      "original": "116-01-06 ~ 116-01-20 17:00",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://bhuntr.com/tw/competitions/zyfad23ohtwhmgkerk",
+          "quote": "線上報名：116-01-06 ~ 116-01-20 17:00（國立臺灣美術館官網進入線上報名系統，資料不全不予受理）"
+        },
+        {
+          "url": "https://event.culture.tw/mocweb/reg/NTMOFA/Detail.init.ctr?actId=60181",
+          "quote": "一、本屆一律採「線上報名」，報名期間為116年1月6日至1月20日止"
+        }
+      ]
+    },
+    {
+      "kind": "submission_deadline",
+      "label": "篆刻、版畫類初審原件收件截止（以郵戳為憑）",
+      "date": "2027-01-20",
+      "time": null,
+      "original": "116-01-14 ~ 01-20（以郵戳為憑）",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://bhuntr.com/tw/competitions/zyfad23ohtwhmgkerk",
+          "quote": "篆刻、版畫初審原件收件：116-01-14 ~ 01-20（以郵戳為憑）"
+        }
+      ]
+    },
+    {
+      "kind": "submission_deadline",
+      "label": "入圍者複審原件收件截止",
+      "date": "2027-04-09",
+      "time": null,
+      "original": "116-04-07 ~ 04-09",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://bhuntr.com/tw/competitions/zyfad23ohtwhmgkerk",
+          "quote": "複審原件收件：116-04-07 ~ 04-09（親送或寄至國立臺灣美術館，逾期視同放棄）"
+        }
+      ]
+    },
+    {
+      "kind": "result_announcement",
+      "label": "得獎名單公告期限",
+      "date": "2027-05-31",
+      "time": null,
+      "original": "116-05-31 前",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://bhuntr.com/tw/competitions/zyfad23ohtwhmgkerk",
+          "quote": "得獎公告：116-05-31 前（官網公告，個別通知）"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "作品退件截止",
+      "date": "2027-11-30",
+      "time": null,
+      "original": "116-11-30 前",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://bhuntr.com/tw/competitions/zyfad23ohtwhmgkerk",
+          "quote": "作品退件截止：116-11-30 前"
+        }
+      ]
+    }
+  ],
+  "deliverables": [
+    {
+      "stage": "報名與初審",
+      "what": "個人資料、授權書與切結書，作品資料及 JPG 作品圖檔；新媒體藝術、綜合媒材另附 5 分鐘內影音檔；攝影、新媒體藝術、綜合媒材另附「展示規劃」PDF",
+      "how": "online"
+    },
+    {
+      "stage": "初審（篆刻、版畫類）",
+      "what": "作品原件，貼上報名系統下載的標籤",
+      "how": "mail"
+    },
+    {
+      "stage": "複審（入圍者）",
+      "what": "實體原作，親送或寄至國立臺灣美術館",
+      "how": "mail"
+    }
+  ],
+  "attendance": {
+    "value": "unknown",
+    "where": null,
+    "basis": "unread",
+    "evidence": []
+  },
+  "fee": {
+    "value": "unknown",
+    "amount": null,
+    "basis": "unread",
+    "evidence": []
+  },
+  "prizes": {
+    "text": "每類別獨立評選，獎項可從缺：金牌獎新台幣 250,000 元、銀牌獎 120,000 元、銅牌獎 80,000 元（皆含稅），各附獎狀、獎座；入選者獲入選證書，無獎金。入選及得獎者皆獲展覽專輯 2 冊。",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://bhuntr.com/tw/competitions/zyfad23ohtwhmgkerk",
+        "quote": "六、獎勵（每個類別獨立評選，獎項皆可從缺） 金牌獎：新台幣 250,000 元（含稅），獎狀、獎座 銀牌獎：新台幣 120,000 元（含稅），獎狀、獎座 銅牌獎：新台幣 80,000 元（含稅），獎狀、獎座"
+      },
+      {
+        "url": "https://bhuntr.com/tw/competitions/zyfad23ohtwhmgkerk",
+        "quote": "入選：無獎金，入選證書 所有入選、得獎者，皆獲得展覽專輯 2 冊。"
+      }
+    ]
+  },
+  "ai_policy": {
+    "value": "allowed",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://event.culture.tw/mocweb/reg/NTMOFA/Detail.init.ctr?actId=60181",
+        "quote": "五、參賽作品若有使用AI技術者，須將其創作理念及AI技術使用內容詳述於作品說明資料。"
+      }
+    ]
+  },
+  "links": {
+    "official": "https://event.culture.tw/mocweb/reg/NTMOFA/Detail.init.ctr?actId=60181",
+    "rules": [
+      {
+        "title": "「116年全國美術展」徵件簡章（PDF）",
+        "url": "https://event.culture.tw/userFiles/NTMOFA/DownloadFile/01/60181/01/60181_00_667353.pdf"
+      }
+    ],
+    "registration": null
+  },
+  "found_via": [
+    {
+      "name": "獎金獵人 競賽平台",
+      "url": "https://bhuntr.com/tw/competitions/zyfad23ohtwhmgkerk"
+    }
+  ],
+  "verification": {
+    "last_verified": "2026-12-16",
+    "method": "dual",
+    "unread": [
+      "「116年全國美術展」徵件簡章（PDF 附件）"
+    ],
+    "note": null,
+    "readers": [
+      "claude-opus-5-5",
+      "claude-opus-5-5"
+    ]
+  },
+  "first_seen": "2026-12-16",
+  "updated": "2026-12-16",
+  "level": "verified",
+  "url": "https://yuanaruru.com/tw-hs-contests/contests/2027-ntmofa-national-art-exhibition/",
+  "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2027-ntmofa-national-art-exhibition.md"
+}

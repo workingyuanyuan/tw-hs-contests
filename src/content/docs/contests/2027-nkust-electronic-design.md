@@ -3,7 +3,7 @@ title: "2027年第二十三屆全國電子設計創意競賽"
 description: "大專校院及高中職學生至多 8 人組隊，參加電子設計創意競賽。"
 appliesTo: "第二十三屆 這一屆"
 caveat: "日期與時間都是臺灣時間。"
-lastVerified: 2026-12-15
+lastVerified: 2026-12-16
 kind: "contest"
 deadline: "2027-03-02"
 sources:

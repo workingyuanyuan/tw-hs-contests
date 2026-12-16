@@ -3,7 +3,7 @@ title: "2027 二林鎮創意花燈彩繪比賽"
 description: "高中職以上民眾、國中小學生與幼兒園童以生肖羊、過年元宵或二林特色為題彩繪花燈。"
 appliesTo: "2027 這一屆"
 caveat: "報名已於 2026-12-13 截止。"
-lastVerified: 2026-12-15
+lastVerified: 2026-12-16
 kind: "contest"
 deadline: "2026-12-13"
 sources:

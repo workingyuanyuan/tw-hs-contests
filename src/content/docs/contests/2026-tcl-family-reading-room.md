@@ -3,7 +3,7 @@ title: "家家有個小書房——讀家光景"
 description: "持臺中市立圖書館家庭借閱證的讀者，以「讀家光景」為題投稿家中閱讀角落照片與推薦書文案。"
 appliesTo: "2026（第十屆） 這一屆"
 caveat: "高中職學生與大專生或社會人士同組評比。"
-lastVerified: 2026-12-15
+lastVerified: 2026-12-16
 kind: "contest"
 deadline: "2026-12-31"
 sources:

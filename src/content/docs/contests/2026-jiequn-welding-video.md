@@ -3,7 +3,7 @@ title: "【2026 傑群盃】一焊成名！校園焊接影片競賽"
 description: "焊接相關科系學生與焊接訓練學員個人拍攝展現焊接實作技術與工業安全的短影片。"
 appliesTo: "2026 這一屆"
 caveat: "報名已於 2026-12-14 截止。"
-lastVerified: 2026-12-15
+lastVerified: 2026-12-16
 kind: "contest"
 deadline: "2026-12-14"
 sources:

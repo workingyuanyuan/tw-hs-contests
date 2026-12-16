@@ -1,0 +1,869 @@
+{
+ "date": "2026-12-16",
+ "discover": {
+  "taivs": {
+   "name": "大安高工 競賽資訊",
+   "pages": 1,
+   "seen": 25,
+   "new": 1,
+   "oldest": "2026-11-18",
+   "stop": "end",
+   "status": "ok",
+   "first_page": 25
+  },
+  "ksvs": {
+   "name": "高雄高工 競賽公告",
+   "pages": 1,
+   "seen": 59,
+   "new": 0,
+   "oldest": "2026-10-20",
+   "stop": "seen",
+   "status": "ok",
+   "first_page": 59
+  },
+  "fhsh": {
+   "name": "鳳新高中 營隊競賽",
+   "pages": 1,
+   "seen": 15,
+   "new": 0,
+   "oldest": "2026-11-05",
+   "stop": "seen",
+   "status": "ok",
+   "first_page": 15
+  },
+  "nknush": {
+   "name": "高師大附中 校外競賽與活動",
+   "pages": 1,
+   "seen": 24,
+   "new": 0,
+   "oldest": "2026-12-04",
+   "stop": "seen",
+   "status": "ok",
+   "first_page": 24
+  },
+  "tngs": {
+   "name": "臺南女中 學生競賽",
+   "pages": 2,
+   "seen": 20,
+   "new": 3,
+   "oldest": "2026-11-12",
+   "stop": "seen",
+   "status": "ok",
+   "first_page": 10
+  },
+  "tlsh": {
+   "name": "斗六高中 營隊研習競賽",
+   "pages": 1,
+   "seen": 100,
+   "new": 0,
+   "oldest": "2026-11-02",
+   "stop": "seen",
+   "status": "ok",
+   "first_page": 100
+  },
+  "chsh": {
+   "name": "彰化高中 競賽公告",
+   "pages": 1,
+   "seen": 50,
+   "new": 0,
+   "oldest": "2026-06-30",
+   "stop": "seen",
+   "status": "ok",
+   "first_page": 50
+  },
+  "hssh": {
+   "name": "西松高中 校外競賽公告",
+   "pages": 1,
+   "seen": 10,
+   "new": 0,
+   "oldest": "2026-10-30",
+   "stop": "seen",
+   "status": "ok",
+   "first_page": 10
+  },
+  "dlsh": {
+   "name": "大里高中 校外活動與競賽",
+   "pages": 3,
+   "seen": 60,
+   "new": 12,
+   "oldest": "2026-11-17",
+   "stop": "seen",
+   "status": "ok",
+   "first_page": 20
+  },
+  "scime": {
+   "name": "全國技藝競賽資訊平臺 商業類",
+   "pages": 1,
+   "seen": 30,
+   "new": 0,
+   "oldest": "2026-05-18",
+   "stop": "seen",
+   "status": "ok",
+   "first_page": 30
+  },
+  "ntunhs": {
+   "name": "臺北護理健康大學 學生專題競賽",
+   "pages": 1,
+   "seen": 1,
+   "new": 0,
+   "oldest": null,
+   "stop": "seen",
+   "status": "ok",
+   "first_page": 1
+  },
+  "ewant": {
+   "name": "ewant 育網自主學習競賽",
+   "pages": 1,
+   "seen": 7,
+   "new": 0,
+   "oldest": "2021-03-01",
+   "stop": "seen",
+   "status": "ok",
+   "first_page": 7
+  },
+  "bhuntr": {
+   "name": "獎金獵人 競賽平台",
+   "pages": 1,
+   "seen": 191,
+   "new": 27,
+   "oldest": null,
+   "stop": "end",
+   "status": "ok",
+   "first_page": 191
+  },
+  "shs": {
+   "name": "中學生網站",
+   "pages": 1,
+   "seen": 10,
+   "new": 0,
+   "oldest": "2026-08-03",
+   "stop": "seen",
+   "status": "ok",
+   "first_page": 10
+  },
+  "mxeduc": {
+   "name": "旺宏教育基金會",
+   "pages": 1,
+   "seen": 8,
+   "new": 0,
+   "oldest": "2026-05-22",
+   "stop": "seen",
+   "status": "ok",
+   "first_page": 8
+  },
+  "fg": {
+   "name": "北一女中 最新消息",
+   "pages": 2,
+   "seen": 52,
+   "new": 1,
+   "oldest": "2026-11-03",
+   "stop": "seen",
+   "status": "ok",
+   "first_page": 32
+  },
+  "csghs": {
+   "name": "中山女高 最新消息",
+   "pages": 2,
+   "seen": 51,
+   "new": 2,
+   "oldest": "2026-08-03",
+   "stop": "seen",
+   "status": "ok",
+   "first_page": 36
+  },
+  "aicup": {
+   "name": "AI CUP",
+   "pages": 1,
+   "seen": 20,
+   "new": 0,
+   "oldest": "2025-07-15",
+   "stop": "seen",
+   "status": "ok",
+   "first_page": 20
+  },
+  "mediatek": {
+   "name": "聯發科技 智在家鄉",
+   "pages": 1,
+   "seen": 5,
+   "new": 0,
+   "oldest": "2025-08-13",
+   "stop": "seen",
+   "status": "ok",
+   "first_page": 5
+  },
+  "twsf": {
+   "name": "臺灣國際科學展覽會 TISF",
+   "pages": 2,
+   "seen": 17,
+   "new": 11,
+   "oldest": "2025-08-19",
+   "stop": "old",
+   "status": "ok",
+   "first_page": 8
+  },
+  "jhsh": {
+   "name": "錦和高中 學生競賽",
+   "pages": 1,
+   "seen": 20,
+   "new": 1,
+   "oldest": "2026-11-19",
+   "stop": "end",
+   "status": "ok",
+   "first_page": 20
+  },
+  "scvs": {
+   "name": "三重商工 學生事務公告",
+   "pages": 2,
+   "seen": 24,
+   "new": 3,
+   "oldest": "2026-01-05",
+   "stop": "seen",
+   "status": "ok",
+   "first_page": 12
+  },
+  "ykvs": {
+   "name": "鶯歌工商 最新消息",
+   "pages": 2,
+   "seen": 40,
+   "new": 1,
+   "oldest": "2026-09-29",
+   "stop": "seen",
+   "status": "ok",
+   "first_page": 20
+  },
+  "ltivs": {
+   "name": "羅東高工 最新消息",
+   "pages": 1,
+   "seen": 19,
+   "new": 0,
+   "oldest": "2026-08-19",
+   "stop": "seen",
+   "status": "ok",
+   "first_page": 19
+  },
+  "sssh": {
+   "name": "壽山高中 校外競賽",
+   "pages": 1,
+   "seen": 24,
+   "new": 0,
+   "oldest": "2026-09-11",
+   "stop": "seen",
+   "status": "ok",
+   "first_page": 24
+  },
+  "k12ea": {
+   "name": "教育部國民及學前教育署 公文公告平台",
+   "pages": 2,
+   "seen": 20,
+   "new": 1,
+   "oldest": "2026-12-03",
+   "stop": "seen",
+   "status": "ok",
+   "first_page": 10
+  },
+  "aidea": {
+   "name": "AIdea 人工智慧共創平台 競賽議題",
+   "pages": 1,
+   "seen": 8,
+   "new": 0,
+   "oldest": "2026-09-16",
+   "stop": "seen",
+   "status": "ok",
+   "first_page": 8
+  },
+  "wlsh": {
+   "name": "武陵高中 校外競賽",
+   "pages": 2,
+   "seen": 40,
+   "new": 2,
+   "oldest": "2026-09-04",
+   "stop": "seen",
+   "status": "ok",
+   "first_page": 20
+  },
+  "cksh": {
+   "name": "成功高中 活動競賽",
+   "pages": 2,
+   "seen": 31,
+   "new": 0,
+   "oldest": "2026-12-03",
+   "stop": "seen",
+   "status": "ok",
+   "first_page": 16
+  },
+  "ttsh": {
+   "name": "大同高中 學生競賽活動",
+   "pages": 1,
+   "seen": 21,
+   "new": 0,
+   "oldest": "2026-12-03",
+   "stop": "seen",
+   "status": "ok",
+   "first_page": 21
+  },
+  "hshs": {
+   "name": "海山高中 學生競賽活動",
+   "pages": 1,
+   "seen": 12,
+   "new": 0,
+   "oldest": null,
+   "stop": "seen",
+   "status": "ok",
+   "first_page": 12
+  },
+  "cygsh": {
+   "name": "嘉義女中 競賽與投稿",
+   "pages": 1,
+   "seen": 65,
+   "new": 2,
+   "oldest": "2025-08-01",
+   "stop": "end",
+   "status": "ok",
+   "first_page": 65
+  },
+  "tcfsh": {
+   "name": "臺中一中 校外活動",
+   "pages": 2,
+   "seen": 40,
+   "new": 19,
+   "oldest": "2026-11-09",
+   "stop": "seen",
+   "status": "ok",
+   "first_page": 20
+  },
+  "hgsh": {
+   "name": "新竹女中 活動研習",
+   "pages": 1,
+   "seen": 20,
+   "new": 0,
+   "oldest": "2026-12-02",
+   "stop": "seen",
+   "status": "ok",
+   "first_page": 20
+  },
+  "ccshpt": {
+   "name": "潮州高中 學生課外活動",
+   "pages": 1,
+   "seen": 10,
+   "new": 0,
+   "oldest": "2026-11-25",
+   "stop": "seen",
+   "status": "ok",
+   "first_page": 10
+  },
+  "mlaivs": {
+   "name": "苗栗農工 處室公告",
+   "pages": 2,
+   "seen": 200,
+   "new": 3,
+   "oldest": "2022-10-05",
+   "stop": "seen",
+   "status": "ok",
+   "first_page": 100
+  },
+  "nkhs": {
+   "name": "南港高工 重要資訊",
+   "pages": 1,
+   "seen": 100,
+   "new": 0,
+   "oldest": "2026-08-05",
+   "stop": "seen",
+   "status": "ok",
+   "first_page": 100
+  },
+  "kmsh": {
+   "name": "金門高中 最新消息",
+   "pages": 2,
+   "seen": 200,
+   "new": 1,
+   "oldest": "2026-06-24",
+   "stop": "seen",
+   "status": "ok",
+   "first_page": 100
+  },
+  "hccvs": {
+   "name": "新竹高商 消息公佈欄",
+   "pages": 2,
+   "seen": 200,
+   "new": 10,
+   "oldest": "2026-09-21",
+   "stop": "seen",
+   "status": "ok",
+   "first_page": 100
+  },
+  "pshs": {
+   "name": "暨大附中 學生研習與競賽活動",
+   "pages": 2,
+   "seen": 200,
+   "new": 4,
+   "oldest": "2026-09-30",
+   "stop": "seen",
+   "status": "ok",
+   "first_page": 100
+  },
+  "ntsh": {
+   "name": "南投高中 最新消息",
+   "pages": 2,
+   "seen": 200,
+   "new": 4,
+   "oldest": "2026-10-20",
+   "stop": "seen",
+   "status": "ok",
+   "first_page": 100
+  },
+  "mlsh": {
+   "name": "苗栗高中 學生校外營隊、活動、比賽",
+   "pages": 2,
+   "seen": 200,
+   "new": 1,
+   "oldest": "2026-10-19",
+   "stop": "seen",
+   "status": "ok",
+   "first_page": 100
+  }
+ },
+ "recheck": {
+  "confirmed": [
+   "2025-danjiang-bridge-window-photo",
+   "2026-aerc-ksu",
+   "2026-bangkok-intl-invention-fair",
+   "2026-cheer100-tainan-music",
+   "2026-chithink-stock-simulation",
+   "2026-chsmr-disability-week-arts",
+   "2026-chtiia-creative-entrepreneurship",
+   "2026-cufa-next-idol",
+   "2026-cute-ai-japanese-marketing",
+   "2026-dajiamazu-original-music",
+   "2026-deglobalart-red-envelope",
+   "2026-economics-olympiad-school-round",
+   "2026-egoi-tgoi-preliminary",
+   "2026-epilepsy-essay",
+   "2026-erlin-lantern-painting",
+   "2026-esp-vocabulary-listening-speaking",
+   "2026-fuso-ai-music",
+   "2026-hl-smart-robot-challenge",
+   "2026-hsinyi-children-literature-award",
+   "2026-hsmedia-hit-song-writing",
+   "2026-hwu-culinary-battle",
+   "2026-ia-camera",
+   "2026-ideax-star-challenge",
+   "2026-igd-ninth-creation",
+   "2026-indigenous-oral-history-comic",
+   "2026-indigenous-science-fair",
+   "2026-jiequn-welding-video",
+   "2026-kouhu-photography",
+   "2026-linteng-cup-intelligent-ironman",
+   "2026-miaoli-lantern",
+   "2026-national-skills-central",
+   "2026-national-skills-north",
+   "2026-national-skills-south-57",
+   "2026-national-student-art",
+   "2026-national-student-creative-drama",
+   "2026-national-student-dance",
+   "2026-national-student-music",
+   "2026-native-new-immigrant-language-song",
+   "2026-ncue-sdgs-feiying",
+   "2026-neimen-creative-songjiang",
+   "2026-new-immigrants-dream-plan",
+   "2026-nkust-h2gp-taiwan",
+   "2026-nkut-innovative-marketing",
+   "2026-nkut-sustainable-travel-ai-image",
+   "2026-nsysu-biweekly-math-problem",
+   "2026-ntpc-lions-english-speech",
+   "2026-ntpc-tree-planting-film",
+   "2026-ntsec-science-esp",
+   "2026-nttu-shacheng-literature",
+   "2026-ocu-agri-marketing",
+   "2026-paochung-cup-spicy-cuisine",
+   "2026-penghu-rotary-calligraphy",
+   "2026-presidential-education-award",
+   "2026-provoice-podcast",
+   "2026-see-think-wonder",
+   "2026-shilin-chrysanthemum-photo",
+   "2026-shs-reading-and-thesis",
+   "2026-shs-small-thesis",
+   "2026-sju-icec",
+   "2026-str-humanoid-robot-combat",
+   "2026-stu-it-innovation",
+   "2026-sym-design",
+   "2026-taipei-literature-award",
+   "2026-taiwan-economics-olympiad",
+   "2026-taiwan-tour-bus-video",
+   "2026-tasa-asian-try-zero-g",
+   "2026-tcl-family-reading-room",
+   "2026-thjcc-ctf-summer",
+   "2026-time-warrior-academy",
+   "2026-tirt-robot",
+   "2026-tku-chung-ling-chemistry",
+   "2026-tpcu-en-ja-newscaster-reading",
+   "2026-trpec-kuayue-math",
+   "2026-uch-new-retail",
+   "2026-vnu-cosmetics-formulation",
+   "2026-vocational-project-creativity",
+   "2026-wang-yuanlin-art-award",
+   "2026-wfda-winter",
+   "2026-wgppa-winter",
+   "2026-wlcef-literature-award",
+   "2026-world-original-arts-awards",
+   "2026-yda-youth-volunteer",
+   "2026-yif-genai-hackathon",
+   "2026-ys-award",
+   "2026-yunlin-magistrate-cup-pen-calligraphy",
+   "2027-agongdianxi-literature",
+   "2027-asia-agentic-ai-design",
+   "2027-bahamut-acg-award",
+   "2027-blia-sanhao-song-dance",
+   "2027-blia-three-acts-song",
+   "2027-cacet-creation-ai",
+   "2027-changhua-writers-collection",
+   "2027-chonghong-rainbow-photo-story",
+   "2027-coolenglish-presentation",
+   "2027-csu-wooden-bridge",
+   "2027-ctsp-photography",
+   "2027-cyberangel-meme-pics",
+   "2027-cycu-cash-flow",
+   "2027-cyut-ae-short-film",
+   "2027-cyut-english-picture-book",
+   "2027-cyut-smart-care-essay",
+   "2027-danjiang-bridge-photo-painting",
+   "2027-daxi-wood-furniture-design",
+   "2027-dyu-cg-future-star",
+   "2027-ganjingworld-kindness-tw",
+   "2027-gcma-jump-star-dance-2",
+   "2027-geneva-inventions",
+   "2027-geopark-landscape-reading",
+   "2027-glghs-jinling-literary-award",
+   "2027-hakka-choir",
+   "2027-hfu-design",
+   "2027-hk-picture-book-storytelling",
+   "2027-icook-mizkan-yuzu-ponzu-recipe",
+   "2027-ifa-fashion-aesthetics",
+   "2027-iol-taiwan-selection",
+   "2027-just-hs-project",
+   "2027-k12-tobacco-betel-video",
+   "2027-kimhit-ai-drama",
+   "2027-kuayue-english-vocabulary",
+   "2027-lhu-traffic-safety-ai-hackathon",
+   "2027-locknlock-storage-photo",
+   "2027-luyuan-temple-calligraphy",
+   "2027-mcu-crime-fiction",
+   "2027-mcu-literary-prose",
+   "2027-metamanga-ai-manga-2",
+   "2027-miaoli-18-township-english-speech",
+   "2027-miaoshou-jinbi-pen-calligraphy",
+   "2027-mingdao-global-chinese-literary-award",
+   "2027-moe-mata-award",
+   "2027-moscow-archimedes-invention",
+   "2027-national-skills-competition",
+   "2027-nccu-sihs",
+   "2027-ncku-taigi-knowledge-talk",
+   "2027-ncue-homerun-science",
+   "2027-ncue-sdgs-feiying",
+   "2027-ndhu-qilai-literature",
+   "2027-nkust-electronic-design",
+   "2027-nkust-scth-tourism",
+   "2027-nobel-master-invention-expo",
+   "2027-nownews-crossroad-resilience",
+   "2027-ntd-vocal-competition",
+   "2027-ntpc-ai-p-literacy-challenge",
+   "2027-ntpc-ai-startup",
+   "2027-ntpc-gains-learning-portfolio",
+   "2027-ntpc-self-learning-goai",
+   "2027-ocu-mdm-marketing",
+   "2027-popular-science-ai-poster",
+   "2027-pu-japan-taiwan-hs-programming",
+   "2027-pulima-art-award",
+   "2027-real-beat-dance",
+   "2027-royal-canin-ai-for-pets",
+   "2027-seasonarts-sustainable-home",
+   "2027-shoutian-visual",
+   "2027-shs-reading-reflection",
+   "2027-start-ai-smart-car",
+   "2027-stust-kamishibai",
+   "2027-taichung-world-greenmech",
+   "2027-taipei-cmo-logo-design",
+   "2027-taiwan-design-illustration-awards",
+   "2027-taiwanese-short-video",
+   "2027-taoyuan-xinsanmei-video",
+   "2027-tianwen-calligraphy-sketch",
+   "2027-tnfsh-sdgs-inquiry-conference",
+   "2027-topkey-youth-forum",
+   "2027-toyota-dream-car-art",
+   "2027-trpec-biology-darwin-cup",
+   "2027-trpec-biomed-pioneer",
+   "2027-trpec-chinese-cup",
+   "2027-typd-youth-calligraphy",
+   "2027-tzuchi-pagamo-ep-worldcup",
+   "2027-tzuchi-pagamo-taipei-pk",
+   "2027-ukmt-imc",
+   "2027-utaipei-intl-cup-hs-essay",
+   "2027-wgsda",
+   "2027-ydu-tourism-leisure-cup",
+   "2027-yilan-financial-edu-game",
+   "2027-yjs-creative-painting",
+   "2027-yt-3mintalk4science",
+   "2027-zhongyuan-cup-calligraphy"
+  ],
+  "changed": [
+   "2026-taoyuan-yige-parade",
+   "2027-cgb-thanks-creation",
+   "2027-fab-rising-stars",
+   "2027-moenv-efdesign",
+   "2027-yda-youth-travel-touching-map"
+  ],
+  "unreachable": [
+   "2026-ntbsa-xinying-tax-ai-comic",
+   "2026-puli-sparrow-sketch",
+   "2026-saylingwen-essay",
+   "2026-taipei-lantern-festival-school-lantern",
+   "2026-taitra-sailing-star-talent",
+   "2027-green-creative-award",
+   "2027-hfu-a4-illustration",
+   "2027-kw-design-award",
+   "2027-taoyuan-youth-placemaking",
+   "2027-whatsyoung-drama-festival"
+  ]
+ },
+ "rounds": [
+  {
+   "tasks": [
+    {
+     "task": "triage-01",
+     "result": "18 new candidates, 2 joined a candidate, 18 of a record, 71 not contests"
+    },
+    {
+     "task": "c0095-1",
+     "result": "done: 2027-moenv-efdesign (checked)"
+    },
+    {
+     "task": "c0881-1",
+     "result": "done: 2027-yda-youth-travel-touching-map (checked)"
+    },
+    {
+     "task": "c0684-1",
+     "result": "done: 2027-fab-rising-stars (checked)"
+    },
+    {
+     "task": "c0703-1",
+     "result": "asks for 1 more documents"
+    },
+    {
+     "task": "c0816-1",
+     "result": "done: 2027-cgb-thanks-creation (checked)"
+    },
+    {
+     "task": "c0874-2",
+     "result": "no second reading: skip (這是桃園市政府青年事務局的地方創生補助計畫：15 至 45 歲青年組成行動團隊並須有立案協力單位，提案經審查核定後領取分三期撥付的執行經費（每組最高 100 萬)"
+    }
+   ],
+   "merged": [],
+   "set_aside": [
+    {
+     "id": "2026-taoyuan-yige-parade",
+     "error": "eligibility: the evidence document was removed (2026-12-16 HTTP 404): https://ws.tycg.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMTExL3JlbGZpbGUvMTI3MTkvMTkwOTAwMC83ZDk1MmM0MC1kYmZkLTRjMTMtOTc5OS1lZDYwMWM3Mjk3ZmEuZG9jeA%3d%3d&n=MjAyN%2bahg%2bWckumWqeWNl%2baWh%2bWMluevgOOAjOWcsOaWueWPg%2biIh%2biXnemWo%2bi4qeihl%2bWFseWJteihjOWLleOAjeW%2bteS7tuewoeeroCjmoLjlrprniYgpLmRvY3g%3d"
+    }
+   ]
+  },
+  {
+   "tasks": [
+    {
+     "task": "c0703-1",
+     "result": "done: 2026-taoyuan-yige-parade (checked)"
+    },
+    {
+     "task": "c0899-1",
+     "result": "done: 2027-tpcu-cool-entrepreneurship (checked)"
+    },
+    {
+     "task": "c0900-1",
+     "result": "skipped: 這是國立成功大學社會科學院與臺南二中、聖功女中、南科實中合辦的高中生學習成果發表會，9組發表題目已排定；轉知公告邀請高中師生報名到場或線上觀摩，文件未提供其他學"
+    },
+    {
+     "task": "c0901-1",
+     "result": "skipped: 此為教育部青年發展署補助計畫：由高級中等學校提出申請、以校內學生為對象規劃實作課程，核給經費補助；並非學生參賽、經評審給予名次、獎項或獎狀的競賽。"
+    },
+    {
+     "task": "c0902-1",
+     "result": "done: 2027-mystery-drama-adaptation (checked)"
+    },
+    {
+     "task": "c0903-1",
+     "result": "skipped: 2027青春設計節創意設計競賽限國內大專院校大一至碩士班在學學生報名，高中職學生不得參加。"
+    },
+    {
+     "task": "c0904-1",
+     "result": "skipped: 此為臺中國家歌劇院「青年創作工作室」駐館培育計畫的甄選：入選者（至多 2 組）獲研創補助，須全程參加導師會議、培訓工作坊、階段測試與成果分享會，不評名次、不頒獎"
+    },
+    {
+     "task": "c0905-1",
+     "result": "skipped: 成功永續金質獎由國立成功大學智慧永續行動產學聯盟主辦，評選對象為設立於中華民國境內之公民營企業、政府機關或相關組織，不開放高中職學生參加，非本目錄收錄之競賽。"
+    },
+    {
+     "task": "c0906-1",
+     "result": "done: 2027-pixiv-tw-student-illustration (checked)"
+    },
+    {
+     "task": "c0907-1",
+     "result": "done: 2027-loreal-brandstorm-taiwan (checked)"
+    },
+    {
+     "task": "c0908-1",
+     "result": "done: 2026-yizhen-cup-singing (checked)"
+    },
+    {
+     "task": "c0909-1",
+     "result": "done: 2027-national-performing-arts-dance (checked)"
+    },
+    {
+     "task": "c0910-1",
+     "result": "done: 2027-ai-koshien-taiwan-japan (checked)"
+    },
+    {
+     "task": "c0911-1",
+     "result": "skipped: 這是 LINE Creators Market 的貼圖特輯促銷活動：創作者送出全新貼圖，通過一般貼圖審核並上架者可獲橫幅與官方帳號曝光，沒有評審排名，也不頒發獎"
+    },
+    {
+     "task": "c0912-1",
+     "result": "done: 2026-zhuqi-yangxiong-painting (checked)"
+    },
+    {
+     "task": "c0913-1",
+     "result": "done: 2027-gloje-idiom-story-essay (checked)"
+    },
+    {
+     "task": "c0914-1",
+     "result": "asks for 2 more documents"
+    },
+    {
+     "task": "c0915-1",
+     "result": "done: 2026-tianwen-jixian-painting (checked)"
+    },
+    {
+     "task": "c0916-1",
+     "result": "asks for 1 more documents"
+    },
+    {
+     "task": "c0095-2",
+     "result": "second reading: dual"
+    },
+    {
+     "task": "c0874-2",
+     "result": "no second reading: skip (這是桃園市政府青年事務局的地方創生行動計畫徵選，屬補助計畫（台地桃園社造資訊網「補助計畫」中的「社群培植」類），獲選行動團隊須於116年執行全年度計畫，獎勵金為)"
+    },
+    {
+     "task": "c0684-2",
+     "result": "second reading: dual"
+    },
+    {
+     "task": "c0816-2",
+     "result": "second reading: dual"
+    },
+    {
+     "task": "c0881-2",
+     "result": "second reading: dual"
+    }
+   ],
+   "merged": [],
+   "set_aside": []
+  },
+  {
+   "tasks": [
+    {
+     "task": "c0914-1",
+     "result": "done: 2027-kfem-european-music-taiwan (checked)"
+    },
+    {
+     "task": "c0916-1",
+     "result": "done: 2027-ntmofa-national-art-exhibition (checked)"
+    },
+    {
+     "task": "c0915-2",
+     "result": "second reading: dual"
+    },
+    {
+     "task": "c0912-2",
+     "result": "second reading: dual"
+    },
+    {
+     "task": "c0908-2",
+     "result": "second reading: dual"
+    },
+    {
+     "task": "c0909-2",
+     "result": "asks for 2 more documents"
+    },
+    {
+     "task": "c0910-2",
+     "result": "second reading: dual"
+    },
+    {
+     "task": "c0906-2",
+     "result": "second reading: dual"
+    },
+    {
+     "task": "c0902-2",
+     "result": "second reading: dual"
+    },
+    {
+     "task": "c0907-2",
+     "result": "asks for 3 more documents"
+    },
+    {
+     "task": "c0899-2",
+     "result": "second reading: dual"
+    },
+    {
+     "task": "c0913-2",
+     "result": "second reading: dual"
+    }
+   ],
+   "merged": [],
+   "set_aside": []
+  },
+  {
+   "tasks": [
+    {
+     "task": "c0909-2",
+     "result": "second reading: dual"
+    },
+    {
+     "task": "c0916-2",
+     "result": "asks for 2 more documents"
+    },
+    {
+     "task": "c0914-2",
+     "result": "asks for 2 more documents"
+    },
+    {
+     "task": "c0907-2",
+     "result": "second reading: dual"
+    }
+   ],
+   "merged": [],
+   "set_aside": []
+  },
+  {
+   "tasks": [
+    {
+     "task": "c0916-2",
+     "result": "second reading: dual"
+    },
+    {
+     "task": "c0914-2",
+     "result": "second reading: single"
+    }
+   ],
+   "merged": [],
+   "set_aside": []
+  }
+ ],
+ "possible_duplicates": [],
+ "queue": {
+  "done": 673,
+  "skipped": 241,
+  "expired": 1,
+  "given_up": 1
+ },
+ "announcements_waiting": 0,
+ "records": 540
+}
