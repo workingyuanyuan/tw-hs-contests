@@ -29,9 +29,12 @@ jobs:
       - uses: pnpm/action-setup@v6
         with:
           version: 11
+      # The newest Node 24, not the one the runner image holds: images differ in their patch version
+      # while a new one rolls out, and the kept page checks are keyed by Node's version.
       - uses: actions/setup-node@v7
         with:
           node-version: 24
+          check-latest: true
           cache: pnpm
       - run: pnpm install --frozen-lockfile
       # The page checks keep each page's result under a hash of all it was computed from
