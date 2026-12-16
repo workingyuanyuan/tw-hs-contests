@@ -6,8 +6,9 @@
 //   per thread, so threads are what make the checks fast.
 // - PageCache: keeps each page's result under a hash of everything it was computed from (the
 //   page's files, the check scripts, the lockfile, the records it reads). A page whose hash is
-//   unchanged is not parsed again. The cache lives in node_modules/.cache/, so the deploy, which
-//   starts without one, checks every page. CHECK_CACHE=0 turns it off.
+//   unchanged is not parsed again. The cache lives in node_modules/.cache/check-dist/. The deploy
+//   keeps it from one run to the next within an ISO week (.github/workflows/deploy.yml), so the
+//   first deploy of each week checks every page. CHECK_CACHE=0 turns it off.
 // - CHECK_THREADS and CHECK_PER_WORKER set the number of threads and how many pages a thread
 //   takes before a new one replaces it (default: one per core, 400).
 

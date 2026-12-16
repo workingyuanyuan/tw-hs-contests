@@ -4,6 +4,11 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+    inputs:
+      cold:
+        description: Check every page again, without the kept results of the page checks
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -29,8 +34,26 @@ jobs:
           node-version: 24
           cache: pnpm
       - run: pnpm install --frozen-lockfile
+      # The page checks keep each page's result under a hash of all it was computed from
+      # (scripts/check-pool.mjs), so a deploy parses only the pages that changed. The key names
+      # the ISO week: the first deploy of a week finds no kept results and checks every page, and
+      # so does a run started by hand with "cold" ticked.
+      - id: checks
+        run: echo "week=$(date -u +%G-W%V)" >> "$GITHUB_OUTPUT"
+      - if: ${{ !inputs.cold }}
+        uses: actions/cache/restore@v6
+        with:
+          path: node_modules/.cache/check-dist
+          key: check-dist-${{ steps.checks.outputs.week }}-${{ github.run_id }}
+          restore-keys: check-dist-${{ steps.checks.outputs.week }}-
       # Build, then run the acceptance checks. A failed check stops the deploy.
       - run: pnpm verify
+      # Kept after a failed check too: the pages that passed are not parsed again on the next run.
+      - if: always() && hashFiles('node_modules/.cache/check-dist/*.json') != ''
+        uses: actions/cache/save@v6
+        with:
+          path: node_modules/.cache/check-dist
+          key: check-dist-${{ steps.checks.outputs.week }}-${{ github.run_id }}
       # The URLs an earlier deploy did not get submitted (.indexnow/pending.json, saved by the
       # indexnow job below; the newest cache whose key starts with indexnow-).
       - uses: actions/cache/restore@v6
