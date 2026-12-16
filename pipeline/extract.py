@@ -16,6 +16,7 @@ A contest is read twice, each time in a fresh context, at the first and at a lat
   first reading passes the checks                    -> record, method "single" (level checked)
   second reading passes and agrees on the key facts  -> method "dual" (verified)
   second reading passes and disagrees on a key fact  -> method "disputed" (no page)
+  second reading says skip (not a contest included) -> method "disputed" (no page), its reason in the note
   (key facts: deadline and eligibility; when they disagree on attendance, fee or the AI rules, that
   fact is left out)
   first reading says skip                            -> status "skipped"; a record it read again
@@ -570,8 +571,49 @@ def same_contest_by_title(a, b) -> bool:
     return bool(title(a)) and title(a) == title(b) and bool(orgs(a) & orgs(b))
 
 
+# Query parameters that carry a person's account name and select nothing: the page is the same without
+# them (gloje-chea.org's extend_reading.php?rely_id=255&user_name=..., checked 2026-12-16). Only exact
+# names: words such as `id` or `user` select content on other sites.
+PERSONAL_PARAMS = {"user_name"}
+
+
+def clean_link(url):
+    """`url` without the PERSONAL_PARAMS in its query, the rest kept as written."""
+    if not url or "?" not in url:
+        return url
+    base, _, rest = url.partition("?")
+    query, hash_, fragment = rest.partition("#")
+    kept = [p for p in query.split("&") if p and p.split("=", 1)[0] not in PERSONAL_PARAMS]
+    return base + ("?" + "&".join(kept) if kept else "") + hash_ + fragment
+
+
+def clean_links(rec) -> bool:
+    """Clean the record's own links (official, registration, rules) in place; True when one changed.
+    Evidence URLs stay as fetched: they name the cached text the quotes are checked against."""
+    links, changed = rec["links"], False
+    for key in ("official", "registration"):
+        if links.get(key) and clean_link(links[key]) != links[key]:
+            links[key], changed = clean_link(links[key]), True
+    for item in links.get("rules") or []:
+        if clean_link(item["url"]) != item["url"]:
+            item["url"], changed = clean_link(item["url"]), True
+    return changed
+
+
+def clean_all_links() -> list:
+    """Clean the links of every record written before clean_links existed. Returns the ids changed."""
+    changed = []
+    for path in sorted(CONTESTS.glob("*.json")):
+        rec = json.loads(path.read_text(encoding="utf-8"))
+        if clean_links(rec):
+            path.write_text(json.dumps(rec, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+            changed.append(rec["id"])
+    return changed
+
+
 def place(rec, cand, readers, method, note):
     """Fill the fields the script owns and write the record. Returns its id."""
+    clean_links(rec)
     cand_urls = {cq.same_url(u["url"]) for u in cand["urls"]}
     old_path = CONTESTS / f"{cand.get('record')}.json"
     if not old_path.exists():  # set aside while it waited to be read again
@@ -686,13 +728,19 @@ def merged_inputs(rid) -> list:
     return entries
 
 
-def reading_urls(rec, first=()) -> list:
+def reading_urls(rec, first=(), keep=()) -> list:
     """A candidate's urls for reading `rec` again: its documents as rules (`first` before the rest),
-    then the announcements it was found through, each once."""
+    then the other documents the candidate had (`keep`, its urls: those its readings asked for or a
+    search found, which the record may not cite), then the announcements it was found through, each once."""
     announced = {f["url"] for f in rec["found_via"] if f["url"]}
     docs = (cq.record_urls(rec) | set(up.sources(rec))) - announced
     lead = [u for u in dict.fromkeys(first) if u not in announced]
     urls = [{"url": u, "role": "rules", "name": ""} for u in [*lead, *sorted(docs - set(lead))]]
+    have = {cq.same_url(u) for u in [*docs, *lead, *announced]}
+    for u in keep:
+        if u["role"] != "announcement" and cq.same_url(u["url"]) not in have:
+            have.add(cq.same_url(u["url"]))
+            urls.append({"url": u["url"], "role": "rules", "name": u.get("name") or ""})
     seen = set()
     for f in rec["found_via"]:
         if f["url"] and f["url"] not in seen:
@@ -813,7 +861,7 @@ def merge_duplicates(queue) -> list:
             queue.append(cand)
         cand.pop("joined", None)
         cand.pop("need", None)
-        cand.update(status="new", attempts=0, urls=reading_urls(rec), change=changes[0]["change"],
+        cand.update(status="new", attempts=0, urls=reading_urls(rec, keep=cand.get("urls") or ()), change=changes[0]["change"],
                     note=changes[0].get("note"))
     cq.save(queue)
     save_merged(merged)
@@ -959,6 +1007,19 @@ def finish_second(cand, folder: Path) -> str:
     if not path.exists():
         second["note"] = "the record is gone"
         return second["note"]
+    if result[0] == "skip":
+        # The second reader found no contest the catalogue includes: the readings disagree on inclusion
+        # itself, so the page is withheld like any other disagreement (a first reading's skip is final).
+        rec = json.loads(path.read_text(encoding="utf-8"))
+        v = rec["verification"]
+        if v.get("method") == "dual":  # two readings agreed earlier: a third that skips does not undo them
+            second["note"] = describe(result)
+            return f"no second reading: {second['note']}"
+        v.update(method="disputed", note="第二次讀取判定不收錄：" + result[1][:300],
+                 readers=[*(v.get("readers") or []), reader_of(folder)])
+        path.write_text(json.dumps(rec, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        second["note"] = "disputed (skip)"
+        return "second reading: disputed (skip: " + result[1][:80] + ")"
     if result[0] != "record" or result[2]:
         second["note"] = describe(result)
         return f"no second reading: {second['note']}"

@@ -127,7 +127,7 @@ def recheck():
         if any(c is not cand and c.get("record") == rec["id"] and c["status"] in ("new", "failed", "search") for c in queue):
             continue  # another candidate reads it again already, and sees the change: one reading per round
         # every document of the record, the links that announce the change first, so that the readers see them
-        urls = extract.reading_urls(rec, first=r["targets"])
+        urls = extract.reading_urls(rec, first=r["targets"], keep=(cand or {}).get("urls") or ())
         if not cand:
             cand = {"key": cq.next_key(queue), "title": rec["title"], "deadline": None, "urls": urls,
                     "seen_in": "recheck", "first_seen": rec["first_seen"], "last_seen": TODAY, "attempts": 0}
@@ -155,7 +155,7 @@ def set_aside_failing(queue):
         if any(c.get("record") == rec["id"] and c["status"] in ("new", "failed", "search", "given_up") for c in queue):
             continue
         cand = extract.reading_candidate(queue, rec["id"])
-        urls = extract.reading_urls(rec)
+        urls = extract.reading_urls(rec, keep=(cand or {}).get("urls") or ())
         if not cand:
             cand = {"key": cq.next_key(queue), "title": rec["title"], "deadline": None, "seen_in": "set aside",
                     "first_seen": rec["first_seen"], "last_seen": TODAY, "record": rec["id"]}
@@ -320,6 +320,8 @@ def finish(_args):
         merged = [f"error: {type(e).__name__}: {str(e)[:200]}"]
     for line in merged:
         print(f"[merge] {line}", flush=True)
+    for rid in extract.clean_all_links():
+        print(f"[links] {rid}: a personal parameter removed from its links", flush=True)
     possible = extract.possible_duplicates()
     for line in possible:
         print(f"[duplicate?] {line}", flush=True)
@@ -372,7 +374,7 @@ def reread(args):
         if any(c.get("record") == rid and c["status"] in ("new", "failed", "search") for c in queue):
             print(f"{rid}: already queued")
             continue
-        urls = extract.reading_urls(rec)
+        urls = extract.reading_urls(rec, keep=(cand or {}).get("urls") or ())
         if not cand:
             cand = {"key": cq.next_key(queue), "title": rec["title"], "deadline": None, "urls": urls,
                     "seen_in": "reread", "first_seen": rec["first_seen"], "last_seen": TODAY, "attempts": 0}
