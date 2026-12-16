@@ -1,6 +1,6 @@
 ---
 title: "高中職競賽目錄"
-description: "臺灣高中職學生現在可以報名的比賽 152 則，24 則在 14 天內截止。"
+description: "臺灣高中職學生現在可以報名的比賽 151 則，24 則在 14 天內截止。"
 appliesTo: "資料更新至 2026-12-16"
 caveat: "日期皆為臺灣時間 (UTC+8)；截止日是新參賽者報名的最後一天。"
 lastVerified: 2026-12-16
@@ -26,7 +26,7 @@ sources:
 ## 截止月份
 
 - [2026 年 12 月](/deadlines/2026-12/)：37 則
-- [2027 年 1 月](/deadlines/2027-01/)：45 則
+- [2027 年 1 月](/deadlines/2027-01/)：44 則
 - [2027 年 2 月](/deadlines/2027-02/)：26 則
 - [2027 年 3 月](/deadlines/2027-03/)：28 則
 - [2027 年 4 月](/deadlines/2027-04/)：4 則
@@ -42,9 +42,9 @@ sources:
 - [數學](/subjects/math/)：3 則
 - [語文與寫作](/subjects/language-and-writing/)：29 則
 - [外語](/subjects/foreign-languages/)：14 則
-- [社會人文](/subjects/humanities/)：20 則
+- [社會人文](/subjects/humanities/)：19 則
 - [商管與行銷](/subjects/business/)：9 則
-- [創業與企劃](/subjects/entrepreneurship/)：12 則
+- [創業與企劃](/subjects/entrepreneurship/)：11 則
 - [設計](/subjects/design/)：20 則
 - [美術](/subjects/fine-arts/)：28 則
 - [影音](/subjects/video/)：29 則

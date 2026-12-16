@@ -855,15 +855,25 @@
    ],
    "merged": [],
    "set_aside": []
+  },
+  {
+   "tasks": [
+    {
+     "task": "c0874-1",
+     "result": "skipped, 2027-taoyuan-youth-placemaking set aside: 這是桃園市政府青年事務局的青年地方創生行動計畫徵選：15 至 45 歲青年組隊並洽協力單位提案，獲選團隊領取分三期撥付的獎勵金，於 116 年執行全年地方創生行"
+    }
+   ],
+   "merged": [],
+   "set_aside": []
   }
  ],
  "possible_duplicates": [],
  "queue": {
-  "done": 673,
-  "skipped": 241,
+  "done": 672,
+  "skipped": 242,
   "expired": 1,
   "given_up": 1
  },
  "announcements_waiting": 0,
- "records": 540
+ "records": 539
 }

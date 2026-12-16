@@ -8,7 +8,7 @@ kind: "contest"
 deadline: "2027-04-15"
 sources:
   - title: "官方頁面"
-    url: "http://www.gloje-chea.org/extend_reading.php?rely_id=255&user_name=charlwang705"
+    url: "http://www.gloje-chea.org/extend_reading.php?rely_id=255"
   - title: "第五屆成語故事徵文比賽辦法（PDF）"
     url: "https://cdn.bountyhunter.co/file-presign/0e37fd0e-a749-4a3f-b772-116008004be3.pdf?dl=%E7%AC%AC%E4%BA%94%E5%B1%86%E5%AF%B6%E5%90%89%E7%A5%A5%E6%96%87%E5%8F%B2%E6%95%99%E8%82%B2%E5%8D%94%E6%9C%83%E6%88%90%E8%AA%9E%E6%95%85%E4%BA%8B%E5%BE%B5%E6%96%87%E6%AF%94%E8%B3%BD%E8%BE%A6%E6%B3%95.pdf"
   - title: "轉發公告：獎金獵人 競賽平台"
