@@ -5,7 +5,7 @@ appliesTo: "第 67 屆 這一屆"
 caveat: "須由學校推薦或薦送，學生不能自行報名。"
 lastVerified: 2026-12-17
 kind: "contest"
-deadline: "2027-02-26"
+deadline: "2027-03-11"
 sources:
   - title: "官方頁面"
     url: "https://science.tyc.edu.tw"
@@ -19,7 +19,7 @@ sources:
 
 | 項目 | 內容 |
 | --- | --- |
-| 報名截止 | 2027-02-26 |
+| 報名截止 | 2027-03-11 |
 | 參賽對象 | 國小、國中、高中職、五專；高中職自成一組 |
 | 地區 | 桃園市 |
 | 報名方式 | 須由學校推薦或薦送 |

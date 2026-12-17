@@ -31,24 +31,59 @@ DEADLINES = {"registration_deadline", "submission_deadline"}
 
 # A deadline whose label says it is for entrants already through a round, not for new entrants.
 LATER_ROUND = re.compile(r"決賽|複賽|複審|入圍|晉級|決選|補件")
+# ...except the end of the schools' own round, when schools register their entries with the organizer
+# (「高中組校內科展辦畢及決賽線上報名截止」): for a contest entered through the school, that is its deadline.
+SCHOOL_ROUND_END = re.compile(r"校內[^，。；]*?(辦畢|辦理完畢|完成)")
+QUALIFIED = re.compile(r"入圍|晉級")
+# A deadline one school sets for its own students when it forwards another organizer's contest
+# (「國立斗六高中學生校內報名截止」): not the contest's, for no other school's students. It neither opens
+# nor closes the contest, and it is no supported deadline (KEY_FACTS). A label that addresses every school
+# (「各校統一校內收件截止」) is the organizer's.
+ONE_SCHOOL = re.compile(r"校內[^，。；、]{0,4}?(報名|收件|繳件)")
+EVERY_SCHOOL = re.compile(r"各校|各學校|各高")
+# A deadline for a division of other levels only (「大專組報名截止」, 「國中小組初賽線上報名…截止」). When the
+# record gives one that holds for senior-high students too, the catalogue's readers meet that one.
+OTHER_LEVELS = re.compile(r"(國小|國中小|國中|大專|大學|研究所|社會)[^、，,（）()高]{0,8}組")
+SENIOR_HIGH = re.compile(r"高中|高職|高級中等|五專|各組")
 TODAY = os.environ.get("BUILD_DATE") or datetime.now(timezone(timedelta(hours=8))).date().isoformat()
 # Taiwan time of day, so that a deadline at noon is passed by an evening build. Empty under
 # BUILD_DATE: a fixed build date compares whole days.
 NOW = "" if os.environ.get("BUILD_DATE") else datetime.now(timezone(timedelta(hours=8))).strftime("%H:%M")
 
 
+def counts(label: str) -> bool:
+    """Whether a registration or submission deadline with this label binds new entrants (entry_deadline)."""
+    if one_school(label):
+        return False
+    if not LATER_ROUND.search(label):
+        return True
+    return bool(SCHOOL_ROUND_END.search(label)) and not QUALIFIED.search(label)
+
+
+def one_school(label: str) -> bool:
+    return bool(ONE_SCHOOL.search(label)) and not EVERY_SCHOOL.search(label)
+
+
+def for_senior_high(label: str) -> bool:
+    return not OTHER_LEVELS.search(label) or bool(SENIOR_HIGH.search(label))
+
+
 def entry_deadline(rec, today: str = TODAY, now: str = NOW):
     """The deadline a new entrant must meet, as (date, time or ""); None when the documents give none.
 
-    Registration deadlines count; without any, submission deadlines do. Deadlines for entrants
-    already through a round (LATER_ROUND) do not count. Of the rest, the first not yet passed at
+    Deadlines for entrants already through a round (LATER_ROUND, but for SCHOOL_ROUND_END) and one
+    school's own deadline (ONE_SCHOOL) do not count. Registration deadlines count; without any,
+    submission deadlines do; deadlines of a division of other levels only (OTHER_LEVELS) count after
+    both. Of those, the first not yet passed at
     `today` `now` (a deadline without a time lasts the whole day; a contest in stages or batches is
     open while one stage is), else the last one: then the contest is closed. Pages, archive,
     re-check and the comparison of two readings use this date."""
-    def dated(kind):
+    def dated(kind, senior_high):
         return sorted((d["date"], d["time"] or "") for d in rec["dates"]
-                      if d["kind"] == kind and d["date"] and not LATER_ROUND.search(d["label"]))
-    found = dated("registration_deadline") or dated("submission_deadline")
+                      if d["kind"] == kind and d["date"] and counts(d["label"])
+                      and for_senior_high(d["label"]) == senior_high)
+    found = (dated("registration_deadline", True) or dated("submission_deadline", True)
+             or dated("registration_deadline", False) or dated("submission_deadline", False))
     if not found:
         return None
     return next((d for d in found if not passed(d, today, now)), found[-1])
@@ -289,7 +324,10 @@ def check(path: Path, cache: Cache):
                 else:
                     errors.append(f"{name}: {d['date']} does not appear in its quote")
                     ok = False
-        if ok and d["kind"] in DEADLINES and d["date"]:
+        if d["kind"] in DEADLINES and one_school(d["label"]):
+            warnings.append(f"{name}: one school's own deadline for its students is kind 'other'; "
+                            "registration and submission deadlines are the organizer's")
+        elif ok and d["kind"] in DEADLINES and d["date"]:
             deadline_ok = True
     supported["deadline"] = deadline_ok
 

@@ -5,7 +5,7 @@ appliesTo: "2026 這一屆"
 caveat: "日期與時間都是臺灣時間。"
 lastVerified: 2026-12-17
 kind: "contest"
-deadline: "2026-12-23"
+deadline: "2026-12-30"
 sources:
   - title: "官方頁面"
     url: "https://sustaintravelai.nkut.net/"
@@ -21,7 +21,7 @@ sources:
 
 | 項目 | 內容 |
 | --- | --- |
-| 報名截止 | 2026-12-23 23:59 |
+| 報名截止 | 2026-12-30 23:59 |
 | 參賽對象 | 高中職、五專、大專；高中職自成一組 |
 | 地區 | 全國 |
 | 隊伍 | 1 人；可有指導老師 |

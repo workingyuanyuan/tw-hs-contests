@@ -1,13 +1,17 @@
 {
   "schema": 1,
   "id": "2026-chemistry-olympiad-prelim",
-  "title": "2027第59屆化學奧林匹亞全國初選競賽",
-  "edition": "第59屆",
-  "summary": "國中及高中職學生應考以高中化學科內容為基礎的化學筆試。",
+  "title": "中華民國參加2027年第59屆國際化學奧林匹亞競賽初選考試",
+  "edition": "2027 第59屆",
+  "summary": "高級中等學校學生參加化學筆試，作為國際化學奧林匹亞國家代表隊選拔的全國初選。",
   "organizers": [
     {
-      "name": "unknown",
+      "name": "教育部",
       "role": "主辦"
+    },
+    {
+      "name": "國立臺灣師範大學化學系",
+      "role": "承辦"
     }
   ],
   "categories": [
@@ -19,148 +23,191 @@
       "高中",
       "高職"
     ],
-    "division": "unknown",
+    "division": "mixed",
     "regions": [
       "全國"
     ],
-    "nomination": "school",
+    "nomination": "none",
     "team_min": null,
     "team_max": null,
     "teacher": "unknown",
     "basis": "quote",
     "evidence": [
       {
-        "url": "https://www.chsh.chc.edu.tw/p/406-1009-195628,r70.php?Lang=zh-tw",
-        "quote": "一、報名資格：符合下列條件之我國高級中等以下教育階段學生（不含國民小學學生）："
+        "url": "https://tpmso.k12ea.gov.tw/twicho/index.php/2026/09/11/8190/",
+        "quote": "民國96年7月1日(含)以後出生(20歲以下)。"
       },
       {
-        "url": "https://www.chsh.chc.edu.tw/p/406-1009-195628,r70.php?Lang=zh-tw",
-        "quote": "1.具有中華民國身分證者；"
+        "url": "https://tpmso.k12ea.gov.tw/twicho/index.php/2026/09/11/8190/",
+        "quote": "為我國高級中等學校在學學生(高中生)。"
       },
       {
-        "url": "https://www.chsh.chc.edu.tw/p/406-1009-195628,r70.php?Lang=zh-tw",
-        "quote": "2.民國96年7月1日(含)以後出生者( 20歲以下)。僅接受學校統一報名。"
+        "url": "https://tpmso.k12ea.gov.tw/twicho/index.php/2026/09/11/8190/",
+        "quote": "國中生報名者，除符合上述第１點及第２點資格外，需為我國國民中學在學學生，並錄取國中科奧選訓營且完成選訓"
       },
       {
-        "url": "https://www.kmsh.km.edu.tw/ischool/public/news_view/show.php?nid=22183",
-        "quote": "（採校內團體報名，請把握這個時間喔！）"
+        "url": "https://dlsh.tc.edu.tw/p/406-1068-633092,r2145.php",
+        "quote": "二、 初選考試報名資格 (符合下述條件者，得向就讀學校自由報名)："
+      },
+      {
+        "url": "https://tpmso.k12ea.gov.tw/twicho/index.php/2026/09/11/8190/",
+        "quote": "三、統一由學校協助集體報名，不接受個人報名。"
       }
     ]
   },
   "dates": [
     {
       "kind": "registration_deadline",
-      "label": "金門高中學生校內報名截止",
-      "date": "2026-10-02",
+      "label": "全國初選報名截止（由學校統一報名）",
+      "date": "2026-10-12",
       "time": "17:00",
-      "original": "115年10月2日(星期五)下午5點",
+      "original": "自115年9月15日(星期二)上午9時起至115年10月12日下午5時止",
       "basis": "quote",
       "evidence": [
         {
-          "url": "https://www.kmsh.km.edu.tw/ischool/public/news_view/show.php?nid=22183",
-          "quote": "報名時間：即日起115年10月2日(星期五)下午5點止。"
-        }
-      ]
-    },
-    {
-      "kind": "registration_deadline",
-      "label": "彰化高中學生校內報名截止",
-      "date": "2026-10-06",
-      "time": null,
-      "original": "10月6日(二)",
-      "basis": "quote",
-      "evidence": [
-        {
-          "url": "https://www.chsh.chc.edu.tw/p/406-1009-195628,r70.php?Lang=zh-tw",
-          "quote": "三、欲報名同學請自即日起至 10月6日(二)前截止，掃描所附之QR Code，填寫報名表單，逾期不受理報名候。"
+          "url": "https://tpmso.k12ea.gov.tw/twicho/index.php/2026/09/11/8190/",
+          "quote": "二、報名日期：自115年9月15日(星期二)上午9時起至115年10月12日下午5時止。"
         }
       ]
     },
     {
       "kind": "final_event",
-      "label": "初賽考試",
+      "label": "第一階段全國初選筆試",
       "date": "2026-11-14",
       "time": "14:00",
-      "original": "115年11月14日(六) 下午14:00-16:00",
+      "original": "115年11月14日(星期六)下午2:00-4:00",
       "basis": "quote",
       "evidence": [
         {
-          "url": "https://www.chsh.chc.edu.tw/p/406-1009-195628,r70.php?Lang=zh-tw",
-          "quote": "二、考試時間：115年11月14日(六) 下午14:00-16:00 。"
+          "url": "https://tpmso.k12ea.gov.tw/twicho/index.php/2026/09/11/8190/",
+          "quote": "全國初選日期訂於115年11月14日(星期六)下午2:00-4:00"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "第二階段冬令營（選訓決賽營）開始",
+      "date": "2027-01-25",
+      "time": null,
+      "original": "116年1月25日~2月3日",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://tpmso.k12ea.gov.tw/twicho/",
+          "quote": "第二階段冬令營(選訓決賽營)：116年1月25日~2月3日"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "第三階段複選筆試（暫訂）",
+      "date": "2027-04-10",
+      "time": null,
+      "original": "2027年4月10日(暫訂)",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://tpmso.k12ea.gov.tw/twicho/index.php/timeline/",
+          "quote": "2027年4月10日(暫訂)"
         },
         {
-          "url": "https://www.kmsh.km.edu.tw/ischool/public/news_view/show.php?nid=22183",
-          "quote": "初賽日期：115年11月14日（星期六）14:00至16:00。"
+          "url": "https://tpmso.k12ea.gov.tw/twicho/index.php/timeline/",
+          "quote": "第59屆複選筆試"
         }
       ]
     }
   ],
   "deliverables": [
     {
-      "stage": "初賽",
-      "what": "14:00 至 16:00 兩小時筆試，於報名的考區考場作答",
+      "stage": "全國初選",
+      "what": "2 小時化學筆試，範圍以高中化學科內容為基礎，選擇題劃記答案卡並另有答案卷",
       "how": "onsite"
     }
   ],
   "attendance": {
     "value": "all",
-    "where": "各考區考場：建國中學、武陵高中、臺中一中、嘉義高中、臺南一中、高雄中學、宜蘭高中、花蓮高中、馬公高中",
+    "where": "全國分區考場（臺北建國中學、桃園武陵高中、臺中一中、嘉義高中、臺南一中、高雄中學、宜蘭高中、花蓮高中、馬公高中等）",
     "basis": "quote",
     "evidence": [
       {
-        "url": "https://www.chsh.chc.edu.tw/p/406-1009-195628,r70.php?Lang=zh-tw",
-        "quote": "※為避免國家行政資源浪費，請報名考生務必到場應試。"
+        "url": "https://tpmso.k12ea.gov.tw/twicho/index.php/2026/09/11/8190/",
+        "quote": "全國初選日期訂於115年11月14日(星期六)下午2:00-4:00"
       },
       {
-        "url": "https://www.kmsh.km.edu.tw/ischool/public/news_view/show.php?nid=22183",
-        "quote": "考試地點：金門無設考場，請擇一考區報名，交通需自理。"
-      },
-      {
-        "url": "https://www.kmsh.km.edu.tw/ischool/public/news_view/show.php?nid=22183",
-        "quote": "臺北考區：建國中學 (將視報名人數加開師大公館校區考場)"
-      },
-      {
-        "url": "https://www.chsh.chc.edu.tw/p/406-1009-195628,r70.php?Lang=zh-tw",
-        "quote": "五、初賽日期：115年11月14日(六)，初賽地點：中彰投地區(台中一中)。"
+        "url": "https://dlsh.tc.edu.tw/p/406-1068-633092,r2145.php",
+        "quote": "六、 全國分10個考區同時舉行，如列：臺北考區：建國中學及師大公館校區、桃竹苗考區：武陵高中、中彰投考區：臺中一中、雲嘉考區：嘉義高中、臺南考區：臺南一中、高雄考區：高雄中學、宜蘭考區：宜蘭高中、花蓮考區：花蓮高中、澎湖考區：馬公高中。"
       }
     ]
   },
   "fee": {
-    "value": "unknown",
+    "value": "none",
     "amount": null,
-    "basis": "unread",
-    "evidence": []
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.hgsh.hc.edu.tw/news/2027%e5%b9%b4%e7%ac%ac59%e5%b1%86%e5%9c%8b%e9%9a%9b%e5%8c%96%e5%ad%b8%e5%a5%a7%e6%9e%97%e5%8c%b9%e4%ba%9e%e7%ab%b6%e8%b3%bd%e5%88%9d%e8%b3%bd-%e6%a0%a1%e5%85%a7%e5%9c%98%e9%ab%94%e5%a0%b1%e5%90%8d/",
+        "quote": "本測驗由教育部全額補助，為避免浪費資源，請報名者，務必自行前往應試。"
+      }
+    ]
   },
   "prizes": {
-    "text": null,
-    "basis": "unread",
-    "evidence": []
+    "text": "初選成績居前 30% 者頒發成績優良證書；第二階段冬令營錄取 54 人（含化學科能力競賽一、二等獎）。",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://dlsh.tc.edu.tw/p/406-1068-633092,r2145.php",
+        "quote": "七、 初選成績居前30%者，將頒發成績優良證書。"
+      },
+      {
+        "url": "https://tpmso.k12ea.gov.tw/twicho/index.php/timeline/",
+        "quote": "錄取54人(含化學科能力競賽一、二等獎)"
+      }
+    ]
   },
   "ai_policy": {
-    "value": "unknown",
-    "basis": "unread",
-    "evidence": []
+    "value": "not_mentioned",
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://tpmso.k12ea.gov.tw/twicho/index.php/2026/09/11/8190/"
+      },
+      {
+        "url": "https://dlsh.tc.edu.tw/app/index.php?Action=downloadfile&file=UmgyZjQzUmFSUERoMGtTaGxBVmlWaDM5TVMwdGF0V2ROQ05SN0tuNjNsTmJ0TzNwYkluTzJoaHV3amhWWnlRcnNFbGltWDFwWUNVSU15SG41amRmcmZPekc2K3FSOCtGUzBhUXowdUIvUVE9&fname=NmVrQXRkNURhYy9lTnhQNmQ0VFBlVExwd1ZWdDFtM3JqZkFuQ1RkeGwxWT0="
+      },
+      {
+        "url": "https://tpmso.k12ea.gov.tw/twicho/index.php/2026/10/06/8269/"
+      }
+    ]
   },
   "links": {
-    "official": "https://tpmso.org/twicho/",
-    "rules": [],
+    "official": "https://tpmso.k12ea.gov.tw/twicho/index.php/2026/09/11/8190/",
+    "rules": [
+      {
+        "title": "初選考試相關資訊公文（PDF）",
+        "url": "https://dlsh.tc.edu.tw/app/index.php?Action=downloadfile&file=UmgyZjQzUmFSUERoMGtTaGxBVmlWaDM5TVMwdGF0V2ROQ05SN0tuNjNsTmJ0TzNwYkluTzJoaHV3amhWWnlRcnNFbGltWDFwWUNVSU15SG41amRmcmZPekc2K3FSOCtGUzBhUXowdUIvUVE9&fname=NmVrQXRkNURhYy9lTnhQNmQ0VFBlVExwd1ZWdDFtM3JqZkFuQ1RkeGwxWT0="
+      },
+      {
+        "title": "初選考生注意事項",
+        "url": "https://tpmso.k12ea.gov.tw/twicho/index.php/2026/10/06/8269/"
+      }
+    ],
     "registration": null
   },
   "found_via": [
     {
-      "name": "彰化高中 競賽公告",
-      "url": "https://www.chsh.chc.edu.tw/p/406-1009-195628,r70.php?Lang=zh-tw"
+      "name": "新竹女中 活動研習",
+      "url": "https://www.hgsh.hc.edu.tw/news/2027%e5%b9%b4%e7%ac%ac59%e5%b1%86%e5%9c%8b%e9%9a%9b%e5%8c%96%e5%ad%b8%e5%a5%a7%e6%9e%97%e5%8c%b9%e4%ba%9e%e7%ab%b6%e8%b3%bd%e5%88%9d%e8%b3%bd-%e6%a0%a1%e5%85%a7%e5%9c%98%e9%ab%94%e5%a0%b1%e5%90%8d/"
     },
     {
-      "name": "金門高中 最新消息",
-      "url": "https://www.kmsh.km.edu.tw/ischool/public/news_view/show.php?nid=22183"
+      "name": "大里高中 校外活動與競賽",
+      "url": "https://dlsh.tc.edu.tw/p/406-1068-633092,r2145.php"
     }
   ],
   "verification": {
-    "last_verified": "2026-11-24",
+    "last_verified": "2026-11-26",
     "method": "single",
     "unread": [
-      "化學奧林匹亞活動網站（tpmso.org/twicho/）的考試相關規定及公告"
+      "報名系統的報名表（步驟二）"
     ],
     "note": null,
     "readers": [
@@ -168,5 +215,6 @@
     ]
   },
   "first_seen": "2026-11-24",
-  "updated": "2026-11-24"
+  "updated": "2026-11-26",
+  "conflict": "化奧官網「重要日程」頁列第三階段複選筆試為 2027 年 4 月 10 日（暫訂），官網首頁則寫「第三階段複選筆試：116年4月17日(暫訂)」。"
 }
