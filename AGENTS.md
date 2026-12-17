@@ -25,7 +25,7 @@ Read before the work: `RUN.md` before running the update; `pipeline/README.md` b
 - One JSON file per contest edition in `data/contests/`, kept in git. Scripts are the only writers of these files.
 - Traditional Chinese only, at the root; no translation step and no parity check.
 - No "unofficial" label in the header (2026-11-23): contests have many organizers. `llms.txt` says once that the site is not the organizer of any contest and that each organizer's rules and corrections govern.
-- Who lets a change go live: the owner confirms the look and changes to the generator; contest records go live without confirmation when the checks pass.
+- Who lets a change go live: the owner confirms the look. A change to the scripts or the generator that repairs a defect, and contest records, go live without confirmation when the checks pass; where the fix is a choice between designs, other models' advice stands in for the owner's answer (owner, 2026-12-17).
 - Look (2026-11-20): "periodical". Serif headings (Noto Serif TC), body text in the system sans font, ink on paper, one red accent, hairlines and no boxes. Motion (2026-11-23): a soft pool of lamplight drifts behind the content; on arrival the title and the answer settle in like ink and the rule under the answer is drawn once. The mark before the site name is a red square, the end mark of a periodical's articles; it settles in like ink with the title (2026-11-25). Icon: a trophy. No Chinese character in either: 賽 reads as a rude word in Taiwanese.
 
 ## Choices made by agents
