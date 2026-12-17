@@ -3,7 +3,7 @@ title: "滬尾新星召集令"
 description: "全台學生與民眾分學生組、社會組參加歌唱比賽，以自行伴奏的歌唱表演爭取名次與獎金。"
 appliesTo: "2027 第七屆 這一屆"
 caveat: "高中職學生與大專生或社會人士同組評比。"
-lastVerified: 2026-12-16
+lastVerified: 2026-12-17
 kind: "contest"
 deadline: "2027-03-05"
 sources:

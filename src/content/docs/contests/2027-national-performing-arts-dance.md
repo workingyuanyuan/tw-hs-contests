@@ -3,7 +3,7 @@ title: "2027 全國表演藝術大賽暨全國舞臺藝術舞蹈大賽"
 description: "個人、雙人或團隊依舞蹈類型分組報名，在臺中市的演藝廳上台比賽舞蹈表演。"
 appliesTo: "2027 這一屆"
 caveat: "報名須繳費：依組別每人 1,800 至 3,600 元，雙人組每組 3,600 元。"
-lastVerified: 2026-12-16
+lastVerified: 2026-12-17
 kind: "contest"
 deadline: "2027-01-04"
 sources:

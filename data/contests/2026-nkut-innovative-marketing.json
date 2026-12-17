@@ -3,7 +3,7 @@
   "id": "2026-nkut-innovative-marketing",
   "title": "全國創新行銷暨小論文競賽",
   "edition": "2026",
-  "summary": "高中職與大學部學生 2 至 6 人組隊，就創新服務、品牌策略、數位社群等行銷主題提出小論文、專題或企劃作品。",
+  "summary": "高中職與大學生 2 至 6 人組隊，就創新行銷主題投稿小論文、自主學習專題或實作成果。",
   "organizers": [
     {
       "name": "南開科技大學行銷與流通管理系",
@@ -11,7 +11,8 @@
     }
   ],
   "categories": [
-    "商管與行銷"
+    "商管與行銷",
+    "創業與企劃"
   ],
   "eligibility": {
     "levels": [
@@ -59,11 +60,39 @@
       ]
     },
     {
-      "kind": "final_event",
-      "label": "決賽現場發表暨頒獎",
-      "date": "2026-12-18",
+      "kind": "shortlist_announcement",
+      "label": "入圍決賽名單公布",
+      "date": "2026-12-11",
       "time": null,
-      "original": "12 月 18 日 (五)",
+      "original": "2026-12-11",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://nkmlm.nkut.edu.tw/front/news/news.php?ID=bmt1dF9tbG0mbmV3cw==&Sn=432",
+          "quote": "<競賽公告>【行銷新思維】全國創新行銷暨小論文競賽－入圍決賽名單公布(含決賽簡報規範暨活動流程通知) 2026-12-11"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "入圍決賽隊伍簡報檔繳交截止",
+      "date": "2026-12-17",
+      "time": "12:00",
+      "original": "115 年 12 月 17 日（星期四）中午 12:00 前",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://nkmlm.nkut.edu.tw/front/news/news.php?ID=bmt1dF9tbG0mbmV3cw==&Sn=432",
+          "quote": "1.繳交期限：115 年 12 月 17 日（星期四）中午 12:00 前"
+        }
+      ]
+    },
+    {
+      "kind": "final_event",
+      "label": "決賽現場發表（入圍隊伍簡報審查）",
+      "date": "2026-12-18",
+      "time": "09:00",
+      "original": "115 年 12 月 18 日（星期五） 09:00：參賽隊伍報到",
       "basis": "quote",
       "evidence": [
         {
@@ -71,37 +100,71 @@
           "quote": "決賽現場發表：12 月 18 日 (五) (入圍隊伍進行現場簡報審查)"
         },
         {
+          "url": "https://nkmlm.nkut.edu.tw/front/news/news.php?ID=bmt1dF9tbG0mbmV3cw==&Sn=432",
+          "quote": "• 09:00：參賽隊伍報到"
+        },
+        {
+          "url": "https://nkmlm.nkut.edu.tw/download.php?dir=news&filename=849bb5f918b921041be71d1753be498b.pdf&title=決賽簡報規範暨活動流程通知",
+          "quote": "（一）決賽日期 115 年12 月18 日（星期五）"
+        }
+      ]
+    },
+    {
+      "kind": "result_announcement",
+      "label": "頒獎典禮",
+      "date": "2026-12-18",
+      "time": "13:00",
+      "original": "決賽暨頒獎：12月18日；13:00：頒 獎",
+      "basis": "quote",
+      "evidence": [
+        {
           "url": "https://nkmlm.nkut.edu.tw/download.php?dir=news&filename=9fa9c3bd9b78a32d76a33e0e4c5c5ae7.jpg&title=活動海報",
           "quote": "決賽暨頒獎：12月18日"
+        },
+        {
+          "url": "https://nkmlm.nkut.edu.tw/front/news/news.php?ID=bmt1dF9tbG0mbmV3cw==&Sn=432",
+          "quote": "• 13:00：頒 獎"
+        },
+        {
+          "url": "https://nkmlm.nkut.edu.tw/download.php?dir=news&filename=849bb5f918b921041be71d1753be498b.pdf&title=決賽簡報規範暨活動流程通知",
+          "quote": "（一）決賽日期 115 年12 月18 日（星期五）"
         }
       ]
     }
   ],
   "deliverables": [
     {
-      "stage": "初賽（高中職組）",
-      "what": "學校已完成之小論文、自主學習小專題或實作成果，書面、影片或多媒體等形式不限；郵寄或網路上傳皆可",
+      "stage": "初賽",
+      "what": "高中職組可用學校已完成的小論文、自主學習小專題或實作成果，不限書面、影片或多媒體形式；大學組為實務專題或企劃書；郵寄或網路上傳皆可",
       "how": "online"
     },
     {
-      "stage": "初賽（大學組）",
-      "what": "實務專題或企劃書；郵寄或網路上傳皆可",
+      "stage": "決賽前（入圍隊伍）",
+      "what": "PowerPoint（.pptx）決賽簡報檔，以電子郵件寄送",
       "how": "online"
     },
     {
       "stage": "決賽（入圍隊伍）",
-      "what": "現場簡報審查",
+      "what": "現場簡報 12 分鐘、評審提問 8 分鐘；報到時繳交著作財產權授權同意書正本",
       "how": "onsite"
     }
   ],
   "attendance": {
     "value": "finalists",
-    "where": null,
+    "where": "南開科技大學樸華樓三樓國際會議廳（高中職組）",
     "basis": "quote",
     "evidence": [
       {
         "url": "https://nkmlm.nkut.edu.tw/download.php?dir=news&filename=d2e4a74141723255b054786086e726f3.pdf&title=活動辦法",
         "quote": "決賽現場發表：12 月 18 日 (五) (入圍隊伍進行現場簡報審查)"
+      },
+      {
+        "url": "https://nkmlm.nkut.edu.tw/front/news/news.php?ID=bmt1dF9tbG0mbmV3cw==&Sn=432",
+        "quote": "• 高中職組：本校樸華樓三樓－國際會議廳"
+      },
+      {
+        "url": "https://nkmlm.nkut.edu.tw/front/news/news.php?ID=bmt1dF9tbG0mbmV3cw==&Sn=432",
+        "quote": "依競賽規定，當天無法出席簡報者，獎金將不予以核發，敬請留意。"
       }
     ]
   },
@@ -111,15 +174,15 @@
     "basis": "absent",
     "evidence": [
       {
-        "url": "https://nkmlm.nkut.edu.tw/download.php?dir=news&filename=d2e4a74141723255b054786086e726f3.pdf&title=活動辦法"
+        "url": "https://nkmlm.nkut.edu.tw/front/news/news.php?ID=bmt1dF9tbG0mbmV3cw==&Sn=431"
       },
       {
-        "url": "https://nkmlm.nkut.edu.tw/front/news/news.php?ID=bmt1dF9tbG0mbmV3cw==&Sn=431"
+        "url": "https://nkmlm.nkut.edu.tw/download.php?dir=news&filename=d2e4a74141723255b054786086e726f3.pdf&title=活動辦法"
       }
     ]
   },
   "prizes": {
-    "text": "高中職組與大學組各設：第一名 1 隊新臺幣 5,000 元、第二名 1 隊 3,000 元、第三名 1 隊 2,000 元、優勝 3 隊各 1,000 元，皆附榮譽獎狀；佳作若干名頒發榮譽獎狀。總獎金至少 26,000 元，名額視贊助企業與參加隊數酌予增減。",
+    "text": "高中職組與大學組各頒：第一名 1 隊 5,000 元、第二名 1 隊 3,000 元、第三名 1 隊 2,000 元、優勝 3 隊各 1,000 元，皆附獎狀；佳作若干名頒獎狀。名額視贊助企業與參加隊數增減，決賽當日未出席簡報者不發獎金。",
     "basis": "quote",
     "evidence": [
       {
@@ -145,6 +208,10 @@
       {
         "url": "https://nkmlm.nkut.edu.tw/download.php?dir=news&filename=d2e4a74141723255b054786086e726f3.pdf&title=活動辦法",
         "quote": "佳作 每組 若干名 頒發榮譽獎狀"
+      },
+      {
+        "url": "https://nkmlm.nkut.edu.tw/front/news/news.php?ID=bmt1dF9tbG0mbmV3cw==&Sn=432",
+        "quote": "依競賽規定，當天無法出席簡報者，獎金將不予以核發，敬請留意。"
       }
     ]
   },
@@ -153,10 +220,16 @@
     "basis": "absent",
     "evidence": [
       {
+        "url": "https://nkmlm.nkut.edu.tw/front/news/news.php?ID=bmt1dF9tbG0mbmV3cw==&Sn=431"
+      },
+      {
         "url": "https://nkmlm.nkut.edu.tw/download.php?dir=news&filename=d2e4a74141723255b054786086e726f3.pdf&title=活動辦法"
       },
       {
-        "url": "https://nkmlm.nkut.edu.tw/front/news/news.php?ID=bmt1dF9tbG0mbmV3cw==&Sn=431"
+        "url": "https://nkmlm.nkut.edu.tw/front/news/news.php?ID=bmt1dF9tbG0mbmV3cw==&Sn=432"
+      },
+      {
+        "url": "https://nkmlm.nkut.edu.tw/download.php?dir=news&filename=849bb5f918b921041be71d1753be498b.pdf&title=決賽簡報規範暨活動流程通知"
       }
     ]
   },
@@ -168,47 +241,30 @@
         "url": "https://nkmlm.nkut.edu.tw/download.php?dir=news&filename=d2e4a74141723255b054786086e726f3.pdf&title=活動辦法"
       },
       {
-        "title": "活動海報",
-        "url": "https://nkmlm.nkut.edu.tw/download.php?dir=news&filename=9fa9c3bd9b78a32d76a33e0e4c5c5ae7.jpg&title=活動海報"
+        "title": "決賽簡報規範暨活動流程通知",
+        "url": "https://nkmlm.nkut.edu.tw/download.php?dir=news&filename=849bb5f918b921041be71d1753be498b.pdf&title=決賽簡報規範暨活動流程通知"
       }
     ],
     "registration": "https://ppt.cc/fk3rhx"
   },
   "found_via": [
     {
-      "name": "nkmlm.nkut.edu.tw",
-      "url": "https://nkmlm.nkut.edu.tw/download.php?dir=news&filename=9fa9c3bd9b78a32d76a33e0e4c5c5ae7.jpg&title=活動海報"
-    },
-    {
-      "name": "ppt.cc",
-      "url": "https://ppt.cc/fk3rhx"
-    },
-    {
-      "name": "nkmlm.nkut.edu.tw",
-      "url": "https://nkmlm.nkut.edu.tw/download.php?dir=news&filename=d2e4a74141723255b054786086e726f3.pdf&title=活動辦法"
-    },
-    {
-      "name": "bm.nutn.edu.tw",
-      "url": "https://bm.nutn.edu.tw/download/news_20261103165910.pdf"
-    },
-    {
-      "name": "南開科大行管系官網公告（含活動辦法 PDF）",
-      "url": "https://nkmlm.nkut.edu.tw/front/news/news.php?ID=bmt1dF9tbG0mbmV3cw==&Sn=431"
-    },
-    {
-      "name": "大安高工 競賽資訊 RSS",
-      "url": "https://www.taivs.tp.edu.tw/"
+      "name": "成功高中 活動競賽",
+      "url": "https://www.cksh.tp.edu.tw/news/%e3%80%90%e8%bd%89%e7%9f%a5%e3%80%91%e5%8d%97%e9%96%8b%e7%a7%91%e6%8a%80%e5%a4%a7%e5%ad%b8%e3%80%8c%e5%85%a8%e5%9c%8b%e5%89%b5%e6%96%b0%e8%a1%8c%e9%8a%b7%e6%9a%a8%e9%ab%98%e4%b8%ad%e8%81%b7%e5%b0%8f/"
     }
   ],
   "verification": {
-    "last_verified": "2026-12-16",
+    "last_verified": "2026-12-17",
     "method": "single",
-    "unread": [],
+    "unread": [
+      "著作財產權授權同意書"
+    ],
     "note": null,
     "readers": [
       "claude-opus-5-5"
     ]
   },
   "first_seen": "2026-11-20",
-  "updated": "2026-12-15"
+  "updated": "2026-12-17",
+  "conflict": "決賽簡報頁數上限不一致：入圍決賽名單公布頁寫「頁數最多 20 頁（含封面）」，決賽簡報規範暨活動流程通知寫「最多10 頁，包含封面頁」。"
 }

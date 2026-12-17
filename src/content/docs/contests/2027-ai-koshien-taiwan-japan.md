@@ -3,7 +3,7 @@ title: "日台高校AI甲子園工作坊暨預賽"
 description: "全國高中職 1 至 3 人隊伍參加賽前工作坊後，以 AI 影像辨識題目競賽排名。"
 appliesTo: "2027 這一屆"
 caveat: "日期與時間都是臺灣時間。"
-lastVerified: 2026-12-16
+lastVerified: 2026-12-17
 kind: "contest"
 deadline: "2027-01-10"
 sources:

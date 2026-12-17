@@ -3,7 +3,7 @@ title: "2027大甲媽原創音樂"
 description: "1 至 6 人的樂團以任何曲風的原創歌曲參賽，比詞曲創意與演唱演奏。"
 appliesTo: "2027 這一屆"
 caveat: "報名已於 2026-12-09 12:00 截止。"
-lastVerified: 2026-12-16
+lastVerified: 2026-12-17
 kind: "contest"
 deadline: "2026-12-09"
 sources:

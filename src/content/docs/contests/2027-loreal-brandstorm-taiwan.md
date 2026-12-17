@@ -3,7 +3,7 @@ title: "2027 L'Oréal Brandstorm 萊雅全球商業競賽｜台灣賽"
 description: "18 至 30 歲三人團隊為萊雅皮膚科美容事業部或旗下品牌提出 AI 肌膚健康與美妝的創新商業構想。"
 appliesTo: "2027 這一屆"
 caveat: "高中職學生與大專生或社會人士同組評比。"
-lastVerified: 2026-12-16
+lastVerified: 2026-12-17
 kind: "contest"
 deadline: "2027-03-01"
 sources:

@@ -1,0 +1,144 @@
+{
+  "schema": 1,
+  "id": "2027-tw-geography-olympiad",
+  "title": "第26屆全國高中地理奧林匹亞競賽",
+  "edition": "第 26 屆",
+  "summary": "高中生個人或 1 至 3 人一隊，撰寫地理專題論文、作答英文地理試題，或完成實察手繪地圖與觀察報告。",
+  "organizers": [
+    {
+      "name": "中華民國地理學會",
+      "role": "主辦"
+    },
+    {
+      "name": "教育部國教署",
+      "role": "指導"
+    }
+  ],
+  "categories": [
+    "社會人文"
+  ],
+  "eligibility": {
+    "levels": [
+      "高中"
+    ],
+    "division": "hs_only",
+    "regions": [
+      "全國"
+    ],
+    "nomination": "school",
+    "team_min": 1,
+    "team_max": 3,
+    "teacher": "unknown",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://drive.google.com/file/d/1Zy69ln1HHhcOH1ftN2hvLszeweQy4M53/view?usp=drive_link",
+        "quote": "三、參賽對象限高一、高二同學，分為三種組別，全國賽形式及本校可推薦名額分述如下："
+      },
+      {
+        "url": "https://drive.google.com/file/d/1Zy69ln1HHhcOH1ftN2hvLszeweQy4M53/view?usp=drive_link",
+        "quote": "1.地理專題組：以「隊」為單位，每隊1~3 位同學（隊員可跨班），本校推薦名額共2"
+      },
+      {
+        "url": "https://drive.google.com/file/d/1Zy69ln1HHhcOH1ftN2hvLszeweQy4M53/view?usp=drive_link",
+        "quote": "(一)甄選代表本校參加「第26 屆全國高中地理奧林匹亞競賽」。"
+      }
+    ]
+  },
+  "dates": [
+    {
+      "kind": "registration_deadline",
+      "label": "國立斗六高中學生校內報名截止",
+      "date": "2027-01-08",
+      "time": "17:20",
+      "original": "民國116 年1 月8 日（星期五）17:20 前",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://drive.google.com/file/d/1Zy69ln1HHhcOH1ftN2hvLszeweQy4M53/view?usp=drive_link",
+          "quote": "(一)報名日期與方法：即日起至民國116 年1 月8 日（星期五）17:20 前"
+        },
+        {
+          "url": "https://www.tlsh.ylc.edu.tw/2026/12/16/70095/",
+          "quote": "報名日期：即日起至116年1月8日止"
+        }
+      ]
+    }
+  ],
+  "deliverables": [
+    {
+      "stage": "地理專題組",
+      "what": "中文撰寫 15000 字以內的地理小論文研究",
+      "how": "unknown"
+    },
+    {
+      "stage": "個人組（分區賽）",
+      "what": "英文試題、英文作答，含選擇題與簡述題",
+      "how": "unknown"
+    },
+    {
+      "stage": "實察繪圖組",
+      "what": "依該年度指定主題，以中文完成實察手繪地圖與 6 頁以內的觀察報告",
+      "how": "unknown"
+    }
+  ],
+  "attendance": {
+    "value": "unknown",
+    "where": null,
+    "basis": "unread",
+    "evidence": []
+  },
+  "fee": {
+    "value": "unknown",
+    "amount": null,
+    "basis": "unread",
+    "evidence": []
+  },
+  "prizes": {
+    "text": "個人組設全國金、銀、銅牌；得牌者受邀參加寒假地奧培訓體驗營，培訓後有機會獲選國際奧林匹亞競賽國手。",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://drive.google.com/file/d/1Zy69ln1HHhcOH1ftN2hvLszeweQy4M53/view?usp=drive_link",
+        "quote": "(二)個人組獲得全國金、銀、銅牌者，會受邀參加「寒假地奧培訓體驗營」，培訓後有機會"
+      },
+      {
+        "url": "https://drive.google.com/file/d/1Zy69ln1HHhcOH1ftN2hvLszeweQy4M53/view?usp=drive_link",
+        "quote": "獲選國際奧林匹亞競賽國手。"
+      }
+    ]
+  },
+  "ai_policy": {
+    "value": "unknown",
+    "basis": "unread",
+    "evidence": []
+  },
+  "links": {
+    "official": "https://geoolympiad.tw/",
+    "rules": [
+      {
+        "title": "國立斗六高中校內報名辦法",
+        "url": "https://drive.google.com/file/d/1Zy69ln1HHhcOH1ftN2hvLszeweQy4M53/view?usp=drive_link"
+      }
+    ],
+    "registration": null
+  },
+  "found_via": [
+    {
+      "name": "斗六高中 營隊研習競賽",
+      "url": "https://www.tlsh.ylc.edu.tw/2026/12/16/70095/"
+    }
+  ],
+  "verification": {
+    "last_verified": "2026-12-17",
+    "method": "single",
+    "unread": [],
+    "note": "第二次讀取沒有確認：截止日",
+    "readers": [
+      "claude-opus-5-5",
+      "claude-opus-5-5"
+    ]
+  },
+  "first_seen": "2026-12-17",
+  "updated": "2026-12-17"
+}

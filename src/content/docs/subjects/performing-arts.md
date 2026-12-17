@@ -1,9 +1,9 @@
 ---
 title: "類別：表演藝術"
 description: "表演藝術類的比賽 12 則，最早在 2026-12-31 截止。"
-appliesTo: "資料更新至 2026-12-16"
+appliesTo: "資料更新至 2026-12-17"
 caveat: "截止日指新參賽者報名的最後一天，以臺灣時間計。"
-lastVerified: 2026-12-16
+lastVerified: 2026-12-17
 kind: "index"
 sidebar:
   label: "表演藝術"

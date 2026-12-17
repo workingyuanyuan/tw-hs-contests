@@ -1,24 +1,16 @@
 {
   "schema": 1,
   "id": "2026-erlin-lantern-painting",
-  "title": "2027 二林鎮創意花燈彩繪比賽",
+  "title": "2027 二林鎮創意花燈彩繪比賽及展覽",
   "edition": "2027",
-  "summary": "高中職以上民眾、國中小學生與幼兒園童以生肖羊、過年元宵或二林特色為題彩繪花燈。",
+  "summary": "幼兒園至社會人士以生肖羊、過年元宵或二林特色為主題，彩繪花燈參加評選。",
   "organizers": [
-    {
-      "name": "二林鎮公所",
-      "role": "主辦"
-    },
     {
       "name": "二林鎮立圖書館",
       "role": "承辦"
     },
     {
       "name": "彰化縣香草藝文推展協會",
-      "role": "協辦"
-    },
-    {
-      "name": "二林鎮各級公私立學校、各機關、社區及民間團體",
       "role": "協辦"
     }
   ],
@@ -60,7 +52,7 @@
       "label": "報名截止",
       "date": "2026-12-13",
       "time": null,
-      "original": "115年12月13日",
+      "original": "即日起至115年12月13日止",
       "basis": "quote",
       "evidence": [
         {
@@ -99,21 +91,7 @@
     },
     {
       "kind": "other",
-      "label": "花燈展示開始",
-      "date": "2027-01-22",
-      "time": null,
-      "original": "116/01/22～02/21",
-      "basis": "quote",
-      "evidence": [
-        {
-          "url": "https://bhuntr.com/tw/competitions/jvfs5t6rur5v6wfjko",
-          "quote": "展示期間：116/01/22～02/21"
-        }
-      ]
-    },
-    {
-      "kind": "other",
-      "label": "花燈展示結束",
+      "label": "二林鎮立圖書館廣場花燈展示結束",
       "date": "2027-02-21",
       "time": null,
       "original": "116/01/22～02/21",
@@ -121,7 +99,7 @@
       "evidence": [
         {
           "url": "https://bhuntr.com/tw/competitions/jvfs5t6rur5v6wfjko",
-          "quote": "展示期間：116/01/22～02/21"
+          "quote": "展示期間：116/01/22～02/21；活動結束後於活動群組通知領回，逾期未領視為放棄"
         }
       ]
     }
@@ -129,17 +107,17 @@
   "deliverables": [
     {
       "stage": "報名",
-      "what": "報名表（掃描 QR Code 填寫表單，或將報名表件送至二林鎮立圖書館服務台）",
+      "what": "報名表（掃描活動 QR Code 填寫表單，或將報名表件送至二林鎮立圖書館服務台）",
       "how": "online"
     },
     {
-      "stage": "收件（國中、國小、幼兒園組）",
-      "what": "以鎮公所提供之素面燈籠彩繪完成的花燈，送至二林鎮立圖書館服務台",
+      "stage": "送件（國中、國小、幼兒園組）",
+      "what": "在統一提供的素面燈籠上彩繪的花燈，完成後自行噴保護漆",
       "how": "onsite"
     },
     {
-      "stage": "收件（社會組）",
-      "what": "圓形或方形吊掛燈籠，寬 30–60cm、高 60–90cm、長 90cm 以內，完成後自行噴保護漆，送至二林鎮立圖書館服務台",
+      "stage": "送件（社會組）",
+      "what": "自備圓形或方形吊掛燈籠彩繪，寬 30–60 cm、高 60–90 cm、長 90 cm 以內，完成後自行噴保護漆",
       "how": "onsite"
     }
   ],
@@ -150,9 +128,6 @@
     "evidence": [
       {
         "url": "https://bhuntr.com/tw/competitions/jvfs5t6rur5v6wfjko"
-      },
-      {
-        "url": "https://fdes.chc.edu.tw/posts/8045"
       }
     ]
   },
@@ -163,14 +138,11 @@
     "evidence": [
       {
         "url": "https://bhuntr.com/tw/competitions/jvfs5t6rur5v6wfjko"
-      },
-      {
-        "url": "https://fdes.chc.edu.tw/posts/8045"
       }
     ]
   },
   "prizes": {
-    "text": "第一名 1 名 3,000 元、第二名 2 名 2,000 元、第三名 3 名 1,000 元、佳作 10 名 500 元、入選 20 名獎狀 1 張；各組參賽作品少於 30 件時不予評分，但得選出若干優選獎。",
+    "text": "第一名 1 名 3,000 元、第二名 2 名 2,000 元、第三名 3 名 1,000 元、佳作 10 名 500 元、入選 20 名獎狀 1 張；參賽作品少於 30 件的組不予評分，但得選出若干優選獎。",
     "basis": "quote",
     "evidence": [
       {
@@ -189,9 +161,6 @@
     "evidence": [
       {
         "url": "https://bhuntr.com/tw/competitions/jvfs5t6rur5v6wfjko"
-      },
-      {
-        "url": "https://fdes.chc.edu.tw/posts/8045"
       }
     ]
   },
@@ -211,10 +180,10 @@
     }
   ],
   "verification": {
-    "last_verified": "2026-12-16",
+    "last_verified": "2026-12-17",
     "method": "single",
     "unread": [
-      "報名表（活動 QR Code 表單）"
+      "報名表件與活動 QR Code 報名表單"
     ],
     "note": null,
     "readers": [
@@ -222,7 +191,7 @@
     ]
   },
   "first_seen": "2026-12-09",
-  "updated": "2026-12-15",
+  "updated": "2026-12-17",
   "level": "checked",
   "url": "https://yuanaruru.com/tw-hs-contests/contests/2026-erlin-lantern-painting/",
   "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2026-erlin-lantern-painting.md"

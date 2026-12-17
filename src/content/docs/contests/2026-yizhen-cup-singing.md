@@ -3,7 +3,7 @@ title: "2027年第二屆乙臻盃歌唱比賽"
 description: "不限年齡的喜愛唱歌者分一般、兒童、長青、對唱四組，到台中現場演唱歌曲比賽。"
 appliesTo: "第二屆 這一屆"
 caveat: "高中職學生與大專生或社會人士同組評比。"
-lastVerified: 2026-12-16
+lastVerified: 2026-12-17
 kind: "contest"
 deadline: "2026-12-25"
 sources:

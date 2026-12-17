@@ -3,7 +3,7 @@
   "id": "2026-stu-it-innovation",
   "title": "2026資訊科技創新設計暨應用競賽",
   "edition": "2026",
-  "summary": "全國高中職學生針對資訊科技創新設計與應用提案，報名時須寄交 A0 作品海報電子檔，晉級者須於決賽現場簡報。",
+  "summary": "全國高中職學生組隊提出資訊科技創新設計與應用專題，入圍者到樹德科技大學決賽簡報。",
   "organizers": [
     {
       "name": "台灣網路智能學會(WIC)",
@@ -37,7 +37,7 @@
     "nomination": "none",
     "team_min": null,
     "team_max": null,
-    "teacher": "unknown",
+    "teacher": "required",
     "basis": "quote",
     "evidence": [
       {
@@ -47,13 +47,31 @@
       {
         "url": "https://sites.google.com/stu.edu.tw/2026stucar/%E9%A6%96%E9%A0%81",
         "quote": "報名參賽隊伍，請於活動報名表單填寫參賽資料"
+      },
+      {
+        "url": "https://sites.google.com/stu.edu.tw/2026stucar/%E9%A6%96%E9%A0%81",
+        "quote": "但應包含作品名稱、學校科別、指導老師與團隊同學姓名、專題設計方式或是應用成果"
       }
     ]
   },
   "dates": [
     {
+      "kind": "other",
+      "label": "開始報名",
+      "date": "2026-11-04",
+      "time": null,
+      "original": "2026年11月04日(三)",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://sites.google.com/stu.edu.tw/2026stucar/%E9%A6%96%E9%A0%81",
+          "quote": "2026年11月04日(三)，開始報名"
+        }
+      ]
+    },
+    {
       "kind": "registration_deadline",
-      "label": "報名及海報寄交截止",
+      "label": "截止報名、寄送作品海報截止",
       "date": "2026-12-07",
       "time": "17:00",
       "original": "2026年12月07日(一) 下午 17:00",
@@ -80,6 +98,20 @@
       ]
     },
     {
+      "kind": "other",
+      "label": "決賽入圍隊伍填寫出席確認表單截止",
+      "date": "2026-12-16",
+      "time": "20:00",
+      "original": "今日（12/16）20:00 前",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://sites.google.com/stu.edu.tw/2026stucar/%E9%A6%96%E9%A0%81",
+          "quote": "請各決賽入圍隊伍務必於今日（12/16）20:00 前完成決賽出席確認表單填寫，以利後續活動安排。"
+        }
+      ]
+    },
+    {
       "kind": "final_event",
       "label": "決賽暨頒獎典禮",
       "date": "2026-12-18",
@@ -97,24 +129,20 @@
   "deliverables": [
     {
       "stage": "報名",
-      "what": "A0 規格（300dpi 以上，jpg 或 pdf）作品海報電子檔",
+      "what": "A0 作品海報電子檔（jpg 或 pdf，300dpi 以上），含作品名稱、學校科別、指導老師與團隊同學姓名、專題設計方式或應用成果",
       "how": "online"
     },
     {
       "stage": "決賽",
-      "what": "口頭簡報投影片（若有實體作品可現場展示）",
+      "what": "投影片簡報介紹作品，有實體作品可帶到現場展示",
       "how": "onsite"
     }
   ],
   "attendance": {
     "value": "finalists",
-    "where": "樹德科技大學 圖資大樓 L0105（高雄市燕巢區橫山路59號）",
+    "where": "樹德科技大學 圖資大樓 L0105",
     "basis": "quote",
     "evidence": [
-      {
-        "url": "https://sites.google.com/stu.edu.tw/2026stucar/%E9%A6%96%E9%A0%81",
-        "quote": "2026年12月11日(五) 中午 12:00 前公布晉級決賽名單"
-      },
       {
         "url": "https://sites.google.com/stu.edu.tw/2026stucar/%E9%A6%96%E9%A0%81",
         "quote": "競賽當天需準備投影片，介紹參賽作品內容，若有實體作品，也可帶來現場展示。"
@@ -136,9 +164,18 @@
     ]
   },
   "prizes": {
-    "text": null,
-    "basis": "unread",
-    "evidence": []
+    "text": "決賽頒發各類獎項與獎金，得獎者獲頒獎狀。",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://sites.google.com/stu.edu.tw/2026stucar/%E9%A6%96%E9%A0%81",
+        "quote": "與來自不同高中職學校的團隊角逐各類獎項與獎金"
+      },
+      {
+        "url": "https://sites.google.com/stu.edu.tw/2026stucar/%E9%A6%96%E9%A0%81",
+        "quote": "已發給之獎狀予以收回"
+      }
+    ]
   },
   "ai_policy": {
     "value": "not_mentioned",
@@ -156,6 +193,10 @@
   },
   "found_via": [
     {
+      "name": "forms.gle",
+      "url": "https://forms.gle/a98jV7nE5zQ3cmP1A"
+    },
+    {
       "name": "競賽官網",
       "url": "https://sites.google.com/stu.edu.tw/2026stucar/%E9%A6%96%E9%A0%81"
     },
@@ -165,18 +206,16 @@
     }
   ],
   "verification": {
-    "last_verified": "2026-12-16",
-    "method": "dual",
+    "last_verified": "2026-12-17",
+    "method": "single",
     "unread": [
-      "六、獎勵方式「決賽獎金與辦法」表格（頁面嵌入檔案或圖片）",
-      "國立鳳新高中公告之競賽海報圖片"
+      "競賽網站「決賽獎金與辦法」表（圖片）"
     ],
     "note": null,
     "readers": [
-      "gemini-4-hydrogen-medium",
-      "gpt-6.1-sol"
+      "claude-opus-5-5"
     ]
   },
   "first_seen": "2026-11-20",
-  "updated": "2026-11-21"
+  "updated": "2026-12-17"
 }

@@ -3,7 +3,7 @@ title: "第13屆新住民及子女築夢計畫"
 description: "新住民及8歲以上在臺子女組隊，依5大主題自訂題目撰寫築夢計畫書參加甄選。"
 appliesTo: "第 13 屆 這一屆"
 caveat: "報名已於 2026-12-15 截止。"
-lastVerified: 2026-12-16
+lastVerified: 2026-12-17
 kind: "contest"
 deadline: "2026-12-15"
 sources:

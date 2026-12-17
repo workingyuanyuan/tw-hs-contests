@@ -3,7 +3,7 @@ title: "115年中小學作文比賽"
 description: "國小三年級至高中職學生經學校遴選，依指定題目親筆寫作散文參賽。"
 appliesTo: "115 年 這一屆"
 caveat: "須由學校推薦或薦送，學生不能自行報名。"
-lastVerified: 2026-12-01
+lastVerified: 2026-12-17
 kind: "contest"
 sources:
   - title: "官方頁面"

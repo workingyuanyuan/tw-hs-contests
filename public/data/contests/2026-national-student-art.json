@@ -1,17 +1,17 @@
 {
   "schema": 1,
   "id": "2026-national-student-art",
-  "title": "115學年度全國學生美術比賽",
+  "title": "115 學年度全國學生美術比賽",
   "edition": "115 學年度",
-  "summary": "國小至大專學生以西畫、書法、平面設計、漫畫、水墨畫或版畫等個人美術作品參賽。",
+  "summary": "國小至大專學生以個人原創的繪畫、書法、平面設計、漫畫、水墨畫或版畫作品參賽。",
   "organizers": [
-    {
-      "name": "國立臺灣藝術教育館",
-      "role": "主辦"
-    },
     {
       "name": "教育部",
       "role": "指導"
+    },
+    {
+      "name": "國立臺灣藝術教育館",
+      "role": "主辦"
     },
     {
       "name": "各縣市政府教育局(處)",
@@ -67,7 +67,7 @@
       },
       {
         "url": "https://web.arte.gov.tw/NSAC/upfile/115/115學年度全國學生美術比賽實施要點(公告版).pdf",
-        "quote": "9.報名表之指導老師欄，限填一位就學學校老師（含經學校聘任之代理、代課教師，並須具指導事實），若無校內指導老師，則填「無」。"
+        "quote": "若無校內指導老師，則填「無」。"
       }
     ]
   },
@@ -77,7 +77,7 @@
       "label": "各縣市初賽舉行完成",
       "date": "2026-10-18",
       "time": null,
-      "original": "115 年10 月18 日以前",
+      "original": "民國115 年10 月18 日以前",
       "basis": "quote",
       "evidence": [
         {
@@ -87,8 +87,22 @@
       ]
     },
     {
+      "kind": "other",
+      "label": "公告是否試辦現場創作",
+      "date": "2026-10-18",
+      "time": null,
+      "original": "115 年10 月18 日前",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://web.arte.gov.tw/NSAC/upfile/115/115學年度全國學生美術比賽實施要點(公告版).pdf",
+          "quote": "本會將於115 年10 月18 日前於本比賽專網公告是否試辦現場創作"
+        }
+      ]
+    },
+    {
       "kind": "registration_deadline",
-      "label": "各縣市政府（高級中等以下學校）決賽報名資料上傳截止",
+      "label": "縣市政府上傳決賽送件資料截止（高級中等以下學校）",
       "date": "2026-10-22",
       "time": "17:00",
       "original": "115 年10 月18 日至10 月22 日下午5 時前",
@@ -96,13 +110,13 @@
       "evidence": [
         {
           "url": "https://web.arte.gov.tw/NSAC/upfile/115/115學年度全國學生美術比賽實施要點(公告版).pdf",
-          "quote": "於115 年10 月18 日至10 月22 日下午5 時前，依格式鍵入相關資料上傳"
+          "quote": "「報名專區」下載表單，於115 年10 月18 日至10 月22 日下午5 時前，依格式鍵入相關資料上傳"
         }
       ]
     },
     {
       "kind": "registration_deadline",
-      "label": "大專組決賽報名資料上傳截止",
+      "label": "大專組上傳報名資料截止",
       "date": "2026-10-23",
       "time": "17:00",
       "original": "115 年10 月18 日至10 月23 日下午5 時前",
@@ -110,7 +124,7 @@
       "evidence": [
         {
           "url": "https://web.arte.gov.tw/NSAC/upfile/115/115學年度全國學生美術比賽實施要點(公告版).pdf",
-          "quote": "於115 年10 月18 日至10 月23 日下午5 時前，依格式鍵入相關資料上傳"
+          "quote": "表單，於115 年10 月18 日至10 月23 日下午5 時前，依格式鍵入相關資料上傳"
         }
       ]
     },
@@ -125,58 +139,44 @@
         {
           "url": "https://web.arte.gov.tw/NSAC/upfile/115/115學年度全國學生美術比賽實施要點(公告版).pdf",
           "quote": "（二）收件日期：115 年10 月19 日至10 月23 日"
-        }
-      ]
-    },
-    {
-      "kind": "other",
-      "label": "10 月 23 日臺北市停止上班上課時，決賽現場收件延後截止",
-      "date": "2026-10-27",
-      "time": "16:00",
-      "original": "115年10月27日(二)上午9時至12時，下午1時至4時止",
-      "basis": "quote",
-      "evidence": [
+        },
         {
-          "url": "https://web.arte.gov.tw/nsac/news_show.aspx?page=3",
-          "quote": "現場收件延至115年10月27日(二)上午9時至12時，下午1時至4時止。"
+          "url": "https://web.arte.gov.tw/NSAC/upfile/115/115學年度全國學生美術比賽實施要點(公告版).pdf",
+          "quote": "九、各縣市送件日期：民國115 年10 月19 日至10 月23 日。"
         }
       ]
     },
     {
       "kind": "shortlist_announcement",
-      "label": "書法類大專組決賽現場書寫名單公告",
-      "date": "2026-11-02",
+      "label": "書法類大專組現場書寫獲選者通知期限",
+      "date": "2026-11-05",
       "time": null,
-      "original": "2026/11/2",
+      "original": "115 年11 月5 日前",
       "basis": "quote",
       "evidence": [
         {
-          "url": "https://web.arte.gov.tw/nsac/news_show.aspx?page=2",
-          "quote": "115學年度全國學生美術比賽書法類大專組決賽現場書寫名單及參賽通知"
-        },
-        {
-          "url": "https://web.arte.gov.tw/nsac/news_show.aspx?page=2",
-          "quote": "發佈日期：【2026/11/2】"
+          "url": "https://web.arte.gov.tw/NSAC/upfile/115/115學年度全國學生美術比賽實施要點(公告版).pdf",
+          "quote": "獲初選評定參加決賽複選者，主辦單位於115 年11 月5 日前以下列方式通知"
         }
       ]
     },
     {
       "kind": "final_event",
-      "label": "書法類大專組決賽現場書寫",
+      "label": "書法類大專組決賽現場書寫（獲選者）",
       "date": "2026-11-08",
       "time": "14:30",
-      "original": "115年11月8日（星期日）14時開始辦理報到，14時30分開始比賽",
+      "original": "115年11月8日（星期日）14時30分",
       "basis": "quote",
       "evidence": [
         {
-          "url": "https://web.arte.gov.tw/nsac/news_show.aspx?page=2",
-          "quote": "一、時間：115年11月8日（星期日）14時開始辦理報到，14時30分開始比賽(含規則宣達、書寫等)"
+          "url": "https://web.arte.gov.tw/NSAC/upfile/115/附件1115書法類大專組決賽現場書寫參賽通知.pdf",
+          "quote": "ㄧ、時間：115年11月8日（星期日）14時開始辦理報到，14時30分開始比賽(含規則宣達、書寫等)"
         }
       ]
     },
     {
       "kind": "other",
-      "label": "決賽評審期間結束",
+      "label": "決賽評審",
       "date": "2026-11-22",
       "time": null,
       "original": "115 年10 月30 日至11 月22 日",
@@ -190,25 +190,77 @@
     },
     {
       "kind": "result_announcement",
-      "label": "得獎名單公告",
+      "label": "得獎名單公布",
       "date": "2026-11-20",
       "time": null,
       "original": "2026/11/20",
       "basis": "quote",
       "evidence": [
         {
-          "url": "https://web.arte.gov.tw/nsac/news_show.aspx?page=1",
-          "quote": "115學年度全國學生美術比賽得獎名單"
-        },
-        {
-          "url": "https://web.arte.gov.tw/nsac/news_show.aspx?page=1",
-          "quote": "發佈日期：【2026/11/20】"
+          "url": "https://web.arte.gov.tw/nsac/news_show.aspx?page=2",
+          "quote": "115學年度全國學生美術比賽得獎名單發佈日期：【2026/11/20】"
         }
       ]
     },
     {
       "kind": "other",
-      "label": "特優頒獎典禮（暫訂）",
+      "label": "決賽作品退件（各縣市）",
+      "date": "2026-11-25",
+      "time": null,
+      "original": "115 年11 月23 日至11 月25 日",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://web.arte.gov.tw/NSAC/upfile/115/115學年度全國學生美術比賽實施要點(公告版).pdf",
+          "quote": "115 年11 月23 日至11 月25 日 退件相關作業"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "得獎名單姓名誤漏植更正期限",
+      "date": "2026-11-30",
+      "time": null,
+      "original": "115年11月30日前",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://web.arte.gov.tw/nsac/news_show.aspx?page=2",
+          "quote": "請所屬學校儘速於115年11月30日前告知，俾利更正。"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "特優得獎者頒獎典禮出席意願回覆截止",
+      "date": "2026-12-22",
+      "time": null,
+      "original": "115年12月22日(星期二)前",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://web.arte.gov.tw/nsac/news_show.aspx?page=1",
+          "quote": "務必請於115年12月22日(星期二)前填寫線上表單"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "特優作品展覽開展",
+      "date": "2027-01-01",
+      "time": null,
+      "original": "116年1月1日起",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://web.arte.gov.tw/nsac/news_show.aspx?page=1",
+          "quote": "115學年度全國學生美術比賽特優作品展覽即將於116年1月1日起於國立臺灣藝術教育館第1、2展覽廳展出"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "頒獎典禮（特優得獎者，暫訂）",
       "date": "2027-01-09",
       "time": null,
       "original": "116 年1 月9 日",
@@ -216,7 +268,7 @@
       "evidence": [
         {
           "url": "https://web.arte.gov.tw/NSAC/upfile/115/115學年度全國學生美術比賽實施要點(公告版).pdf",
-          "quote": "1.特優：暫訂116 年1 月9 日於國立臺灣藝術教育館南海劇場或指定地點舉行「115 學年度全國學生美術比賽頒獎典禮」，邀請各類組獲特優之學生親往領獎。"
+          "quote": "1.特優：暫訂116 年1 月9 日於國立臺灣藝術教育館南海劇場或指定地點舉行「115 學年度全國學生美術比賽頒獎典禮」"
         }
       ]
     }
@@ -224,40 +276,36 @@
   "deliverables": [
     {
       "stage": "縣市初賽",
-      "what": "依類別規格完成的個人原創美術作品，同一類組一件、每人至多二類",
+      "what": "依所屬組別與類別規格完成的作品一件（每人至多參加二類），由學校選送；收件日期由各縣市自定",
       "how": "unknown"
     },
     {
-      "stage": "書法類取得決賽代表權者",
-      "what": "依初賽承辦單位通知參加當地現場書寫，現場作品送決賽",
+      "stage": "高中（職）組以下書法類決賽代表",
+      "what": "依縣市通知參加當地現場書寫，現場作品由縣市送決賽",
       "how": "onsite"
     },
     {
-      "stage": "決賽送件",
-      "what": "初賽錄取作品由縣市政府送件；高中（職）組西畫、平面設計、漫畫、水墨畫、版畫類另附 100–200 字作品介紹",
+      "stage": "全國決賽",
+      "what": "初賽錄取作品（除書法類外須與初賽同一件），高中（職）組西畫、平面設計、漫畫、水墨畫、版畫類另附 100-200 字作品介紹；由縣市政府教育局（處）連同清冊送國立臺灣藝術教育館",
       "how": "onsite"
     },
     {
-      "stage": "書法類大專組複選",
-      "what": "120 分鐘現場書寫，自選 1 張作品參加決選",
+      "stage": "書法類大專組決賽複選（獲選者）",
+      "what": "120 分鐘現場書寫，由指定試題中選一題",
       "how": "onsite"
     }
   ],
   "attendance": {
     "value": "finalists",
-    "where": "書法類：初賽承辦單位通知之地點；書法類大專組：國立臺灣藝術教育館美學空間",
+    "where": "各縣市初賽承辦單位指定地點（書法類決賽代表）；國立臺灣藝術教育館美學空間（書法類大專組獲選者）",
     "basis": "quote",
     "evidence": [
       {
         "url": "https://web.arte.gov.tw/NSAC/upfile/115/115學年度全國學生美術比賽實施要點(公告版).pdf",
-        "quote": "取得決賽代表權同學，須依初賽承辦單位通知參加現場書寫，由各縣市將現場書寫作品送達主辦單位進行決賽。"
+        "quote": "但取得決賽代表權同學，須依初賽承辦單位通知參加現場書寫，由各縣市將現場書寫作品送達主辦單位進行決賽。"
       },
       {
-        "url": "https://web.arte.gov.tw/nsac/news_show.aspx?page=2",
-        "quote": "入選決賽現場書寫名單之學生才需至現場參加書寫，敬請留意。"
-      },
-      {
-        "url": "https://web.arte.gov.tw/nsac/news_show.aspx?page=2",
+        "url": "https://web.arte.gov.tw/NSAC/upfile/115/附件1115書法類大專組決賽現場書寫參賽通知.pdf",
         "quote": "二、地點：國立臺灣藝術教育館-美學空間"
       }
     ]
@@ -273,20 +321,24 @@
     ]
   },
   "prizes": {
-    "text": "決賽分特優、優等、甲等、佳作四等，佳作以上學生及指導老師各獲獎狀一張；特優學生受邀出席頒獎典禮領獎；甲等以上學校及主管機關得酌予敘獎。",
+    "text": "決賽分特優、優等、甲等、佳作四等，佳作以上學生及指導老師各獲獎狀一張；甲等以上學校及主管機關得依權責敘獎，特優比照第一名、優等比照第二名、甲等比照第三名。",
     "basis": "quote",
     "evidence": [
       {
         "url": "https://web.arte.gov.tw/NSAC/upfile/115/115學年度全國學生美術比賽實施要點(公告版).pdf",
-        "quote": "（七）決賽等第分「特優」、「優等」、「甲等」及「佳作」等四種，錄取數量按送件比例及水準高低擇取。"
+        "quote": "（七）決賽等第分「特優」、「優等」、「甲等」及「佳作」等四種"
       },
       {
         "url": "https://web.arte.gov.tw/NSAC/upfile/115/115學年度全國學生美術比賽實施要點(公告版).pdf",
-        "quote": "一、決賽佳作以上之學生及指導老師，由本會分別致贈獎狀乙張："
+        "quote": "一、決賽佳作以上之學生及指導老師，由本會分別致贈獎狀乙張"
       },
       {
         "url": "https://web.arte.gov.tw/NSAC/upfile/115/115學年度全國學生美術比賽實施要點(公告版).pdf",
-        "quote": "三、各類各組決賽經評列為甲等以上，學校及主管機關得參照本實施要點之原則，依權責酌予辦理敘獎："
+        "quote": "三、各類各組決賽經評列為甲等以上，學校及主管機關得參照本實施要點之原則，依權責酌予辦理敘獎"
+      },
+      {
+        "url": "https://web.arte.gov.tw/NSAC/upfile/115/115學年度全國學生美術比賽實施要點(公告版).pdf",
+        "quote": "（一）作品獲特優（比照第一名）者："
       }
     ]
   },
@@ -304,17 +356,21 @@
     "official": "https://web.arte.gov.tw/nsac/index_news.aspx",
     "rules": [
       {
-        "title": "115學年度全國學生美術比賽實施要點（PDF）",
+        "title": "115 學年度全國學生美術比賽實施要點",
         "url": "https://web.arte.gov.tw/NSAC/upfile/115/115學年度全國學生美術比賽實施要點(公告版).pdf"
       },
       {
-        "title": "書法類大專組決賽現場書寫參賽通知（PDF）",
+        "title": "書法類大專組決賽現場書寫參賽通知",
         "url": "https://web.arte.gov.tw/NSAC/upfile/115/附件1115書法類大專組決賽現場書寫參賽通知.pdf"
       }
     ],
     "registration": "https://web.arte.gov.tw/NSAC/input00.aspx"
   },
   "found_via": [
+    {
+      "name": "web.arte.gov.tw",
+      "url": "https://web.arte.gov.tw/NSAC/input00.aspx"
+    },
     {
       "name": "web.arte.gov.tw",
       "url": "https://web.arte.gov.tw/nsac/index_news.aspx"
@@ -341,22 +397,20 @@
     }
   ],
   "verification": {
-    "last_verified": "2026-12-16",
-    "method": "dual",
+    "last_verified": "2026-12-17",
+    "method": "single",
     "unread": [
-      "115學年度全國學生美術比賽現場創作公告事宜",
-      "各縣市初賽收件與辦理規定",
-      "交通指南參考"
+      "115學年度全國學生美術比賽現場創作公告事宜（2026/10/18 最新消息）",
+      "因應颱風影響115學年度全國學生美術比賽收件事宜（2026/10/22 最新消息）"
     ],
     "note": null,
     "readers": [
-      "claude-opus-5-5",
       "claude-opus-5-5"
     ]
   },
   "first_seen": "2026-11-24",
-  "updated": "2026-12-14",
-  "level": "verified",
+  "updated": "2026-12-17",
+  "level": "checked",
   "url": "https://yuanaruru.com/tw-hs-contests/contests/2026-national-student-art/",
   "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2026-national-student-art.md"
 }

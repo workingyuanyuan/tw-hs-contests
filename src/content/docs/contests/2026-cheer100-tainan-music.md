@@ -3,7 +3,7 @@ title: "2027大台南國際音樂大賽"
 description: "學生及社會人士依年齡與樂器分組，以自選曲參加鋼琴、弦樂、管樂、國樂、直笛或室內樂演奏比賽。"
 appliesTo: "2027 這一屆"
 caveat: "報名須繳費：獨奏組每人次 2,800 元；2 人以下重奏組每組 4,800 元；3 人以上重奏或齊奏組每組 5,200 元。活動簡章（applicationForm.php）與注意事項＆特別聲明（notice.php）寫網路線上報名至 2026 年 12 月 16 日截止；2026-12-14 的活動訊息（news-content.php?N_Id=511）與首頁寫報名截止日期延至 12 月 20 日。"
-lastVerified: 2026-12-16
+lastVerified: 2026-12-17
 kind: "contest"
 deadline: "2026-12-20"
 sources:

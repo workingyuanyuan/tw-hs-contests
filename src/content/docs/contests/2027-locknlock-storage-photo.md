@@ -3,7 +3,7 @@ title: "【全屋收納滿分玩家】創意收納投稿活動"
 description: "參加者用樂扣樂扣商品做創意收納，拍下收納成果的照片投稿，由主辦單位評選。"
 appliesTo: "2026 年 12 月至 2027 年 2 月 這一屆"
 caveat: "高中職學生與大專生或社會人士同組評比。"
-lastVerified: 2026-12-16
+lastVerified: 2026-12-17
 kind: "contest"
 deadline: "2027-02-19"
 sources:

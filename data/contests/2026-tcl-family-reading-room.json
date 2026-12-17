@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "id": "2026-tcl-family-reading-room",
-  "title": "家家有個小書房——讀家光景",
+  "title": "2026家家有個小書房",
   "edition": "2026（第十屆）",
-  "summary": "持臺中市立圖書館家庭借閱證的讀者，以「讀家光景」為題投稿家中閱讀角落照片與推薦書文案。",
+  "summary": "臺中市立圖書館家庭借閱證讀者以「讀家光景」為題，投稿與推薦好書的合照及分享文字。",
   "organizers": [
     {
       "name": "臺中市立圖書館",
@@ -12,7 +12,7 @@
   ],
   "categories": [
     "語文與寫作",
-    "美術"
+    "影音"
   ],
   "eligibility": {
     "levels": [
@@ -35,20 +35,16 @@
     "basis": "quote",
     "evidence": [
       {
-        "url": "https://tcfsh.tc.edu.tw/p/406-1076-658402,r4385.php",
-        "quote": "(一) 參賽資格：持有臺中市立圖書館家庭借閱證之讀者。"
+        "url": "https://www.library.taichung.gov.tw/theme/content/index?Parser=1,51,137",
+        "quote": "三、參加資格：本館家庭借閱證讀者，每證僅可參加一次。"
+      },
+      {
+        "url": "https://www.library.taichung.gov.tw/theme/content/index?Parser=1,51,137",
+        "quote": "請於表單上完整填寫各項資料及上傳投稿作品，提交完成後系統將自動回覆至信箱供參賽者確認。"
       },
       {
         "url": "https://tcfsh.tc.edu.tw/p/406-1076-658402,r4385.php",
         "quote": "投稿符合參賽資格，另致贈參加獎，歡迎鼓勵學校師生踴躍參與。"
-      },
-      {
-        "url": "https://tcfsh.tc.edu.tw/p/406-1076-658402,r4385.php",
-        "quote": "採線上表單報名，填寫報名表單及附上拍照作品提交即可"
-      },
-      {
-        "url": "https://www.library.taichung.gov.tw/theme/latestevent/Details?Parser=9,51,136,,,,1956",
-        "quote": "參加對象：持有中市圖家庭借閱證之讀者"
       },
       {
         "url": "https://gov.tw/wcq",
@@ -58,50 +54,98 @@
   },
   "dates": [
     {
-      "kind": "submission_deadline",
-      "label": "線上表單報名及作品投稿截止",
-      "date": "2026-12-31",
+      "kind": "other",
+      "label": "徵件開始",
+      "date": "2026-11-01",
       "time": null,
-      "original": "115年11月1日至12月31日",
+      "original": "115年11月1日",
       "basis": "quote",
       "evidence": [
         {
-          "url": "https://tcfsh.tc.edu.tw/p/406-1076-658402,r4385.php",
-          "quote": "(三) 徵件期間：115年11月1日至12月31日。"
+          "url": "https://www.library.taichung.gov.tw/theme/content/index?Parser=1,51,137",
+          "quote": "五、徵件期間：115年11月1日至115年12月31日止(逾期不受理)。"
+        }
+      ]
+    },
+    {
+      "kind": "submission_deadline",
+      "label": "線上表單報名及作品上傳截止",
+      "date": "2026-12-31",
+      "time": null,
+      "original": "115年12月31日止",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.library.taichung.gov.tw/theme/content/index?Parser=1,51,137",
+          "quote": "五、徵件期間：115年11月1日至115年12月31日止(逾期不受理)。"
         },
         {
           "url": "https://www.library.taichung.gov.tw/theme/latestevent/Details?Parser=9,51,136,,,,1956",
           "quote": "活動期間：2026 年 11 月 1 日（日）至 12 月 31 日（四）"
         }
       ]
+    },
+    {
+      "kind": "result_announcement",
+      "label": "評選結果於活動網頁公布（預計）",
+      "date": null,
+      "time": null,
+      "original": "116年1月底前",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.library.taichung.gov.tw/theme/content/index?Parser=1,51,137",
+          "quote": "評選結果預計116年1月底前於活動網頁公布，並以電子郵件或電話主動聯繫得獎者，未得獎者恕不另行通知。"
+        }
+      ]
     }
   ],
   "deliverables": [
     {
-      "stage": "投稿",
-      "what": "參加者與最喜歡或最想推薦的一本書一起拍的合照",
+      "stage": "徵件",
+      "what": "與最喜歡或最想推薦的一本書的合照（須有人與書），檔案 1MB 以上、不超過 10MB",
       "how": "online"
     },
     {
-      "stage": "投稿",
-      "what": "至少 100 字的說明文字（例如推薦原因、喜歡的理由）",
+      "stage": "徵件",
+      "what": "至少 100 字的分享說明，例如推薦本書的原因、喜歡的理由",
       "how": "online"
     }
   ],
   "attendance": {
-    "value": "unknown",
+    "value": "none",
     "where": null,
-    "basis": "unread",
-    "evidence": []
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://www.library.taichung.gov.tw/theme/content/index?Parser=1,51,137"
+      },
+      {
+        "url": "https://www.library.taichung.gov.tw/theme/latestevent/Details?Parser=9,51,136,,,,1956"
+      },
+      {
+        "url": "https://tcfsh.tc.edu.tw/p/406-1076-658402,r4385.php"
+      }
+    ]
   },
   "fee": {
-    "value": "unknown",
+    "value": "none",
     "amount": null,
-    "basis": "unread",
-    "evidence": []
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://www.library.taichung.gov.tw/theme/content/index?Parser=1,51,137"
+      },
+      {
+        "url": "https://www.library.taichung.gov.tw/theme/latestevent/Details?Parser=9,51,136,,,,1956"
+      },
+      {
+        "url": "https://tcfsh.tc.edu.tw/p/406-1076-658402,r4385.php"
+      }
+    ]
   },
   "prizes": {
-    "text": "整體優選 3 名各 5,000 元電子禮券、整體佳作 5 名各 2,000 元電子禮券、照片佳作與文案佳作各 10 名各 1,000 元電子禮券；投稿符合參賽資格者另致贈參加獎。",
+    "text": "整體優選 3 名各 5,000 元電子禮券、整體佳作 5 名各 2,000 元電子禮券、照片佳作與文案佳作各 10 名各 1,000 元電子禮券；未達評審標準得從缺。投稿符合參賽主題資格者得參加獎 100 元電子禮券 1 份，僅發放 1 次。",
     "basis": "quote",
     "evidence": [
       {
@@ -121,39 +165,62 @@
         "quote": "３、 照片及文案佳作則各致贈1,000元電子禮券。"
       },
       {
-        "url": "https://tcfsh.tc.edu.tw/p/406-1076-658402,r4385.php",
-        "quote": "投稿符合參賽資格，另致贈參加獎"
+        "url": "https://www.library.taichung.gov.tw/theme/content/index?Parser=1,51,137",
+        "quote": "作品未達評審認定標準者，獎項得從缺。"
+      },
+      {
+        "url": "https://www.library.taichung.gov.tw/theme/content/index?Parser=1,51,137",
+        "quote": "凡投稿符合參賽主題資格，可獲得參加獎100元電子禮券1份。"
+      },
+      {
+        "url": "https://www.library.taichung.gov.tw/theme/content/index?Parser=1,51,137",
+        "quote": "可重複投稿，作品認定最後投稿件，惟參加獎僅發放1次。"
       }
     ]
   },
   "ai_policy": {
-    "value": "unknown",
-    "basis": "unread",
-    "evidence": []
+    "value": "not_mentioned",
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://www.library.taichung.gov.tw/theme/content/index?Parser=1,51,137"
+      },
+      {
+        "url": "https://www.library.taichung.gov.tw/theme/latestevent/Details?Parser=9,51,136,,,,1956"
+      },
+      {
+        "url": "https://tcfsh.tc.edu.tw/p/406-1076-658402,r4385.php"
+      }
+    ]
   },
   "links": {
-    "official": "https://www.library.taichung.gov.tw/theme/latestevent/Details?Parser=9,51,136,,,,1956",
+    "official": "https://www.library.taichung.gov.tw/theme/content/index?Parser=1,51,137",
     "rules": [],
-    "registration": "https://forms.gle/KTkF3wg2cVij6dqi9"
+    "registration": "https://forms.gle/NGzZkjBAE1tSDeaU9"
   },
   "found_via": [
+    {
+      "name": "forms.gle",
+      "url": "https://forms.gle/KTkF3wg2cVij6dqi9"
+    },
     {
       "name": "臺中一中 校外活動",
       "url": "https://tcfsh.tc.edu.tw/p/406-1076-658402,r4385.php"
     }
   ],
   "verification": {
-    "last_verified": "2026-12-16",
-    "method": "dual",
+    "last_verified": "2026-12-17",
+    "method": "disputed",
     "unread": [
-      "活動簡章"
+      "專屬利用授權同意書"
     ],
-    "note": null,
+    "note": "兩次讀取的關鍵事實不一致：地區：['全國'] 對 ['臺中市']",
     "readers": [
       "claude-opus-5-5",
       "claude-opus-5-5"
     ]
   },
   "first_seen": "2026-12-15",
-  "updated": "2026-12-15"
+  "updated": "2026-12-17",
+  "conflict": "活動簡章頁的報名連結為 https://forms.gle/NGzZkjBAE1tSDeaU9，「2026家家有個小書房活動開跑嘍！」最新消息頁的報名連結則為 https://forms.gle/KTkF3wg2cVij6dqi9。"
 }
