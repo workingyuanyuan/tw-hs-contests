@@ -220,15 +220,16 @@
     }
   ],
   "verification": {
-    "last_verified": "2026-12-01",
-    "method": "single",
+    "last_verified": "2026-12-18",
+    "method": "disputed",
     "unread": [
       "國際物理奧林匹亞競賽命題大綱",
       "參加國際數理學科奧林匹亞競賽及國際科學展覽成績優良學生升學優待辦法",
       "參加國際數理學科奧林匹亞競賽及國際科學展覽成績優良學生出國留學獎學金申請要點"
     ],
-    "note": null,
+    "note": "兩次讀取的關鍵事實不一致：推薦：none 對 school",
     "readers": [
+      "claude-opus-5-5",
       "claude-opus-5-5"
     ]
   },

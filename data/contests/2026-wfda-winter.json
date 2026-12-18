@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "id": "2026-wfda-winter",
-  "title": "World Front Design Award",
+  "title": "World Front Design Award（世界前瞻設計獎）",
   "edition": "2026 Winter Season",
-  "summary": "不限年齡的參賽者以建築、室內、景觀、產品、包裝、傳達、影像或藝術設計作品參賽，依評分獲頒獎級。",
+  "summary": "不限年齡的設計者與藝術創作者，就建築、室內、產品、傳達、影音等設計類別投稿作品，由評審評分給獎。",
   "organizers": [
     {
-      "name": "Global Arts Group Limited",
+      "name": "Global Arts Group",
       "role": "主辦"
     }
   ],
@@ -36,7 +36,7 @@
     "basis": "quote",
     "evidence": [
       {
-        "url": "https://www.worldfrontdesign.com/?utm_source=bhuntr&utm_medium=referral&utm_campaign=bhuntr_ads",
+        "url": "https://www.worldfrontdesign.com",
         "quote": "Open to participants of all ages and career stages, it offers expert support and an engaging, inspiring experience for artists and designers worldwide."
       },
       {
@@ -52,15 +52,19 @@
   "dates": [
     {
       "kind": "submission_deadline",
-      "label": "2026 Winter Season 報名及送件截止",
+      "label": "2026 冬季賽報名投稿截止",
       "date": "2026-12-30",
-      "time": null,
-      "original": "30th December 2026",
+      "time": "23:59",
+      "original": "30th December 2026；2026-12-30 23:59",
       "basis": "quote",
       "evidence": [
         {
           "url": "https://www.worldfrontdesign.com/apply",
           "quote": "Application Deadline: 30th December 2026"
+        },
+        {
+          "url": "https://bhuntr.com/tw/competitions/lr74iwl9ln9schuha3",
+          "quote": "2026-07-30 08:00 至 2026-12-30 23:59"
         }
       ]
     },
@@ -81,8 +85,13 @@
   ],
   "deliverables": [
     {
-      "stage": "報名送件",
-      "what": "線上報名表：每件作品選一個類別，附作品檔案連結（影片類以 Google Drive、Vimeo 或 YouTube 連結）、封面圖與作品說明",
+      "stage": "報名投稿",
+      "what": "每一類別一份線上報名表：作品檔案連結、封面圖、作品說明，可附加圖片；18 歲以下由家長或法定監護人填寫送出",
+      "how": "online"
+    },
+    {
+      "stage": "報名投稿（影片類別）",
+      "what": "以 Google Drive、Vimeo 或 YouTube 連結提交影片",
       "how": "online"
     }
   ],
@@ -99,7 +108,7 @@
   },
   "fee": {
     "value": "required",
-    "amount": "每個類別 £65，繳費後不退",
+    "amount": "每一類別 £65，繳交後不退費",
     "basis": "quote",
     "evidence": [
       {
@@ -113,7 +122,7 @@
     ]
   },
   "prizes": {
-    "text": "各類別依評分給獎，每級人數不限：97–100 分 Grand Prize、91–96 分 Platinum Prize、85–90 分 Gold Prize、80–84 分 Silver Prize，得獎者獲電子證書、海報與電子徽章；未滿 80 分者獲參賽電子證書。",
+    "text": "各類別依評分給獎，每級名額不限：97–100 分 Grand Prize、91–96 分 Platinum Prize、85–90 分 Gold Prize、80–84 分 Silver Prize；獲獎者得電子證書與海報、電子徽章。未滿 80 分只得參賽電子證書。",
     "basis": "quote",
     "evidence": [
       {
@@ -139,7 +148,7 @@
     "basis": "absent",
     "evidence": [
       {
-        "url": "https://www.worldfrontdesign.com/terms"
+        "url": "https://www.worldfrontdesign.com"
       },
       {
         "url": "https://www.worldfrontdesign.com/about"
@@ -148,10 +157,16 @@
         "url": "https://www.worldfrontdesign.com/apply"
       },
       {
+        "url": "https://www.worldfrontdesign.com/awards"
+      },
+      {
         "url": "https://www.worldfrontdesign.com/categories"
       },
       {
-        "url": "https://www.worldfrontdesign.com/awards"
+        "url": "https://www.worldfrontdesign.com/terms"
+      },
+      {
+        "url": "https://bhuntr.com/tw/competitions/lr74iwl9ln9schuha3"
       }
     ]
   },
@@ -163,24 +178,28 @@
         "url": "https://www.worldfrontdesign.com/terms"
       },
       {
-        "title": "Awards",
-        "url": "https://www.worldfrontdesign.com/awards"
-      },
-      {
         "title": "Categories",
         "url": "https://www.worldfrontdesign.com/categories"
+      },
+      {
+        "title": "Awards",
+        "url": "https://www.worldfrontdesign.com/awards"
       }
     ],
     "registration": "https://www.worldfrontdesign.com/apply"
   },
   "found_via": [
     {
+      "name": "www.worldfrontdesign.com",
+      "url": "https://www.worldfrontdesign.com"
+    },
+    {
       "name": "獎金獵人 競賽平台",
       "url": "https://bhuntr.com/tw/competitions/lr74iwl9ln9schuha3"
     }
   ],
   "verification": {
-    "last_verified": "2026-12-17",
+    "last_verified": "2026-12-18",
     "method": "dual",
     "unread": [],
     "note": null,
@@ -190,5 +209,5 @@
     ]
   },
   "first_seen": "2026-11-24",
-  "updated": "2026-12-01"
+  "updated": "2026-12-18"
 }

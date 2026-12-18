@@ -3,7 +3,7 @@ title: "2027年歐洲女子資訊奧林匹亞競賽(EGOI)初選"
 description: "具APCS或資訊學科能力競賽決賽資格的女學生參加程式設計測驗，爭取進入EGOI選訓營。"
 appliesTo: "2027 這一屆"
 caveat: "須由學校推薦或薦送，學生不能自行報名。"
-lastVerified: 2026-12-17
+lastVerified: 2026-12-18
 kind: "contest"
 deadline: "2026-12-23"
 sources:

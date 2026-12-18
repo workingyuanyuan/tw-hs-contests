@@ -3,7 +3,7 @@
   "id": "2027-yt-3mintalk4science",
   "title": "2027 遠哲盃三分鐘英語科學創新挑戰賽",
   "edition": "2027",
-  "summary": "國中與高中職學生個人或 2 至 3 人組隊，繳交英文摘要、簡報與影片，決賽以 3 分鐘英語短講發表科學研究。",
+  "summary": "國中與高中職學生個人或 2 至 3 人組隊，以英文三分鐘短講發表自身的科學探究研究成果。",
   "organizers": [
     {
       "name": "財團法人遠哲科學教育基金會",
@@ -23,6 +23,10 @@
     },
     {
       "name": "台灣大學寫作教學中心",
+      "role": "協辦"
+    },
+    {
+      "name": "中央研究院天文及天文物理研究所",
       "role": "協辦"
     }
   ],
@@ -61,11 +65,11 @@
       },
       {
         "url": "https://www.ytlee.org.tw/activity/2681",
-        "quote": "每組可選填指導教師2名。指導教師資格限擁有學校教師資格或實習教師。每位指導教師至多可以指導5隊。"
+        "quote": "每組可選填指導教師2名。"
       },
       {
-        "url": "https://www.ytlee.org.tw/activity/2681/statement",
-        "quote": "本人為本團隊報名代表人，確認已取得全體參賽成員之同意，並經授權代表團隊辦理本次競賽報名及相關事項。"
+        "url": "https://www.ytlee.org.tw/activity/2681",
+        "quote": "一律採網路報名，請將報名資料(請見說明）與作品(規格請見說明），將參賽聲明與著作授權同意書與作品上傳並填妥表單，經審核通過後方完成報名，審核通過會收到完成審核通知。"
       }
     ]
   },
@@ -75,7 +79,7 @@
       "label": "報名暨初賽徵件截止",
       "date": "2027-01-31",
       "time": "11:00",
-      "original": "2027年1月1日 - 2027年1月31日 上午11:00止",
+      "original": "2027年1月31日 上午11:00止",
       "basis": "quote",
       "evidence": [
         {
@@ -86,7 +90,7 @@
     },
     {
       "kind": "shortlist_announcement",
-      "label": "初賽結果通知暨決賽隊伍公告",
+      "label": "初賽結果通知、決賽隊伍公告",
       "date": "2027-02-25",
       "time": null,
       "original": "2027年2月25日",
@@ -99,13 +103,17 @@
       ]
     },
     {
-      "kind": "submission_deadline",
-      "label": "決賽第一階段資料繳交",
+      "kind": "other",
+      "label": "決賽隊伍繳交決賽第一階段資料截止",
       "date": "2027-03-05",
       "time": null,
-      "original": "2027 年3 月5 日前",
+      "original": "3/5前",
       "basis": "quote",
       "evidence": [
+        {
+          "url": "https://www.ytlee.org.tw/activity/2681",
+          "quote": "3/5前繳交決賽第一階段資料"
+        },
         {
           "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/42/pta_227701_1999153_70725.pdf",
           "quote": "決賽第一階段資料繳交：2027 年3 月5 日前"
@@ -114,7 +122,7 @@
     },
     {
       "kind": "other",
-      "label": "非表列偏遠學校或低收入戶學生申請決賽補助來信截止",
+      "label": "非表列偏遠學校或低收入、中低收入戶學生申請決賽差旅補助截止（由指導老師來信）",
       "date": "2027-03-30",
       "time": null,
       "original": "2027/3/30 前",
@@ -137,27 +145,23 @@
         {
           "url": "https://www.ytlee.org.tw/activity/2681",
           "quote": "決賽、海報展暨頒獎典禮：2027年4月24日(六) 台北總決賽"
-        },
-        {
-          "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/42/pta_227701_1999153_70725.pdf",
-          "quote": "決賽、海報展暨頒獎典禮：2027 年4 月24 日（六），臺灣大學天文數學館國際會議廳"
         }
       ]
     }
   ],
   "deliverables": [
     {
-      "stage": "初賽",
-      "what": "1 頁 A4 英文研究摘要、3 頁 PPT 簡報、30 秒至 1 分鐘英文介紹研究主題影片，連同參賽聲明與著作授權同意書上傳",
+      "stage": "初賽（報名時上傳）",
+      "what": "1 頁 A4 英文研究摘要、3 頁 PPT 簡報、30 秒至 1 分鐘英文研究主題介紹影片，及參賽聲明與著作授權同意書",
       "how": "online"
     },
     {
-      "stage": "決賽",
-      "what": "海報一份",
+      "stage": "決賽（入選隊伍）",
+      "what": "海報一份，另計海報競賽評分",
       "how": "unknown"
     },
     {
-      "stage": "決賽",
+      "stage": "決賽（入選隊伍）",
       "what": "3 分鐘英語短講與 2 分鐘英文問答，團體組每位隊員皆須發表",
       "how": "onsite"
     }
@@ -184,12 +188,12 @@
     "evidence": [
       {
         "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/42/pta_227700_2364948_70725.pdf",
-        "quote": "免費報名，敬請校內廣為宣傳"
+        "quote": "本活動由教育部指導，免費報名"
       }
     ]
   },
   "prizes": {
-    "text": "高中職組、國中組各頒金、銀、銅獎各 1 隊：金獎團體 24,000 元、個人 15,000 元，銀獎團體 18,000 元、個人 12,000 元，銅獎團體 12,000 元、個人 8,000 元，皆附獎牌、證書，指導老師另有獎金；另設創意獎、永續獎、最佳海報獎；決賽未得獎隊伍每人佳作獎狀，初賽名次前 25% 每人入選獎狀。",
+    "text": "高中職組、國中組各頒金、銀、銅獎各 1 隊：金獎 24,000 元（團體）／15,000 元（個人），銀獎 18,000／12,000 元，銅獎 12,000／8,000 元，皆附獎牌、證書。另有創意獎 9,000／6,000 元、永續獎 6,000／2,000 元、最佳海報獎 3,000 元，得獎隊伍皆頒獎狀；指導老師另有獎金。決賽未得獎隊伍每人佳作獎狀，初賽名次前 25% 每人入選獎狀。",
     "basis": "quote",
     "evidence": [
       {
@@ -207,6 +211,10 @@
       {
         "url": "https://www.ytlee.org.tw/activity/2681",
         "quote": "銅獎│獎金12,000元（團體）、8,000元（個人）；獎牌、證書。隊伍指導老師│獎金2,000元。"
+      },
+      {
+        "url": "https://www.ytlee.org.tw/activity/2681",
+        "quote": "其他獎項：得獎隊伍皆頒發獎金與獎狀。"
       },
       {
         "url": "https://www.ytlee.org.tw/activity/2681",
@@ -231,34 +239,25 @@
     ]
   },
   "ai_policy": {
-    "value": "restricted",
-    "basis": "quote",
-    "evidence": [
-      {
-        "url": "https://www.ytlee.org.tw/activity/2681",
-        "quote": "參賽者得使用人工智慧（AI）工具作為輔助，以進行資料蒐集、語言修飾、資料整理或提供靈感參考。但 AI 僅得視為「輔助工具」，不得取代參賽者本身之思考與判斷。"
-      },
-      {
-        "url": "https://www.ytlee.org.tw/activity/2681",
-        "quote": "若參賽作品在準備過程或內容撰寫中曾使用 AI 工具，應於作品報告或說明文件中適度揭露其使用方式與範圍，以維持公開透明。"
-      },
-      {
-        "url": "https://www.ytlee.org.tw/activity/2681/statement",
-        "quote": "如AI虛構研究數據、代替參賽者完成整份研究、代替參賽者回答競賽問題，或冒充參賽者已完成實際研究等，均屬禁止行為。"
-      }
-    ]
+    "value": "unknown",
+    "basis": "unread",
+    "evidence": []
   },
   "links": {
     "official": "https://www.ytlee.org.tw/activity/2681",
     "rules": [
       {
-        "title": "2027 遠哲盃三分鐘英語科學創新挑戰賽報名簡章",
+        "title": "2027 遠哲盃三分鐘英語科學創新挑戰賽報名簡章（PDF）",
         "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/42/pta_227701_1999153_70725.pdf"
       }
     ],
     "registration": "https://www.ytlee.org.tw/activity/2681/statement"
   },
   "found_via": [
+    {
+      "name": "www.chsh.chc.edu.tw",
+      "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/42/pta_227701_1999153_70725.pdf"
+    },
     {
       "name": "www.chsh.chc.edu.tw",
       "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/42/pta_227700_2364948_70725.pdf"
@@ -268,30 +267,26 @@
       "url": "https://www.ytlee.org.tw/activity/2681"
     },
     {
-      "name": "遠哲科學教育基金會",
-      "url": "https://www.ytlee.org.tw/activity/2681"
-    },
-    {
       "name": "彰化高中轉發公告",
       "url": "https://www.chsh.chc.edu.tw/p/406-1009-196564,r70.php?Lang=zh-tw"
     }
   ],
   "verification": {
-    "last_verified": "2026-12-17",
+    "last_verified": "2026-12-18",
     "method": "dual",
     "unread": [
       "參賽聲明與著作授權同意書(含附件).docx",
       "競賽海報.jpg"
     ],
-    "note": null,
+    "note": "兩次讀取不一致，未列出：AI 規定：restricted 對 allowed",
     "readers": [
       "claude-opus-5-5",
       "claude-opus-5-5"
     ]
   },
   "first_seen": "2026-11-20",
-  "updated": "2026-11-24",
-  "conflict": "報名暨初賽徵件截止時間，活動頁面與報名簡章的活動總覽寫 2027 年 1 月 31 日上午 11:00，報名簡章的活動日程寫 23:00；初賽結果通知與決賽隊伍公告日，活動頁面寫 2027 年 2 月 25 日，報名簡章寫 2 月 20 日。",
+  "updated": "2026-12-18",
+  "conflict": "活動頁面寫初賽結果通知與決賽隊伍公告日為 2027 年 2 月 25 日，報名簡章 PDF 寫 2027 年 2 月 20 日。報名暨初賽徵件截止時間，活動頁面與簡章「活動總覽」寫上午 11:00，簡章「活動日程」寫 23:00。",
   "level": "verified",
   "url": "https://yuanaruru.com/tw-hs-contests/contests/2027-yt-3mintalk4science/",
   "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2027-yt-3mintalk4science.md"

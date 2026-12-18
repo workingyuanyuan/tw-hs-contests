@@ -3,7 +3,7 @@
   "id": "2027-toyota-dream-car-art",
   "title": "2027 TOYOTA全球夢想車創意繪畫大賽",
   "edition": "2027",
-  "summary": "居住台灣、15 歲以下的兒童及青少年，個人創作一幅以「我的夢想車」為主題的繪畫。",
+  "summary": "居住台灣、15 歲以下的兒童及青少年以「我的夢想車」為題，個人創作手繪或電繪作品參賽。",
   "organizers": [
     {
       "name": "和泰汽車股份有限公司",
@@ -40,7 +40,7 @@
       },
       {
         "url": "https://toyotatwevent.com/event/dreamcar/activities.html",
-        "quote": "參賽年齡及組別以參賽者報名當日之西曆實足年齡為準"
+        "quote": "年齡認定：參賽年齡及組別以參賽者報名當日之西曆實足年齡為準，依西曆出生年月日計算，未滿一歲之部分不計入。"
       },
       {
         "url": "https://toyotatwevent.com/event/dreamcar/activities.html",
@@ -48,28 +48,14 @@
       },
       {
         "url": "https://toyotatwevent.com/event/dreamcar/activities.html",
-        "quote": "至活動官網點選「我要報名」，線上填妥報名資料及上傳繪畫作品電子檔。"
+        "quote": "報名方式：至活動官網點選「我要報名」，線上填妥報名資料及上傳繪畫作品電子檔。"
       }
     ]
   },
   "dates": [
     {
-      "kind": "other",
-      "label": "徵件開始",
-      "date": "2026-11-18",
-      "time": null,
-      "original": "2026年11月18日(三)～2027年2月15日(一)",
-      "basis": "quote",
-      "evidence": [
-        {
-          "url": "https://toyotatwevent.com/event/dreamcar/activities.html",
-          "quote": "2026年11月18日(三)～2027年2月15日(一)"
-        }
-      ]
-    },
-    {
       "kind": "registration_deadline",
-      "label": "網路報名截止",
+      "label": "網路報名截止（線上上傳作品電子檔）",
       "date": "2027-02-15",
       "time": "23:59",
       "original": "2027年2月15日 23:59(含)(台灣時間)",
@@ -83,7 +69,7 @@
     },
     {
       "kind": "submission_deadline",
-      "label": "紙本報名郵寄作品截止（以郵戳日期為憑）",
+      "label": "紙本報名郵寄截止（以郵戳日期為憑）及親送 TOYOTA 營業據點繳件截止",
       "date": "2027-02-15",
       "time": null,
       "original": "2027年2月15日止(以郵戳日期為憑)",
@@ -92,17 +78,7 @@
         {
           "url": "https://toyotatwevent.com/event/dreamcar/activities.html",
           "quote": "報名期間：2026年11月18日起至2027年2月15日止(以郵戳日期為憑)，逾期寄出或經查未收到將不予受理。"
-        }
-      ]
-    },
-    {
-      "kind": "submission_deadline",
-      "label": "紙本報名親送 TOYOTA 營業據點繳件截止（當日營業時間結束前）",
-      "date": "2027-02-15",
-      "time": null,
-      "original": "2027年2月15日各 TOYOTA 營業據點當日營業時間結束前",
-      "basis": "quote",
-      "evidence": [
+        },
         {
           "url": "https://toyotatwevent.com/event/dreamcar/activities.html",
           "quote": "親送作品須於2027年2月15日各 TOYOTA 營業據點當日營業時間結束前完成繳件。"
@@ -110,8 +86,8 @@
       ]
     },
     {
-      "kind": "registration_deadline",
-      "label": "團體報名完成報名（須提交 10 件以上有效作品）",
+      "kind": "other",
+      "label": "團體報名截止（10 件以上有效作品）",
       "date": "2027-02-15",
       "time": null,
       "original": "2027年2月15日前",
@@ -125,7 +101,7 @@
     },
     {
       "kind": "result_announcement",
-      "label": "全台大賽完成評審並公布得獎名單（預定此日前）",
+      "label": "全台大賽公布得獎名單",
       "date": "2027-03-01",
       "time": null,
       "original": "2027年3月1日前",
@@ -139,7 +115,7 @@
     },
     {
       "kind": "result_announcement",
-      "label": "世界大賽得獎作品正式公布（預計 2027 年 8 月）",
+      "label": "世界大賽公布得獎作品",
       "date": null,
       "time": null,
       "original": "2027年8月",
@@ -147,29 +123,24 @@
       "evidence": [
         {
           "url": "https://toyotatwevent.com/event/dreamcar/activities.html",
-          "quote": "世界大賽得獎作品預計於2027年8月由主辦單位正式公布，確切日期及領獎事宜另行通知"
+          "quote": "世界大賽得獎作品預計於2027年8月由主辦單位正式公布，確切日期及領獎事宜另行通知；正式公布前，得獎者不得對外發布得獎結果或作品。"
         }
       ]
     }
   ],
   "deliverables": [
     {
-      "stage": "紙本報名",
-      "what": "手繪作品原件，背面黏貼填妥的報名表，郵寄至大賽工作小組",
-      "how": "mail"
-    },
-    {
-      "stage": "紙本報名（親送）",
-      "what": "手繪作品原件，背面黏貼填妥的報名表，繳交至 TOYOTA 營業據點",
-      "how": "onsite"
-    },
-    {
       "stage": "網路報名",
-      "what": "作品電子檔，JPG 或 PNG，1MB 至 5MB、300dpi 以上；手繪作品拍照或掃描後上傳",
+      "what": "作品電子檔（JPG 或 PNG，1MB 至 5MB，300dpi 以上；手繪作品拍照或掃描上傳）",
       "how": "online"
     },
     {
-      "stage": "網路報名之手繪作品得獎後",
+      "stage": "紙本報名",
+      "what": "手繪作品（不超過 40 公分×55 公分），背面黏貼報名表，郵寄或親送 TOYOTA 營業據點",
+      "how": "mail"
+    },
+    {
+      "stage": "得獎後（網路報名之手繪作品）",
       "what": "實體手繪作品",
       "how": "unknown"
     }
@@ -183,7 +154,7 @@
         "url": "https://toyotatwevent.com/event/dreamcar/activities.html"
       },
       {
-        "url": "https://bhuntr.com/tw/competitions/pl33l48gwop5udohzm"
+        "url": "https://toyotatwevent.com/event/dreamcar/apply.html"
       }
     ]
   },
@@ -196,12 +167,12 @@
         "url": "https://toyotatwevent.com/event/dreamcar/activities.html"
       },
       {
-        "url": "https://bhuntr.com/tw/competitions/pl33l48gwop5udohzm"
+        "url": "https://toyotatwevent.com/event/dreamcar/apply.html"
       }
     ]
   },
   "prizes": {
-    "text": "全台大賽（A、B、C 組各自評選）：金獎各組 3 名，圖書禮券 NT$2,000 元及獎狀；銀獎各組 5 名，圖書禮券 NT$1,000 元及獎狀；佳作各組 30 名，獎狀。各組金獎代表台灣參加世界大賽：金獎各組 1 名、特別獎共 2 名，得獎者獎學金 5,000 美元、得獎者學校 10,000 美元；最佳入圍獎各組 7 名，獎學金 3,000 美元。",
+    "text": "全台大賽（各組分別評選）：金獎各組 3 名，圖書禮券 2,000 元及獎狀；銀獎各組 5 名，圖書禮券 1,000 元及獎狀；佳作各組 30 名，獎狀。各組金獎代表台灣參加世界大賽：金獎各組 1 名及特別獎共 2 名，獎學金 5,000 美元、學校 10,000 美元；最佳入圍獎各組 7 名，獎學金 3,000 美元。",
     "basis": "quote",
     "evidence": [
       {
@@ -240,7 +211,7 @@
     "evidence": [
       {
         "url": "https://toyotatwevent.com/event/dreamcar/activities.html",
-        "quote": "參賽作品須由參賽者本人獨立原創，不得使用生成式人工智慧（AI）工具生成全部或部分畫面，亦不得使用 AI 進行重繪、擴圖、生成填補或其他影像創作"
+        "quote": "參賽作品須由參賽者本人獨立原創，不得使用生成式人工智慧（AI）工具生成全部或部分畫面，亦不得使用 AI 進行重繪、擴圖、生成填補或其他影像創作，包含以 AI 生成圖像後再描繪、臨摹、拼貼或加工之作品"
       }
     ]
   },
@@ -251,22 +222,26 @@
   },
   "found_via": [
     {
+      "name": "toyotatwevent.com",
+      "url": "https://toyotatwevent.com/event/dreamcar/activities.html"
+    },
+    {
       "name": "獎金獵人 競賽平台",
       "url": "https://bhuntr.com/tw/competitions/pl33l48gwop5udohzm"
     }
   ],
   "verification": {
-    "last_verified": "2026-12-17",
-    "method": "dual",
+    "last_verified": "2026-12-18",
+    "method": "disputed",
     "unread": [
-      "報名表"
+      "紙本報名表（dreamcar2027-registration-form.pdf）"
     ],
-    "note": null,
+    "note": "兩次讀取的關鍵事實不一致：參賽對象：['高中', '高職'] 對 ['高中']",
     "readers": [
       "claude-opus-5-5",
       "claude-opus-5-5"
     ]
   },
   "first_seen": "2026-12-01",
-  "updated": "2026-12-01"
+  "updated": "2026-12-18"
 }

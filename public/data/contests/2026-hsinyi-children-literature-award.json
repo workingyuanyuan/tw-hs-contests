@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "id": "2026-hsinyi-children-literature-award",
-  "title": "第39屆信誼幼兒文學獎",
+  "title": "信誼幼兒文學獎",
   "edition": "第 39 屆",
-  "summary": "個人或團體以華文創作幼兒圖畫書或五千字以上兒童文學作品，線上報名並郵寄作品。",
+  "summary": "個人或團體以華文創作適合幼兒的圖畫書，或適合 5～10 歲兒童閱讀的兒童文學作品參賽。",
   "organizers": [
     {
-      "name": "信誼幼兒文學獎籌備委員會",
+      "name": "信誼基金會",
       "role": "主辦"
     }
   ],
@@ -35,25 +35,25 @@
     "basis": "quote",
     "evidence": [
       {
+        "url": "https://bhuntr.com/tw/competitions/fjgoynhxiyj6a2fp3d",
+        "quote": "身分限制\n不限"
+      },
+      {
         "url": "https://childrenliteratureaward.hsin-yi.org.tw/Download/39屆信誼幼兒文學獎徵獎辦法.pdf",
         "quote": "不限個人或團體參賽，惟共同創作者須於賽前協調版權歸屬。"
       },
       {
         "url": "https://childrenliteratureaward.hsin-yi.org.tw/Download/39屆信誼幼兒文學獎徵獎辦法.pdf",
         "quote": "2.請至信誼幼兒文學獎官網填寫報名資料。"
-      },
-      {
-        "url": "https://childrenliteratureaward.hsin-yi.org.tw/Download/39屆信誼幼兒文學獎徵獎辦法.pdf",
-        "quote": "3.同一稿件不得報名兩個組別，請擇一參賽。"
       }
     ]
   },
   "dates": [
     {
       "kind": "submission_deadline",
-      "label": "收件截止",
+      "label": "線上報名及作品收件截止",
       "date": "2026-12-15",
-      "time": null,
+      "time": "23:59",
       "original": "2026年12月1日至12月15日",
       "basis": "quote",
       "evidence": [
@@ -63,7 +63,7 @@
         },
         {
           "url": "https://bhuntr.com/tw/competitions/fjgoynhxiyj6a2fp3d",
-          "quote": "1. 收件日期：2026年12月1日至12月15日。"
+          "quote": "2026-12-01 00:00 至 2026-12-15 23:59"
         }
       ]
     },
@@ -77,7 +77,7 @@
       "evidence": [
         {
           "url": "https://bhuntr.com/tw/competitions/fjgoynhxiyj6a2fp3d",
-          "quote": "入圍名單將於2027年3月中旬公布於信誼幼兒文學獎官網，並e-mail通知入圍者。"
+          "quote": "1. 入圍名單將於2027年3月中旬公布於信誼幼兒文學獎官網，並e-mail通知入圍者。"
         }
       ]
     },
@@ -91,7 +91,7 @@
       "evidence": [
         {
           "url": "https://bhuntr.com/tw/competitions/fjgoynhxiyj6a2fp3d",
-          "quote": "得獎結果將於2027年4月頒獎典禮揭曉，頒獎日期及得獎名單將刊登於信誼幼兒文學獎官網。"
+          "quote": "2. 得獎結果將於2027年4月頒獎典禮揭曉，頒獎日期及得獎名單將刊登於信誼幼兒文學獎官網。"
         }
       ]
     }
@@ -99,17 +99,17 @@
   "deliverables": [
     {
       "stage": "報名",
-      "what": "於信誼幼兒文學獎官網線上填寫報名資料",
+      "what": "於信誼幼兒文學獎官網線上填寫報名資料；兒童文學組同時上傳作品檔案（Word 或 PDF）",
       "how": "online"
     },
     {
-      "stage": "幼兒圖畫書組",
-      "what": "彩印樣書 1 本及原畫；電腦繪圖作品為彩印樣書 1 本及原始圖檔檔案，以掛號郵寄或親送",
+      "stage": "幼兒圖畫書組收件",
+      "what": "彩印樣書 1 本，附原畫（手繪）或原始圖檔檔案（電腦繪圖），以掛號郵寄或親送",
       "how": "mail"
     },
     {
-      "stage": "兒童文學組",
-      "what": "上傳作品檔案（Word 或 PDF），並郵寄 A4 列印稿一份",
+      "stage": "兒童文學組收件",
+      "what": "A4 列印稿一份，電腦打字、5000 字以上，以掛號郵寄或親送",
       "how": "mail"
     }
   ],
@@ -140,7 +140,7 @@
     ]
   },
   "prizes": {
-    "text": "幼兒圖畫書組、兒童文學組各設首獎 1 名（獎金二十萬元、獎牌乙座）與佳作 1 名（獎金五萬元、獎牌乙座）；作品未達水準得從缺。",
+    "text": "幼兒圖畫書組、兒童文學組各設首獎一名，獎金二十萬元、獎牌乙座；佳作一名，獎金五萬元、獎牌乙座。作品未達水準得從缺。",
     "basis": "quote",
     "evidence": [
       {
@@ -153,7 +153,7 @@
       },
       {
         "url": "https://bhuntr.com/tw/competitions/fjgoynhxiyj6a2fp3d",
-        "quote": "決選選出各組首獎一名及佳作一名。如作品未達水準，評審委員得決議獎項從缺。"
+        "quote": "2. 決選選出各組首獎一名及佳作一名。如作品未達水準，評審委員得決議獎項從缺。"
       }
     ]
   },
@@ -179,23 +179,26 @@
   },
   "found_via": [
     {
+      "name": "childrenliteratureaward.hsin-yi.org.tw",
+      "url": "https://childrenliteratureaward.hsin-yi.org.tw/"
+    },
+    {
       "name": "bhuntr.com",
       "url": "https://bhuntr.com/tw/competitions/fjgoynhxiyj6a2fp3d"
     }
   ],
   "verification": {
-    "last_verified": "2026-12-17",
-    "method": "dual",
+    "last_verified": "2026-12-18",
+    "method": "single",
     "unread": [],
     "note": null,
     "readers": [
-      "claude-opus-5-5",
       "claude-opus-5-5"
     ]
   },
   "first_seen": "2026-11-20",
-  "updated": "2026-11-24",
-  "level": "verified",
+  "updated": "2026-12-18",
+  "level": "checked",
   "url": "https://yuanaruru.com/tw-hs-contests/contests/2026-hsinyi-children-literature-award/",
   "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2026-hsinyi-children-literature-award.md"
 }

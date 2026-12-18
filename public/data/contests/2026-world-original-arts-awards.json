@@ -3,11 +3,15 @@
   "id": "2026-world-original-arts-awards",
   "title": "世界原創藝術大獎（World Original Arts Awards）",
   "edition": "2026",
-  "summary": "不限年齡與國籍的創作者，依年齡分組提交美術、設計、數位媒體、表演或彩妝造型的原創作品。",
+  "summary": "不限年齡與國籍的創作者提交原創美術、設計、數位媒體、影音或表演作品，由國際評審評分。",
   "organizers": [
     {
-      "name": "World Original Arts Awards Committee 世界原創藝術大獎組委會",
+      "name": "Global Arts Group",
       "role": "主辦"
+    },
+    {
+      "name": "Global Arts Group Limited",
+      "role": "協辦"
     }
   ],
   "categories": [
@@ -25,12 +29,12 @@
       "大專",
       "社會人士"
     ],
-    "division": "separate",
+    "division": "mixed",
     "regions": [
       "全國"
     ],
     "nomination": "none",
-    "team_min": 1,
+    "team_min": null,
     "team_max": null,
     "teacher": "unknown",
     "basis": "quote",
@@ -44,27 +48,49 @@
         "quote": "IV. Emerging Talent: 16 – 18 yrs"
       },
       {
-        "url": "https://www.worldoriginalarts.com/apply",
-        "quote": "Individual / Team: Include all participant names."
+        "url": "https://www.worldoriginalarts.com/categories",
+        "quote": "III. Senior Youth: 13 – 15 yrs"
       },
       {
         "url": "https://www.worldoriginalarts.com/terms-conditions",
         "quote": "Applications from candidates who are under the age of 18 must be filled and submitted by a parent or legal guardian."
+      },
+      {
+        "url": "https://www.worldoriginalarts.com/apply",
+        "quote": "Individual / Team: Include all participant names."
       }
     ]
   },
   "dates": [
     {
+      "kind": "other",
+      "label": "徵件開始",
+      "date": "2026-10-25",
+      "time": "15:00",
+      "original": "2026-10-25 15:00",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://bhuntr.com/tw/competitions/rnnultdre64ceji23q",
+          "quote": "2026-10-25 15:00 至 2026-12-08 23:59"
+        }
+      ]
+    },
+    {
       "kind": "registration_deadline",
-      "label": "線上報名與投件截止",
+      "label": "報名及投件截止",
       "date": "2026-12-08",
-      "time": null,
+      "time": "23:59",
       "original": "8th December, 2026",
       "basis": "quote",
       "evidence": [
         {
-          "url": "https://www.worldoriginalarts.com/apply",
+          "url": "https://www.worldoriginalarts.com/",
           "quote": "Application Deadline: 8th December, 2026"
+        },
+        {
+          "url": "https://bhuntr.com/tw/competitions/rnnultdre64ceji23q",
+          "quote": "2026-10-25 15:00 至 2026-12-08 23:59"
         }
       ]
     },
@@ -77,7 +103,7 @@
       "basis": "quote",
       "evidence": [
         {
-          "url": "https://www.worldoriginalarts.com/apply",
+          "url": "https://www.worldoriginalarts.com/",
           "quote": "Results Date: 30th December, 2026"
         }
       ]
@@ -85,18 +111,13 @@
   ],
   "deliverables": [
     {
-      "stage": "報名",
-      "what": "線上報名表：作者資料、作品名稱與說明、封面圖，每件申請限 1 件作品、1 個類別；未滿 18 歲者由家長或法定監護人填寫送出",
+      "stage": "報名投件",
+      "what": "線上報名表（作品名稱、作品說明、封面圖），每件作品每個類別一份",
       "how": "online"
     },
     {
-      "stage": "報名",
-      "what": "圖像作品 1 至 5 張高解析度圖檔，實體作品交照片或掃描檔；PDF 簡報或大量圖檔可交 Google Drive 連結",
-      "how": "online"
-    },
-    {
-      "stage": "報名",
-      "what": "影片、動畫、表演錄影等影音作品的 YouTube、Vimeo 或 Google Drive 連結",
+      "stage": "報名投件",
+      "what": "平面作品圖檔 1 至 5 張，或 Google Drive 連結；影音作品附 YouTube、Vimeo 或 Google Drive 連結",
       "how": "online"
     }
   ],
@@ -113,7 +134,7 @@
   },
   "fee": {
     "value": "required",
-    "amount": "每件申請 £29（限時 5 折，原價 £58）",
+    "amount": "每件作品每個類別 £29（原價 £58，限時半價）",
     "basis": "quote",
     "evidence": [
       {
@@ -125,8 +146,8 @@
         "quote": "£58 -> £29"
       },
       {
-        "url": "https://www.worldoriginalarts.com/categories",
-        "quote": "However, each submission form is limited to 1 project and 1 category, requiring an individual entry fee."
+        "url": "https://www.worldoriginalarts.com/apply",
+        "quote": "Each application is for 1 work or category. If you're applying for additional works or categories, please submit a separate application form for each one."
       },
       {
         "url": "https://www.worldoriginalarts.com/terms-conditions",
@@ -135,7 +156,7 @@
     ]
   },
   "prizes": {
-    "text": "依百分制評分定級，各級名額不限：首獎 97–100 分、白金獎 91–96 分、金獎 85–90 分、銀獎 80–84 分；獲獎者得電子證書、數位徽章與海報、線上獲獎畫廊展出及評語，實體證書與獎座須另付費購買。80 分以下僅得參賽電子證書。",
+    "text": "依國際評審 100 分制得分頒獎，各級人數不限：首獎 97–100 分、白金獎 91–96 分、金獎 85–90 分、銀獎 80–84 分；獲獎者得電子證書、數位徽章與海報，作品列於線上獲獎畫廊並附評語，實體證書與獎座須另付費購買。未滿 80 分者得參賽電子證書。",
     "basis": "quote",
     "evidence": [
       {
@@ -164,15 +185,15 @@
       },
       {
         "url": "https://www.worldoriginalarts.com/awards",
-        "quote": "Winners will receive a brief review highlighting the strengths and outstanding qualities of their project."
+        "quote": "Winner digital badge & Poster"
+      },
+      {
+        "url": "https://www.worldoriginalarts.com/awards",
+        "quote": "Appearance on the Winners Gallery Page"
       },
       {
         "url": "https://www.worldoriginalarts.com/awards",
         "quote": "Eligible to Purchase paper certificate & trophy at an additional cost"
-      },
-      {
-        "url": "https://bhuntr.com/tw/competitions/rnnultdre64ceji23q",
-        "quote": "所有獲獎者將獲頒獲獎電子證書、專屬數位徽章與宣傳海報，作品將隆重展出於官方線上獲獎畫廊（Winners Gallery），並獲得解析作品優勢的評語。"
       }
     ]
   },
@@ -214,23 +235,27 @@
   },
   "found_via": [
     {
+      "name": "www.worldoriginalarts.com",
+      "url": "https://www.worldoriginalarts.com/"
+    },
+    {
       "name": "獎金獵人 競賽平台",
       "url": "https://bhuntr.com/tw/competitions/rnnultdre64ceji23q"
     }
   ],
   "verification": {
-    "last_verified": "2026-12-17",
-    "method": "disputed",
+    "last_verified": "2026-12-18",
+    "method": "single",
     "unread": [],
-    "note": "兩次讀取的關鍵事實不一致：分組：separate 對 mixed",
+    "note": null,
     "readers": [
-      "claude-opus-5-5",
       "claude-opus-5-5"
     ]
   },
   "first_seen": "2026-11-24",
-  "updated": "2026-12-01",
-  "level": "unverified",
-  "url": null,
-  "markdown": null
+  "updated": "2026-12-18",
+  "conflict": "獎金獵人競賽頁寫「六大競賽類別」，官方網站 Entry Info 頁則寫 5 core disciplines，Categories 頁列出 A 至 E 五組類別。",
+  "level": "checked",
+  "url": "https://yuanaruru.com/tw-hs-contests/contests/2026-world-original-arts-awards/",
+  "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2026-world-original-arts-awards.md"
 }

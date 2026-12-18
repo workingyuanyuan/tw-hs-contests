@@ -1,10 +1,18 @@
 {
   "schema": 1,
   "id": "2026-tianwen-jixian-painting",
-  "title": "集賢文化獎 全國第七屆「彩繪永安風情」徵件繪畫比賽",
+  "title": "集賢文化獎全國第七屆「彩繪永安風情」徵件繪畫比賽",
   "edition": "第七屆",
-  "summary": "高中職以上學生及社會人士以高雄市永安區街景風情為題，繪製水彩畫參賽。",
+  "summary": "高中職以上學生及社會人士以高雄市永安區街景為題，繳交一件水彩畫作品。",
   "organizers": [
+    {
+      "name": "永安天文宮",
+      "role": "主辦"
+    },
+    {
+      "name": "高雄市永安區集賢文化協會",
+      "role": "承辦"
+    },
     {
       "name": "高雄市政府民政局",
       "role": "指導"
@@ -22,14 +30,6 @@
       "role": "指導"
     },
     {
-      "name": "永安天文宮",
-      "role": "主辦"
-    },
-    {
-      "name": "高雄市永安區集賢文化協會",
-      "role": "承辦"
-    },
-    {
       "name": "高雄市永安區公所",
       "role": "協辦"
     },
@@ -39,6 +39,10 @@
     },
     {
       "name": "台電公司興達發電廠",
+      "role": "協辦"
+    },
+    {
+      "name": "永安區內各社區、學校、社團",
       "role": "協辦"
     },
     {
@@ -63,7 +67,7 @@
     "nomination": "none",
     "team_min": 1,
     "team_max": 1,
-    "teacher": "unknown",
+    "teacher": "optional",
     "basis": "quote",
     "evidence": [
       {
@@ -75,8 +79,12 @@
         "quote": "(一) 參賽作品一人以一件為限，不得由他人代筆，若經評審委員認定不實，即取消參賽資格。"
       },
       {
-        "url": "https://bhuntr.com/tw/competitions/uoga0q8unkngc2s8h8",
-        "quote": "七、獎勵（社會組，高中以上）"
+        "url": "https://www.xn--rss18chd615bwmi.com/ch/news_in.php?Sn=116",
+        "quote": "社會組\n高 中\n 以 上"
+      },
+      {
+        "url": "https://www.xn--rss18chd615bwmi.com/ch/competition_signup.php",
+        "quote": "指導或帶隊老師"
       }
     ]
   },
@@ -129,7 +137,7 @@
     },
     {
       "kind": "result_announcement",
-      "label": "成績公布",
+      "label": "成績公布（天文宮官網及臉書）",
       "date": "2027-02-01",
       "time": null,
       "original": "2027年02月01日",
@@ -143,7 +151,7 @@
     },
     {
       "kind": "other",
-      "label": "頒獎（前三名須親自到天文宮領獎）",
+      "label": "頒獎（前三名須親自到場領獎）",
       "date": "2027-02-21",
       "time": null,
       "original": "2027年02月21日",
@@ -152,10 +160,6 @@
         {
           "url": "https://www.xn--rss18chd615bwmi.com/ch/news_in.php?Sn=116",
           "quote": "頒獎日期: 2027年02月21日。"
-        },
-        {
-          "url": "https://www.xn--rss18chd615bwmi.com/ch/news_in.php?Sn=116",
-          "quote": "***前三名得獎人，必須親自於頒獎日期到本宮領取、若未親自到場領獎，則視同放棄請領獎狀及獎金之資格。"
         }
       ]
     }
@@ -168,7 +172,7 @@
     },
     {
       "stage": "送件",
-      "what": "四開圖畫紙（約 39 × 54 公分）水彩作品一件，附參賽證；郵寄或親送天文宮",
+      "what": "四開圖畫紙（約 39×54 公分）水彩作品一件，附參賽證；郵寄或親送天文宮",
       "how": "mail"
     }
   ],
@@ -179,9 +183,6 @@
     "evidence": [
       {
         "url": "https://www.xn--rss18chd615bwmi.com/ch/news_in.php?Sn=116"
-      },
-      {
-        "url": "https://bhuntr.com/tw/competitions/uoga0q8unkngc2s8h8"
       }
     ]
   },
@@ -197,20 +198,24 @@
     ]
   },
   "prizes": {
-    "text": "社會組（高中以上）：第一名 12,000 元、第二名 8,000 元、第三名 5,000 元，皆附獎狀，須於頒獎日親自領取；優選頒獎狀及獎品；佳作、入選若干名頒獎狀，佳作另有獎品。",
+    "text": "社會組（高中以上）第一名 12000 元、第二名 8000 元、第三名 5000 元，前三名須於頒獎日親自到天文宮領取；優選頒獎狀及獎品；佳作、入選若干名頒獎狀，佳作另有獎品。",
     "basis": "quote",
     "evidence": [
       {
-        "url": "https://bhuntr.com/tw/competitions/uoga0q8unkngc2s8h8",
-        "quote": "第一名：新台幣 12000 元（獎狀、獎金，須親領）"
+        "url": "https://www.xn--rss18chd615bwmi.com/ch/news_in.php?Sn=116",
+        "quote": "12000元"
       },
       {
-        "url": "https://bhuntr.com/tw/competitions/uoga0q8unkngc2s8h8",
-        "quote": "第二名：新台幣 8000 元（獎狀、獎金，須親領）"
+        "url": "https://www.xn--rss18chd615bwmi.com/ch/news_in.php?Sn=116",
+        "quote": "8000元"
       },
       {
-        "url": "https://bhuntr.com/tw/competitions/uoga0q8unkngc2s8h8",
-        "quote": "第三名：新台幣 5000 元（獎狀、獎金，須親領）"
+        "url": "https://www.xn--rss18chd615bwmi.com/ch/news_in.php?Sn=116",
+        "quote": "5000 元"
+      },
+      {
+        "url": "https://www.xn--rss18chd615bwmi.com/ch/news_in.php?Sn=116",
+        "quote": "***前三名得獎人，必須親自於頒獎日期到本宮領取、若未親自到場領獎，則視同放棄請領獎狀及獎金之資格。"
       },
       {
         "url": "https://www.xn--rss18chd615bwmi.com/ch/news_in.php?Sn=116",
@@ -228,9 +233,6 @@
     "evidence": [
       {
         "url": "https://www.xn--rss18chd615bwmi.com/ch/news_in.php?Sn=116"
-      },
-      {
-        "url": "https://bhuntr.com/tw/competitions/uoga0q8unkngc2s8h8"
       }
     ]
   },
@@ -241,12 +243,16 @@
   },
   "found_via": [
     {
+      "name": "www.xn--rss18chd615bwmi.com",
+      "url": "https://www.xn--rss18chd615bwmi.com/ch/competition_signup.php"
+    },
+    {
       "name": "獎金獵人 競賽平台",
       "url": "https://bhuntr.com/tw/competitions/uoga0q8unkngc2s8h8"
     }
   ],
   "verification": {
-    "last_verified": "2026-12-17",
+    "last_verified": "2026-12-18",
     "method": "dual",
     "unread": [],
     "note": null,
@@ -256,5 +262,5 @@
     ]
   },
   "first_seen": "2026-12-16",
-  "updated": "2026-12-16"
+  "updated": "2026-12-18"
 }

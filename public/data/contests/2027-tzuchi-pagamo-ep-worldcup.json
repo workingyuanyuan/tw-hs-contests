@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "id": "2027-tzuchi-pagamo-ep-worldcup",
-  "title": "第六屆慈濟 × PaGamO 環保防災勇士 PK 賽｜國際盃環境教育電競大賽",
+  "title": "第六屆 慈濟 x PaGamO 環保防災勇士 PK 賽 國際盃環境教育電競大賽",
   "edition": "第六屆",
-  "summary": "國小學生至社會人士個人在 PaGamO 平台答環保防災知識題目，依積分排名。",
+  "summary": "不限年齡的個人參賽者在 PaGamO 遊戲平台答環保防災知識題目、占領土地，以積分排名競賽。",
   "organizers": [
     {
       "name": "慈濟慈善事業基金會",
@@ -47,8 +47,7 @@
     }
   ],
   "categories": [
-    "農業與環境",
-    "自然科學"
+    "農業與環境"
   ],
   "eligibility": {
     "levels": [
@@ -72,11 +71,15 @@
     "evidence": [
       {
         "url": "https://bhuntr.com/tw/competitions/8oscdge4r5owcqlext",
-        "quote": "臺灣賽場分為「國小組」及「國中以上組（含社會人士）」，不限年齡、免費報名"
+        "quote": "臺灣賽場分為「國小組」及「國中以上組（含社會人士）」，不限年齡、免費報名，最終將選出共 320 名選手晉級全球總決賽，與各國晉級選手同場競賽。"
       },
       {
         "url": "https://bhuntr.com/tw/competitions/8oscdge4r5owcqlext",
         "quote": "採個人參賽制，每位參賽者僅能使用一組 PaGamO 帳號報名。"
+      },
+      {
+        "url": "https://bhuntr.com/tw/competitions/8oscdge4r5owcqlext",
+        "quote": "競賽依參賽者所屬國家或就讀學校所在國家，區分為臺灣、馬來西亞、泰國及印尼賽場。"
       },
       {
         "url": "https://bhuntr.com/tw/competitions/8oscdge4r5owcqlext",
@@ -130,28 +133,42 @@
           "quote": "2027年3月4日(四)中午12點 ~ 2027年3月8日(一)下午9點"
         }
       ]
+    },
+    {
+      "kind": "final_event",
+      "label": "國際盃全球總決賽",
+      "date": "2027-04-25",
+      "time": null,
+      "original": "2027.4.25",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://esportsopen.pagamo.org/2026tzuchi-ep-worldcup-cn",
+          "quote": "全球總決賽 2027.4.25"
+        }
+      ]
     }
   ],
   "deliverables": [
     {
       "stage": "國際盃線上初賽",
-      "what": "五日間每日在 PaGamO 答題、占領土地、運用道具累積個人積分",
+      "what": "五日內在 PaGamO 遊戲平台答題占領土地、累積個人積分（每日能量有限）",
       "how": "online"
     },
     {
-      "stage": "國際盃全球總決賽（臺灣初賽國小組前 80 名、國中以上組前 240 名）",
-      "what": "不分國家同場答題競賽，依個人總積分排名",
+      "stage": "國際盃全球總決賽（臺灣國小組前 80 名、國中以上組前 240 名晉級）",
+      "what": "現場競賽，依個人總積分排名",
       "how": "onsite"
     }
   ],
   "attendance": {
     "value": "finalists",
-    "where": "臺灣（日期及地點另行公告）",
+    "where": "臺灣（地點另行公告）",
     "basis": "quote",
     "evidence": [
       {
         "url": "https://bhuntr.com/tw/competitions/8oscdge4r5owcqlext",
-        "quote": "全球總決賽於臺灣採現場競賽"
+        "quote": "全球總決賽於臺灣採現場競賽，馬來西亞、泰國及印尼晉級方式依各國賽事辦法辦理。"
       },
       {
         "url": "https://bhuntr.com/tw/competitions/8oscdge4r5owcqlext",
@@ -171,7 +188,7 @@
     ]
   },
   "prizes": {
-    "text": "全球總決賽國小組及國中以上組各取前 10 名：冠軍價值新臺幣 45,000 元獎品、亞軍 35,000 元、季軍 25,000 元、第四名 15,000 元、第五至十名各 10,000 元，皆附限定 PaGamO 虛寶。晉級總決賽的臺灣選手獲價值 5,000 元大禮包、限定虛寶及初次參與證明。",
+    "text": "全球總決賽國小組、國中以上組各取前 10 名：冠軍價值新臺幣 45,000 元獎品、亞軍 35,000 元、季軍 25,000 元、第四名 15,000 元、第五至第十名各 10,000 元，皆附限定 PaGamO 虛寶。晉級全球總決賽的臺灣選手獲價值 5,000 元大禮包、限定虛寶及初次參與證明。",
     "basis": "quote",
     "evidence": [
       {
@@ -197,30 +214,53 @@
       {
         "url": "https://bhuntr.com/tw/competitions/8oscdge4r5owcqlext",
         "quote": "晉級全球總決賽的臺灣選手，可獲得價值新臺幣 5,000 元的大禮包、限定虛寶及初次參與證明。"
+      },
+      {
+        "url": "https://bhuntr.com/tw/competitions/8oscdge4r5owcqlext",
+        "quote": "各組將依個人總積分排名，選出前 10 名優勝者，共計 20 名獲獎選手。"
       }
     ]
   },
   "ai_policy": {
     "value": "unknown",
-    "basis": "unread",
-    "evidence": []
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://bhuntr.com/tw/competitions/8oscdge4r5owcqlext"
+      },
+      {
+        "url": "https://esports.pagamo.org/register/2026tzuchi_ep_worldcup_taiwan/information"
+      },
+      {
+        "url": "https://esportsopen.pagamo.org/2026tzuchi-ep-worldcup-cn"
+      }
+    ]
   },
   "links": {
-    "official": "https://esports.pagamo.org/register/2026tzuchi_ep_worldcup_taiwan/information",
-    "rules": [],
+    "official": "https://esportsopen.pagamo.org/2026tzuchi-ep-worldcup-cn",
+    "rules": [
+      {
+        "title": "報名簡章",
+        "url": "https://drive.google.com/file/d/1eNiWySLc9JfMKK5pMvf1xq2bP2vj2LWU/view"
+      }
+    ],
     "registration": "https://esports.pagamo.org/register/2026tzuchi_ep_worldcup_taiwan/information"
   },
   "found_via": [
+    {
+      "name": "esports.pagamo.org",
+      "url": "https://esports.pagamo.org/register/2026tzuchi_ep_worldcup_taiwan/information"
+    },
     {
       "name": "獎金獵人 競賽平台",
       "url": "https://bhuntr.com/tw/competitions/8oscdge4r5owcqlext"
     }
   ],
   "verification": {
-    "last_verified": "2026-12-17",
+    "last_verified": "2026-12-18",
     "method": "dual",
     "unread": [
-      "報名簡章",
+      "報名簡章（Google Drive 檔案無存取權限）",
       "報名手冊"
     ],
     "note": null,
@@ -230,7 +270,8 @@
     ]
   },
   "first_seen": "2026-11-24",
-  "updated": "2026-11-26",
+  "updated": "2026-12-18",
+  "conflict": "獎金獵人競賽頁（主辦單位刊登）寫國際盃全球總決賽「日期及地點另行公告」，活動網站中文版頁面則列全球總決賽 2027.4.25。",
   "level": "verified",
   "url": "https://yuanaruru.com/tw-hs-contests/contests/2027-tzuchi-pagamo-ep-worldcup/",
   "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2027-tzuchi-pagamo-ep-worldcup.md"

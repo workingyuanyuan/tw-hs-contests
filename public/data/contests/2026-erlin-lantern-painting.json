@@ -1,10 +1,14 @@
 {
   "schema": 1,
   "id": "2026-erlin-lantern-painting",
-  "title": "2027 二林鎮創意花燈彩繪比賽及展覽",
+  "title": "2027 二林鎮創意花燈彩繪比賽",
   "edition": "2027",
-  "summary": "幼兒園至社會人士以生肖羊、過年元宵或二林特色為主題，彩繪花燈參加評選。",
+  "summary": "幼兒園至社會人士以生肖羊、過年元宵或二林特色為題彩繪花燈參賽。",
   "organizers": [
+    {
+      "name": "二林鎮公所",
+      "role": "主辦"
+    },
     {
       "name": "二林鎮立圖書館",
       "role": "承辦"
@@ -38,7 +42,11 @@
     "evidence": [
       {
         "url": "https://bhuntr.com/tw/competitions/jvfs5t6rur5v6wfjko",
-        "quote": "社會組：高中職以上及機關、社區、民間團體國中組國小中高年組（4–6年級）國小低中年組（1–3年級）幼兒園組"
+        "quote": "社會組：高中職以上及機關、社區、民間團體"
+      },
+      {
+        "url": "https://bhuntr.com/tw/competitions/jvfs5t6rur5v6wfjko",
+        "quote": "國小中高年組（4–6年級）"
       },
       {
         "url": "https://bhuntr.com/tw/competitions/jvfs5t6rur5v6wfjko",
@@ -52,7 +60,7 @@
       "label": "報名截止",
       "date": "2026-12-13",
       "time": null,
-      "original": "即日起至115年12月13日止",
+      "original": "115年12月13日",
       "basis": "quote",
       "evidence": [
         {
@@ -63,7 +71,7 @@
     },
     {
       "kind": "submission_deadline",
-      "label": "作品收件截止",
+      "label": "花燈作品收件截止",
       "date": "2026-12-31",
       "time": "17:00",
       "original": "115/12/16（三）～12/31（四），每日09:00–17:00",
@@ -71,7 +79,7 @@
       "evidence": [
         {
           "url": "https://bhuntr.com/tw/competitions/jvfs5t6rur5v6wfjko",
-          "quote": "收件時間：115/12/16（三）～12/31（四），每日09:00–17:00"
+          "quote": "收件時間：115/12/16（三）～12/31（四），每日09:00–17:00；逾時送件或未預先報名者，可參加展覽但不評分"
         }
       ]
     },
@@ -91,7 +99,7 @@
     },
     {
       "kind": "other",
-      "label": "二林鎮立圖書館廣場花燈展示結束",
+      "label": "花燈展示期間結束",
       "date": "2027-02-21",
       "time": null,
       "original": "116/01/22～02/21",
@@ -107,47 +115,50 @@
   "deliverables": [
     {
       "stage": "報名",
-      "what": "報名表（掃描活動 QR Code 填寫表單，或將報名表件送至二林鎮立圖書館服務台）",
+      "what": "報名表單（掃描活動 QR Code 填寫，或將報名表件送至二林鎮立圖書館服務台）",
       "how": "online"
     },
     {
-      "stage": "送件（國中、國小、幼兒園組）",
-      "what": "在統一提供的素面燈籠上彩繪的花燈，完成後自行噴保護漆",
-      "how": "onsite"
-    },
-    {
-      "stage": "送件（社會組）",
-      "what": "自備圓形或方形吊掛燈籠彩繪，寬 30–60 cm、高 60–90 cm、長 90 cm 以內，完成後自行噴保護漆",
+      "stage": "收件",
+      "what": "彩繪完成並噴保護漆的燈籠；國中、國小、幼兒園組使用主辦單位提供的素面燈籠，社會組為寬 30–60cm、高 60–90cm 的圓形或方形吊掛燈籠，送至二林鎮立圖書館服務台",
       "how": "onsite"
     }
   ],
   "attendance": {
-    "value": "none",
+    "value": "unknown",
     "where": null,
-    "basis": "absent",
-    "evidence": [
-      {
-        "url": "https://bhuntr.com/tw/competitions/jvfs5t6rur5v6wfjko"
-      }
-    ]
+    "basis": "unread",
+    "evidence": []
   },
   "fee": {
-    "value": "none",
+    "value": "unknown",
     "amount": null,
-    "basis": "absent",
-    "evidence": [
-      {
-        "url": "https://bhuntr.com/tw/competitions/jvfs5t6rur5v6wfjko"
-      }
-    ]
+    "basis": "unread",
+    "evidence": []
   },
   "prizes": {
-    "text": "第一名 1 名 3,000 元、第二名 2 名 2,000 元、第三名 3 名 1,000 元、佳作 10 名 500 元、入選 20 名獎狀 1 張；參賽作品少於 30 件的組不予評分，但得選出若干優選獎。",
+    "text": "第一名 1 名 3,000 元、第二名 2 名 2,000 元、第三名 3 名 1,000 元、佳作 10 名 500 元、入選 20 名獎狀 1 張；參賽作品少於 30 件的組別不予評分，但得選出若干優選獎。",
     "basis": "quote",
     "evidence": [
       {
         "url": "https://bhuntr.com/tw/competitions/jvfs5t6rur5v6wfjko",
-        "quote": "第一名1名3,000元第二名2名2,000元第三名3名1,000元佳作10名500元入選20名獎狀1張"
+        "quote": "第一名 1名 3,000元"
+      },
+      {
+        "url": "https://bhuntr.com/tw/competitions/jvfs5t6rur5v6wfjko",
+        "quote": "第二名 2名 2,000元"
+      },
+      {
+        "url": "https://bhuntr.com/tw/competitions/jvfs5t6rur5v6wfjko",
+        "quote": "第三名 3名 1,000元"
+      },
+      {
+        "url": "https://bhuntr.com/tw/competitions/jvfs5t6rur5v6wfjko",
+        "quote": "佳作 10名 500元"
+      },
+      {
+        "url": "https://bhuntr.com/tw/competitions/jvfs5t6rur5v6wfjko",
+        "quote": "入選 20名 獎狀1張"
       },
       {
         "url": "https://bhuntr.com/tw/competitions/jvfs5t6rur5v6wfjko",
@@ -156,13 +167,9 @@
     ]
   },
   "ai_policy": {
-    "value": "not_mentioned",
-    "basis": "absent",
-    "evidence": [
-      {
-        "url": "https://bhuntr.com/tw/competitions/jvfs5t6rur5v6wfjko"
-      }
-    ]
+    "value": "unknown",
+    "basis": "unread",
+    "evidence": []
   },
   "links": {
     "official": null,
@@ -180,10 +187,10 @@
     }
   ],
   "verification": {
-    "last_verified": "2026-12-17",
+    "last_verified": "2026-12-18",
     "method": "single",
     "unread": [
-      "報名表件與活動 QR Code 報名表單"
+      "報名表件"
     ],
     "note": null,
     "readers": [
@@ -191,7 +198,7 @@
     ]
   },
   "first_seen": "2026-12-09",
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "level": "checked",
   "url": "https://yuanaruru.com/tw-hs-contests/contests/2026-erlin-lantern-painting/",
   "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2026-erlin-lantern-painting.md"

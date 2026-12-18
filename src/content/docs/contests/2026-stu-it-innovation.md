@@ -3,7 +3,7 @@ title: "2026資訊科技創新設計暨應用競賽"
 description: "全國高中職學生組隊提出資訊科技創新設計與應用專題，入圍者到樹德科技大學決賽簡報。"
 appliesTo: "2026 這一屆"
 caveat: "報名已於 2026-12-07 17:00 截止。"
-lastVerified: 2026-12-17
+lastVerified: 2026-12-18
 kind: "contest"
 deadline: "2026-12-07"
 sources:

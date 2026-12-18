@@ -1,20 +1,24 @@
 ---
 title: "2027第五屆僑光行流盃-全國高中職創意行銷競賽"
-description: "高中職學生個人或 2 至 4 人同校組隊，為台灣手搖飲品牌發想廣告金句，上傳 5 頁內 PPT。"
+description: "高中職學生 1 至 4 人選一個台灣手搖飲品牌，發想廣告金句並以簡報說明其行銷意涵。"
 appliesTo: "第五屆 這一屆"
 caveat: "日期與時間都是臺灣時間。"
-lastVerified: 2026-12-17
+lastVerified: 2026-12-18
 kind: "contest"
 deadline: "2027-03-04"
 sources:
   - title: "官方頁面"
     url: "https://mdm.ocu.edu.tw/contest/"
-  - title: "僑光科技大學函"
-    url: "https://www.nknush.kh.edu.tw/wp-content/uploads/sites/129/2026/10/「2027第五屆僑光行流盃-全國高中職創意行銷競賽」.pdf"
-  - title: "競賽辦法簡報"
+  - title: "報名頁面"
+    url: "https://mdm.ocu.edu.tw/contest/?pageid=account&step=new"
+  - title: "競賽辦法"
     url: "https://www.nknush.kh.edu.tw/wp-content/uploads/sites/129/2026/10/「2027第五屆僑光行流盃-全國高中職創意行銷競賽」1.pdf"
   - title: "活動海報"
     url: "https://www.nknush.kh.edu.tw/wp-content/uploads/sites/129/2026/10/「2027第五屆僑光行流盃-全國高中職創意行銷競賽」2.pdf"
+  - title: "www.nknush.kh.edu.tw"
+    url: "https://www.nknush.kh.edu.tw/wp-content/uploads/sites/129/2026/10/「2027第五屆僑光行流盃-全國高中職創意行銷競賽」.pdf"
+  - title: "官方網站其他頁面"
+    url: "https://mdm.ocu.edu.tw/contest/?pageid=qam&L1no=13"
   - title: "轉發公告：bhuntr.com"
     url: "https://bhuntr.com/tw/competitions/2rixr1mfdnplg4o8qh"
   - title: "轉發公告：高師大附中轉發公告（含公文、附件1辦法與附件2海報）"
@@ -34,16 +38,16 @@ sources:
 
 ## 要交什麼
 
-- 報名暨作品繳交：廣告金句（建議 10 字以內）與 PPT 檔（最多 5 頁，不含封面與目錄），於競賽網站上傳（線上繳交）
+- 報名暨作品繳交：PPT 檔，內容最多 5 頁（不含封面與目錄），含選定品牌名稱、廣告金句（建議 10 字以內）與想傳達的行銷意涵；並於競賽系統填寫金句文字（線上繳交）
 
 ## 獎項
 
-冠軍獎狀與獎金 10,000 元、亞軍獎狀與獎金 5,000 元、季軍獎狀與獎金 3,000 元，優等若干組頒獎狀；完賽隊伍可下載參賽證明。
+冠軍 10,000 元、亞軍 5,000 元、季軍 3,000 元，皆附獎狀；優等若干組頒獎狀；完賽隊伍皆可下載參賽證明。
 
 ## 時程
 
 | 日期 | 事項 |
 | --- | --- |
+| 2027-03-04 | 作品徵件截止 |
 | 2027-03-04 23:59 | 報名截止 |
-| 2027-03-04 23:59 | 作品繳交截止 |
 | 2027-03-26 | 競賽結果公告 |

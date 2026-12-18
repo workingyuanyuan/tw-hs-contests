@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "id": "2026-chsmr-disability-week-arts",
-  "title": "115 學年度「國際身心障礙者日宣導週活動」藝文比賽",
+  "title": "115 學年度國際身心障礙者日宣導週活動藝文比賽",
   "edition": "115 學年度",
-  "summary": "彰化縣國小至高中職及彰特學生就身心障礙關懷主題創作，郵寄四開畫作或電郵作文 Word 檔。",
+  "summary": "彰化縣國小至高中職學生以認識與關懷身心障礙者為題，繳交繪畫或作文作品。",
   "organizers": [
     {
       "name": "教育部國民及學前教育署",
@@ -36,27 +36,31 @@
     "nomination": "none",
     "team_min": 1,
     "team_max": 1,
-    "teacher": "none",
+    "teacher": "unknown",
     "basis": "quote",
     "evidence": [
       {
         "url": "https://jsps.chc.edu.tw/storage/074614/posts/12346/files/a109l0000w_1150004396ax_1.pdf",
-        "quote": "就讀彰化縣境內的高中職、國中、國小學生或本校學生。"
+        "quote": "1.參加對象：就讀彰化縣境內的高中職、國中、國小學生或本校學生。"
       },
       {
         "url": "https://jsps.chc.edu.tw/storage/074614/posts/12346/files/a109l0000w_1150004396ax_1.pdf",
-        "quote": "分國小組、國中組及高中職組進行繪畫、作文比賽評審，各組各項錄取名額如下："
+        "quote": "分國小組、國中組及高中職組進行繪畫、作文比賽評審"
       },
       {
         "url": "https://jsps.chc.edu.tw/storage/074614/posts/12346/files/a109l0000w_1150004396ax_1.pdf",
-        "quote": "每人限投一項作品，比賽入選作品如涉及抄襲，經查屬實，將追回禮券、獎狀，並取消其資格。"
+        "quote": "（四）每人限投一項作品"
+      },
+      {
+        "url": "https://jsps.chc.edu.tw/storage/074614/posts/12346/files/a109l0000w_1150004396ax_1.pdf",
+        "quote": "2.比賽方式：就比賽主題自由創作，並於收件截止日前寄達。"
       }
     ]
   },
   "dates": [
     {
       "kind": "submission_deadline",
-      "label": "繪畫比賽收件截止",
+      "label": "繪畫比賽收件截止（以寄達或送達為憑）",
       "date": "2026-11-13",
       "time": null,
       "original": "115 年11 月13 日(星期五)",
@@ -86,12 +90,12 @@
   "deliverables": [
     {
       "stage": "繪畫比賽",
-      "what": "四開圖畫紙手繪作品（不接受電腦繪圖），背面浮貼「藝文比賽參賽者資料表」",
+      "what": "四開圖畫紙繪畫作品（不接受電腦繪圖），背面浮貼藝文比賽參賽者資料表，作品上不簽名或記號",
       "how": "mail"
     },
     {
       "stage": "作文比賽",
-      "what": "Word 電子檔（A4 直式橫書、標楷體，高中職及國中以 1200 字、國小以 600 字為原則），文末註明學校、科別、班級及姓名",
+      "what": "Word 檔文章，題目自訂、體裁不拘，高中職及國中以一千二百字、國小以六百字為原則，A4 直式橫書，文末註明學校、科別、班級及姓名，以 Email 附件寄送",
       "how": "online"
     }
   ],
@@ -102,9 +106,6 @@
     "evidence": [
       {
         "url": "https://jsps.chc.edu.tw/storage/074614/posts/12346/files/a109l0000w_1150004396ax_1.pdf"
-      },
-      {
-        "url": "https://bhuntr.com/tw/competitions/3x1x9ab5iku8u980xs"
       }
     ]
   },
@@ -115,16 +116,17 @@
     "evidence": [
       {
         "url": "https://jsps.chc.edu.tw/storage/074614/posts/12346/files/a109l0000w_1150004396ax_1.pdf"
-      },
-      {
-        "url": "https://bhuntr.com/tw/competitions/3x1x9ab5iku8u980xs"
       }
     ]
   },
   "prizes": {
-    "text": "繪畫、作文各組分別錄取：第一名 1 名（300 元禮券及獎狀）、第二名 2 名（200 元禮券及獎狀）、第三名 3 名（100 元禮券及獎狀）、佳作數名（獎品乙份及獎狀）。",
+    "text": "國小組、國中組、高中職組的繪畫與作文各錄取：第一名 1 名，300 元禮券及獎狀；第二名 2 名，各 200 元禮券及獎狀；第三名 3 名，各 100 元禮券及獎狀；佳作數名，各得獎品及獎狀。入選作品擇優刊登於校刊「彰特園地」。",
     "basis": "quote",
     "evidence": [
+      {
+        "url": "https://jsps.chc.edu.tw/storage/074614/posts/12346/files/a109l0000w_1150004396ax_1.pdf",
+        "quote": "分國小組、國中組及高中職組進行繪畫、作文比賽評審，各組各項錄取名額如下："
+      },
       {
         "url": "https://jsps.chc.edu.tw/storage/074614/posts/12346/files/a109l0000w_1150004396ax_1.pdf",
         "quote": "（一）第一名錄取一名，每名各得參佰元禮券及獎狀乙幀。"
@@ -140,6 +142,10 @@
       {
         "url": "https://jsps.chc.edu.tw/storage/074614/posts/12346/files/a109l0000w_1150004396ax_1.pdf",
         "quote": "（四）佳作數名，每名各得乙份獎品及獎狀乙幀(依參賽人數擇優錄取之)。"
+      },
+      {
+        "url": "https://jsps.chc.edu.tw/storage/074614/posts/12346/files/a109l0000w_1150004396ax_1.pdf",
+        "quote": "8.評審展示：入選作品將擇優刊登於本校校刊「彰特園地」中。"
       }
     ]
   },
@@ -149,9 +155,6 @@
     "evidence": [
       {
         "url": "https://jsps.chc.edu.tw/storage/074614/posts/12346/files/a109l0000w_1150004396ax_1.pdf"
-      },
-      {
-        "url": "https://bhuntr.com/tw/competitions/3x1x9ab5iku8u980xs"
       }
     ]
   },
@@ -159,7 +162,7 @@
     "official": null,
     "rules": [
       {
-        "title": "115 學年度「國際身心障礙者日宣導週活動」藝文比賽實施計畫",
+        "title": "藝文比賽實施計畫（PDF）",
         "url": "https://jsps.chc.edu.tw/storage/074614/posts/12346/files/a109l0000w_1150004396ax_1.pdf"
       }
     ],
@@ -167,23 +170,26 @@
   },
   "found_via": [
     {
+      "name": "jsps.chc.edu.tw",
+      "url": "https://jsps.chc.edu.tw/storage/074614/posts/12346/files/a109l0000w_1150004396ax_1.pdf"
+    },
+    {
       "name": "獎金獵人刊登頁",
       "url": "https://bhuntr.com/tw/competitions/3x1x9ab5iku8u980xs"
     }
   ],
   "verification": {
-    "last_verified": "2026-12-17",
-    "method": "disputed",
+    "last_verified": "2026-12-18",
+    "method": "single",
     "unread": [],
-    "note": "兩次讀取的關鍵事實不一致：地區：['彰化縣'] 對 ['國立彰化特殊教育學校', '彰化縣']",
+    "note": null,
     "readers": [
-      "gemini-4-hydrogen-medium",
-      "gpt-6.1-sol"
+      "claude-opus-5-5"
     ]
   },
   "first_seen": "2026-11-20",
-  "updated": "2026-11-20",
-  "level": "unverified",
-  "url": null,
-  "markdown": null
+  "updated": "2026-12-18",
+  "level": "checked",
+  "url": "https://yuanaruru.com/tw-hs-contests/contests/2026-chsmr-disability-week-arts/",
+  "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2026-chsmr-disability-week-arts.md"
 }

@@ -168,14 +168,15 @@
     }
   ],
   "verification": {
-    "last_verified": "2026-12-01",
-    "method": "single",
+    "last_verified": "2026-12-18",
+    "method": "dual",
     "unread": [
       "教育部遴選學生參加國際數理學科奧林匹亞競賽作業要點",
       "教育部遴選學生參加國際數理學科奧林匹亞競賽培訓公約"
     ],
     "note": null,
     "readers": [
+      "claude-opus-5-5",
       "claude-opus-5-5"
     ]
   },

@@ -3,7 +3,7 @@
   "id": "2026-taipei-literature-award",
   "title": "第29屆臺北文學獎",
   "edition": "第 29 屆",
-  "summary": "不限資格以中文創作小說、散文、新詩、古典詩、劇本或文學年金計畫，將報名表與作品一式五份掛號郵寄參賽。",
+  "summary": "不限身分者以中文創作小說、散文、詩或舞臺劇本參賽，或提出一年寫作計畫申請文學年金。",
   "organizers": [
     {
       "name": "臺北市政府文化局",
@@ -34,62 +34,70 @@
     "nomination": "none",
     "team_min": 1,
     "team_max": 1,
-    "teacher": "none",
+    "teacher": "unknown",
     "basis": "quote",
     "evidence": [
       {
-        "url": "https://bhuntr.com/tw/competitions/wev52s051dq83o6n78",
-        "quote": "（一）競賽類徵文對象：不拘（無國籍、居住地等限制，海外民眾亦可參加，惟須以中文創作）。"
+        "url": "https://literature.award.taipei/#/guidelines",
+        "quote": "不拘，無國籍、居住地等限制，海外民眾亦可參加，惟須以中文創作。"
       },
       {
-        "url": "https://bhuntr.com/tw/competitions/wev52s051dq83o6n78",
-        "quote": "（二）年金類－「臺北文學年金」獎助計畫對象：業餘及職業作家（無國籍、居住地等限制，海外民眾亦可參加，惟須以中文創作）。"
+        "url": "https://literature.award.taipei/#/guidelines",
+        "quote": "業餘及職業作家，無國籍、居住地等限制，海外民眾亦可參加，惟須以中文創作。"
       },
       {
-        "url": "https://bhuntr.com/tw/competitions/wev52s051dq83o6n78",
-        "quote": "參選者可同時報名競賽類及年金類，競賽類每人每類以一篇為限，年金類亦限提一項計畫。"
+        "url": "https://literature.award.taipei/#/guidelines",
+        "quote": "競賽類每人每類以 1 篇為限，年金類亦限提 1 項計畫。每件作品投稿者限 1 人。"
+      },
+      {
+        "url": "https://literature.award.taipei/#/guidelines",
+        "quote": "請上第 29 屆臺北文學獎專屬活動官網或文化局官網下載報名表及授權同意書，填妥後連同作品一併以掛號方式郵寄至："
       }
     ]
   },
   "dates": [
     {
       "kind": "submission_deadline",
-      "label": "收件及截稿日期",
+      "label": "報名及作品掛號郵寄截止（以郵戳為憑）",
       "date": "2026-12-31",
       "time": null,
-      "original": "自115年11月1日起開始收件，至115年12月31日截止",
+      "original": "115 年（2026 年）12 月 31 日",
       "basis": "quote",
       "evidence": [
         {
-          "url": "https://bhuntr.com/tw/competitions/wev52s051dq83o6n78",
-          "quote": "三、收件及截稿日期自115年11月1日起開始收件，至115年12月31日截止，一律採掛號郵寄報名，以郵戳為憑，逾時恕不受理。"
+          "url": "https://literature.award.taipei/#/guidelines",
+          "quote": "自民國 115 年（2026 年）11 月 1 日起開始收件，至 115 年（2026 年）12 月 31 日截止，一律採掛號郵寄報名，以郵戳為憑，逾時恕不受理。"
+        },
+        {
+          "url": "https://literature.award.taipei/docs/guidelines.pdf",
+          "quote": "自115年11月1日起開始收件，至115年12月31日截止，一律採掛號郵"
         }
       ]
     },
     {
       "kind": "result_announcement",
-      "label": "得獎名單揭曉",
+      "label": "公布得獎名單（116 年 5 月間）",
       "date": null,
       "time": null,
-      "original": "116年5月間",
+      "original": "民國 116 年（2027 年）5 月間",
       "basis": "quote",
       "evidence": [
         {
-          "url": "https://bhuntr.com/tw/competitions/wev52s051dq83o6n78",
-          "quote": "九、得獎名單揭曉及頒獎日期將於116年5月間在活動專屬網站上公佈得獎名單，並於5月間舉辦頒獎典禮。"
+          "url": "https://literature.award.taipei/#/guidelines",
+          "quote": "將於民國 116 年（2027 年）5 月間在活動專屬網站上公布得獎名單"
         }
       ]
     }
   ],
   "deliverables": [
     {
-      "stage": "競賽類投稿",
-      "what": "小說、散文、現代詩、古典詩或舞臺劇本稿件（A4 紙張列印一式 5 份），連同報名表、授權同意書及身分證明文件影本",
+      "stage": "競賽類",
+      "what": "小說、散文、現代詩、古典詩或舞臺劇本作品 A4 列印一式 5 份（稿上不具名），附報名表及授權同意書",
       "how": "mail"
     },
     {
-      "stage": "年金類申請",
-      "what": "未來一年完整寫作計畫及部分作品（A4 紙張列印一式 5 份），連同報名表、授權同意書及身分證明文件影本",
+      "stage": "年金類",
+      "what": "2,000 字內寫作計畫、個人簡歷、過往作品目錄及計畫部分作品一式 5 份，附報名表及授權同意書",
       "how": "mail"
     }
   ],
@@ -99,10 +107,10 @@
     "basis": "absent",
     "evidence": [
       {
-        "url": "https://bhuntr.com/tw/competitions/wev52s051dq83o6n78"
+        "url": "https://literature.award.taipei/#/guidelines"
       },
       {
-        "url": "https://literature.award.taipei/"
+        "url": "https://literature.award.taipei/docs/guidelines.pdf"
       }
     ]
   },
@@ -112,28 +120,52 @@
     "basis": "absent",
     "evidence": [
       {
-        "url": "https://bhuntr.com/tw/competitions/wev52s051dq83o6n78"
+        "url": "https://literature.award.taipei/#/guidelines"
       },
       {
-        "url": "https://literature.award.taipei/"
+        "url": "https://literature.award.taipei/docs/guidelines.pdf"
       }
     ]
   },
   "prizes": {
-    "text": "競賽類各文類取首獎 1 名、評審獎 1 名、優等獎 2 名，皆附獎座一座：小說及舞臺劇本首獎 15 萬元（劇本首獎可另申請最高 30 萬元演出製作獎金）、評審獎 7 萬元、優等獎各 4 萬元；散文、現代詩、古典詩首獎 10 萬元、評審獎 5 萬元、優等獎各 3 萬元。年金類入圍 3 名各 20 萬元，決審選出得主 1 名 40 萬元及獎座一座。",
+    "text": "競賽類各文類取首獎 1 名、評審獎 1 名、優等獎 2 名：小說、舞臺劇本依序 15 萬、7 萬、每名 4 萬元；散文、現代詩、古典詩依序 10 萬、5 萬、每名 3 萬元，另各頒獎座。舞臺劇本首獎之合作製作團隊得申請最高 30 萬元演出製作獎金。年金類入圍 3 名各 20 萬元，年金得主 1 名 40 萬元及獎座。",
     "basis": "quote",
     "evidence": [
       {
-        "url": "https://bhuntr.com/tw/competitions/wev52s051dq83o6n78",
-        "quote": "小說：首獎獎金15萬元，獎座一座；評審獎獎金7萬元，獎座一座；優等獎每名獎金4萬元，獎座一座。"
+        "url": "https://literature.award.taipei/#/guidelines",
+        "quote": "各取首獎 1 名、評審獎 1 名、優等獎 2 名。"
       },
       {
-        "url": "https://bhuntr.com/tw/competitions/wev52s051dq83o6n78",
-        "quote": "舞臺劇本：首獎獎金15萬元，獎座一座；評審獎獎金7萬元，獎座一座；優等獎每名獎金4萬元，獎座一座。首獎得主可另申請最高30萬元之「演出製作獎金」。"
+        "url": "https://literature.award.taipei/#/guidelines",
+        "quote": "小說 15 萬元 7 萬元 4 萬元"
       },
       {
-        "url": "https://bhuntr.com/tw/competitions/wev52s051dq83o6n78",
-        "quote": "入圍3名，每名獎金20萬元；一年內完成寫作計畫後，再進行二階段決審，評選出一名文學年金得主，致贈獎金40萬元及年金得主獎座一座。"
+        "url": "https://literature.award.taipei/#/guidelines",
+        "quote": "散文 10 萬元 5 萬元 3 萬元"
+      },
+      {
+        "url": "https://literature.award.taipei/#/guidelines",
+        "quote": "現代詩 10 萬元 5 萬元 3 萬元"
+      },
+      {
+        "url": "https://literature.award.taipei/#/guidelines",
+        "quote": "古典詩 10 萬元 5 萬元 3 萬元"
+      },
+      {
+        "url": "https://literature.award.taipei/#/guidelines",
+        "quote": "舞臺劇本 15 萬元 7 萬元 4 萬元"
+      },
+      {
+        "url": "https://literature.award.taipei/#/guidelines",
+        "quote": "各獎項得獎者另頒發獎座 1 座。"
+      },
+      {
+        "url": "https://literature.award.taipei/#/guidelines",
+        "quote": "演出製作獎金視計畫需求核定，最高 30 萬元，並由本局邀集學者專家審查後，憑核定之演出計畫撥付。"
+      },
+      {
+        "url": "https://literature.award.taipei/#/guidelines",
+        "quote": "入圍 3 名，每名獎金 20 萬元，各頒發入圍證書 1 張；1 年內完成寫作計畫後，再進行二階段決審，評選出 1 名文學年金得主，致贈獎金 40 萬元及年金得主獎座 1 座。"
       }
     ]
   },
@@ -142,12 +174,12 @@
     "basis": "quote",
     "evidence": [
       {
-        "url": "https://bhuntr.com/tw/competitions/wev52s051dq83o6n78",
-        "quote": "抄襲、改寫、侵害他人著作權或利用人工智慧（AI）軟體生成的作品，將取消資格、追回獎項，投稿者終生不得參加臺北文學獎。"
+        "url": "https://literature.award.taipei/#/guidelines",
+        "quote": "抄襲、改寫或者侵害他人著作權之作品，以及利用人工智慧（AI）軟體生成或輔助創作，除取消得獎資格、追回稿酬及獎座，並公布違規情形事實外，投稿者終生不得參加臺北文學獎徵文活動"
       },
       {
         "url": "https://literature.award.taipei/",
-        "quote": "每人每文類限投 1 篇，作品須未公開發表，不得一稿多投，投稿者不得使用 AI 生成及輔助創作。"
+        "quote": "投稿者不得使用 AI 生成及輔助創作。"
       }
     ]
   },
@@ -155,11 +187,11 @@
     "official": "https://literature.award.taipei/",
     "rules": [
       {
-        "title": "第29屆臺北文學獎簡章（PDF）",
+        "title": "徵文辦法（PDF）",
         "url": "https://literature.award.taipei/docs/guidelines.pdf"
       },
       {
-        "title": "第29屆臺北文學獎簡章（Word）",
+        "title": "徵文辦法（Word）",
         "url": "https://literature.award.taipei/docs/guidelines.doc"
       }
     ],
@@ -167,24 +199,24 @@
   },
   "found_via": [
     {
+      "name": "literature.award.taipei",
+      "url": "https://literature.award.taipei/"
+    },
+    {
       "name": "獎金獵人刊登頁",
       "url": "https://bhuntr.com/tw/competitions/wev52s051dq83o6n78"
     }
   ],
   "verification": {
-    "last_verified": "2026-12-17",
+    "last_verified": "2026-12-18",
     "method": "dual",
-    "unread": [
-      "報名表及授權同意書",
-      "PDF 簡章（guidelines.pdf）",
-      "Word 簡章（guidelines.doc）"
-    ],
+    "unread": [],
     "note": null,
     "readers": [
-      "gemini-4-hydrogen-medium",
+      "claude-opus-5-5",
       "claude-opus-5-5"
     ]
   },
   "first_seen": "2026-11-20",
-  "updated": "2026-11-20"
+  "updated": "2026-12-18"
 }

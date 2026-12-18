@@ -3,7 +3,7 @@
   "id": "2027-national-performing-arts-dance",
   "title": "2027 全國表演藝術大賽暨全國舞臺藝術舞蹈大賽",
   "edition": "2027",
-  "summary": "個人、雙人或團隊依舞蹈類型分組報名，在臺中市的演藝廳上台比賽舞蹈表演。",
+  "summary": "個人、雙人或團體依古典、民族、現代、芭蕾、啦啦、街舞等舞種與年齡分組，演出舞蹈作品。",
   "organizers": [
     {
       "name": "臺中市政府",
@@ -39,7 +39,7 @@
       "大專",
       "社會人士"
     ],
-    "division": "unknown",
+    "division": "separate",
     "regions": [
       "全國"
     ],
@@ -51,15 +51,19 @@
     "evidence": [
       {
         "url": "https://bhuntr.com/tw/competitions/bhkjtolx8705ku4sml",
-        "quote": "報名資格 不限，均可以各級學校、舞蹈團體、舞蹈班(系)及舞蹈社或相關社團、俱樂部、公司行號等為單位報名參加比賽。"
+        "quote": "不限，均可以各級學校、舞蹈團體、舞蹈班(系)及舞蹈社或相關社團、俱樂部、公司行號等為單位報名參加比賽。"
       },
       {
-        "url": "https://bhuntr.com/tw/competitions/bhkjtolx8705ku4sml",
-        "quote": "學制分齡之組別，檢錄須出示該分級之學生證。"
+        "url": "https://dancer.ex-ce.com/member/Competition.aspx?ComID=27",
+        "quote": "分齡全部國小A組國小B組國中A組國中B組高中A組高中B組大專A組大專B組公開組"
       },
       {
-        "url": "https://bhuntr.com/tw/competitions/bhkjtolx8705ku4sml",
-        "quote": "古典舞組／民族舞組／現代舞組：個人組 3,600元/人；團體小組(3-11人) 2,000元/人；團體組(12人以上) 2,000元/人"
+        "url": "https://dancer.ex-ce.com/member/Competition.aspx?ComID=27",
+        "quote": "古典舞組 ／ 個人組 ／ 高中A組"
+      },
+      {
+        "url": "https://dancer.ex-ce.com/member/Competition.aspx?ComID=27",
+        "quote": "團體 25 人以上"
       }
     ]
   },
@@ -69,9 +73,13 @@
       "label": "報名截止",
       "date": "2027-01-04",
       "time": "23:59",
-      "original": "116年1月4日(星期一) 23:59",
+      "original": "2026/11/23 00:00 ~ 2027/01/04 23:59",
       "basis": "quote",
       "evidence": [
+        {
+          "url": "https://dancer.ex-ce.com/member/Competition.aspx?ComID=27",
+          "quote": "報名期間2026/11/23 00:00 ~ 2027/01/04 23:59"
+        },
         {
           "url": "https://bhuntr.com/tw/competitions/bhkjtolx8705ku4sml",
           "quote": "日期：即日起至 116年1月4日(星期一) 23:59 截止，逾時不予受理。"
@@ -80,7 +88,7 @@
     },
     {
       "kind": "other",
-      "label": "隊伍名稱及報名組別更改截止",
+      "label": "隊伍名稱及報名組別修改截止",
       "date": "2027-01-07",
       "time": "23:59",
       "original": "116年1月7日(星期四) 23:59",
@@ -88,13 +96,13 @@
       "evidence": [
         {
           "url": "https://bhuntr.com/tw/competitions/bhkjtolx8705ku4sml",
-          "quote": "但【隊伍名稱】及【報名組別】於 116年1月7日(星期四) 23:59 後均不得更改。"
+          "quote": "報名截止後，報名網站後台仍可修改選手資料；但【隊伍名稱】及【報名組別】於 116年1月7日(星期四) 23:59 後均不得更改。"
         }
       ]
     },
     {
       "kind": "other",
-      "label": "報名網站修改選手資料截止",
+      "label": "報名網站選手資料修改截止",
       "date": "2027-01-10",
       "time": "23:59",
       "original": "116年1月10日(星期日) 23:59",
@@ -117,6 +125,10 @@
         {
           "url": "https://bhuntr.com/tw/competitions/bhkjtolx8705ku4sml",
           "quote": "比賽日期：2027年1月30日 (六)、1月31日 (日)"
+        },
+        {
+          "url": "https://dancer.ex-ce.com/member/Competition.aspx?ComID=27",
+          "quote": "比賽日期2027/01/30（六） ~ 01/31（日）"
         }
       ]
     },
@@ -131,6 +143,10 @@
         {
           "url": "https://bhuntr.com/tw/competitions/bhkjtolx8705ku4sml",
           "quote": "比賽日期：2027年1月30日 (六)、1月31日 (日)"
+        },
+        {
+          "url": "https://dancer.ex-ce.com/member/Competition.aspx?ComID=27",
+          "quote": "比賽日期2027/01/30（六） ~ 01/31（日）"
         }
       ]
     }
@@ -138,18 +154,18 @@
   "deliverables": [
     {
       "stage": "報名",
-      "what": "報名網站填寫隊伍名稱、報名組別與選手資料",
+      "what": "在報名網站選定舞種、類別與分齡組別，填寫選手資料",
       "how": "online"
     },
     {
       "stage": "比賽",
-      "what": "古典舞、民族舞、現代舞、芭蕾舞、兒童舞蹈、啦啦舞蹈（爵士、彩球、嘻哈）、當代抒情、百老匯爵士、舞台表演、街舞排舞、MV 等組別的舞蹈演出；檢錄出示學生證或身分證明",
+      "what": "於 12 公尺×10 公尺舞台現場演出；檢錄時出示學生證或年齡證明",
       "how": "onsite"
     }
   ],
   "attendance": {
     "value": "all",
-    "where": "臺中市屯區藝文中心演藝廳",
+    "where": "臺中市屯區藝文中心演藝廳（臺中市太平區大興路201號）",
     "basis": "quote",
     "evidence": [
       {
@@ -164,7 +180,7 @@
   },
   "fee": {
     "value": "required",
-    "amount": "依組別每人 1,800 至 3,600 元，雙人組每組 3,600 元",
+    "amount": "個人組每人 2,800 或 3,600 元，雙人組每組 3,600 元，團體每人 1,800 或 2,000 元，依舞種而定",
     "basis": "quote",
     "evidence": [
       {
@@ -177,12 +193,16 @@
       },
       {
         "url": "https://bhuntr.com/tw/competitions/bhkjtolx8705ku4sml",
-        "quote": "Mega Team(25人以上) 2,000元/人"
+        "quote": "當代抒情組／百老匯爵士組／舞台表演組：Solo個人組 2,800元/人；Duo雙人組 3,600元/組；Small Team(3-7人) 1,800元/人；Large Team(8-24人) 1,800元/人；Mega Team(25人以上) 2,000元/人"
+      },
+      {
+        "url": "https://dancer.ex-ce.com/member/Competition.aspx?ComID=27",
+        "quote": "報名費依組別以「每隊」或「每人（正選人數）」計算；同一次送出的報名會合併為一張訂單。"
       }
     ]
   },
   "prizes": {
-    "text": "各組團體賽前三名頒團體獎盃，上場選手各得個人獎盃與參賽獎狀；第四、五名頒團體優等獎獎盃，選手得優等獎牌與參賽獎狀；第一名隊伍另頒最佳指導獎狀。雙人賽與個人賽前三名頒獎盃，第四、五名頒優等獎牌，皆附參賽獎狀。",
+    "text": "各組團體賽、雙人賽、個人賽前三名頒獎盃，第四、五名頒優等獎盃或優等獎牌，選手皆得參賽獎狀；團體賽第一名隊伍另頒最佳指導獎狀。",
     "basis": "quote",
     "evidence": [
       {
@@ -201,30 +221,48 @@
   },
   "ai_policy": {
     "value": "unknown",
-    "basis": "unread",
-    "evidence": []
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://bhuntr.com/tw/competitions/bhkjtolx8705ku4sml"
+      },
+      {
+        "url": "https://dancer.ex-ce.com/member/Competition.aspx?ComID=27"
+      }
+    ]
   },
   "links": {
     "official": "https://www.facebook.com/NationalPerformanceArtCompetition",
-    "rules": [],
-    "registration": "https://dancer.ex-ce.com/"
+    "rules": [
+      {
+        "title": "簡章賽事資訊連結",
+        "url": "https://www.dropbox.com/scl/fo/29v2mx1j5ulr8zi16z33r/AK-pgXs2HEqnIxgW0UKUMzU?rlkey=0e5jv7bbzvdhmjs0ll8ckc2n4&st=0xkaqhtt&dl=0"
+      }
+    ],
+    "registration": "https://dancer.ex-ce.com/member/Competition.aspx?ComID=27"
   },
   "found_via": [
+    {
+      "name": "dancer.ex-ce.com",
+      "url": "https://dancer.ex-ce.com/"
+    },
     {
       "name": "獎金獵人 競賽平台",
       "url": "https://bhuntr.com/tw/competitions/bhkjtolx8705ku4sml"
     }
   ],
   "verification": {
-    "last_verified": "2026-12-17",
-    "method": "dual",
-    "unread": [],
-    "note": null,
+    "last_verified": "2026-12-18",
+    "method": "disputed",
+    "unread": [
+      "簡章（簡章賽事資訊連結，Dropbox 資料夾）"
+    ],
+    "note": "兩次讀取的關鍵事實不一致：參賽對象：['高中', '高職'] 對 ['高中']",
     "readers": [
       "claude-opus-5-5",
       "claude-opus-5-5"
     ]
   },
   "first_seen": "2026-12-16",
-  "updated": "2026-12-16"
+  "updated": "2026-12-18"
 }

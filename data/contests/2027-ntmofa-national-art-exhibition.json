@@ -3,7 +3,7 @@
   "id": "2027-ntmofa-national-art-exhibition",
   "title": "116年全國美術展",
   "edition": "116 年",
-  "summary": "個人或團體以水墨、書法、油畫、雕塑、攝影、新媒體藝術等 11 類美術創作參加評選。",
+  "summary": "個人或團體以民國114年以後的美術創作，報名水墨、油畫、攝影、新媒體藝術等 11 類之一參賽。",
   "organizers": [
     {
       "name": "國立臺灣美術館",
@@ -28,22 +28,18 @@
       "全國"
     ],
     "nomination": "none",
-    "team_min": null,
+    "team_min": 1,
     "team_max": null,
     "teacher": "unknown",
     "basis": "quote",
     "evidence": [
       {
-        "url": "https://event.culture.tw/mocweb/reg/NTMOFA/Detail.init.ctr?actId=60181",
+        "url": "https://event.culture.tw/userFiles/NTMOFA/DownloadFile/01/60181/01/60181_00_667353.pdf",
         "quote": "一、具中華民國國籍或持有中華民國居留證之個人或團體，以團體參賽者，需有二分之一以上持有中華民國國籍或在臺居住證明。"
       },
       {
-        "url": "https://event.culture.tw/mocweb/reg/NTMOFA/Detail.init.ctr?actId=60181",
-        "quote": "三、不限參賽類別，每人每類以提報一件參賽作品為限，但同一件作品不得同時跨類別參賽。"
-      },
-      {
-        "url": "https://event.culture.tw/mocweb/reg/NTMOFA/Detail.init.ctr?actId=60181",
-        "quote": "一、本屆一律採「線上報名」，報名期間為116年1月6日至1月20日止"
+        "url": "https://event.culture.tw/userFiles/NTMOFA/DownloadFile/01/60181/01/60181_00_667353.pdf",
+        "quote": "請至本館「全國美術展線上報名系統」（以下簡稱線上報名系統）完成報名"
       }
     ]
   },
@@ -53,116 +49,158 @@
       "label": "線上報名截止",
       "date": "2027-01-20",
       "time": "17:00",
-      "original": "116-01-06 ~ 116-01-20 17:00",
+      "original": "116 年1 月6 日至1 月20 日17:00 止",
       "basis": "quote",
       "evidence": [
         {
-          "url": "https://bhuntr.com/tw/competitions/zyfad23ohtwhmgkerk",
-          "quote": "線上報名：116-01-06 ~ 116-01-20 17:00（國立臺灣美術館官網進入線上報名系統，資料不全不予受理）"
-        },
-        {
-          "url": "https://event.culture.tw/mocweb/reg/NTMOFA/Detail.init.ctr?actId=60181",
-          "quote": "一、本屆一律採「線上報名」，報名期間為116年1月6日至1月20日止"
+          "url": "https://event.culture.tw/userFiles/NTMOFA/DownloadFile/01/60181/01/60181_00_667353.pdf",
+          "quote": "報名期間為116 年1 月6 日至1 月20 日17:00 止"
         }
       ]
     },
     {
       "kind": "submission_deadline",
-      "label": "篆刻、版畫類初審原件收件截止（以郵戳為憑）",
+      "label": "篆刻類、版畫類初審原件收件截止（郵戳為憑）",
       "date": "2027-01-20",
       "time": null,
-      "original": "116-01-14 ~ 01-20（以郵戳為憑）",
+      "original": "116年1月14日－1月20日",
       "basis": "quote",
       "evidence": [
         {
-          "url": "https://bhuntr.com/tw/competitions/zyfad23ohtwhmgkerk",
-          "quote": "篆刻、版畫初審原件收件：116-01-14 ~ 01-20（以郵戳為憑）"
+          "url": "https://event.culture.tw/userFiles/NTMOFA/DownloadFile/01/60181/01/60181_00_667353.pdf",
+          "quote": "初審收件（篆刻類、版畫類"
+        },
+        {
+          "url": "https://event.culture.tw/userFiles/NTMOFA/DownloadFile/01/60181/01/60181_00_667353.pdf",
+          "quote": "116年1月14日－1月20日，"
         }
       ]
     },
     {
       "kind": "submission_deadline",
-      "label": "入圍者複審原件收件截止",
+      "label": "初審入圍者複審原件收件截止",
       "date": "2027-04-09",
       "time": null,
-      "original": "116-04-07 ~ 04-09",
+      "original": "116年4月7日－4月9日",
       "basis": "quote",
       "evidence": [
         {
-          "url": "https://bhuntr.com/tw/competitions/zyfad23ohtwhmgkerk",
-          "quote": "複審原件收件：116-04-07 ~ 04-09（親送或寄至國立臺灣美術館，逾期視同放棄）"
+          "url": "https://event.culture.tw/userFiles/NTMOFA/DownloadFile/01/60181/01/60181_00_667353.pdf",
+          "quote": "116年4月7日－4月9日，計"
+        },
+        {
+          "url": "https://event.culture.tw/userFiles/NTMOFA/DownloadFile/01/60181/01/60181_00_667353.pdf",
+          "quote": "收件地點於國立臺灣美術館（逾期"
         }
       ]
     },
     {
       "kind": "result_announcement",
-      "label": "得獎名單公告期限",
+      "label": "得獎名單公告（此日前）",
       "date": "2027-05-31",
       "time": null,
-      "original": "116-05-31 前",
+      "original": "116年5月31日前",
       "basis": "quote",
       "evidence": [
         {
-          "url": "https://bhuntr.com/tw/competitions/zyfad23ohtwhmgkerk",
-          "quote": "得獎公告：116-05-31 前（官網公告，個別通知）"
+          "url": "https://event.culture.tw/userFiles/NTMOFA/DownloadFile/01/60181/01/60181_00_667353.pdf",
+          "quote": "116年5月31日前"
+        },
+        {
+          "url": "https://event.culture.tw/userFiles/NTMOFA/DownloadFile/01/60181/01/60181_00_667353.pdf",
+          "quote": "得獎名單於國立臺灣美術館網站公"
         }
       ]
     },
     {
       "kind": "other",
-      "label": "作品退件截止",
+      "label": "展出作品退件截止",
       "date": "2027-11-30",
       "time": null,
-      "original": "116-11-30 前",
+      "original": "116年11月30日前",
       "basis": "quote",
       "evidence": [
         {
-          "url": "https://bhuntr.com/tw/competitions/zyfad23ohtwhmgkerk",
-          "quote": "作品退件截止：116-11-30 前"
+          "url": "https://event.culture.tw/userFiles/NTMOFA/DownloadFile/01/60181/01/60181_00_667353.pdf",
+          "quote": "參展者若無法於退件期間（116 年11 月30 日前），配合主辦單位完成作品退件者"
         }
       ]
     }
   ],
   "deliverables": [
     {
-      "stage": "報名與初審",
-      "what": "個人資料、授權書與切結書，作品資料及 JPG 作品圖檔；新媒體藝術、綜合媒材另附 5 分鐘內影音檔；攝影、新媒體藝術、綜合媒材另附「展示規劃」PDF",
+      "stage": "線上報名（初審）",
+      "what": "個人資料、作品資料與作品圖檔；新媒體藝術、綜合媒材附影音檔；攝影、新媒體藝術、綜合媒材另附「展示規劃」PDF",
       "how": "online"
     },
     {
-      "stage": "初審（篆刻、版畫類）",
-      "what": "作品原件，貼上報名系統下載的標籤",
+      "stage": "初審（篆刻類、版畫類）",
+      "what": "作品原件，連同親筆簽名之切結書和授權書",
       "how": "mail"
     },
     {
-      "stage": "複審（入圍者）",
-      "what": "實體原作，親送或寄至國立臺灣美術館",
+      "stage": "複審（初審入圍者）",
+      "what": "作品原件，連同親筆簽名之切結書和授權書，郵寄、貨運或親送",
       "how": "mail"
+    },
+    {
+      "stage": "複審（新媒體藝術類、綜合媒材類入圍者）",
+      "what": "自備器材設備，於評審會場自行完成作品布置",
+      "how": "onsite"
     }
   ],
   "attendance": {
-    "value": "unknown",
-    "where": null,
-    "basis": "unread",
-    "evidence": []
-  },
-  "fee": {
-    "value": "unknown",
-    "amount": null,
-    "basis": "unread",
-    "evidence": []
-  },
-  "prizes": {
-    "text": "每類別獨立評選，獎項可從缺：金牌獎新台幣 250,000 元、銀牌獎 120,000 元、銅牌獎 80,000 元（皆含稅），各附獎狀、獎座；入選者獲入選證書，無獎金。入選及得獎者皆獲展覽專輯 2 冊。",
+    "value": "finalists",
+    "where": "國立臺灣美術館",
     "basis": "quote",
     "evidence": [
       {
-        "url": "https://bhuntr.com/tw/competitions/zyfad23ohtwhmgkerk",
-        "quote": "六、獎勵（每個類別獨立評選，獎項皆可從缺） 金牌獎：新台幣 250,000 元（含稅），獎狀、獎座 銀牌獎：新台幣 120,000 元（含稅），獎狀、獎座 銅牌獎：新台幣 80,000 元（含稅），獎狀、獎座"
+        "url": "https://event.culture.tw/userFiles/NTMOFA/DownloadFile/01/60181/01/60181_00_667353.pdf",
+        "quote": "由作者自行準備，並應配合審查需要，自行完成作品之布置。"
       },
       {
-        "url": "https://bhuntr.com/tw/competitions/zyfad23ohtwhmgkerk",
-        "quote": "入選：無獎金，入選證書 所有入選、得獎者，皆獲得展覽專輯 2 冊。"
+        "url": "https://event.culture.tw/userFiles/NTMOFA/DownloadFile/01/60181/01/60181_00_667353.pdf",
+        "quote": "以入圍者提交之作品原件及評審會場之呈現內容進行複審"
+      }
+    ]
+  },
+  "fee": {
+    "value": "none",
+    "amount": null,
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://event.culture.tw/userFiles/NTMOFA/DownloadFile/01/60181/01/60181_00_667353.pdf"
+      }
+    ]
+  },
+  "prizes": {
+    "text": "各類別分設：金牌獎 1 名，獎金 25 萬元（含稅）；銀牌獎 1 名，12 萬元（含稅）；銅牌獎 1 名，8 萬元（含稅）；皆附獎狀、獎座。入選若干名，各發入選證書。得獎人（含入選）均發展覽專輯二冊，作品於國立臺灣美術館展出。",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://event.culture.tw/userFiles/NTMOFA/DownloadFile/01/60181/01/60181_00_667353.pdf",
+        "quote": "一、金牌獎：1 名，奬金新臺幣 25 萬元（含稅），獎狀乙紙、獎座乙座。"
+      },
+      {
+        "url": "https://event.culture.tw/userFiles/NTMOFA/DownloadFile/01/60181/01/60181_00_667353.pdf",
+        "quote": "二、銀牌獎：1 名，奬金新臺幣 12 萬元（含稅），獎狀乙紙、獎座乙座。"
+      },
+      {
+        "url": "https://event.culture.tw/userFiles/NTMOFA/DownloadFile/01/60181/01/60181_00_667353.pdf",
+        "quote": "三、銅牌獎：1 名，奬金新臺幣 8 萬元（含稅），獎狀乙紙、獎座乙座。"
+      },
+      {
+        "url": "https://event.culture.tw/userFiles/NTMOFA/DownloadFile/01/60181/01/60181_00_667353.pdf",
+        "quote": "四、入選若干名，各發給入選證書乙紙。"
+      },
+      {
+        "url": "https://event.culture.tw/userFiles/NTMOFA/DownloadFile/01/60181/01/60181_00_667353.pdf",
+        "quote": "五、各獎項（含入選）均得從缺。得獎人（含入選）均發給展覽專輯二冊。"
+      },
+      {
+        "url": "https://event.culture.tw/userFiles/NTMOFA/DownloadFile/01/60181/01/60181_00_667353.pdf",
+        "quote": "一、展覽展出所有入選以上（含入選）得獎作品。"
       }
     ]
   },
@@ -171,8 +209,8 @@
     "basis": "quote",
     "evidence": [
       {
-        "url": "https://event.culture.tw/mocweb/reg/NTMOFA/Detail.init.ctr?actId=60181",
-        "quote": "五、參賽作品若有使用AI技術者，須將其創作理念及AI技術使用內容詳述於作品說明資料。"
+        "url": "https://event.culture.tw/userFiles/NTMOFA/DownloadFile/01/60181/01/60181_00_667353.pdf",
+        "quote": "五、參賽作品若有使用AI 技術者，須將其創作理念及AI 技術使用內容詳述於作品說明資料。"
       }
     ]
   },
@@ -180,7 +218,7 @@
     "official": "https://event.culture.tw/mocweb/reg/NTMOFA/Detail.init.ctr?actId=60181",
     "rules": [
       {
-        "title": "「116年全國美術展」徵件簡章（PDF）",
+        "title": "「116年全國美術展」徵件簡章",
         "url": "https://event.culture.tw/userFiles/NTMOFA/DownloadFile/01/60181/01/60181_00_667353.pdf"
       }
     ],
@@ -188,15 +226,20 @@
   },
   "found_via": [
     {
+      "name": "event.culture.tw",
+      "url": "https://event.culture.tw/mocweb/reg/NTMOFA/Detail.init.ctr?actId=60181"
+    },
+    {
       "name": "獎金獵人 競賽平台",
       "url": "https://bhuntr.com/tw/competitions/zyfad23ohtwhmgkerk"
     }
   ],
   "verification": {
-    "last_verified": "2026-12-17",
+    "last_verified": "2026-12-18",
     "method": "dual",
     "unread": [
-      "「116年全國美術展」徵件簡章（PDF 附件）"
+      "授權書",
+      "切結書"
     ],
     "note": null,
     "readers": [
@@ -205,5 +248,5 @@
     ]
   },
   "first_seen": "2026-12-16",
-  "updated": "2026-12-16"
+  "updated": "2026-12-18"
 }

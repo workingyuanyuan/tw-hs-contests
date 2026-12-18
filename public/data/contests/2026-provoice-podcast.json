@@ -3,7 +3,7 @@
   "id": "2026-provoice-podcast",
   "title": "第七屆播客大賽：用我們的話 說愛的故事",
   "edition": "第七屆",
-  "summary": "15 歲以上學生及社會人士（兒童故事類不限年齡）1 至 4 人組隊或個人報名，繳交 10 至 15 分鐘原創播客音檔參與評選與網路票選。",
+  "summary": "15 歲以上學生或社會人士單人或組隊，以國語、台語或客語製播一集播客音檔參賽。",
   "organizers": [
     {
       "name": "好好聽文創",
@@ -28,8 +28,6 @@
   ],
   "eligibility": {
     "levels": [
-      "國小",
-      "國中",
       "高中",
       "高職",
       "五專",
@@ -43,16 +41,12 @@
     "nomination": "none",
     "team_min": 1,
     "team_max": 4,
-    "teacher": "none",
+    "teacher": "unknown",
     "basis": "quote",
     "evidence": [
       {
         "url": "https://www.provoice.tw/active/20261106/",
         "quote": "十五歲以上學生、社會人士，可單人或組隊參加（至多四人）。"
-      },
-      {
-        "url": "https://www.provoice.tw/active/20261106/",
-        "quote": "兒童故事類演出年齡不限。"
       },
       {
         "url": "https://www.provoice.tw/active/20261106/",
@@ -63,21 +57,21 @@
   "dates": [
     {
       "kind": "submission_deadline",
-      "label": "收件截止",
-      "date": "2026-12-25",
-      "time": "18:00",
-      "original": "2026/12/25 當天 18:00",
+      "label": "報名及作品收件截止",
+      "date": "2026-12-31",
+      "time": null,
+      "original": "2026/12/31 午夜 12:00",
       "basis": "quote",
       "evidence": [
         {
           "url": "https://www.provoice.tw/active/20261106/",
-          "quote": "2026/12/25 當天 18:00 關閉收件系統。"
+          "quote": "2026/12/31 午夜 12:00 關閉收件系統。"
         }
       ]
     },
     {
       "kind": "shortlist_announcement",
-      "label": "入圍公告",
+      "label": "公告入圍並開啟網路投票",
       "date": "2027-01-04",
       "time": "12:00",
       "original": "2027/1/4 中午 12:00",
@@ -119,7 +113,7 @@
     },
     {
       "kind": "other",
-      "label": "交流工作坊",
+      "label": "大師交流工作坊（參與競賽者，名額 40 人）",
       "date": "2027-01-16",
       "time": "10:30",
       "original": "2027/1/16（週六） 10:30 – 12:30",
@@ -134,8 +128,13 @@
   ],
   "deliverables": [
     {
-      "stage": "報名及投稿",
-      "what": "10–15 分鐘新製播國語、台語或客語播客音檔（mp3、wav 或 m4a 格式），並於開場說明參賽者姓名與節目主題；若有使用 AI 輔助工具須於報名時簡要說明使用方式",
+      "stage": "報名",
+      "what": "10–15 分鐘新製播作品音檔（mp3、wav 或 m4a），開場說明參賽者姓名與節目主題",
+      "how": "online"
+    },
+    {
+      "stage": "報名",
+      "what": "使用 AI 工具者簡要說明使用方式",
       "how": "online"
     }
   ],
@@ -160,20 +159,36 @@
     ]
   },
   "prizes": {
-    "text": "優勝獎金：第一名 1 名獎金兩萬元及利百代價值 1,000 元高級禮品、第二名 2 名各獎金一萬元及利百代價值 1,000 元高級禮品、第三名 3 名各獎金六千元及利百代價值 1,000 元高級禮品；網路票選獎金：第一名 1 名獎金三千元、第二名 1 名獎金兩千元、第三名 1 名獎金一千元，皆附利百代價值 1,000 元高級禮品；參賽獎：抽出 10 名獲價值 800 元禮品。",
+    "text": "評審優勝：第一名 1 名獎金兩萬元、第二名 2 名獎金一萬元、第三名 3 名獎金六千元；網路票選：第一名、第二名、第三名各 1 名，獎金三千元、兩千元、一千元；以上各名次均附利百代價值 1,000 元高級禮品。另從所有參賽者抽出 10 名，可獲價值 800 元禮品。",
     "basis": "quote",
     "evidence": [
       {
         "url": "https://www.provoice.tw/active/20261106/",
-        "quote": "優勝獎金\n第一名 1 名\n獎金兩萬元\n利百代價值 1,000 元高級禮品\n第二名 2 名\n獎金一萬元\n利百代價值 1,000 元高級禮品\n第三名 3 名\n獎金六千元\n利百代價值 1,000 元高級禮品"
+        "quote": "第一名 1 名\n獎金兩萬元\n利百代價值 1,000 元高級禮品"
       },
       {
         "url": "https://www.provoice.tw/active/20261106/",
-        "quote": "網路票選獎金\n第一名 1 名\n獎金三千元\n利百代價值 1,000 元高級禮品\n第二名 1 名\n獎金兩千元\n利百代價值 1,000 元高級禮品\n第三名 1 名\n獎金一千元\n利百代價值 1,000 元高級禮品"
+        "quote": "第二名 2 名\n獎金一萬元"
       },
       {
         "url": "https://www.provoice.tw/active/20261106/",
-        "quote": "參賽獎\n於所有參賽者中抽出 10 名，可獲禮品（價值 800 元）。"
+        "quote": "第三名 3 名\n獎金六千元"
+      },
+      {
+        "url": "https://www.provoice.tw/active/20261106/",
+        "quote": "第一名 1 名\n獎金三千元"
+      },
+      {
+        "url": "https://www.provoice.tw/active/20261106/",
+        "quote": "第二名 1 名\n獎金兩千元"
+      },
+      {
+        "url": "https://www.provoice.tw/active/20261106/",
+        "quote": "第三名 1 名\n獎金一千元"
+      },
+      {
+        "url": "https://www.provoice.tw/active/20261106/",
+        "quote": "於所有參賽者中抽出 10 名，可獲禮品（價值 800 元）。"
       }
     ]
   },
@@ -198,24 +213,26 @@
   },
   "found_via": [
     {
+      "name": "forms.gle",
+      "url": "https://forms.gle/GxrSV6giXn5ajfSB7"
+    },
+    {
       "name": "獎金獵人刊登頁",
       "url": "https://bhuntr.com/tw/competitions/n8e6v1df8ji0qfs493"
     }
   ],
   "verification": {
-    "last_verified": "2026-12-17",
+    "last_verified": "2026-12-18",
     "method": "dual",
-    "unread": [
-      "Google 報名表單"
-    ],
+    "unread": [],
     "note": null,
     "readers": [
-      "gemini-4-hydrogen-medium",
+      "claude-opus-5-5",
       "claude-opus-5-5"
     ]
   },
   "first_seen": "2026-11-20",
-  "updated": "2026-11-20",
+  "updated": "2026-12-18",
   "level": "verified",
   "url": "https://yuanaruru.com/tw-hs-contests/contests/2026-provoice-podcast/",
   "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2026-provoice-podcast.md"

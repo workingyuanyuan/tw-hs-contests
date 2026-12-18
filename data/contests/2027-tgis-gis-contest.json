@@ -1,0 +1,320 @@
+{
+  "schema": 1,
+  "id": "2027-tgis-gis-contest",
+  "title": "國土空間圖資GIS競賽",
+  "edition": "第 9 屆",
+  "summary": "高中職與大專學生 1 至 3 人在教師指導下，運用國土空間圖資與 GIS 完成主題地圖專題。",
+  "organizers": [
+    {
+      "name": "台灣地理資訊學會",
+      "role": "主辦"
+    },
+    {
+      "name": "內政部",
+      "role": "主辦"
+    },
+    {
+      "name": "國立臺灣大學地理環境資源學系",
+      "role": "協辦"
+    },
+    {
+      "name": "逢甲大學GIS中心",
+      "role": "協辦"
+    },
+    {
+      "name": "國立高雄師範大學地理學系",
+      "role": "協辦"
+    },
+    {
+      "name": "國立東華大學人文創新與社會實踐研究中心",
+      "role": "協辦"
+    },
+    {
+      "name": "互動國際數位股份有限公司",
+      "role": "協辦"
+    },
+    {
+      "name": "財團法人菊輝資訊科技文教基金會",
+      "role": "協辦"
+    }
+  ],
+  "categories": [
+    "社會人文",
+    "資訊與 AI"
+  ],
+  "eligibility": {
+    "levels": [
+      "高中",
+      "高職",
+      "大專"
+    ],
+    "division": "separate",
+    "regions": [
+      "全國"
+    ],
+    "nomination": "none",
+    "team_min": 1,
+    "team_max": 3,
+    "teacher": "required",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.giscontest.tw/%e5%a0%b1%e5%90%8d/",
+        "quote": "凡全國高中(職)、大專院校在學學生(不含碩博生)皆可單獨或同校組隊參賽。請至活動網站線上報名。"
+      },
+      {
+        "url": "https://www.giscontest.tw/%e5%a0%b1%e5%90%8d/",
+        "quote": "參賽學生不得跨隊參賽，並須在老師指導下參賽，高中(職)組指導老師必須為所屬學校老師，大專組指導老師可為所屬學校老師或碩博班生擔任。"
+      },
+      {
+        "url": "https://www.giscontest.tw/%e5%a0%b1%e5%90%8d/",
+        "quote": "每個參賽團隊至多3人，其中1人擔任隊長"
+      },
+      {
+        "url": "https://www.giscontest.tw/%e5%a0%b1%e5%90%8d/",
+        "quote": "高中(職)組 ，優等 3名，頒發獎狀及獎金"
+      },
+      {
+        "url": "https://www.giscontest.tw/%e5%a0%b1%e5%90%8d/",
+        "quote": "大專組，優等 3名，頒發獎狀及獎金"
+      }
+    ]
+  },
+  "dates": [
+    {
+      "kind": "registration_deadline",
+      "label": "線上報名截止",
+      "date": "2027-01-25",
+      "time": null,
+      "original": "116年1月25日(一)",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.giscontest.tw/",
+          "quote": "競賽線上報名截止日：116年1月25日(一)"
+        },
+        {
+          "url": "https://drive.google.com/file/d/1fmWJVuvBq4sKjg1u4wYOLvpC-DBxlD0K/view?usp=sharing",
+          "quote": "線上報名截止日：116/01/25(一)"
+        }
+      ]
+    },
+    {
+      "kind": "submission_deadline",
+      "label": "專題報告及實作影片繳交截止",
+      "date": "2027-03-15",
+      "time": null,
+      "original": "116年3月15日(一)",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.giscontest.tw/",
+          "quote": "專題報告及影片繳交截止日：116年3月15日(一)"
+        }
+      ]
+    },
+    {
+      "kind": "shortlist_announcement",
+      "label": "成果簡報決選名單公告",
+      "date": "2027-04-16",
+      "time": null,
+      "original": "116年4月16日(五)",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.giscontest.tw/",
+          "quote": "大專組/高中(職)組成果簡報決選名單公告：116年4月16日(五)"
+        }
+      ]
+    },
+    {
+      "kind": "final_event",
+      "label": "成果簡報決選發表",
+      "date": "2027-05-21",
+      "time": null,
+      "original": "116年5月21日(五)",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.giscontest.tw/",
+          "quote": "大專組/高中(職)組成果簡報決選發表日：116年5月21日(五)"
+        }
+      ]
+    },
+    {
+      "kind": "result_announcement",
+      "label": "獲獎名單公告",
+      "date": "2027-06-04",
+      "time": null,
+      "original": "116年6月4日(六)",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.giscontest.tw/",
+          "quote": "競賽獲獎名單公告：116年6月4日(六)"
+        },
+        {
+          "url": "https://drive.google.com/file/d/1fmWJVuvBq4sKjg1u4wYOLvpC-DBxlD0K/view?usp=sharing",
+          "quote": "競賽獲獎名單公告：116年6月4日(五)"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "頒獎（台灣地理資訊學會年會暨學術研討會）",
+      "date": "2027-07-08",
+      "time": null,
+      "original": "116年7月8日",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.giscontest.tw/",
+          "quote": "競賽頒獎：202˙7年台灣地理資訊學會年會暨學術研討會 (116年7月8日)。"
+        }
+      ]
+    }
+  ],
+  "deliverables": [
+    {
+      "stage": "第一階段初選",
+      "what": "專題報告全文，含專題主題、繪製過程文字說明及 GIS 軟體繪製的地圖，含封面不超過 10 頁",
+      "how": "unknown"
+    },
+    {
+      "stage": "第一階段初選",
+      "what": "實作影片，片長不超過 3 分鐘，上傳 YouTube 後將網址填入報名系統",
+      "how": "online"
+    },
+    {
+      "stage": "第二階段簡報決選（初選總分前 10 名）",
+      "what": "成果簡報發表",
+      "how": "unknown"
+    },
+    {
+      "stage": "特別獎參選（ArcGIS 特別獎或 Life4D 創新應用獎擇一）",
+      "what": "說明所用工具及主要應用成果，附操作畫面或成果連結",
+      "how": "unknown"
+    }
+  ],
+  "attendance": {
+    "value": "finalists",
+    "where": null,
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.giscontest.tw/%e5%a0%b1%e5%90%8d/",
+        "quote": "第一階段初選為作品成果交付審查，第二階段為簡報決選。"
+      },
+      {
+        "url": "https://www.giscontest.tw/%e5%a0%b1%e5%90%8d/",
+        "quote": "以第一階段評選總分數前10名之作品入圍第二階段簡報決選作業。"
+      }
+    ]
+  },
+  "fee": {
+    "value": "none",
+    "amount": null,
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://www.giscontest.tw/"
+      },
+      {
+        "url": "https://www.giscontest.tw/%e5%a0%b1%e5%90%8d/"
+      },
+      {
+        "url": "https://www.giscontest.tw/%e7%ab%b6%e8%b3%bd%e7%89%b9%e5%88%a5%e7%8d%8e/"
+      },
+      {
+        "url": "https://drive.google.com/file/d/1fmWJVuvBq4sKjg1u4wYOLvpC-DBxlD0K/view?usp=sharing"
+      }
+    ]
+  },
+  "prizes": {
+    "text": "高中（職）組與大專組分別評選。高中（職）組優等 3 名獎金 2 萬、1.2 萬、8 千元，大專組優等 3 名獎金 3 萬、2 萬、1 萬元；兩組佳作數名各 3,000 元，皆附獎狀。另設 ArcGIS 特別獎（兩組各 1 名，獎狀及 10,000 元）與菊輝基金會 Life4D 創新應用獎（高中（職）組總獎金 4 萬元、大專組 6 萬元），團隊擇一參選。得獎隊伍指導教師獲感謝狀。",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.giscontest.tw/%e5%a0%b1%e5%90%8d/",
+        "quote": "2萬、1.2萬、8千"
+      },
+      {
+        "url": "https://www.giscontest.tw/%e5%a0%b1%e5%90%8d/",
+        "quote": "3萬、2萬、1萬"
+      },
+      {
+        "url": "https://www.giscontest.tw/%e5%a0%b1%e5%90%8d/",
+        "quote": "高中(職)組 ，佳作數名，頒發獎狀及獎金"
+      },
+      {
+        "url": "https://www.giscontest.tw/%e5%a0%b1%e5%90%8d/",
+        "quote": "以上各獎項名額及金額，得由評審小組視競賽情形酌予調整(名額增減，必要時得從缺)。"
+      },
+      {
+        "url": "https://www.giscontest.tw/%e5%a0%b1%e5%90%8d/",
+        "quote": "得獎隊伍指導教師，頒發感謝狀乙紙。"
+      },
+      {
+        "url": "https://www.giscontest.tw/%e7%ab%b6%e8%b3%bd%e7%89%b9%e5%88%a5%e7%8d%8e/",
+        "quote": "參賽團隊得依其作品所運用之技術及應用成果，擇一報名參加特別獎評選，不得同時參選兩項特別獎。"
+      },
+      {
+        "url": "https://www.giscontest.tw/%e7%ab%b6%e8%b3%bd%e7%89%b9%e5%88%a5%e7%8d%8e/",
+        "quote": "2. 獎勵名額及獎金：高中（職）組及大專組各評選1名，每隊頒發獎狀及獎金新臺幣10,000元。"
+      },
+      {
+        "url": "https://www.giscontest.tw/%e7%ab%b6%e8%b3%bd%e7%89%b9%e5%88%a5%e7%8d%8e/",
+        "quote": "2. 獎勵名額及獎金：高中（職）組 總獎金新臺幣 4 萬，大專組總獎金新臺幣6 萬"
+      }
+    ]
+  },
+  "ai_policy": {
+    "value": "allowed",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.giscontest.tw/%e5%a0%b1%e5%90%8d/",
+        "quote": "能否結合不同領域的知識、資料與技術，例如人工智慧（AI）、遙測、環境科學及人文社會等，提出新的分析視角或跨域應用模式。"
+      }
+    ]
+  },
+  "links": {
+    "official": "https://www.giscontest.tw/",
+    "rules": [
+      {
+        "title": "報名資訊（參賽資格、作品格式、獎項、評分）",
+        "url": "https://www.giscontest.tw/%e5%a0%b1%e5%90%8d/"
+      },
+      {
+        "title": "競賽特別獎",
+        "url": "https://www.giscontest.tw/%e7%ab%b6%e8%b3%bd%e7%89%b9%e5%88%a5%e7%8d%8e/"
+      },
+      {
+        "title": "競賽海報（PDF）",
+        "url": "https://drive.google.com/file/d/1fmWJVuvBq4sKjg1u4wYOLvpC-DBxlD0K/view?usp=sharing"
+      }
+    ],
+    "registration": "https://register.giscontest.tw/"
+  },
+  "found_via": [
+    {
+      "name": "斗六高中 營隊研習競賽",
+      "url": "https://www.tlsh.ylc.edu.tw/2026/12/17/70172/"
+    }
+  ],
+  "verification": {
+    "last_verified": "2026-12-18",
+    "method": "dual",
+    "unread": [
+      "海報所列「GIS競賽簡章」（僅有 QR code）"
+    ],
+    "note": null,
+    "readers": [
+      "claude-opus-5-5",
+      "claude-opus-5-5"
+    ]
+  },
+  "first_seen": "2026-12-18",
+  "updated": "2026-12-18",
+  "conflict": "官網首頁列合作單位為內政部地政司、內政部國土測繪中心、農業部林業及自然保育署航測及遙測分署，競賽海報列合辦單位為內政部、內政部國土測繪中心、內政部國土管理署、中央研究院地理資訊科學研究專題中心。獲獎名單公告日 116 年 6 月 4 日，官網首頁註星期六，海報註星期五。"
+}

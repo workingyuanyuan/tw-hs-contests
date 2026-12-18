@@ -3,7 +3,7 @@
   "id": "2026-chithink-stock-simulation",
   "title": "2026年Chithink App台股模擬交易大賽",
   "edition": "2026",
-  "summary": "參賽者以 Chithink App 的模擬帳戶交易台股，依模擬帳戶總價值排名。",
+  "summary": "不限年齡大眾在 Chithink App 以一億元模擬資金交易台股，依模擬帳戶總價值排名。",
   "organizers": [
     {
       "name": "Cornsoft",
@@ -36,10 +36,6 @@
       {
         "url": "https://cornsoft.us/race.html",
         "quote": "不限年齡大眾皆可參加。"
-      },
-      {
-        "url": "https://bhuntr.com/tw/competitions/4ugkw290tz3ojyw21w",
-        "quote": "參賽資格不限年齡大眾皆可參加（限台灣地區）。"
       },
       {
         "url": "https://cornsoft.us/race.html",
@@ -80,12 +76,12 @@
   "deliverables": [
     {
       "stage": "報名",
-      "what": "下載 Chithink App 註冊帳號，並在個人資料填入地址與手機號碼",
+      "what": "下載 Chithink App 註冊帳號，並在個人資料填寫地址與手機號碼",
       "how": "online"
     },
     {
       "stage": "比賽期間",
-      "what": "以初始資金一億元的模擬帳戶在 09:10–13:30 買賣股票，不得使用融資、融券、期貨、權證，不收手續費及證交稅",
+      "what": "在 App 模擬帳戶買賣股票（交易時間 09:10~13:30，不可融資融券、期貨、權證，賣出須 T+1 之後）",
       "how": "online"
     }
   ],
@@ -96,9 +92,6 @@
     "evidence": [
       {
         "url": "https://cornsoft.us/race.html"
-      },
-      {
-        "url": "https://bhuntr.com/tw/competitions/4ugkw290tz3ojyw21w"
       }
     ]
   },
@@ -109,9 +102,6 @@
     "evidence": [
       {
         "url": "https://cornsoft.us/race.html"
-      },
-      {
-        "url": "https://bhuntr.com/tw/competitions/4ugkw290tz3ojyw21w"
       }
     ]
   },
@@ -135,9 +125,6 @@
     "evidence": [
       {
         "url": "https://cornsoft.us/race.html"
-      },
-      {
-        "url": "https://bhuntr.com/tw/competitions/4ugkw290tz3ojyw21w"
       }
     ]
   },
@@ -148,6 +135,10 @@
   },
   "found_via": [
     {
+      "name": "cornsoft.us",
+      "url": "https://cornsoft.us/"
+    },
+    {
       "name": "獎金獵人 競賽平台",
       "url": "https://bhuntr.com/tw/competitions/4ugkw290tz3ojyw21w"
     },
@@ -157,7 +148,7 @@
     }
   ],
   "verification": {
-    "last_verified": "2026-12-17",
+    "last_verified": "2026-12-18",
     "method": "dual",
     "unread": [],
     "note": null,
@@ -167,8 +158,8 @@
     ]
   },
   "first_seen": "2026-11-24",
-  "updated": "2026-12-01",
-  "conflict": "大賽說明頁（cornsoft.us/race.html）寫第一名至第十名皆可向大會申請獎狀，僅限付費會員；獎金獵人刊登頁 4ugkw290tz3ojyw21w 寫第一至三名可申請獎狀、第四至十名無法申請獎狀，刊登頁 98vnlc249q4ydbbtom 寫第一至三名可申請獎狀、第四至十名限付費會員。",
+  "updated": "2026-12-18",
+  "conflict": "cornsoft.us 首頁寫比賽時間 2026.9.1~2026.10.31，獎金獵人的兩則 2026 年刊登則寫徵件期間到 2026-12-31（一則 13:30，一則 17:00）。獎狀方面，大賽說明頁寫第一至第十名可申請獎狀且僅限付費會員，獎金獵人一則寫前三名可申請、第四至十名限付費會員，另一則寫第四至十名不能申請獎狀。",
   "level": "unverified",
   "url": null,
   "markdown": null

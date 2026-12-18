@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "id": "2027-ai-koshien-taiwan-japan",
-  "title": "日台高校AI甲子園工作坊暨預賽",
+  "title": "日台高校AI甲子園",
   "edition": "2027",
-  "summary": "全國高中職 1 至 3 人隊伍參加賽前工作坊後，以 AI 影像辨識題目競賽排名。",
+  "summary": "高中職學生 1 至 3 人一隊，依日方公告的題目實作 AI 影像辨識，以成績排序競賽。",
   "organizers": [
     {
-      "name": "靜宜大學",
+      "name": "靜宜大學資訊學院",
       "role": "主辦"
     }
   ],
@@ -59,15 +59,37 @@
     },
     {
       "kind": "other",
-      "label": "賽前培訓工作坊（臺灣區模擬賽），1月25日起",
-      "date": "2027-01-26",
-      "time": null,
+      "label": "賽前培訓工作坊（臺灣區模擬賽）第一天",
+      "date": "2027-01-25",
+      "time": "10:00",
       "original": "2027年1月25日（一）至 1月26日（二）",
       "basis": "quote",
       "evidence": [
         {
           "url": "https://bhuntr.com/tw/competitions/bqy0suckihje1rlqbx",
           "quote": "賽前培訓工作坊（臺灣區模擬賽）：2027年1月25日（一）至 1月26日（二）"
+        },
+        {
+          "url": "https://bhuntr.com/tw/competitions/bqy0suckihje1rlqbx",
+          "quote": "時間：10:00-12:00"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "賽前培訓工作坊（臺灣區模擬賽）第二天",
+      "date": "2027-01-26",
+      "time": "10:00",
+      "original": "2027年1月25日（一）至 1月26日（二）",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://bhuntr.com/tw/competitions/bqy0suckihje1rlqbx",
+          "quote": "賽前培訓工作坊（臺灣區模擬賽）：2027年1月25日（一）至 1月26日（二）"
+        },
+        {
+          "url": "https://bhuntr.com/tw/competitions/bqy0suckihje1rlqbx",
+          "quote": "時間：10:00-12:00"
         }
       ]
     },
@@ -87,15 +109,15 @@
     },
     {
       "kind": "final_event",
-      "label": "日台高校聯合決賽，2月27日起",
-      "date": "2027-02-28",
+      "label": "日台高校聯合決賽（至 2 月 28 日）",
+      "date": "2027-02-27",
       "time": null,
       "original": "2027年2月27日（六）至 2月28日（日）",
       "basis": "quote",
       "evidence": [
         {
           "url": "https://bhuntr.com/tw/competitions/bqy0suckihje1rlqbx",
-          "quote": "日台高校聯合決賽：2027年2月27日（六）至 2月28日（日）"
+          "quote": "日台高校聯合決賽：2027年2月27日（六）至 2月28日（日）（詳細賽程將於預賽遴選後公告）"
         }
       ]
     }
@@ -103,28 +125,28 @@
   "deliverables": [
     {
       "stage": "報名",
-      "what": "參賽隊伍與指導教師填寫表單",
+      "what": "參賽團隊（含指導教師）填寫報名表單",
       "how": "online"
     },
     {
       "stage": "賽前培訓工作坊（臺灣區模擬賽）",
-      "what": "到靜宜大學電腦教室或線上參加，實作日方公告的比賽題目",
-      "how": "online"
+      "what": "全隊參加培訓，依日方公告的比賽題目實作；實體與線上同步進行",
+      "how": "unknown"
     },
     {
       "stage": "臺灣區排名賽（預賽）",
-      "what": "AI 影像辨識競賽，依成績排序選出決賽隊伍",
+      "what": "線上參賽，依成績排序，每校最多 2 隊、共取 20 隊進決賽",
       "how": "online"
     },
     {
-      "stage": "日台高校聯合決賽（20 隊）",
-      "what": "在高中職電腦教室以 Zoom 連線比賽，指導老師全程陪同",
+      "stage": "日台高校聯合決賽",
+      "what": "在高中職端電腦教室以 Zoom 線上參賽，指導老師全程陪同",
       "how": "online"
     }
   ],
   "attendance": {
     "value": "all",
-    "where": "工作坊於靜宜大學主顧樓316電腦教室與線上同步進行；預賽、決賽線上進行",
+    "where": "賽前培訓工作坊：靜宜大學主顧樓316電腦教室（暫訂）或線上同步參加",
     "basis": "quote",
     "evidence": [
       {
@@ -133,22 +155,22 @@
       },
       {
         "url": "https://bhuntr.com/tw/competitions/bqy0suckihje1rlqbx",
-        "quote": "實體地點為靜宜大學主顧樓316電腦教室（暫訂，工坊前請詳閱行前通知）"
-      },
-      {
-        "url": "https://bhuntr.com/tw/competitions/bqy0suckihje1rlqbx",
-        "quote": "競賽日（2/27、2/28）選手可於高中職端電腦教室線上進行。"
+        "quote": "地點：採實體、線上同步進行。實體地點為靜宜大學主顧樓316電腦教室（暫訂，工坊前請詳閱行前通知）；線上需自備電腦及可拍攝到全體組員的視訊鏡頭。"
       }
     ]
   },
   "fee": {
     "value": "unknown",
     "amount": null,
-    "basis": "unread",
-    "evidence": []
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://bhuntr.com/tw/competitions/bqy0suckihje1rlqbx"
+      }
+    ]
   },
   "prizes": {
-    "text": "獲獎隊伍視所屬高中學校經費支持，可安排山形縣參訪。",
+    "text": "2027 年獲獎隊伍視所屬高中學校經費支持，可安排山形縣參訪。",
     "basis": "quote",
     "evidence": [
       {
@@ -159,8 +181,12 @@
   },
   "ai_policy": {
     "value": "unknown",
-    "basis": "unread",
-    "evidence": []
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://bhuntr.com/tw/competitions/bqy0suckihje1rlqbx"
+      }
+    ]
   },
   "links": {
     "official": null,
@@ -169,12 +195,16 @@
   },
   "found_via": [
     {
+      "name": "docs.google.com",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSeInJbYm-DTqWbbCfXobA2jOHSaUZ-3Q_FHDVBqOrMC4MMDjg/viewform"
+    },
+    {
       "name": "獎金獵人 競賽平台",
       "url": "https://bhuntr.com/tw/competitions/bqy0suckihje1rlqbx"
     }
   ],
   "verification": {
-    "last_verified": "2026-12-17",
+    "last_verified": "2026-12-18",
     "method": "dual",
     "unread": [],
     "note": null,
@@ -184,7 +214,7 @@
     ]
   },
   "first_seen": "2026-12-16",
-  "updated": "2026-12-16",
+  "updated": "2026-12-18",
   "level": "verified",
   "url": "https://yuanaruru.com/tw-hs-contests/contests/2027-ai-koshien-taiwan-japan/",
   "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2027-ai-koshien-taiwan-japan.md"

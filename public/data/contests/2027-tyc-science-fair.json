@@ -3,7 +3,7 @@
   "id": "2027-tyc-science-fair",
   "title": "桃園市第67屆中小學科學展覽會",
   "edition": "第 67 屆",
-  "summary": "桃園市國小至高中職學生個人或組隊完成科學研究作品，分組分科參展評比。",
+  "summary": "桃園市國小至高中職學生進行科學研究，以研究作品依組別與科別參展，由評審評定名次。",
   "organizers": [
     {
       "name": "桃園市政府教育局",
@@ -36,7 +36,7 @@
       "桃園市"
     ],
     "nomination": "school",
-    "team_min": null,
+    "team_min": 1,
     "team_max": 3,
     "teacher": "required",
     "basis": "quote",
@@ -44,6 +44,10 @@
       {
         "url": "https://www.sssh.tyc.edu.tw/view-doc/8/桃市第67屆中小學科展-實施計畫.pdf",
         "quote": "高級中等學校、五專前三年學生且未滿二十歲之學生或相當年級之高級中等以下教育階段非學校型態實驗教育學生參加。"
+      },
+      {
+        "url": "https://www.sssh.tyc.edu.tw/view-doc/8/桃市第67屆中小學科展-實施計畫.pdf",
+        "quote": "國民小學四、五、六年級且未滿十五歲之學生或相當年級之高級中等以下教育階段非學校型態實驗教育學生參加。"
       },
       {
         "url": "https://www.sssh.tyc.edu.tw/view-doc/8/桃市第67屆中小學科展-實施計畫.pdf",
@@ -55,50 +59,36 @@
       },
       {
         "url": "https://www.sssh.tyc.edu.tw/view-doc/8/桃市第67屆中小學科展-實施計畫.pdf",
-        "quote": "參展作品之指導教師至少一位為第一作者同校教師或實驗教育教學者"
+        "quote": "參展作品之指導教師應以1 至2 名為限"
       }
     ]
   },
   "dates": [
     {
-      "kind": "other",
-      "label": "研究對象涉及人類之作品由學校函報檢核",
-      "date": "2026-09-18",
-      "time": null,
-      "original": "115 年9 月18 日前",
-      "basis": "quote",
-      "evidence": [
-        {
-          "url": "https://www.sssh.tyc.edu.tw/view-doc/8/桃市第67屆中小學科展-實施計畫.pdf",
-          "quote": "依教育局規定時程(115 年9 月18 日前)函報辦理檢核"
-        }
-      ]
-    },
-    {
       "kind": "registration_deadline",
-      "label": "國中小組初賽線上報名及上傳資料截止",
+      "label": "國中小組初賽線上報名截止",
       "date": "2027-02-26",
       "time": null,
-      "original": "116 年2 月26 日",
+      "original": "116 年2 月26 日(星期五)",
       "basis": "quote",
       "evidence": [
         {
           "url": "https://www.sssh.tyc.edu.tw/view-doc/8/桃市第67屆中小學科展-實施計畫.pdf",
-          "quote": "時間：116 年2 月11 日(星期四)至116 年2 月26 日(星期五)。"
+          "quote": "時間：116 年2 月11 日(星期四)至116 年2 月26 日(星期五)。逾時系統關閉，不再受理收件。"
         }
       ]
     },
     {
       "kind": "other",
-      "label": "國中小組資料補正截止",
+      "label": "國中小組報名資料補件截止",
       "date": "2027-03-04",
       "time": "17:00",
-      "original": "116年3月4日(星期四)下午5時前",
+      "original": "116 年3 月4 日(星期四)下午5時",
       "basis": "quote",
       "evidence": [
         {
-          "url": "https://www.sssh.tyc.edu.tw/news/%e8%bd%89%e7%9f%a5%ef%bc%9a%e6%aa%a2%e9%80%81%e6%a1%83%e5%9c%92%e5%b8%82%e3%80%8c%e7%ac%ac67%e5%b1%86%e4%b8%ad%e5%b0%8f%e5%ad%b8%e7%a7%91%e5%ad%b8%e5%b1%95%e8%a6%bd%e6%9c%83%e5%af%a6%e6%96%bd%e8%a8%88/",
-          "quote": "２、資料補正截止日：116年3月4日(星期四)下午5時前；截止時間前未完成補件者，視同未完成報名。"
+          "url": "https://www.sssh.tyc.edu.tw/view-doc/8/桃市第67屆中小學科展-實施計畫.pdf",
+          "quote": "經檢核須補件之作品，需於116 年3 月4 日(星期四)下午5時前完成補件，逾期未完成補件者，視同未完成報名。"
         }
       ]
     },
@@ -107,26 +97,16 @@
       "label": "高中組校內科展辦畢及決賽線上報名截止",
       "date": "2027-03-11",
       "time": null,
-      "original": "116年3月11日（星期四）之前",
-      "basis": "quote",
-      "evidence": [
-        {
-          "url": "https://www.sssh.tyc.edu.tw/news/%e8%bd%89%e7%9f%a5%ef%bc%9a%e6%aa%a2%e9%80%81%e6%a1%83%e5%9c%92%e5%b8%82%e3%80%8c%e7%ac%ac67%e5%b1%86%e4%b8%ad%e5%b0%8f%e5%ad%b8%e7%a7%91%e5%ad%b8%e5%b1%95%e8%a6%bd%e6%9c%83%e5%af%a6%e6%96%bd%e8%a8%88/",
-          "quote": "１、決賽報名：採線上報名，校內科學展覽應於116年3月11日（星期四）之前辦畢，並完成報名。"
-        }
-      ]
-    },
-    {
-      "kind": "other",
-      "label": "國中小組初賽線上審查結束",
-      "date": "2027-03-19",
-      "time": null,
-      "original": "116 年3 月19 日",
+      "original": "116 年3 月11 日(星期四)前",
       "basis": "quote",
       "evidence": [
         {
           "url": "https://www.sssh.tyc.edu.tw/view-doc/8/桃市第67屆中小學科展-實施計畫.pdf",
-          "quote": "(四)線上審查：116 年3 月8 日(星期一)至116 年3 月19 日(星期五)。"
+          "quote": "116 年3 月11 日(星期四)前務必線上填報下列兩項資料："
+        },
+        {
+          "url": "https://www.sssh.tyc.edu.tw/view-doc/8/桃市第67屆中小學科展-實施計畫.pdf",
+          "quote": "高中組校內科學展覽應於116 年3 月11 日(星期四)之前舉辦完畢。"
         }
       ]
     },
@@ -135,7 +115,7 @@
       "label": "國中小組初賽成績公告",
       "date": "2027-03-22",
       "time": null,
-      "original": "116 年3 月22 日(星期一)上午12 時前",
+      "original": "116 年3 月22 日(星期一)",
       "basis": "quote",
       "evidence": [
         {
@@ -145,39 +125,25 @@
       ]
     },
     {
-      "kind": "other",
-      "label": "國中小組入選學校填報作品送展清冊截止",
-      "date": "2027-03-23",
+      "kind": "submission_deadline",
+      "label": "決賽作品說明書及核章、簽名報名表件上傳截止（高中組及國中小組）",
+      "date": "2027-03-25",
       "time": null,
-      "original": "3 月23 日(星期二)",
+      "original": "116 年3 月25 日(星期四)前",
       "basis": "quote",
       "evidence": [
         {
           "url": "https://www.sssh.tyc.edu.tw/view-doc/8/桃市第67屆中小學科展-實施計畫.pdf",
-          "quote": "116 年3 月22 日(星期一)中午12:00 ~ 3 月23 日(星期二)，初賽作品"
+          "quote": "時間：116 年3 月25 日(星期四)前上傳完成。"
         }
       ]
     },
     {
       "kind": "submission_deadline",
-      "label": "上傳決賽報名表件截止",
-      "date": "2027-03-25",
-      "time": null,
-      "original": "116年3月25日(星期四)前",
-      "basis": "quote",
-      "evidence": [
-        {
-          "url": "https://www.sssh.tyc.edu.tw/news/%e8%bd%89%e7%9f%a5%ef%bc%9a%e6%aa%a2%e9%80%81%e6%a1%83%e5%9c%92%e5%b8%82%e3%80%8c%e7%ac%ac67%e5%b1%86%e4%b8%ad%e5%b0%8f%e5%ad%b8%e7%a7%91%e5%ad%b8%e5%b1%95%e8%a6%bd%e6%9c%83%e5%af%a6%e6%96%bd%e8%a8%88/",
-          "quote": "５、上傳決賽報名表件：116年3月25日(星期四)前。"
-        }
-      ]
-    },
-    {
-      "kind": "submission_deadline",
-      "label": "非學校型態實驗教育無學籍學生及外國僑民學校學生紙本送件截止",
+      "label": "高級中等教育階段非學校型態實驗教育學生無學籍者及外國僑民學校學生紙本送件截止",
       "date": "2027-03-25",
       "time": "16:00",
-      "original": "116 年3 月25 日(星期四)下午4 時截止",
+      "original": "116 年3 月25 日(星期四)下午4 時",
       "basis": "quote",
       "evidence": [
         {
@@ -191,32 +157,18 @@
       "label": "決賽報名表件補件截止",
       "date": "2027-03-31",
       "time": "17:00",
-      "original": "116 年3 月31 日(星期三)下午5 時前",
+      "original": "116 年3 月31 日(星期三)下午5 時",
       "basis": "quote",
       "evidence": [
         {
           "url": "https://www.sssh.tyc.edu.tw/view-doc/8/桃市第67屆中小學科展-實施計畫.pdf",
-          "quote": "待補件的學校須在116 年3 月31 日(星期三)下午5 時前完成補件"
+          "quote": "待補件的學校須在116 年3 月31 日(星期三)下午5 時前完成補件，截止時間前未完成補件者，視同未完成報名。"
         }
       ]
     },
     {
       "kind": "other",
-      "label": "決賽作品說明板領取",
-      "date": "2027-04-02",
-      "time": "09:00",
-      "original": "116 年4 月2 日(星期五)",
-      "basis": "quote",
-      "evidence": [
-        {
-          "url": "https://www.sssh.tyc.edu.tw/view-doc/8/桃市第67屆中小學科展-實施計畫.pdf",
-          "quote": "決賽作品說明板領取時間116 年4 月2 日(星期五)，由武陵高中統一"
-        }
-      ]
-    },
-    {
-      "kind": "other",
-      "label": "海報張貼與佈展",
+      "label": "決賽海報張貼與佈展",
       "date": "2027-04-14",
       "time": "08:30",
       "original": "116 年4 月14 日(星期三) 08:30～16:00",
@@ -244,20 +196,6 @@
     },
     {
       "kind": "other",
-      "label": "作品領回",
-      "date": "2027-04-21",
-      "time": "08:30",
-      "original": "116 年4 月21 日(星期三) 08：30~16：00",
-      "basis": "quote",
-      "evidence": [
-        {
-          "url": "https://www.sssh.tyc.edu.tw/view-doc/8/桃市第67屆中小學科展-實施計畫.pdf",
-          "quote": "1、時間：116 年4 月21 日(星期三) 08：30~16：00。"
-        }
-      ]
-    },
-    {
-      "kind": "other",
       "label": "頒獎典禮（暫定）",
       "date": "2027-05-22",
       "time": "09:20",
@@ -273,39 +211,34 @@
   ],
   "deliverables": [
     {
+      "stage": "高中組校內初賽",
+      "what": "各校自行辦理校內科展，遴選作品參加全市決賽",
+      "how": "unknown"
+    },
+    {
       "stage": "國中小組初賽",
-      "what": "作品說明書（含封面及內文，30 頁內，Word 及 PDF 檔）、300 字內作品摘要，以及作品送展表、著作權授權同意書等核章或簽名表件",
+      "what": "作品說明書（封面及內文，word 與 pdf 檔）、300 字內摘要及送展表等表件，線上審查",
       "how": "online"
     },
     {
-      "stage": "高中組決賽報名",
-      "what": "學校填報作品件數統計表與作品送展清冊",
+      "stage": "決賽報名",
+      "what": "作品說明書（30 頁內，word 與 pdf 檔）、300 字內摘要、送展清冊、送展表、著作權授權及個人資料使用同意書等",
       "how": "online"
-    },
-    {
-      "stage": "決賽報名表件",
-      "what": "作品說明書、作品送展表、同意書、安全審查自我檢覈表與安全規則檢核切結書等掃描檔",
-      "how": "online"
-    },
-    {
-      "stage": "決賽報名表件（無學籍學生及外國僑民學校學生）",
-      "what": "紙本報名表件及作品說明書電子檔隨身碟",
-      "how": "mail"
     },
     {
       "stage": "決賽",
-      "what": "張貼作品說明板海報佈展，評審日到場說明作品並攜研究日誌或原始紀錄本",
+      "what": "作品說明板海報佈展，攜研究日誌或原始紀錄本，作者到場向評審說明並答詢",
       "how": "onsite"
     }
   ],
   "attendance": {
     "value": "finalists",
-    "where": "桃園市立武陵高級中等學校",
+    "where": "桃園市立武陵高級中等學校（高中組在活動中心）",
     "basis": "quote",
     "evidence": [
       {
         "url": "https://www.sssh.tyc.edu.tw/view-doc/8/桃市第67屆中小學科展-實施計畫.pdf",
-        "quote": "作者必須於決賽評審日到場說明並回答評審委員提問，無故不到之作者予以除名。"
+        "quote": "入選參加全市科學展覽會決賽及全國科學展覽會之作品，作者必須於決賽評審日到場說明並回答評審委員提問，無故不到之作者予以除名。"
       },
       {
         "url": "https://www.sssh.tyc.edu.tw/view-doc/8/桃市第67屆中小學科展-實施計畫.pdf",
@@ -320,14 +253,11 @@
     "evidence": [
       {
         "url": "https://www.sssh.tyc.edu.tw/view-doc/8/桃市第67屆中小學科展-實施計畫.pdf"
-      },
-      {
-        "url": "https://www.sssh.tyc.edu.tw/news/%e8%bd%89%e7%9f%a5%ef%bc%9a%e6%aa%a2%e9%80%81%e6%a1%83%e5%9c%92%e5%b8%82%e3%80%8c%e7%ac%ac67%e5%b1%86%e4%b8%ad%e5%b0%8f%e5%ad%b8%e7%a7%91%e5%ad%b8%e5%b1%95%e8%a6%bd%e6%9c%83%e5%af%a6%e6%96%bd%e8%a8%88/"
       }
     ]
   },
   "prizes": {
-    "text": "每組每科錄取第一名、第二名、第三名及佳作若干件，作者各得獎狀；第一名每件作品 6000 元、第二名 3500 元、第三名 1800 元等值禮券。指導教師另有獎狀、敘獎與禮券，並設學校團體獎。",
+    "text": "每組每科錄取第一名、第二名、第三名及佳作若干件，作者各得獎狀；第一名每件作品 6000 元等值禮券、第二名 3500 元、第三名 1800 元。各組另取積分最高的三校頒發學校團體獎獎盃。",
     "basis": "quote",
     "evidence": [
       {
@@ -348,7 +278,11 @@
       },
       {
         "url": "https://www.sssh.tyc.edu.tw/view-doc/8/桃市第67屆中小學科展-實施計畫.pdf",
-        "quote": "(一)分國小、國中、高級中等學校組，每組取積分最高之學校三所，分列第一、"
+        "quote": "(四)佳作作品之作者分別核發獎狀乙張。"
+      },
+      {
+        "url": "https://www.sssh.tyc.edu.tw/view-doc/8/桃市第67屆中小學科展-實施計畫.pdf",
+        "quote": "分國小、國中、高級中等學校組，每組取積分最高之學校三所，分列第一、二、三名，頒發獎盃以資獎勵。"
       }
     ]
   },
@@ -358,30 +292,31 @@
     "evidence": [
       {
         "url": "https://www.sssh.tyc.edu.tw/view-doc/8/桃市第67屆中小學科展-實施計畫.pdf"
-      },
-      {
-        "url": "https://www.sssh.tyc.edu.tw/news/%e8%bd%89%e7%9f%a5%ef%bc%9a%e6%aa%a2%e9%80%81%e6%a1%83%e5%9c%92%e5%b8%82%e3%80%8c%e7%ac%ac67%e5%b1%86%e4%b8%ad%e5%b0%8f%e5%ad%b8%e7%a7%91%e5%ad%b8%e5%b1%95%e8%a6%bd%e6%9c%83%e5%af%a6%e6%96%bd%e8%a8%88/"
       }
     ]
   },
   "links": {
-    "official": "https://science.tyc.edu.tw",
+    "official": "https://science.tyc.edu.tw/",
     "rules": [
       {
-        "title": "桃市第67屆中小學科展實施計畫（PDF）",
+        "title": "桃園市第67屆中小學科學展覽會實施計畫（PDF）",
         "url": "https://www.sssh.tyc.edu.tw/view-doc/8/桃市第67屆中小學科展-實施計畫.pdf"
       }
     ],
-    "registration": "https://science.tyc.edu.tw"
+    "registration": "https://science-registration.tyc.edu.tw/"
   },
   "found_via": [
+    {
+      "name": "science.tyc.edu.tw",
+      "url": "https://science.tyc.edu.tw"
+    },
     {
       "name": "壽山高中 校外競賽",
       "url": "https://www.sssh.tyc.edu.tw/news/%e8%bd%89%e7%9f%a5%ef%bc%9a%e6%aa%a2%e9%80%81%e6%a1%83%e5%9c%92%e5%b8%82%e3%80%8c%e7%ac%ac67%e5%b1%86%e4%b8%ad%e5%b0%8f%e5%ad%b8%e7%a7%91%e5%ad%b8%e5%b1%95%e8%a6%bd%e6%9c%83%e5%af%a6%e6%96%bd%e8%a8%88/"
     }
   ],
   "verification": {
-    "last_verified": "2026-12-17",
+    "last_verified": "2026-12-18",
     "method": "dual",
     "unread": [
       "中華民國中小學科學展覽會實施要點"
@@ -393,7 +328,7 @@
     ]
   },
   "first_seen": "2026-12-17",
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "level": "verified",
   "url": "https://yuanaruru.com/tw-hs-contests/contests/2027-tyc-science-fair/",
   "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2027-tyc-science-fair.md"

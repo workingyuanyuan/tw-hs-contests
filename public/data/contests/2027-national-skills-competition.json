@@ -3,11 +3,19 @@
   "id": "2027-national-skills-competition",
   "title": "全國技能競賽",
   "edition": "第 57 屆（116 年度）",
-  "summary": "經學校或機關推薦的青年與青少年選手，依職類試題實地操作，完成技能作品或服務。",
+  "summary": "經學校、機關或企業推薦的青年及青少年選手，就所報職類在競賽場地實作技能試題。",
   "organizers": [
     {
       "name": "勞動部勞動力發展署技能檢定中心",
       "role": "主辦"
+    },
+    {
+      "name": "勞動部",
+      "role": "指導"
+    },
+    {
+      "name": "勞動部勞動力發展署",
+      "role": "指導"
     },
     {
       "name": "勞動部勞動力發展署桃竹苗分署",
@@ -22,12 +30,68 @@
       "role": "承辦"
     },
     {
-      "name": "勞動部",
-      "role": "指導"
+      "name": "臺北市立木柵高級工業職業學校",
+      "role": "協辦"
     },
     {
-      "name": "勞動部勞動力發展署",
-      "role": "指導"
+      "name": "臺北市立南港高級工業職業學校",
+      "role": "協辦"
+    },
+    {
+      "name": "新北市立三重高級商工職業學校",
+      "role": "協辦"
+    },
+    {
+      "name": "新北市立泰山高級中學",
+      "role": "協辦"
+    },
+    {
+      "name": "萬能學校財團法人萬能科技大學",
+      "role": "協辦"
+    },
+    {
+      "name": "中華學校財團法人中華科技大學",
+      "role": "協辦"
+    },
+    {
+      "name": "僑光科技大學",
+      "role": "協辦"
+    },
+    {
+      "name": "朝陽科技大學",
+      "role": "協辦"
+    },
+    {
+      "name": "臺中市立臺中工業高級中等學校",
+      "role": "協辦"
+    },
+    {
+      "name": "國立成功大學附屬臺南工業高級中等學校",
+      "role": "協辦"
+    },
+    {
+      "name": "嘉南藥理大學",
+      "role": "協辦"
+    },
+    {
+      "name": "台南應用科技大學",
+      "role": "協辦"
+    },
+    {
+      "name": "國立新營高級工業職業學校",
+      "role": "協辦"
+    },
+    {
+      "name": "南臺科技大學",
+      "role": "協辦"
+    },
+    {
+      "name": "中華醫事科技大學",
+      "role": "協辦"
+    },
+    {
+      "name": "高雄市私立大榮高級中學",
+      "role": "協辦"
     }
   ],
   "categories": [
@@ -56,7 +120,7 @@
     "evidence": [
       {
         "url": "https://ws.wda.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMzMxL3JlbGZpbGUvMTAyNDgvMTk2NTQyLzMxZGJiMDc5LTgyMTAtNGRiYi04MGNkLTMxZjQ4ZGE4YWRmNi5wZGY%3d&n=56ysNTflsYblhajlnIvmioDog73nq7bos73kuK3ljYDliIbljYDmioDog73nq7bos73nsKHnq6AucGRm",
-        "quote": "青年組限民國95 年1 月1 日以後出生者"
+        "quote": "選手應具有中華民國國籍，青年組限民國95 年1 月1 日以後出生者"
       },
       {
         "url": "https://ws.wda.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMzMxL3JlbGZpbGUvMTAyNDgvMTk2NTQyLzMxZGJiMDc5LTgyMTAtNGRiYi04MGNkLTMxZjQ4ZGE4YWRmNi5wZGY%3d&n=56ysNTflsYblhajlnIvmioDog73nq7bos73kuK3ljYDliIbljYDmioDog73nq7bos73nsKHnq6AucGRm",
@@ -67,20 +131,20 @@
         "quote": "選手具學籍者，除下列情形之外，應以就讀學校為提名單位。"
       },
       {
-        "url": "https://ws.wda.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMzMxL3JlbGZpbGUvOTc2Ny8xOTQ5NDMvMTg3MTMyZDMtMDkwYS00NWYxLTk3YTAtYTEyYWE2NWUxYjQ5LnBkZg%3d%3d&n=MTE25bm05bqm5YWo5ZyL5oqA6IO956u26LO95a%2bm5pa96KiI55WrLnBkZg%3d%3d",
-        "quote": "教育部推薦上年度全國高級中等學校學生技藝競賽相關職類之前3名參加青年組競賽"
+        "url": "https://ws.wda.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMzMxL3JlbGZpbGUvMTAyNDgvMTk2NTQyLzMxZGJiMDc5LTgyMTAtNGRiYi04MGNkLTMxZjQ4ZGE4YWRmNi5wZGY%3d&n=56ysNTflsYblhajlnIvmioDog73nq7bos73kuK3ljYDliIbljYDmioDog73nq7bos73nsKHnq6AucGRm",
+        "quote": "提名單位為機關、團體、公司行號及廠商時，需加附農民保險卡影印本或由提名單位投保之勞保證明資料"
       },
       {
-        "url": "https://ws.wda.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMzMxL3JlbGZpbGUvOTc2Ny8xOTQ5NDMvMTg3MTMyZDMtMDkwYS00NWYxLTk3YTAtYTEyYWE2NWUxYjQ5LnBkZg%3d%3d&n=MTE25bm05bqm5YWo5ZyL5oqA6IO956u26LO95a%2bm5pa96KiI55WrLnBkZg%3d%3d",
-        "quote": "教育部（或直轄市、縣（市）政府教育主管機關）推薦當年度直轄市、縣（市）政府國民中學學生技藝競賽相關職類之前3名參加青少年組競賽。"
+        "url": "https://www.wdasec.gov.tw/cp.aspx?n=22F8F9B0FC303AA3",
+        "quote": "青少年組參賽者主要為國民中學在學學生"
+      },
+      {
+        "url": "https://www.wdasec.gov.tw/cp.aspx?n=22F8F9B0FC303AA3",
+        "quote": "分區技能競賽為全國技能競賽之第一階段，先行於北、中、南3區進行分區技能競賽，再推薦優勝選手參加全國技能競賽。"
       },
       {
         "url": "https://ws.wda.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMzMxL3JlbGZpbGUvMTAyNDgvMTk2NTQyLzMxZGJiMDc5LTgyMTAtNGRiYi04MGNkLTMxZjQ4ZGE4YWRmNi5wZGY%3d&n=56ysNTflsYblhajlnIvmioDog73nq7bos73kuK3ljYDliIbljYDmioDog73nq7bos73nsKHnq6AucGRm",
-        "quote": "(3) 進修部學生如有工作事實者，得由其服務單位擔任提名單位"
-      },
-      {
-        "url": "https://ws.wda.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMzMxL3JlbGZpbGUvMTAyNDgvMTk2NTQyLzMxZGJiMDc5LTgyMTAtNGRiYi04MGNkLTMxZjQ4ZGE4YWRmNi5wZGY%3d&n=56ysNTflsYblhajlnIvmioDog73nq7bos73kuK3ljYDliIbljYDmioDog73nq7bos73nsKHnq6AucGRm",
-        "quote": "造園景觀(2 人1 組)、冷凍空調"
+        "quote": "集體創作(2 人1 組)、機電整合(2 人1 組)"
       }
     ]
   },
@@ -101,7 +165,7 @@
     },
     {
       "kind": "other",
-      "label": "書面報名資料掛號寄出截止（郵戳為憑）",
+      "label": "書面報名資料與報名費匯票掛號寄出截止（郵戳為憑）",
       "date": "2026-12-08",
       "time": null,
       "original": "115 年12 月8 日(星期二)前(含當日，郵戳為憑)",
@@ -109,7 +173,7 @@
       "evidence": [
         {
           "url": "https://ws.wda.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMzMxL3JlbGZpbGUvMTAyNDgvMTk2NTQyLzMxZGJiMDc5LTgyMTAtNGRiYi04MGNkLTMxZjQ4ZGE4YWRmNi5wZGY%3d&n=56ysNTflsYblhajlnIvmioDog73nq7bos73kuK3ljYDliIbljYDmioDog73nq7bos73nsKHnq6AucGRm",
-          "quote": "並於115 年12 月8 日(星期二)前(含當日，郵戳為憑)，以掛號郵寄"
+          "quote": "並於115 年12 月8 日(星期二)前(含當日，郵戳為憑)，以掛號郵寄『勞動部勞動力發展署中彰投分署-自辦訓練科』收"
         }
       ]
     },
@@ -129,15 +193,43 @@
     },
     {
       "kind": "other",
-      "label": "青少年組分區技能競賽",
-      "date": "2027-03-23",
+      "label": "團體組合職類因故申請遞補選手截止",
+      "date": "2027-02-19",
       "time": null,
-      "original": "116 年3 月22 日(星期一)報到、熟悉場地、競賽；3 月23 日(星期二)競賽及評分",
+      "original": "116 年2 月19 日前",
       "basis": "quote",
       "evidence": [
         {
           "url": "https://ws.wda.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMzMxL3JlbGZpbGUvMTAyNDgvMTk2NTQyLzMxZGJiMDc5LTgyMTAtNGRiYi04MGNkLTMxZjQ4ZGE4YWRmNi5wZGY%3d&n=56ysNTflsYblhajlnIvmioDog73nq7bos73kuK3ljYDliIbljYDmioDog73nq7bos73nsKHnq6AucGRm",
-          "quote": "116 年3 月22 日(星期一)報到、熟悉場地、競賽；3 月23 日(星期二)競賽及評分，3 月24 日(星期三)上午10 時30 分公告英雄榜"
+          "quote": "得於競賽30 日前(116 年2 月19 日前)，向承辦單位申請再推薦符合資格選手遞補，但以一人次為限。"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "選手書面請假截止",
+      "date": "2027-03-08",
+      "time": null,
+      "original": "116 年3 月8 日前",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://ws.wda.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMzMxL3JlbGZpbGUvMTAyNDgvMTk2NTQyLzMxZGJiMDc5LTgyMTAtNGRiYi04MGNkLTMxZjQ4ZGE4YWRmNi5wZGY%3d&n=56ysNTflsYblhajlnIvmioDog73nq7bos73kuK3ljYDliIbljYDmioDog73nq7bos73nsKHnq6AucGRm",
+          "quote": "選手預知無法參賽時，應於競賽2 週前（即116 年3 月8 日前）以書面向中區承辦單位"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "青少年組分區技能競賽（報到、競賽，至 3 月 23 日）",
+      "date": "2027-03-22",
+      "time": null,
+      "original": "116 年3 月22 日(星期一)",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://ws.wda.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMzMxL3JlbGZpbGUvMTAyNDgvMTk2NTQyLzMxZGJiMDc5LTgyMTAtNGRiYi04MGNkLTMxZjQ4ZGE4YWRmNi5wZGY%3d&n=56ysNTflsYblhajlnIvmioDog73nq7bos73kuK3ljYDliIbljYDmioDog73nq7bos73nsKHnq6AucGRm",
+          "quote": "116 年3 月22 日(星期一)報到、熟悉場地、競賽；3 月23 日(星期二)競賽及評分"
         }
       ]
     },
@@ -146,7 +238,7 @@
       "label": "青少年組分區技能競賽英雄榜公告",
       "date": "2027-03-24",
       "time": "10:30",
-      "original": "3 月24 日(星期三)上午10 時30 分公告英雄榜",
+      "original": "3 月24 日(星期三)上午10 時30 分",
       "basis": "quote",
       "evidence": [
         {
@@ -157,15 +249,15 @@
     },
     {
       "kind": "other",
-      "label": "青年組分區技能競賽",
-      "date": "2027-03-26",
+      "label": "青年組分區技能競賽（報到、競賽，至 3 月 26 日）",
+      "date": "2027-03-25",
       "time": null,
-      "original": "116 年3 月25 日(星期四)報到、熟悉場地、競賽；3 月26 日(星期五)競賽及評分",
+      "original": "116 年3 月25 日(星期四)",
       "basis": "quote",
       "evidence": [
         {
           "url": "https://ws.wda.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMzMxL3JlbGZpbGUvMTAyNDgvMTk2NTQyLzMxZGJiMDc5LTgyMTAtNGRiYi04MGNkLTMxZjQ4ZGE4YWRmNi5wZGY%3d&n=56ysNTflsYblhajlnIvmioDog73nq7bos73kuK3ljYDliIbljYDmioDog73nq7bos73nsKHnq6AucGRm",
-          "quote": "116 年3 月25 日(星期四)報到、熟悉場地、競賽；3 月26 日(星期五)競賽及評分，3 月27 日(星期六)上午10 時30 分公告英雄榜"
+          "quote": "116 年3 月25 日(星期四)報到、熟悉場地、競賽；3 月26 日(星期五)競賽及評分"
         }
       ]
     },
@@ -174,7 +266,7 @@
       "label": "青年組分區技能競賽英雄榜公告",
       "date": "2027-03-27",
       "time": "10:30",
-      "original": "3 月27 日(星期六)上午10 時30 分公告英雄榜",
+      "original": "3 月27 日(星期六)上午10 時30 分",
       "basis": "quote",
       "evidence": [
         {
@@ -184,16 +276,30 @@
       ]
     },
     {
-      "kind": "final_event",
-      "label": "全國技能競賽（預定）",
-      "date": "2027-07-25",
+      "kind": "other",
+      "label": "晉級全國技能競賽選手之就讀學校、服務或訓練單位申請增列培訓單位截止",
+      "date": "2027-06-21",
       "time": null,
-      "original": "預定為116 年7 月21 日至7 月25 日",
+      "original": "116 年6 月21 日(星期一)前",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://ws.wda.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMzMxL3JlbGZpbGUvMTAyNDgvMTk2NTQyLzMxZGJiMDc5LTgyMTAtNGRiYi04MGNkLTMxZjQ4ZGE4YWRmNi5wZGY%3d&n=56ysNTflsYblhajlnIvmioDog73nq7bos73kuK3ljYDliIbljYDmioDog73nq7bos73nsKHnq6AucGRm",
+          "quote": "得於116 年6 月21 日(星期一)前向主辦單位申請增列為培訓單位"
+        }
+      ]
+    },
+    {
+      "kind": "final_event",
+      "label": "全國技能競賽（預定，至 7 月 25 日）",
+      "date": "2027-07-21",
+      "time": null,
+      "original": "116 年7 月21 日至7 月25 日",
       "basis": "quote",
       "evidence": [
         {
           "url": "https://drive.google.com/file/d/1B5p4Ox1_IMgnntwz5mfPq_rvZ9TI59Tw/view?usp=sharing",
-          "quote": "實際競賽時間（預定為116 年7 月21 日至7 月25 日）"
+          "quote": "本屆全國技能競賽日期計畫訂於116 年第3 季，實際競賽時間（預定為116 年7 月21 日至7 月25 日）"
         }
       ]
     }
@@ -201,23 +307,23 @@
   "deliverables": [
     {
       "stage": "報名",
-      "what": "網路報名後列印報名表，附證明文件影本與報名費郵政匯票掛號寄出",
+      "what": "網路報名後列印報名表，黏貼身分證、學生證或勞保明細等影本，連同報名費郵政匯票與選手通知信封寄出",
       "how": "mail"
     },
     {
       "stage": "分區技能競賽",
-      "what": "依職類試題實地操作，進行加工、裝配、檢修、製作成品或提供服務",
+      "what": "依職類試題實地技能操作，進行加工、裝配、檢修、製作成品或提供服務；報名人數超過場地負荷的職類得先辦筆試或技能測驗",
       "how": "onsite"
     },
     {
-      "stage": "全國技能競賽（分區各職類前 5 名晉級）",
+      "stage": "全國技能競賽（分區賽各職類前 5 名晉級）",
       "what": "依職類試題實地技能操作",
       "how": "onsite"
     }
   ],
   "attendance": {
     "value": "all",
-    "where": "北、中、南三區分區賽場地，依職類而定",
+    "where": "北區桃竹苗分署、中區中彰投分署、南區雲嘉南分署及各協辦學校等場地；全國賽地點另行公告",
     "basis": "quote",
     "evidence": [
       {
@@ -225,65 +331,61 @@
         "quote": "第57 屆全國技能競賽分區技能競賽分別於北、中、南區辦理，競賽方式以實地技能操作進行。"
       },
       {
-        "url": "https://www.taivs.tp.edu.tw/content?a=T0RESVRucFpOVTVVUVhkT2VrVTl4a0VSTkp6YTY1RWUwc0dWaW50ZWx5",
-        "quote": "第57屆分區技能競賽訂於116年3月22日至3月27日於北、中、南三區共同舉辦"
+        "url": "https://ws.wda.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMzMxL3JlbGZpbGUvMTAyNDgvMTk2NTQyLzMxZGJiMDc5LTgyMTAtNGRiYi04MGNkLTMxZjQ4ZGE4YWRmNi5wZGY%3d&n=56ysNTflsYblhajlnIvmioDog73nq7bos73kuK3ljYDliIbljYDmioDog73nq7bos73nsKHnq6AucGRm",
+        "quote": "(一) 勞動部勞動力發展署中彰投分署（臺中市工業區一路100 號）"
+      },
+      {
+        "url": "https://drive.google.com/file/d/1B5p4Ox1_IMgnntwz5mfPq_rvZ9TI59Tw/view?usp=sharing",
+        "quote": "競賽方式以實地技能操作進行。"
       }
     ]
   },
   "fee": {
     "value": "required",
-    "amount": "每人新臺幣 400 元",
+    "amount": "每人新台幣 400 元（郵政匯票）",
     "basis": "quote",
     "evidence": [
       {
         "url": "https://ws.wda.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMzMxL3JlbGZpbGUvMTAyNDgvMTk2NTQyLzMxZGJiMDc5LTgyMTAtNGRiYi04MGNkLTMxZjQ4ZGE4YWRmNi5wZGY%3d&n=56ysNTflsYblhajlnIvmioDog73nq7bos73kuK3ljYDliIbljYDmioDog73nq7bos73nsKHnq6AucGRm",
-        "quote": "每1 人報名費新台幣400 元整（請購買郵政匯票，匯票受款人：『勞動部勞動力發展署中彰投分署』）。"
-      },
-      {
-        "url": "https://ws.wda.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMzMxL3JlbGZpbGUvMTAyNDgvMTk2NTQyL2YzODY0NTFkLTEzZTMtNGJmMS1iYTA4LTU1OGVhZTE1ZmZhMC5wZGY%3d&n=56ysNTflsYblhajlnIvmioDog73nq7bos73ljZfljYDliIbljYDmioDog73nq7bos73nsKHnq6AucGRm",
-        "quote": "每1 人報名費新台幣400 元整(請購買郵政匯票，匯票受款人：『勞動部勞"
+        "quote": "每1 人報名費新台幣400 元整（請購買郵政匯票，匯票受款人：『勞動部勞動力發展署中彰投分署』）"
       }
     ]
   },
   "prizes": {
-    "text": "分區賽每職類取前 5 名優勝（參賽不足 10 人或組時取半數，無條件進位），超過 10 人或組時得取佳作。青年組第 1 名獎金 1 萬 2 仟元、第 2 名 6 仟元、第 3 名 4 仟元；青少年組第 1 名 3 仟元、第 2 名 1 仟 5 佰元、第 3 名 1 仟元；前 3 名另頒金、銀、銅牌與獎狀，第 4、5 名及佳作頒獎狀。各職類前 5 名晉級全國技能競賽。",
+    "text": "分區賽每職類取前 5 名（參賽不足 10 人或 10 組時取半數）：青年組第 1 名獎金 12,000 元、第 2 名 6,000 元、第 3 名 4,000 元；青少年組第 1 名 3,000 元、第 2 名 1,500 元、第 3 名 1,000 元；前 3 名另頒金、銀、銅牌，前 5 名及佳作頒獎狀。各職類前 5 名晉級全國技能競賽。",
     "basis": "quote",
     "evidence": [
       {
         "url": "https://ws.wda.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMzMxL3JlbGZpbGUvMTAyNDgvMTk2NTQyLzMxZGJiMDc5LTgyMTAtNGRiYi04MGNkLTMxZjQ4ZGE4YWRmNi5wZGY%3d&n=56ysNTflsYblhajlnIvmioDog73nq7bos73kuK3ljYDliIbljYDmioDog73nq7bos73nsKHnq6AucGRm",
-        "quote": "二、獎勵：每1 職類取前5 名優勝選手，參賽人數不足10 人或10 組時，優勝人數取參賽人數二分之一比例（無條件進位"
+        "quote": "每1 職類取前5 名優勝選手，參賽人數不足10 人或10 組時，優勝人數取參賽人數二分之一比例"
       },
       {
         "url": "https://ws.wda.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMzMxL3JlbGZpbGUvMTAyNDgvMTk2NTQyLzMxZGJiMDc5LTgyMTAtNGRiYi04MGNkLTMxZjQ4ZGE4YWRmNi5wZGY%3d&n=56ysNTflsYblhajlnIvmioDog73nq7bos73kuK3ljYDliIbljYDmioDog73nq7bos73nsKHnq6AucGRm",
-        "quote": "另各職類參賽人數超過10 人或10 組時，得取佳作數名"
+        "quote": "第1 名：獎金新臺幣3 仟元、金牌1 面、獎狀乙幀。"
       },
       {
         "url": "https://ws.wda.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMzMxL3JlbGZpbGUvMTAyNDgvMTk2NTQyLzMxZGJiMDc5LTgyMTAtNGRiYi04MGNkLTMxZjQ4ZGE4YWRmNi5wZGY%3d&n=56ysNTflsYblhajlnIvmioDog73nq7bos73kuK3ljYDliIbljYDmioDog73nq7bos73nsKHnq6AucGRm",
-        "quote": "1. 第1 名：獎金新臺幣1 萬2 仟元、金牌1 面、獎狀乙幀。"
+        "quote": "第2 名：獎金新臺幣1 仟5 佰元、銀牌1 面、獎狀乙幀。"
       },
       {
         "url": "https://ws.wda.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMzMxL3JlbGZpbGUvMTAyNDgvMTk2NTQyLzMxZGJiMDc5LTgyMTAtNGRiYi04MGNkLTMxZjQ4ZGE4YWRmNi5wZGY%3d&n=56ysNTflsYblhajlnIvmioDog73nq7bos73kuK3ljYDliIbljYDmioDog73nq7bos73nsKHnq6AucGRm",
-        "quote": "2. 第2 名：獎金新臺幣6 仟元、銀牌1 面、獎狀乙幀。"
+        "quote": "第3 名：獎金新臺幣1 仟元、銅牌1 面、獎狀乙幀。"
       },
       {
         "url": "https://ws.wda.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMzMxL3JlbGZpbGUvMTAyNDgvMTk2NTQyLzMxZGJiMDc5LTgyMTAtNGRiYi04MGNkLTMxZjQ4ZGE4YWRmNi5wZGY%3d&n=56ysNTflsYblhajlnIvmioDog73nq7bos73kuK3ljYDliIbljYDmioDog73nq7bos73nsKHnq6AucGRm",
-        "quote": "3. 第3 名：獎金新臺幣4 仟元、銅牌1 面、獎狀乙幀。"
+        "quote": "第1 名：獎金新臺幣1 萬2 仟元、金牌1 面、獎狀乙幀。"
       },
       {
         "url": "https://ws.wda.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMzMxL3JlbGZpbGUvMTAyNDgvMTk2NTQyLzMxZGJiMDc5LTgyMTAtNGRiYi04MGNkLTMxZjQ4ZGE4YWRmNi5wZGY%3d&n=56ysNTflsYblhajlnIvmioDog73nq7bos73kuK3ljYDliIbljYDmioDog73nq7bos73nsKHnq6AucGRm",
-        "quote": "1. 第1 名：獎金新臺幣3 仟元、金牌1 面、獎狀乙幀。"
+        "quote": "第2 名：獎金新臺幣6 仟元、銀牌1 面、獎狀乙幀。"
       },
       {
         "url": "https://ws.wda.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMzMxL3JlbGZpbGUvMTAyNDgvMTk2NTQyLzMxZGJiMDc5LTgyMTAtNGRiYi04MGNkLTMxZjQ4ZGE4YWRmNi5wZGY%3d&n=56ysNTflsYblhajlnIvmioDog73nq7bos73kuK3ljYDliIbljYDmioDog73nq7bos73nsKHnq6AucGRm",
-        "quote": "2. 第2 名：獎金新臺幣1 仟5 佰元、銀牌1 面、獎狀乙幀。"
+        "quote": "第3 名：獎金新臺幣4 仟元、銅牌1 面、獎狀乙幀。"
       },
       {
         "url": "https://ws.wda.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMzMxL3JlbGZpbGUvMTAyNDgvMTk2NTQyLzMxZGJiMDc5LTgyMTAtNGRiYi04MGNkLTMxZjQ4ZGE4YWRmNi5wZGY%3d&n=56ysNTflsYblhajlnIvmioDog73nq7bos73kuK3ljYDliIbljYDmioDog73nq7bos73nsKHnq6AucGRm",
-        "quote": "3. 第3 名：獎金新臺幣1 仟元、銅牌1 面、獎狀乙幀。"
-      },
-      {
-        "url": "https://ws.wda.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMzMxL3JlbGZpbGUvMTAyNDgvMTk2NTQyLzMxZGJiMDc5LTgyMTAtNGRiYi04MGNkLTMxZjQ4ZGE4YWRmNi5wZGY%3d&n=56ysNTflsYblhajlnIvmioDog73nq7bos73kuK3ljYDliIbljYDmioDog73nq7bos73nsKHnq6AucGRm",
-        "quote": "4. 第4 名、第5 名、佳作：獎狀乙幀。"
+        "quote": "第4 名、第5 名、佳作：獎狀乙幀。"
       },
       {
         "url": "https://ws.wda.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMzMxL3JlbGZpbGUvMTAyNDgvMTk2NTQyLzMxZGJiMDc5LTgyMTAtNGRiYi04MGNkLTMxZjQ4ZGE4YWRmNi5wZGY%3d&n=56ysNTflsYblhajlnIvmioDog73nq7bos73kuK3ljYDliIbljYDmioDog73nq7bos73nsKHnq6AucGRm",
@@ -292,30 +394,22 @@
     ]
   },
   "ai_policy": {
-    "value": "not_mentioned",
-    "basis": "absent",
+    "value": "allowed",
+    "basis": "quote",
     "evidence": [
       {
-        "url": "https://ws.wda.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMzMxL3JlbGZpbGUvOTc2Ny8xOTQ5NDMvMTg3MTMyZDMtMDkwYS00NWYxLTk3YTAtYTEyYWE2NWUxYjQ5LnBkZg%3d%3d&n=MTE25bm05bqm5YWo5ZyL5oqA6IO956u26LO95a%2bm5pa96KiI55WrLnBkZg%3d%3d"
+        "url": "https://ws.wda.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMzMxL3JlbGZpbGUvMTAyNDgvMTk2NTQyLzMxZGJiMDc5LTgyMTAtNGRiYi04MGNkLTMxZjQ4ZGE4YWRmNi5wZGY%3d&n=56ysNTflsYblhajlnIvmioDog73nq7bos73kuK3ljYDliIbljYDmioDog73nq7bos73nsKHnq6AucGRm",
+        "quote": "(十一)使用AI 工具輔助系統分析、程式設計時，能夠評估、驗證、管理其正確性，並進行必要的修正。"
       },
       {
-        "url": "https://ws.wda.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMzMxL3JlbGZpbGUvMTAyNDgvMTk2NTQyLzMxZGJiMDc5LTgyMTAtNGRiYi04MGNkLTMxZjQ4ZGE4YWRmNi5wZGY%3d&n=56ysNTflsYblhajlnIvmioDog73nq7bos73kuK3ljYDliIbljYDmioDog73nq7bos73nsKHnq6AucGRm"
-      },
-      {
-        "url": "https://ws.wda.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMzMxL3JlbGZpbGUvMTAyNDgvMTk2NTQyL2YzODY0NTFkLTEzZTMtNGJmMS1iYTA4LTU1OGVhZTE1ZmZhMC5wZGY%3d&n=56ysNTflsYblhajlnIvmioDog73nq7bos73ljZfljYDliIbljYDmioDog73nq7bos73nsKHnq6AucGRm"
-      },
-      {
-        "url": "https://ws.wda.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMzMxL3JlbGZpbGUvMTAyNDgvMTk2NTQyL2VjMDBmOGZmLTAxMGUtNGQzNy05ZDFjLWExYjU1YTAzNDM3ZC5wZGY%3d&n=56ysNTflsYblhajlnIvmioDog73nq7bos73ljJfljYDliIbljYDmioDog73nq7bos73nsKHnq6AucGRm"
+        "url": "https://ws.wda.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMzMxL3JlbGZpbGUvMTAyNDgvMTk2NTQyLzMxZGJiMDc5LTgyMTAtNGRiYi04MGNkLTMxZjQ4ZGE4YWRmNi5wZGY%3d&n=56ysNTflsYblhajlnIvmioDog73nq7bos73kuK3ljYDliIbljYDmioDog73nq7bos73nsKHnq6AucGRm",
+        "quote": "另包含運用 AI 輔助工具生成與評估早期設計方案"
       }
     ]
   },
   "links": {
     "official": "https://www.wdasec.gov.tw/News_Content.aspx?n=F240F6BB01FE46BA&sms=DD855C7DF840A224&s=882902DA0B0ABE68",
     "rules": [
-      {
-        "title": "116年度全國技能競賽實施計畫",
-        "url": "https://ws.wda.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMzMxL3JlbGZpbGUvOTc2Ny8xOTQ5NDMvMTg3MTMyZDMtMDkwYS00NWYxLTk3YTAtYTEyYWE2NWUxYjQ5LnBkZg%3d%3d&n=MTE25bm05bqm5YWo5ZyL5oqA6IO956u26LO95a%2bm5pa96KiI55WrLnBkZg%3d%3d"
-      },
       {
         "title": "第57屆全國技能競賽北區分區技能競賽簡章",
         "url": "https://ws.wda.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMzMxL3JlbGZpbGUvMTAyNDgvMTk2NTQyL2VjMDBmOGZmLTAxMGUtNGQzNy05ZDFjLWExYjU1YTAzNDM3ZC5wZGY%3d&n=56ysNTflsYblhajlnIvmioDog73nq7bos73ljJfljYDliIbljYDmioDog73nq7bos73nsKHnq6AucGRm"
@@ -327,11 +421,19 @@
       {
         "title": "第57屆全國技能競賽南區分區技能競賽簡章",
         "url": "https://ws.wda.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMzMxL3JlbGZpbGUvMTAyNDgvMTk2NTQyL2YzODY0NTFkLTEzZTMtNGJmMS1iYTA4LTU1OGVhZTE1ZmZhMC5wZGY%3d&n=56ysNTflsYblhajlnIvmioDog73nq7bos73ljZfljYDliIbljYDmioDog73nq7bos73nsKHnq6AucGRm"
+      },
+      {
+        "title": "116年度全國技能競賽實施計畫",
+        "url": "https://ws.wda.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMzMxL3JlbGZpbGUvOTc2Ny8xOTQ5NDMvMTg3MTMyZDMtMDkwYS00NWYxLTk3YTAtYTEyYWE2NWUxYjQ5LnBkZg%3d%3d&n=MTE25bm05bqm5YWo5ZyL5oqA6IO956u26LO95a%2bm5pa96KiI55WrLnBkZg%3d%3d"
       }
     ],
     "registration": null
   },
   "found_via": [
+    {
+      "name": "www.taivs.tp.edu.tw",
+      "url": "https://www.taivs.tp.edu.tw/content?a=T0RESVRucFpOVTVVUVhkT2VrVTl4a0VSTkp6YTY1RWUwc0dWaW50ZWx5"
+    },
     {
       "name": "www.wdasec.gov.tw",
       "url": "https://www.wdasec.gov.tw/cp.aspx?n=22F8F9B0FC303AA3"
@@ -370,11 +472,11 @@
     }
   ],
   "verification": {
-    "last_verified": "2026-12-17",
+    "last_verified": "2026-12-18",
     "method": "single",
     "unread": [
-      "第57屆全國技能競賽簡章（全國賽）",
-      "各職類競賽試題"
+      "各職類競賽試題",
+      "全國技能競賽簡章（116 年 3 月底前公布）"
     ],
     "note": null,
     "readers": [
@@ -382,8 +484,8 @@
     ]
   },
   "first_seen": "2026-11-24",
-  "updated": "2026-12-17",
-  "conflict": "技能檢定中心的報名訊息頁將青少年組與青年組的競賽及英雄榜公告日期寫在115年3月；中區、南區、北區分區技能競賽簡章寫在116年3月22日至3月27日。",
+  "updated": "2026-12-18",
+  "conflict": "技能檢定中心的報名訊息頁寫青少年組競賽為115年3月22日至3月23日、青年組為115年3月25日至3月26日，英雄榜公告為115年3月24日及3月27日；北、中、南區分區技能競賽簡章寫的年份皆為116年。",
   "level": "checked",
   "url": "https://yuanaruru.com/tw-hs-contests/contests/2027-national-skills-competition/",
   "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2027-national-skills-competition.md"

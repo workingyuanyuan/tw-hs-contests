@@ -31,8 +31,18 @@
   "deadline": "2026-11-30",
   "urls": [
    {
-    "url": "https://bhuntr.com/tw/competitions/vu2qznslq6m4yfww32",
+    "url": "https://cdn.bountyhunter.co/file-presign/11cb1438-843b-464c-a9e4-0be1b66c0caf.pdf?dl=115%E5%B9%B4%E6%96%B0%E5%8C%97%E5%B8%82%E6%A4%8D%E6%A8%B9%E5%BE%AE%E9%9B%BB%E5%BD%B1%E7%AB%B6%E8%B3%BD%E5%A0%B1%E5%90%8D%E7%B0%A1%E7%AB%A0(11.20).pdf",
     "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://docs.google.com/forms/d/e/1FAIpQLSc5Xy-5pKpxleRpJSZKxYCMpQDF_aqz4izFgSUA15qcQFjCCw/viewform?usp=dialog",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://bhuntr.com/tw/competitions/vu2qznslq6m4yfww32",
+    "role": "announcement",
     "name": "獎金獵人刊登頁（含完整辦法）"
    },
    {
@@ -59,10 +69,11 @@
   "record": "2026-ntpc-tree-planting-film",
   "note": "single, checked",
   "retried": "2026-11-24",
-  "tried": "2026-11-24",
+  "tried": "2026-12-18",
+  "change": "4531438786afd0cf",
   "second": {
    "attempts": 1,
-   "tried": "2026-11-24",
+   "tried": "2026-12-18",
    "note": "dual"
   }
  },
@@ -121,24 +132,24 @@
   "deadline": "2026-12-25",
   "urls": [
    {
-    "url": "https://drive.google.com/file/d/1ZTZ0tKwAy-dipVeFrJzv0gY-Kurdb-Tl/view",
-    "role": "rules",
-    "name": "官方簡章 PDF（Google Drive）"
-   },
-   {
     "url": "https://bhuntr.com/tw/competitions/widw7q1v1uftpzb4va",
     "role": "rules",
-    "name": "獎金獵人刊登頁"
+    "name": ""
    },
    {
     "url": "https://forms.gle/vwpv3CQ1kPziU5SS9",
-    "role": "registration",
+    "role": "rules",
     "name": ""
    },
    {
     "url": "https://forms.gle/ktGKEhVE37gxqu8x8",
-    "role": "registration",
+    "role": "rules",
     "name": ""
+   },
+   {
+    "url": "https://drive.google.com/file/d/1ZTZ0tKwAy-dipVeFrJzv0gY-Kurdb-Tl/view",
+    "role": "announcement",
+    "name": "官方簡章 PDF（Google Drive）"
    }
   ],
   "seen_in": "S／A 級明細",
@@ -147,10 +158,12 @@
   "status": "done",
   "attempts": 1,
   "record": "2026-uch-new-retail",
-  "note": "single",
+  "note": "single, checked",
+  "change": "f1eaeb9c95be7088",
+  "tried": "2026-12-18",
   "second": {
    "attempts": 1,
-   "tried": "2026-11-24",
+   "tried": "2026-12-18",
    "note": "dual"
   }
  },
@@ -189,7 +202,7 @@
   "deadline": "2027-02-25",
   "urls": [
    {
-    "url": "https://drive.google.com/file/d/1xCgFPcC0oVAfPaO9iO1ciK2k7aqYxPOo/view?usp=sharing",
+    "url": "https://kwd.tw/tw",
     "role": "rules",
     "name": ""
    },
@@ -199,9 +212,9 @@
     "name": ""
    },
    {
-    "url": "https://kwd.tw/tw",
-    "role": "rules",
-    "name": ""
+    "url": "https://drive.google.com/file/d/1xCgFPcC0oVAfPaO9iO1ciK2k7aqYxPOo/view?usp=sharing",
+    "role": "announcement",
+    "name": "drive.google.com"
    },
    {
     "url": "https://bhuntr.com/tw/competitions/1u323zekffo9uqb967",
@@ -216,11 +229,11 @@
   "attempts": 1,
   "record": "2027-kw-design-award",
   "note": "single, checked",
-  "change": "664f58c5450ce396",
-  "tried": "2026-12-01",
+  "change": "f5a43e88a0d982f1",
+  "tried": "2026-12-18",
   "second": {
    "attempts": 1,
-   "tried": "2026-12-01",
+   "tried": "2026-12-18",
    "note": "dual"
   }
  },
@@ -998,11 +1011,6 @@
   "deadline": "2026-12-04",
   "urls": [
    {
-    "url": "https://bhuntr.com/tw/competitions/hn08gq19dmlqm8ce1v?utm_source=bhuntr&utm_medium=PROMO_wall&utm_campaign=hn08gq19dmlqm8ce1v",
-    "role": "rules",
-    "name": ""
-   },
-   {
     "url": "https://www.ideax.tw/challenge",
     "role": "rules",
     "name": ""
@@ -1018,6 +1026,11 @@
     "name": ""
    },
    {
+    "url": "https://bhuntr.com/tw/competitions/hn08gq19dmlqm8ce1v?utm_source=bhuntr&utm_medium=PROMO_wall&utm_campaign=hn08gq19dmlqm8ce1v",
+    "role": "announcement",
+    "name": "bhuntr.com"
+   },
+   {
     "url": "https://bhuntr.com/tw/competitions/62pw1n23s7cqzlwu94",
     "role": "announcement",
     "name": "獎金獵人刊登頁"
@@ -1030,13 +1043,8 @@
   "attempts": 1,
   "record": "2026-ideax-star-challenge",
   "note": "single, checked",
-  "change": "cf7e3f2824f24c51",
-  "tried": "2026-11-30",
-  "second": {
-   "attempts": 1,
-   "tried": "2026-11-30",
-   "note": "dual"
-  }
+  "change": "77975b7ae394f062",
+  "tried": "2026-12-18"
  },
  {
   "key": "c0031",
@@ -1068,8 +1076,13 @@
   "deadline": "2026-12-09",
   "urls": [
    {
-    "url": "https://bhuntr.com/tw/competitions/3x1x9ab5iku8u980xs",
+    "url": "https://jsps.chc.edu.tw/storage/074614/posts/12346/files/a109l0000w_1150004396ax_1.pdf",
     "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://bhuntr.com/tw/competitions/3x1x9ab5iku8u980xs",
+    "role": "announcement",
     "name": "獎金獵人刊登頁"
    }
   ],
@@ -1079,7 +1092,9 @@
   "status": "done",
   "attempts": 1,
   "record": "2026-chsmr-disability-week-arts",
-  "note": "disputed, unverified"
+  "note": "single, checked",
+  "change": "5a104f71bfbf3c71",
+  "tried": "2026-12-18"
  },
  {
   "key": "c0033",
@@ -1314,8 +1329,23 @@
   "deadline": "2026-12-21",
   "urls": [
    {
-    "url": "https://bhuntr.com/tw/competitions/r2fhkbc5a6x54xwsmc",
+    "url": "https://theme.ia.gov.tw/camera/",
     "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://theme.ia.gov.tw/camera/Article.aspx?a=221",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://theme.ia.gov.tw/camera/Certificate.aspx",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://bhuntr.com/tw/competitions/r2fhkbc5a6x54xwsmc",
+    "role": "announcement",
     "name": "獎金獵人刊登頁"
    }
   ],
@@ -1325,10 +1355,12 @@
   "status": "done",
   "attempts": 1,
   "record": "2026-ia-camera",
-  "note": "single (gpt-6.1-sol did not pass: gemini-4-hydrogen-medium: record; gpt-6.1-sol: none (no valid out.json: [Errno 2] No such file or directory: '/ho))",
+  "note": "single, checked",
+  "change": "0910e64e4c0ab319",
+  "tried": "2026-12-18",
   "second": {
    "attempts": 1,
-   "tried": "2026-11-24",
+   "tried": "2026-12-18",
    "note": "dual"
   }
  },
@@ -1403,8 +1435,18 @@
   "deadline": "2026-12-25",
   "urls": [
    {
-    "url": "https://bhuntr.com/tw/competitions/n8e6v1df8ji0qfs493",
+    "url": "https://forms.gle/GxrSV6giXn5ajfSB7",
     "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://www.provoice.tw/active/20261106/",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://bhuntr.com/tw/competitions/n8e6v1df8ji0qfs493",
+    "role": "announcement",
     "name": "獎金獵人刊登頁"
    }
   ],
@@ -1414,10 +1456,12 @@
   "status": "done",
   "attempts": 1,
   "record": "2026-provoice-podcast",
-  "note": "single (gpt-6.1-sol did not pass: gemini-4-hydrogen-medium: record; gpt-6.1-sol: none (no valid out.json: [Errno 2] No such file or directory: '/ho))",
+  "note": "single, checked",
+  "change": "28f1ade0b06a97b7",
+  "tried": "2026-12-18",
   "second": {
    "attempts": 1,
-   "tried": "2026-11-24",
+   "tried": "2026-12-18",
    "note": "dual"
   }
  },
@@ -1487,8 +1531,23 @@
   "deadline": "2026-12-31",
   "urls": [
    {
-    "url": "https://bhuntr.com/tw/competitions/wev52s051dq83o6n78",
+    "url": "https://literature.award.taipei/",
     "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://literature.award.taipei/docs/guidelines.doc",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://literature.award.taipei/docs/guidelines.pdf",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://bhuntr.com/tw/competitions/wev52s051dq83o6n78",
+    "role": "announcement",
     "name": "獎金獵人刊登頁"
    }
   ],
@@ -1498,10 +1557,12 @@
   "status": "done",
   "attempts": 1,
   "record": "2026-taipei-literature-award",
-  "note": "single (gpt-6.1-sol did not pass: gemini-4-hydrogen-medium: record; gpt-6.1-sol: none (no valid out.json: [Errno 2] No such file or directory: '/ho))",
+  "note": "single, checked",
+  "change": "2a563838b11b1050",
+  "tried": "2026-12-18",
   "second": {
    "attempts": 1,
-   "tried": "2026-11-24",
+   "tried": "2026-12-18",
    "note": "dual"
   }
  },
@@ -1511,14 +1572,24 @@
   "deadline": "2026-12-31",
   "urls": [
    {
-    "url": "https://bhuntr.com/tw/competitions/laht5stxspeaj14hw8",
+    "url": "https://www.deglobalart-alea.com/zh/_files/ugd/8234f3_91405f6104ad45c6a7801b99f124528a.pdf",
     "role": "rules",
-    "name": "獎金獵人刊登頁"
+    "name": ""
+   },
+   {
+    "url": "https://www.deglobalart-alea.com/zh/_files/ugd/8234f3_af718c83e5094148abb58c487488c005.pdf",
+    "role": "rules",
+    "name": ""
    },
    {
     "url": "https://www.deglobalart-alea.com/zh/competitions",
-    "role": "registration",
+    "role": "rules",
     "name": ""
+   },
+   {
+    "url": "https://bhuntr.com/tw/competitions/laht5stxspeaj14hw8",
+    "role": "announcement",
+    "name": "獎金獵人刊登頁"
    }
   ],
   "seen_in": "B 級（通過三硬條件與門檻四，但命中降級條件）",
@@ -1527,10 +1598,12 @@
   "status": "done",
   "attempts": 1,
   "record": "2026-deglobalart-red-envelope",
-  "note": "single (gpt-6.1-sol did not pass: gemini-4-hydrogen-medium: record; gpt-6.1-sol: none (no valid out.json: [Errno 2] No such file or directory: '/ho))",
+  "note": "single, checked",
+  "change": "c501237303cb4c30",
+  "tried": "2026-12-18",
   "second": {
    "attempts": 1,
-   "tried": "2026-11-24",
+   "tried": "2026-12-18",
    "note": "dual"
   }
  },
@@ -1797,11 +1870,6 @@
   "deadline": "2027-01-31",
   "urls": [
    {
-    "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/42/pta_227700_2364948_70725.pdf",
-    "role": "rules",
-    "name": ""
-   },
-   {
     "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/42/pta_227701_1999153_70725.pdf",
     "role": "rules",
     "name": ""
@@ -1812,14 +1880,14 @@
     "name": ""
    },
    {
-    "url": "https://www.ytlee.org.tw/activity/2681",
+    "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/42/pta_227700_2364948_70725.pdf",
     "role": "announcement",
-    "name": "遠哲基金會活動專頁"
+    "name": "www.chsh.chc.edu.tw"
    },
    {
     "url": "https://www.ytlee.org.tw/activity/2681",
     "role": "announcement",
-    "name": "遠哲科學教育基金會"
+    "name": "遠哲基金會活動專頁"
    },
    {
     "url": "https://www.chsh.chc.edu.tw/p/406-1009-196564,r70.php?Lang=zh-tw",
@@ -1834,11 +1902,11 @@
   "attempts": 1,
   "record": "2027-yt-3mintalk4science",
   "note": "single, checked",
-  "change": "5d37d331e5b758b1",
-  "tried": "2026-11-24",
+  "change": "e502a02e83392ade",
+  "tried": "2026-12-18",
   "second": {
    "attempts": 1,
-   "tried": "2026-11-24",
+   "tried": "2026-12-18",
    "note": "dual"
   }
  },
@@ -2058,14 +2126,14 @@
   "deadline": "2027-03-10",
   "urls": [
    {
-    "url": "https://bhuntr.com/tw/competitions/zfrxr4h6vsi8gicjko",
+    "url": "https://www.shs.edu.tw/Customer/Home/ShowMessage?id=641",
     "role": "rules",
-    "name": "獎金獵人刊登頁"
+    "name": ""
    },
    {
-    "url": "https://www.shs.edu.tw/",
-    "role": "rules",
-    "name": "中學生網站"
+    "url": "https://bhuntr.com/tw/competitions/zfrxr4h6vsi8gicjko",
+    "role": "announcement",
+    "name": "獎金獵人刊登頁"
    },
    {
     "url": "https://www.shs.edu.tw/",
@@ -2079,11 +2147,13 @@
   "status": "done",
   "attempts": 1,
   "record": "2027-shs-reading-reflection",
-  "note": "single (gpt-6.1-sol did not pass: gemini-4-hydrogen-medium: record; gpt-6.1-sol: none (no valid out.json: [Errno 2] No such file or directory: '/ho))",
+  "note": "single, checked",
+  "change": "e1ee4d32885289f2",
+  "tried": "2026-12-18",
   "second": {
    "attempts": 1,
-   "tried": "2026-11-24",
-   "note": "dual"
+   "tried": "2026-12-18",
+   "note": "disputed"
   }
  },
  {
@@ -2092,8 +2162,43 @@
   "deadline": "2027-03-11",
   "urls": [
    {
-    "url": "https://bhuntr.com/tw/competitions/v5czmtqmifcpnosv36",
+    "url": "https://forms.gle/3eDVxi9NwFHUHdyq6",
     "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://www.cacet.org/web/2027creation/awards.html",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://www.cacet.org/web/2027creation/criteria.html",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://www.cacet.org/web/2027creation/eligibility.html",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://www.cacet.org/web/2027creation/index.html",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://www.cacet.org/web/2027creation/stage-two.html",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://www.cacet.org/web/2027creation/submission.html",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://bhuntr.com/tw/competitions/v5czmtqmifcpnosv36",
+    "role": "announcement",
     "name": "獎金獵人刊登頁"
    }
   ],
@@ -2103,10 +2208,12 @@
   "status": "done",
   "attempts": 1,
   "record": "2027-cacet-creation-ai",
-  "note": "single (gpt-6.1-sol did not pass: gemini-4-hydrogen-medium: record; gpt-6.1-sol: none (no valid out.json: [Errno 2] No such file or directory: '/ho))",
+  "note": "single, checked",
+  "change": "6542275156a21988",
+  "tried": "2026-12-18",
   "second": {
    "attempts": 1,
-   "tried": "2026-11-24",
+   "tried": "2026-12-18",
    "note": "dual"
   }
  },
@@ -2155,9 +2262,14 @@
   "deadline": "2027-03-31",
   "urls": [
    {
-    "url": "https://www.ganjingworld.com/video/%E7%AC%AC%E5%9B%9B%E5%B1%86-%E5%96%84%E5%BF%B5%E9%BB%9E%E4%BA%AE%E5%8F%B0%E7%81%A3-%E5%96%84%E5%BF%B5%E6%8E%A5%E5%8A%9B-%E8%AE%93%E4%B8%96%E7%95%8C%E6%94%B9%E8%AE%8A/1iu1arje06q8eReUOVPpgug971im1c",
+    "url": "https://kindnesstaiwan.com/",
     "role": "rules",
     "name": ""
+   },
+   {
+    "url": "https://www.ganjingworld.com/video/%E7%AC%AC%E5%9B%9B%E5%B1%86-%E5%96%84%E5%BF%B5%E9%BB%9E%E4%BA%AE%E5%8F%B0%E7%81%A3-%E5%96%84%E5%BF%B5%E6%8E%A5%E5%8A%9B-%E8%AE%93%E4%B8%96%E7%95%8C%E6%94%B9%E8%AE%8A/1iu1arje06q8eReUOVPpgug971im1c",
+    "role": "announcement",
+    "name": "www.ganjingworld.com"
    },
    {
     "url": "https://www.ganjingworld.com/s/3R4W9AypXb",
@@ -2182,11 +2294,11 @@
   "attempts": 1,
   "record": "2027-ganjingworld-kindness-tw",
   "note": "single, checked",
-  "change": "50ab4fc57db6e8b3",
-  "tried": "2026-11-30",
+  "change": "3c1e8ae9626c8b95",
+  "tried": "2026-12-18",
   "second": {
    "attempts": 1,
-   "tried": "2026-11-30",
+   "tried": "2026-12-18",
    "note": "dual"
   }
  },
@@ -2196,8 +2308,18 @@
   "deadline": "2027-03-31",
   "urls": [
    {
-    "url": "https://bhuntr.com/tw/competitions/ozumm66vptkqd53lw7",
+    "url": "https://contest.bhuntr.com/tw/ozumm66vptkqd53lw7",
     "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://contest.bhuntr.com/tw/ozumm66vptkqd53lw7/entry/185461/185724/",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://bhuntr.com/tw/competitions/ozumm66vptkqd53lw7",
+    "role": "announcement",
     "name": "獎金獵人刊登頁"
    }
   ],
@@ -2207,12 +2329,10 @@
   "status": "done",
   "attempts": 1,
   "record": "2027-danjiang-bridge-photo-painting",
-  "note": "single (gpt-6.1-sol did not pass: gemini-4-hydrogen-medium: record; gpt-6.1-sol: none (no valid out.json: [Errno 2] No such file or directory: '/ho))",
-  "second": {
-   "attempts": 1,
-   "tried": "2026-11-24",
-   "note": "dual"
-  }
+  "note": "single, checked",
+  "change": "a999e8b81f6503c5",
+  "tried": "2026-12-18",
+  "joined": true
  },
  {
   "key": "c0068",
@@ -2475,9 +2595,19 @@
   "deadline": "2026-12-15",
   "urls": [
    {
+    "url": "https://childrenliteratureaward.hsin-yi.org.tw/",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://childrenliteratureaward.hsin-yi.org.tw/Download/39屆信誼幼兒文學獎徵獎辦法.pdf",
+    "role": "rules",
+    "name": ""
+   },
+   {
     "url": "https://bhuntr.com/tw/competitions/fjgoynhxiyj6a2fp3d",
     "role": "announcement",
-    "name": ""
+    "name": "bhuntr.com"
    }
   ],
   "seen_in": "❌ 已排除 ·【需實體製作】（26 則）",
@@ -2488,12 +2618,8 @@
   "record": "2026-hsinyi-children-literature-award",
   "note": "single, checked",
   "retried": "2026-11-24",
-  "tried": "2026-11-24",
-  "second": {
-   "attempts": 1,
-   "tried": "2026-11-24",
-   "note": "dual"
-  }
+  "tried": "2026-12-18",
+  "change": "465962e0d9b67c61"
  },
  {
   "key": "c0078",
@@ -2913,14 +3039,14 @@
   "deadline": "2026-12-09",
   "urls": [
    {
-    "url": "https://cdn.bountyhunter.co/file-presign/f4250001-b8ec-4b38-8014-2094b88ff83f.pdf?dl=2027%E5%A4%A7%E7%94%B2%E5%AA%BD%E5%8E%9F%E5%89%B5%E9%9F%B3%E6%A8%82%E7%B0%A1%E7%AB%A0.pdf",
+    "url": "https://forms.gle/ntKv9Q6RMCaKxWnH6",
     "role": "rules",
     "name": ""
    },
    {
-    "url": "https://forms.gle/ntKv9Q6RMCaKxWnH6",
-    "role": "rules",
-    "name": ""
+    "url": "https://cdn.bountyhunter.co/file-presign/f4250001-b8ec-4b38-8014-2094b88ff83f.pdf?dl=2027%E5%A4%A7%E7%94%B2%E5%AA%BD%E5%8E%9F%E5%89%B5%E9%9F%B3%E6%A8%82%E7%B0%A1%E7%AB%A0.pdf",
+    "role": "announcement",
+    "name": "cdn.bountyhunter.co"
    },
    {
     "url": "https://bhuntr.com/tw/competitions/z8nqgesacta77ujwva",
@@ -2935,13 +3061,8 @@
   "attempts": 1,
   "record": "2026-dajiamazu-original-music",
   "note": "single, checked",
-  "change": "f1a7820937405b63",
-  "tried": "2026-11-25",
-  "second": {
-   "attempts": 1,
-   "tried": "2026-11-25",
-   "note": "single"
-  }
+  "change": "8b54ae0315ec4bde",
+  "tried": "2026-12-18"
  },
  {
   "key": "c0094",
@@ -3014,17 +3135,7 @@
   "deadline": "2027-02-10",
   "urls": [
    {
-    "url": "https://cdn.bountyhunter.co/file-presign/14011837-45e3-4652-bde0-d4efde7dfd7a.docx?dl=B%E5%89%B5%E4%BD%9C%E5%A4%A7%E8%B3%BD-%E8%8B%B1%E6%96%87%E6%8E%88%E6%AC%8A%E6%9B%B8.docx",
-    "role": "rules",
-    "name": ""
-   },
-   {
     "url": "https://cdn.bountyhunter.co/file-presign/18575288-a3c1-41ff-ba9c-30db8c6f7d50.pdf?dl=%E9%9D%92%E5%B9%B4%E5%9C%98-%E7%AC%AC%E4%B8%83%E5%B1%86%E3%80%8C%E4%B8%89%E5%A5%BD%E6%AD%8C%E6%9B%B2%E3%80%8D%E5%89%B5%E4%BD%9C%E5%A4%A7%E8%B3%BD%E7%B0%A1%E7%AB%A0.pdf",
-    "role": "rules",
-    "name": ""
-   },
-   {
-    "url": "https://cdn.bountyhunter.co/file-presign/4b4061ff-946c-48cd-9e50-79230c3994e2.pdf?dl=C%20venerable%20master%20Hsing%20Yun_s%20lyrics.pdf",
     "role": "rules",
     "name": ""
    },
@@ -3039,14 +3150,24 @@
     "name": ""
    },
    {
+    "url": "https://forms.gle/ApHPeZTUmMenxMtZ6",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://cdn.bountyhunter.co/file-presign/4b4061ff-946c-48cd-9e50-79230c3994e2.pdf?dl=C%20venerable%20master%20Hsing%20Yun_s%20lyrics.pdf",
+    "role": "rules",
+    "name": ""
+   },
+   {
     "url": "https://cdn.bountyhunter.co/file-presign/9e45f2ed-14df-48aa-b4d2-dc36d98ba809.pdf?dl=C%E6%98%9F%E9%9B%B2%E5%A4%A7%E5%B8%AB%E8%A9%A9%E8%A9%9E%E5%BA%AB-%E4%B8%AD%E6%96%87.pdf",
     "role": "rules",
     "name": ""
    },
    {
-    "url": "https://forms.gle/ApHPeZTUmMenxMtZ6",
-    "role": "rules",
-    "name": ""
+    "url": "https://cdn.bountyhunter.co/file-presign/14011837-45e3-4652-bde0-d4efde7dfd7a.docx?dl=B%E5%89%B5%E4%BD%9C%E5%A4%A7%E8%B3%BD-%E8%8B%B1%E6%96%87%E6%8E%88%E6%AC%8A%E6%9B%B8.docx",
+    "role": "announcement",
+    "name": "cdn.bountyhunter.co"
    },
    {
     "url": "https://bhuntr.com/tw/competitions/fj36o93ctawywuwaox",
@@ -3061,10 +3182,11 @@
   "attempts": 1,
   "record": "2027-blia-three-acts-song",
   "note": "single, checked",
-  "tried": "2026-11-24",
+  "tried": "2026-12-18",
+  "change": "b5c3f31860485215",
   "second": {
    "attempts": 1,
-   "tried": "2026-11-25",
+   "tried": "2026-12-18",
    "note": "dual"
   }
  },
@@ -3073,11 +3195,6 @@
   "title": "無毒世代・舞所不在 REAL BEAT舞蹈競賽",
   "deadline": null,
   "urls": [
-   {
-    "url": "https://bhuntr.com/tw/competitions/hn08gq19dmlqm8ce1v?utm_source=bhuntr&utm_medium=PROMO_wall&utm_campaign=hn08gq19dmlqm8ce1v",
-    "role": "rules",
-    "name": ""
-   },
    {
     "url": "https://cdn.bountyhunter.co/file-presign/f88fb3da-bdd7-4d49-8d65-59e74e693d03.pdf?dl=2027%E8%88%9E%E8%B9%88%E7%AB%B6%E8%B3%BD_%E5%A0%B1%E5%90%8D%E9%A0%88%E7%9F%A5%E8%88%87%E6%8E%88%E6%AC%8A%E8%B3%87%E6%96%99.pdf",
     "role": "rules",
@@ -3095,6 +3212,11 @@
    },
    {
     "url": "https://www.nknush.kh.edu.tw/wp-content/uploads/sites/129/2026/11/無毒世代·舞所不在-｜REAL-BEAT-舞蹈競賽-活動簡章-1.pdf",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://bhuntr.com/tw/competitions/hn08gq19dmlqm8ce1v?utm_source=bhuntr&utm_medium=PROMO_wall&utm_campaign=hn08gq19dmlqm8ce1v",
     "role": "rules",
     "name": ""
    },
@@ -3121,8 +3243,9 @@
   "attempts": 1,
   "record": "2027-real-beat-dance",
   "note": "single, checked",
-  "tried": "2026-11-30",
-  "change": "9399b553a360ce0e"
+  "tried": "2026-12-18",
+  "change": "c8743c72346b2d26",
+  "joined": true
  },
  {
   "key": "c0098",
@@ -5092,6 +5215,16 @@
   "deadline": null,
   "urls": [
    {
+    "url": "https://award.ysed.org.tw/",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://cdn.bountyhunter.co/file-presign/3a0937d1-20bd-4607-9e8d-d60179f4b6b8.pdf?dl=%E7%AC%AC24%E5%B1%86%E8%82%B2%E7%A7%80%E7%9B%83%E5%89%B5%E6%84%8F%E7%8D%8E%20%E7%AB%B6%E8%B3%BD%E8%BE%A6%E6%B3%95(%E5%87%BD%E6%96%87_%E5%A4%A7%E5%B0%88%E9%99%A2%E6%A0%A1).pdf",
+    "role": "rules",
+    "name": ""
+   },
+   {
     "url": "https://www.ksvs.kh.edu.tw/v4/cpsub/article.php?id=12753",
     "role": "announcement",
     "name": "高雄高工 競賽公告"
@@ -5109,10 +5242,11 @@
   "attempts": 1,
   "record": "2026-ys-award",
   "note": "single, checked",
-  "tried": "2026-11-24",
+  "tried": "2026-12-18",
+  "change": "38c013f71dee3283",
   "second": {
    "attempts": 1,
-   "tried": "2026-11-24",
+   "tried": "2026-12-18",
    "note": "dual"
   }
  },
@@ -6416,8 +6550,8 @@
   "attempts": 1,
   "record": "2026-national-skills-north",
   "note": "single, checked",
-  "tried": "2026-12-17",
-  "change": "add610bae55c3827"
+  "tried": "2026-12-18",
+  "change": "0487ad4408fa874a"
  },
  {
   "key": "c0198",
@@ -10836,9 +10970,14 @@
   "deadline": null,
   "urls": [
    {
-    "url": "https://www.wdasec.gov.tw/cp.aspx?n=22F8F9B0FC303AA3",
+    "url": "https://www.taivs.tp.edu.tw/content?a=T0RESVRucFpOVTVVUVhkT2VrVTl4a0VSTkp6YTY1RWUwc0dWaW50ZWx5",
     "role": "rules",
     "name": ""
+   },
+   {
+    "url": "https://www.wdasec.gov.tw/cp.aspx?n=22F8F9B0FC303AA3",
+    "role": "announcement",
+    "name": "www.wdasec.gov.tw"
    },
    {
     "url": "https://www.wdasec.gov.tw/News_Content.aspx?n=F240F6BB01FE46BA&sms=DD855C7DF840A224&s=882902DA0B0ABE68",
@@ -10888,9 +11027,9 @@
   "attempts": 1,
   "record": "2027-national-skills-competition",
   "note": "single, checked",
-  "tried": "2026-12-17",
+  "tried": "2026-12-18",
   "searched": "2026-11-26",
-  "change": "45dfe62f24f61846"
+  "change": "b4553525dc8312bc"
  },
  {
   "key": "c0323",
@@ -13046,9 +13185,24 @@
   "deadline": null,
   "urls": [
    {
+    "url": "https://esports.pagamo.org/register/2026tzuchi_ep_worldcup_taiwan/information",
+    "role": "rules",
+    "name": ""
+   },
+   {
     "url": "https://bhuntr.com/tw/competitions/8oscdge4r5owcqlext",
     "role": "announcement",
     "name": "獎金獵人 競賽平台"
+   },
+   {
+    "url": "https://drive.google.com/file/d/1eNiWySLc9JfMKK5pMvf1xq2bP2vj2LWU/view",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://esportsopen.pagamo.org/2026tzuchi-ep-worldcup-cn",
+    "role": "rules",
+    "name": ""
    }
   ],
   "seen_in": "discover",
@@ -13058,10 +13212,11 @@
   "attempts": 1,
   "record": "2027-tzuchi-pagamo-ep-worldcup",
   "note": "single, checked",
-  "tried": "2026-11-26",
+  "tried": "2026-12-18",
+  "change": "429acec1c2a5677e",
   "second": {
    "attempts": 1,
-   "tried": "2026-11-30",
+   "tried": "2026-12-18",
    "note": "dual"
   }
  },
@@ -16834,7 +16989,7 @@
   "deadline": null,
   "urls": [
    {
-    "url": "https://sites.google.com/view/gladworldcontest/競賽辦法/競賽評選規則",
+    "url": "https://drive.google.com/file/d/1xIMJZP6923rIXbaVTwuElaklR6pe5M1_/view?usp=sharing",
     "role": "rules",
     "name": ""
    },
@@ -16847,6 +17002,11 @@
     "url": "https://www.nknush.kh.edu.tw/wp-content/uploads/sites/129/2026/06/2.華人資訊語文競技與創意設計大賞.pdf",
     "role": "rules",
     "name": ""
+   },
+   {
+    "url": "https://sites.google.com/view/gladworldcontest/競賽辦法/競賽評選規則",
+    "role": "announcement",
+    "name": "sites.google.com"
    },
    {
     "url": "https://sites.google.com/view/gladworldcontest/faq",
@@ -16911,12 +17071,12 @@
   "attempts": 1,
   "record": "2026-esp-vocabulary-listening-speaking",
   "note": "single, checked",
-  "tried": "2026-12-15",
-  "change": "a952e7e796805701",
+  "tried": "2026-12-18",
+  "change": "f2877d1d8f592548",
   "second": {
    "attempts": 1,
-   "tried": "2026-12-15",
-   "note": "dual"
+   "tried": "2026-12-18",
+   "note": "single"
   }
  },
  {
@@ -20708,7 +20868,12 @@
   "attempts": 1,
   "record": "2026-egoi-tw-selection-prelim",
   "note": "single, checked",
-  "tried": "2026-12-01"
+  "tried": "2026-12-01",
+  "second": {
+   "attempts": 1,
+   "tried": "2026-12-18",
+   "note": "dual"
+  }
  },
  {
   "key": "c0648",
@@ -20929,6 +21094,11 @@
     "url": "https://www.chsh.chc.edu.tw/p/406-1009-174160,r70.php?Lang=zh-tw",
     "role": "announcement",
     "name": "彰化高中 競賽公告"
+   },
+   {
+    "url": "https://tpmso.org/ipho/",
+    "role": "rules",
+    "name": ""
    }
   ],
   "seen_in": "discover",
@@ -20938,7 +21108,12 @@
   "attempts": 1,
   "record": "2025-ipho-apho-tw-selection",
   "note": "single, checked",
-  "tried": "2026-12-01"
+  "tried": "2026-12-01",
+  "second": {
+   "attempts": 1,
+   "tried": "2026-12-18",
+   "note": "disputed"
+  }
  },
  {
   "key": "c0657",
@@ -21463,16 +21638,6 @@
   "deadline": null,
   "urls": [
    {
-    "url": "https://bhuntr.com/tw/competitions/4ugkw290tz3ojyw21w",
-    "role": "announcement",
-    "name": "獎金獵人 競賽平台"
-   },
-   {
-    "url": "https://bhuntr.com/tw/competitions/98vnlc249q4ydbbtom",
-    "role": "announcement",
-    "name": "獎金獵人 競賽平台"
-   },
-   {
     "url": "https://cornsoft.us/",
     "role": "rules",
     "name": ""
@@ -21481,6 +21646,16 @@
     "url": "https://cornsoft.us/race.html",
     "role": "rules",
     "name": ""
+   },
+   {
+    "url": "https://bhuntr.com/tw/competitions/4ugkw290tz3ojyw21w",
+    "role": "announcement",
+    "name": "獎金獵人 競賽平台"
+   },
+   {
+    "url": "https://bhuntr.com/tw/competitions/98vnlc249q4ydbbtom",
+    "role": "announcement",
+    "name": "獎金獵人 競賽平台"
    }
   ],
   "seen_in": "discover",
@@ -21490,11 +21665,12 @@
   "attempts": 1,
   "record": "2026-chithink-stock-simulation",
   "note": "single, unverified",
-  "tried": "2026-12-01",
+  "tried": "2026-12-18",
   "searched": "2026-12-01",
+  "change": "c3445b13429356d9",
   "second": {
    "attempts": 1,
-   "tried": "2026-12-01",
+   "tried": "2026-12-18",
    "note": "dual"
   }
  },
@@ -21877,6 +22053,21 @@
   "deadline": null,
   "urls": [
    {
+    "url": "https://cdn.bountyhunter.co/file-presign/42f19039-6bae-4661-9cf1-65f799c7a8db.pdf?dl=2.0%E7%AC%AC%E5%85%AB%E5%B1%86%E3%80%8C%E4%B8%89%E5%A5%BD%E6%AD%8C%E6%9B%B2%E3%80%8D%E8%88%9E%E8%B9%88%E5%89%B5%E6%84%8F%E5%A4%A7%E8%B3%BD-%E6%B4%BB%E5%8B%95%E7%B0%A1%E7%AB%A0.pdf",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://cdn.bountyhunter.co/file-presign/6d738bdb-123e-493c-b77b-b448cafc0d06.pdf?dl=2.0%E7%AC%AC%E5%85%AB%E5%B1%86%E3%80%8C%E4%B8%89%E5%A5%BD%E6%AD%8C%E6%9B%B2%E3%80%8D%E6%AD%8C%E5%94%B1%E8%A7%80%E6%91%A9%E8%B3%BD-%E6%B4%BB%E5%8B%95%E7%B0%A1%E7%AB%A0.pdf",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://forms.gle/nrtDSbzX9aKR3NVMA",
+    "role": "rules",
+    "name": ""
+   },
+   {
     "url": "https://bhuntr.com/tw/competitions/c6gcbeihhi3u9tqdkb",
     "role": "announcement",
     "name": "獎金獵人 競賽平台"
@@ -21889,10 +22080,11 @@
   "attempts": 1,
   "record": "2027-blia-sanhao-song-dance",
   "note": "single, checked",
-  "tried": "2026-12-01",
+  "tried": "2026-12-18",
+  "change": "21e16a222a6d3634",
   "second": {
    "attempts": 1,
-   "tried": "2026-12-01",
+   "tried": "2026-12-18",
    "note": "dual"
   }
  },
@@ -21901,6 +22093,21 @@
   "title": "2026 STR賽創爾國際人型機器人競技",
   "deadline": null,
   "urls": [
+   {
+    "url": "https://cdn.bountyhunter.co/file-presign/5c900a39-4c3a-4305-bc18-dd81ab669a72.pdf?dl=2026%E8%B3%BD%E5%89%B5%E7%88%BE%E5%9C%8B%E9%9A%9B%E4%BA%BA%E5%9E%8B%E6%A9%9F%E5%99%A8%E4%BA%BA%E9%87%8D%E9%87%8F%E7%B4%9A%E6%A0%BC%E9%AC%A5%E6%93%82%E5%8F%B0%E8%B3%BD-%E6%AF%94%E8%B3%BD%E8%A6%8F%E5%89%87(261105).pdf",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://cdn.bountyhunter.co/file-presign/bfc8fd59-4011-44a7-8279-04b9fe21e362.pdf?dl=2026%E8%B3%BD%E5%89%B5%E7%88%BE%E5%9C%8B%E9%9A%9B%E4%BA%BA%E5%9E%8B%E6%A9%9F%E5%99%A8%E4%BA%BA%E8%BC%95%E9%87%8F%E7%B4%9A%E6%A0%BC%E9%AC%A5%E6%93%82%E5%8F%B0%E8%B3%BD-%E6%AF%94%E8%B3%BD%E8%A6%8F%E5%89%87(261105).pdf",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://forms.gle/vuZw99xCkQnKCmSA6",
+    "role": "rules",
+    "name": ""
+   },
    {
     "url": "https://bhuntr.com/tw/competitions/c8j7ay34z3c8c4p558",
     "role": "announcement",
@@ -21913,14 +22120,10 @@
   "status": "done",
   "attempts": 1,
   "record": "2026-str-humanoid-robot-combat",
-  "note": "search found nothing that names this contest and edition",
-  "tried": "2026-12-01",
+  "note": "single, checked",
+  "tried": "2026-12-18",
   "searched": "2026-12-01",
-  "second": {
-   "attempts": 1,
-   "tried": "2026-12-01",
-   "note": "single"
-  }
+  "change": "06731533aa9e4d3a"
  },
  {
   "key": "c0698",
@@ -22060,8 +22263,9 @@
   "attempts": 1,
   "record": "2026-taoyuan-yige-parade",
   "note": "single, checked",
-  "tried": "2026-12-17",
-  "change": "d40761eb60d532f4"
+  "tried": "2026-12-18",
+  "change": "898c5e7caac8cebc",
+  "joined": true
  },
  {
   "key": "c0704",
@@ -22149,6 +22353,16 @@
   "deadline": null,
   "urls": [
    {
+    "url": "https://cdn.bountyhunter.co/file-presign/d8048ad6-0e7b-4c0d-9167-802f389b84fb.pdf?dl=20261117_%E7%84%8A%E6%8E%A5%E5%BD%B1%E7%89%87%E7%AB%B6%E8%B3%BD%E7%B0%A1%E7%AB%A0_v3.pdf",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://dac.pse.is/9v7syp",
+    "role": "rules",
+    "name": ""
+   },
+   {
     "url": "https://bhuntr.com/tw/competitions/j56wuvyfs739im0e64",
     "role": "announcement",
     "name": "獎金獵人 競賽平台"
@@ -22161,12 +22375,8 @@
   "attempts": 1,
   "record": "2026-jiequn-welding-video",
   "note": "single, checked",
-  "tried": "2026-12-01",
-  "second": {
-   "attempts": 1,
-   "tried": "2026-12-01",
-   "note": "dual"
-  }
+  "tried": "2026-12-18",
+  "change": "3b212653fa358c5b"
  },
  {
   "key": "c0709",
@@ -22234,6 +22444,31 @@
   "deadline": null,
   "urls": [
    {
+    "url": "https://cdn.bountyhunter.co/file-presign/9876b9a0-fe59-4d5a-b425-2c18214bae90.pdf?dl=%E7%AC%AC%E4%BA%8C%E5%B1%86%E7%B6%A0%E5%BD%B1%E5%89%B5%E4%BD%9C%E7%8D%8E_%E9%99%84%E4%BB%B6%E4%B8%80_%E8%91%97%E4%BD%9C%E6%AC%8A%E6%93%94%E4%BF%9D%E6%9A%A8%E6%8E%88%E6%AC%8A%E5%88%87%E7%B5%90%E6%9B%B8.pdf",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://cdn.bountyhunter.co/file-presign/b40744b8-468b-4da9-908e-72077e0a7e5d.pdf?dl=%E7%AC%AC%E4%BA%8C%E5%B1%86%E7%B6%A0%E5%BD%B1%E5%89%B5%E4%BD%9C%E7%8D%8E_%E9%99%84%E4%BB%B6%E4%BA%8C_%E5%9C%98%E9%9A%8A%E4%BB%A3%E8%A1%A8%E4%BA%BA%E5%88%87%E7%B5%90%E6%9B%B8%EF%BC%88%E7%94%9F%E6%85%8B%E5%AD%B8%E6%A0%A1%E7%B5%84%EF%BC%89.pdf",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://cdn.bountyhunter.co/file-presign/fccd1bc9-a8b7-49cb-a7ad-876a065b9169.pdf?dl=%E7%AC%AC%E4%BA%8C%E5%B1%86%E7%B6%A0%E5%BD%B1%E5%89%B5%E4%BD%9C%E7%8D%8E_%E6%B4%BB%E5%8B%95%E7%B0%A1%E7%AB%A0.pdf",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://cdn.bountyhunter.co/file-presign/fe590d34-39ae-4526-ad42-dfdf0edd39e8.pdf?dl=%E7%AC%AC%E4%BA%8C%E5%B1%86%E7%B6%A0%E5%BD%B1%E5%89%B5%E4%BD%9C%E7%8D%8E_%E9%99%84%E4%BB%B6%E4%B8%89_%E5%8F%83%E8%B3%BD%E8%B3%87%E6%A0%BC%E5%88%87%E7%B5%90%E6%9B%B8%EF%BC%88%E7%A4%BE%E6%9C%83%E5%A4%A7%E7%9C%BE%E6%96%B0%E7%A7%80%E7%B5%84%EF%BC%89.pdf",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://hannstarfoundation.org/greencreativeaward",
+    "role": "rules",
+    "name": ""
+   },
+   {
     "url": "https://bhuntr.com/tw/competitions/l841j0qpe08jsb7ftg",
     "role": "announcement",
     "name": "獎金獵人 競賽平台"
@@ -22246,10 +22481,11 @@
   "attempts": 1,
   "record": "2027-green-creative-award",
   "note": "single, checked",
-  "tried": "2026-12-01",
+  "tried": "2026-12-18",
+  "change": "288155d72a04282f",
   "second": {
    "attempts": 1,
-   "tried": "2026-12-01",
+   "tried": "2026-12-18",
    "note": "dual"
   }
  },
@@ -22258,6 +22494,41 @@
   "title": "(WFDA)世界前瞻設計獎",
   "deadline": null,
   "urls": [
+   {
+    "url": "https://www.worldfrontdesign.com",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://www.worldfrontdesign.com/?utm_source=bhuntr&utm_medium=referral&utm_campaign=bhuntr_ads",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://www.worldfrontdesign.com/about",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://www.worldfrontdesign.com/apply",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://www.worldfrontdesign.com/awards",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://www.worldfrontdesign.com/categories",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://www.worldfrontdesign.com/terms",
+    "role": "rules",
+    "name": ""
+   },
    {
     "url": "https://bhuntr.com/tw/competitions/lr74iwl9ln9schuha3",
     "role": "announcement",
@@ -22271,10 +22542,11 @@
   "attempts": 1,
   "record": "2026-wfda-winter",
   "note": "single, checked",
-  "tried": "2026-12-01",
+  "tried": "2026-12-18",
+  "change": "2f5f3be477d557da",
   "second": {
    "attempts": 1,
-   "tried": "2026-12-01",
+   "tried": "2026-12-18",
    "note": "dual"
   }
  },
@@ -22477,6 +22749,21 @@
   "deadline": null,
   "urls": [
    {
+    "url": "https://cdn.bountyhunter.co/file-presign/718c646d-8f2b-4470-9b3a-be31b0011940.pdf?dl=2026%E5%A3%AB%E6%9E%97%E5%AE%98%E9%82%B8%E8%8F%8A%E5%B1%95%E6%94%9D%E5%BD%B1%E6%AF%94%E8%B3%BD-%E7%B0%A1%E7%AB%A0.pdf",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://contest.bhuntr.com/tw/pb7f5lsrccr153rxc2",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://contest.bhuntr.com/tw/pb7f5lsrccr153rxc2/home/",
+    "role": "rules",
+    "name": ""
+   },
+   {
     "url": "https://bhuntr.com/tw/competitions/pb7f5lsrccr153rxc2",
     "role": "announcement",
     "name": "獎金獵人 競賽平台"
@@ -22489,12 +22776,8 @@
   "attempts": 1,
   "record": "2026-shilin-chrysanthemum-photo",
   "note": "single, checked",
-  "tried": "2026-12-01",
-  "second": {
-   "attempts": 1,
-   "tried": "2026-12-01",
-   "note": "dual"
-  }
+  "tried": "2026-12-18",
+  "change": "4379e0408616c577"
  },
  {
   "key": "c0723",
@@ -22522,6 +22805,36 @@
   "deadline": null,
   "urls": [
    {
+    "url": "https://www.worldoriginalarts.com/",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://www.worldoriginalarts.com/apply",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://www.worldoriginalarts.com/awards",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://www.worldoriginalarts.com/categories",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://www.worldoriginalarts.com/entry-info",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://www.worldoriginalarts.com/terms-conditions",
+    "role": "rules",
+    "name": ""
+   },
+   {
     "url": "https://bhuntr.com/tw/competitions/rnnultdre64ceji23q",
     "role": "announcement",
     "name": "獎金獵人 競賽平台"
@@ -22534,12 +22847,8 @@
   "attempts": 1,
   "record": "2026-world-original-arts-awards",
   "note": "single, checked",
-  "tried": "2026-12-01",
-  "second": {
-   "attempts": 1,
-   "tried": "2026-12-01",
-   "note": "disputed"
-  }
+  "tried": "2026-12-18",
+  "change": "c774b40e50be256e"
  },
  {
   "key": "c0725",
@@ -22573,8 +22882,8 @@
   "urls": [
    {
     "url": "https://www.penghu.gov.tw/edu/home.jsp?id=93&act=view&dataserno=202611020009&mserno=201707110001",
-    "role": "rules",
-    "name": ""
+    "role": "announcement",
+    "name": "www.penghu.gov.tw"
    },
    {
     "url": "https://www.penghu.gov.tw/uploaddowndoc?file=msg/202611021052211.pdf&filedisplay=2026%E5%B9%B4%E6%BE%8E%E6%B9%96%E7%B8%A3%E3%80%8C%E6%BE%8E%E6%B9%96%E6%89%B6%E8%BC%AA%E7%A4%BE%E7%9B%83%E3%80%8D%E7%AC%AC%E4%B8%83%E5%B1%86%E6%9B%B8%E6%B3%95%E6%AF%94%E8%B3%BD%E5%AF%A6%E6%96%BD%E8%A8%88%E7%95%AB-%E7%B5%A6%E7%B8%A3%E5%BA%9C.pdf&flag=doc",
@@ -22609,8 +22918,8 @@
   "attempts": 1,
   "record": "2026-penghu-rotary-calligraphy",
   "note": "single, checked",
-  "tried": "2026-12-17",
-  "change": "0a2ff651cc6b9dfa"
+  "tried": "2026-12-18",
+  "change": "fb1b1d6e8fa4dede"
  },
  {
   "key": "c0727",
@@ -22758,6 +23067,16 @@
   "deadline": null,
   "urls": [
    {
+    "url": "https://cdn.bountyhunter.co/file-presign/7bdaad5b-cf05-436b-b719-de2ef235d430.jpg?dl=2027-%E8%A3%95%E7%8F%8D%E9%A6%A8%E5%89%B5%E6%84%8F%E7%B9%AA%E7%95%AB%E6%AF%94%E8%B3%BD%E6%B5%B7%E5%A0%B1.jpg",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://www.yjs.com.tw/Foundation/Detail/675",
+    "role": "rules",
+    "name": ""
+   },
+   {
     "url": "https://bhuntr.com/tw/competitions/unlw3vgk5b7vy0a9wh",
     "role": "announcement",
     "name": "獎金獵人 競賽平台"
@@ -22770,10 +23089,11 @@
   "attempts": 1,
   "record": "2027-yjs-creative-painting",
   "note": "single, checked",
-  "tried": "2026-12-01",
+  "tried": "2026-12-18",
+  "change": "4e6b6afb8f1982fd",
   "second": {
    "attempts": 1,
-   "tried": "2026-12-01",
+   "tried": "2026-12-18",
    "note": "dual"
   }
  },
@@ -22803,11 +23123,6 @@
   "deadline": null,
   "urls": [
    {
-    "url": "https://khh.travel/file/6703/",
-    "role": "rules",
-    "name": ""
-   },
-   {
     "url": "https://khh.travel/file/6704/",
     "role": "rules",
     "name": ""
@@ -22816,6 +23131,11 @@
     "url": "https://khh.travel/zh-tw/event/news/8192/",
     "role": "rules",
     "name": ""
+   },
+   {
+    "url": "https://khh.travel/file/6703/",
+    "role": "announcement",
+    "name": "khh.travel"
    },
    {
     "url": "https://bhuntr.com/tw/competitions/wn2pjqltpemniynk78",
@@ -22830,11 +23150,11 @@
   "attempts": 1,
   "record": "2026-neimen-creative-songjiang",
   "note": "single, checked",
-  "tried": "2026-12-09",
-  "change": "f5b7fdba460a7061",
+  "tried": "2026-12-18",
+  "change": "6910e23ae2006087",
   "second": {
    "attempts": 1,
-   "tried": "2026-12-09",
+   "tried": "2026-12-18",
    "note": "dual"
   }
  },
@@ -23350,11 +23670,6 @@
     "name": ""
    },
    {
-    "url": "https://www.nknush.kh.edu.tw/announcement/21299/%e5%85%ac%e5%91%8a%e8%a8%93%e8%82%b2%e7%b5%84%e5%83%91%e5%85%89%e7%a7%91%e6%8a%80%e5%a4%a7%e5%ad%b8%e3%80%8c2027%e7%ac%ac%e4%ba%94%e5%b1%86%e5%83%91%e5%85%89%e8%a1%8c%e6%b5%81%e7%9b%83-%e5%85%a8/",
-    "role": "rules",
-    "name": ""
-   },
-   {
     "url": "https://www.nknush.kh.edu.tw/wp-content/uploads/sites/129/2026/10/「2027第五屆僑光行流盃-全國高中職創意行銷競賽」.pdf",
     "role": "rules",
     "name": ""
@@ -23368,18 +23683,30 @@
     "url": "https://www.nknush.kh.edu.tw/wp-content/uploads/sites/129/2026/10/「2027第五屆僑光行流盃-全國高中職創意行銷競賽」2.pdf",
     "role": "rules",
     "name": ""
+   },
+   {
+    "url": "https://bhuntr.com/tw/competitions/2rixr1mfdnplg4o8qh",
+    "role": "announcement",
+    "name": "bhuntr.com"
+   },
+   {
+    "url": "https://www.nknush.kh.edu.tw/announcement/21299/%e5%85%ac%e5%91%8a%e8%a8%93%e8%82%b2%e7%b5%84%e5%83%91%e5%85%89%e7%a7%91%e6%8a%80%e5%a4%a7%e5%ad%b8%e3%80%8c2027%e7%ac%ac%e4%ba%94%e5%b1%86%e5%83%91%e5%85%89%e8%a1%8c%e6%b5%81%e7%9b%83-%e5%85%a8/",
+    "role": "announcement",
+    "name": "高師大附中轉發公告（含公文、附件1辦法與附件2海報）"
    }
   ],
   "seen_in": "record",
   "first_seen": "2026-11-20",
   "last_seen": "2026-11-24",
   "status": "done",
-  "attempts": 0,
+  "attempts": 1,
   "record": "2027-ocu-mdm-marketing",
-  "note": null,
+  "note": "single, checked",
+  "change": "0476570293fca7de",
+  "tried": "2026-12-18",
   "second": {
    "attempts": 1,
-   "tried": "2026-11-24",
+   "tried": "2026-12-18",
    "note": "dual"
   }
  },
@@ -23590,6 +23917,11 @@
   "deadline": "2026-12-07",
   "urls": [
    {
+    "url": "https://drive.google.com/file/d/1qjQ3ch5U-Uz61DAdwi237hLRPIlB4K0Q/view?usp=sharing",
+    "role": "rules",
+    "name": ""
+   },
+   {
     "url": "https://yct168.wda.gov.tw/News_Content.aspx?n=CAE0AF9754BB674E&sms=FE9FE34EF32CD163&s=C18A8A8086F3517F",
     "role": "announcement",
     "name": "yct168.wda.gov.tw"
@@ -23622,8 +23954,8 @@
   "attempts": 1,
   "record": "2026-national-skills-south-57",
   "note": "single, checked",
-  "tried": "2026-12-17",
-  "change": "20b7c5ff763b5c8b"
+  "tried": "2026-12-18",
+  "change": "175f264fcd465920"
  },
  {
   "key": "c0761",
@@ -24445,16 +24777,6 @@
   "deadline": null,
   "urls": [
    {
-    "url": "https://www.nobelinvention.com/awards.html",
-    "role": "rules",
-    "name": ""
-   },
-   {
-    "url": "https://www.nobelinvention.com/awards.html#rules",
-    "role": "rules",
-    "name": ""
-   },
-   {
     "url": "https://www.nobelinvention.com/fees.html",
     "role": "rules",
     "name": ""
@@ -24480,6 +24802,16 @@
     "name": ""
    },
    {
+    "url": "https://www.nobelinvention.com/awards.html#rules",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://www.nobelinvention.com/awards.html",
+    "role": "announcement",
+    "name": "www.nobelinvention.com"
+   },
+   {
     "url": "https://www.nobelinvention.com/",
     "role": "announcement",
     "name": "www.nobelinvention.com"
@@ -24502,11 +24834,11 @@
   "attempts": 1,
   "record": "2027-nobel-master-invention-expo",
   "note": "single, checked",
-  "tried": "2026-12-15",
-  "change": "1ccbb5d0be31610a",
+  "tried": "2026-12-18",
+  "change": "52a073806385d63c",
   "second": {
    "attempts": 1,
-   "tried": "2026-12-15",
+   "tried": "2026-12-18",
    "note": "dual"
   }
  },
@@ -24747,6 +25079,36 @@
   "deadline": null,
   "urls": [
    {
+    "url": "https://www.wgsda.com/",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://www.wgsda.com/about",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://www.wgsda.com/apply",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://www.wgsda.com/entry-info",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://www.wgsda.com/terms",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://www.wgsda.com/wgsda-categories",
+    "role": "rules",
+    "name": ""
+   },
+   {
     "url": "https://bhuntr.com/tw/competitions/p7su52krxysn2ph8uj",
     "role": "announcement",
     "name": "獎金獵人 競賽平台"
@@ -24759,10 +25121,11 @@
   "attempts": 1,
   "record": "2027-wgsda",
   "note": "single, checked",
-  "tried": "2026-12-01",
+  "tried": "2026-12-18",
+  "change": "ea8a0531d75dd5c0",
   "second": {
    "attempts": 1,
-   "tried": "2026-12-01",
+   "tried": "2026-12-18",
    "note": "dual"
   }
  },
@@ -25000,6 +25363,36 @@
   "deadline": null,
   "urls": [
    {
+    "url": "https://cdn.bountyhunter.co/file-presign/0441e69d-c730-4540-9fe1-fa01455783b7.pdf?dl=%E9%99%84%E4%BB%B6%E4%BA%8C%EF%BC%9A%E5%8F%83%E5%8A%A0%E5%8F%8A%E8%91%97%E4%BD%9C%E6%AC%8A%E8%AE%93%E8%88%87%E5%90%8C%E6%84%8F%E6%9B%B8.pdf",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://cdn.bountyhunter.co/file-presign/a0ec6632-e56a-4fcd-827b-a6928355c9fc.pdf?dl=%E8%87%BA%E5%8C%97%E5%B8%82%E5%BB%BA%E7%AF%89%E7%AE%A1%E7%90%86%E5%B7%A5%E7%A8%8B%E8%99%95%20LOGO%20%E8%A8%AD%E8%A8%88%E5%BE%B5%E9%81%B8%E6%B4%BB%E5%8B%95%E7%B0%A1%E7%AB%A0.pdf",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://cdn.bountyhunter.co/file-presign/ad3c2aeb-7e28-405a-b829-048f688d14eb.jpg?dl=%E9%99%84%E4%BB%B6%E5%9B%9B%EF%BC%9A%E5%8F%83%E9%81%B8%E4%BD%9C%E5%93%81%E8%A8%AD%E8%A8%88%E8%AA%AA%E6%98%8E%E6%9B%B8%E8%A1%A8%E6%A0%BC.jpg",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://cdn.bountyhunter.co/file-presign/c7b7cb4a-20d1-4aa8-bff8-0add441c3279.pdf?dl=%E9%99%84%E4%BB%B6%E4%B8%80%EF%BC%9A%E8%87%BA%E5%8C%97%E5%B8%82%E5%BB%BA%E7%AF%89%E7%AE%A1%E7%90%86%E5%B7%A5%E7%A8%8B%E8%99%95%20LOGO%20%E8%A8%AD%E8%A8%88%E5%BE%B5%E9%81%B8%E5%A0%B1%E5%90%8D%E8%A1%A8.pdf",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://cdn.bountyhunter.co/file-presign/dcc98102-b339-4fe9-9f19-eb0e05b72ff5.ai?dl=%E9%99%84%E4%BB%B6%E5%9B%9B%EF%BC%9A%E5%8F%83%E9%81%B8%E4%BD%9C%E5%93%81%E8%A8%AD%E8%A8%88%E8%AA%AA%E6%98%8E%E6%9B%B8%E8%A1%A8%E6%A0%BC.ai",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://cdn.bountyhunter.co/file-presign/e7a1d8e5-b935-423a-aa64-464dfbc063c7.pdf?dl=%E9%99%84%E4%BB%B6%E4%B8%89%EF%BC%9A%E5%80%8B%E4%BA%BA%E8%B3%87%E6%96%99%E8%92%90%E9%9B%86%E8%99%95%E7%90%86%E5%88%A9%E7%94%A8%E5%91%8A%E7%9F%A5%E5%90%8C%E6%84%8F%E6%9B%B8.pdf",
+    "role": "rules",
+    "name": ""
+   },
+   {
     "url": "https://bhuntr.com/tw/competitions/ltpfz5ubhmlq85wpbs",
     "role": "announcement",
     "name": "獎金獵人 競賽平台"
@@ -25012,18 +25405,25 @@
   "attempts": 1,
   "record": "2027-taipei-cmo-logo-design",
   "note": "single, checked",
-  "tried": "2026-12-01",
-  "second": {
-   "attempts": 1,
-   "tried": "2026-12-01",
-   "note": "dual"
-  }
+  "tried": "2026-12-18",
+  "change": "8be6f70aa933eff5",
+  "joined": true
  },
  {
   "key": "c0814",
   "title": "2027 TOYOTA全球夢想車創意繪畫大賽",
   "deadline": null,
   "urls": [
+   {
+    "url": "https://toyotatwevent.com/event/dreamcar/activities.html",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://toyotatwevent.com/event/dreamcar/apply.html",
+    "role": "rules",
+    "name": ""
+   },
    {
     "url": "https://bhuntr.com/tw/competitions/pl33l48gwop5udohzm",
     "role": "announcement",
@@ -25037,11 +25437,12 @@
   "attempts": 1,
   "record": "2027-toyota-dream-car-art",
   "note": "single, checked",
-  "tried": "2026-12-01",
+  "tried": "2026-12-18",
+  "change": "3beb5761942299a4",
   "second": {
    "attempts": 1,
-   "tried": "2026-12-01",
-   "note": "dual"
+   "tried": "2026-12-18",
+   "note": "disputed"
   }
  },
  {
@@ -25049,6 +25450,16 @@
   "title": "貿協「揚帆之星」校園才藝大賽",
   "deadline": null,
   "urls": [
+   {
+    "url": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=PqRgHhS0EUyV5v_TW8xS0J5-pPFeSK5Ck2Fz--DM_xdUMldZMExESlhFOVVLT0pSOFhIOFQ0RjhYMy4u",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://taitraebs-my.sharepoint.com/:b:/g/personal/lillianchen_taitra_org_tw/IQCNq0ryHMCARpskzS9J2ltqAUwllkd4EE5rA4FRsJazrKM?e=iOaDmg",
+    "role": "rules",
+    "name": ""
+   },
    {
     "url": "https://bhuntr.com/tw/competitions/x65do3vgsexnjvlggn",
     "role": "announcement",
@@ -25058,16 +25469,17 @@
   "seen_in": "discover",
   "first_seen": "2026-12-01",
   "last_seen": "2026-12-01",
-  "status": "done",
+  "status": "skipped",
   "attempts": 1,
   "record": "2026-taitra-sailing-star-talent",
-  "note": "single, checked",
-  "tried": "2026-12-01",
+  "note": "參賽資格限全國大專校院在學學生所組成之校隊、學生社團或跨社團團隊，高中職學生不得報名，不屬本目錄收錄範圍。",
+  "tried": "2026-12-18",
   "second": {
    "attempts": 1,
    "tried": "2026-12-01",
    "note": "dual"
-  }
+  },
+  "change": "6d97ae9dc152887c"
  },
  {
   "key": "c0816",
@@ -25505,6 +25917,21 @@
   "deadline": null,
   "urls": [
    {
+    "url": "http://www.chonghong.org/learing-detail.aspx?articleID=498",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://docs.google.com/document/d/14LtsQq_r74WeYrWZteeNQ_T1i0ZFRRjL/edit?usp=sharing&ouid=113170062878910052334&rtpof=true&sd=true",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://drive.google.com/file/d/1lL3JL17Y8I6ir9W7BRS-WHK20QEacDTR/view?usp=sharing",
+    "role": "rules",
+    "name": ""
+   },
+   {
     "url": "https://bhuntr.com/tw/competitions/t9xdpbf0iy13sg21ht",
     "role": "announcement",
     "name": "獎金獵人 競賽平台"
@@ -25517,10 +25944,11 @@
   "attempts": 1,
   "record": "2027-chonghong-rainbow-photo-story",
   "note": "single, checked",
-  "tried": "2026-12-02",
+  "tried": "2026-12-18",
+  "change": "2bb9325b428eeaa2",
   "second": {
    "attempts": 1,
-   "tried": "2026-12-02",
+   "tried": "2026-12-18",
    "note": "dual"
   }
  },
@@ -26093,14 +26521,14 @@
   "deadline": null,
   "urls": [
    {
-    "url": "https://deglobalartagencya.wixforms.com/f/7529418338510832727",
+    "url": "https://www.deglobalart-alea.com/zh/taiwan-design-illustration-awards",
     "role": "rules",
     "name": ""
    },
    {
-    "url": "https://www.deglobalart-alea.com/zh/taiwan-design-illustration-awards",
-    "role": "rules",
-    "name": ""
+    "url": "https://deglobalartagencya.wixforms.com/f/7529418338510832727",
+    "role": "announcement",
+    "name": "deglobalartagencya.wixforms.com"
    },
    {
     "url": "https://bhuntr.com/tw/competitions/dtpa17sh7qhjdpgtm7",
@@ -26115,11 +26543,11 @@
   "attempts": 1,
   "record": "2027-taiwan-design-illustration-awards",
   "note": "single, checked",
-  "tried": "2026-12-09",
-  "change": "f43c2be1a76abceb",
+  "tried": "2026-12-18",
+  "change": "815aba7de52dcd2d",
   "second": {
    "attempts": 1,
-   "tried": "2026-12-09",
+   "tried": "2026-12-18",
    "note": "dual"
   }
  },
@@ -26128,6 +26556,16 @@
   "title": "2027成功台語講智識競賽",
   "deadline": null,
   "urls": [
+   {
+    "url": "https://cdn.bountyhunter.co/file-presign/28753dd5-5a53-4e8f-8bdb-d8d8b9c2cde1.pdf?dl=2027%E6%88%90%E5%8A%9F%E5%8F%B0%E8%AA%9E%E8%AC%9B%E6%99%BA%E8%AD%98%E7%AB%B6%E8%B3%BD%E8%BE%A6%E6%B3%9520261115%E6%9C%80%E6%96%B0%E5%85%AC%E5%91%8A%E7%89%88jsbfggbwww.pdf",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://forms.gle/FXQ7HJ6T5K9GFkkt7",
+    "role": "rules",
+    "name": ""
+   },
    {
     "url": "https://bhuntr.com/tw/competitions/nkppjiembel3enrk7g",
     "role": "announcement",
@@ -26141,10 +26579,11 @@
   "attempts": 1,
   "record": "2027-ncku-taigi-knowledge-talk",
   "note": "single, checked",
-  "tried": "2026-12-07",
+  "tried": "2026-12-18",
+  "change": "96afebfa1899aeff",
   "second": {
    "attempts": 1,
-   "tried": "2026-12-07",
+   "tried": "2026-12-18",
    "note": "dual"
   }
  },
@@ -26821,7 +27260,27 @@
   "deadline": null,
   "urls": [
    {
-    "url": "https://cdn.bountyhunter.co/file-presign/0cd194b6-3660-45cb-8c87-ff2dae24a677.pdf?dl=7.2027%20%E5%A6%99%E6%89%8B%E9%87%91%E7%AD%86%E5%88%9D%E8%B3%BD%E7%A4%BE%E6%9C%83%E7%B5%84%E9%A1%8C%E7%9B%AE.pdf",
+    "url": "https://cdn.bountyhunter.co/file-presign/d620546c-b38b-4da9-a4d6-4b0952bff74f.pdf?dl=9.2027%20%E5%A6%99%E6%89%8B%E9%87%91%E7%AD%86%E7%A1%AC%E7%AD%86%E6%9B%B8%E6%B3%95%E5%A4%A7%E8%B3%BD%E5%AF%A6%E6%96%BD%E8%A8%88%E7%95%AB.pdf",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://cdn.bountyhunter.co/file-presign/fd96ee96-1a26-44ee-a86e-1f9a169d137f.pdf?dl=10.2027%20%E5%A6%99%E6%89%8B%E9%87%91%E7%AD%86%E5%88%9D%E8%B3%BD%E5%A0%B1%E5%90%8D%E8%A1%A8.pdf",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://forms.gle/tewoA197ehQMjbBL9",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://sites.google.com/view/tw1120414/",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://cdn.bountyhunter.co/file-presign/941c35d8-769c-4ade-831f-fc5e7aca88d0.pdf?dl=5.2027%20%E5%A6%99%E6%89%8B%E9%87%91%E7%AD%86%E5%88%9D%E8%B3%BD%E4%B8%AD%E5%AD%B8%E7%B5%84%E9%A1%8C%E7%9B%AE.pdf",
     "role": "rules",
     "name": ""
    },
@@ -26846,39 +27305,19 @@
     "name": ""
    },
    {
-    "url": "https://cdn.bountyhunter.co/file-presign/785ef971-a833-4f9e-8f64-9b707ab00bfc.pdf?dl=6.2027%20%E5%A6%99%E6%89%8B%E9%87%91%E7%AD%86%E5%88%9D%E8%B3%BD%E4%B8%AD%E5%AD%B8%E7%B5%84%E6%9B%B8%E5%AF%AB%E7%B4%99.pdf",
-    "role": "rules",
-    "name": ""
-   },
-   {
-    "url": "https://cdn.bountyhunter.co/file-presign/941c35d8-769c-4ade-831f-fc5e7aca88d0.pdf?dl=5.2027%20%E5%A6%99%E6%89%8B%E9%87%91%E7%AD%86%E5%88%9D%E8%B3%BD%E4%B8%AD%E5%AD%B8%E7%B5%84%E9%A1%8C%E7%9B%AE.pdf",
-    "role": "rules",
-    "name": ""
-   },
-   {
     "url": "https://cdn.bountyhunter.co/file-presign/ab4b62d4-2e63-4207-9729-09c20fa9685f.pdf?dl=3.2027%20%E5%A6%99%E6%89%8B%E9%87%91%E7%AD%86%E5%88%9D%E8%B3%BD%E5%9C%8B%E5%B0%8F%E4%B8%AD%E4%BD%8E%E5%B9%B4%E7%B5%84(%E5%9C%8B%E5%B0%8FB%E7%B5%84)%E9%A1%8C%E7%9B%AE.pdf",
     "role": "rules",
     "name": ""
    },
    {
-    "url": "https://cdn.bountyhunter.co/file-presign/d620546c-b38b-4da9-a4d6-4b0952bff74f.pdf?dl=9.2027%20%E5%A6%99%E6%89%8B%E9%87%91%E7%AD%86%E7%A1%AC%E7%AD%86%E6%9B%B8%E6%B3%95%E5%A4%A7%E8%B3%BD%E5%AF%A6%E6%96%BD%E8%A8%88%E7%95%AB.pdf",
-    "role": "rules",
-    "name": ""
+    "url": "https://cdn.bountyhunter.co/file-presign/785ef971-a833-4f9e-8f64-9b707ab00bfc.pdf?dl=6.2027%20%E5%A6%99%E6%89%8B%E9%87%91%E7%AD%86%E5%88%9D%E8%B3%BD%E4%B8%AD%E5%AD%B8%E7%B5%84%E6%9B%B8%E5%AF%AB%E7%B4%99.pdf",
+    "role": "announcement",
+    "name": "cdn.bountyhunter.co"
    },
    {
-    "url": "https://cdn.bountyhunter.co/file-presign/fd96ee96-1a26-44ee-a86e-1f9a169d137f.pdf?dl=10.2027%20%E5%A6%99%E6%89%8B%E9%87%91%E7%AD%86%E5%88%9D%E8%B3%BD%E5%A0%B1%E5%90%8D%E8%A1%A8.pdf",
-    "role": "rules",
-    "name": ""
-   },
-   {
-    "url": "https://forms.gle/tewoA197ehQMjbBL9",
-    "role": "rules",
-    "name": ""
-   },
-   {
-    "url": "https://sites.google.com/view/tw1120414/",
-    "role": "rules",
-    "name": ""
+    "url": "https://cdn.bountyhunter.co/file-presign/0cd194b6-3660-45cb-8c87-ff2dae24a677.pdf?dl=7.2027%20%E5%A6%99%E6%89%8B%E9%87%91%E7%AD%86%E5%88%9D%E8%B3%BD%E7%A4%BE%E6%9C%83%E7%B5%84%E9%A1%8C%E7%9B%AE.pdf",
+    "role": "announcement",
+    "name": "cdn.bountyhunter.co"
    },
    {
     "url": "https://bhuntr.com/tw/competitions/c9e4optfdy1vn2ga21",
@@ -26893,10 +27332,11 @@
   "attempts": 1,
   "record": "2027-miaoshou-jinbi-pen-calligraphy",
   "note": "single, checked",
-  "tried": "2026-12-09",
+  "tried": "2026-12-18",
+  "change": "9d2b5c6700a235d5",
   "second": {
    "attempts": 1,
-   "tried": "2026-12-09",
+   "tried": "2026-12-18",
    "note": "dual"
   }
  },
@@ -26914,6 +27354,11 @@
     "url": "https://bhuntr.com/tw/competitions/jvfs5t6rur5v6wfjko",
     "role": "announcement",
     "name": "獎金獵人 競賽平台"
+   },
+   {
+    "url": "https://fdes.chc.edu.tw/storage/074663/posts/8045/8045.txt",
+    "role": "rules",
+    "name": ""
    }
   ],
   "seen_in": "discover",
@@ -26923,8 +27368,8 @@
   "attempts": 1,
   "record": "2026-erlin-lantern-painting",
   "note": "single, checked",
-  "tried": "2026-12-17",
-  "change": "07f1ae70dc2bf3d5"
+  "tried": "2026-12-18",
+  "change": "7a0f3f7456578197"
  },
  {
   "key": "c0871",
@@ -27038,11 +27483,6 @@
   "deadline": null,
   "urls": [
    {
-    "url": "https://park.lukemedia.com.tw/taiwanese-short-video/",
-    "role": "rules",
-    "name": ""
-   },
-   {
     "url": "https://park.lukemedia.com.tw/taiwanese-short-video/apply",
     "role": "rules",
     "name": ""
@@ -27051,6 +27491,11 @@
     "url": "https://park.lukemedia.com.tw/taiwanese-short-video/rules",
     "role": "rules",
     "name": ""
+   },
+   {
+    "url": "https://park.lukemedia.com.tw/taiwanese-short-video/",
+    "role": "announcement",
+    "name": "park.lukemedia.com.tw"
    },
    {
     "url": "https://bhuntr.com/tw/competitions/rguunzkvreraq6b44x",
@@ -27065,11 +27510,11 @@
   "attempts": 1,
   "record": "2027-taiwanese-short-video",
   "note": "single, checked",
-  "tried": "2026-12-17",
-  "change": "210a0ca4aff48ea4",
+  "tried": "2026-12-18",
+  "change": "39de64725dcfa0ce",
   "second": {
    "attempts": 1,
-   "tried": "2026-12-17",
+   "tried": "2026-12-18",
    "note": "single"
   }
  },
@@ -27078,6 +27523,16 @@
   "title": "味滋康鮮藏柚子醋，冷拌熱烹都對味",
   "deadline": null,
   "urls": [
+   {
+    "url": "https://icook.tw/campaigns/mizkan",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://icook.tw/widgets/mizkan",
+    "role": "rules",
+    "name": ""
+   },
    {
     "url": "https://bhuntr.com/tw/competitions/sra06zhyp8to8l6aat",
     "role": "announcement",
@@ -27091,18 +27546,20 @@
   "attempts": 1,
   "record": "2027-icook-mizkan-yuzu-ponzu-recipe",
   "note": "single, checked",
-  "tried": "2026-12-09",
-  "second": {
-   "attempts": 1,
-   "tried": "2026-12-09",
-   "note": "dual"
-  }
+  "tried": "2026-12-18",
+  "change": "417b12c1e3397cc1",
+  "joined": true
  },
  {
   "key": "c0877",
   "title": "FU音計畫 AI音樂創作募集",
   "deadline": null,
   "urls": [
+   {
+    "url": "https://fusoaicampaign.com.tw/",
+    "role": "rules",
+    "name": ""
+   },
    {
     "url": "https://bhuntr.com/tw/competitions/tworie48zapslp08y8",
     "role": "announcement",
@@ -27116,10 +27573,11 @@
   "attempts": 1,
   "record": "2026-fuso-ai-music",
   "note": "single, checked",
-  "tried": "2026-12-09",
+  "tried": "2026-12-18",
+  "change": "a1354c01505c7150",
   "second": {
    "attempts": 1,
-   "tried": "2026-12-09",
+   "tried": "2026-12-18",
    "note": "dual"
   }
  },
@@ -27577,6 +28035,11 @@
   "deadline": null,
   "urls": [
    {
+    "url": "https://kimhit.heph-ai.com/e/ai-drama-contest",
+    "role": "rules",
+    "name": ""
+   },
+   {
     "url": "https://bhuntr.com/tw/competitions/v2v5kci22g6kpex3mj",
     "role": "announcement",
     "name": "獎金獵人 競賽平台"
@@ -27589,12 +28052,9 @@
   "attempts": 1,
   "record": "2027-kimhit-ai-drama",
   "note": "single, checked",
-  "tried": "2026-12-14",
-  "second": {
-   "attempts": 1,
-   "tried": "2026-12-14",
-   "note": "dual"
-  }
+  "tried": "2026-12-18",
+  "change": "2c80c9d920bc62c3",
+  "joined": true
  },
  {
   "key": "c0895",
@@ -27672,7 +28132,7 @@
   "deadline": null,
   "urls": [
    {
-    "url": "https://forms.gle/KTkF3wg2cVij6dqi9",
+    "url": "https://forms.gle/NGzZkjBAE1tSDeaU9",
     "role": "rules",
     "name": ""
    },
@@ -27682,12 +28142,12 @@
     "name": ""
    },
    {
-    "url": "https://www.library.taichung.gov.tw/theme/latestevent/Details?Parser=9,51,136,,,,1956",
+    "url": "https://www.library.taichung.gov.tw/theme/content/index?Parser=1,51,137",
     "role": "rules",
     "name": ""
    },
    {
-    "url": "https://www.library.taichung.gov.tw/theme/content/index?Parser=1,51,137",
+    "url": "https://www.library.taichung.gov.tw/theme/latestevent/Details?Parser=9,51,136,,,,1956",
     "role": "rules",
     "name": ""
    },
@@ -27695,6 +28155,11 @@
     "url": "https://www.library.taichung.gov.tw/df_ufiles/136/s_2026家家有個小書房-a4_工作區域 1(1).jpg",
     "role": "rules",
     "name": ""
+   },
+   {
+    "url": "https://forms.gle/KTkF3wg2cVij6dqi9",
+    "role": "announcement",
+    "name": "forms.gle"
    },
    {
     "url": "https://tcfsh.tc.edu.tw/p/406-1076-658402,r4385.php",
@@ -27709,12 +28174,12 @@
   "attempts": 1,
   "record": "2026-tcl-family-reading-room",
   "note": "single, checked",
-  "tried": "2026-12-17",
-  "change": "794845127309710f",
+  "tried": "2026-12-18",
+  "change": "6249742591245311",
   "second": {
    "attempts": 1,
-   "tried": "2026-12-17",
-   "note": "disputed"
+   "tried": "2026-12-18",
+   "note": "dual"
   }
  },
  {
@@ -27903,6 +28368,11 @@
   "deadline": null,
   "urls": [
    {
+    "url": "https://www.pixiv.net/contest/twstudent2026",
+    "role": "rules",
+    "name": ""
+   },
+   {
     "url": "https://bhuntr.com/tw/competitions/6vxjtl9v5ytk05hx80",
     "role": "announcement",
     "name": "獎金獵人 競賽平台"
@@ -27915,10 +28385,11 @@
   "attempts": 1,
   "record": "2027-pixiv-tw-student-illustration",
   "note": "single, checked",
-  "tried": "2026-12-16",
+  "tried": "2026-12-18",
+  "change": "25b0ade96030b9cd",
   "second": {
    "attempts": 1,
-   "tried": "2026-12-16",
+   "tried": "2026-12-18",
    "note": "dual"
   }
  },
@@ -27928,12 +28399,7 @@
   "deadline": null,
   "urls": [
    {
-    "url": "https://bhuntr.com/tw/competitions/8hwcx7lnpg8ithllxh",
-    "role": "announcement",
-    "name": "獎金獵人 競賽平台"
-   },
-   {
-    "url": "https://brandstorm.loreal.com/web/en/terms",
+    "url": "https://brandstorm.loreal.com/en?utm_campaign=oa_brde_brandstorm-taiwan_campus-talk&utm_medium=qrcode&utm_source=campus",
     "role": "rules",
     "name": ""
    },
@@ -27943,9 +28409,19 @@
     "name": ""
    },
    {
+    "url": "https://brandstorm.loreal.com/web/en/terms",
+    "role": "rules",
+    "name": ""
+   },
+   {
     "url": "https://brandstorm.loreal.com/en/users/sign_up?participate_modal=true&redirect_to=%2Fen%2Fchallenges%2Ftaiwan%3Fparticipate_modal%3Dtrue",
     "role": "rules",
     "name": ""
+   },
+   {
+    "url": "https://bhuntr.com/tw/competitions/8hwcx7lnpg8ithllxh",
+    "role": "announcement",
+    "name": "獎金獵人 競賽平台"
    }
   ],
   "seen_in": "discover",
@@ -27955,10 +28431,11 @@
   "attempts": 1,
   "record": "2027-loreal-brandstorm-taiwan",
   "note": "single, checked",
-  "tried": "2026-12-16",
+  "tried": "2026-12-18",
+  "change": "5abab54e31f9aa9f",
   "second": {
    "attempts": 1,
-   "tried": "2026-12-16",
+   "tried": "2026-12-18",
    "note": "dual"
   }
  },
@@ -27980,10 +28457,11 @@
   "attempts": 1,
   "record": "2026-yizhen-cup-singing",
   "note": "single, checked",
-  "tried": "2026-12-16",
+  "tried": "2026-12-18",
+  "change": "0028b060e9e3d125",
   "second": {
    "attempts": 1,
-   "tried": "2026-12-16",
+   "tried": "2026-12-18",
    "note": "dual"
   }
  },
@@ -27993,12 +28471,27 @@
   "deadline": null,
   "urls": [
    {
+    "url": "https://dancer.ex-ce.com/",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://www.facebook.com/NationalPerformanceArtCompetition",
+    "role": "rules",
+    "name": ""
+   },
+   {
     "url": "https://bhuntr.com/tw/competitions/bhkjtolx8705ku4sml",
     "role": "announcement",
     "name": "獎金獵人 競賽平台"
    },
    {
-    "url": "https://dancer.ex-ce.com/",
+    "url": "https://dancer.ex-ce.com/member/Competition.aspx?ComID=27",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://www.dropbox.com/scl/fo/29v2mx1j5ulr8zi16z33r/AK-pgXs2HEqnIxgW0UKUMzU?rlkey=0e5jv7bbzvdhmjs0ll8ckc2n4&st=0xkaqhtt&dl=0",
     "role": "rules",
     "name": ""
    }
@@ -28010,11 +28503,12 @@
   "attempts": 1,
   "record": "2027-national-performing-arts-dance",
   "note": "single, checked",
-  "tried": "2026-12-16",
+  "tried": "2026-12-18",
+  "change": "5118703d86b23b60",
   "second": {
    "attempts": 1,
-   "tried": "2026-12-16",
-   "note": "dual"
+   "tried": "2026-12-18",
+   "note": "disputed"
   }
  },
  {
@@ -28022,6 +28516,11 @@
   "title": "日台高校AI甲子園工作坊暨預賽",
   "deadline": null,
   "urls": [
+   {
+    "url": "https://docs.google.com/forms/d/e/1FAIpQLSeInJbYm-DTqWbbCfXobA2jOHSaUZ-3Q_FHDVBqOrMC4MMDjg/viewform",
+    "role": "rules",
+    "name": ""
+   },
    {
     "url": "https://bhuntr.com/tw/competitions/bqy0suckihje1rlqbx",
     "role": "announcement",
@@ -28035,10 +28534,11 @@
   "attempts": 1,
   "record": "2027-ai-koshien-taiwan-japan",
   "note": "single, checked",
-  "tried": "2026-12-16",
+  "tried": "2026-12-18",
+  "change": "d237db06b2fbd1fc",
   "second": {
    "attempts": 1,
-   "tried": "2026-12-16",
+   "tried": "2026-12-18",
    "note": "dual"
   }
  },
@@ -28068,6 +28568,11 @@
   "deadline": null,
   "urls": [
    {
+    "url": "https://forms.gle/AJ2Vnk4CiZXQwME59",
+    "role": "rules",
+    "name": ""
+   },
+   {
     "url": "https://bhuntr.com/tw/competitions/god22q5nm5vymyoco1",
     "role": "announcement",
     "name": "獎金獵人 競賽平台"
@@ -28080,10 +28585,11 @@
   "attempts": 1,
   "record": "2026-zhuqi-yangxiong-painting",
   "note": "single, checked",
-  "tried": "2026-12-16",
+  "tried": "2026-12-18",
+  "change": "9bd2252ede6a1f50",
   "second": {
    "attempts": 1,
-   "tried": "2026-12-16",
+   "tried": "2026-12-18",
    "note": "dual"
   }
  },
@@ -28092,6 +28598,16 @@
   "title": "寶吉祥文史教育協會 第五屆中小學生 成語故事徵文比賽",
   "deadline": null,
   "urls": [
+   {
+    "url": "http://www.gloje-chea.org/extend_reading.php?rely_id=255",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://cdn.bountyhunter.co/file-presign/0e37fd0e-a749-4a3f-b772-116008004be3.pdf?dl=%E7%AC%AC%E4%BA%94%E5%B1%86%E5%AF%B6%E5%90%89%E7%A5%A5%E6%96%87%E5%8F%B2%E6%95%99%E8%82%B2%E5%8D%94%E6%9C%83%E6%88%90%E8%AA%9E%E6%95%85%E4%BA%8B%E5%BE%B5%E6%96%87%E6%AF%94%E8%B3%BD%E8%BE%A6%E6%B3%95.pdf",
+    "role": "rules",
+    "name": ""
+   },
    {
     "url": "https://bhuntr.com/tw/competitions/oqhk0e8iil7mee0066",
     "role": "announcement",
@@ -28105,10 +28621,11 @@
   "attempts": 1,
   "record": "2027-gloje-idiom-story-essay",
   "note": "single, checked",
-  "tried": "2026-12-16",
+  "tried": "2026-12-18",
+  "change": "27d7c2ea81abf1ce",
   "second": {
    "attempts": 1,
-   "tried": "2026-12-16",
+   "tried": "2026-12-18",
    "note": "dual"
   }
  },
@@ -28118,17 +28635,12 @@
   "deadline": null,
   "urls": [
    {
-    "url": "https://bhuntr.com/tw/competitions/qy1h23xf0ijrx21fla",
-    "role": "announcement",
-    "name": "獎金獵人 競賽平台"
-   },
-   {
-    "url": "https://www.kfem.info/歐洲盃-台灣初賽",
+    "url": "https://www.kfem.info/iemconlinevideosubmissionmode",
     "role": "rules",
     "name": ""
    },
    {
-    "url": "https://www.kfem.info/歐洲盃德國決賽",
+    "url": "https://www.kfem.info/歐洲盃-台灣初賽",
     "role": "rules",
     "name": ""
    },
@@ -28138,9 +28650,19 @@
     "name": ""
    },
    {
-    "url": "https://www.kfem.info/iemconlinevideosubmissionmode",
+    "url": "https://www.surveycake.com/s/x6LxO",
     "role": "rules",
     "name": ""
+   },
+   {
+    "url": "https://www.kfem.info/歐洲盃德國決賽",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://bhuntr.com/tw/competitions/qy1h23xf0ijrx21fla",
+    "role": "announcement",
+    "name": "獎金獵人 競賽平台"
    }
   ],
   "seen_in": "discover",
@@ -28150,11 +28672,12 @@
   "attempts": 1,
   "record": "2027-kfem-european-music-taiwan",
   "note": "single, checked",
-  "tried": "2026-12-16",
+  "tried": "2026-12-18",
+  "change": "60f9b36e962025a5",
   "second": {
    "attempts": 1,
-   "tried": "2026-12-16",
-   "note": "single"
+   "tried": "2026-12-18",
+   "note": "dual"
   }
  },
  {
@@ -28162,6 +28685,16 @@
   "title": "第七屆集賢文化獎：彩繪永安風情 繪畫徵件比賽",
   "deadline": null,
   "urls": [
+   {
+    "url": "https://www.xn--rss18chd615bwmi.com/ch/competition_signup.php",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://www.xn--rss18chd615bwmi.com/ch/news_in.php?Sn=116",
+    "role": "rules",
+    "name": ""
+   },
    {
     "url": "https://bhuntr.com/tw/competitions/uoga0q8unkngc2s8h8",
     "role": "announcement",
@@ -28175,10 +28708,11 @@
   "attempts": 1,
   "record": "2026-tianwen-jixian-painting",
   "note": "single, checked",
-  "tried": "2026-12-16",
+  "tried": "2026-12-18",
+  "change": "58f9c603a3478420",
   "second": {
    "attempts": 1,
-   "tried": "2026-12-16",
+   "tried": "2026-12-18",
    "note": "dual"
   }
  },
@@ -28188,14 +28722,24 @@
   "deadline": null,
   "urls": [
    {
-    "url": "https://bhuntr.com/tw/competitions/zyfad23ohtwhmgkerk",
-    "role": "announcement",
-    "name": "獎金獵人 競賽平台"
+    "url": "https://event.culture.tw/mocweb/reg/NTMOFA/Detail.init.ctr?actId=60181",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://event.culture.tw/userFiles/NTMOFA/DownloadFile/01/60181/01/60181_00_667353.pdf",
+    "role": "rules",
+    "name": ""
    },
    {
     "url": "https://www.ntmofa.gov.tw/News_Actives_photo.aspx?n=1466&sms=11893",
     "role": "rules",
     "name": ""
+   },
+   {
+    "url": "https://bhuntr.com/tw/competitions/zyfad23ohtwhmgkerk",
+    "role": "announcement",
+    "name": "獎金獵人 競賽平台"
    }
   ],
   "seen_in": "discover",
@@ -28205,10 +28749,11 @@
   "attempts": 1,
   "record": "2027-ntmofa-national-art-exhibition",
   "note": "single, checked",
-  "tried": "2026-12-16",
+  "tried": "2026-12-18",
+  "change": "515384c5e9edf254",
   "second": {
    "attempts": 1,
-   "tried": "2026-12-16",
+   "tried": "2026-12-18",
    "note": "dual"
   }
  },
@@ -28354,6 +28899,16 @@
   "deadline": null,
   "urls": [
    {
+    "url": "https://science.tyc.edu.tw",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://www.sssh.tyc.edu.tw/view-doc/8/桃市第67屆中小學科展-實施計畫.pdf",
+    "role": "rules",
+    "name": ""
+   },
+   {
     "url": "https://www.sssh.tyc.edu.tw/news/%e8%bd%89%e7%9f%a5%ef%bc%9a%e6%aa%a2%e9%80%81%e6%a1%83%e5%9c%92%e5%b8%82%e3%80%8c%e7%ac%ac67%e5%b1%86%e4%b8%ad%e5%b0%8f%e5%ad%b8%e7%a7%91%e5%ad%b8%e5%b1%95%e8%a6%bd%e6%9c%83%e5%af%a6%e6%96%bd%e8%a8%88/",
     "role": "announcement",
     "name": "壽山高中 校外競賽"
@@ -28366,10 +28921,11 @@
   "attempts": 1,
   "record": "2027-tyc-science-fair",
   "note": "single, checked",
-  "tried": "2026-12-17",
+  "tried": "2026-12-18",
+  "change": "5845adf3071fff43",
   "second": {
    "attempts": 1,
-   "tried": "2026-12-17",
+   "tried": "2026-12-18",
    "note": "dual"
   }
  },
@@ -28487,5 +29043,467 @@
   "record": null,
   "note": "台北國際自行車展創新設計獎只開放自行車產業相關業者（製造商、設計師、進口商、業務代表及專業通路商）以已上市或預計上市之產品報名，並收取報名費，純學生作品不在受理範圍內，高中職學生無法參賽。",
   "tried": "2026-12-17"
+ },
+ {
+  "key": "c0927",
+  "title": "2027年第四屆全國高中職學生日本觀光行程設計簡報比賽",
+  "deadline": null,
+  "urls": [
+   {
+    "url": "https://www.chsh.chc.edu.tw/p/406-1009-197606,r70.php?Lang=zh-tw",
+    "role": "announcement",
+    "name": "彰化高中 競賽公告"
+   },
+   {
+    "url": "https://jp.wp.shu.edu.tw/?page_id=4215",
+    "role": "rules",
+    "name": ""
+   }
+  ],
+  "seen_in": "discover",
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18",
+  "status": "done",
+  "attempts": 1,
+  "record": "2027-shu-japan-travel-presentation",
+  "note": "single, checked",
+  "tried": "2026-12-18",
+  "second": {
+   "attempts": 1,
+   "tried": "2026-12-18",
+   "note": "dual"
+  }
+ },
+ {
+  "key": "c0928",
+  "title": "116年青年獎章選拔",
+  "deadline": null,
+  "urls": [
+   {
+    "url": "https://www.hccvs.hc.edu.tw/ischool/public/news_view/show.php?nid=26866",
+    "role": "announcement",
+    "name": "新竹高商 消息公佈欄"
+   }
+  ],
+  "seen_in": "discover",
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18",
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-cyc-youth-medal",
+  "note": "single, checked",
+  "tried": "2026-12-18",
+  "second": {
+   "attempts": 1,
+   "tried": "2026-12-18",
+   "note": "dual"
+  }
+ },
+ {
+  "key": "c0929",
+  "title": "金門縣慶祝116年青年節表揚中等學校優秀青年",
+  "deadline": null,
+  "urls": [
+   {
+    "url": "https://www.kmsh.km.edu.tw/ischool/public/news_view/show.php?nid=22974",
+    "role": "announcement",
+    "name": "金門高中 最新消息"
+   }
+  ],
+  "seen_in": "discover",
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18",
+  "status": "skipped",
+  "attempts": 1,
+  "record": null,
+  "note": "此為金門縣慶祝116年青年節表揚中等學校優秀青年，由學校遴薦優秀青年接受表揚，屬表揚活動，非評審參賽作品或表現的競賽。",
+  "tried": "2026-12-18"
+ },
+ {
+  "key": "c0930",
+  "title": "第9屆國土空間圖資GIS競賽",
+  "deadline": null,
+  "urls": [
+   {
+    "url": "https://www.tlsh.ylc.edu.tw/2026/12/17/70172/",
+    "role": "announcement",
+    "name": "斗六高中 營隊研習競賽"
+   },
+   {
+    "url": "https://www.giscontest.tw/",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://www.giscontest.tw/%e5%a0%b1%e5%90%8d/",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://www.giscontest.tw/%e7%ab%b6%e8%b3%bd%e7%89%b9%e5%88%a5%e7%8d%8e/",
+    "role": "rules",
+    "name": ""
+   }
+  ],
+  "seen_in": "discover",
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18",
+  "status": "done",
+  "attempts": 1,
+  "record": "2027-tgis-gis-contest",
+  "note": "single, checked",
+  "tried": "2026-12-18",
+  "searched": "2026-12-18",
+  "second": {
+   "attempts": 1,
+   "tried": "2026-12-18",
+   "note": "dual"
+  }
+ },
+ {
+  "key": "c0931",
+  "title": "APICTA Awards 2026 臺灣代表隊選拔－學生組",
+  "deadline": null,
+  "urls": [
+   {
+    "url": "https://www.chsh.chc.edu.tw/p/406-1009-193241,r70.php",
+    "role": "announcement",
+    "name": "彰化高中 競賽公告"
+   },
+   {
+    "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/17/pta_221732_6023888_01300.pdf",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/17/pta_221731_4011391_01300.pdf",
+    "role": "rules",
+    "name": ""
+   }
+  ],
+  "seen_in": "discover",
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18",
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-apicta-taiwan-student",
+  "note": "single, checked",
+  "tried": "2026-12-18"
+ },
+ {
+  "key": "c0932",
+  "title": "第28屆全國高中高職日語演講比賽",
+  "deadline": null,
+  "urls": [
+   {
+    "url": "https://www.chsh.chc.edu.tw/p/406-1009-192768,r70.php",
+    "role": "announcement",
+    "name": "彰化高中 競賽公告"
+   }
+  ],
+  "seen_in": "discover",
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18",
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-scu-japanese-speech",
+  "note": "joined 2026-scu-japanese-speech; its reading kept (checked)",
+  "tried": "2026-12-18",
+  "joined": true
+ },
+ {
+  "key": "c0933",
+  "title": "2027全國兒少陶藝獎",
+  "deadline": null,
+  "urls": [
+   {
+    "url": "https://bhuntr.com/tw/competitions/04s9i5c5vvdremmb0f",
+    "role": "announcement",
+    "name": "獎金獵人 競賽平台"
+   }
+  ],
+  "seen_in": "discover",
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18",
+  "status": "done",
+  "attempts": 1,
+  "record": "2027-yingge-youth-ceramics",
+  "note": "single, checked",
+  "tried": "2026-12-18",
+  "second": {
+   "attempts": 1,
+   "tried": "2026-12-18",
+   "note": "dual"
+  }
+ },
+ {
+  "key": "c0934",
+  "title": "2027臺灣陶藝獎",
+  "deadline": null,
+  "urls": [
+   {
+    "url": "https://bhuntr.com/tw/competitions/eqfemlqeod5c0evp26",
+    "role": "announcement",
+    "name": "獎金獵人 競賽平台"
+   }
+  ],
+  "seen_in": "discover",
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18",
+  "status": "done",
+  "attempts": 1,
+  "record": "2027-taiwan-ceramics-awards",
+  "note": "single, checked",
+  "tried": "2026-12-18",
+  "second": {
+   "attempts": 1,
+   "tried": "2026-12-18",
+   "note": "dual"
+  }
+ },
+ {
+  "key": "c0935",
+  "title": "2027「IRCAM聲鬥陣：創作新秀進駐計畫」",
+  "deadline": null,
+  "urls": [
+   {
+    "url": "https://bhuntr.com/tw/competitions/b0biyxwfa52026yl0r",
+    "role": "announcement",
+    "name": "獎金獵人 競賽平台"
+   }
+  ],
+  "seen_in": "discover",
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18",
+  "status": "skipped",
+  "attempts": 1,
+  "record": null,
+  "note": "這是 C-LAB 臺灣聲響實驗室的創作者進駐計畫：入選 1-3 名獲至多 6 個月進駐空間與新臺幣 10 萬元補助款，須每月進駐工作並完成階段性發表，屬藝術進駐與補助，不是頒發名次、獎項或獎狀的競賽；申請者須年滿 18 歲。",
+  "tried": "2026-12-18"
+ },
+ {
+  "key": "c0936",
+  "title": "2027年「CREATORS創作／研發支持計畫」",
+  "deadline": null,
+  "urls": [
+   {
+    "url": "https://bhuntr.com/tw/competitions/d66logzoea33etwmxp",
+    "role": "announcement",
+    "name": "獎金獵人 競賽平台"
+   }
+  ],
+  "seen_in": "discover",
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18",
+  "status": "skipped",
+  "attempts": 1,
+  "record": null,
+  "note": "這是臺灣當代文化實驗場的創作／研發補助與進駐計畫，不是競賽：獲選者得到補助經費與進駐空間，而非名次或獎項；且申請者須為年滿十八歲之自然人或經政府機關立案之團體，高中職學生不在對象之列。",
+  "tried": "2026-12-18"
+ },
+ {
+  "key": "c0937",
+  "title": "2027 ESSC 英語社會解決方案競賽 - AI For Good",
+  "deadline": null,
+  "urls": [
+   {
+    "url": "https://bhuntr.com/tw/competitions/f4d7qlphwv6bly2zx8",
+    "role": "announcement",
+    "name": "獎金獵人 競賽平台"
+   }
+  ],
+  "seen_in": "discover",
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18",
+  "status": "done",
+  "attempts": 1,
+  "record": "2027-essc-ai-for-good",
+  "note": "single, checked",
+  "tried": "2026-12-18",
+  "second": {
+   "attempts": 1,
+   "tried": "2026-12-18",
+   "note": "dual"
+  }
+ },
+ {
+  "key": "c0938",
+  "title": "2027 AI TAIWAN 創新應用獎",
+  "deadline": null,
+  "urls": [
+   {
+    "url": "https://bhuntr.com/tw/competitions/o89vx8or1dbf74bknk",
+    "role": "announcement",
+    "name": "獎金獵人 競賽平台"
+   }
+  ],
+  "seen_in": "discover",
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18",
+  "status": "skipped",
+  "attempts": 1,
+  "record": null,
+  "note": "AI TAIWAN 創新應用獎徵選企業、政府機關、國營事業及非營利組織已發布的 AI 應用案例，參加資格為企業與公共機構，不開放高中職學生報名，不屬本目錄收錄的學生競賽。",
+  "tried": "2026-12-18"
+ },
+ {
+  "key": "c0939",
+  "title": "嘿！幫我穿新衣！",
+  "deadline": null,
+  "urls": [
+   {
+    "url": "https://bhuntr.com/tw/competitions/pn9kbfmbu6xu5palak",
+    "role": "announcement",
+    "name": "獎金獵人 競賽平台"
+   }
+  ],
+  "seen_in": "discover",
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18",
+  "status": "skipped",
+  "attempts": 1,
+  "record": null,
+  "note": "參賽對象限臺灣地區就讀於幼兒園及國小之在學學生，高中職學生不能參加。",
+  "tried": "2026-12-18"
+ },
+ {
+  "key": "c0940",
+  "title": "2027 卓越盃音樂公開賽",
+  "deadline": null,
+  "urls": [
+   {
+    "url": "https://bhuntr.com/tw/competitions/wbiycxymw3n8b14c0p",
+    "role": "announcement",
+    "name": "獎金獵人 競賽平台"
+   }
+  ],
+  "seen_in": "discover",
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18",
+  "status": "done",
+  "attempts": 1,
+  "record": "2027-excellence-music-open-taiwan",
+  "note": "single, checked",
+  "tried": "2026-12-18",
+  "second": {
+   "attempts": 1,
+   "tried": "2026-12-18",
+   "note": "dual"
+  }
+ },
+ {
+  "key": "c0941",
+  "title": "2028 衛武營委創作曲家甄選",
+  "deadline": null,
+  "urls": [
+   {
+    "url": "https://bhuntr.com/tw/competitions/wupqa9fl3zppn4ofsr",
+    "role": "announcement",
+    "name": "獎金獵人 競賽平台"
+   }
+  ],
+  "seen_in": "discover",
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18",
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-weiwuying-commissioned-composer",
+  "note": "single, checked",
+  "tried": "2026-12-18",
+  "second": {
+   "attempts": 1,
+   "tried": "2026-12-18",
+   "note": "dual"
+  }
+ },
+ {
+  "key": "c0942",
+  "title": "2027 全國學生攝影比賽",
+  "deadline": null,
+  "urls": [
+   {
+    "url": "https://bhuntr.com/tw/competitions/xg3s21loxpci7n64v1",
+    "role": "announcement",
+    "name": "獎金獵人 競賽平台"
+   }
+  ],
+  "seen_in": "discover",
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18",
+  "status": "done",
+  "attempts": 1,
+  "record": "2027-cspe-student-photography",
+  "note": "single, checked",
+  "tried": "2026-12-18",
+  "second": {
+   "attempts": 1,
+   "tried": "2026-12-18",
+   "note": "dual"
+  }
+ },
+ {
+  "key": "c0943",
+  "title": "FUTURE VISION LAB 2027年展演計畫",
+  "deadline": null,
+  "urls": [
+   {
+    "url": "https://bhuntr.com/tw/competitions/z282ytafkb1ojbbye0",
+    "role": "announcement",
+    "name": "獎金獵人 競賽平台"
+   }
+  ],
+  "seen_in": "discover",
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18",
+  "status": "skipped",
+  "attempts": 1,
+  "record": null,
+  "note": "這是臺灣當代文化實驗場未來視覺實驗室的穹型影像展演徵件：評審小組書面審查後選出入選作品，入選者須簽約並於 C-LAB 穹頂劇場播映，主辦單位依合約支付創作工作費（新製作作品每件 9 萬元、既有作品每件 4 萬元，首場公開演映後撥付，未依約執行得追回），屬展演支持與委託計畫，不設名次、獎項或獎狀，不是目錄收錄的競賽。",
+  "tried": "2026-12-18"
+ },
+ {
+  "key": "c0944",
+  "title": "2027智慧創新大賞",
+  "deadline": null,
+  "urls": [
+   {
+    "url": "https://bhuntr.com/tw/competitions/zsgf0hy12s0l9l7jmm",
+    "role": "announcement",
+    "name": "獎金獵人 競賽平台"
+   }
+  ],
+  "seen_in": "discover",
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18",
+  "status": "skipped",
+  "attempts": 1,
+  "record": null,
+  "note": "2027智慧創新大賞學生組以大專校院在校生（含專科四年級以上、碩、博士生及在職專班學生）為限，其餘為企業組別，高中職學生不得參賽。",
+  "tried": "2026-12-18"
+ },
+ {
+  "key": "c0945",
+  "title": "第28屆砂城文學獎",
+  "deadline": null,
+  "urls": [
+   {
+    "url": "https://bhuntr.com/tw/competitions/zyxk6647jm61k5lele",
+    "role": "announcement",
+    "name": "獎金獵人 競賽平台"
+   }
+  ],
+  "seen_in": "discover",
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18",
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-nttu-shacheng-literature-2",
+  "note": "single, checked",
+  "tried": "2026-12-18",
+  "second": {
+   "attempts": 1,
+   "tried": "2026-12-18",
+   "note": "dual"
+  }
  }
 ]

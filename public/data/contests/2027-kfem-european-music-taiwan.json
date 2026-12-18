@@ -3,7 +3,7 @@
   "id": "2027-kfem-european-music-taiwan",
   "title": "歐洲盃國際音樂藝術大賽 台灣初賽",
   "edition": "2027",
-  "summary": "幼童至成人以獨奏（唱）或室內樂演奏自選曲一首，由三位評審評分，83 分以上取得德國決賽資格。",
+  "summary": "幼童至成人依年級分組，以樂器獨奏、聲樂或室內樂演奏自選曲一首，由評審評分敘獎。",
   "organizers": [
     {
       "name": "歐洲音樂藝術中心",
@@ -18,190 +18,210 @@
       "國小",
       "國中",
       "高中",
-      "高職",
       "大專",
       "社會人士"
     ],
-    "division": "unknown",
+    "division": "separate",
     "regions": [
       "全國"
     ],
     "nomination": "none",
     "team_min": 1,
     "team_max": 6,
-    "teacher": "optional",
+    "teacher": "unknown",
     "basis": "quote",
     "evidence": [
       {
-        "url": "https://bhuntr.com/tw/competitions/qy1h23xf0ijrx21fla",
-        "quote": "分齡分組：幼童、一年級～六年級、少年組、青年組、成人組、親子組，以學籍（比賽當日就讀年級）做為報名基準，不可越級報名。"
+        "url": "https://www.kfem.info/iemconlinevideosubmissionmode",
+        "quote": "少年組 Junior High School division （2010.09.01 - 2013.08.31）"
       },
       {
-        "url": "https://bhuntr.com/tw/competitions/qy1h23xf0ijrx21fla",
-        "quote": "國小三年級‑成人（比賽/音樂班組）：3000元，演奏上限4分鐘，背譜。"
+        "url": "https://www.kfem.info/iemconlinevideosubmissionmode",
+        "quote": "青年組 High School division （2007.09.01 - 2010.08.31）"
       },
       {
-        "url": "https://bhuntr.com/tw/competitions/qy1h23xf0ijrx21fla",
-        "quote": "音樂班組：限音樂藝術才能班、大專音樂科系學生，不限是否主修該樂器。"
+        "url": "https://www.kfem.info/iemconlinevideosubmissionmode",
+        "quote": "成人組 Adults division"
       },
       {
-        "url": "https://bhuntr.com/tw/competitions/qy1h23xf0ijrx21fla",
-        "quote": "室內樂2‑6人組：上限5分鐘，可看譜，費用參考官方Google文件。"
+        "url": "https://www.kfem.info/歐洲盃初賽報名簡章",
+        "quote": "參賽組別以學籍（即比賽當日時就讀年級，外國學校亦同）為報名基準，不得越級報名。"
       },
       {
-        "url": "https://bhuntr.com/tw/competitions/qy1h23xf0ijrx21fla",
-        "quote": "冠亞季同時頒發指導老師獎狀（限1位）。"
+        "url": "https://www.kfem.info/歐洲盃初賽報名簡章",
+        "quote": "音樂班組：目前就讀教育部正式立案之「音樂藝術才能班」及大專院校音樂科系之學生,報名參賽之樂器不論是否為主修樂器,一律須 報名「音樂班組」。"
       },
       {
-        "url": "https://bhuntr.com/tw/competitions/qy1h23xf0ijrx21fla",
-        "quote": "線上影片模式給予非台灣居住者參賽管道。"
+        "url": "https://www.kfem.info/歐洲盃初賽報名簡章",
+        "quote": "室內樂組以5分鐘為限，皆自選曲一首可看譜，2~6人學員組隊(以報名時就讀年級計)，應報名該成員中最高學段之組別參賽"
+      },
+      {
+        "url": "https://www.surveycake.com/s/x6LxO",
+        "quote": "8高中組"
       }
     ]
   },
   "dates": [
     {
-      "kind": "other",
-      "label": "報名開始",
-      "date": "2026-12-12",
-      "time": null,
-      "original": "2026‑12‑12（六）",
-      "basis": "quote",
-      "evidence": [
-        {
-          "url": "https://bhuntr.com/tw/competitions/qy1h23xf0ijrx21fla",
-          "quote": "報名開始2026‑12‑12（六）線上表單報名"
-        }
-      ]
-    },
-    {
       "kind": "registration_deadline",
-      "label": "報名截止",
+      "label": "報名截止（實體賽與線上影片參賽）",
       "date": "2027-02-13",
       "time": null,
-      "original": "2027‑02‑13（六）",
+      "original": "2027年02月13日 (六)",
       "basis": "quote",
       "evidence": [
         {
-          "url": "https://bhuntr.com/tw/competitions/qy1h23xf0ijrx21fla",
-          "quote": "報名截止2027‑02‑13（六）"
+          "url": "https://www.kfem.info/歐洲盃初賽報名簡章",
+          "quote": "2027年02月13日 (六) ：報名截止日"
+        },
+        {
+          "url": "https://www.kfem.info/iemconlinevideosubmissionmode",
+          "quote": "報名截止日：2027年02月13日"
         }
       ]
     },
     {
       "kind": "other",
-      "label": "官網公布場次、出場序",
+      "label": "公布實體賽場次及序號",
       "date": "2027-02-17",
       "time": null,
-      "original": "2027‑02‑17（三）",
+      "original": "2027年02月17日 (三)",
       "basis": "quote",
       "evidence": [
         {
-          "url": "https://bhuntr.com/tw/competitions/qy1h23xf0ijrx21fla",
-          "quote": "公布場次、出場序2027‑02‑17（三）官網公告，不事前查詢人數"
+          "url": "https://www.kfem.info/歐洲盃初賽報名簡章",
+          "quote": "2027年02月17日 (三) ：公布場次"
         }
       ]
     },
     {
       "kind": "final_event",
-      "label": "台灣初賽（實體）",
+      "label": "台灣初賽（實體賽）",
       "date": "2027-03-07",
       "time": null,
-      "original": "2027‑03‑07（日）",
+      "original": "2027年03月07日（日）",
       "basis": "quote",
       "evidence": [
         {
-          "url": "https://bhuntr.com/tw/competitions/qy1h23xf0ijrx21fla",
-          "quote": "台灣初賽（實體）2027‑03‑07（日）台北生技園區多功能廳，南港區忠孝東路七段508號2樓"
+          "url": "https://www.kfem.info/歐洲盃初賽報名簡章",
+          "quote": "2027年03月07日（日） ：台灣初賽"
         }
       ]
     }
   ],
   "deliverables": [
     {
-      "stage": "台灣初賽（實體）",
-      "what": "現場演奏自選曲一首；獨奏須背譜，室內樂可看譜；幼稚園至國小二年級限 3 分鐘，國小三年級至成人獨奏限 4 分鐘，室內樂限 5 分鐘",
+      "stage": "實體賽",
+      "what": "現場演奏自選曲一首，獨奏須背譜；幼稚園至小二限 3 分鐘、小三至成人限 4 分鐘、室內樂限 5 分鐘",
       "how": "onsite"
     },
     {
-      "stage": "線上影片組（非台灣地區參賽者）",
-      "what": "不剪輯、不中斷攝影機的演奏錄影，臉、手、樂器完整入鏡",
+      "stage": "線上影片參賽",
+      "what": "自選曲完整演奏影片，獨奏須背譜，不可剪輯或中斷攝影，樂器與全身須清楚入鏡",
       "how": "online"
     }
   ],
   "attendance": {
     "value": "all",
-    "where": "台北生技園區多功能廳（臺北市南港區忠孝東路七段508號2樓）",
+    "where": "台北生技園區多功能廳（實體賽；另可選線上影片參賽）",
     "basis": "quote",
     "evidence": [
       {
-        "url": "https://bhuntr.com/tw/competitions/qy1h23xf0ijrx21fla",
-        "quote": "台灣初賽（實體）2027‑03‑07（日）台北生技園區多功能廳，南港區忠孝東路七段508號2樓"
+        "url": "https://www.kfem.info/歐洲盃初賽報名簡章",
+        "quote": "提供實體比賽以及線上影片比賽兩種方式。"
       },
       {
-        "url": "https://bhuntr.com/tw/competitions/qy1h23xf0ijrx21fla",
-        "quote": "線上影片組：專供非台灣地區參賽者；每一項目要分開填寫報名表，規則與實體賽不同，以線上表單為準。"
+        "url": "https://www.kfem.info/歐洲盃初賽報名簡章",
+        "quote": "台灣初賽將於台北生技園區多功能廳。"
+      },
+      {
+        "url": "https://www.kfem.info/歐洲盃初賽報名簡章",
+        "quote": "參賽者請於網站公布之各組報到時間，開賽前至大會報到處完成報到手續並集合。"
       }
     ]
   },
   "fee": {
     "value": "required",
-    "amount": "實體賽：幼稚園至國小二年級（比賽/音樂班組）2,800 元；國小三年級至成人（比賽/音樂班組）3,000 元；表演組獨奏 2,800 元",
+    "amount": "實體賽獨奏：幼稚園至小學二年級 2800 元、小學三年級至成人 3000 元，表演組獨奏 2800 元；室內樂另依費用表。線上影片參賽之獎狀、獎盃加購：獨奏 2100 至 3000 元",
     "basis": "quote",
     "evidence": [
       {
-        "url": "https://bhuntr.com/tw/competitions/qy1h23xf0ijrx21fla",
-        "quote": "幼稚園‑國小二年級（比賽/音樂班組）：2800元，演奏上限3分鐘，背譜。"
+        "url": "https://www.kfem.info/歐洲盃初賽報名簡章",
+        "quote": "b. 小學三年級至成人組4分鐘為限，曲目為自選曲背譜一首，費用3000元整。"
       },
       {
-        "url": "https://bhuntr.com/tw/competitions/qy1h23xf0ijrx21fla",
-        "quote": "國小三年級‑成人（比賽/音樂班組）：3000元，演奏上限4分鐘，背譜。"
+        "url": "https://www.kfem.info/歐洲盃初賽報名簡章",
+        "quote": "a. 幼稚園至小學二年級3分鐘為限，曲目為自選曲背譜一首，費用2800元整 。"
       },
       {
-        "url": "https://bhuntr.com/tw/competitions/qy1h23xf0ijrx21fla",
-        "quote": "表演組獨奏：2800元，上限3分鐘，背譜。"
+        "url": "https://www.kfem.info/歐洲盃初賽報名簡章",
+        "quote": "表演組（獨奏）演奏時間，皆為3分鐘，曲目為自選曲背譜一首，費用費用2800元整。"
+      },
+      {
+        "url": "https://www.kfem.info/歐洲盃初賽報名簡章",
+        "quote": "c. 2~6人室內樂組以5分鐘為限，曲目為自選曲一首可看譜，費用請點選此連結參考 。"
+      },
+      {
+        "url": "https://www.kfem.info/iemconlinevideosubmissionmode",
+        "quote": "電子獎狀下載 Email certificate download - NTD 2100"
+      },
+      {
+        "url": "https://www.kfem.info/iemconlinevideosubmissionmode",
+        "quote": "獎盃+實體獎狀 Trophy Cup＋Certificate of merit - NTD 3000"
       }
     ]
   },
   "prizes": {
-    "text": "依三位評審總平均分給獎，未達門檻從缺：冠軍 88 分以上、亞軍 85 分以上、季軍 83 分以上，金獎 86 分以上、銀獎 83 分以上、銅獎 80 分以上、金音獎 75 分以上；83 分以上取得德國決賽資格。實體賽參賽者皆獲獎盃、獎狀，冠亞季另頒指導老師獎狀 1 張；表演組不計分、不排名，只給評語。線上影片組獎盃、獎狀須加購。",
+    "text": "比賽組與音樂班組按總平均分敘獎：每組前三名冠軍、亞軍、季軍（分別需 88、85、83 分以上，否則從缺）頒學生與指導老師獎盃獎狀；金獎 86、銀獎 83、銅獎 80、金音獎 75 分以上。分數達 83 分以上可晉級 7 月德國決賽。表演組不評分，皆獲評語、鼓勵性質獎盃與紀念獎狀。",
     "basis": "quote",
     "evidence": [
       {
-        "url": "https://bhuntr.com/tw/competitions/qy1h23xf0ijrx21fla",
-        "quote": "獎項分數門檻備註冠軍(第1名)≥88分每組取成績最高，未達分數從缺亞軍(第2名)≥85分未達分數從缺季軍(第3名)≥83分未達分數從缺；83分取得德國決賽資格"
+        "url": "https://www.kfem.info/歐洲盃初賽報名簡章",
+        "quote": "冠亞軍-每組總分最高前三位，頒發學生與指導老師（限一位）之獎盃、獎狀各一 。"
       },
       {
-        "url": "https://bhuntr.com/tw/competitions/qy1h23xf0ijrx21fla",
-        "quote": "金獎≥86分若已拿到冠亞季，不再頒發金銀銅銀獎≥83分"
+        "url": "https://www.kfem.info/歐洲盃初賽報名簡章",
+        "quote": "「冠軍（第一名）」成績需達88分以上，否則從缺。"
       },
       {
-        "url": "https://bhuntr.com/tw/competitions/qy1h23xf0ijrx21fla",
-        "quote": "銅獎≥80分"
+        "url": "https://www.kfem.info/歐洲盃初賽報名簡章",
+        "quote": "「亞軍（第二名）」成績需達85分以上，否則從缺。"
       },
       {
-        "url": "https://bhuntr.com/tw/competitions/qy1h23xf0ijrx21fla",
-        "quote": "金音獎≥75分"
+        "url": "https://www.kfem.info/歐洲盃初賽報名簡章",
+        "quote": "「季軍（第三名）」成績需達83分以上，否則從缺。"
       },
       {
-        "url": "https://bhuntr.com/tw/competitions/qy1h23xf0ijrx21fla",
-        "quote": "實體賽：參賽者都可獲獎盃、獎狀；冠亞季同時頒發指導老師獎狀（限1位）。"
+        "url": "https://www.kfem.info/歐洲盃初賽報名簡章",
+        "quote": "「金獎」成績需達86分以上。"
       },
       {
-        "url": "https://bhuntr.com/tw/competitions/qy1h23xf0ijrx21fla",
-        "quote": "表演組：給初、中階學習者，只給鼓勵評語，不排名、不計名次。"
+        "url": "https://www.kfem.info/歐洲盃初賽報名簡章",
+        "quote": "「金音獎」成績需達75分以上。"
       },
       {
-        "url": "https://bhuntr.com/tw/competitions/qy1h23xf0ijrx21fla",
-        "quote": "線上影片模式：獎狀獎盃為加購，賽後email寄送成績與評語。"
+        "url": "https://www.kfem.info/歐洲盃初賽報名簡章",
+        "quote": "決賽資格：分數達83分以上，可晉級決賽資格，期待能選出最好的參賽選手將赴德國代表台灣參與決賽。"
+      },
+      {
+        "url": "https://www.kfem.info/歐洲盃初賽報名簡章",
+        "quote": "2027年07月 ：歐洲盃德國決賽"
+      },
+      {
+        "url": "https://www.kfem.info/歐洲盃初賽報名簡章",
+        "quote": "表演組：每位演出者皆有專業評審之評語、鼓勵性質獎盃，有表演者姓名之紀念獎狀，沒有列入名次也不評分。"
       }
     ]
   },
   "ai_policy": {
-    "value": "unknown",
+    "value": "not_mentioned",
     "basis": "absent",
     "evidence": [
       {
-        "url": "https://bhuntr.com/tw/competitions/qy1h23xf0ijrx21fla"
+        "url": "https://www.kfem.info/歐洲盃初賽報名簡章"
+      },
+      {
+        "url": "https://www.kfem.info/iemconlinevideosubmissionmode"
       }
     ]
   },
@@ -209,11 +229,11 @@
     "official": "https://www.kfem.info/歐洲盃-台灣初賽",
     "rules": [
       {
-        "title": "歐洲盃初賽報名簡章",
+        "title": "歐洲盃台灣初賽報名簡章",
         "url": "https://www.kfem.info/歐洲盃初賽報名簡章"
       },
       {
-        "title": "線上影片組簡章",
+        "title": "線上影片參賽簡章",
         "url": "https://www.kfem.info/iemconlinevideosubmissionmode"
       }
     ],
@@ -221,27 +241,30 @@
   },
   "found_via": [
     {
+      "name": "www.kfem.info",
+      "url": "https://www.kfem.info/iemconlinevideosubmissionmode"
+    },
+    {
       "name": "獎金獵人 競賽平台",
       "url": "https://bhuntr.com/tw/competitions/qy1h23xf0ijrx21fla"
     }
   ],
   "verification": {
-    "last_verified": "2026-12-17",
-    "method": "single",
+    "last_verified": "2026-12-18",
+    "method": "dual",
     "unread": [
-      "歐洲盃初賽報名簡章（https://www.kfem.info/歐洲盃初賽報名簡章）",
-      "線上影片組簡章與報名表（https://www.kfem.info/iemconlinevideosubmissionmode）",
-      "室內樂費用的官方Google文件"
+      "室內樂組費用表（Google 雲端連結）",
+      "線上影片參賽報名表單"
     ],
-    "note": "第二次讀取沒有確認：分組",
+    "note": null,
     "readers": [
       "claude-opus-5-5",
       "claude-opus-5-5"
     ]
   },
   "first_seen": "2026-12-16",
-  "updated": "2026-12-16",
-  "level": "checked",
+  "updated": "2026-12-18",
+  "level": "verified",
   "url": "https://yuanaruru.com/tw-hs-contests/contests/2027-kfem-european-music-taiwan/",
   "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2027-kfem-european-music-taiwan.md"
 }

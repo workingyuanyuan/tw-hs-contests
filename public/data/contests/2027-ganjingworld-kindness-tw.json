@@ -3,11 +3,15 @@
   "id": "2027-ganjingworld-kindness-tw",
   "title": "第四屆《善念點亮台灣》影片暨繪畫創作大賽",
   "edition": "第四屆",
-  "summary": "個人或團體以「善念接力・讓世界改變」為題，創作記錄善行的影片或描繪善良的繪畫。",
+  "summary": "全球個人或團體以「善念接力・讓世界改變」為題，創作記錄善行的影片或描繪善良的繪畫。",
   "organizers": [
     {
       "name": "乾淨世界 Gan Jing World",
       "role": "主辦"
+    },
+    {
+      "name": "陽光影業科技有限公司",
+      "role": "協辦"
     }
   ],
   "categories": [
@@ -28,7 +32,7 @@
       "全國"
     ],
     "nomination": "none",
-    "team_min": null,
+    "team_min": 1,
     "team_max": null,
     "teacher": "optional",
     "basis": "quote",
@@ -43,7 +47,7 @@
       },
       {
         "url": "https://www.ganjingworld.com/s/3R4W9AypXb",
-        "quote": "對善念創作有興趣的個人或團隊"
+        "quote": "一般影音創作者"
       },
       {
         "url": "https://www.ganjingworld.com/s/3R4W9AypXb",
@@ -56,30 +60,20 @@
       {
         "url": "https://www.ganjingworld.com/s/3R4W9AypXb",
         "quote": "指導老師姓名（如有）"
+      },
+      {
+        "url": "https://www.ganjingworld.com/s/3R4W9AypXb",
+        "quote": "未滿18歲之參賽者，須取得家長或法定代理人同意。"
       }
     ]
   },
   "dates": [
     {
-      "kind": "other",
-      "label": "投稿開放",
-      "date": "2026-07-25",
-      "time": null,
-      "original": "2026.07.25",
-      "basis": "quote",
-      "evidence": [
-        {
-          "url": "https://www.ganjingworld.com/video/%E7%AC%AC%E5%9B%9B%E5%B1%86-%E5%96%84%E5%BF%B5%E9%BB%9E%E4%BA%AE%E5%8F%B0%E7%81%A3-%E5%96%84%E5%BF%B5%E6%8E%A5%E5%8A%9B-%E8%AE%93%E4%B8%96%E7%95%8C%E6%94%B9%E8%AE%8A/1iu1arje06q8eReUOVPpgug971im1c",
-          "quote": "・投稿開放：2026.07.25"
-        }
-      ]
-    },
-    {
       "kind": "submission_deadline",
-      "label": "投稿截止（作品發布及報名程序）",
+      "label": "作品發布及報名截止",
       "date": "2027-03-31",
       "time": null,
-      "original": "即日起至2027年3月31日止",
+      "original": "即日起至2027年3月31日止。",
       "basis": "quote",
       "evidence": [
         {
@@ -94,10 +88,10 @@
     },
     {
       "kind": "result_announcement",
-      "label": "公布得獎名單",
+      "label": "公布得獎名單（預定）",
       "date": "2027-04-30",
       "time": null,
-      "original": "2027年4月30日",
+      "original": "預定於2027年4月30日公布得獎名單。",
       "basis": "quote",
       "evidence": [
         {
@@ -109,23 +103,23 @@
   ],
   "deliverables": [
     {
-      "stage": "影片創作組投稿",
-      "what": "至少 30 秒的原創影片，橫式或直式皆可，非中文作品加中文字幕；發布於乾淨世界頻道，標題或說明加註 #善念點亮台灣 及 #影片創作組",
+      "stage": "影片創作組",
+      "what": "至少 30 秒的原創影片，橫式或直式，非中文須加中文字幕；發布於乾淨世界頻道並加活動標籤，按讚數達 100 始進入評選",
       "how": "online"
     },
     {
-      "stage": "繪畫創作組投稿",
-      "what": "原創平面繪畫作品的圖片或短影片，附作品名稱、年齡或年級、50 至 150 字創作理念；發布於乾淨世界頻道並加註 #善念點亮台灣 及 #繪畫創作組；數位手繪須錄製主要繪製過程",
+      "stage": "繪畫創作組",
+      "what": "原創平面繪畫的作品圖片或影片，發布於乾淨世界頻道並加活動標籤，附作品名稱、年齡或年級與 50 至 150 字創作理念；按讚數達 100 始進入評選",
       "how": "online"
     },
     {
-      "stage": "評選門檻",
-      "what": "作品按讚數達 100",
-      "how": "online"
+      "stage": "報名",
+      "what": "依主辦單位公布的方式填寫參賽者資料、作品名稱、作品連結及創作說明",
+      "how": "unknown"
     },
     {
-      "stage": "入圍",
-      "what": "保留實體原作，依要求提供高解析電子檔或實體原作",
+      "stage": "入圍（繪畫創作組）",
+      "what": "主辦單位要求時提供高解析電子檔或實體原作",
       "how": "unknown"
     }
   ],
@@ -136,6 +130,9 @@
     "evidence": [
       {
         "url": "https://www.ganjingworld.com/s/3R4W9AypXb"
+      },
+      {
+        "url": "https://www.ganjingworld.com/article/1ipm7ju60ok2brmeBhARSbVNC1lo1c"
       }
     ]
   },
@@ -146,11 +143,14 @@
     "evidence": [
       {
         "url": "https://www.ganjingworld.com/s/3R4W9AypXb"
+      },
+      {
+        "url": "https://www.ganjingworld.com/article/1ipm7ju60ok2brmeBhARSbVNC1lo1c"
       }
     ]
   },
   "prizes": {
-    "text": "影片創作組：金賞獎 1 名 US$2,000、銀賞獎 1 名 US$1,000、銅賞獎 10 名每名 US$500，皆附獎狀；優秀獎若干名，獲獎品及獎狀。繪畫創作組（6-8、9-11、12-14、15-18 歲四個年齡段）：頭獎共 4 名，獎金 US$500 及獎狀；優秀獎若干名，獲頒乾淨樂學 US$88 及獎狀。另得增設友善校園優選、最佳指導教師等表揚。",
+    "text": "影片創作組：金賞獎 1 名 US$2,000、銀賞獎 1 名 US$1,000、銅賞獎 10 名各 US$500、優秀獎若干名獲獎品，皆附獎狀。繪畫創作組（6–8、9–11、12–14、15–18 歲四個年齡段）：頭獎共 4 名各 US$500 及獎狀，優秀獎各年齡段若干名獲乾淨樂學 US$88 及獎狀。另得視投稿情況增設友善校園表揚（獎狀、獎品或合作廠商禮品）。",
     "basis": "quote",
     "evidence": [
       {
@@ -179,7 +179,7 @@
       },
       {
         "url": "https://www.ganjingworld.com/s/3R4W9AypXb",
-        "quote": "為鼓勵學校師生共同參與，主辦單位得視投稿情況增設以下非主要獎金表揚："
+        "quote": "上述表揚以獎狀、獎品或合作廠商禮品為原則，不影響影片創作組及繪畫創作組的主要獎項評選。"
       }
     ]
   },
@@ -202,16 +202,20 @@
     ]
   },
   "links": {
-    "official": "https://kindnesstaiwan.com/",
+    "official": "https://kindnesstaiwan.com/contest",
     "rules": [
       {
-        "title": "活動章程",
-        "url": "https://www.ganjingworld.com/s/3R4W9AypXb"
+        "title": "第四屆《善念點亮台灣》影片暨繪畫創作大賽活動章程",
+        "url": "https://www.ganjingworld.com/article/1in6hhh7meo2aGInEx79qcPIG1il1c"
       }
     ],
-    "registration": null
+    "registration": "https://www.ganjingworld.com/s/E77g3aKNJO"
   },
   "found_via": [
+    {
+      "name": "kindnesstaiwan.com",
+      "url": "https://kindnesstaiwan.com/"
+    },
     {
       "name": "www.ganjingworld.com",
       "url": "https://www.ganjingworld.com/video/%E7%AC%AC%E5%9B%9B%E5%B1%86-%E5%96%84%E5%BF%B5%E9%BB%9E%E4%BA%AE%E5%8F%B0%E7%81%A3-%E5%96%84%E5%BF%B5%E6%8E%A5%E5%8A%9B-%E8%AE%93%E4%B8%96%E7%95%8C%E6%94%B9%E8%AE%8A/1iu1arje06q8eReUOVPpgug971im1c"
@@ -230,7 +234,7 @@
     }
   ],
   "verification": {
-    "last_verified": "2026-12-17",
+    "last_verified": "2026-12-18",
     "method": "dual",
     "unread": [],
     "note": null,
@@ -240,7 +244,7 @@
     ]
   },
   "first_seen": "2026-11-20",
-  "updated": "2026-11-30",
+  "updated": "2026-12-18",
   "level": "verified",
   "url": "https://yuanaruru.com/tw-hs-contests/contests/2027-ganjingworld-kindness-tw/",
   "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2027-ganjingworld-kindness-tw.md"

@@ -3,7 +3,7 @@
   "id": "2027-pixiv-tw-student-illustration",
   "title": "pixiv台灣學生插畫比賽2026",
   "edition": "2026（第三屆）",
-  "summary": "15 至未滿 23 歲的台灣學生與青年個人創作原創插畫參賽，主題部門以「瞬」為題，另有不限主題的自由投稿部門。",
+  "summary": "高中職、大專學生與15至未滿23歲青年，以「瞬」為題或不限主題繪製原創插畫投稿。",
   "organizers": [
     {
       "name": "pixiv股份有限公司",
@@ -93,10 +93,6 @@
     "evidence": [
       {
         "url": "https://www.pixiv.net/contest/twstudent2026",
-        "quote": "「瞬」高中職部門】\n參加標籤： taiwanstudent2026_u18"
-      },
-      {
-        "url": "https://www.pixiv.net/contest/twstudent2026",
         "quote": "參加對象及資格：台灣各高中職在學生（含復學學生）或不限學籍，於比賽開始時年滿15歲、未滿18歲，且居住於台灣者。"
       },
       {
@@ -105,33 +101,19 @@
       },
       {
         "url": "https://www.pixiv.net/contest/twstudent2026",
-        "quote": "本比賽以台灣各高中職、大專院校在學學生（含碩士班學生），以及未具上述在學身分，但年齡15歳以上、23歳未満的青少年為對象。"
-      },
-      {
-        "url": "https://www.pixiv.net/contest/twstudent2026",
-        "quote": "※須為個人作品且無侵犯他人著作權，嚴禁暴力、色情、污辱、猥褻、違法等內容。"
+        "quote": "參加對象及資格：台灣各高中職、各大學（含研究所碩士班學生）及專科學校在學學生（含復學學生），或不限學籍，於比賽開始時年滿15歲、未滿23歲，且居住於台灣者。"
       },
       {
         "url": "https://www.pixiv.net/contest/twstudent2026",
         "quote": "投稿作品須由參加者本人的pixiv帳號進行投稿，並標上以上各部門的指定標籤，即可完成參加。"
+      },
+      {
+        "url": "https://www.pixiv.net/contest/twstudent2026",
+        "quote": "・企業或多人共同完成的作品"
       }
     ]
   },
   "dates": [
-    {
-      "kind": "other",
-      "label": "開始投稿",
-      "date": "2026-12-04",
-      "time": null,
-      "original": "2026年12月4日（五）",
-      "basis": "quote",
-      "evidence": [
-        {
-          "url": "https://www.pixiv.net/contest/twstudent2026",
-          "quote": "舉辦期間2026年12月4日（五）～2027年1月15日（五）22:59止（台灣時間）"
-        }
-      ]
-    },
     {
       "kind": "submission_deadline",
       "label": "投稿截止",
@@ -166,7 +148,7 @@
     },
     {
       "kind": "result_announcement",
-      "label": "公布得獎結果",
+      "label": "公布結果（可能因評審進度延後）",
       "date": null,
       "time": null,
       "original": "2027年3月下旬",
@@ -182,7 +164,7 @@
   "deliverables": [
     {
       "stage": "投稿",
-      "what": "jpg／png 插畫檔，250dpi 以上，尺寸不限、件數不限，每件分開投稿並標上所選部門的參加標籤",
+      "what": "jpg 或 png 插畫，250dpi 以上，尺寸與件數不限，每件分開投稿並加上部門指定標籤",
       "how": "online"
     }
   ],
@@ -193,9 +175,6 @@
     "evidence": [
       {
         "url": "https://www.pixiv.net/contest/twstudent2026"
-      },
-      {
-        "url": "https://bhuntr.com/tw/competitions/6vxjtl9v5ytk05hx80"
       }
     ]
   },
@@ -206,19 +185,32 @@
     "evidence": [
       {
         "url": "https://www.pixiv.net/contest/twstudent2026"
-      },
-      {
-        "url": "https://bhuntr.com/tw/competitions/6vxjtl9v5ytk05hx80"
       }
     ]
   },
   "prizes": {
-    "text": "「瞬」大專院校部門：最優秀獎 1 名 25,000 TWD、優秀獎 1 名 16,000 TWD、準優秀獎 1 名 8,000 TWD、佳作 1 名 5,000 TWD、蓋亞文化獎 1 名誠品商品禮券 5,000 元；「瞬」高中職部門：最優秀獎 1 名 20,000 TWD、優秀獎 1 名 12,000 TWD、準優秀獎 1 名 6,000 TWD、佳作 1 名 4,000 TWD、蓋亞文化獎 1 名誠品商品禮券 5,000 元；自由投稿部門：優秀獎 5 名各 3,000 TWD 及 BOOK☆WALKER 點數 2,000 點。各獎另附 CLIP STUDIO PAINT PRO 啟動碼與電子獎狀，兩部門最優秀獎另得 Wacom 繪圖板；另選 10 件優秀入選作品頒電子入選證明書。",
+    "text": "「瞬」大專院校部門：最優秀獎 25,000 元、優秀獎 16,000 元、準優秀獎 8,000 元、佳作 5,000 元，各 1 名；「瞬」高中職部門：最優秀獎 20,000 元、優秀獎 12,000 元、準優秀獎 6,000 元、佳作 4,000 元，各 1 名；兩部門另各有蓋亞文化獎 1 名（誠品商品禮券 5,000 元）；自由投稿部門優秀獎 5 名，每名 3,000 元。各獎另附繪圖軟體啟動碼等獎品及電子獎狀；另選 10 件入選作品頒電子入選證明書。",
     "basis": "quote",
     "evidence": [
       {
         "url": "https://www.pixiv.net/contest/twstudent2026",
+        "quote": "【「瞬」大專院校部門】最優秀獎"
+      },
+      {
+        "url": "https://www.pixiv.net/contest/twstudent2026",
         "quote": "・獎金：25,000 TWD"
+      },
+      {
+        "url": "https://www.pixiv.net/contest/twstudent2026",
+        "quote": "・獎金：16,000 TWD"
+      },
+      {
+        "url": "https://www.pixiv.net/contest/twstudent2026",
+        "quote": "・獎金：8,000 TWD"
+      },
+      {
+        "url": "https://www.pixiv.net/contest/twstudent2026",
+        "quote": "・賞金：5,000TWD"
       },
       {
         "url": "https://www.pixiv.net/contest/twstudent2026",
@@ -226,47 +218,35 @@
       },
       {
         "url": "https://www.pixiv.net/contest/twstudent2026",
-        "quote": "・獎金：每名3,000 TWD"
+        "quote": "・獎金：12,000 TWD"
       },
       {
         "url": "https://www.pixiv.net/contest/twstudent2026",
-        "quote": "・BOOK☆WALKER點數購書金：每名2,000點（1點=台幣1元）（由 BOOK☆WALKER TAIWAN贊助）"
+        "quote": "・獎金：6,000 TWD"
       },
       {
         "url": "https://www.pixiv.net/contest/twstudent2026",
-        "quote": "・Wacom Intuos CTL-4100/K0繪圖板一台（一組，由Wacom贊助）"
+        "quote": "・賞金：4,000TWD"
+      },
+      {
+        "url": "https://www.pixiv.net/contest/twstudent2026",
+        "quote": "蓋亞文化獎（1名）（由蓋亞文化有限公司贊助）"
       },
       {
         "url": "https://www.pixiv.net/contest/twstudent2026",
         "quote": "・誠品商品禮券5,000元"
       },
       {
-        "url": "https://bhuntr.com/tw/competitions/6vxjtl9v5ytk05hx80",
-        "quote": "【「瞬」大專院校部門】優秀獎（1名）： 獎金：16,000 TWD"
+        "url": "https://www.pixiv.net/contest/twstudent2026",
+        "quote": "優秀獎（5名）"
       },
       {
-        "url": "https://bhuntr.com/tw/competitions/6vxjtl9v5ytk05hx80",
-        "quote": "【「瞬」大專院校部門】準優秀獎（1名）： 獎金：8,000 TWD"
+        "url": "https://www.pixiv.net/contest/twstudent2026",
+        "quote": "・獎金：每名3,000 TWD"
       },
       {
-        "url": "https://bhuntr.com/tw/competitions/6vxjtl9v5ytk05hx80",
-        "quote": "【「瞬」大專院校部門】佳作（1名）： 獎金：5,000 TWD"
-      },
-      {
-        "url": "https://bhuntr.com/tw/competitions/6vxjtl9v5ytk05hx80",
-        "quote": "【「瞬」高中職部門】優秀獎（1名）： 獎金：12,000 TWD"
-      },
-      {
-        "url": "https://bhuntr.com/tw/competitions/6vxjtl9v5ytk05hx80",
-        "quote": "【「瞬」高中職部門】準優秀獎（1名）： 獎金：6,000 TWD"
-      },
-      {
-        "url": "https://bhuntr.com/tw/competitions/6vxjtl9v5ytk05hx80",
-        "quote": "【「瞬」高中職部門】佳作（1名）： 獎金：4,000 TWD"
-      },
-      {
-        "url": "https://bhuntr.com/tw/competitions/6vxjtl9v5ytk05hx80",
-        "quote": "【「瞬」高中職部門】蓋亞文化獎（1名）： 由蓋亞文化有限公司贊助 誠品商品禮券5,000元"
+        "url": "https://www.pixiv.net/contest/twstudent2026",
+        "quote": "・由pixiv提供之電子獎狀一紙"
       },
       {
         "url": "https://www.pixiv.net/contest/twstudent2026",
@@ -280,23 +260,27 @@
     "evidence": [
       {
         "url": "https://www.pixiv.net/contest/twstudent2026",
-        "quote": "※禁止使用AI生成作品（包含使用AI輔助工具）參賽。若經查證確認有違反上述規定之情事，主辦單位有權取消其參賽或得獎資格，並得要求返還已發放之獎金及獎品。"
+        "quote": "※禁止使用AI生成作品（包含使用AI輔助工具）參賽。"
       }
     ]
   },
   "links": {
     "official": "https://www.pixiv.net/contest/twstudent2026",
     "rules": [],
-    "registration": null
+    "registration": "https://www.pixiv.net/upload.php?tag=taiwanstudent2026_u18"
   },
   "found_via": [
+    {
+      "name": "www.pixiv.net",
+      "url": "https://www.pixiv.net/contest/twstudent2026"
+    },
     {
       "name": "獎金獵人 競賽平台",
       "url": "https://bhuntr.com/tw/competitions/6vxjtl9v5ytk05hx80"
     }
   ],
   "verification": {
-    "last_verified": "2026-12-17",
+    "last_verified": "2026-12-18",
     "method": "dual",
     "unread": [],
     "note": null,
@@ -306,8 +290,8 @@
     ]
   },
   "first_seen": "2026-12-16",
-  "updated": "2026-12-16",
-  "conflict": "pixiv 比賽頁的「舉辦期間」摘要寫截止於 2027年1月15日 23:59，同頁參加簡章寫 22:59 止，並註明因系統設定截止時間為台灣時間 1月15日22:59。",
+  "updated": "2026-12-18",
+  "conflict": "比賽頁上方的「舉辦期間」寫至 2027年1月15日 23:59；同頁參加簡章寫至 1 月 15 日 22:59（台灣時間），並說明因系統設定截止時間為台灣時間 22:59。",
   "level": "verified",
   "url": "https://yuanaruru.com/tw-hs-contests/contests/2027-pixiv-tw-student-illustration/",
   "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2027-pixiv-tw-student-illustration.md"

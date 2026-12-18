@@ -1,0 +1,193 @@
+{
+  "schema": 1,
+  "id": "2026-apicta-taiwan-student",
+  "title": "APICTA Awards 2026 臺灣代表隊選拔－學生組",
+  "edition": "2026",
+  "summary": "學生最多 5 人組隊並由指導老師帶隊，提出資通訊科技創新作品，爭取代表臺灣參加 APICTA Awards。",
+  "organizers": [
+    {
+      "name": "數位發展部數位產業署",
+      "role": "主辦"
+    },
+    {
+      "name": "台北市電腦商業同業公會",
+      "role": "承辦"
+    }
+  ],
+  "categories": [
+    "資訊與 AI",
+    "創業與企劃"
+  ],
+  "eligibility": {
+    "levels": [
+      "國小",
+      "國中",
+      "高中",
+      "高職",
+      "大專"
+    ],
+    "division": "separate",
+    "regions": [
+      "全國"
+    ],
+    "nomination": "none",
+    "team_min": null,
+    "team_max": 5,
+    "teacher": "required",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/17/pta_221732_6023888_01300.pdf",
+        "quote": "持有學生證或在學證明之公私立大專校院、中、小學校學生( 團隊人數不超過5人，需有一名指導老師)。"
+      },
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/17/pta_221732_6023888_01300.pdf",
+        "quote": "若為學生身分則為「學生類別(國中小學生、高中生、大學生，共3 項)」。"
+      },
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/17/pta_221731_4011391_01300.pdf",
+        "quote": "本次「學生組」徵件對象為全國高級中等學校學生，參賽團隊得跨校組隊（最多 5 人），並應由 1 位教師擔任指導老師帶隊。"
+      },
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/17/pta_221732_6023888_01300.pdf",
+        "quote": "每件參賽產品需個別填寫及上傳一份報名表格。"
+      }
+    ]
+  },
+  "dates": [
+    {
+      "kind": "registration_deadline",
+      "label": "線上報名截止",
+      "date": "2026-08-27",
+      "time": null,
+      "original": "115 年 8 月 27 日（星期四）",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/17/pta_221731_4011391_01300.pdf",
+          "quote": "報名截止日期為 115 年 8 月 27 日（星期四）。"
+        },
+        {
+          "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/17/pta_221732_6023888_01300.pdf",
+          "quote": "(一) 報名時間：公告日至2026 年8 月27 日"
+        }
+      ]
+    },
+    {
+      "kind": "final_event",
+      "label": "臺灣代表隊參加 APICTA Awards 2026 國際競賽（印尼雅加達）",
+      "date": "2026-12-07",
+      "time": null,
+      "original": "115 年 12 月 7 日（星期一）至 12 月 11 日（星期五）",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/17/pta_221731_4011391_01300.pdf",
+          "quote": "本年度 APICTA Awards 國際競賽將於 115 年 12 月 7 日（星期一）至 12 月 11 日（星期五）在印尼雅加達舉行。"
+        }
+      ]
+    }
+  ],
+  "deliverables": [
+    {
+      "stage": "報名",
+      "what": "報名表與產品介紹說明（每件作品一份）",
+      "how": "online"
+    },
+    {
+      "stage": "複審",
+      "what": "全程英文的實體說明展示：10 分鐘產品簡報、10 分鐘問題詢答，含設備設置與拆卸共 25 分鐘",
+      "how": "onsite"
+    },
+    {
+      "stage": "入選臺灣代表隊",
+      "what": "接受培訓並參加印尼雅加達 APICTA Awards 2026 國際競賽",
+      "how": "onsite"
+    }
+  ],
+  "attendance": {
+    "value": "finalists",
+    "where": null,
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/17/pta_221732_6023888_01300.pdf",
+        "quote": "實體進行說明展示與問題詢答。簡報者須具備流利英文聽說能力，全程須以英文呈現(含簡報與問答)。"
+      }
+    ]
+  },
+  "fee": {
+    "value": "none",
+    "amount": null,
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/17/pta_221732_6023888_01300.pdf"
+      },
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/17/pta_221731_4011391_01300.pdf"
+      }
+    ]
+  },
+  "prizes": {
+    "text": "入選臺灣代表隊（學生類別各類別最多 3 件，可從缺），須參加在印尼雅加達舉行的 APICTA Awards 2026，未參加者視同未符獎勵資格；作品可透過主辦單位宣傳增加媒體曝光。",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/17/pta_221732_6023888_01300.pdf",
+        "quote": "跨類別、科技應用類別、學生類別各類別最多選出3件作品，可從缺)，須參加本年度於印尼雅加達舉行之APICTA Awards 2026，若未參加者視同未符獎勵資格。"
+      },
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/17/pta_221732_6023888_01300.pdf",
+        "quote": "參賽團隊之產品可透過主辦單位之宣傳增加媒體曝光機會。"
+      }
+    ]
+  },
+  "ai_policy": {
+    "value": "not_mentioned",
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/17/pta_221732_6023888_01300.pdf"
+      },
+      {
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/17/pta_221731_4011391_01300.pdf"
+      }
+    ]
+  },
+  "links": {
+    "official": "https://moda.gov.tw/ADI/news/events/772",
+    "rules": [
+      {
+        "title": "APICTA Awards 2026 臺灣代表隊選拔競賽須知",
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/17/pta_221732_6023888_01300.pdf"
+      },
+      {
+        "title": "台北市電腦商業同業公會函",
+        "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/17/pta_221731_4011391_01300.pdf"
+      }
+    ],
+    "registration": "https://apicta.tw"
+  },
+  "found_via": [
+    {
+      "name": "彰化高中 競賽公告",
+      "url": "https://www.chsh.chc.edu.tw/p/406-1009-193241,r70.php"
+    }
+  ],
+  "verification": {
+    "last_verified": "2026-12-18",
+    "method": "single",
+    "unread": [],
+    "note": null,
+    "readers": [
+      "claude-opus-5-5"
+    ]
+  },
+  "first_seen": "2026-12-18",
+  "updated": "2026-12-18",
+  "conflict": "競賽須知寫 APICTA Awards 2026 國際競賽為 2026 年 12 月 6 日至 11 日（暫定），台北市電腦商業同業公會 115 年 6 月 29 日函寫 115 年 12 月 7 日至 12 月 11 日。該函寫學生組徵件對象為全國高級中等學校學生，競賽須知的學生參賽資格則為公私立大專校院、中、小學校學生。",
+  "level": "checked",
+  "url": "https://yuanaruru.com/tw-hs-contests/contests/2026-apicta-taiwan-student/",
+  "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2026-apicta-taiwan-student.md"
+}
