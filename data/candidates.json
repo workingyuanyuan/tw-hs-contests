@@ -25767,7 +25767,8 @@
    "attempts": 1,
    "tried": "2026-12-02",
    "note": "dual"
-  }
+  },
+  "joined": true
  },
  {
   "key": "c0825",
@@ -29497,7 +29498,7 @@
   "last_seen": "2026-12-18",
   "status": "done",
   "attempts": 1,
-  "record": "2026-nttu-shacheng-literature-2",
+  "record": "2026-nttu-shacheng-literature",
   "note": "single, checked",
   "tried": "2026-12-18",
   "second": {
