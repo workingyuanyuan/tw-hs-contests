@@ -135,14 +135,21 @@ def levels_text(levels) -> str:
 REGION_WHO = r"(?:的|各|轄內|所屬|公私立)*(?:國小|國中|高中|高職|五專|大專|大學|學生|在學|在籍|設籍|高級中等|國民中小學|中小學|學校)"
 
 
+def region_names(region) -> list:
+    """A region and the shorter name an answer line may use for it: a district of a county or city
+    ("高雄市美濃區") also by the district's own name ("美濃區")."""
+    m = re.fullmatch(r"(.{2}[縣市])(.+[區鄉鎮市])", region)
+    return [region, m.group(2)] if m else [region]
+
+
 def summary_names_regions(rec) -> bool:
     """Whether the answer line limits who enters to every region, a list of them included
     ("新北市、台北市高中及國中學生")."""
     regions = rec["eligibility"]["regions"]
-    one = "|".join(map(re.escape, regions))
+    one = "|".join(re.escape(n) for r in regions for n in sorted(region_names(r), key=len, reverse=True))
     named = set()
     for m in re.finditer(rf"(?:{one})(?:[、及與和](?:{one}))*{REGION_WHO}", rec["summary"]):
-        named.update(r for r in regions if r in m.group(0))
+        named.update(r for r in regions if any(n in m.group(0) for n in region_names(r)))
     return named >= set(regions)
 
 
