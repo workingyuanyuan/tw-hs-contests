@@ -3,7 +3,7 @@ title: "第七屆播客大賽：用我們的話 說愛的故事"
 description: "15 歲以上學生或社會人士單人或組隊，以國語、台語或客語製播一集播客音檔參賽。"
 appliesTo: "第七屆 這一屆"
 caveat: "高中職學生與大專生或社會人士同組評比。"
-lastVerified: 2026-12-18
+lastVerified: 2026-12-21
 kind: "contest"
 deadline: "2026-12-31"
 sources:

@@ -3,7 +3,7 @@
   "id": "2027-essc-ai-for-good",
   "title": "2027 ESSC 英語社會解決方案競賽 - AI For Good",
   "edition": "2027",
-  "summary": "高中職與大專學生 1 至 3 人組隊，以英語提出運用 AI 解決社會問題的永續方案。",
+  "summary": "高中職與大專學生 1 至 3 人一隊，以英語提出運用 AI 解決社會問題的方案。",
   "organizers": [
     {
       "name": "台北扶輪社",
@@ -36,8 +36,8 @@
   ],
   "categories": [
     "外語",
-    "創業與企劃",
-    "資訊與 AI"
+    "資訊與 AI",
+    "創業與企劃"
   ],
   "eligibility": {
     "levels": [
@@ -57,24 +57,28 @@
     "basis": "quote",
     "evidence": [
       {
-        "url": "https://bhuntr.com/tw/competitions/f4d7qlphwv6bly2zx8",
-        "quote": "目前就讀台灣高中、高職或大專院校的在學學生，大學生與研究生皆可參加。"
+        "url": "https://rctaipei.org.tw/page/2027-essc-information",
+        "quote": "Students currently enrolled in a Senior high school, Vocational high school, college or university in Taiwan. Undergraduate and graduate are both eligible."
       },
       {
         "url": "https://bhuntr.com/tw/competitions/f4d7qlphwv6bly2zx8",
-        "quote": "每隊 1 至 3 人，每人限參加一隊。"
+        "quote": "全場資格・身分高中、高職、大學、五專、二專、二技、四技、碩士（一般生）"
       },
       {
-        "url": "https://bhuntr.com/tw/competitions/f4d7qlphwv6bly2zx8",
-        "quote": "高中組：高中、高職學生。"
+        "url": "https://rctaipei.org.tw/page/2027-essc-information",
+        "quote": "Teams may consist of 1 to 3 members. Each student can join one team only."
       },
       {
-        "url": "https://bhuntr.com/tw/competitions/f4d7qlphwv6bly2zx8",
-        "quote": "大學組：大學部及研究所學生。"
+        "url": "https://rctaipei.org.tw/page/2027-essc-information",
+        "quote": "High School Division: senior high school and vocational high school students."
       },
       {
-        "url": "https://bhuntr.com/tw/competitions/f4d7qlphwv6bly2zx8",
-        "quote": "隊員橫跨兩個學制者，一律列入大學組。"
+        "url": "https://rctaipei.org.tw/page/2027-essc-information",
+        "quote": "University Division: undergraduate and graduate students."
+      },
+      {
+        "url": "https://rctaipei.org.tw/page/2027-essc-information",
+        "quote": "A team with members from both levels enters the university division."
       }
     ]
   },
@@ -84,7 +88,7 @@
       "label": "Google 報名表單填寫截止",
       "date": "2027-01-11",
       "time": "12:00",
-      "original": "2027 年 1 月 11 日（週一）中午 12:00",
+      "original": "2027 年 1 月 11 日（週一）中午 12:00 前",
       "basis": "quote",
       "evidence": [
         {
@@ -95,26 +99,34 @@
     },
     {
       "kind": "submission_deadline",
-      "label": "初選影片徵件截止",
+      "label": "初賽影片繳交截止",
       "date": "2027-01-11",
       "time": "12:00",
-      "original": "2027/01/11 (一) 12:00 p.m.",
+      "original": "Monday, January 11, 2027 at 12:00 pm (noon)",
       "basis": "quote",
       "evidence": [
         {
-          "url": "https://bhuntr.com/tw/competitions/f4d7qlphwv6bly2zx8",
-          "quote": "徵件時間：即日起~2027/01/11 (一) 12:00 p.m."
+          "url": "https://rctaipei.org.tw/page/2027-essc-information",
+          "quote": "First Round: video submission deadline"
+        },
+        {
+          "url": "https://rctaipei.org.tw/page/2027-essc-information",
+          "quote": "Monday, January 11, 2027 at 12:00 pm (noon)"
         }
       ]
     },
     {
       "kind": "final_event",
-      "label": "決賽簡報",
+      "label": "複賽及決賽現場簡報",
       "date": "2027-03-13",
       "time": "09:00",
-      "original": "2027/03/13 (六) 9:00 a.m.~16:00 p.m.",
+      "original": "Saturday, March 13, 2027",
       "basis": "quote",
       "evidence": [
+        {
+          "url": "https://rctaipei.org.tw/page/2027-essc-information",
+          "quote": "Semi-final and Final Presentation – Saturday, March 13th, 2027"
+        },
         {
           "url": "https://bhuntr.com/tw/competitions/f4d7qlphwv6bly2zx8",
           "quote": "決賽時間：2027/03/13 (六) 9:00 a.m.~16:00 p.m."
@@ -124,33 +136,32 @@
   ],
   "deliverables": [
     {
-      "stage": "報名",
-      "what": "Google 報名表單",
+      "stage": "初賽",
+      "what": "5 至 7 分鐘英語影片，說明問題、利害關係人、AI 在方案中的角色、執行計畫、影響衡量與團隊成員",
       "how": "online"
     },
     {
-      "stage": "初選",
-      "what": "5 至 7 分鐘英語影片，說明問題、利害關係人、AI 在方案中的角色、執行計畫（預算、時程、夥伴）、影響衡量與團隊成員，以電子郵件寄出",
-      "how": "online"
-    },
-    {
-      "stage": "決賽",
-      "what": "10 分鐘簡報，全體隊員上台，不足 7 分鐘或超過 10 分鐘扣分",
+      "stage": "複賽及決賽",
+      "what": "10 分鐘英語簡報，全體隊員上台",
       "how": "onsite"
     }
   ],
   "attendance": {
     "value": "finalists",
-    "where": null,
+    "where": "Importers and Exporters Association of Taipei (IEAT)",
     "basis": "quote",
     "evidence": [
       {
-        "url": "https://bhuntr.com/tw/competitions/f4d7qlphwv6bly2zx8",
-        "quote": "組隊參賽者，全體隊員須親自上台參與簡報。"
+        "url": "https://rctaipei.org.tw/page/2027-essc-information",
+        "quote": "Semi-Final and Final: in-person presentation"
       },
       {
-        "url": "https://bhuntr.com/tw/competitions/f4d7qlphwv6bly2zx8",
-        "quote": "Each individual or team has 10 minutes for their presentation without interruption from the judges."
+        "url": "https://rctaipei.org.tw/page/2027-essc-information",
+        "quote": "at Importers and Exporters Association of Taipei (IEAT)"
+      },
+      {
+        "url": "https://rctaipei.org.tw/page/2027-essc-information",
+        "quote": "If you choose to enter as a team, every team member must be present on stage and take part in the presentation."
       }
     ]
   },
@@ -160,12 +171,15 @@
     "basis": "absent",
     "evidence": [
       {
+        "url": "https://rctaipei.org.tw/page/2027-essc-information"
+      },
+      {
         "url": "https://bhuntr.com/tw/competitions/f4d7qlphwv6bly2zx8"
       }
     ]
   },
   "prizes": {
-    "text": "第一名 NT$50,000、第二名 NT$30,000、第三名 NT$10,000。",
+    "text": "第一名 NT$50,000、第二名 NT$30,000、第三名 NT$10,000，並頒獎座及獎狀；得獎名額由評審視作品水準議定，必要時從缺。",
     "basis": "quote",
     "evidence": [
       {
@@ -179,6 +193,14 @@
       {
         "url": "https://bhuntr.com/tw/competitions/f4d7qlphwv6bly2zx8",
         "quote": "第三名：NT$10,000"
+      },
+      {
+        "url": "https://bhuntr.com/tw/competitions/f4d7qlphwv6bly2zx8",
+        "quote": "得獎者應於承辦單位通知之期限內回覆確認同意領取獎金、獎座及獎狀。"
+      },
+      {
+        "url": "https://bhuntr.com/tw/competitions/f4d7qlphwv6bly2zx8",
+        "quote": "實際得獎名額由決選評審視參加者作品水準議定，必要時得以「從缺」辦理。"
       }
     ]
   },
@@ -187,11 +209,11 @@
     "basis": "quote",
     "evidence": [
       {
-        "url": "https://bhuntr.com/tw/competitions/f4d7qlphwv6bly2zx8",
-        "quote": "展現 AI 如何協助解決台灣或其他地區的社會問題。"
+        "url": "https://rctaipei.org.tw/page/2027-essc-information",
+        "quote": "Show how AI can help solve a social problem, in Taiwan or elsewhere."
       },
       {
-        "url": "https://bhuntr.com/tw/competitions/f4d7qlphwv6bly2zx8",
+        "url": "https://rctaipei.org.tw/page/2027-essc-information",
         "quote": "Your solution: how it works and what role AI plays"
       }
     ]
@@ -203,16 +225,19 @@
   },
   "found_via": [
     {
+      "name": "forms.gle",
+      "url": "https://forms.gle/HrpU53nA44FzGQz96"
+    },
+    {
       "name": "獎金獵人 競賽平台",
       "url": "https://bhuntr.com/tw/competitions/f4d7qlphwv6bly2zx8"
     }
   ],
   "verification": {
-    "last_verified": "2026-12-18",
+    "last_verified": "2026-12-21",
     "method": "dual",
     "unread": [
-      "台北扶輪社 2027 ESSC 資訊頁（rctaipei.org.tw）",
-      "ESSC Poster.jpg"
+      "Confidentiality disclaimer and Intellectual Property 頁面"
     ],
     "note": null,
     "readers": [
@@ -221,5 +246,5 @@
     ]
   },
   "first_seen": "2026-12-18",
-  "updated": "2026-12-18"
+  "updated": "2026-12-21"
 }

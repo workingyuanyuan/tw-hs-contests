@@ -3,10 +3,10 @@
   "id": "2026-deglobalart-red-envelope",
   "title": "第二屆 2027 羊年紅包袋插畫設計比賽",
   "edition": "第二屆",
-  "summary": "個人或雙人以 2027 羊年新年為題，創作一件紅包袋插畫作品參加評選。",
+  "summary": "個人或雙人以羊年新年為題，創作紅包袋插畫設計。",
   "organizers": [
     {
-      "name": "蝶映藝術文化有限公司（DE Global Art Agency）",
+      "name": "蝶映藝術文化有限公司",
       "role": "主辦"
     }
   ],
@@ -39,23 +39,23 @@
         "quote": "參賽資格：不限國籍與身分，個人或雙人組皆可；依年齡分為兒童組（未滿 14 歲）、青少年組（14–17 歲）、成人組（18 歲以上）。"
       },
       {
-        "url": "https://www.deglobalart-alea.com/zh/competitions",
-        "quote": "適合對象：全年齡（國小至成人）"
-      },
-      {
         "url": "https://bhuntr.com/tw/competitions/laht5stxspeaj14hw8",
         "quote": "依年齡分為三組評選，年齡以收件截止日 2026 年 12 月 31 日之實際年齡為準。"
       },
       {
         "url": "https://bhuntr.com/tw/competitions/laht5stxspeaj14hw8",
         "quote": "學生參賽者請填寫指導老師與就讀學校，得獎時將一併列入得獎公告與新聞稿。"
+      },
+      {
+        "url": "https://www.deglobalart-alea.com/zh/competitions",
+        "quote": "付款後填寫本頁下方的線上報名表，並填入付款末五碼或交易編號。"
       }
     ]
   },
   "dates": [
     {
       "kind": "other",
-      "label": "公告徵件、開放報名",
+      "label": "公告徵件，FamiPort 版型上架",
       "date": "2026-09-09",
       "time": null,
       "original": "2026/9/9",
@@ -69,10 +69,10 @@
     },
     {
       "kind": "submission_deadline",
-      "label": "作品與報名表寄送截止（以郵戳為憑）",
+      "label": "完成線上繳費與報名並寄出作品（以郵戳為憑）",
       "date": "2026-12-31",
       "time": null,
-      "original": "2026/12/31——收件截止（以郵戳為憑）",
+      "original": "2026/12/31",
       "basis": "quote",
       "evidence": [
         {
@@ -81,14 +81,14 @@
         },
         {
           "url": "https://bhuntr.com/tw/competitions/laht5stxspeaj14hw8",
-          "quote": "收件截止 2026 年 12 月 31 日（四） 以郵戳為憑，逾期恕不受理"
+          "quote": "寄送作品：將摺好的紅包袋實體作品連同報名表，於 2026 年 12 月 31 日前（以郵戳為憑）寄至"
         }
       ]
     },
     {
       "kind": "other",
-      "label": "評審期間（1 月 4 日起）",
-      "date": "2027-01-08",
+      "label": "評審期間開始（至 2027-01-08）",
+      "date": "2027-01-04",
       "time": null,
       "original": "2027/1/4–1/8",
       "basis": "quote",
@@ -103,17 +103,27 @@
       "kind": "result_announcement",
       "label": "得獎公布並發布新聞稿",
       "date": "2027-01-12",
-      "time": "15:00",
-      "original": "2027-01-12 15:00",
+      "time": null,
+      "original": "2027/1/12",
       "basis": "quote",
       "evidence": [
         {
           "url": "https://www.deglobalart-alea.com/zh/competitions",
           "quote": "2027/1/12——得獎公布並發布新聞稿"
-        },
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "各組前三名作品上架全家 FamiPort（至 2027-03-18）",
+      "date": "2027-01-18",
+      "time": null,
+      "original": "2027/1/18–3/18",
+      "basis": "quote",
+      "evidence": [
         {
-          "url": "https://bhuntr.com/tw/competitions/laht5stxspeaj14hw8",
-          "quote": "得獎公布時間 2027-01-12 15:00"
+          "url": "https://www.deglobalart-alea.com/zh/competitions",
+          "quote": "2027/1/18–3/18——得獎作品上架全家 FamiPort，涵蓋除夕、春節與元宵"
         }
       ]
     }
@@ -121,12 +131,12 @@
   "deliverables": [
     {
       "stage": "報名",
-      "what": "依組別線上繳交報名費，再填寫線上報名表",
+      "what": "依組別線上繳交報名費，再填寫線上報名表（填入付款末五碼或交易編號）",
       "how": "online"
     },
     {
       "stage": "作品",
-      "what": "在官方參賽展開圖（A4，於全家 FamiPort 列印）上創作並依摺線摺成的實體紅包袋，連同列印的報名表",
+      "what": "在全家 FamiPort 列印（海外參賽者自行下載列印）的 A4 官方展開圖上創作、依摺線摺好的實體紅包袋，媒材不限，附列印的報名表",
       "how": "mail"
     }
   ],
@@ -143,12 +153,15 @@
       },
       {
         "url": "https://www.deglobalart-alea.com/zh/_files/ugd/8234f3_91405f6104ad45c6a7801b99f124528a.pdf"
+      },
+      {
+        "url": "https://www.deglobalart-alea.com/zh/_files/ugd/8234f3_af718c83e5094148abb58c487488c005.pdf"
       }
     ]
   },
   "fee": {
     "value": "required",
-    "amount": "每件：兒童組 NT$800、青少年組 NT$1,000、成人組 NT$1,200；另於全家現場繳付參賽展開圖列印費",
+    "amount": "每件：兒童組 NT$800、青少年組 NT$1,000、成人組 NT$1,200；展開圖列印費另於全家現場繳付",
     "basis": "quote",
     "evidence": [
       {
@@ -162,7 +175,7 @@
     ]
   },
   "prizes": {
-    "text": "兒童組、青少年組、成人組分別評選。第一、二、三名各 1 名：獎狀、作品上架全家 FamiPort 兩個月、新聞稿露出；特優、優選各組若干名：獎狀、新聞稿列名。學生得獎者的指導老師獲感謝函。",
+    "text": "各組分別評選：第一、二、三名各 1 名，獎狀、作品上架全家 FamiPort 兩個月、新聞稿露出；特優、優選各組若干名，獎狀、新聞稿列名。所有得獎者獲中英文正式得獎獎狀；學生得獎者之指導老師獲正式感謝函。",
     "basis": "quote",
     "evidence": [
       {
@@ -175,7 +188,7 @@
       },
       {
         "url": "https://bhuntr.com/tw/competitions/laht5stxspeaj14hw8",
-        "quote": "第一名 各組 1 名 獎狀、作品上架全家 FamiPort、新聞稿主要露出"
+        "quote": "由主辦單位頒發之中英文正式得獎獎狀。"
       },
       {
         "url": "https://www.deglobalart-alea.com/zh/competitions",
@@ -201,17 +214,17 @@
         "url": "https://www.deglobalart-alea.com/zh/_files/ugd/8234f3_91405f6104ad45c6a7801b99f124528a.pdf"
       },
       {
-        "title": "參賽紅包袋展開圖（海外參賽者，PDF）",
+        "title": "紅包袋展開圖（海外參賽者，PDF）",
         "url": "https://www.deglobalart-alea.com/zh/_files/ugd/8234f3_af718c83e5094148abb58c487488c005.pdf"
-      },
-      {
-        "title": "獎金獵人比賽頁（簡章）",
-        "url": "https://bhuntr.com/tw/competitions/laht5stxspeaj14hw8"
       }
     ],
     "registration": "https://www.deglobalart-alea.com/zh/competitions"
   },
   "found_via": [
+    {
+      "name": "www.deglobalart-alea.com",
+      "url": "https://www.deglobalart-alea.com/zh/_files/ugd/8234f3_af718c83e5094148abb58c487488c005.pdf"
+    },
     {
       "name": "www.deglobalart-alea.com",
       "url": "https://www.deglobalart-alea.com/zh/_files/ugd/8234f3_91405f6104ad45c6a7801b99f124528a.pdf"
@@ -222,7 +235,7 @@
     }
   ],
   "verification": {
-    "last_verified": "2026-12-18",
+    "last_verified": "2026-12-21",
     "method": "dual",
     "unread": [],
     "note": null,
@@ -232,6 +245,6 @@
     ]
   },
   "first_seen": "2026-11-20",
-  "updated": "2026-12-18",
-  "conflict": "蝶映藝術官網比賽頁的組別為兒童組（未滿 14 歲）、青少年組（14–17 歲）、成人組（18 歲以上）；獎金獵人比賽頁的組別表寫兒童組 14 歲以下、青少年組 14 歲至 18 歲、成人組 18 歲以上。"
+  "updated": "2026-12-21",
+  "conflict": "組別年齡在蝶映藝術比賽頁寫兒童組未滿 14 歲、青少年組 14–17 歲、成人組 18 歲以上；在獎金獵人簡章寫兒童組 14 歲以下、青少年組 14 歲至 18 歲、成人組 18 歲以上。"
 }

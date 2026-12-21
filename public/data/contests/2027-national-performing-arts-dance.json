@@ -3,7 +3,7 @@
   "id": "2027-national-performing-arts-dance",
   "title": "2027 全國表演藝術大賽暨全國舞臺藝術舞蹈大賽",
   "edition": "2027",
-  "summary": "個人、雙人或團體依古典、民族、現代、芭蕾、啦啦、街舞等舞種與年齡分組，演出舞蹈作品。",
+  "summary": "個人、雙人或團隊依舞種與年齡分組，表演古典、民族、現代、芭蕾、啦啦、街舞等舞蹈，爭取各組名次。",
   "organizers": [
     {
       "name": "臺中市政府",
@@ -35,7 +35,6 @@
       "國中",
       "高中",
       "高職",
-      "五專",
       "大專",
       "社會人士"
     ],
@@ -54,16 +53,20 @@
         "quote": "不限，均可以各級學校、舞蹈團體、舞蹈班(系)及舞蹈社或相關社團、俱樂部、公司行號等為單位報名參加比賽。"
       },
       {
-        "url": "https://dancer.ex-ce.com/member/Competition.aspx?ComID=27",
-        "quote": "分齡全部國小A組國小B組國中A組國中B組高中A組高中B組大專A組大專B組公開組"
+        "url": "https://bhuntr.com/tw/competitions/bhkjtolx8705ku4sml",
+        "quote": "報名學校單位團隊，需全部為該校之學生，並持本學期註冊完成之學生證。"
       },
       {
         "url": "https://dancer.ex-ce.com/member/Competition.aspx?ComID=27",
-        "quote": "古典舞組 ／ 個人組 ／ 高中A組"
+        "quote": "分齡全部國小A組國小B組國中A組國中B組高中A組高中B組大專A組大專B組公開組國小組國中組高中組大專組"
       },
       {
         "url": "https://dancer.ex-ce.com/member/Competition.aspx?ComID=27",
-        "quote": "團體 25 人以上"
+        "quote": "Adult (19歲以上)Senior (30歲以上)"
+      },
+      {
+        "url": "https://bhuntr.com/tw/competitions/bhkjtolx8705ku4sml",
+        "quote": "當代抒情組／百老匯爵士組／舞台表演組：Solo個人組 2,800元/人；Duo雙人組 3,600元/組；Small Team(3-7人) 1,800元/人；Large Team(8-24人) 1,800元/人；Mega Team(25人以上) 2,000元/人"
       }
     ]
   },
@@ -73,22 +76,22 @@
       "label": "報名截止",
       "date": "2027-01-04",
       "time": "23:59",
-      "original": "2026/11/23 00:00 ~ 2027/01/04 23:59",
+      "original": "116年1月4日(星期一) 23:59",
       "basis": "quote",
       "evidence": [
         {
-          "url": "https://dancer.ex-ce.com/member/Competition.aspx?ComID=27",
-          "quote": "報名期間2026/11/23 00:00 ~ 2027/01/04 23:59"
-        },
-        {
           "url": "https://bhuntr.com/tw/competitions/bhkjtolx8705ku4sml",
           "quote": "日期：即日起至 116年1月4日(星期一) 23:59 截止，逾時不予受理。"
+        },
+        {
+          "url": "https://dancer.ex-ce.com/member/Competition.aspx?ComID=27",
+          "quote": "報名期間2026/11/23 00:00 ~ 2027/01/04 23:59"
         }
       ]
     },
     {
       "kind": "other",
-      "label": "隊伍名稱及報名組別修改截止",
+      "label": "隊伍名稱及報名組別更改截止",
       "date": "2027-01-07",
       "time": "23:59",
       "original": "116年1月7日(星期四) 23:59",
@@ -102,7 +105,7 @@
     },
     {
       "kind": "other",
-      "label": "報名網站選手資料修改截止",
+      "label": "報名網站修改選手資料截止",
       "date": "2027-01-10",
       "time": "23:59",
       "original": "116年1月10日(星期日) 23:59",
@@ -125,10 +128,6 @@
         {
           "url": "https://bhuntr.com/tw/competitions/bhkjtolx8705ku4sml",
           "quote": "比賽日期：2027年1月30日 (六)、1月31日 (日)"
-        },
-        {
-          "url": "https://dancer.ex-ce.com/member/Competition.aspx?ComID=27",
-          "quote": "比賽日期2027/01/30（六） ~ 01/31（日）"
         }
       ]
     },
@@ -143,10 +142,6 @@
         {
           "url": "https://bhuntr.com/tw/competitions/bhkjtolx8705ku4sml",
           "quote": "比賽日期：2027年1月30日 (六)、1月31日 (日)"
-        },
-        {
-          "url": "https://dancer.ex-ce.com/member/Competition.aspx?ComID=27",
-          "quote": "比賽日期2027/01/30（六） ~ 01/31（日）"
         }
       ]
     }
@@ -154,12 +149,12 @@
   "deliverables": [
     {
       "stage": "報名",
-      "what": "在報名網站選定舞種、類別與分齡組別，填寫選手資料",
+      "what": "在報名網站選擇舞種、人數與分齡組別，填寫選手資料並繳費",
       "how": "online"
     },
     {
       "stage": "比賽",
-      "what": "於 12 公尺×10 公尺舞台現場演出；檢錄時出示學生證或年齡證明",
+      "what": "在演藝廳 12 公尺×10 公尺舞台演出舞蹈，檢錄時出示學生證或年齡證明",
       "how": "onsite"
     }
   ],
@@ -180,7 +175,7 @@
   },
   "fee": {
     "value": "required",
-    "amount": "個人組每人 2,800 或 3,600 元，雙人組每組 3,600 元，團體每人 1,800 或 2,000 元，依舞種而定",
+    "amount": "個人組 2,800 或 3,600 元/人；雙人組 3,600 元/組；團體組 1,800 或 2,000 元/人（依舞種與人數）",
     "basis": "quote",
     "evidence": [
       {
@@ -193,7 +188,7 @@
       },
       {
         "url": "https://bhuntr.com/tw/competitions/bhkjtolx8705ku4sml",
-        "quote": "當代抒情組／百老匯爵士組／舞台表演組：Solo個人組 2,800元/人；Duo雙人組 3,600元/組；Small Team(3-7人) 1,800元/人；Large Team(8-24人) 1,800元/人；Mega Team(25人以上) 2,000元/人"
+        "quote": "街舞排舞組／MV組：Solo個人組 2,800元/人；Duo雙人組 3,600元/組；團體組(5-25人) 1,800元/人"
       },
       {
         "url": "https://dancer.ex-ce.com/member/Competition.aspx?ComID=27",
@@ -202,7 +197,7 @@
     ]
   },
   "prizes": {
-    "text": "各組團體賽、雙人賽、個人賽前三名頒獎盃，第四、五名頒優等獎盃或優等獎牌，選手皆得參賽獎狀；團體賽第一名隊伍另頒最佳指導獎狀。",
+    "text": "各組前三名頒獎盃（團體賽另頒團體獎盃），第四、五名頒優等獎牌（團體賽另頒團體優等獎獎盃），選手皆獲參賽獎狀；團體賽第一名隊伍另頒最佳指導獎狀。",
     "basis": "quote",
     "evidence": [
       {
@@ -221,15 +216,8 @@
   },
   "ai_policy": {
     "value": "unknown",
-    "basis": "absent",
-    "evidence": [
-      {
-        "url": "https://bhuntr.com/tw/competitions/bhkjtolx8705ku4sml"
-      },
-      {
-        "url": "https://dancer.ex-ce.com/member/Competition.aspx?ComID=27"
-      }
-    ]
+    "basis": "unread",
+    "evidence": []
   },
   "links": {
     "official": "https://www.facebook.com/NationalPerformanceArtCompetition",
@@ -244,6 +232,10 @@
   "found_via": [
     {
       "name": "dancer.ex-ce.com",
+      "url": "https://dancer.ex-ce.com/member/Competition.aspx?ComID=27"
+    },
+    {
+      "name": "dancer.ex-ce.com",
       "url": "https://dancer.ex-ce.com/"
     },
     {
@@ -252,20 +244,20 @@
     }
   ],
   "verification": {
-    "last_verified": "2026-12-18",
-    "method": "disputed",
+    "last_verified": "2026-12-21",
+    "method": "dual",
     "unread": [
-      "簡章（簡章賽事資訊連結，Dropbox 資料夾）"
+      "簡章（Dropbox 簡章賽事資訊連結）"
     ],
-    "note": "兩次讀取的關鍵事實不一致：參賽對象：['高中', '高職'] 對 ['高中']",
+    "note": null,
     "readers": [
       "claude-opus-5-5",
       "claude-opus-5-5"
     ]
   },
   "first_seen": "2026-12-16",
-  "updated": "2026-12-18",
-  "level": "unverified",
-  "url": null,
-  "markdown": null
+  "updated": "2026-12-21",
+  "level": "verified",
+  "url": "https://yuanaruru.com/tw-hs-contests/contests/2027-national-performing-arts-dance/",
+  "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2027-national-performing-arts-dance.md"
 }

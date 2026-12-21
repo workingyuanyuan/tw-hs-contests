@@ -3,7 +3,7 @@ title: "集賢文化獎全國第七屆「彩繪永安風情」徵件繪畫比賽
 description: "高中職以上學生及社會人士以高雄市永安區街景為題，繳交一件水彩畫作品。"
 appliesTo: "第七屆 這一屆"
 caveat: "高中職學生與大專生或社會人士同組評比。"
-lastVerified: 2026-12-18
+lastVerified: 2026-12-21
 kind: "contest"
 deadline: "2026-12-21"
 sources:

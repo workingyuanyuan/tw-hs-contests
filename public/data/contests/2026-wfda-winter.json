@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "id": "2026-wfda-winter",
-  "title": "World Front Design Award（世界前瞻設計獎）",
+  "title": "World Front Design Award",
   "edition": "2026 Winter Season",
-  "summary": "不限年齡的設計者與藝術創作者，就建築、室內、產品、傳達、影音等設計類別投稿作品，由評審評分給獎。",
+  "summary": "不限年齡與資歷的創作者就九大設計領域提交設計或藝術作品，依評審分數分級獲獎。",
   "organizers": [
     {
-      "name": "Global Arts Group",
+      "name": "Global Arts Group Limited",
       "role": "主辦"
     }
   ],
@@ -45,17 +45,21 @@
       },
       {
         "url": "https://bhuntr.com/tw/competitions/lr74iwl9ln9schuha3",
-        "quote": "世界前沿設計大獎（WFDA）是一項面向學生、新秀及專業人士的國際線上競賽"
+        "quote": "全場資格・身分不限"
+      },
+      {
+        "url": "https://bhuntr.com/tw/competitions/lr74iwl9ln9schuha3",
+        "quote": "全場資格・國籍不限"
       }
     ]
   },
   "dates": [
     {
       "kind": "submission_deadline",
-      "label": "2026 冬季賽報名投稿截止",
+      "label": "2026 冬季賽報名與作品繳交截止",
       "date": "2026-12-30",
       "time": "23:59",
-      "original": "30th December 2026；2026-12-30 23:59",
+      "original": "2026-12-30 15:59:00 UTC+00:00",
       "basis": "quote",
       "evidence": [
         {
@@ -64,13 +68,13 @@
         },
         {
           "url": "https://bhuntr.com/tw/competitions/lr74iwl9ln9schuha3",
-          "quote": "2026-07-30 08:00 至 2026-12-30 23:59"
+          "quote": "2026-12-30 15:59:00 UTC+00:00"
         }
       ]
     },
     {
       "kind": "result_announcement",
-      "label": "公布結果",
+      "label": "2026 冬季賽結果公布",
       "date": "2027-01-28",
       "time": null,
       "original": "28th January 2027",
@@ -85,13 +89,8 @@
   ],
   "deliverables": [
     {
-      "stage": "報名投稿",
-      "what": "每一類別一份線上報名表：作品檔案連結、封面圖、作品說明，可附加圖片；18 歲以下由家長或法定監護人填寫送出",
-      "how": "online"
-    },
-    {
-      "stage": "報名投稿（影片類別）",
-      "what": "以 Google Drive、Vimeo 或 YouTube 連結提交影片",
+      "stage": "報名",
+      "what": "每個參賽類別各填一份線上報名表，附作品檔案連結（影片類以 Google Drive、Vimeo 或 YouTube 連結）、封面圖與作品說明",
       "how": "online"
     }
   ],
@@ -108,12 +107,12 @@
   },
   "fee": {
     "value": "required",
-    "amount": "每一類別 £65，繳交後不退費",
+    "amount": "每個類別 £65，繳交後不退費",
     "basis": "quote",
     "evidence": [
       {
-        "url": "https://www.worldfrontdesign.com/categories",
-        "quote": "The application fee for each category is £65."
+        "url": "https://www.worldfrontdesign.com/apply",
+        "quote": "Entry fee: £65"
       },
       {
         "url": "https://www.worldfrontdesign.com/terms",
@@ -122,7 +121,7 @@
     ]
   },
   "prizes": {
-    "text": "各類別依評分給獎，每級名額不限：97–100 分 Grand Prize、91–96 分 Platinum Prize、85–90 分 Gold Prize、80–84 分 Silver Prize；獲獎者得電子證書與海報、電子徽章。未滿 80 分只得參賽電子證書。",
+    "text": "各類別依評分頒獎：97–100 分 Grand Prize、91–96 分 Platinum Prize、85–90 分 Gold Prize、80–84 分 Silver Prize，各級名額不限；獲獎者得電子證書與海報、電子徽章。所有參賽者皆得電子證書，80 分以下僅得參賽電子證書。",
     "basis": "quote",
     "evidence": [
       {
@@ -132,6 +131,10 @@
       {
         "url": "https://www.worldfrontdesign.com/awards",
         "quote": "Below 80 points will only receive the e-certificate of participation. There can be more than one Winner in each tier."
+      },
+      {
+        "url": "https://www.worldfrontdesign.com/awards",
+        "quote": "All contestants will receive e-certificate."
       },
       {
         "url": "https://www.worldfrontdesign.com/awards",
@@ -148,9 +151,6 @@
     "basis": "absent",
     "evidence": [
       {
-        "url": "https://www.worldfrontdesign.com"
-      },
-      {
         "url": "https://www.worldfrontdesign.com/about"
       },
       {
@@ -164,6 +164,9 @@
       },
       {
         "url": "https://www.worldfrontdesign.com/terms"
+      },
+      {
+        "url": "https://www.worldfrontdesign.com"
       },
       {
         "url": "https://bhuntr.com/tw/competitions/lr74iwl9ln9schuha3"
@@ -191,6 +194,10 @@
   "found_via": [
     {
       "name": "www.worldfrontdesign.com",
+      "url": "https://www.worldfrontdesign.com/about"
+    },
+    {
+      "name": "www.worldfrontdesign.com",
       "url": "https://www.worldfrontdesign.com"
     },
     {
@@ -199,7 +206,7 @@
     }
   ],
   "verification": {
-    "last_verified": "2026-12-18",
+    "last_verified": "2026-12-21",
     "method": "dual",
     "unread": [],
     "note": null,
@@ -209,7 +216,7 @@
     ]
   },
   "first_seen": "2026-11-24",
-  "updated": "2026-12-18",
+  "updated": "2026-12-21",
   "level": "verified",
   "url": "https://yuanaruru.com/tw-hs-contests/contests/2026-wfda-winter/",
   "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2026-wfda-winter.md"

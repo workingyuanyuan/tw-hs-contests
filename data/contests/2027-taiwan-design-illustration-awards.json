@@ -3,7 +3,7 @@
   "id": "2027-taiwan-design-illustration-awards",
   "title": "2027 第一屆台灣設計與插畫競賽展",
   "edition": "2027 第一屆",
-  "summary": "個人或團隊以台灣形象與地標為題，創作產品、文創、海報視覺設計或 AI 創意作品參賽。",
+  "summary": "學生與社會人士以台灣形象與地標為題創作設計或 AI 作品，兒童以陽明山為題手繪插畫。",
   "organizers": [
     {
       "name": "蝶映藝術文化有限公司（DE Global Art Agency）",
@@ -19,7 +19,8 @@
     }
   ],
   "categories": [
-    "設計"
+    "設計",
+    "美術"
   ],
   "eligibility": {
     "levels": [
@@ -43,10 +44,6 @@
     "evidence": [
       {
         "url": "https://bhuntr.com/tw/competitions/dtpa17sh7qhjdpgtm7",
-        "quote": "五個類別、共 9 組，不限國籍。"
-      },
-      {
-        "url": "https://bhuntr.com/tw/competitions/dtpa17sh7qhjdpgtm7",
         "quote": "學生組：13 歲以上之在學學生（國中至研究所），報名時須上傳有效學生證明。"
       },
       {
@@ -59,7 +56,11 @@
       },
       {
         "url": "https://bhuntr.com/tw/competitions/dtpa17sh7qhjdpgtm7",
-        "quote": "本屆以設計類為主軸，設產品與工業設計、文創設計、海報與視覺設計三大獎項，另設兒童插畫類與 AI 創意類。個人或團隊皆可報名；年齡以 2026 年 12 月 31 日計算。"
+        "quote": "五個類別、共 9 組，不限國籍。"
+      },
+      {
+        "url": "https://bhuntr.com/tw/competitions/dtpa17sh7qhjdpgtm7",
+        "quote": "個人或團隊皆可報名；年齡以 2026 年 12 月 31 日計算。"
       },
       {
         "url": "https://deglobalartagencya.wixforms.com/f/7529418338510832727",
@@ -78,21 +79,21 @@
       "evidence": [
         {
           "url": "https://bhuntr.com/tw/competitions/dtpa17sh7qhjdpgtm7",
-          "quote": "2026/12/1（二）–12/31（四） 第一階段報名（早鳥優惠）"
+          "quote": "2026/12/1（二）–12/31（四）"
         }
       ]
     },
     {
       "kind": "registration_deadline",
-      "label": "報名與作品上傳截止",
+      "label": "報名及初賽作品上傳截止",
       "date": "2027-01-31",
       "time": "23:59",
-      "original": "2027/1/31（日）｜台灣時間 23:59",
+      "original": "2027/1/1（五）–1/31（日）23:59",
       "basis": "quote",
       "evidence": [
         {
           "url": "https://bhuntr.com/tw/competitions/dtpa17sh7qhjdpgtm7",
-          "quote": "報名截止：2027/1/31（日）｜台灣時間 23:59；早鳥優惠至 2026/12/31"
+          "quote": "2027/1/1（五）–1/31（日）23:59"
         }
       ]
     },
@@ -106,7 +107,7 @@
       "evidence": [
         {
           "url": "https://bhuntr.com/tw/competitions/dtpa17sh7qhjdpgtm7",
-          "quote": "2027/2/1（一）–2/15（一） 初賽（線上評選） 評審團依數位檔評選"
+          "quote": "2027/2/1（一）–2/15（一）"
         }
       ]
     },
@@ -120,12 +121,12 @@
       "evidence": [
         {
           "url": "https://bhuntr.com/tw/competitions/dtpa17sh7qhjdpgtm7",
-          "quote": "入圍公告：2027/2/25（四）｜官網公布並以 Email 通知"
+          "quote": "2027/2/25（四）"
         }
       ]
     },
     {
-      "kind": "other",
+      "kind": "submission_deadline",
       "label": "入圍者實體決賽繳費與高解析檔上傳截止",
       "date": "2027-05-07",
       "time": null,
@@ -134,13 +135,13 @@
       "evidence": [
         {
           "url": "https://bhuntr.com/tw/competitions/dtpa17sh7qhjdpgtm7",
-          "quote": "2027/5/7（五） 實體決賽繳費與高解析檔上傳截止 入圍者辦理"
+          "quote": "2027/5/7（五）"
         }
       ]
     },
     {
       "kind": "other",
-      "label": "選擇以展台展出者之立體作品寄達截止",
+      "label": "入圍者以展台展出之立體作品寄達截止",
       "date": "2027-05-28",
       "time": null,
       "original": "2027/5/28（五）",
@@ -148,13 +149,13 @@
       "evidence": [
         {
           "url": "https://bhuntr.com/tw/competitions/dtpa17sh7qhjdpgtm7",
-          "quote": "2027/5/28（五） 立體作品寄達截止 選擇以展台展出實體作品或模型者"
+          "quote": "2027/5/28（五）"
         }
       ]
     },
     {
       "kind": "final_event",
-      "label": "實體決賽暨頒獎（現場評選與開幕）",
+      "label": "實體決賽暨頒獎（當日公布名次）",
       "date": "2027-06-05",
       "time": "14:00",
       "original": "2027/6/5（六）14:00",
@@ -162,39 +163,39 @@
       "evidence": [
         {
           "url": "https://bhuntr.com/tw/competitions/dtpa17sh7qhjdpgtm7",
-          "quote": "2027/6/5（六）14:00 實體決賽暨頒獎 12:00–13:30 現場評選（不對外開放），當日公布名次並舉行頒獎典禮"
+          "quote": "2027/6/5（六）14:00"
         }
       ]
     },
     {
-      "kind": "result_announcement",
-      "label": "公布名次",
-      "date": "2027-06-05",
+      "kind": "other",
+      "label": "實體決賽展期結束",
+      "date": "2027-08-04",
       "time": null,
-      "original": "2027/6/5（六）",
+      "original": "2027/6/5（六）–8/4（三）",
       "basis": "quote",
       "evidence": [
         {
           "url": "https://bhuntr.com/tw/competitions/dtpa17sh7qhjdpgtm7",
-          "quote": "實體決賽暨頒獎：2027/6/5（六）｜14:00 開幕，當日公布名次"
+          "quote": "2027/6/5（六）–8/4（三）"
         }
       ]
     }
   ],
   "deliverables": [
     {
-      "stage": "初賽（報名時）",
-      "what": "作品數位檔（JPG、PNG，或系列與產品設計合併為一份 PDF）與 150 字內創作或設計理念；學生組附學生證明，AI 創意類附創作過程說明",
+      "stage": "報名（初賽）",
+      "what": "報名表、作品數位檔（JPG／PNG，或系列與產品設計合併為一份 PDF）、150 字內創作理念；學生組附學生證明，AI 創意類附創作過程說明",
       "how": "online"
     },
     {
-      "stage": "實體決賽（入圍者）",
-      "what": "A2 直式 300 dpi 輸出檔（兒童插畫類為原作 300 dpi 掃描檔）；設計類另補交草稿或原始檔",
+      "stage": "入圍後（實體決賽）",
+      "what": "A2 直式 300 dpi 輸出檔（兒童插畫類為原作 300 dpi 掃描檔）；設計類另交草稿或原始檔",
       "how": "online"
     },
     {
-      "stage": "實體決賽（立體作品選擇展台展出者）",
-      "what": "實體作品或模型",
+      "stage": "入圍後（選擇展台展出者）",
+      "what": "立體作品實體或模型",
       "how": "mail"
     }
   ],
@@ -205,52 +206,60 @@
     "evidence": [
       {
         "url": "https://bhuntr.com/tw/competitions/dtpa17sh7qhjdpgtm7",
-        "quote": "12:00–13:30 評審現場評選 不對外開放"
+        "quote": "未到場之得獎者，證書以電子檔寄送；獎座可由代理人領取，或由得獎者自付運費寄送"
       },
       {
         "url": "https://bhuntr.com/tw/competitions/dtpa17sh7qhjdpgtm7",
-        "quote": "未到場之得獎者，證書以電子檔寄送；獎座可由代理人領取，或由得獎者自付運費寄送"
+        "quote": "初賽以數位檔線上評選，不必寄送作品"
       }
     ]
   },
   "fee": {
     "value": "required",
-    "amount": "初賽報名費每件：學生組早鳥 NT$1,000、一般報名 NT$1,200；一般組 NT$1,200／NT$1,500；兒童組 NT$800／NT$1,000。入圍者另繳實體決賽費每件：學生組 NT$6,000、一般組 NT$7,000、兒童組 NT$5,000",
+    "amount": "初賽報名費每件：一般組 NT$1,200（早鳥）／NT$1,500，學生組 NT$1,000（早鳥）／NT$1,200，兒童組 NT$800（早鳥）／NT$1,000；入圍者另繳實體決賽費每件：一般組 NT$7,000，學生組 NT$6,000，兒童組 NT$5,000",
     "basis": "quote",
     "evidence": [
       {
         "url": "https://bhuntr.com/tw/competitions/dtpa17sh7qhjdpgtm7",
-        "quote": "第一階段・早鳥優惠（2026/12/1–12/31） NT$1,200｜US$39｜€35 NT$1,000｜US$33｜€29 NT$800｜US$26｜€23"
+        "quote": "初賽報名費每件計收；實體決賽費僅由入圍者繳交。"
       },
       {
         "url": "https://bhuntr.com/tw/competitions/dtpa17sh7qhjdpgtm7",
-        "quote": "第二階段・一般報名（2027/1/1–1/31） NT$1,500｜US$49｜€43 NT$1,200｜US$39｜€35 NT$1,000｜US$33｜€29"
+        "quote": "NT$1,200｜US$39｜€35"
       },
       {
         "url": "https://bhuntr.com/tw/competitions/dtpa17sh7qhjdpgtm7",
-        "quote": "學生組 NT$6,000｜US$195｜€175"
+        "quote": "NT$1,500｜US$49｜€43"
       },
       {
         "url": "https://bhuntr.com/tw/competitions/dtpa17sh7qhjdpgtm7",
-        "quote": "一般組 NT$7,000｜US$230｜€200"
+        "quote": "NT$1,000｜US$33｜€29"
       },
       {
         "url": "https://bhuntr.com/tw/competitions/dtpa17sh7qhjdpgtm7",
-        "quote": "兒童組 NT$5,000｜US$165｜€145"
+        "quote": "NT$800｜US$26｜€23"
       },
       {
         "url": "https://bhuntr.com/tw/competitions/dtpa17sh7qhjdpgtm7",
-        "quote": "入圍者未於期限內繳交實體決賽費，視同放棄實體決賽資格，名額由備取作品遞補。"
+        "quote": "NT$7,000｜US$230｜€200"
+      },
+      {
+        "url": "https://bhuntr.com/tw/competitions/dtpa17sh7qhjdpgtm7",
+        "quote": "NT$6,000｜US$195｜€175"
+      },
+      {
+        "url": "https://bhuntr.com/tw/competitions/dtpa17sh7qhjdpgtm7",
+        "quote": "NT$5,000｜US$165｜€145"
       }
     ]
   },
   "prizes": {
-    "text": "9 組各設金、銀、銅獎各一名（獎座、中英文得獎證書、個人中文新聞稿與介紹短影片，不含現金獎金），優選若干名（中英文得獎證書）；另有企業特別獎、學校團體獎與指導老師獎狀。",
+    "text": "9 組各頒金獎、銀獎、銅獎各一名（獎座、中英文得獎證書、個人中文新聞稿與介紹短影片，不含現金獎金），優選若干名（中英文得獎證書）；另設企業特別獎、學校團體獎，學生入圍實體決賽者頒發指導老師獎狀。",
     "basis": "quote",
     "evidence": [
       {
         "url": "https://bhuntr.com/tw/competitions/dtpa17sh7qhjdpgtm7",
-        "quote": "金獎、銀獎、銅獎（各組）：獎座、中英文得獎證書、個人中文新聞稿一篇、個人介紹短影片一支。各組各一名，名次於實體決賽現場評定（例：文創設計獎 學生組 金獎）。"
+        "quote": "金獎、銀獎、銅獎（各組）：獎座、中英文得獎證書、個人中文新聞稿一篇、個人介紹短影片一支。"
       },
       {
         "url": "https://bhuntr.com/tw/competitions/dtpa17sh7qhjdpgtm7",
@@ -280,7 +289,11 @@
       },
       {
         "url": "https://bhuntr.com/tw/competitions/dtpa17sh7qhjdpgtm7",
-        "quote": "AI 創意類：參賽者須保證依所用 AI 工具的使用條款，有權使用該作品。"
+        "quote": "以生成式 AI 完成的台灣地標與文化視覺作品。"
+      },
+      {
+        "url": "https://bhuntr.com/tw/competitions/dtpa17sh7qhjdpgtm7",
+        "quote": "AI 創意類另附創作過程說明：使用的工具、主要 prompt、人工修改之處。"
       }
     ]
   },
@@ -304,7 +317,7 @@
     }
   ],
   "verification": {
-    "last_verified": "2026-12-18",
+    "last_verified": "2026-12-21",
     "method": "dual",
     "unread": [],
     "note": null,
@@ -314,5 +327,5 @@
     ]
   },
   "first_seen": "2026-12-07",
-  "updated": "2026-12-18"
+  "updated": "2026-12-21"
 }

@@ -1,0 +1,464 @@
+{
+  "schema": 1,
+  "id": "2026-tisf",
+  "title": "2027年臺灣國際科學展覽會",
+  "edition": "2027",
+  "summary": "國三至高三及五專前三年學生經學校推薦，以科學研究作品參展，通過初審者到場接受評審。",
+  "organizers": [
+    {
+      "name": "國立臺灣科學教育館",
+      "role": "主辦"
+    },
+    {
+      "name": "教育部",
+      "role": "指導"
+    }
+  ],
+  "categories": [
+    "自然科學",
+    "數學",
+    "工程與製造"
+  ],
+  "eligibility": {
+    "levels": [
+      "國中",
+      "高中",
+      "高職",
+      "五專"
+    ],
+    "division": "mixed",
+    "regions": [
+      "全國"
+    ],
+    "nomination": "school",
+    "team_min": 1,
+    "team_max": 3,
+    "teacher": "required",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://twsf.ntsec.gov.tw/Article.aspx?a=6&lang=1",
+        "quote": "具有中華民國國籍，年齡未滿二十歲。"
+      },
+      {
+        "url": "https://twsf.ntsec.gov.tw/Article.aspx?a=6&lang=1",
+        "quote": "現就讀國內公私立中等學校（國民中學三年級、高級中等學校一至三年級）及五專前三年級在校學生，經就讀學校推薦。"
+      },
+      {
+        "url": "https://twsf.ntsec.gov.tw/Article.aspx?a=6&lang=1",
+        "quote": "國民中學一、二年級具特殊科學素養才能經審查通過後可越級報名之學生。"
+      },
+      {
+        "url": "https://twsf.ntsec.gov.tw/Article.aspx?a=6&lang=1",
+        "quote": "學生可以個人作品或團隊（二至三人）作品參展，每位學生限報名一件作品參展。"
+      },
+      {
+        "url": "https://twsf.ntsec.gov.tw/Article.aspx?a=6&lang=1",
+        "quote": "國內外作品依分科複審，評審標準一致。"
+      },
+      {
+        "url": "https://twsf.ntsec.gov.tw/FileAtt.ashx?fcode=4178413210AD4F3200487D34C50DBB5F&lang=1",
+        "quote": "著作權授權同意書:由第一作者及指導教師 1 人代表簽屬,掃描為 1 個檔案。"
+      },
+      {
+        "url": "https://twsf.ntsec.gov.tw/FileAtt.ashx?fcode=4178413210AD4F3200487D34C50DBB5F&lang=1",
+        "quote": "※ 以上4份文件每件作品皆必須上傳。"
+      }
+    ]
+  },
+  "dates": [
+    {
+      "kind": "registration_deadline",
+      "label": "線上報名截止",
+      "date": "2026-11-06",
+      "time": "17:00",
+      "original": "115年11月6日(五)下午5時",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://twsf.ntsec.gov.tw/FileAtt.ashx?fcode=4178413210AD4F3200487D34C50DBB5F&lang=1",
+          "quote": "報名期間：115年10月12日(一)至115年11月6日(五)下午5時止。"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "線上報名作品修正及補件截止",
+      "date": "2026-11-11",
+      "time": null,
+      "original": "11 月11 日(三)",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://twsf.ntsec.gov.tw/FileAtt.ashx?fcode=4178413210AD4F3200487D34C50DBB5F&lang=1",
+          "quote": "10 月12 日(一)-11 月11 日(三) 作品修正及補件"
+        }
+      ]
+    },
+    {
+      "kind": "submission_deadline",
+      "label": "學校掛號寄出紙本報名文件截止（以郵戳為憑）",
+      "date": "2026-11-13",
+      "time": null,
+      "original": "115年11月13日(五)前",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://twsf.ntsec.gov.tw/FileAtt.ashx?fcode=4178413210AD4F3200487D34C50DBB5F&lang=1",
+          "quote": "線上報名經檢查完畢後，請將最終提交之紙本資料，於115年11月13日(五)前（以郵戳為憑）由學校統一掛號寄出經學校核章確認之「學校作品送展清冊」"
+        }
+      ]
+    },
+    {
+      "kind": "shortlist_announcement",
+      "label": "公告通過初審名單",
+      "date": "2026-12-15",
+      "time": null,
+      "original": "12 月15 日(二)前",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://twsf.ntsec.gov.tw/FileAtt.ashx?fcode=4178413210AD4F3200487D34C50DBB5F&lang=1",
+          "quote": "12 月15 日(二)前 公告通過初審名單"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "通過初審作品繳交複審電子檔案截止",
+      "date": "2026-12-31",
+      "time": null,
+      "original": "115 年12 月31 日(星期四)前",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://twsf.ntsec.gov.tw/FileAtt.ashx?fcode=0E494F04ED0D5CC1B8CF48ABD7652932&lang=1",
+          "quote": "*電子檔案請於115 年12 月31 日(星期四)前繳交！"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "複審報到、布展及規格審查",
+      "date": "2027-01-25",
+      "time": "09:30",
+      "original": "116 年1 月25 日(星期一) 9:30 至17:00",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://twsf.ntsec.gov.tw/FileAtt.ashx?fcode=0E494F04ED0D5CC1B8CF48ABD7652932&lang=1",
+          "quote": "一、報到時間：116 年1 月25 日(星期一) 9:30 至17:00"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "開幕典禮暨大師講座（參展作者全數參加）",
+      "date": "2027-01-26",
+      "time": "10:00",
+      "original": "116 年1 月26 日(星期二) 10:00 至11:30",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://twsf.ntsec.gov.tw/FileAtt.ashx?fcode=0E494F04ED0D5CC1B8CF48ABD7652932&lang=1",
+          "quote": "一、活動時間：116 年1 月26 日(星期二) 10:00 至11:30。"
+        }
+      ]
+    },
+    {
+      "kind": "final_event",
+      "label": "第一階段評審",
+      "date": "2027-01-27",
+      "time": "09:00",
+      "original": "1 月27 日(星期三) 9:00 至18:45",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://twsf.ntsec.gov.tw/FileAtt.ashx?fcode=0E494F04ED0D5CC1B8CF48ABD7652932&lang=1",
+          "quote": "第一階段評審：1 月27 日(星期三) 9:00 至18:45"
+        },
+        {
+          "url": "https://twsf.ntsec.gov.tw/FileAtt.ashx?fcode=4178413210AD4F3200487D34C50DBB5F&lang=1",
+          "quote": "複審日期為116年1月25日至116年1月30日"
+        }
+      ]
+    },
+    {
+      "kind": "final_event",
+      "label": "第二階段評審",
+      "date": "2027-01-28",
+      "time": "09:00",
+      "original": "1 月28 日(星期四) 9:00 至12:00",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://twsf.ntsec.gov.tw/FileAtt.ashx?fcode=0E494F04ED0D5CC1B8CF48ABD7652932&lang=1",
+          "quote": "第二階段評審：1 月28 日(星期四) 9:00 至12:00。"
+        },
+        {
+          "url": "https://twsf.ntsec.gov.tw/FileAtt.ashx?fcode=4178413210AD4F3200487D34C50DBB5F&lang=1",
+          "quote": "複審日期為116年1月25日至116年1月30日"
+        }
+      ]
+    },
+    {
+      "kind": "shortlist_announcement",
+      "label": "公布第三階段評審名單",
+      "date": "2027-01-28",
+      "time": "16:00",
+      "original": "1 月28 日(星期四)16:00 前",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://twsf.ntsec.gov.tw/FileAtt.ashx?fcode=0E494F04ED0D5CC1B8CF48ABD7652932&lang=1",
+          "quote": "公布第三階段評審名單：1 月28 日(星期四)16:00 前。"
+        },
+        {
+          "url": "https://twsf.ntsec.gov.tw/FileAtt.ashx?fcode=4178413210AD4F3200487D34C50DBB5F&lang=1",
+          "quote": "複審日期為116年1月25日至116年1月30日"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "第三階段入圍作品英文簡報檔繳交截止",
+      "date": "2027-01-28",
+      "time": "18:00",
+      "original": "1 月28 日18:00 前",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://twsf.ntsec.gov.tw/FileAtt.ashx?fcode=0E494F04ED0D5CC1B8CF48ABD7652932&lang=1",
+          "quote": "(簡報檔於1 月28 日18:00 前繳交、成績單及英文檢定成績，於1 月29 日報到時繳交)"
+        },
+        {
+          "url": "https://twsf.ntsec.gov.tw/FileAtt.ashx?fcode=4178413210AD4F3200487D34C50DBB5F&lang=1",
+          "quote": "複審日期為116年1月25日至116年1月30日"
+        }
+      ]
+    },
+    {
+      "kind": "final_event",
+      "label": "第三階段評審（入圍作品）",
+      "date": "2027-01-29",
+      "time": "09:30",
+      "original": "1 月29 日(星期五)09:30 至16:30",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://twsf.ntsec.gov.tw/FileAtt.ashx?fcode=0E494F04ED0D5CC1B8CF48ABD7652932&lang=1",
+          "quote": "第三階段評審1 月29 日(星期五)09:30 至16:30"
+        },
+        {
+          "url": "https://twsf.ntsec.gov.tw/FileAtt.ashx?fcode=4178413210AD4F3200487D34C50DBB5F&lang=1",
+          "quote": "複審日期為116年1月25日至116年1月30日"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "公開展覽（參展作者全數參加）",
+      "date": "2027-01-29",
+      "time": "09:00",
+      "original": "116 年1 月29 日(星期五) 09:00 至16:00",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://twsf.ntsec.gov.tw/FileAtt.ashx?fcode=0E494F04ED0D5CC1B8CF48ABD7652932&lang=1",
+          "quote": "一、活動時間：116 年1 月29 日(星期五) 09:00 至16:00。"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "頒獎典禮",
+      "date": "2027-01-30",
+      "time": "14:00",
+      "original": "116 年1 月30 日(星期六)14:00 至17:00",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://twsf.ntsec.gov.tw/FileAtt.ashx?fcode=0E494F04ED0D5CC1B8CF48ABD7652932&lang=1",
+          "quote": "一、活動時間：116 年1 月30 日(星期六)14:00 至17:00。"
+        }
+      ]
+    },
+    {
+      "kind": "result_announcement",
+      "label": "公告得獎名單",
+      "date": "2027-01-30",
+      "time": "16:30",
+      "original": "116 年1 月30 日(星期六)16:30",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://twsf.ntsec.gov.tw/FileAtt.ashx?fcode=0E494F04ED0D5CC1B8CF48ABD7652932&lang=1",
+          "quote": "116 年1 月30 日(星期六)16:30 於國立臺灣科學教育館展覽會場公布欄及活動網站(twsf.ntsec.gov.tw)公告。"
+        }
+      ]
+    }
+  ],
+  "deliverables": [
+    {
+      "stage": "報名",
+      "what": "研究報告 PDF 與 Word（或 odt）各 1 份（含中英文摘要各 350 字內）、報名表、個人資料使用同意書、著作權授權同意書、作者照片",
+      "how": "online"
+    },
+    {
+      "stage": "報名",
+      "what": "經學校核章的學校作品送展清冊、報名表、研究報告紙本各 1 份，由學校掛號寄出",
+      "how": "mail"
+    },
+    {
+      "stage": "複審前（通過初審）",
+      "what": "英文摘要、2 分鐘作品解說影片（YouTube 公開連結）、作品四格介紹、作者照片與簡介",
+      "how": "online"
+    },
+    {
+      "stage": "複審",
+      "what": "布置作品說明板海報與展品，攜帶實驗日誌，作者到場向評審報告並答詢",
+      "how": "onsite"
+    },
+    {
+      "stage": "第三階段評審（入圍作品）",
+      "what": "3 分鐘英文作品簡報 PDF（12 頁內）",
+      "how": "online"
+    },
+    {
+      "stage": "第三階段評審（入圍作品）",
+      "what": "歷年成績證明與英文檢定成績證明正本及影本",
+      "how": "onsite"
+    }
+  ],
+  "attendance": {
+    "value": "finalists",
+    "where": "國立臺灣科學教育館（臺北市士林區）",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://twsf.ntsec.gov.tw/FileAtt.ashx?fcode=4178413210AD4F3200487D34C50DBB5F&lang=1",
+        "quote": "(一)作品研究報告由國立臺灣科學教育館遴聘學者專家組成評審委員會先予書面審查，通過初審之作品始得參展進行複審。"
+      },
+      {
+        "url": "https://twsf.ntsec.gov.tw/Article.aspx?a=6&lang=1",
+        "quote": "評審期間每件作品全體作者應到場說明並回答評審委員問題，無故不到之作者予以除名。"
+      },
+      {
+        "url": "https://twsf.ntsec.gov.tw/FileAtt.ashx?fcode=0E494F04ED0D5CC1B8CF48ABD7652932&lang=1",
+        "quote": "一、評審地點：國立臺灣科學教育館B1 展覽會場。"
+      }
+    ]
+  },
+  "fee": {
+    "value": "none",
+    "amount": null,
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://twsf.ntsec.gov.tw/FileAtt.ashx?fcode=4178413210AD4F3200487D34C50DBB5F&lang=1"
+      },
+      {
+        "url": "https://twsf.ntsec.gov.tw/Article.aspx?a=6&lang=1"
+      }
+    ]
+  },
+  "prizes": {
+    "text": "國內作品：青少年科學獎（由一等獎作品中酌取 2 件）每件獎座、獎金新臺幣 5 萬元，每人獎狀；一、二、三等獎中選拔約 20 件正選代表參加國際科學展覽活動，每人獎牌、獎狀；未代表出國的一、二、三等獎每件獎金 1 萬元，每人獎牌、獎狀；四等獎每件獎金 5 千元，每人獎狀；另有特別獎。參加複審者均頒參展證書。",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://twsf.ntsec.gov.tw/Article.aspx?a=6&lang=1",
+        "quote": "青少年科學獎：由獲選一等獎作品中酌取二件。"
+      },
+      {
+        "url": "https://twsf.ntsec.gov.tw/Article.aspx?a=6&lang=1",
+        "quote": "學生代表(個人或團隊)頒給每件作品獎座一座、獎金新臺幣五萬元及獎狀每人各一張。"
+      },
+      {
+        "url": "https://twsf.ntsec.gov.tw/Article.aspx?a=6&lang=1",
+        "quote": "經由一等、二等、三等獎作品中選拔最具創意、學術與應用價值之正選作品約二十件（包括團隊作品）代表中華民國參加各國際科學展覽活動"
+      },
+      {
+        "url": "https://twsf.ntsec.gov.tw/Article.aspx?a=6&lang=1",
+        "quote": "正選代表（個人或團隊）：頒給獎牌每人各一面、獎狀每人各一張"
+      },
+      {
+        "url": "https://twsf.ntsec.gov.tw/Article.aspx?a=6&lang=1",
+        "quote": "學生代表（個人或團隊）：頒給每件作品獎金新臺幣一萬元，每人獎牌各一面及獎狀各一張。"
+      },
+      {
+        "url": "https://twsf.ntsec.gov.tw/Article.aspx?a=6&lang=1",
+        "quote": "學生代表（個人或團隊）：頒給每件作品獎金新臺幣五千元，獎狀每人各一張。"
+      },
+      {
+        "url": "https://twsf.ntsec.gov.tw/Article.aspx?a=6&lang=1",
+        "quote": "特別獎：件數依各特別獎設置辦法規定辦理。"
+      },
+      {
+        "url": "https://twsf.ntsec.gov.tw/Article.aspx?a=6&lang=1",
+        "quote": "參加複審之國內外學生均頒發參展證書。"
+      }
+    ]
+  },
+  "ai_policy": {
+    "value": "not_mentioned",
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://twsf.ntsec.gov.tw/Article.aspx?a=6&lang=1"
+      },
+      {
+        "url": "https://twsf.ntsec.gov.tw/FileAtt.ashx?fcode=4178413210AD4F3200487D34C50DBB5F&lang=1"
+      },
+      {
+        "url": "https://twsf.ntsec.gov.tw/FileAtt.ashx?fcode=0E494F04ED0D5CC1B8CF48ABD7652932&lang=1"
+      }
+    ]
+  },
+  "links": {
+    "official": "https://twsf.ntsec.gov.tw/Article.aspx?a=6&lang=1",
+    "rules": [
+      {
+        "title": "2027年臺灣國際科學展覽會國內學生報名作業注意事項",
+        "url": "https://twsf.ntsec.gov.tw/FileAtt.ashx?fcode=4178413210AD4F3200487D34C50DBB5F&lang=1"
+      },
+      {
+        "title": "2027年臺灣國際科學展覽會複審注意事項",
+        "url": "https://twsf.ntsec.gov.tw/FileAtt.ashx?fcode=0E494F04ED0D5CC1B8CF48ABD7652932&lang=1"
+      },
+      {
+        "title": "2027年臺灣國際科學展覽會日程表（暫定）",
+        "url": "https://twsf.ntsec.gov.tw/FileAtt.ashx?fcode=B2A1DD06525091D9AB7074D6C7721C28&lang=1"
+      },
+      {
+        "title": "臺灣國際科學展覽會實施要點",
+        "url": "https://twsf.ntsec.gov.tw/Article.aspx?a=6&lang=1"
+      }
+    ],
+    "registration": "http://goo.gl/vnB8Zs"
+  },
+  "found_via": [
+    {
+      "name": "臺灣國際科學展覽會 TISF",
+      "url": "https://twsf.ntsec.gov.tw/News-Content.aspx?lang=1&nid=1510&p=1&title="
+    }
+  ],
+  "verification": {
+    "last_verified": "2026-12-21",
+    "method": "single",
+    "unread": [
+      "實施要點附件（報名表、作品送展清冊、研究報告格式、參展安全規則、展覽科別說明等）",
+      "2027TISF_報名相關表單"
+    ],
+    "note": null,
+    "readers": [
+      "claude-opus-5-5"
+    ]
+  },
+  "first_seen": "2026-12-21",
+  "updated": "2026-12-21",
+  "conflict": "2026 年 6 月 23 日的「2027 年臺灣國際科學展覽會日程表(暫定)」列第三階段評審 1 月 29 日 09:00-12:00、頒獎典禮 14:00-16:00；115 年 12 月 15 日的「複審注意事項」列第三階段評審 09:30 至 16:30、頒獎典禮 14:00 至 17:00。",
+  "level": "checked",
+  "url": "https://yuanaruru.com/tw-hs-contests/contests/2026-tisf/",
+  "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2026-tisf.md"
+}

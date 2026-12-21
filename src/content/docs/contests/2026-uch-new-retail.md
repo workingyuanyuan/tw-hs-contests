@@ -1,15 +1,15 @@
 ---
 title: "2026 全國新零售競賽"
-description: "全國高中職學生 1 至 6 人組隊，以電子商務與數位行銷經營電商平台與社群，並撰寫企畫書。"
-appliesTo: "2026（115 學年度） 這一屆"
+description: "高中職學生組隊以新零售與電子商務為題，佈置電商平台、撰寫企畫書並經營社群行銷。"
+appliesTo: "2026 這一屆"
 caveat: "日期與時間都是臺灣時間。"
-lastVerified: 2026-12-18
+lastVerified: 2026-12-21
 kind: "contest"
 deadline: "2026-12-25"
 sources:
   - title: "報名頁面"
     url: "https://forms.gle/vwpv3CQ1kPziU5SS9"
-  - title: "2026 全國新零售競賽競賽簡章"
+  - title: "競賽簡章"
     url: "https://drive.google.com/file/d/1ZTZ0tKwAy-dipVeFrJzv0gY-Kurdb-Tl/view"
   - title: "轉發公告：bhuntr.com"
     url: "https://bhuntr.com/tw/competitions/widw7q1v1uftpzb4va"
@@ -29,9 +29,9 @@ sources:
 ## 要交什麼
 
 - 競賽成果上傳：佈置主辦單位開通的電商平台網站（線上繳交）
-- 競賽成果上傳：一頁企畫書 PDF，內容與電商平台主題相關（線上繳交）
-- 競賽成果上傳：社群行銷：FaceBook 粉絲專頁與公開的 Instagram 帳號（線上繳交）
-- 競賽成果上傳（加分項目）：30 秒（±5 秒）行銷短影音，上傳 YouTube 並提供連結（線上繳交）
+- 競賽成果上傳：一頁企畫書 PDF（檔名「隊伍名稱_一頁企畫書」）（線上繳交）
+- 競賽成果上傳：Facebook 粉絲專頁與公開的 Instagram 帳號（線上繳交）
+- 競賽成果上傳（加分項目）：30 秒（±5 秒）行銷影片，上傳 YouTube 並提供連結（線上繳交）
 - 競賽成果上傳：參賽者著作權聲明及授權同意書（簡章附件一）（線上繳交）
 
 ## 獎項
@@ -44,4 +44,4 @@ sources:
 | --- | --- |
 | 2026-12-25 | 報名截止 |
 | 2026-12-31 24:00 | 競賽成果上傳截止 |
-| 2027-02-03 | 公佈競賽結果（此日前） |
+| 2027-02-03 | 公佈競賽結果（於此日前） |

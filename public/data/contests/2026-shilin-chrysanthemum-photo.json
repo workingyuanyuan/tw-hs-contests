@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "id": "2026-shilin-chrysanthemum-photo",
-  "title": "2026 士林官邸菊展-攝影比賽",
+  "title": "2026士林官邸菊展-攝影比賽",
   "edition": "2026",
-  "summary": "不限國籍的攝影愛好者在士林官邸菊展拍攝展區花藝與園藝景觀，繳交攝影作品參賽。",
+  "summary": "愛好攝影者以士林官邸菊展的展區景觀、園藝植栽與花藝佈置為題材，投稿攝影作品。",
   "organizers": [
     {
       "name": "臺北市政府工務局公園路燈工程管理處",
@@ -36,22 +36,40 @@
       "全國"
     ],
     "nomination": "none",
-    "team_min": 1,
-    "team_max": 1,
+    "team_min": null,
+    "team_max": null,
     "teacher": "unknown",
     "basis": "quote",
     "evidence": [
       {
         "url": "https://cdn.bountyhunter.co/file-presign/718c646d-8f2b-4470-9b3a-be31b0011940.pdf?dl=2026%E5%A3%AB%E6%9E%97%E5%AE%98%E9%82%B8%E8%8F%8A%E5%B1%95%E6%94%9D%E5%BD%B1%E6%AF%94%E8%B3%BD-%E7%B0%A1%E7%AB%A0.pdf",
-        "quote": "凡愛好攝影之人士皆可參加，國籍不限，無需報名費，不限使用相機、手機品牌。未滿18 歲者須有法定代理人之同意並簽名（附件一），始可報名參加。"
+        "quote": "凡愛好攝影之人士皆可參加，國籍不限，無需報名費，不限使用相機、手機品牌。"
       },
       {
         "url": "https://cdn.bountyhunter.co/file-presign/718c646d-8f2b-4470-9b3a-be31b0011940.pdf?dl=2026%E5%A3%AB%E6%9E%97%E5%AE%98%E9%82%B8%E8%8F%8A%E5%B1%95%E6%94%9D%E5%BD%B1%E6%AF%94%E8%B3%BD-%E7%B0%A1%E7%AB%A0.pdf",
-        "quote": "每人投稿作品以3 件為限，每件作品須分別上傳及填寫作品資料。"
+        "quote": "未滿18 歲者須有法定代理人之同意並簽名（附件一），始可報名參加。"
+      },
+      {
+        "url": "https://cdn.bountyhunter.co/file-presign/718c646d-8f2b-4470-9b3a-be31b0011940.pdf?dl=2026%E5%A3%AB%E6%9E%97%E5%AE%98%E9%82%B8%E8%8F%8A%E5%B1%95%E6%94%9D%E5%BD%B1%E6%AF%94%E8%B3%BD-%E7%B0%A1%E7%AB%A0.pdf",
+        "quote": "登入/註冊成為獎金獵人會員"
       }
     ]
   },
   "dates": [
+    {
+      "kind": "other",
+      "label": "作品拍攝期間開始",
+      "date": "2026-11-27",
+      "time": null,
+      "original": "2026 年11 月27 日",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://cdn.bountyhunter.co/file-presign/718c646d-8f2b-4470-9b3a-be31b0011940.pdf?dl=2026%E5%A3%AB%E6%9E%97%E5%AE%98%E9%82%B8%E8%8F%8A%E5%B1%95%E6%94%9D%E5%BD%B1%E6%AF%94%E8%B3%BD-%E7%B0%A1%E7%AB%A0.pdf",
+          "quote": "投稿作品拍攝日期須為2026 年11 月27 日至12 月13 日。"
+        }
+      ]
+    },
     {
       "kind": "submission_deadline",
       "label": "投稿截止",
@@ -66,7 +84,7 @@
         },
         {
           "url": "https://bhuntr.com/tw/competitions/pb7f5lsrccr153rxc2",
-          "quote": "2026-11-27 08:00 至 2026-12-13 23:59"
+          "quote": "2026-12-13 23:59:00 UTC+08:00"
         }
       ]
     }
@@ -74,12 +92,12 @@
   "deliverables": [
     {
       "stage": "投稿",
-      "what": "每人至多 3 件彩色或黑白 JPG 照片（至少 1,200 萬像素），拍攝日期須在 2026-11-27 至 12-13，每件分別上傳並填寫作品資料",
+      "what": "每人至多 3 件 JPG 照片（最少 1,200 萬像素），須於 2026-11-27 至 12-13 在士林官邸公園拍攝",
       "how": "online"
     },
     {
       "stage": "入圍",
-      "what": "接獲入圍通知後 3 日內繳交作品原始檔案（相機提供 Raw 檔，手機提供照片詳細資料或原始數據）",
+      "what": "接獲入圍通知後 3 日內繳交原始檔（相機提供 Raw 檔，手機提供照片詳細資料或原始數據）",
       "how": "unknown"
     }
   ],
@@ -90,6 +108,9 @@
     "evidence": [
       {
         "url": "https://cdn.bountyhunter.co/file-presign/718c646d-8f2b-4470-9b3a-be31b0011940.pdf?dl=2026%E5%A3%AB%E6%9E%97%E5%AE%98%E9%82%B8%E8%8F%8A%E5%B1%95%E6%94%9D%E5%BD%B1%E6%AF%94%E8%B3%BD-%E7%B0%A1%E7%AB%A0.pdf"
+      },
+      {
+        "url": "https://contest.bhuntr.com/tw/pb7f5lsrccr153rxc2/"
       },
       {
         "url": "https://bhuntr.com/tw/competitions/pb7f5lsrccr153rxc2"
@@ -103,12 +124,12 @@
     "evidence": [
       {
         "url": "https://cdn.bountyhunter.co/file-presign/718c646d-8f2b-4470-9b3a-be31b0011940.pdf?dl=2026%E5%A3%AB%E6%9E%97%E5%AE%98%E9%82%B8%E8%8F%8A%E5%B1%95%E6%94%9D%E5%BD%B1%E6%AF%94%E8%B3%BD-%E7%B0%A1%E7%AB%A0.pdf",
-        "quote": "凡愛好攝影之人士皆可參加，國籍不限，無需報名費"
+        "quote": "凡愛好攝影之人士皆可參加，國籍不限，無需報名費，不限使用相機、手機品牌。"
       }
     ]
   },
   "prizes": {
-    "text": "金獎 1 名 10,000 元、銀獎 1 名 8,000 元、銅獎 1 名 5,000 元、特別獎 2 名各 1,000 元、優選 10 名各 500 元，皆附獎狀；總獎金 30,000 元，每人限得一項。",
+    "text": "總獎金 30,000 元：金獎 1 名 10,000 元、銀獎 1 名 8,000 元、銅獎 1 名 5,000 元、特別獎 2 名各 1,000 元、優選 10 名各 500 元，皆附獎狀；每人限得一項。",
     "basis": "quote",
     "evidence": [
       {
@@ -142,26 +163,30 @@
     "basis": "quote",
     "evidence": [
       {
-        "url": "https://cdn.bountyhunter.co/file-presign/718c646d-8f2b-4470-9b3a-be31b0011940.pdf?dl=2026%E5%A3%AB%E6%9E%97%E5%AE%98%E9%82%B8%E8%8F%8A%E5%B1%95%E6%94%9D%E5%BD%B1%E6%AF%94%E8%B3%BD-%E7%B0%A1%E7%AB%A0.pdf",
-        "quote": "亦不得使用AI 生成之圖像或後製軟體合成及改造（包括增加或減少原始影像的元素）。"
+        "url": "https://contest.bhuntr.com/tw/pb7f5lsrccr153rxc2/",
+        "quote": "亦不得使用AI生成之圖像或後製軟體合成及改造（包括增加或減少原始影像的元素）。"
       },
       {
-        "url": "https://cdn.bountyhunter.co/file-presign/718c646d-8f2b-4470-9b3a-be31b0011940.pdf?dl=2026%E5%A3%AB%E6%9E%97%E5%AE%98%E9%82%B8%E8%8F%8A%E5%B1%95%E6%94%9D%E5%BD%B1%E6%AF%94%E8%B3%BD-%E7%B0%A1%E7%AB%A0.pdf",
-        "quote": "但作品須為數位檔案，禁止使用AI 進行算圖。"
+        "url": "https://contest.bhuntr.com/tw/pb7f5lsrccr153rxc2/",
+        "quote": "但作品須為數位檔案，禁止使用AI進行算圖。"
       }
     ]
   },
   "links": {
-    "official": "https://contest.bhuntr.com/tw/pb7f5lsrccr153rxc2",
+    "official": "https://contest.bhuntr.com/tw/pb7f5lsrccr153rxc2/",
     "rules": [
       {
-        "title": "2026士林官邸菊展攝影比賽-簡章.pdf",
+        "title": "2026士林官邸菊展攝影比賽簡章（PDF）",
         "url": "https://cdn.bountyhunter.co/file-presign/718c646d-8f2b-4470-9b3a-be31b0011940.pdf?dl=2026%E5%A3%AB%E6%9E%97%E5%AE%98%E9%82%B8%E8%8F%8A%E5%B1%95%E6%94%9D%E5%BD%B1%E6%AF%94%E8%B3%BD-%E7%B0%A1%E7%AB%A0.pdf"
       }
     ],
     "registration": "https://contest.bhuntr.com/tw/pb7f5lsrccr153rxc2/home/"
   },
   "found_via": [
+    {
+      "name": "contest.bhuntr.com",
+      "url": "https://contest.bhuntr.com/tw/pb7f5lsrccr153rxc2"
+    },
     {
       "name": "cdn.bountyhunter.co",
       "url": "https://cdn.bountyhunter.co/file-presign/718c646d-8f2b-4470-9b3a-be31b0011940.pdf?dl=2026%E5%A3%AB%E6%9E%97%E5%AE%98%E9%82%B8%E8%8F%8A%E5%B1%95%E6%94%9D%E5%BD%B1%E6%AF%94%E8%B3%BD-%E7%B0%A1%E7%AB%A0.pdf"
@@ -172,7 +197,7 @@
     }
   ],
   "verification": {
-    "last_verified": "2026-12-18",
+    "last_verified": "2026-12-21",
     "method": "single",
     "unread": [],
     "note": null,
@@ -181,7 +206,7 @@
     ]
   },
   "first_seen": "2026-11-24",
-  "updated": "2026-12-18",
+  "updated": "2026-12-21",
   "level": "checked",
   "url": "https://yuanaruru.com/tw-hs-contests/contests/2026-shilin-chrysanthemum-photo/",
   "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2026-shilin-chrysanthemum-photo.md"

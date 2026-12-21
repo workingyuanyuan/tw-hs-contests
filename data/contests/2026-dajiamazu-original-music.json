@@ -3,7 +3,7 @@
   "id": "2026-dajiamazu-original-music",
   "title": "2027大甲媽原創音樂",
   "edition": "2027",
-  "summary": "1 至 6 人的樂團以自己創作的原創歌曲參賽，不限曲風。",
+  "summary": "1 至 6 人以個人或樂團創作並演唱原創歌曲參賽，不限曲風。",
   "organizers": [
     {
       "name": "大甲鎮瀾宮",
@@ -15,13 +15,16 @@
     }
   ],
   "categories": [
-    "音樂"
+    "音樂",
+    "表演藝術"
   ],
   "eligibility": {
     "levels": [
+      "國小",
       "國中",
       "高中",
       "高職",
+      "五專",
       "大專",
       "社會人士"
     ],
@@ -37,23 +40,15 @@
     "evidence": [
       {
         "url": "https://bhuntr.com/tw/competitions/z8nqgesacta77ujwva",
-        "quote": "身分限制\n不限"
+        "quote": "全場資格・身分不限"
       },
       {
         "url": "https://bhuntr.com/tw/competitions/z8nqgesacta77ujwva",
-        "quote": "國籍/地區限制\n不限"
+        "quote": "全場資格・國籍不限"
       },
       {
         "url": "https://bhuntr.com/tw/competitions/z8nqgesacta77ujwva",
-        "quote": "音樂大賽詞曲創作徵才音樂創作競賽音樂創作原創歌曲樂團社會人士大學國中高中"
-      },
-      {
-        "url": "https://cdn.bountyhunter.co/file-presign/f4250001-b8ec-4b38-8014-2094b88ff83f.pdf?dl=2027%E5%A4%A7%E7%94%B2%E5%AA%BD%E5%8E%9F%E5%89%B5%E9%9F%B3%E6%A8%82%E7%B0%A1%E7%AB%A0.pdf",
-        "quote": "樂團成員人數最少1 人，最多6 人為限"
-      },
-      {
-        "url": "https://bhuntr.com/tw/competitions/z8nqgesacta77ujwva",
-        "quote": "✅樂團成員人數最少1人，最多6人為限"
+        "quote": "樂團成員人數最少1人，最多6人為限"
       }
     ]
   },
@@ -63,13 +58,9 @@
       "label": "初賽報名及作品連結繳交截止",
       "date": "2026-12-09",
       "time": "12:00",
-      "original": "2026/12/9(三)12:00",
+      "original": "2026/12/9(三)中午12:00",
       "basis": "quote",
       "evidence": [
-        {
-          "url": "https://cdn.bountyhunter.co/file-presign/f4250001-b8ec-4b38-8014-2094b88ff83f.pdf?dl=2027%E5%A4%A7%E7%94%B2%E5%AA%BD%E5%8E%9F%E5%89%B5%E9%9F%B3%E6%A8%82%E7%B0%A1%E7%AB%A0.pdf",
-          "quote": "2 0 2 6 / 9 / 1 6 ( 三) 1 0 : 0 0 至 2 0 2 6 / 1 2 / 9 ( 三) 1 2 : 0 0 止"
-        },
         {
           "url": "https://bhuntr.com/tw/competitions/z8nqgesacta77ujwva",
           "quote": "即日起至 2026/12/9(三)中午12:00 止"
@@ -78,7 +69,7 @@
     },
     {
       "kind": "other",
-      "label": "初賽專業評審評選結束",
+      "label": "初賽評選結束（2026-12-16 起）",
       "date": "2026-12-30",
       "time": null,
       "original": "2026/12/16(三) 至 2026/12/30(三)",
@@ -86,22 +77,18 @@
       "evidence": [
         {
           "url": "https://bhuntr.com/tw/competitions/z8nqgesacta77ujwva",
-          "quote": "1️⃣2026/12/16(三) 至 2026/12/30(三)，初賽將由承辦單位邀請專業評審進行評選"
+          "quote": "2026/12/16(三) 至 2026/12/30(三)，初賽將由承辦單位邀請專業評審進行評選"
         }
       ]
     },
     {
       "kind": "shortlist_announcement",
-      "label": "決賽名單（15 強）公布",
+      "label": "決賽名單公布",
       "date": "2027-01-08",
       "time": null,
       "original": "2027/1/8(五)",
       "basis": "quote",
       "evidence": [
-        {
-          "url": "https://cdn.bountyhunter.co/file-presign/f4250001-b8ec-4b38-8014-2094b88ff83f.pdf?dl=2027%E5%A4%A7%E7%94%B2%E5%AA%BD%E5%8E%9F%E5%89%B5%E9%9F%B3%E6%A8%82%E7%B0%A1%E7%AB%A0.pdf",
-          "quote": "2 0 2 7 / 1 / 8 ( 五) 於活動粉絲專頁公布"
-        },
         {
           "url": "https://bhuntr.com/tw/competitions/z8nqgesacta77ujwva",
           "quote": "2027/1/8(五) 於活動粉絲專頁公布"
@@ -112,7 +99,7 @@
   "deliverables": [
     {
       "stage": "初賽",
-      "what": "完整創作歌曲的影片，上傳 YouTube 後將連結填入 Google 報名表單",
+      "what": "完整創作歌曲的影片，上傳 YouTube 後於 Google 報名表單附上連結",
       "how": "online"
     },
     {
@@ -122,28 +109,28 @@
     },
     {
       "stage": "決賽（15 強）",
-      "what": "Live Band 現場演出原創歌曲，歌曲 3 至 4 分鐘，含上下台共 8 分鐘",
+      "what": "現場 Live Band 演出原創歌曲 3 至 4 分鐘，可與初賽歌曲不同",
       "how": "onsite"
     }
   ],
   "attendance": {
     "value": "finalists",
-    "where": "近鎮瀾宮",
+    "where": "近鎮瀾宮（詳細地點與決賽日期統一公告）",
     "basis": "quote",
     "evidence": [
       {
         "url": "https://bhuntr.com/tw/competitions/z8nqgesacta77ujwva",
-        "quote": "✅比賽地點：近鎮瀾宮(詳細地點將與決賽日期統一公告)"
+        "quote": "決賽現場 Live Band 演出原創歌曲，可與初賽報名歌曲不同，禁止使用 Program，禁止成員跨團。"
       },
       {
         "url": "https://bhuntr.com/tw/competitions/z8nqgesacta77ujwva",
-        "quote": "✅決賽現場 Live Band 演出原創歌曲，可與初賽報名歌曲不同，禁止使用 Program，禁止成員跨團。"
+        "quote": "比賽地點：近鎮瀾宮(詳細地點將與決賽日期統一公告)"
       }
     ]
   },
   "fee": {
     "value": "required",
-    "amount": "初賽每組 100 元；入圍決賽 15 強每組 1,200 元（扣除已繳初賽費用）",
+    "amount": "初賽每組 100 元；入圍決賽 15 強每組 1,200 元（扣除已繳初賽費用），繳費後不退費",
     "basis": "quote",
     "evidence": [
       {
@@ -152,33 +139,33 @@
       },
       {
         "url": "https://bhuntr.com/tw/competitions/z8nqgesacta77ujwva",
-        "quote": "✅入圍決賽15強報名費：$1,200/組。(繳費後皆不予以退費)"
+        "quote": "入圍決賽15強報名費：$1,200/組。(繳費後皆不予以退費)"
       }
     ]
   },
   "prizes": {
-    "text": "第一名獎金 60,000 元、第二名 20,000 元、第三名 10,000 元，皆附獎盃；佳作三名獲精美好禮及獎盃；原創 HIGHLIGHT 獲獎盃並擔任翌日活動開場嘉賓。",
+    "text": "第一名獎金新台幣 60,000 元、第二名 20,000 元、第三名 10,000 元，皆附獎盃；佳作三名獲精美好禮及獎盃；原創HIGHLIGHT 獲獎盃並擔任翌日活動開場嘉賓。",
     "basis": "quote",
     "evidence": [
       {
         "url": "https://bhuntr.com/tw/competitions/z8nqgesacta77ujwva",
-        "quote": "🥇第一名：獎金新台幣60,000元、獎盃乙座"
+        "quote": "第一名：獎金新台幣60,000元、獎盃乙座"
       },
       {
         "url": "https://bhuntr.com/tw/competitions/z8nqgesacta77ujwva",
-        "quote": "🥈第二名：獎金新台幣20,000元、獎盃乙座"
+        "quote": "第二名：獎金新台幣20,000元、獎盃乙座"
       },
       {
         "url": "https://bhuntr.com/tw/competitions/z8nqgesacta77ujwva",
-        "quote": "🥉第三名：獎金新台幣10,000元、獎盃乙座"
+        "quote": "第三名：獎金新台幣10,000元、獎盃乙座"
       },
       {
         "url": "https://bhuntr.com/tw/competitions/z8nqgesacta77ujwva",
-        "quote": "🏅佳作三名：精美好禮、獎盃乙座"
+        "quote": "佳作三名：精美好禮、獎盃乙座"
       },
       {
         "url": "https://bhuntr.com/tw/competitions/z8nqgesacta77ujwva",
-        "quote": "🏅原創HIGHLIGHT:獎盃乙座，擔任翌日活動開場嘉賓"
+        "quote": "原創HIGHLIGHT:獎盃乙座，擔任翌日活動開場嘉賓"
       }
     ]
   },
@@ -219,7 +206,7 @@
     }
   ],
   "verification": {
-    "last_verified": "2026-12-18",
+    "last_verified": "2026-12-21",
     "method": "single",
     "unread": [],
     "note": null,
@@ -228,6 +215,5 @@
     ]
   },
   "first_seen": "2026-11-20",
-  "updated": "2026-12-18",
-  "conflict": "簡章 PDF 寫報名時間自 2026/9/16(三)10:00 起，獎金獵人競賽頁的徵件期間寫自 2026-09-17 15:00 起；兩者的截止時間同為 2026/12/9 12:00。"
+  "updated": "2026-12-21"
 }

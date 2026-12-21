@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "id": "2026-ys-award",
-  "title": "第24屆育秀盃創意獎",
-  "edition": "第24屆",
-  "summary": "大專與高中職學生組隊，依「玩轉AI．智創未來」主題提出數位應用、工業設計或品牌形象作品。",
+  "title": "育秀盃創意獎",
+  "edition": "第 24 屆",
+  "summary": "大專與高中職學生組隊，提出科技應用作品、工業設計，或依企業命題創作影像、企劃與 IP 設計。",
   "organizers": [
     {
       "name": "教育部",
@@ -79,7 +79,7 @@
       "全國"
     ],
     "nomination": "none",
-    "team_min": null,
+    "team_min": 1,
     "team_max": null,
     "teacher": "optional",
     "basis": "quote",
@@ -90,7 +90,7 @@
       },
       {
         "url": "https://cdn.bountyhunter.co/file-presign/3a0937d1-20bd-4607-9e8d-d60179f4b6b8.pdf?dl=%E7%AC%AC24%E5%B1%86%E8%82%B2%E7%A7%80%E7%9B%83%E5%89%B5%E6%84%8F%E7%8D%8E%20%E7%AB%B6%E8%B3%BD%E8%BE%A6%E6%B3%95(%E5%87%BD%E6%96%87_%E5%A4%A7%E5%B0%88%E9%99%A2%E6%A0%A1).pdf",
-        "quote": "「AI 代理人・未來學堂」應用開發命題僅限全員為「高中高職(含五專一~三年級)」投件，其餘命題只要"
+        "quote": "「AI 代理人・未來學堂」應用開發命題僅限全員為「高中高職(含五專一~三年級)」投件，其餘命題只要符合上述身份皆可組隊報名。"
       },
       {
         "url": "https://award.ysed.org.tw/faq",
@@ -106,35 +106,57 @@
       },
       {
         "url": "https://award.ysed.org.tw/faq",
+        "quote": "Q：如果只有一名參賽者，簡報時是否可請人協助?"
+      },
+      {
+        "url": "https://award.ysed.org.tw/faq",
         "quote": "沒有強制規定要有指導老師/指導單位，才能參賽。"
       },
       {
         "url": "https://cdn.bountyhunter.co/file-presign/3a0937d1-20bd-4607-9e8d-d60179f4b6b8.pdf?dl=%E7%AC%AC24%E5%B1%86%E8%82%B2%E7%A7%80%E7%9B%83%E5%89%B5%E6%84%8F%E7%8D%8E%20%E7%AB%B6%E8%B3%BD%E8%BE%A6%E6%B3%95(%E5%87%BD%E6%96%87_%E5%A4%A7%E5%B0%88%E9%99%A2%E6%A0%A1).pdf",
-        "quote": "採線上報名，請先至「登入/註冊」填寫報名資料，一件作品取得一組系統競賽編號(系統發"
+        "quote": "採線上報名，請先至「登入/註冊」填寫報名資料，一件作品取得一組系統競賽編號(系統發信)"
       }
     ]
   },
   "dates": [
     {
-      "kind": "registration_deadline",
-      "label": "數位應用類（含高中職組）、工業設計類報名截止",
-      "date": "2026-12-31",
+      "kind": "other",
+      "label": "開放線上報名",
+      "date": "2026-10-01",
       "time": null,
-      "original": "2026年10月1日至12月31日止",
+      "original": "2026年10月1日起",
       "basis": "quote",
       "evidence": [
         {
-          "url": "https://bhuntr.com/tw/competitions/jwuegdzf40owrf2sh0",
-          "quote": "數位應用類、工業設計類報名及初賽：2026年10月1日至12月31日止"
+          "url": "https://award.ysed.org.tw/faq",
+          "quote": "開放報名日期：2026年10月1日起。"
+        }
+      ]
+    },
+    {
+      "kind": "registration_deadline",
+      "label": "數位應用類、工業設計類報名截止",
+      "date": "2026-12-31",
+      "time": null,
+      "original": "115 年10 月1 日至12 月31 日止",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://cdn.bountyhunter.co/file-presign/3a0937d1-20bd-4607-9e8d-d60179f4b6b8.pdf?dl=%E7%AC%AC24%E5%B1%86%E8%82%B2%E7%A7%80%E7%9B%83%E5%89%B5%E6%84%8F%E7%8D%8E%20%E7%AB%B6%E8%B3%BD%E8%BE%A6%E6%B3%95(%E5%87%BD%E6%96%87_%E5%A4%A7%E5%B0%88%E9%99%A2%E6%A0%A1).pdf",
+          "quote": "數位應用類、工業設計類報名及初賽為115 年10 月1 日至12 月31 日止"
+        },
+        {
+          "url": "https://www.ksvs.kh.edu.tw/v4/cpsub/article.php?id=12753",
+          "quote": "數位應用類、工業設計類：2026年12月31日"
         }
       ]
     },
     {
       "kind": "submission_deadline",
-      "label": "數位應用類（含高中職組）、工業設計類初賽繳件截止",
+      "label": "數位應用類、工業設計類初賽繳件截止",
       "date": "2026-12-31",
       "time": "23:59",
-      "original": "2026 . 12 . 31 (四)",
+      "original": "2026 . 12 . 31 (四) 23:59 截止",
       "basis": "quote",
       "evidence": [
         {
@@ -145,7 +167,7 @@
     },
     {
       "kind": "shortlist_announcement",
-      "label": "數位應用類（含高中職組）、工業設計類複賽入圍公布",
+      "label": "數位應用類、工業設計類複賽入圍公布（1 月中旬）",
       "date": null,
       "time": null,
       "original": "2027 . 1 月中旬",
@@ -158,30 +180,20 @@
       ]
     },
     {
-      "kind": "submission_deadline",
-      "label": "數位應用類（含高中職組）、工業設計類複賽繳件截止",
-      "date": "2027-02-16",
-      "time": "23:59",
-      "original": "2027 . 2 . 16 (二)",
-      "basis": "quote",
-      "evidence": [
-        {
-          "url": "https://cdn.bountyhunter.co/file-presign/3a0937d1-20bd-4607-9e8d-d60179f4b6b8.pdf?dl=%E7%AC%AC24%E5%B1%86%E8%82%B2%E7%A7%80%E7%9B%83%E5%89%B5%E6%84%8F%E7%8D%8E%20%E7%AB%B6%E8%B3%BD%E8%BE%A6%E6%B3%95(%E5%87%BD%E6%96%87_%E5%A4%A7%E5%B0%88%E9%99%A2%E6%A0%A1).pdf",
-          "quote": "複賽截止 2027 . 2 . 16 (二) 上傳官網作品繳件區，23:59 截止"
-        }
-      ]
-    },
-    {
       "kind": "registration_deadline",
       "label": "品牌形象類報名截止",
       "date": "2027-02-16",
       "time": null,
-      "original": "2026年10月1日至2027年2月16日止",
+      "original": "116 年2 月16 日止",
       "basis": "quote",
       "evidence": [
         {
-          "url": "https://bhuntr.com/tw/competitions/jwuegdzf40owrf2sh0",
-          "quote": "品牌形象類報名及初賽：2026年10月1日至2027年2月16日止"
+          "url": "https://cdn.bountyhunter.co/file-presign/3a0937d1-20bd-4607-9e8d-d60179f4b6b8.pdf?dl=%E7%AC%AC24%E5%B1%86%E8%82%B2%E7%A7%80%E7%9B%83%E5%89%B5%E6%84%8F%E7%8D%8E%20%E7%AB%B6%E8%B3%BD%E8%BE%A6%E6%B3%95(%E5%87%BD%E6%96%87_%E5%A4%A7%E5%B0%88%E9%99%A2%E6%A0%A1).pdf",
+          "quote": "品牌形象類報名及初賽為115 年10 月1 日至116 年2 月16 日止"
+        },
+        {
+          "url": "https://www.ksvs.kh.edu.tw/v4/cpsub/article.php?id=12753",
+          "quote": "品牌形象類：2027年2月16日"
         }
       ]
     },
@@ -190,7 +202,7 @@
       "label": "品牌形象類初賽繳件截止",
       "date": "2027-02-16",
       "time": "23:59",
-      "original": "2027 . 2 . 16 (二)",
+      "original": "2027 . 2 . 16 (二) 23:59 截止",
       "basis": "quote",
       "evidence": [
         {
@@ -200,8 +212,22 @@
       ]
     },
     {
+      "kind": "submission_deadline",
+      "label": "數位應用類、工業設計類複賽入圍隊伍複賽繳件截止",
+      "date": "2027-02-16",
+      "time": "23:59",
+      "original": "2027 . 2 . 16 (二) 23:59 截止",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://cdn.bountyhunter.co/file-presign/3a0937d1-20bd-4607-9e8d-d60179f4b6b8.pdf?dl=%E7%AC%AC24%E5%B1%86%E8%82%B2%E7%A7%80%E7%9B%83%E5%89%B5%E6%84%8F%E7%8D%8E%20%E7%AB%B6%E8%B3%BD%E8%BE%A6%E6%B3%95(%E5%87%BD%E6%96%87_%E5%A4%A7%E5%B0%88%E9%99%A2%E6%A0%A1).pdf",
+          "quote": "複賽截止 2027 . 2 . 16 (二) 上傳官網作品繳件區，23:59 截止"
+        }
+      ]
+    },
+    {
       "kind": "shortlist_announcement",
-      "label": "決賽入圍公布",
+      "label": "決賽入圍公布（3 月中旬）",
       "date": null,
       "time": null,
       "original": "2027 . 3 月中旬",
@@ -215,7 +241,7 @@
     },
     {
       "kind": "final_event",
-      "label": "決賽評選及頒獎",
+      "label": "決賽評選及頒獎（4 月）",
       "date": null,
       "time": null,
       "original": "2027 . 4 月辦理",
@@ -229,7 +255,7 @@
     },
     {
       "kind": "other",
-      "label": "得獎團隊領獎資料提供截止",
+      "label": "得獎團隊領獎資料最後收件",
       "date": "2027-05-10",
       "time": null,
       "original": "2027/5/10",
@@ -237,56 +263,61 @@
       "evidence": [
         {
           "url": "https://cdn.bountyhunter.co/file-presign/3a0937d1-20bd-4607-9e8d-d60179f4b6b8.pdf?dl=%E7%AC%AC24%E5%B1%86%E8%82%B2%E7%A7%80%E7%9B%83%E5%89%B5%E6%84%8F%E7%8D%8E%20%E7%AB%B6%E8%B3%BD%E8%BE%A6%E6%B3%95(%E5%87%BD%E6%96%87_%E5%A4%A7%E5%B0%88%E9%99%A2%E6%A0%A1).pdf",
-          "quote": "領獎資料請於決賽後一周內提供(最終2027/5/10 止)，逾期將不再進行領獎作業"
+          "quote": "領獎資料請於決賽後一周內提供(最終2027/5/10 止)"
         }
       ]
     }
   ],
   "deliverables": [
     {
-      "stage": "數位應用類（含高中職組）初賽",
+      "stage": "初賽（數位應用類含高中職組）",
       "what": "作品名稱及說明、企劃書（圖文 10 頁內）、直式 A3 海報 1 張、作品圖片 2 張",
       "how": "online"
     },
     {
-      "stage": "工業設計類初賽",
+      "stage": "初賽（工業設計類）",
       "what": "作品名稱及說明、企劃書（圖文 10 頁內）、直式 A3 設計提案裱板 1 張、產品圖片 2 張",
       "how": "online"
     },
     {
-      "stage": "數位應用類、工業設計類複賽",
-      "what": "1 分鐘內作品影片（上傳 YouTube 後繳交連結）",
+      "stage": "複賽（數位應用類、工業設計類入圍隊伍）",
+      "what": "1 分鐘內作品影片，上傳 YouTube 後繳交連結",
       "how": "online"
     },
     {
-      "stage": "數位應用類決賽",
+      "stage": "決賽（數位應用類）",
       "what": "可實機展示及實地操作測試的成品、5 分鐘簡報",
       "how": "onsite"
     },
     {
-      "stage": "工業設計類決賽",
-      "what": "1:1 精密模型（50x50x50cm 範圍內）、A4 裱板 1 張、5 分鐘簡報",
+      "stage": "決賽（工業設計類）",
+      "what": "1:1 精密模型（50x50x50cm³ 範圍內）、A4 裱板一張",
+      "how": "mail"
+    },
+    {
+      "stage": "決賽（工業設計類）",
+      "what": "5 分鐘簡報",
       "how": "onsite"
     },
     {
-      "stage": "品牌形象類初賽（影像作品）",
-      "what": "5 分鐘內（最長 330 秒）原創影像、AI 生成視覺素材畫面簡錄、企劃書、劇照 2 張及電影海報 1 張",
+      "stage": "初賽（品牌形象類影像作品）",
+      "what": "5 分鐘內（最長 330 秒）原創影像、AI 生成視覺素材畫面簡錄、電影名稱及說明、企劃書、劇照 2 張及電影海報 1 張",
       "how": "online"
     },
     {
-      "stage": "品牌形象類初賽（提案企劃）",
-      "what": "企劃方案，任選 PDF 企劃書（20 頁內）、3 分鐘內 casefilm 或 A3 presentation board 3 張",
+      "stage": "初賽（品牌形象類提案企劃）",
+      "what": "企劃方案，以 20 頁內 PDF 企劃書、3 分鐘內 casefilm 或 A3 presentation board 三張擇一",
       "how": "online"
     },
     {
-      "stage": "品牌形象類初賽（IP 及文創設計）",
-      "what": "PDF 企劃書（20 頁內）、A3 設計圖 3 張、3 分鐘內 casefilm",
+      "stage": "初賽（品牌形象類 IP 及文創設計）",
+      "what": "作品說明、企劃書（20 頁內）、A3 設計圖 3 張、動態內容連結",
       "how": "online"
     },
     {
-      "stage": "品牌形象類決賽",
-      "what": "影片原始檔與 A3 電影海報，或現場展示與設計原始文件",
-      "how": "unknown"
+      "stage": "決賽（品牌形象類）",
+      "what": "影像作品交影片原始檔與 A3 電影海報；IP、文創設計與提案作品現場展示並交設計原始文件",
+      "how": "onsite"
     }
   ],
   "attendance": {
@@ -295,16 +326,16 @@
     "basis": "quote",
     "evidence": [
       {
-        "url": "https://bhuntr.com/tw/competitions/jwuegdzf40owrf2sh0",
-        "quote": "決賽暨頒獎典禮：2027年4月 假聯華神通集團聯華實業南港企業總部辦理。"
-      },
-      {
-        "url": "https://award.ysed.org.tw/faq",
-        "quote": "不需全隊出席，但需要一位代表領獎，未參與展示與頒獎者視同放棄獲獎資格。"
+        "url": "https://cdn.bountyhunter.co/file-presign/3a0937d1-20bd-4607-9e8d-d60179f4b6b8.pdf?dl=%E7%AC%AC24%E5%B1%86%E8%82%B2%E7%A7%80%E7%9B%83%E5%89%B5%E6%84%8F%E7%8D%8E%20%E7%AB%B6%E8%B3%BD%E8%BE%A6%E6%B3%95(%E5%87%BD%E6%96%87_%E5%A4%A7%E5%B0%88%E9%99%A2%E6%A0%A1).pdf",
+        "quote": "決賽暨頒獎典禮116 年4 月假聯華神通集團聯華實業南港企業總部辦理。"
       },
       {
         "url": "https://award.ysed.org.tw/faq",
         "quote": "會場提供簡報精靈，如需其它同學協助，請盡早提供人員姓名資料予主辦單位，且不得於評審時，協助報告，違者直接取消參賽資格。"
+      },
+      {
+        "url": "https://award.ysed.org.tw/faq",
+        "quote": "不需全隊出席，但需要一位代表領獎，未參與展示與頒獎者視同放棄獲獎資格。"
       }
     ]
   },
@@ -315,21 +346,17 @@
     "evidence": [
       {
         "url": "https://award.ysed.org.tw/faq",
-        "quote": "免繳交報名費用。"
+        "quote": "Q：是否需要繳交報名費用？ A：免繳交報名費用。"
       }
     ]
   },
   "prizes": {
-    "text": "數位應用類、工業設計類各設金獎 20 萬元、銀獎 10 萬元、銅獎 8 萬元、優選 2 名各 5 萬元、佳作數名（數位應用類 3 萬元、工業設計類 1 萬元），另有神達企業特別獎 2 萬元、女力科技獎 1 萬元及工業設計類模型補助每隊 2 萬元（上限 15 名）。數位應用類高中職組設金獎 10 萬元、銀獎 8 萬元、銅獎 6 萬元、佳作數名各 2 萬元。品牌形象類設年度品牌行銷金獎 20 萬元、銀獎最多 3 名各 10 萬元、銅獎 8 萬元、優選 2 名 5 萬元、佳作數名 3 萬元，另有最佳劇情片獎、教育影響力獎、特色商品獎/創新數位廣告獎、高中潛力新星獎各 2 萬元。獲獎隊員各得獎狀，金銀銅另有獎盃（品牌形象類銅獎除外）與指導老師獎 1 萬元；決賽入圍團隊至少獲佳作。",
+    "text": "數位應用類、工業設計類各設金獎 1 名 20 萬元、銀獎 1 名 10 萬元、銅獎 1 名 8 萬元、優選 2 名 5 萬元、佳作數名（數位應用類 3 萬元、工業設計類 1 萬元），另有神達企業特別獎 2 萬元、女力科技獎 1 萬元，工業設計類模型補助每隊 2 萬元（上限 15 名）；數位應用類高中職組金獎 10 萬元、銀獎 8 萬元、銅獎 6 萬元、佳作數名 2 萬元；品牌形象類年度品牌行銷金獎 20 萬元、銀獎最多 3 名各 10 萬元、銅獎 8 萬元、優選 2 名 5 萬元、佳作 3 萬元，另有最佳劇情片獎、教育影響力獎、特色商品獎/創新數位廣告獎、高中潛力新星獎各 2 萬元。得獎隊員各獲獎狀，入圍決賽者至少獲佳作；數位應用類、工業設計類金銀銅團隊可參與企業實習（需通過面試），品牌形象類優選以上取得正式共製優先權；金銀銅團隊指導老師獎 1 萬元。",
     "basis": "quote",
     "evidence": [
       {
         "url": "https://cdn.bountyhunter.co/file-presign/3a0937d1-20bd-4607-9e8d-d60179f4b6b8.pdf?dl=%E7%AC%AC24%E5%B1%86%E8%82%B2%E7%A7%80%E7%9B%83%E5%89%B5%E6%84%8F%E7%8D%8E%20%E7%AB%B6%E8%B3%BD%E8%BE%A6%E6%B3%95(%E5%87%BD%E6%96%87_%E5%A4%A7%E5%B0%88%E9%99%A2%E6%A0%A1).pdf",
         "quote": "各1 名，獎學金20 萬元整，獎盃乙座，每位隊員獎狀一只。"
-      },
-      {
-        "url": "https://cdn.bountyhunter.co/file-presign/3a0937d1-20bd-4607-9e8d-d60179f4b6b8.pdf?dl=%E7%AC%AC24%E5%B1%86%E8%82%B2%E7%A7%80%E7%9B%83%E5%89%B5%E6%84%8F%E7%8D%8E%20%E7%AB%B6%E8%B3%BD%E8%BE%A6%E6%B3%95(%E5%87%BD%E6%96%87_%E5%A4%A7%E5%B0%88%E9%99%A2%E6%A0%A1).pdf",
-        "quote": "各1 名，獎學金10 萬元整，獎盃乙座，每位隊員獎狀一只。"
       },
       {
         "url": "https://cdn.bountyhunter.co/file-presign/3a0937d1-20bd-4607-9e8d-d60179f4b6b8.pdf?dl=%E7%AC%AC24%E5%B1%86%E8%82%B2%E7%A7%80%E7%9B%83%E5%89%B5%E6%84%8F%E7%8D%8E%20%E7%AB%B6%E8%B3%BD%E8%BE%A6%E6%B3%95(%E5%87%BD%E6%96%87_%E5%A4%A7%E5%B0%88%E9%99%A2%E6%A0%A1).pdf",
@@ -341,11 +368,11 @@
       },
       {
         "url": "https://cdn.bountyhunter.co/file-presign/3a0937d1-20bd-4607-9e8d-d60179f4b6b8.pdf?dl=%E7%AC%AC24%E5%B1%86%E8%82%B2%E7%A7%80%E7%9B%83%E5%89%B5%E6%84%8F%E7%8D%8E%20%E7%AB%B6%E8%B3%BD%E8%BE%A6%E6%B3%95(%E5%87%BD%E6%96%87_%E5%A4%A7%E5%B0%88%E9%99%A2%E6%A0%A1).pdf",
-        "quote": "數名，獎學金3 萬元，每位隊員獎狀一只。"
+        "quote": "數名，獎學金3 萬元，每位隊員獎狀一只。 數名，獎學金1 萬元，每位隊員獎狀一只。"
       },
       {
         "url": "https://cdn.bountyhunter.co/file-presign/3a0937d1-20bd-4607-9e8d-d60179f4b6b8.pdf?dl=%E7%AC%AC24%E5%B1%86%E8%82%B2%E7%A7%80%E7%9B%83%E5%89%B5%E6%84%8F%E7%8D%8E%20%E7%AB%B6%E8%B3%BD%E8%BE%A6%E6%B3%95(%E5%87%BD%E6%96%87_%E5%A4%A7%E5%B0%88%E9%99%A2%E6%A0%A1).pdf",
-        "quote": "數名，獎學金1 萬元，每位隊員獎狀一只。"
+        "quote": "神達企業特別獎 1 名，獎學金2 萬元。 女力科技獎 1 名，獎學金1 萬元。"
       },
       {
         "url": "https://cdn.bountyhunter.co/file-presign/3a0937d1-20bd-4607-9e8d-d60179f4b6b8.pdf?dl=%E7%AC%AC24%E5%B1%86%E8%82%B2%E7%A7%80%E7%9B%83%E5%89%B5%E6%84%8F%E7%8D%8E%20%E7%AB%B6%E8%B3%BD%E8%BE%A6%E6%B3%95(%E5%87%BD%E6%96%87_%E5%A4%A7%E5%B0%88%E9%99%A2%E6%A0%A1).pdf",
@@ -377,15 +404,19 @@
       },
       {
         "url": "https://cdn.bountyhunter.co/file-presign/3a0937d1-20bd-4607-9e8d-d60179f4b6b8.pdf?dl=%E7%AC%AC24%E5%B1%86%E8%82%B2%E7%A7%80%E7%9B%83%E5%89%B5%E6%84%8F%E7%8D%8E%20%E7%AB%B6%E8%B3%BD%E8%BE%A6%E6%B3%95(%E5%87%BD%E6%96%87_%E5%A4%A7%E5%B0%88%E9%99%A2%E6%A0%A1).pdf",
-        "quote": "1 名，獎學金2 萬元，每位隊員獎狀一只。"
+        "quote": "高中潛力新星獎 1 名，獎學金2 萬元，每位隊員獎狀一只。"
       },
       {
         "url": "https://cdn.bountyhunter.co/file-presign/3a0937d1-20bd-4607-9e8d-d60179f4b6b8.pdf?dl=%E7%AC%AC24%E5%B1%86%E8%82%B2%E7%A7%80%E7%9B%83%E5%89%B5%E6%84%8F%E7%8D%8E%20%E7%AB%B6%E8%B3%BD%E8%BE%A6%E6%B3%95(%E5%87%BD%E6%96%87_%E5%A4%A7%E5%B0%88%E9%99%A2%E6%A0%A1).pdf",
         "quote": "各類前3 名，金銀銅團隊每隊獎金1 萬元整。"
       },
       {
+        "url": "https://cdn.bountyhunter.co/file-presign/3a0937d1-20bd-4607-9e8d-d60179f4b6b8.pdf?dl=%E7%AC%AC24%E5%B1%86%E8%82%B2%E7%A7%80%E7%9B%83%E5%89%B5%E6%84%8F%E7%8D%8E%20%E7%AB%B6%E8%B3%BD%E8%BE%A6%E6%B3%95(%E5%87%BD%E6%96%87_%E5%A4%A7%E5%B0%88%E9%99%A2%E6%A0%A1).pdf",
+        "quote": "金、銀、銅獲獎團隊可參與聯華神通集團企業提供之實習機會，最長2 個月。(需通過面試)"
+      },
+      {
         "url": "https://award.ysed.org.tw/faq",
-        "quote": "決賽頒獎當日，如無獲得更高獎項(金、銀、銅、優選… )，入圍決賽的團隊，最少獲得「佳作」獎勵。"
+        "quote": "入圍決賽的團隊，最少獲得「佳作」獎勵。"
       }
     ]
   },
@@ -394,22 +425,26 @@
     "basis": "quote",
     "evidence": [
       {
-        "url": "https://cdn.bountyhunter.co/file-presign/3a0937d1-20bd-4607-9e8d-d60179f4b6b8.pdf?dl=%E7%AC%AC24%E5%B1%86%E8%82%B2%E7%A7%80%E7%9B%83%E5%89%B5%E6%84%8F%E7%8D%8E%20%E7%AB%B6%E8%B3%BD%E8%BE%A6%E6%B3%95(%E5%87%BD%E6%96%87_%E5%A4%A7%E5%B0%88%E9%99%A2%E6%A0%A1).pdf",
-        "quote": "AI 工具規範：不限制工具，但若使用AI 作為輔助工具，必須在說明文檔中明確披露工具名稱、應用環節、人工參與比例及關鍵詞。禁止提交完全由 AI 生成且未經實質人工製作的作品。"
+        "url": "https://bhuntr.com/tw/competitions/jwuegdzf40owrf2sh0",
+        "quote": "AI 工具規範：不限制工具，但若使用AI作為輔助工具，必須在說明文檔中明確披露工具名稱、應用環節、人工參與比例及關鍵詞。禁止提交完全由 AI 生成且未經實質人工製作的作品。"
       }
     ]
   },
   "links": {
-    "official": "https://award.ysed.org.tw/",
+    "official": "https://award.ysed.org.tw/competition",
     "rules": [
       {
-        "title": "第24屆育秀盃創意獎競賽辦法（函文_大專院校，PDF）",
+        "title": "第24屆育秀盃創意獎競賽辦法（函文與報名簡章，PDF）",
         "url": "https://cdn.bountyhunter.co/file-presign/3a0937d1-20bd-4607-9e8d-d60179f4b6b8.pdf?dl=%E7%AC%AC24%E5%B1%86%E8%82%B2%E7%A7%80%E7%9B%83%E5%89%B5%E6%84%8F%E7%8D%8E%20%E7%AB%B6%E8%B3%BD%E8%BE%A6%E6%B3%95(%E5%87%BD%E6%96%87_%E5%A4%A7%E5%B0%88%E9%99%A2%E6%A0%A1).pdf"
       }
     ],
     "registration": "https://award.ysed.org.tw/"
   },
   "found_via": [
+    {
+      "name": "award.ysed.org.tw",
+      "url": "https://award.ysed.org.tw/faq"
+    },
     {
       "name": "award.ysed.org.tw",
       "url": "https://award.ysed.org.tw/"
@@ -424,13 +459,12 @@
     }
   ],
   "verification": {
-    "last_verified": "2026-12-18",
+    "last_verified": "2026-12-21",
     "method": "dual",
     "unread": [
-      "下載專區的企劃書參考資料",
-      "肖象授權同意書",
-      "原創聲明暨授權同意書",
-      "產品及場地租借申請單"
+      "官網競賽辦法各類分頁（參加資格、競賽時程、競賽獎項等）",
+      "檔案下載區的「肖象授權同意書」與「原創聲明暨授權同意書」",
+      "決賽通知信"
     ],
     "note": null,
     "readers": [
@@ -439,8 +473,8 @@
     ]
   },
   "first_seen": "2026-11-20",
-  "updated": "2026-12-18",
-  "conflict": "獎金獵人上由育秀教育基金會刊登的比賽頁寫徵件期間至 2027-02-16 17:00；競賽辦法寫品牌形象類初賽與數位應用類、工業設計類複賽皆於 2027.2.16 23:59 截止。",
+  "updated": "2026-12-21",
+  "conflict": "競賽辦法 PDF 的函文寫佳作 3 萬元，同一份 PDF 的獎金表寫工業設計類佳作 1 萬元、數位應用類高中職組佳作 2 萬元。獎金獵人競賽頁寫作品收件至 2027-02-16 17:00，競賽辦法 PDF 寫 2027 年 2 月 16 日 23:59 截止。",
   "level": "verified",
   "url": "https://yuanaruru.com/tw-hs-contests/contests/2026-ys-award/",
   "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2026-ys-award.md"

@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "id": "2026-erlin-lantern-painting",
-  "title": "2027 二林鎮創意花燈彩繪比賽",
+  "title": "2027 二林鎮創意花燈彩繪比賽及展覽",
   "edition": "2027",
-  "summary": "幼兒園至社會人士以生肖羊、過年元宵或二林特色為題彩繪花燈參賽。",
+  "summary": "幼兒園至社會人士分五組，以生肖羊、過年元宵或二林特色為主題彩繪花燈參賽。",
   "organizers": [
     {
       "name": "二林鎮公所",
@@ -27,7 +27,6 @@
       "國中",
       "高中",
       "高職",
-      "大專",
       "社會人士"
     ],
     "division": "mixed",
@@ -60,7 +59,7 @@
       "label": "報名截止",
       "date": "2026-12-13",
       "time": null,
-      "original": "115年12月13日",
+      "original": "即日起至115年12月13日止",
       "basis": "quote",
       "evidence": [
         {
@@ -99,7 +98,7 @@
     },
     {
       "kind": "other",
-      "label": "花燈展示期間結束",
+      "label": "花燈展示結束",
       "date": "2027-02-21",
       "time": null,
       "original": "116/01/22～02/21",
@@ -115,50 +114,58 @@
   "deliverables": [
     {
       "stage": "報名",
-      "what": "報名表單（掃描活動 QR Code 填寫，或將報名表件送至二林鎮立圖書館服務台）",
+      "what": "QR Code 線上表單，或將報名表件送至二林鎮立圖書館服務台",
       "how": "online"
     },
     {
       "stage": "收件",
-      "what": "彩繪完成並噴保護漆的燈籠；國中、國小、幼兒園組使用主辦單位提供的素面燈籠，社會組為寬 30–60cm、高 60–90cm 的圓形或方形吊掛燈籠，送至二林鎮立圖書館服務台",
+      "what": "彩繪完成並噴保護漆的花燈：國中、國小、幼兒園組用主辦單位提供的素面燈籠，社會組為寬 30–60cm、高 60–90cm、長 90cm 以內的圓形或方形吊掛燈籠，送至二林鎮立圖書館服務台",
       "how": "onsite"
     }
   ],
   "attendance": {
-    "value": "unknown",
+    "value": "none",
     "where": null,
-    "basis": "unread",
-    "evidence": []
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://bhuntr.com/tw/competitions/jvfs5t6rur5v6wfjko"
+      }
+    ]
   },
   "fee": {
-    "value": "unknown",
+    "value": "none",
     "amount": null,
-    "basis": "unread",
-    "evidence": []
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://bhuntr.com/tw/competitions/jvfs5t6rur5v6wfjko"
+      }
+    ]
   },
   "prizes": {
-    "text": "第一名 1 名 3,000 元、第二名 2 名 2,000 元、第三名 3 名 1,000 元、佳作 10 名 500 元、入選 20 名獎狀 1 張；參賽作品少於 30 件的組別不予評分，但得選出若干優選獎。",
+    "text": "第一名 1 名 3,000 元、第二名 2 名 2,000 元、第三名 3 名 1,000 元、佳作 10 名 500 元、入選 20 名獎狀 1 張；參賽作品少於 30 件的組別不予評分，得選出若干優選獎。",
     "basis": "quote",
     "evidence": [
       {
         "url": "https://bhuntr.com/tw/competitions/jvfs5t6rur5v6wfjko",
-        "quote": "第一名 1名 3,000元"
+        "quote": "第一名\n1名\n3,000元"
       },
       {
         "url": "https://bhuntr.com/tw/competitions/jvfs5t6rur5v6wfjko",
-        "quote": "第二名 2名 2,000元"
+        "quote": "第二名\n2名\n2,000元"
       },
       {
         "url": "https://bhuntr.com/tw/competitions/jvfs5t6rur5v6wfjko",
-        "quote": "第三名 3名 1,000元"
+        "quote": "第三名\n3名\n1,000元"
       },
       {
         "url": "https://bhuntr.com/tw/competitions/jvfs5t6rur5v6wfjko",
-        "quote": "佳作 10名 500元"
+        "quote": "佳作\n10名\n500元"
       },
       {
         "url": "https://bhuntr.com/tw/competitions/jvfs5t6rur5v6wfjko",
-        "quote": "入選 20名 獎狀1張"
+        "quote": "入選\n20名\n獎狀1張"
       },
       {
         "url": "https://bhuntr.com/tw/competitions/jvfs5t6rur5v6wfjko",
@@ -167,9 +174,13 @@
     ]
   },
   "ai_policy": {
-    "value": "unknown",
-    "basis": "unread",
-    "evidence": []
+    "value": "not_mentioned",
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://bhuntr.com/tw/competitions/jvfs5t6rur5v6wfjko"
+      }
+    ]
   },
   "links": {
     "official": null,
@@ -177,6 +188,10 @@
     "registration": null
   },
   "found_via": [
+    {
+      "name": "fdes.chc.edu.tw",
+      "url": "https://fdes.chc.edu.tw/storage/074663/posts/8045/8045.txt"
+    },
     {
       "name": "fdes.chc.edu.tw",
       "url": "https://fdes.chc.edu.tw/posts/8045"
@@ -187,7 +202,7 @@
     }
   ],
   "verification": {
-    "last_verified": "2026-12-18",
+    "last_verified": "2026-12-21",
     "method": "single",
     "unread": [
       "報名表件"
@@ -198,7 +213,7 @@
     ]
   },
   "first_seen": "2026-12-09",
-  "updated": "2026-12-18",
+  "updated": "2026-12-21",
   "level": "checked",
   "url": "https://yuanaruru.com/tw-hs-contests/contests/2026-erlin-lantern-painting/",
   "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2026-erlin-lantern-painting.md"

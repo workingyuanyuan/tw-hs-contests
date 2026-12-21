@@ -1,9 +1,9 @@
 ---
 title: "類別：其他"
 description: "其他類的比賽 5 則，最早在 2026-12-24 截止。"
-appliesTo: "資料更新至 2026-12-18"
+appliesTo: "資料更新至 2026-12-21"
 caveat: "截止日指新參賽者報名的最後一天，以臺灣時間計。"
-lastVerified: 2026-12-18
+lastVerified: 2026-12-21
 kind: "index"
 sidebar:
   label: "其他"

@@ -3,7 +3,7 @@ title: "2027第五屆僑光行流盃-全國高中職創意行銷競賽"
 description: "高中職學生 1 至 4 人選一個台灣手搖飲品牌，發想廣告金句並以簡報說明其行銷意涵。"
 appliesTo: "第五屆 這一屆"
 caveat: "日期與時間都是臺灣時間。"
-lastVerified: 2026-12-18
+lastVerified: 2026-12-21
 kind: "contest"
 deadline: "2027-03-04"
 sources:

@@ -3,7 +3,7 @@
   "id": "2027-loreal-brandstorm-taiwan",
   "title": "2027 L'Oréal Brandstorm 萊雅全球商業競賽｜台灣賽",
   "edition": "2027",
-  "summary": "18 至 30 歲三人隊伍以 AI 結合醫學科學，為萊雅皮膚科美容事業部提出肌膚健康與美妝創新構想。",
+  "summary": "18 至 30 歲三人團隊以 AI 結合醫學科學，為萊雅皮膚科美容事業部提出肌膚健康與美妝商業構想。",
   "organizers": [
     {
       "name": "L’ORÉAL 萊雅 Brandstorm 全球競賽",
@@ -34,34 +34,56 @@
     "evidence": [
       {
         "url": "https://bhuntr.com/tw/competitions/8hwcx7lnpg8ithllxh",
-        "quote": "18-30歲，不限科系背景，不限年級，不需要學生身分；每隊3人且至少包含1位男性、1位女性"
+        "quote": "年齡：18‑30歲，不需要學生身分"
       },
       {
         "url": "https://bhuntr.com/tw/competitions/8hwcx7lnpg8ithllxh",
         "quote": "組隊規則：每隊3人，隊伍至少包含1位男性、1位女性；可跨校組隊，不限科系、年級。"
       },
       {
-        "url": "https://bhuntr.com/tw/competitions/8hwcx7lnpg8ithllxh",
-        "quote": "於截止日前至官網完成報名，上傳兩項檔案："
-      },
-      {
         "url": "https://brandstorm.loreal.com/en?utm_campaign=oa_brde_brandstorm-taiwan_campus-talk&utm_medium=qrcode&utm_source=campus",
         "quote": "FOR EVERYONE BETWEEN 18 AND 30 YEARS OLD."
+      },
+      {
+        "url": "https://bhuntr.com/tw/competitions/8hwcx7lnpg8ithllxh",
+        "quote": "於截止日前至官網完成報名，上傳兩項檔案："
       }
     ]
   },
   "dates": [
     {
-      "kind": "registration_deadline",
-      "label": "報名截止",
-      "date": "2027-03-01",
-      "time": null,
-      "original": "2027‑03‑01",
+      "kind": "other",
+      "label": "競賽說明會（中山大學 CM1019 教室）",
+      "date": "2026-12-10",
+      "time": "12:30",
+      "original": "12月10日（四）12:30‑13:30",
       "basis": "quote",
       "evidence": [
         {
           "url": "https://bhuntr.com/tw/competitions/8hwcx7lnpg8ithllxh",
-          "quote": "報名＋作品上傳截止 2027‑03‑01 Brandstorm官網"
+          "quote": "12月10日（四）12:30‑13:30"
+        }
+      ]
+    },
+    {
+      "kind": "registration_deadline",
+      "label": "報名截止",
+      "date": "2027-03-01",
+      "time": "00:00",
+      "original": "2027-03-01 00:00:00 UTC+08:00",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://bhuntr.com/tw/competitions/8hwcx7lnpg8ithllxh",
+          "quote": "報名＋作品上傳截止"
+        },
+        {
+          "url": "https://bhuntr.com/tw/competitions/8hwcx7lnpg8ithllxh",
+          "quote": "2027‑03‑01"
+        },
+        {
+          "url": "https://bhuntr.com/tw/competitions/8hwcx7lnpg8ithllxh",
+          "quote": "2027-03-01 00:00:00 UTC+08:00"
         }
       ]
     },
@@ -69,13 +91,21 @@
       "kind": "submission_deadline",
       "label": "作品上傳截止",
       "date": "2027-03-01",
-      "time": null,
-      "original": "2027‑03‑01",
+      "time": "00:00",
+      "original": "2027-03-01 00:00:00 UTC+08:00",
       "basis": "quote",
       "evidence": [
         {
           "url": "https://bhuntr.com/tw/competitions/8hwcx7lnpg8ithllxh",
-          "quote": "報名＋作品上傳截止 2027‑03‑01 Brandstorm官網"
+          "quote": "報名＋作品上傳截止"
+        },
+        {
+          "url": "https://bhuntr.com/tw/competitions/8hwcx7lnpg8ithllxh",
+          "quote": "2027‑03‑01"
+        },
+        {
+          "url": "https://bhuntr.com/tw/competitions/8hwcx7lnpg8ithllxh",
+          "quote": "2027-03-01 00:00:00 UTC+08:00"
         }
       ]
     }
@@ -83,18 +113,23 @@
   "deliverables": [
     {
       "stage": "報名與作品上傳",
-      "what": "3 頁提案簡報（ppt/pptx/pdf，上限 50MB），不含歡迎頁與致謝頁",
+      "what": "3 頁提案簡報（ppt、pptx 或 pdf，上限 50MB，不含歡迎頁與致謝頁）：目標事業部或品牌、創新構想、永續與共融、全球擴展性、商業可行性與 KPI",
       "how": "online"
     },
     {
       "stage": "報名與作品上傳",
-      "what": "3 分鐘團隊影片（mp4，上限 50MB），全體隊員入鏡回答 5 道指定題目",
+      "what": "3 分鐘團隊影片（mp4，上限 50MB），介紹團隊而非產品，全部隊員入鏡回答 5 道指定題目",
       "how": "online"
+    },
+    {
+      "stage": "國際賽（台灣冠軍）",
+      "what": "在巴黎萊雅總部現場簡報",
+      "how": "onsite"
     }
   ],
   "attendance": {
     "value": "finalists",
-    "where": "法國巴黎萊雅總部（台灣冠軍）",
+    "where": "巴黎萊雅總部（台灣冠軍）",
     "basis": "quote",
     "evidence": [
       {
@@ -114,12 +149,16 @@
     "evidence": []
   },
   "prizes": {
-    "text": "台灣冠軍登上巴黎總部國際競賽舞台（旅費由主辦負擔），有機會獲得巴黎總部實習機會；主獎（MAIN PRIZE）獲萊雅聘用並赴巴黎總部執行專業任務。所有參賽者可取得證書。",
+    "text": "台灣冠軍登上巴黎總部國際競賽舞台，有機會獲得巴黎總部實習機會；各地優勝隊伍由萊雅專家輔導，赴巴黎總部現場簡報（提供旅費）；首獎獲萊雅聘用並赴巴黎總部執行專業任務。所有參賽者可取得 EOCCS 認證課程。",
     "basis": "quote",
     "evidence": [
       {
         "url": "https://bhuntr.com/tw/competitions/8hwcx7lnpg8ithllxh",
         "quote": "台灣冠軍：登上巴黎總部國際競賽舞台，有機會獲得巴黎總部實習機會。"
+      },
+      {
+        "url": "https://brandstorm.loreal.com/en?utm_campaign=oa_brde_brandstorm-taiwan_campus-talk&utm_medium=qrcode&utm_source=campus",
+        "quote": "Get coached by L'Oréal experts"
       },
       {
         "url": "https://brandstorm.loreal.com/en?utm_campaign=oa_brde_brandstorm-taiwan_campus-talk&utm_medium=qrcode&utm_source=campus",
@@ -130,8 +169,8 @@
         "quote": "Get hired at L'Oréal & go on a professional mission at L'Oréal HQ in Paris!"
       },
       {
-        "url": "https://brandstorm.loreal.com/en?utm_campaign=oa_brde_brandstorm-taiwan_campus-talk&utm_medium=qrcode&utm_source=campus",
-        "quote": "Get certified and add it on your resume"
+        "url": "https://bhuntr.com/tw/competitions/8hwcx7lnpg8ithllxh",
+        "quote": "參賽福利：EOCCS認證課程（履歷加分）、萊雅儲備幹部與實習招募管道優先機會、業界主管直接回饋提案。"
       }
     ]
   },
@@ -147,6 +186,10 @@
   },
   "found_via": [
     {
+      "name": "pse.is",
+      "url": "https://pse.is/9urtra"
+    },
+    {
       "name": "brandstorm.loreal.com",
       "url": "https://brandstorm.loreal.com/en?utm_campaign=oa_brde_brandstorm-taiwan_campus-talk&utm_medium=qrcode&utm_source=campus"
     },
@@ -156,10 +199,11 @@
     }
   ],
   "verification": {
-    "last_verified": "2026-12-18",
+    "last_verified": "2026-12-21",
     "method": "dual",
     "unread": [
-      "Brandstorm 官網 Terms & Conditions（需登入才能閱讀）"
+      "Brandstorm 官網台灣賽頁面（需登入）",
+      "Brandstorm TERMS & CONDITIONS（需登入）"
     ],
     "note": null,
     "readers": [
@@ -168,5 +212,5 @@
     ]
   },
   "first_seen": "2026-12-16",
-  "updated": "2026-12-18"
+  "updated": "2026-12-21"
 }

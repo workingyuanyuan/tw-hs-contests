@@ -3,7 +3,7 @@
   "id": "2027-yingge-youth-ceramics",
   "title": "2027全國兒少陶藝獎",
   "edition": "2027",
-  "summary": "國小至高中職學生以「節慶時刻」為題，個人創作陶瓷立體雕塑或圓盤彩繪作品參賽。",
+  "summary": "國小至高中職學生以「節慶時刻」為題，個人創作陶瓷立體雕塑或圓盤釉下彩繪作品。",
   "organizers": [
     {
       "name": "新北市政府",
@@ -56,7 +56,7 @@
         "quote": "(1) 請如實並完整填寫報名資訊，並須由家長(法定代理人)簽署相關報名文件。"
       },
       {
-        "url": "https://www.ceramics.ntpc.gov.tw/files/file_pool/1/0Q310433702773778160/2027%E5%85%A8%E5%9C%8B%E5%85%92%E5%B0%91%E9%99%B6%E8%97%9D%E7%8D%8E%E5%80%8B%E4%BA%BA%E8%B3%87%E6%96%99%E5%A0%B1%E5%90%8D%E8%A1%A8.docx",
+        "url": "https://www.ceramics.ntpc.gov.tw/files/file_pool/1/0Q310433702217647287/2027%E5%85%A8%E5%9C%8B%E5%85%92%E5%B0%91%E9%99%B6%E8%97%9D%E7%8D%8E%E5%80%8B%E4%BA%BA%E8%B3%87%E6%96%99%E5%A0%B1%E5%90%8D%E8%A1%A8.pdf",
         "quote": "本次參賽之學生完成報名交件者，可獲參賽證明，參賽之學生如有指導老師，可獲指導證明"
       }
     ]
@@ -67,7 +67,7 @@
       "label": "線上報名截止",
       "date": "2027-04-16",
       "time": "17:00",
-      "original": "2026年12月16日(三)至2027年4月16日(五)17:00止",
+      "original": "2027年4月16日(五)17:00止",
       "basis": "quote",
       "evidence": [
         {
@@ -78,7 +78,21 @@
     },
     {
       "kind": "other",
-      "label": "報名資料未齊者補件截止",
+      "label": "報名資料未齊者補件通知",
+      "date": "2027-04-26",
+      "time": null,
+      "original": "2027年4月26日(一)",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.ceramics.ntpc.gov.tw/xmdoc/cont?xsmsid=0J148497613881029302&sid=0P315388029599408533",
+          "quote": "(3) 報名資料未齊者，將於2027年4月26日(一)統一以電子郵件通知補件。"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "報名資料補件截止",
       "date": "2027-04-30",
       "time": "17:00",
       "original": "2027年4月30日(五)17:00前",
@@ -92,15 +106,15 @@
     },
     {
       "kind": "shortlist_announcement",
-      "label": "初審，公布入圍名單",
+      "label": "初審／公布入圍名單（預計）",
       "date": null,
       "time": null,
       "original": "預計2027年5月",
       "basis": "quote",
       "evidence": [
         {
-          "url": "https://www.ceramics.ntpc.gov.tw/xmdoc/cont?xsmsid=0J148497613881029302&sid=0P315388029599408533",
-          "quote": "初審/公布入圍名單\n預計2027年5月"
+          "url": "https://www.ceramics.ntpc.gov.tw/files/file_pool/1/0Q310433528415697143/2027%E5%85%A8%E5%9C%8B%E5%85%92%E5%B0%91%E9%99%B6%E8%97%9D%E7%8D%8E%E5%BE%B5%E4%BB%B6%E7%B0%A1%E7%AB%A0.pdf",
+          "quote": "初審/公布入圍名單 \n預計2027年5月"
         }
       ]
     },
@@ -120,7 +134,7 @@
     },
     {
       "kind": "submission_deadline",
-      "label": "立體雕塑類通過初審者複審實體作品送件截止（暫定）",
+      "label": "立體雕塑類通過初審者實體作品送件截止（暫定）",
       "date": "2027-06-19",
       "time": null,
       "original": "2027年6月17日(四)至6月19日(六)",
@@ -134,21 +148,21 @@
     },
     {
       "kind": "result_announcement",
-      "label": "複審，公布複審結果",
+      "label": "複審／公布複審結果（預計）",
       "date": null,
       "time": null,
       "original": "預計2027年7月",
       "basis": "quote",
       "evidence": [
         {
-          "url": "https://www.ceramics.ntpc.gov.tw/xmdoc/cont?xsmsid=0J148497613881029302&sid=0P315388029599408533",
-          "quote": "複審/公布複審結果\n預計2027年7月"
+          "url": "https://www.ceramics.ntpc.gov.tw/files/file_pool/1/0Q310433528415697143/2027%E5%85%A8%E5%9C%8B%E5%85%92%E5%B0%91%E9%99%B6%E8%97%9D%E7%8D%8E%E5%BE%B5%E4%BB%B6%E7%B0%A1%E7%AB%A0.pdf",
+          "quote": "複審/公布複審結果 \n預計2027年7月"
         }
       ]
     },
     {
       "kind": "other",
-      "label": "展覽開始（暫定）",
+      "label": "作品展覽開始（至2027年9月5日，暫定）",
       "date": "2027-08-06",
       "time": null,
       "original": "2027年8月6日(五)至2027年9月5日(日)",
@@ -159,42 +173,33 @@
           "quote": "2027年8月6日(五)至2027年9月5日(日)"
         }
       ]
-    },
-    {
-      "kind": "other",
-      "label": "作品還件期間截止（暫定）",
-      "date": "2027-09-11",
-      "time": null,
-      "original": "2027年9月9日(四)至2027年9月11日(六)",
-      "basis": "quote",
-      "evidence": [
-        {
-          "url": "https://www.ceramics.ntpc.gov.tw/xmdoc/cont?xsmsid=0J148497613881029302&sid=0P315388029599408533",
-          "quote": "一、 還件期間2027年9月9日(四)至2027年9月11日(六)9:30~12:00、13:30~16:30，中午時間不受理送件。"
-        }
-      ]
     }
   ],
   "deliverables": [
     {
-      "stage": "報名及初審",
-      "what": "報名表、家長簽署的切結書暨授權同意書，及作品影像（立體雕塑類至少 3 張，平面彩繪類為圓盤圖稿 1 張）",
+      "stage": "初審（立體雕塑類）",
+      "what": "報名表、參賽切結書暨授權同意書，及已燒製作品的影像至少 3 張（含正面全貌，jpg）",
+      "how": "online"
+    },
+    {
+      "stage": "初審（平面彩繪類）",
+      "what": "報名表、參賽切結書暨授權同意書，及在官網圓盤底稿上手繪的圖稿影像 1 張（jpg）",
       "how": "online"
     },
     {
       "stage": "複審（立體雕塑類）",
-      "what": "已燒製完成的陶瓷實體作品，單邊不超過 40 公分，親自送件或貨運寄達",
+      "what": "實體陶瓷作品（陶瓷占 50% 以上，單邊不超過 40 公分），親自送件或貨運寄達",
       "how": "mail"
     },
     {
       "stage": "複審（平面彩繪類）",
-      "what": "攜原稿圖到館，在館方提供的 10 吋素燒圓盤上現場釉下彩繪後繳交",
+      "what": "攜帶原稿圖到館，在館方提供的 10 吋素燒圓盤上進行釉下彩彩繪",
       "how": "onsite"
     }
   ],
   "attendance": {
     "value": "finalists",
-    "where": "新北市立鶯歌陶瓷博物館（平面彩繪類通過初審者）",
+    "where": "新北市立鶯歌陶瓷博物館",
     "basis": "quote",
     "evidence": [
       {
@@ -213,15 +218,15 @@
     "basis": "absent",
     "evidence": [
       {
-        "url": "https://www.ceramics.ntpc.gov.tw/xmdoc/cont?xsmsid=0J148497613881029302&sid=0P315388029599408533"
+        "url": "https://www.ceramics.ntpc.gov.tw/files/file_pool/1/0Q310433528415697143/2027%E5%85%A8%E5%9C%8B%E5%85%92%E5%B0%91%E9%99%B6%E8%97%9D%E7%8D%8E%E5%BE%B5%E4%BB%B6%E7%B0%A1%E7%AB%A0.pdf"
       },
       {
-        "url": "https://www.ceramics.ntpc.gov.tw/files/file_pool/1/0Q310433528415697143/2027%E5%85%A8%E5%9C%8B%E5%85%92%E5%B0%91%E9%99%B6%E8%97%9D%E7%8D%8E%E5%BE%B5%E4%BB%B6%E7%B0%A1%E7%AB%A0.pdf"
+        "url": "https://www.ceramics.ntpc.gov.tw/xmdoc/cont?xsmsid=0J148497613881029302&sid=0P315388029599408533"
       }
     ]
   },
   "prizes": {
-    "text": "立體雕塑類、平面彩繪類每組：金獎 1 名，獎狀及圖書禮券 2,000 元；銀獎 2 名，獎狀及圖書禮券各 1,500 元；銅獎 3 名，獎狀及圖書禮券各 1,000 元；優選若干名，獎狀及圖書禮券各 800 元。名額可由評審委員視件數與作品狀況調整。完成報名交件者可獲參賽證明。",
+    "text": "立體雕塑類、平面彩繪類各組：金獎 1 名，獎狀、圖書禮券 2,000 元；銀獎 2 名，獎狀、圖書禮券 1,500 元；銅獎 3 名，獎狀、圖書禮券 1,000 元；優選若干名，獎狀、圖書禮券 800 元；名額可由評審委員視參賽件數與作品狀況調整。",
     "basis": "quote",
     "evidence": [
       {
@@ -243,10 +248,6 @@
       {
         "url": "https://www.ceramics.ntpc.gov.tw/xmdoc/cont?xsmsid=0J148497613881029302&sid=0P315388029599408533",
         "quote": "5. 每組獎項及優選之名額，可由評審委員視參賽件數與作品狀況斟酌調整。"
-      },
-      {
-        "url": "https://www.ceramics.ntpc.gov.tw/files/file_pool/1/0Q310433702773778160/2027%E5%85%A8%E5%9C%8B%E5%85%92%E5%B0%91%E9%99%B6%E8%97%9D%E7%8D%8E%E5%80%8B%E4%BA%BA%E8%B3%87%E6%96%99%E5%A0%B1%E5%90%8D%E8%A1%A8.docx",
-        "quote": "本次參賽之學生完成報名交件者，可獲參賽證明"
       }
     ]
   },
@@ -255,13 +256,10 @@
     "basis": "absent",
     "evidence": [
       {
-        "url": "https://www.ceramics.ntpc.gov.tw/xmdoc/cont?xsmsid=0J148497613881029302&sid=0P315388029599408533"
-      },
-      {
         "url": "https://www.ceramics.ntpc.gov.tw/files/file_pool/1/0Q310433528415697143/2027%E5%85%A8%E5%9C%8B%E5%85%92%E5%B0%91%E9%99%B6%E8%97%9D%E7%8D%8E%E5%BE%B5%E4%BB%B6%E7%B0%A1%E7%AB%A0.pdf"
       },
       {
-        "url": "https://www.ceramics.ntpc.gov.tw/files/file_pool/1/0Q310433704674243287/%E5%BE%B5%E4%BB%B6%E5%A0%B1%E5%90%8D%E8%A3%9C%E5%85%85%E8%A6%8F%E5%AE%9A%E6%9A%A8%E5%80%8B%E4%BA%BA%E8%B3%87%E6%96%99%E8%88%87%E8%91%97%E4%BD%9C%E6%AC%8A%E6%8E%88%E6%AC%8A%E5%90%8C%E6%84%8F%E6%9B%B8.pdf"
+        "url": "https://www.ceramics.ntpc.gov.tw/xmdoc/cont?xsmsid=0J148497613881029302&sid=0P315388029599408533"
       }
     ]
   },
@@ -269,35 +267,35 @@
     "official": "https://www.ceramics.ntpc.gov.tw/xmdoc/cont?xsmsid=0J148497613881029302&sid=0P315388029599408533",
     "rules": [
       {
-        "title": "徵件簡章（PDF）",
+        "title": "2027全國兒少陶藝獎徵件簡章（PDF）",
         "url": "https://www.ceramics.ntpc.gov.tw/files/file_pool/1/0Q310433528415697143/2027%E5%85%A8%E5%9C%8B%E5%85%92%E5%B0%91%E9%99%B6%E8%97%9D%E7%8D%8E%E5%BE%B5%E4%BB%B6%E7%B0%A1%E7%AB%A0.pdf"
-      },
-      {
-        "title": "個人資料報名表（PDF）",
-        "url": "https://www.ceramics.ntpc.gov.tw/files/file_pool/1/0Q310433702217647287/2027%E5%85%A8%E5%9C%8B%E5%85%92%E5%B0%91%E9%99%B6%E8%97%9D%E7%8D%8E%E5%80%8B%E4%BA%BA%E8%B3%87%E6%96%99%E5%A0%B1%E5%90%8D%E8%A1%A8.pdf"
-      },
-      {
-        "title": "平面彩繪類初審圖稿（PDF）",
-        "url": "https://www.ceramics.ntpc.gov.tw/files/file_pool/1/0Q310433702139899132/2027%E5%85%A8%E5%9C%8B%E5%85%92%E5%B0%91%E9%99%B6%E8%97%9D%E7%8D%8E%E5%88%9D%E5%AF%A9%E5%9C%96%E7%A8%BF.pdf"
       },
       {
         "title": "徵件報名補充規定暨個人資料與著作權授權同意書（PDF）",
         "url": "https://www.ceramics.ntpc.gov.tw/files/file_pool/1/0Q310433704674243287/%E5%BE%B5%E4%BB%B6%E5%A0%B1%E5%90%8D%E8%A3%9C%E5%85%85%E8%A6%8F%E5%AE%9A%E6%9A%A8%E5%80%8B%E4%BA%BA%E8%B3%87%E6%96%99%E8%88%87%E8%91%97%E4%BD%9C%E6%AC%8A%E6%8E%88%E6%AC%8A%E5%90%8C%E6%84%8F%E6%9B%B8.pdf"
+      },
+      {
+        "title": "個人資料報名表（PDF）",
+        "url": "https://www.ceramics.ntpc.gov.tw/files/file_pool/1/0Q310433702217647287/2027%E5%85%A8%E5%9C%8B%E5%85%92%E5%B0%91%E9%99%B6%E8%97%9D%E7%8D%8E%E5%80%8B%E4%BA%BA%E8%B3%87%E6%96%99%E5%A0%B1%E5%90%8D%E8%A1%A8.pdf"
       }
     ],
     "registration": null
   },
   "found_via": [
     {
+      "name": "www.ceramics.ntpc.gov.tw",
+      "url": "https://www.ceramics.ntpc.gov.tw/files/file_pool/1/0Q310433528415697143/2027%E5%85%A8%E5%9C%8B%E5%85%92%E5%B0%91%E9%99%B6%E8%97%9D%E7%8D%8E%E5%BE%B5%E4%BB%B6%E7%B0%A1%E7%AB%A0.pdf"
+    },
+    {
       "name": "獎金獵人 競賽平台",
       "url": "https://bhuntr.com/tw/competitions/04s9i5c5vvdremmb0f"
     }
   ],
   "verification": {
-    "last_verified": "2026-12-18",
+    "last_verified": "2026-12-21",
     "method": "dual",
     "unread": [
-      "2027全國兒少陶藝獎團體資料報名表（xlsx、ods）"
+      "2027全國兒少陶藝獎團體資料報名表.xlsx"
     ],
     "note": null,
     "readers": [
@@ -306,5 +304,5 @@
     ]
   },
   "first_seen": "2026-12-18",
-  "updated": "2026-12-18"
+  "updated": "2026-12-21"
 }

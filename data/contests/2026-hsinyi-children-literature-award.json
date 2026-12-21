@@ -1,13 +1,17 @@
 {
   "schema": 1,
   "id": "2026-hsinyi-children-literature-award",
-  "title": "信誼幼兒文學獎",
+  "title": "第39屆信誼幼兒文學獎",
   "edition": "第 39 屆",
-  "summary": "個人或團體以華文創作適合幼兒的圖畫書，或適合 5～10 歲兒童閱讀的兒童文學作品參賽。",
+  "summary": "個人或團體以華文創作適合 8 歲以下幼兒的圖畫書，或適合 5～10 歲兒童的兒童文學作品參賽。",
   "organizers": [
     {
       "name": "信誼基金會",
       "role": "主辦"
+    },
+    {
+      "name": "信誼幼兒文學獎籌備委員會",
+      "role": "協辦"
     }
   ],
   "categories": [
@@ -36,7 +40,11 @@
     "evidence": [
       {
         "url": "https://bhuntr.com/tw/competitions/fjgoynhxiyj6a2fp3d",
-        "quote": "身分限制\n不限"
+        "quote": "全場資格・身分不限"
+      },
+      {
+        "url": "https://bhuntr.com/tw/competitions/fjgoynhxiyj6a2fp3d",
+        "quote": "全場資格・國籍不限"
       },
       {
         "url": "https://childrenliteratureaward.hsin-yi.org.tw/Download/39屆信誼幼兒文學獎徵獎辦法.pdf",
@@ -51,19 +59,15 @@
   "dates": [
     {
       "kind": "submission_deadline",
-      "label": "線上報名及作品收件截止",
+      "label": "報名及作品收件截止",
       "date": "2026-12-15",
-      "time": "23:59",
-      "original": "2026年12月1日至12月15日",
+      "time": null,
+      "original": "收件日期：2026年12月1日至12月15日",
       "basis": "quote",
       "evidence": [
         {
           "url": "https://childrenliteratureaward.hsin-yi.org.tw/Download/39屆信誼幼兒文學獎徵獎辦法.pdf",
           "quote": "1.收件日期：2026年12月1日至12月15日。"
-        },
-        {
-          "url": "https://bhuntr.com/tw/competitions/fjgoynhxiyj6a2fp3d",
-          "quote": "2026-12-01 00:00 至 2026-12-15 23:59"
         }
       ]
     },
@@ -99,17 +103,22 @@
   "deliverables": [
     {
       "stage": "報名",
-      "what": "於信誼幼兒文學獎官網線上填寫報名資料；兒童文學組同時上傳作品檔案（Word 或 PDF）",
+      "what": "於官網填寫線上報名資料",
       "how": "online"
     },
     {
-      "stage": "幼兒圖畫書組收件",
-      "what": "彩印樣書 1 本，附原畫（手繪）或原始圖檔檔案（電腦繪圖），以掛號郵寄或親送",
+      "stage": "幼兒圖畫書組",
+      "what": "彩印樣書 1 本及原畫（手繪作品）或原始圖檔檔案（電腦繪圖作品），掛號郵寄或親送",
       "how": "mail"
     },
     {
-      "stage": "兒童文學組收件",
-      "what": "A4 列印稿一份，電腦打字、5000 字以上，以掛號郵寄或親送",
+      "stage": "兒童文學組",
+      "what": "作品檔案（Word 或 PDF，5000 字以上，電腦打字橫式書寫）",
+      "how": "online"
+    },
+    {
+      "stage": "兒童文學組",
+      "what": "A4 列印稿一份，掛號郵寄或親送",
       "how": "mail"
     }
   ],
@@ -140,7 +149,7 @@
     ]
   },
   "prizes": {
-    "text": "幼兒圖畫書組、兒童文學組各設首獎一名，獎金二十萬元、獎牌乙座；佳作一名，獎金五萬元、獎牌乙座。作品未達水準得從缺。",
+    "text": "幼兒圖畫書組與兒童文學組各取首獎一名，獎金二十萬元、獎牌乙座；佳作一名，獎金五萬元、獎牌乙座。作品未達水準時得從缺。",
     "basis": "quote",
     "evidence": [
       {
@@ -175,9 +184,13 @@
         "url": "https://childrenliteratureaward.hsin-yi.org.tw/Download/39屆信誼幼兒文學獎徵獎辦法.pdf"
       }
     ],
-    "registration": null
+    "registration": "https://childrenliteratureaward.hsin-yi.org.tw/"
   },
   "found_via": [
+    {
+      "name": "childrenliteratureaward.hsin-yi.org.tw",
+      "url": "https://childrenliteratureaward.hsin-yi.org.tw/Download/39屆信誼幼兒文學獎徵獎辦法.pdf"
+    },
     {
       "name": "childrenliteratureaward.hsin-yi.org.tw",
       "url": "https://childrenliteratureaward.hsin-yi.org.tw/"
@@ -187,8 +200,9 @@
       "url": "https://bhuntr.com/tw/competitions/fjgoynhxiyj6a2fp3d"
     }
   ],
+  "conflict": "BHUNTR 刊登頁（刊登者信誼基金會）的摘要列主辦單位為信誼基金會、協辦／執行為信誼幼兒文學獎籌備委員會，同頁「聯絡方式」卻寫主辦單位為信誼幼兒文學獎籌備委員會。",
   "verification": {
-    "last_verified": "2026-12-18",
+    "last_verified": "2026-12-21",
     "method": "single",
     "unread": [],
     "note": null,
@@ -197,5 +211,5 @@
     ]
   },
   "first_seen": "2026-11-20",
-  "updated": "2026-12-18"
+  "updated": "2026-12-21"
 }

@@ -3,7 +3,7 @@
   "id": "2027-danjiang-bridge-photo-painting",
   "title": "淡江大橋通車系列攝影暨繪畫比賽",
   "edition": "2026",
-  "summary": "不限年齡與國籍皆可免費參加，攝影組線上傳照、繪畫組郵寄或親送四開紙本原稿，皆須附報名表。",
+  "summary": "國內外人士以淡江大橋為主題創作，繳交攝影作品或繪畫作品參賽。",
   "organizers": [
     {
       "name": "交通部公路局北區公路新建工程分局",
@@ -33,57 +33,65 @@
       "全國"
     ],
     "nomination": "none",
-    "team_min": 1,
-    "team_max": 1,
-    "teacher": "none",
+    "team_min": null,
+    "team_max": null,
+    "teacher": "unknown",
     "basis": "quote",
     "evidence": [
       {
         "url": "https://contest.bhuntr.com/tw/ozumm66vptkqd53lw7",
-        "quote": "★【攝影比賽】無年齡限制，凡愛好攝影之國內外人士皆可免費參加。★【繪畫比賽】兒童組（12歲含以下）、青年組（13-18歲）、社會組（19歲含以上），不限國籍皆可免費參加。"
+        "quote": "★【攝影比賽】無年齡限制，凡愛好攝影之國內外人士皆可免費參加。"
       },
       {
         "url": "https://contest.bhuntr.com/tw/ozumm66vptkqd53lw7",
-        "quote": "▪每位參賽者於每場次可投稿最多1件作品，請自行擇優上傳。"
+        "quote": "★【繪畫比賽】兒童組（12歲含以下）、青年組（13-18歲）、社會組（19歲含以上），不限國籍皆可免費參加。"
       },
       {
         "url": "https://contest.bhuntr.com/tw/ozumm66vptkqd53lw7",
-        "quote": "（5）每人限參加一件 （入選之重複參賽者，由主辦單位擇優錄取）。"
+        "quote": "收件方式：作品以數位檔案上傳至比賽網站的作品上傳區，並附上報名表(含授權同意書)。"
       }
     ]
   },
   "dates": [
     {
       "kind": "submission_deadline",
-      "label": "攝影比賽第一階段徵件截止",
-      "date": "2026-03-31",
-      "time": null,
-      "original": "114年12月24日至115年03月31日",
-      "basis": "quote",
-      "evidence": [
-        {
-          "url": "https://contest.bhuntr.com/tw/ozumm66vptkqd53lw7",
-          "quote": "第一階段徵件時間：114年12月24日至115年03月31日"
-        }
-      ]
-    },
-    {
-      "kind": "submission_deadline",
       "label": "繪畫比賽徵件截止",
       "date": "2026-03-31",
-      "time": null,
-      "original": "114年12月24日至115年03月31日",
+      "time": "23:00",
+      "original": "徵件時間：114年12月24日至115年03月31日",
       "basis": "quote",
       "evidence": [
         {
           "url": "https://contest.bhuntr.com/tw/ozumm66vptkqd53lw7",
           "quote": "徵件時間：114年12月24日至115年03月31日"
+        },
+        {
+          "url": "https://bhuntr.com/tw/competitions/ozumm66vptkqd53lw7",
+          "quote": "2025-12-24 12:00:00 UTC+08:00 至\n 2026-03-31 23:00:00 UTC+08:00"
+        }
+      ]
+    },
+    {
+      "kind": "submission_deadline",
+      "label": "攝影比賽第一階段徵件截止",
+      "date": "2026-03-31",
+      "time": "23:59",
+      "original": "第一階段徵件時間：114年12月24日至115年03月31日",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://contest.bhuntr.com/tw/ozumm66vptkqd53lw7",
+          "quote": "第一階段徵件時間：114年12月24日至115年03月31日"
+        },
+        {
+          "url": "https://bhuntr.com/tw/competitions/ozumm66vptkqd53lw7",
+          "quote": "2025-12-24 00:00:00 UTC+08:00 至\n 2026-03-31 23:59:00 UTC+08:00"
         }
       ]
     },
     {
       "kind": "result_announcement",
-      "label": "攝影比賽第一階段與繪畫比賽公告獲獎名單",
+      "label": "攝影比賽第一階段與繪畫比賽得獎名單公布",
       "date": "2026-04-20",
       "time": null,
       "original": "115年4月20日",
@@ -91,7 +99,7 @@
       "evidence": [
         {
           "url": "https://contest.bhuntr.com/tw/ozumm66vptkqd53lw7",
-          "quote": "（1）攝影比賽第1場與繪畫比賽的得獎名單將於115年4月20日公布至本比賽活動官方網站。"
+          "quote": "攝影比賽第1場與繪畫比賽的得獎名單將於115年4月20日公布至本比賽活動官方網站。"
         }
       ]
     },
@@ -99,46 +107,45 @@
       "kind": "submission_deadline",
       "label": "攝影比賽第二階段徵件截止",
       "date": "2027-03-31",
-      "time": null,
-      "original": "115年04月01日至116年03月31日",
+      "time": "23:59",
+      "original": "第二階段徵件時間：115年04月01日至116年03月31日",
       "basis": "quote",
       "evidence": [
         {
           "url": "https://contest.bhuntr.com/tw/ozumm66vptkqd53lw7",
           "quote": "第二階段徵件時間：115年04月01日至116年03月31日"
+        },
+        {
+          "url": "https://bhuntr.com/tw/competitions/ozumm66vptkqd53lw7",
+          "quote": "2026-04-01 12:00:00 UTC+08:00 至\n 2027-03-31 23:59:00 UTC+08:00"
         }
       ]
     },
     {
       "kind": "result_announcement",
-      "label": "攝影比賽第二階段公告獲獎名單",
+      "label": "攝影比賽第二階段得獎名單公布",
       "date": "2027-04-20",
       "time": null,
-      "original": "116年04月20日",
+      "original": "116年4月20日",
       "basis": "quote",
       "evidence": [
         {
           "url": "https://contest.bhuntr.com/tw/ozumm66vptkqd53lw7",
-          "quote": "公告獲獎名單日期：116年04月20日"
+          "quote": "攝影第2場得獎名單則於116年4月20日公布。"
         }
       ]
     }
   ],
   "deliverables": [
     {
-      "stage": "攝影比賽",
-      "what": "1,600 萬像素以上、20MB 以下數位影像檔（JPEG、JPG 或 PGN）及報名表（含授權同意書）",
+      "stage": "攝影比賽（第一、第二階段各一場）",
+      "what": "每場 1 件數位照片（1,600 萬像素以上、20MB 以下 JPEG／JPG，附作品名稱與說明）及報名表（含授權同意書）",
       "how": "online"
     },
     {
-      "stage": "繪畫比賽（郵寄）",
-      "what": "四開紙本平面原始手稿（±10% 內，媒材不限）及報名表（含授權同意書）",
+      "stage": "繪畫比賽",
+      "what": "每人 1 件四開紙本平面原稿，附報名表（含授權同意書），掛號郵寄或親送執行單位",
       "how": "mail"
-    },
-    {
-      "stage": "繪畫比賽（親送）",
-      "what": "四開紙本平面原始手稿（±10% 內，媒材不限）及報名表（含授權同意書）",
-      "how": "onsite"
     }
   ],
   "attendance": {
@@ -161,21 +168,37 @@
     "evidence": [
       {
         "url": "https://contest.bhuntr.com/tw/ozumm66vptkqd53lw7",
-        "quote": "★【攝影比賽】無年齡限制，凡愛好攝影之國內外人士皆可免費參加。★【繪畫比賽】兒童組（12歲含以下）、青年組（13-18歲）、社會組（19歲含以上），不限國籍皆可免費參加。"
+        "quote": "凡愛好攝影之國內外人士皆可免費參加。"
+      },
+      {
+        "url": "https://contest.bhuntr.com/tw/ozumm66vptkqd53lw7",
+        "quote": "不限國籍皆可免費參加。"
       }
     ]
   },
   "prizes": {
-    "text": "攝影組：金獎 1 名 20,000 元、銀獎 1 名 15,000 元、銅獎 1 名 10,000 元、優獎 10 名各 5,000 元、佳作 10 名各 3,000 元。繪畫組：金獎 1 名 10,000 元、銀獎 1 名 8,000 元、銅獎 1 名 6,000 元、佳作 10 名各 3,000 元。各獎項均附獎狀 1 張。",
+    "text": "攝影組：金獎 1 名 20,000 元、銀獎 1 名 15,000 元、銅獎 1 名 10,000 元、優獎 10 名各 5,000 元、佳作 10 名各 3,000 元。繪畫組：金獎 1 名 10,000 元、銀獎 1 名 8,000 元、銅獎 1 名 6,000 元、佳作 10 名各 3,000 元。皆附獎狀 1 張。",
     "basis": "quote",
     "evidence": [
       {
-        "url": "https://contest.bhuntr.com/tw/ozumm66vptkqd53lw7",
-        "quote": "攝影組（1）金獎：1名，獎金新臺幣 20,000\n元，獎狀 1\n張。（2）銀獎：1名，獎金新臺幣 15,000\n元，獎狀 1\n張。（3）銅獎：1名，獎金新臺幣 10,000\n元，獎狀 1\n張。"
+        "url": "https://bhuntr.com/tw/competitions/ozumm66vptkqd53lw7",
+        "quote": "（1）金獎：1名，獎金新臺幣 20,000 元，獎狀 1 張。"
       },
       {
-        "url": "https://contest.bhuntr.com/tw/ozumm66vptkqd53lw7",
-        "quote": "繪畫組（1）金獎：1名，獎金新台幣 10,000\n元，獎狀 1\n張。（2）銀獎：1名，獎金新台幣 8,000\n元，獎狀 1\n張。（3）銅獎：1名，獎金新台幣 6,000\n元，獎狀 1\n張。"
+        "url": "https://bhuntr.com/tw/competitions/ozumm66vptkqd53lw7",
+        "quote": "（4）優獎：10名，獎金新臺幣 5,000 元，獎狀 1 張。"
+      },
+      {
+        "url": "https://bhuntr.com/tw/competitions/ozumm66vptkqd53lw7",
+        "quote": "（5）佳作：10名，獎金新臺幣 3,000 元，獎狀 1 張。"
+      },
+      {
+        "url": "https://bhuntr.com/tw/competitions/ozumm66vptkqd53lw7",
+        "quote": "（1）金獎：1名，獎金新台幣 10,000 元，獎狀 1 張。"
+      },
+      {
+        "url": "https://bhuntr.com/tw/competitions/ozumm66vptkqd53lw7",
+        "quote": "（4）佳作：10名，獎金新台幣 3,000 元，獎狀 1 張。"
       }
     ]
   },
@@ -185,7 +208,7 @@
     "evidence": [
       {
         "url": "https://contest.bhuntr.com/tw/ozumm66vptkqd53lw7",
-        "quote": "▪禁止以 AI 生成、電腦合成、翻拍、格放、疊片、裱框 等方式製作或修改影像。"
+        "quote": "禁止以 AI 生成、電腦合成、翻拍、格放、疊片、裱框 等方式製作或修改影像。"
       },
       {
         "url": "https://contest.bhuntr.com/tw/ozumm66vptkqd53lw7",
@@ -194,28 +217,34 @@
     ]
   },
   "links": {
-    "official": "https://contest.bhuntr.com/tw/ozumm66vptkqd53lw7",
+    "official": "https://contest.bhuntr.com/tw/ozumm66vptkqd53lw7/",
     "rules": [],
     "registration": "https://contest.bhuntr.com/tw/ozumm66vptkqd53lw7/entry/185461/185724/"
   },
   "found_via": [
+    {
+      "name": "contest.bhuntr.com",
+      "url": "https://contest.bhuntr.com/tw/ozumm66vptkqd53lw7"
+    },
     {
       "name": "獎金獵人刊登頁",
       "url": "https://bhuntr.com/tw/competitions/ozumm66vptkqd53lw7"
     }
   ],
   "verification": {
-    "last_verified": "2026-12-17",
+    "last_verified": "2026-12-21",
     "method": "dual",
-    "unread": [],
+    "unread": [
+      "報名表（含授權同意書）"
+    ],
     "note": null,
     "readers": [
-      "gemini-4-hydrogen-medium",
+      "claude-opus-5-5",
       "claude-opus-5-5"
     ]
   },
   "first_seen": "2026-11-20",
-  "updated": "2026-11-20",
+  "updated": "2026-12-21",
   "level": "verified",
   "url": "https://yuanaruru.com/tw-hs-contests/contests/2027-danjiang-bridge-photo-painting/",
   "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2027-danjiang-bridge-photo-painting.md"

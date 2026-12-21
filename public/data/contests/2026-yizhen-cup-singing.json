@@ -3,7 +3,7 @@
   "id": "2026-yizhen-cup-singing",
   "title": "2027年第二屆乙臻盃歌唱比賽",
   "edition": "第二屆",
-  "summary": "不限年齡者分一般、兒童、長青、對唱四組，到現場演唱歌曲，由評審評分。",
+  "summary": "不限年齡的愛唱歌者分一般、兒童、長青、對唱四組演唱歌曲，由現場評審評分。",
   "organizers": [
     {
       "name": "心心唱片有限公司",
@@ -30,7 +30,7 @@
     "nomination": "none",
     "team_min": 1,
     "team_max": 2,
-    "teacher": "unknown",
+    "teacher": "none",
     "basis": "quote",
     "evidence": [
       {
@@ -39,11 +39,11 @@
       },
       {
         "url": "https://bhuntr.com/tw/competitions/a0860kazp2osw5el3p",
-        "quote": "一般組 不限男女、年齡 80 名 依第十條辦法 08:30 報到，09:00 開始"
+        "quote": "分為一般組、兒童組、長青組、對唱組四組"
       },
       {
         "url": "https://bhuntr.com/tw/competitions/a0860kazp2osw5el3p",
-        "quote": "對唱組 限 10 組（兩人一組）"
+        "quote": "限 10 組（兩人一組）"
       }
     ]
   },
@@ -53,18 +53,18 @@
       "label": "報名截止",
       "date": "2026-12-25",
       "time": null,
-      "original": "115 年 12 月 25 日 24:00 止",
+      "original": "115 年 12 月 25 日 24:00",
       "basis": "quote",
       "evidence": [
         {
           "url": "https://bhuntr.com/tw/competitions/a0860kazp2osw5el3p",
-          "quote": "報名期間 自公告日起至 115 年 12 月 25 日 24:00 止 截止後不再受理"
+          "quote": "自公告日起至 115 年 12 月 25 日 24:00 止"
         }
       ]
     },
     {
       "kind": "final_event",
-      "label": "比賽（初賽與決賽）及頒獎典禮",
+      "label": "比賽（初賽、決賽）及頒獎典禮",
       "date": "2027-01-02",
       "time": null,
       "original": "116 年 1 月 2 日（星期六）",
@@ -72,7 +72,7 @@
       "evidence": [
         {
           "url": "https://bhuntr.com/tw/competitions/a0860kazp2osw5el3p",
-          "quote": "比賽日期 116 年 1 月 2 日（星期六） 各組報到時間依組別規定"
+          "quote": "116 年 1 月 2 日（星期六）"
         }
       ]
     },
@@ -86,7 +86,7 @@
       "evidence": [
         {
           "url": "https://bhuntr.com/tw/competitions/a0860kazp2osw5el3p",
-          "quote": "得獎公布時間\n2027-01-02 00:00"
+          "quote": "得獎公布時間\n 2027-01-02 00:00:00 UTC+08:00"
         }
       ]
     }
@@ -94,12 +94,12 @@
   "deliverables": [
     {
       "stage": "初賽",
-      "what": "演唱自選曲一段（弘音、音圓）",
+      "what": "現場演唱自選曲一段（弘音、音圓）",
       "how": "onsite"
     },
     {
       "stage": "決賽",
-      "what": "演唱指定的趙乙臻歌曲（無情的雨、思念風中飛等 8 首）",
+      "what": "現場演唱指定趙乙臻歌曲（無情的雨、思念風中飛等 8 首擇一）",
       "how": "onsite"
     }
   ],
@@ -114,7 +114,7 @@
       },
       {
         "url": "https://bhuntr.com/tw/competitions/a0860kazp2osw5el3p",
-        "quote": "參賽說明：現場抽籤決定比賽順序，第一位參賽者可試唱一段；若唱名 3 次未到，排最後比賽，但得扣總分 2 分。"
+        "quote": "參賽說明：現場抽籤決定比賽順序，第一位參賽者可試唱一段"
       }
     ]
   },
@@ -130,7 +130,7 @@
     ]
   },
   "prizes": {
-    "text": "一般組第 1 名 8,000 元、第 2 名 4,000 元、第 3 名 2,000 元、第 4 名 1,000 元（2 位）、第 5 名 500 元（5 位）、第 6 名 300 元（10 位），皆附獎盃；兒童組（10 歲以下）與長青組（80 歲以上）冠軍 1,000 元、亞軍 500 元；對唱組冠軍 4,000 元、亞軍 3,000 元、季軍 2,000 元；參賽者人人有獎。",
+    "text": "一般組：第 1 名 8,000 元、第 2 名 4,000 元、第 3 名 2,000 元、第 4 名 1,000 元（2 位）、第 5 名 500 元（5 位）、第 6 名 300 元（10 位），皆附獎盃；兒童組、長青組：冠軍 1,000 元、亞軍 500 元；對唱組：冠軍 4,000 元、亞軍 3,000 元、季軍 2,000 元。參賽者人人有獎。",
     "basis": "quote",
     "evidence": [
       {
@@ -143,15 +143,11 @@
       },
       {
         "url": "https://bhuntr.com/tw/competitions/a0860kazp2osw5el3p",
-        "quote": "兒童組 10 歲以下 10 名 冠軍 1,000 元、亞軍 500 元 11:30 報到"
+        "quote": "冠軍 1,000 元、亞軍 500 元"
       },
       {
         "url": "https://bhuntr.com/tw/competitions/a0860kazp2osw5el3p",
-        "quote": "長青組 80 歲以上 10 名 冠軍 1,000 元、亞軍 500 元 11:30 報到"
-      },
-      {
-        "url": "https://bhuntr.com/tw/competitions/a0860kazp2osw5el3p",
-        "quote": "對唱組 限 10 組（兩人一組） 10 組 冠軍 4,000 元、亞軍 3,000 元、季軍 2,000 元 11:30 報到"
+        "quote": "冠軍 4,000 元、亞軍 3,000 元、季軍 2,000 元"
       },
       {
         "url": "https://bhuntr.com/tw/competitions/a0860kazp2osw5el3p",
@@ -160,7 +156,7 @@
     ]
   },
   "ai_policy": {
-    "value": "unknown",
+    "value": "not_mentioned",
     "basis": "absent",
     "evidence": [
       {
@@ -180,10 +176,10 @@
     }
   ],
   "verification": {
-    "last_verified": "2026-12-18",
+    "last_verified": "2026-12-21",
     "method": "dual",
     "unread": [
-      "報名海報（含報名 QR code）"
+      "活動海報（QR code 報名）"
     ],
     "note": null,
     "readers": [
@@ -192,8 +188,8 @@
     ]
   },
   "first_seen": "2026-12-16",
-  "updated": "2026-12-18",
-  "conflict": "獎金獵人競賽頁的徵件期間寫至 2026-12-25 00:00，同頁活動時程寫報名至 115 年 12 月 25 日 24:00 止。",
+  "updated": "2026-12-21",
+  "conflict": "獎金獵人頁面上方的作品收件欄寫收件至 2026-12-25 00:00，同頁活動簡章寫報名至 115 年 12 月 25 日 24:00 止。",
   "level": "verified",
   "url": "https://yuanaruru.com/tw-hs-contests/contests/2026-yizhen-cup-singing/",
   "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2026-yizhen-cup-singing.md"

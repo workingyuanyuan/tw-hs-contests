@@ -3,7 +3,7 @@
   "id": "2027-hakka-choir",
   "title": "2027客家合唱比賽",
   "edition": "2027",
-  "summary": "16 至 60 人的合唱團以客家歌曲參賽，演唱指定曲與自選曲各一首。",
+  "summary": "合唱團分一般合唱類各年齡組與傳統山歌合唱類，現場演唱客家歌曲競賽。",
   "organizers": [
     {
       "name": "客家委員會",
@@ -15,7 +15,8 @@
     }
   ],
   "categories": [
-    "音樂"
+    "音樂",
+    "表演藝術"
   ],
   "eligibility": {
     "levels": [
@@ -26,7 +27,7 @@
       "大專",
       "社會人士"
     ],
-    "division": "separate",
+    "division": "mixed",
     "regions": [
       "全國"
     ],
@@ -54,11 +55,15 @@
       },
       {
         "url": "https://www.bigsong.com.tw/Hakkachoir",
+        "quote": "(二) 傳統山歌合唱類（Hakka Folk Songs Chorus） \n年齡不限"
+      },
+      {
+        "url": "https://www.bigsong.com.tw/Hakkachoir",
         "quote": "一、一般合唱類、傳統山歌合唱類每隊可設指揮1人及伴奏若干人，無伴奏亦可，各隊人數（不含指揮、伴奏）至少16人，至多不超過60人，並得增報4人為候補團員。"
       },
       {
         "url": "https://www.bigsong.com.tw/Hakkachoir",
-        "quote": "比賽一律採網路報名，並以郵寄方式繳交書面資料，供主辦單位審查"
+        "quote": "比賽一律採網路報名，並於 116年4月21日（星期二）止前以郵寄方式繳交書面資料，供主辦單位審查"
       }
     ]
   },
@@ -68,7 +73,7 @@
       "label": "線上報名截止",
       "date": "2027-04-16",
       "time": "23:59",
-      "original": "116年4月16日（星期一）23時59分",
+      "original": "即日起至116年4月16日（星期一）23時59分止",
       "basis": "quote",
       "evidence": [
         {
@@ -83,10 +88,10 @@
     },
     {
       "kind": "submission_deadline",
-      "label": "書面報名資料郵寄截止",
+      "label": "郵寄書面資料截止",
       "date": "2027-04-21",
       "time": null,
-      "original": "116年4月21日（星期二）",
+      "original": "116年4月21日（星期二）止前",
       "basis": "quote",
       "evidence": [
         {
@@ -97,7 +102,7 @@
     },
     {
       "kind": "other",
-      "label": "出場次序抽籤結果上網公告",
+      "label": "錄影抽籤排定出場次序並上網公告",
       "date": "2027-05-10",
       "time": null,
       "original": "116年5月10日(星期一)前",
@@ -111,33 +116,15 @@
     },
     {
       "kind": "final_event",
-      "label": "一般合唱類、傳統山歌合唱類比賽暨頒獎典禮（首日）",
+      "label": "一般合唱類、傳統山歌合唱類比賽暨頒獎典禮（5月22日至23日）",
       "date": "2027-05-22",
       "time": null,
-      "original": "116年5月22日（星期六）",
+      "original": "116年5月22日（星期六）至23日（星期日）",
       "basis": "quote",
       "evidence": [
         {
           "url": "https://www.bigsong.com.tw/Hakkachoir",
           "quote": "116年5月22日（星期六）至23日（星期日）"
-        }
-      ]
-    },
-    {
-      "kind": "final_event",
-      "label": "一般合唱類、傳統山歌合唱類比賽暨頒獎典禮（次日）",
-      "date": "2027-05-23",
-      "time": null,
-      "original": "5月23日（星期日）",
-      "basis": "quote",
-      "evidence": [
-        {
-          "url": "https://www.bigsong.com.tw/Hakkachoir",
-          "quote": "116年5月22日（星期六）至23日（星期日）"
-        },
-        {
-          "url": "https://www.jhsh.ntpc.edu.tw/p/406-1000-21395,r51.php?Lang=zh-tw",
-          "quote": "訂於116年5月22日（星期六）至5月23日（星期日）假苗栗縣苗北藝文中心演藝廳辦理「2027客家合唱比賽」"
         }
       ]
     }
@@ -145,22 +132,22 @@
   "deliverables": [
     {
       "stage": "報名",
-      "what": "線上報名表，填指定曲、自選曲資料與指導老師名單",
+      "what": "線上報名表，填寫指定曲、自選曲完整資料及 115 年 5 月 23 日後所有指導老師名單",
       "how": "online"
     },
     {
       "stage": "報名",
-      "what": "報名切結書、參賽人員清冊、授權同意書與自選曲曲譜 7 份",
+      "what": "書面資料：報名切結書、參賽人員清冊、團體報名授權代表同意書、個人資料使用授權同意書、自選曲曲譜一式 7 份",
       "how": "mail"
     },
     {
       "stage": "報名",
-      "what": "參賽人員清冊 Word 檔、200 字內團隊簡介、團隊照片 5 張；宣傳影片可選",
+      "what": "電子檔：參賽人員清冊 Word 檔、團隊簡介（200 字以內）、團隊高解析度照片 5 張；團隊宣傳影片（最長 2 分鐘）非強制",
       "how": "online"
     },
     {
       "stage": "比賽",
-      "what": "背譜演唱，演出以 10 分鐘內為原則，不得使用電子擴音",
+      "what": "背譜演唱指定曲及自選曲各 1 首，演出以不超過 10 分鐘為原則",
       "how": "onsite"
     }
   ],
@@ -171,11 +158,11 @@
     "evidence": [
       {
         "url": "https://www.bigsong.com.tw/Hakkachoir",
-        "quote": "參賽團隊應於比賽大會司儀唱名時立即進入舞臺開始表演，若唱名3次未進場演唱者，視同棄權。"
+        "quote": "苗栗縣苗北藝文中心 演藝廳（苗栗縣竹南鎮公園路206號）"
       },
       {
         "url": "https://www.bigsong.com.tw/Hakkachoir",
-        "quote": "苗栗縣苗北藝文中心 演藝廳（苗栗縣竹南鎮公園路206號）"
+        "quote": "參賽團隊應於比賽大會司儀唱名時立即進入舞臺開始表演，若唱名3次未進場演唱者，視同棄權。"
       }
     ]
   },
@@ -186,14 +173,11 @@
     "evidence": [
       {
         "url": "https://www.bigsong.com.tw/Hakkachoir"
-      },
-      {
-        "url": "https://www.nknush.kh.edu.tw/wp-content/uploads/sites/129/2026/11/A09000000E_1150117947_senddoc1_Attach1.pdf"
       }
     ]
   },
   "prizes": {
-    "text": "各類（組）第一名 1 隊獎座、獎狀及獎金 10 萬元，第二名 6 萬元，第三名 4 萬元；佳作一般合唱類每組 3 隊、傳統山歌合唱類 1 隊，各獎狀及 2 萬元；特別獎若干名，各獎狀及 1 萬元（皆含稅）。一般合唱類兒少組、青少組前 3 名於 2028 年底前參加指標性國際合唱大賽完賽並唱客家歌曲，得申請最高 30 萬元補助。",
+    "text": "每類(組)第一名獎座、獎狀及獎金 10 萬元，第二名 6 萬元，第三名 4 萬元；佳作（一般合唱類每組 3 隊、傳統山歌合唱類 1 隊）獎狀及 2 萬元；特別獎若干名，獎狀及 1 萬元；獎金皆含稅。一般合唱類兒少組、青少組前 3 名於 2028 年底前以客家歌曲參加指標性國際合唱大賽完賽，可申請補助，上限 30 萬元。",
     "basis": "quote",
     "evidence": [
       {
@@ -214,7 +198,7 @@
       },
       {
         "url": "https://www.bigsong.com.tw/Hakkachoir",
-        "quote": "（評審得依現場表演情境酌情頒發）：若干名，獎勵不限個人或團隊，各頒給獎狀1幀，獎金新臺幣1萬元整(含稅)。"
+        "quote": "若干名，獎勵不限個人或團隊，各頒給獎狀1幀，獎金新臺幣1萬元整(含稅)。"
       },
       {
         "url": "https://www.bigsong.com.tw/Hakkachoir",
@@ -228,18 +212,24 @@
     "evidence": [
       {
         "url": "https://www.bigsong.com.tw/Hakkachoir"
-      },
-      {
-        "url": "https://www.nknush.kh.edu.tw/wp-content/uploads/sites/129/2026/11/A09000000E_1150117947_senddoc1_Attach1.pdf"
       }
     ]
   },
   "links": {
     "official": "https://www.bigsong.com.tw/Hakkachoir",
-    "rules": [],
+    "rules": [
+      {
+        "title": "指定曲列表及曲譜下載",
+        "url": "https://www.bigsong.com.tw/Hakkachoir_song"
+      }
+    ],
     "registration": "https://forms.gle/jy3uyFjGxmFdhBWK7"
   },
   "found_via": [
+    {
+      "name": "forms.gle",
+      "url": "https://forms.gle/jy3uyFjGxmFdhBWK7"
+    },
     {
       "name": "教育部國民及學前教育署 公文公告平台",
       "url": "https://www.k12ea.gov.tw/Tw/Annc/Detail?filter=AC097895-3399-4890-8891-FC005A77CCB3&id=be81dfe9-9d24-4c25-ab16-6d16edf9eb15"
@@ -270,11 +260,12 @@
     }
   ],
   "verification": {
-    "last_verified": "2026-12-18",
+    "last_verified": "2026-12-21",
     "method": "dual",
     "unread": [
-      "活動簡章",
-      "附件一指定曲列表"
+      "附件一 指定曲曲目",
+      "附件二至附件六 報名表件（報名切結書、參賽人員清冊、團體報名授權代表同意書、個人資料使用授權同意書、團隊簡介）",
+      "簡章（Google 雲端資料夾）"
     ],
     "note": null,
     "readers": [
@@ -283,6 +274,6 @@
     ]
   },
   "first_seen": "2026-11-24",
-  "updated": "2026-11-24",
-  "conflict": "活動網頁寫報名截止日 116年4月16日為星期一，客家委員會來函寫同日為星期五。"
+  "updated": "2026-12-21",
+  "conflict": "活動網頁寫報名截止為116年4月16日（星期一），客家委員會函寫116年4月16日(星期五)；兩者日期相同，所寫星期不同。"
 }

@@ -3,7 +3,7 @@
   "id": "2026-nttu-shacheng-literature",
   "title": "第28屆砂城文學獎╳「創世紀」全國青春詩獎",
   "edition": "第 28 屆",
-  "summary": "全國高中職生投稿小品文、圖文創作或新詩，臺東大學學生另可投各類文學、英文圖文與短片創作。",
+  "summary": "全國高中職與五專一至三年級學生投稿小品文、英文句圖文創作或新詩；臺東大學學生另有多種文類組別。",
   "organizers": [
     {
       "name": "教育部",
@@ -40,6 +40,7 @@
   ],
   "categories": [
     "語文與寫作",
+    "外語",
     "影音"
   ],
   "eligibility": {
@@ -69,11 +70,7 @@
       },
       {
         "url": "https://cdn.bountyhunter.co/file-presign/1eb0556b-c3b6-43db-ab3a-628ea5c896de.pdf?dl=%E5%9C%8B%E7%AB%8B%E8%87%BA%E6%9D%B1%E5%A4%A7%E5%AD%B8%E7%AC%AC28%E5%B1%86%E7%A0%82%E5%9F%8E%E6%96%87%E5%AD%B8%E7%8D%8E%E5%BE%B5%E6%96%87%E8%BE%A6%E6%B3%95.pdf",
-        "quote": "題材不拘，以中文書寫500 字以內的小品文。"
-      },
-      {
-        "url": "https://cdn.bountyhunter.co/file-presign/1eb0556b-c3b6-43db-ab3a-628ea5c896de.pdf?dl=%E5%9C%8B%E7%AB%8B%E8%87%BA%E6%9D%B1%E5%A4%A7%E5%AD%B8%E7%AC%AC28%E5%B1%86%E7%A0%82%E5%9F%8E%E6%96%87%E5%AD%B8%E7%8D%8E%E5%BE%B5%E6%96%87%E8%BE%A6%E6%B3%95.pdf",
-        "quote": "2.依照欲參加類別，透過GOOLGE 表單上傳稿件或影音。"
+        "quote": "依照欲參加類別，透過GOOLGE 表單上傳稿件或影音。"
       }
     ]
   },
@@ -82,13 +79,17 @@
       "kind": "submission_deadline",
       "label": "徵件截止",
       "date": "2026-12-31",
-      "time": null,
+      "time": "23:59",
       "original": "115 年即日起至115 年12 月31 日",
       "basis": "quote",
       "evidence": [
         {
           "url": "https://cdn.bountyhunter.co/file-presign/1eb0556b-c3b6-43db-ab3a-628ea5c896de.pdf?dl=%E5%9C%8B%E7%AB%8B%E8%87%BA%E6%9D%B1%E5%A4%A7%E5%AD%B8%E7%AC%AC28%E5%B1%86%E7%A0%82%E5%9F%8E%E6%96%87%E5%AD%B8%E7%8D%8E%E5%BE%B5%E6%96%87%E8%BE%A6%E6%B3%95.pdf",
           "quote": "115 年即日起至115 年12 月31 日"
+        },
+        {
+          "url": "https://bhuntr.com/tw/competitions/zyxk6647jm61k5lele",
+          "quote": "2026-12-31 23:59:00 UTC+08:00"
         }
       ]
     },
@@ -123,18 +124,33 @@
   ],
   "deliverables": [
     {
-      "stage": "全國高中職組",
-      "what": "報名表（Word 檔），以及 500 字以內中文小品文，或以一句英文自創句搭配自創圖畫或影像的圖文創作",
+      "stage": "全國高中職組・中文創作",
+      "what": "500 字以內小品文，題材不拘，A4 橫書 .docx，附報名表（Word 檔）",
+      "how": "online"
+    },
+    {
+      "stage": "全國高中職組・圖文創作",
+      "what": "一句英文自創句搭配自創圖畫或影像，附報名表（Word 檔）",
       "how": "online"
     },
     {
       "stage": "全國青春詩獎",
-      "what": "報名表（Word 檔）及 30 行以內新詩（.docx）",
+      "what": "新詩 30 行以內，題材不拘，A4 橫書 .docx，附報名表（Word 檔）",
       "how": "online"
     },
     {
-      "stage": "臺東大學組",
-      "what": "報名表（Word 檔），以及新詩、散文、小說、童話、古典詩、英文四格圖文作品，或 15 至 90 秒原創影片連結與 100 至 200 字作品說明",
+      "stage": "臺東大學組・中文創作",
+      "what": "新詩、散文、小說、童話或古典詩（各有行數或字數限制）",
+      "how": "online"
+    },
+    {
+      "stage": "臺東大學組・英文創作",
+      "what": "以臺東大學校園生活為題材的英文四格原創圖文，PDF 或 PNG 壓縮檔",
+      "how": "online"
+    },
+    {
+      "stage": "臺東大學組・原創數位影音",
+      "what": "15 至 90 秒短片連結，內嵌字幕，附 100 至 200 字作品說明",
       "how": "online"
     }
   ],
@@ -145,9 +161,6 @@
     "evidence": [
       {
         "url": "https://cdn.bountyhunter.co/file-presign/1eb0556b-c3b6-43db-ab3a-628ea5c896de.pdf?dl=%E5%9C%8B%E7%AB%8B%E8%87%BA%E6%9D%B1%E5%A4%A7%E5%AD%B8%E7%AC%AC28%E5%B1%86%E7%A0%82%E5%9F%8E%E6%96%87%E5%AD%B8%E7%8D%8E%E5%BE%B5%E6%96%87%E8%BE%A6%E6%B3%95.pdf"
-      },
-      {
-        "url": "https://bhuntr.com/tw/competitions/zyxk6647jm61k5lele"
       }
     ]
   },
@@ -158,14 +171,11 @@
     "evidence": [
       {
         "url": "https://cdn.bountyhunter.co/file-presign/1eb0556b-c3b6-43db-ab3a-628ea5c896de.pdf?dl=%E5%9C%8B%E7%AB%8B%E8%87%BA%E6%9D%B1%E5%A4%A7%E5%AD%B8%E7%AC%AC28%E5%B1%86%E7%A0%82%E5%9F%8E%E6%96%87%E5%AD%B8%E7%8D%8E%E5%BE%B5%E6%96%87%E8%BE%A6%E6%B3%95.pdf"
-      },
-      {
-        "url": "https://bhuntr.com/tw/competitions/zyxk6647jm61k5lele"
       }
     ]
   },
   "prizes": {
-    "text": "全國高中職組小品文、圖文創作各類優等 5 名，每名 2,000 元；全國青春詩獎優等 5 名，每名 2,000 元。臺東大學組新詩、散文、小說、童話、英文創作各類第一名 4,000 元、第二名 2,000 元、第三名 1,000 元；古典詩第一名 3,000 元、第二名 1,500 元、第三名 1,000 元，佳作 2 名各 500 元；原創數位影音優等 3 名，每名 2,000 元。",
+    "text": "全國高中職組小品文、圖文創作各優等 5 名，全國青春詩獎優等 5 名，每名 2,000 元。臺東大學組：新詩、散文、小說、童話、英文創作各取第一名 4,000 元、第二名 2,000 元、第三名 1,000 元；古典詩第一名 3,000 元、第二名 1,500 元、第三名 1,000 元，佳作 2 名各 500 元；原創數位影音優等 3 名，每名 2,000 元。投稿者均核發參賽證明。",
     "basis": "quote",
     "evidence": [
       {
@@ -174,11 +184,11 @@
       },
       {
         "url": "https://cdn.bountyhunter.co/file-presign/1eb0556b-c3b6-43db-ab3a-628ea5c896de.pdf?dl=%E5%9C%8B%E7%AB%8B%E8%87%BA%E6%9D%B1%E5%A4%A7%E5%AD%B8%E7%AC%AC28%E5%B1%86%E7%A0%82%E5%9F%8E%E6%96%87%E5%AD%B8%E7%8D%8E%E5%BE%B5%E6%96%87%E8%BE%A6%E6%B3%95.pdf",
-        "quote": "優等5 名。"
+        "quote": "每名 2,000 元"
       },
       {
         "url": "https://cdn.bountyhunter.co/file-presign/1eb0556b-c3b6-43db-ab3a-628ea5c896de.pdf?dl=%E5%9C%8B%E7%AB%8B%E8%87%BA%E6%9D%B1%E5%A4%A7%E5%AD%B8%E7%AC%AC28%E5%B1%86%E7%A0%82%E5%9F%8E%E6%96%87%E5%AD%B8%E7%8D%8E%E5%BE%B5%E6%96%87%E8%BE%A6%E6%B3%95.pdf",
-        "quote": "每名2000 元"
+        "quote": "全國青春詩獎 \n優等5 名。"
       },
       {
         "url": "https://cdn.bountyhunter.co/file-presign/1eb0556b-c3b6-43db-ab3a-628ea5c896de.pdf?dl=%E5%9C%8B%E7%AB%8B%E8%87%BA%E6%9D%B1%E5%A4%A7%E5%AD%B8%E7%AC%AC28%E5%B1%86%E7%A0%82%E5%9F%8E%E6%96%87%E5%AD%B8%E7%8D%8E%E5%BE%B5%E6%96%87%E8%BE%A6%E6%B3%95.pdf",
@@ -186,15 +196,15 @@
       },
       {
         "url": "https://cdn.bountyhunter.co/file-presign/1eb0556b-c3b6-43db-ab3a-628ea5c896de.pdf?dl=%E5%9C%8B%E7%AB%8B%E8%87%BA%E6%9D%B1%E5%A4%A7%E5%AD%B8%E7%AC%AC28%E5%B1%86%E7%A0%82%E5%9F%8E%E6%96%87%E5%AD%B8%E7%8D%8E%E5%BE%B5%E6%96%87%E8%BE%A6%E6%B3%95.pdf",
-        "quote": "第一名 3,000 元"
-      },
-      {
-        "url": "https://cdn.bountyhunter.co/file-presign/1eb0556b-c3b6-43db-ab3a-628ea5c896de.pdf?dl=%E5%9C%8B%E7%AB%8B%E8%87%BA%E6%9D%B1%E5%A4%A7%E5%AD%B8%E7%AC%AC28%E5%B1%86%E7%A0%82%E5%9F%8E%E6%96%87%E5%AD%B8%E7%8D%8E%E5%BE%B5%E6%96%87%E8%BE%A6%E6%B3%95.pdf",
         "quote": "佳作各 500 元"
       },
       {
-        "url": "https://cdn.bountyhunter.co/file-presign/1eb0556b-c3b6-43db-ab3a-628ea5c896de.pdf?dl=%E5%9C%8B%E7%AB%8B%E8%87%BA%E6%9D%B1%E5%A4%A7%E5%AD%B8%E7%AC%AC28%E5%B1%86%E7%A0%82%E5%9F%8E%E6%96%87%E5%AD%B8%E7%8D%8E%E5%BE%B5%E6%96%87%E8%BE%A6%E6%B3%95.pdf",
-        "quote": "優等3 名 。"
+        "url": "https://dlsh.tc.edu.tw/p/406-1068-654892,r2145.php",
+        "quote": "(三) 獎項及獎金：各類別優等5名，每名頒發獎金新臺幣2,000元整。"
+      },
+      {
+        "url": "https://dlsh.tc.edu.tw/p/406-1068-654892,r2145.php",
+        "quote": "凡投稿者均核發參賽證明"
       }
     ]
   },
@@ -204,9 +214,6 @@
     "evidence": [
       {
         "url": "https://cdn.bountyhunter.co/file-presign/1eb0556b-c3b6-43db-ab3a-628ea5c896de.pdf?dl=%E5%9C%8B%E7%AB%8B%E8%87%BA%E6%9D%B1%E5%A4%A7%E5%AD%B8%E7%AC%AC28%E5%B1%86%E7%A0%82%E5%9F%8E%E6%96%87%E5%AD%B8%E7%8D%8E%E5%BE%B5%E6%96%87%E8%BE%A6%E6%B3%95.pdf"
-      },
-      {
-        "url": "https://bhuntr.com/tw/competitions/zyxk6647jm61k5lele"
       }
     ]
   },
@@ -214,7 +221,7 @@
     "official": "https://2021claroc.wixsite.com/my-site-1/general-4",
     "rules": [
       {
-        "title": "國立臺東大學第28屆砂城文學獎徵文辦法（PDF）",
+        "title": "第28屆砂城文學獎徵文辦法（PDF）",
         "url": "https://cdn.bountyhunter.co/file-presign/1eb0556b-c3b6-43db-ab3a-628ea5c896de.pdf?dl=%E5%9C%8B%E7%AB%8B%E8%87%BA%E6%9D%B1%E5%A4%A7%E5%AD%B8%E7%AC%AC28%E5%B1%86%E7%A0%82%E5%9F%8E%E6%96%87%E5%AD%B8%E7%8D%8E%E5%BE%B5%E6%96%87%E8%BE%A6%E6%B3%95.pdf"
       }
     ],
@@ -222,17 +229,18 @@
   },
   "found_via": [
     {
+      "name": "2021claroc.wixsite.com",
+      "url": "https://2021claroc.wixsite.com/my-site-1/general-4"
+    },
+    {
       "name": "獎金獵人 競賽平台",
       "url": "https://bhuntr.com/tw/competitions/zyxk6647jm61k5lele"
     }
   ],
   "verification": {
-    "last_verified": "2026-12-18",
+    "last_verified": "2026-12-21",
     "method": "dual",
-    "unread": [
-      "中英文創作授權同意書",
-      "原創數位影音授權同意書"
-    ],
+    "unread": [],
     "note": null,
     "readers": [
       "claude-opus-5-5",
@@ -240,8 +248,8 @@
     ]
   },
   "first_seen": "2026-12-02",
-  "updated": "2026-12-18",
-  "conflict": "徵文辦法 PDF 列臺東大學華語文學系暨華語文學系學會為主辦單位、國立臺東大學為合辦單位；砂城文學獎網站報名表頁則列國立臺東大學為主辦單位、華語文學系暨華語文學系學會為合辦單位。",
+  "updated": "2026-12-21",
+  "conflict": "競賽網站頁面列主辦單位為國立臺東大學，徵文辦法列主辦單位為臺東大學華語文學系暨華語文學系學會、國立臺東大學為合辦單位。網站所附兩份著作授權同意書寫的是第二十七屆砂城文學獎。",
   "level": "verified",
   "url": "https://yuanaruru.com/tw-hs-contests/contests/2026-nttu-shacheng-literature/",
   "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2026-nttu-shacheng-literature.md"

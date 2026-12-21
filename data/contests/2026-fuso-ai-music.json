@@ -3,7 +3,7 @@
   "id": "2026-fuso-ai-music",
   "title": "FU音計畫 AI音樂創作募集",
   "edition": "2026",
-  "summary": "持中華民國身分證或合法居留證件者不限年齡，以 AI 創作歌詞含「FUSO」與「英雄」的歌曲。",
+  "summary": "不限年齡的民眾以 AI 音樂工具創作一首歌，靈感可取自工作日常、運輸文化或 FUSO 車款。",
   "organizers": [
     {
       "name": "台灣扶桑商車股份有限公司",
@@ -33,22 +33,22 @@
       "全國"
     ],
     "nomination": "none",
-    "team_min": null,
-    "team_max": null,
+    "team_min": 1,
+    "team_max": 1,
     "teacher": "unknown",
     "basis": "quote",
     "evidence": [
       {
         "url": "https://fusoaicampaign.com.tw/",
-        "quote": "1. 凡持有中華民國身分證或合法居留證件之自然人，均可報名參加本活動，不限年齡。"
+        "quote": "凡持有中華民國身分證或合法居留證件之自然人，均可報名參加本活動，不限年齡。"
       },
       {
         "url": "https://fusoaicampaign.com.tw/",
-        "quote": "不限年齡、全台民眾皆可報名"
+        "quote": "每位參賽者限投稿一件作品，並應提供長度介於 60秒 至 180 秒之完整音樂檔案；參賽者須以本人真實身分及聯絡資料報名，不得冒用、借用或偽造他人資料。"
       },
       {
         "url": "https://fusoaicampaign.com.tw/",
-        "quote": "2. 進入本活動網站，完整填寫報名資料，包括姓名、聯絡電話、電子郵件及主辦單位要求之其他必要資料。"
+        "quote": "投稿作品須為參賽者本人使用 AI 音樂工具參與創作之完整音樂作品，得自行演唱或使用 AI 生成演唱，不限音樂曲風及呈現方式。"
       }
     ]
   },
@@ -58,7 +58,7 @@
       "label": "作品募集截止",
       "date": "2026-12-31",
       "time": "23:59",
-      "original": "民國115年12月1日（二）10:00 起至115年12月31日（四）23:59止",
+      "original": "115年12月31日（四）23:59",
       "basis": "quote",
       "evidence": [
         {
@@ -72,7 +72,7 @@
       "label": "公開投票開始",
       "date": "2026-12-14",
       "time": "10:00",
-      "original": "民國115年12月14日（一）10:00起",
+      "original": "115年12月14日（一）10:00",
       "basis": "quote",
       "evidence": [
         {
@@ -86,7 +86,7 @@
       "label": "公開投票截止",
       "date": "2027-01-12",
       "time": "23:59",
-      "original": "116年01月12日（二）23:59止",
+      "original": "116年01月12日（二）23:59",
       "basis": "quote",
       "evidence": [
         {
@@ -168,13 +168,8 @@
   ],
   "deliverables": [
     {
-      "stage": "報名",
-      "what": "以 Facebook 帳號登入並追蹤 FUSO Taiwan 粉絲專頁，於活動網站填寫報名資料",
-      "how": "online"
-    },
-    {
       "stage": "投稿",
-      "what": "60 至 180 秒的 MP3 或 MP4 音樂檔（小於 10MB）、歌曲名稱、完整歌詞、歌曲封面圖片；外語作品註明使用語言及國家",
+      "what": "60 至 180 秒的完整 AI 音樂作品（MP3 或 MP4，小於 10MB）、歌曲名稱、含「FUSO」及「英雄」的完整歌詞、歌曲封面圖片；外語作品註明語言及國家",
       "how": "online"
     },
     {
@@ -210,36 +205,16 @@
     ]
   },
   "prizes": {
-    "text": "FUSO 英雄之聲獎 5 名（第 1 名 iPhone Duo 256GB、第 2 名 iPhone 18 Pro 256GB、第 3 名 PlayStation 5 Pro、第 4 名 AirPods Max 2、第 5 名 Nintendo Switch 2）；FUSO Hot 人氣獎 3 名，依有效人氣投票數，各 Apple Watch S12 GPS；FUSO Gold 歌詞創作獎 1 名，Apple iPad 11 吋 A16 Wi-Fi 128GB；FUSO STAR 出道即有獎 5 名，自審核通過的參賽者抽出，各 AirPods Pro 3。每件作品限得一項獎項；未滿 18 歲得獎者領獎須附法定代理人同意書。",
+    "text": "FUSO 英雄之聲獎 5 名：第 1 名 iPhone Duo 256GB、第 2 名 iPhone 18 Pro 256GB、第 3 名 PlayStation 5 Pro、第 4 名 AirPods Max 2、第 5 名 Nintendo Switch 2；FUSO Hot 人氣獎 3 名，各 Apple Watch S12 GPS；FUSO Gold 歌詞創作獎 1 名，Apple iPad 11 吋 A16 Wi-Fi 128GB；FUSO STAR 出道即有獎自審核通過的投稿者抽出 5 名，各 AirPods Pro 3。每件作品以一項獎項為限。",
     "basis": "quote",
     "evidence": [
-      {
-        "url": "https://fusoaicampaign.com.tw/",
-        "quote": "1. FUSO 英雄之聲獎，共5名："
-      },
       {
         "url": "https://fusoaicampaign.com.tw/",
         "quote": "（1）第1名：iPhone Duo 256GB乙台。"
       },
       {
         "url": "https://fusoaicampaign.com.tw/",
-        "quote": "（2）第2名：iPhone 18 Pro 256GB乙台。"
-      },
-      {
-        "url": "https://fusoaicampaign.com.tw/",
-        "quote": "（3）第3名：PlayStation 5 Pro乙台。"
-      },
-      {
-        "url": "https://fusoaicampaign.com.tw/",
-        "quote": "（4）第4名：AirPods Max 2乙台。"
-      },
-      {
-        "url": "https://fusoaicampaign.com.tw/",
         "quote": "（5）第5名：Nintendo Switch 2乙台。"
-      },
-      {
-        "url": "https://fusoaicampaign.com.tw/",
-        "quote": "以公開投票期間內取得有效人氣投票數最高之前三名作品獲獎，不另計入評審分數。"
       },
       {
         "url": "https://fusoaicampaign.com.tw/",
@@ -251,19 +226,11 @@
       },
       {
         "url": "https://fusoaicampaign.com.tw/",
-        "quote": "主辦單位將自符合資格之參賽者中隨機抽出 5 名得獎者，並依本活動辦法公告得獎名單。"
-      },
-      {
-        "url": "https://fusoaicampaign.com.tw/",
-        "quote": "（1）AirPods Pro 3 乙組，每人各 1 組"
+        "quote": "每位符合資格之參賽者限有一次抽獎機會，主辦單位將自符合資格之參賽者中隨機抽出 5 名得獎者，並依本活動辦法公告得獎名單。"
       },
       {
         "url": "https://fusoaicampaign.com.tw/",
         "quote": "5. 每件作品以獲得一項獎項為限。"
-      },
-      {
-        "url": "https://fusoaicampaign.com.tw/",
-        "quote": "惟後續公告得獎者若未滿18歲，應於領獎時提供同步法定代理人簽署之同意書"
       }
     ]
   },
@@ -273,11 +240,7 @@
     "evidence": [
       {
         "url": "https://fusoaicampaign.com.tw/",
-        "quote": "1. 投稿作品須為參賽者本人使用 AI 音樂工具參與創作之完整音樂作品，得自行演唱或使用 AI 生成演唱，不限音樂曲風及呈現方式。"
-      },
-      {
-        "url": "https://fusoaicampaign.com.tw/",
-        "quote": "不限 AI 工具與創作方式，運用 AI 將你的想法化為 60 至 180 秒的音樂作品。"
+        "quote": "投稿作品須為參賽者本人使用 AI 音樂工具參與創作之完整音樂作品，得自行演唱或使用 AI 生成演唱，不限音樂曲風及呈現方式。"
       }
     ]
   },
@@ -297,7 +260,7 @@
     }
   ],
   "verification": {
-    "last_verified": "2026-12-18",
+    "last_verified": "2026-12-21",
     "method": "dual",
     "unread": [],
     "note": null,
@@ -307,6 +270,6 @@
     ]
   },
   "first_seen": "2026-12-09",
-  "updated": "2026-12-18",
-  "conflict": "活動網站注意事項第一條寫得獎公告預計於116年1月15日、1月19日陸續公告，同頁第十一條則列出1月14日、15日、19日、21日、22日五個公告日期。活動網站投稿表單寫「中文歌詞翻譯（外語作品必填）」，活動辦法則寫外語作品「無須另附中文翻譯」。"
+  "updated": "2026-12-21",
+  "conflict": "活動網站「注意事項」第一條寫得獎名單預計於 116 年 1 月 15 日、1 月 19 日公告於 Facebook 粉絲專頁，第十一條則列 116 年 1 月 14 日至 1 月 22 日分五日公告於活動網站及粉絲專頁。"
 }

@@ -3,7 +3,7 @@
   "id": "2027-kimhit-ai-drama",
   "title": "金魚AI短劇大獎賽",
   "edition": "2026–2027",
-  "summary": "個人或團隊以生成式 AI 製作原創直式短劇參賽，由觀眾投票、平台評分與評審評選。",
+  "summary": "個人或團隊用生成式 AI 製作原創直式短劇參賽，經觀眾投票、平台評分與評審決審評選。",
   "organizers": [
     {
       "name": "金魚短劇 KIMHIT",
@@ -29,7 +29,7 @@
       "全國"
     ],
     "nomination": "none",
-    "team_min": 1,
+    "team_min": null,
     "team_max": null,
     "teacher": "unknown",
     "basis": "quote",
@@ -40,14 +40,18 @@
       },
       {
         "url": "https://bhuntr.com/tw/competitions/v2v5kci22g6kpex3mj",
-        "quote": "報名要透過金魚創作者後台申請，並通過創作者審核。未滿 18 歲的參賽者，報名時要附法定代理人同意書。"
+        "quote": "未滿 18 歲的參賽者，報名時要附法定代理人同意書。"
+      },
+      {
+        "url": "https://bhuntr.com/tw/competitions/v2v5kci22g6kpex3mj",
+        "quote": "報名要透過金魚創作者後台申請，並通過創作者審核。"
       }
     ]
   },
   "dates": [
     {
       "kind": "registration_deadline",
-      "label": "收件截止（報名至少交第 1 集，第 2、3 集須在此前補齊）",
+      "label": "收件截止（報名至少交第 1 集）",
       "date": "2027-01-06",
       "time": "17:00",
       "original": "2027 年 1 月 6 日 17:00",
@@ -55,13 +59,31 @@
       "evidence": [
         {
           "url": "https://bhuntr.com/tw/competitions/v2v5kci22g6kpex3mj",
-          "quote": "收件：2026 年 12 月 1 日起開放上傳送審，到 2027 年 1 月 6 日 17:00 止。報名至少交第 1 集，第 2、3 集也要在這個時間前補齊"
+          "quote": "收件：2026 年 12 月 1 日起開放上傳送審，到 2027 年 1 月 6 日 17:00 止。"
+        }
+      ]
+    },
+    {
+      "kind": "submission_deadline",
+      "label": "第 2、3 集補齊截止",
+      "date": "2027-01-06",
+      "time": "17:00",
+      "original": "1 月 6 日 17:00",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://bhuntr.com/tw/competitions/v2v5kci22g6kpex3mj",
+          "quote": "初審作品為第 1 到 3 集，每集 81 到 99 秒（以 90 秒為準）。報名時至少上傳第 1 集，第 2、3 集要在 1 月 6 日 17:00 前補齊。"
+        },
+        {
+          "url": "https://bhuntr.com/tw/competitions/v2v5kci22g6kpex3mj",
+          "quote": "2027-01-06 17:00:00 UTC+08:00"
         }
       ]
     },
     {
       "kind": "other",
-      "label": "審核結果最晚通知日",
+      "label": "審核結果最晚通知",
       "date": "2027-01-10",
       "time": null,
       "original": "1 月 10 日",
@@ -75,7 +97,25 @@
     },
     {
       "kind": "other",
-      "label": "初審投票截止（1 月 11 日 0 時開始）",
+      "label": "初審觀眾投票開始",
+      "date": "2027-01-11",
+      "time": "00:00",
+      "original": "1 月 11 日 0 時",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://bhuntr.com/tw/competitions/v2v5kci22g6kpex3mj",
+          "quote": "初審：1 月 11 日 0 時比賽專區對外開放並開始投票，到 1 月 18 日 17:00 截止；1 月 19 日 17:00 公布決賽 10 部。"
+        },
+        {
+          "url": "https://bhuntr.com/tw/competitions/v2v5kci22g6kpex3mj",
+          "quote": "2027-01-11 00:00:00 UTC+08:00 至"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "初審觀眾投票截止",
       "date": "2027-01-18",
       "time": "17:00",
       "original": "1 月 18 日 17:00",
@@ -83,7 +123,11 @@
       "evidence": [
         {
           "url": "https://bhuntr.com/tw/competitions/v2v5kci22g6kpex3mj",
-          "quote": "初審：1 月 11 日 0 時比賽專區對外開放並開始投票，到 1 月 18 日 17:00 截止"
+          "quote": "初審：1 月 11 日 0 時比賽專區對外開放並開始投票，到 1 月 18 日 17:00 截止；1 月 19 日 17:00 公布決賽 10 部。"
+        },
+        {
+          "url": "https://bhuntr.com/tw/competitions/v2v5kci22g6kpex3mj",
+          "quote": "2027-01-18 17:00:00 UTC+08:00"
         }
       ]
     },
@@ -97,7 +141,7 @@
       "evidence": [
         {
           "url": "https://bhuntr.com/tw/competitions/v2v5kci22g6kpex3mj",
-          "quote": "1 月 19 日 17:00 公布決賽 10 部。"
+          "quote": "初審：1 月 11 日 0 時比賽專區對外開放並開始投票，到 1 月 18 日 17:00 截止；1 月 19 日 17:00 公布決賽 10 部。"
         }
       ]
     },
@@ -111,13 +155,13 @@
       "evidence": [
         {
           "url": "https://bhuntr.com/tw/competitions/v2v5kci22g6kpex3mj",
-          "quote": "確認參加決賽：入選者要在 1 月 24 日前確認參加"
+          "quote": "確認參加決賽：入選者要在 1 月 24 日前確認參加；沒有確認或不參加的，視同放棄決賽資格，名額不遞補。"
         }
       ]
     },
     {
       "kind": "submission_deadline",
-      "label": "決賽作品第 4 到 10 集交件截止",
+      "label": "決賽入選者第 4 到 10 集交件截止",
       "date": "2027-02-21",
       "time": "17:00",
       "original": "1 月 20 日到 2 月 21 日 17:00",
@@ -131,7 +175,7 @@
     },
     {
       "kind": "other",
-      "label": "決賽投票與評審決審結束（2 月 22 日開始）",
+      "label": "決賽觀眾投票與評審決審（2 月 22 日起）",
       "date": "2027-02-26",
       "time": null,
       "original": "2 月 22 日到 2 月 26 日",
@@ -153,20 +197,24 @@
       "evidence": [
         {
           "url": "https://bhuntr.com/tw/competitions/v2v5kci22g6kpex3mj",
-          "quote": "公布得獎：2 月 27 日在活動頁公布得獎名單與名次"
+          "quote": "公布得獎：2 月 27 日在活動頁公布得獎名單與名次，並用報名時留的聯絡方式個別通知得獎者；得獎作品專區同日上線。"
+        },
+        {
+          "url": "https://bhuntr.com/tw/competitions/v2v5kci22g6kpex3mj",
+          "quote": "2027-02-27 00:00:00 UTC+08:00"
         }
       ]
     }
   ],
   "deliverables": [
     {
-      "stage": "初審",
-      "what": "第 1 到 3 集，每集 81 到 99 秒，MP4（H.264）、9:16、1080×1920，繁體中文字幕燒進畫面，附作品申報表",
+      "stage": "報名與初審",
+      "what": "原創直式短劇第 1 到 3 集（每集 81 到 99 秒，MP4、9:16、1080×1920，繁體中文字幕燒進畫面）與作品申報表",
       "how": "online"
     },
     {
       "stage": "決賽（入選 10 部）",
-      "what": "第 4 到 10 集，規格同初審",
+      "what": "同規格的第 4 到 10 集",
       "how": "online"
     }
   ],
@@ -188,16 +236,24 @@
       {
         "url": "https://bhuntr.com/tw/competitions/v2v5kci22g6kpex3mj",
         "quote": "勾選同意本辦法後送出。報名免費。"
+      },
+      {
+        "url": "https://bhuntr.com/tw/competitions/v2v5kci22g6kpex3mj",
+        "quote": "金魚不收任何報名費或保證金"
       }
     ]
   },
   "prizes": {
-    "text": "總獎金新台幣 40 萬元以上（稅前）：首獎 1 名 15 萬元；優選 3 名各 5 萬元；佳作 5 名各 2 萬元；平台獎 1 名 2 萬元。得獎者另獲獎座與得獎證書各一份，作品在金魚 App 得獎作品專區上架。",
+    "text": "首獎 1 名新台幣 15 萬元、優選 3 名各 5 萬元、佳作 5 名各 2 萬元、平台獎 1 名 2 萬元（扣繳所得稅前）；得獎者另獲獎座與得獎證書各一份。",
     "basis": "quote",
     "evidence": [
       {
         "url": "https://bhuntr.com/tw/competitions/v2v5kci22g6kpex3mj",
-        "quote": "以下金額都是扣繳所得稅前的金額，總獎金新台幣 40 萬元以上：首獎 1 名，新台幣 15 萬元；優選 3 名，每名 5 萬元；佳作 5 名，每名 2 萬元；平台獎 1 名，2 萬元。"
+        "quote": "首獎 1 名，新台幣 15 萬元；優選 3 名，每名 5 萬元；佳作 5 名，每名 2 萬元；平台獎 1 名，2 萬元。"
+      },
+      {
+        "url": "https://bhuntr.com/tw/competitions/v2v5kci22g6kpex3mj",
+        "quote": "以下金額都是扣繳所得稅前的金額，總獎金新台幣 40 萬元以上："
       },
       {
         "url": "https://bhuntr.com/tw/competitions/v2v5kci22g6kpex3mj",
@@ -222,17 +278,21 @@
   },
   "found_via": [
     {
+      "name": "kimhit.heph-ai.com",
+      "url": "https://kimhit.heph-ai.com/e/ai-drama-contest"
+    },
+    {
       "name": "獎金獵人 競賽平台",
       "url": "https://bhuntr.com/tw/competitions/v2v5kci22g6kpex3mj"
     }
   ],
   "verification": {
-    "last_verified": "2026-12-17",
+    "last_verified": "2026-12-21",
     "method": "dual",
     "unread": [
-      "違規內容清單",
-      "法定代理人同意書",
-      "作品申報表"
+      "附件一：違規內容清單",
+      "附件二：法定代理人同意書",
+      "附件三：作品申報表"
     ],
     "note": null,
     "readers": [
@@ -241,5 +301,5 @@
     ]
   },
   "first_seen": "2026-12-14",
-  "updated": "2026-12-14"
+  "updated": "2026-12-21"
 }

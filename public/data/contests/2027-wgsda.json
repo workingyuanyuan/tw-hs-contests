@@ -2,8 +2,8 @@
   "schema": 1,
   "id": "2027-wgsda",
   "title": "世界綠色永續設計獎 (World Green Sustainable Design Award)",
-  "edition": "2027 春季",
-  "summary": "學生、設計師、工作室與品牌以回應環境議題的設計作品，擇 45 個類別之一報名評選。",
+  "edition": "2027 Spring Season",
+  "summary": "學生、設計師、工作室與品牌就 45 個類別之一，提交回應環境議題的永續設計或藝術作品參評。",
   "organizers": [
     {
       "name": "Global Arts Group Limited",
@@ -40,20 +40,24 @@
     "basis": "quote",
     "evidence": [
       {
-        "url": "https://www.wgsda.com/about",
-        "quote": "Students, independent designers, collaborative teams and brands worldwide can apply online."
+        "url": "https://bhuntr.com/tw/competitions/p7su52krxysn2ph8uj",
+        "quote": "全場資格・身分不限"
+      },
+      {
+        "url": "https://bhuntr.com/tw/competitions/p7su52krxysn2ph8uj",
+        "quote": "全場資格・國籍不限"
+      },
+      {
+        "url": "https://www.wgsda.com/entry-info",
+        "quote": "Students, independent designers, studios and brands worldwide can enter published or unpublished work, from an early concept to a completed project."
       },
       {
         "url": "https://www.wgsda.com/terms",
         "quote": "Applications from candidates who are under the age of 18 must be filled and submitted by a parent or legal guardian."
       },
       {
-        "url": "https://www.wgsda.com/entry-info",
-        "quote": "Students, independent creators, start-ups, studios and established companies are all welcome."
-      },
-      {
-        "url": "https://www.wgsda.com/entry-info",
-        "quote": "If you are entering as a studio, agency or team, list every contributor in the Names field so the award record credits the right people."
+        "url": "https://bhuntr.com/tw/competitions/p7su52krxysn2ph8uj",
+        "quote": "報名方式 全程線上，個人與團隊皆可投稿"
       },
       {
         "url": "https://www.wgsda.com/apply",
@@ -63,25 +67,11 @@
   },
   "dates": [
     {
-      "kind": "other",
-      "label": "開始徵件",
-      "date": "2026-11-29",
-      "time": "15:00",
-      "original": "2026-11-29 15:00",
-      "basis": "quote",
-      "evidence": [
-        {
-          "url": "https://bhuntr.com/tw/competitions/p7su52krxysn2ph8uj",
-          "quote": "2026-11-29 15:00 至 2027-02-08 23:59"
-        }
-      ]
-    },
-    {
       "kind": "submission_deadline",
-      "label": "報名及作品繳交截止",
+      "label": "2027 春季徵件報名與作品收件截止",
       "date": "2027-02-08",
       "time": "23:59",
-      "original": "8 February 2027；2027-02-08 23:59",
+      "original": "2027-02-08 23:59:00 UTC+08:00",
       "basis": "quote",
       "evidence": [
         {
@@ -90,42 +80,42 @@
         },
         {
           "url": "https://bhuntr.com/tw/competitions/p7su52krxysn2ph8uj",
-          "quote": "2026-11-29 15:00 至 2027-02-08 23:59"
+          "quote": "2027-02-08 23:59:00 UTC+08:00"
         }
       ]
     }
   ],
   "deliverables": [
     {
-      "stage": "報名",
-      "what": "每件作品每個類別填一份報名表：作品名稱、作品說明、封面圖與附加圖片（各 15MB 內），多圖、手冊或影片附 Google Drive、YouTube 等雲端連結",
-      "how": "online"
-    },
-    {
-      "stage": "報名（影片、動畫、音樂錄影帶類）",
-      "what": "以 Google Drive、Vimeo 或 YouTube 連結提交，需免登入即可開啟",
+      "stage": "報名投件",
+      "what": "報名表：作品名稱、作品說明、封面圖（15MB 內）與作品檔案連結（Google Drive、YouTube 等），可附加圖片；影片類作品提供免登入可看的連結",
       "how": "online"
     }
   ],
   "attendance": {
     "value": "none",
     "where": null,
-    "basis": "quote",
+    "basis": "absent",
     "evidence": [
       {
-        "url": "https://www.wgsda.com/terms",
-        "quote": "The competition is held by online submission eg. through Google Drive upload."
+        "url": "https://www.wgsda.com/terms"
+      },
+      {
+        "url": "https://www.wgsda.com/entry-info"
+      },
+      {
+        "url": "https://www.wgsda.com/apply"
       }
     ]
   },
   "fee": {
     "value": "required",
-    "amount": "每件作品、每個類別 £65，繳交後不退費",
+    "amount": "每件作品、每個類別 £65，繳交後不退",
     "basis": "quote",
     "evidence": [
       {
         "url": "https://www.wgsda.com/apply",
-        "quote": "Entry fee: £65 per category."
+        "quote": "Application fee - 1 work / category - £65"
       },
       {
         "url": "https://www.wgsda.com/terms",
@@ -134,52 +124,24 @@
     ]
   },
   "prizes": {
-    "text": "依評分頒 Grand Prize（97–100 分）、Platinum Prize（91–96 分）、Gold Prize（85–90 分）、Silver Prize（80–84 分），同一級別可有多名；得獎者獲電子證書、數位海報、徽章並列入得獎名錄，80 分以下獲電子參賽證書。獎盃或獎牌須另付費購買。",
+    "text": "依評分頒獎：Grand Prize（97–100 分）、Platinum Prize（91–96 分）、Gold Prize（85–90 分）、Silver Prize（80–84 分），每類別每級可有多名；得獎者獲電子證書、數位海報與徽章並列入得獎名錄，Grand Prize 得獎者在首頁展示至下一屆。80 分以下獲電子參賽證書。獎盃或獎牌須另行付費購買。",
     "basis": "quote",
     "evidence": [
-      {
-        "url": "https://www.wgsda.com/entry-info",
-        "quote": "Grand Prize"
-      },
-      {
-        "url": "https://www.wgsda.com/entry-info",
-        "quote": "97–100 points"
-      },
-      {
-        "url": "https://www.wgsda.com/entry-info",
-        "quote": "Platinum Prize"
-      },
-      {
-        "url": "https://www.wgsda.com/entry-info",
-        "quote": "91–96 points"
-      },
-      {
-        "url": "https://www.wgsda.com/entry-info",
-        "quote": "Gold Prize"
-      },
-      {
-        "url": "https://www.wgsda.com/entry-info",
-        "quote": "85–90 points"
-      },
-      {
-        "url": "https://www.wgsda.com/entry-info",
-        "quote": "Silver Prize"
-      },
-      {
-        "url": "https://www.wgsda.com/entry-info",
-        "quote": "80–84 points"
-      },
       {
         "url": "https://www.wgsda.com/entry-info",
         "quote": "A category can have several winners at the same level. Entries scoring below 80 receive an e-certificate of participation."
       },
       {
         "url": "https://www.wgsda.com/entry-info",
-        "quote": "Winners receive an e-certificate, a digital poster and badge, and a listing in the winners archive."
+        "quote": "Winners receive an e-certificate, a digital poster and badge, and a listing in the winners archive. Grand Prize winners are featured on the homepage until the next edition."
       },
       {
         "url": "https://www.wgsda.com/entry-info",
         "quote": "Participants may purchase an optional trophy or medal at additional cost."
+      },
+      {
+        "url": "https://www.wgsda.com/entry-info",
+        "quote": "Grand Prize\n97–100 points\nPlatinum Prize\n91–96 points\nGold Prize\n85–90 points\nSilver Prize\n80–84 points"
       }
     ]
   },
@@ -188,16 +150,13 @@
     "basis": "absent",
     "evidence": [
       {
-        "url": "https://www.wgsda.com/apply"
+        "url": "https://www.wgsda.com/terms"
       },
       {
         "url": "https://www.wgsda.com/entry-info"
       },
       {
-        "url": "https://www.wgsda.com/terms"
-      },
-      {
-        "url": "https://bhuntr.com/tw/competitions/p7su52krxysn2ph8uj"
+        "url": "https://www.wgsda.com/apply"
       }
     ]
   },
@@ -205,21 +164,25 @@
     "official": "https://www.wgsda.com/",
     "rules": [
       {
-        "title": "參賽說明與評分（How to Enter）",
+        "title": "How to Enter",
         "url": "https://www.wgsda.com/entry-info"
       },
       {
-        "title": "條款與細則（Terms & Conditions）",
+        "title": "Terms & Conditions",
         "url": "https://www.wgsda.com/terms"
       },
       {
-        "title": "徵件類別（Award Categories）",
+        "title": "Award Categories",
         "url": "https://www.wgsda.com/wgsda-categories"
       }
     ],
     "registration": "https://www.wgsda.com/apply"
   },
   "found_via": [
+    {
+      "name": "www.wgsda.com",
+      "url": "https://www.wgsda.com/about"
+    },
     {
       "name": "www.wgsda.com",
       "url": "https://www.wgsda.com/"
@@ -230,7 +193,7 @@
     }
   ],
   "verification": {
-    "last_verified": "2026-12-18",
+    "last_verified": "2026-12-21",
     "method": "dual",
     "unread": [],
     "note": null,
@@ -240,7 +203,7 @@
     ]
   },
   "first_seen": "2026-11-30",
-  "updated": "2026-12-18",
+  "updated": "2026-12-21",
   "level": "verified",
   "url": "https://yuanaruru.com/tw-hs-contests/contests/2027-wgsda/",
   "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2027-wgsda.md"

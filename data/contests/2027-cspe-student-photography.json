@@ -3,7 +3,7 @@
   "id": "2027-cspe-student-photography",
   "title": "2027 全國學生攝影比賽",
   "edition": "2027",
-  "summary": "高中職與大專學生個人以四張一組的連作或單張數位攝影作品參賽。",
+  "summary": "具教育部學籍的高中職至研究所學生，個人以自己拍攝的照片參賽，分連作與單張兩類。",
   "organizers": [
     {
       "name": "世新大學圖文傳播學系",
@@ -40,7 +40,7 @@
     "nomination": "none",
     "team_min": 1,
     "team_max": 1,
-    "teacher": "unknown",
+    "teacher": "optional",
     "basis": "quote",
     "evidence": [
       {
@@ -49,7 +49,7 @@
       },
       {
         "url": "https://bhuntr.com/tw/competitions/xg3s21loxpci7n64v1",
-        "quote": "高中高職大學五專二專二技四技碩士 (一般生)碩士 (在職生)博士 (一般生)博士 (在職生)"
+        "quote": "全場資格・身分高中、高職、大學、五專、二專、二技、四技、碩士（一般生）、碩士（在職生）、博士（一般生）、博士（在職生）"
       },
       {
         "url": "https://cdn.bountyhunter.co/file-presign/fa7fefdb-208c-44f4-8714-80cf2014b16d.pdf?dl=2027%20%E5%85%A8%E5%9C%8B%E5%AD%B8%E7%94%9F%E6%94%9D%E5%BD%B1%E6%AF%94%E8%B3%BD%E7%B0%A1%E7%AB%A0%EF%BC%BF271211%EF%BC%BFV2.0%20(1).docx.pdf",
@@ -62,22 +62,40 @@
       {
         "url": "https://cdn.bountyhunter.co/file-presign/fa7fefdb-208c-44f4-8714-80cf2014b16d.pdf?dl=2027%20%E5%85%A8%E5%9C%8B%E5%AD%B8%E7%94%9F%E6%94%9D%E5%BD%B1%E6%AF%94%E8%B3%BD%E7%B0%A1%E7%AB%A0%EF%BC%BF271211%EF%BC%BFV2.0%20(1).docx.pdf",
         "quote": "皆於獎金獵人網站報名，報名前請先註冊獎金獵人帳號。"
+      },
+      {
+        "url": "https://cdn.bountyhunter.co/file-presign/ab409b8f-bd48-4201-a425-a5b42d7b5561.pdf?dl=2027%20%E5%85%A8%E5%9C%8B%E5%AD%B8%E7%94%9F%E6%94%9D%E5%BD%B1%E6%AF%94%E8%B3%BD%E8%91%97%E4%BD%9C%E6%AC%8A%E5%90%8C%E6%84%8F%E6%9B%B8%EF%BC%BF271211%EF%BC%BFV2.0.docx.pdf",
+        "quote": "指導老師"
+      },
+      {
+        "url": "https://cdn.bountyhunter.co/file-presign/fa7fefdb-208c-44f4-8714-80cf2014b16d.pdf?dl=2027%20%E5%85%A8%E5%9C%8B%E5%AD%B8%E7%94%9F%E6%94%9D%E5%BD%B1%E6%AF%94%E8%B3%BD%E7%B0%A1%E7%AB%A0%EF%BC%BF271211%EF%BC%BFV2.0%20(1).docx.pdf",
+        "quote": "【最佳指導教師獎】 1名 頒發獎狀乙紙。"
       }
     ]
   },
   "dates": [
     {
-      "kind": "submission_deadline",
-      "label": "報名及作品收件截止",
-      "date": "2027-04-01",
-      "time": "23:59",
-      "original": "2027年4月1日(四)晚上23點59分59秒截止收件",
+      "kind": "other",
+      "label": "開始收件",
+      "date": "2026-12-15",
+      "time": null,
+      "original": "2026年12月15日(二)",
       "basis": "quote",
       "evidence": [
         {
-          "url": "https://bhuntr.com/tw/competitions/xg3s21loxpci7n64v1",
-          "quote": "收件日期： 2026年12月15日(二)至 2027年4月1日(四)晚上23點59分59秒截止收件。"
-        },
+          "url": "https://contest.bhuntr.com/tw/xg3s21loxpci7n64v1",
+          "quote": "收件日期： 2026年12月15日(二)至"
+        }
+      ]
+    },
+    {
+      "kind": "registration_deadline",
+      "label": "報名及作品上傳截止",
+      "date": "2027-04-01",
+      "time": "23:59",
+      "original": "2027年4月1日(四)晚上23點59分59秒",
+      "basis": "quote",
+      "evidence": [
         {
           "url": "https://cdn.bountyhunter.co/file-presign/fa7fefdb-208c-44f4-8714-80cf2014b16d.pdf?dl=2027%20%E5%85%A8%E5%9C%8B%E5%AD%B8%E7%94%9F%E6%94%9D%E5%BD%B1%E6%AF%94%E8%B3%BD%E7%B0%A1%E7%AB%A0%EF%BC%BF271211%EF%BC%BFV2.0%20(1).docx.pdf",
           "quote": "報名時間：即日起至 2027年4月1日(四)晚上23點59分59秒截止收件。"
@@ -85,8 +103,22 @@
       ]
     },
     {
+      "kind": "other",
+      "label": "評審委員會評選",
+      "date": null,
+      "time": null,
+      "original": "2027年4月底",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://cdn.bountyhunter.co/file-presign/fa7fefdb-208c-44f4-8714-80cf2014b16d.pdf?dl=2027%20%E5%85%A8%E5%9C%8B%E5%AD%B8%E7%94%9F%E6%94%9D%E5%BD%B1%E6%AF%94%E8%B3%BD%E7%B0%A1%E7%AB%A0%EF%BC%BF271211%EF%BC%BFV2.0%20(1).docx.pdf",
+          "quote": "將於2027年4月底，邀請學術與攝影名家組成評審委員會"
+        }
+      ]
+    },
+    {
       "kind": "result_announcement",
-      "label": "公布得獎名單",
+      "label": "公布得獎名單並以 Email 通知得獎者",
       "date": null,
       "time": null,
       "original": "2027年05月中旬",
@@ -94,7 +126,21 @@
       "evidence": [
         {
           "url": "https://cdn.bountyhunter.co/file-presign/fa7fefdb-208c-44f4-8714-80cf2014b16d.pdf?dl=2027%20%E5%85%A8%E5%9C%8B%E5%AD%B8%E7%94%9F%E6%94%9D%E5%BD%B1%E6%AF%94%E8%B3%BD%E7%B0%A1%E7%AB%A0%EF%BC%BF271211%EF%BC%BFV2.0%20(1).docx.pdf",
-          "quote": "將於2027年05月中旬公佈得獎名單於中華攝影教育學會官網、臉書粉絲專頁、Instagram 並以Email通知得獎者。"
+          "quote": "將於2027年05月中旬公佈得獎名單於中華攝影教育學會官網、臉書粉絲專頁、Instagram 並"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "得獎作品台北主場展覽開始（展至 6 月 20 日）",
+      "date": "2027-06-16",
+      "time": null,
+      "original": "2027年6月16日(三)",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://cdn.bountyhunter.co/file-presign/fa7fefdb-208c-44f4-8714-80cf2014b16d.pdf?dl=2027%20%E5%85%A8%E5%9C%8B%E5%AD%B8%E7%94%9F%E6%94%9D%E5%BD%B1%E6%AF%94%E8%B3%BD%E7%B0%A1%E7%AB%A0%EF%BC%BF271211%EF%BC%BFV2.0%20(1).docx.pdf",
+          "quote": "台北主場展覽期間：2027年6月16日(三)~2026年6月20日(日)"
         }
       ]
     },
@@ -116,17 +162,17 @@
   "deliverables": [
     {
       "stage": "報名（大專組、高中組）",
-      "what": "四張一組的連作 JPG 檔（每張 5MB 以下、短邊至少 2400 像素、300dpi，四張同方向與大小），連同報名表暨著作權授權使用同意書",
+      "what": "4 張一組、同方向同大小的 JPG 連作照片（單張短邊 2400 像素以上、5MB 以下），與報名表暨作品著作權授權同意書",
       "how": "online"
     },
     {
       "stage": "報名（單張組）",
-      "what": "單張 JPG 檔（5MB 以下、短邊 1600 像素以上，可用手機拍攝），連同報名表暨著作權授權使用同意書",
+      "what": "1 張 JPG 照片（短邊 1600 像素以上、5MB 以下），與報名表暨作品著作權授權同意書",
       "how": "online"
     },
     {
       "stage": "得獎後",
-      "what": "接獲得獎通知後 5 日內以 Email 寄送作品原始圖檔",
+      "what": "接獲得獎通知 5 日內以 Email 寄送作品原始圖檔，供印製展覽",
       "how": "online"
     }
   ],
@@ -136,26 +182,29 @@
     "basis": "absent",
     "evidence": [
       {
-        "url": "https://bhuntr.com/tw/competitions/xg3s21loxpci7n64v1"
+        "url": "https://cdn.bountyhunter.co/file-presign/fa7fefdb-208c-44f4-8714-80cf2014b16d.pdf?dl=2027%20%E5%85%A8%E5%9C%8B%E5%AD%B8%E7%94%9F%E6%94%9D%E5%BD%B1%E6%AF%94%E8%B3%BD%E7%B0%A1%E7%AB%A0%EF%BC%BF271211%EF%BC%BFV2.0%20(1).docx.pdf"
       },
       {
-        "url": "https://cdn.bountyhunter.co/file-presign/fa7fefdb-208c-44f4-8714-80cf2014b16d.pdf?dl=2027%20%E5%85%A8%E5%9C%8B%E5%AD%B8%E7%94%9F%E6%94%9D%E5%BD%B1%E6%AF%94%E8%B3%BD%E7%B0%A1%E7%AB%A0%EF%BC%BF271211%EF%BC%BFV2.0%20(1).docx.pdf"
+        "url": "https://contest.bhuntr.com/tw/xg3s21loxpci7n64v1"
+      },
+      {
+        "url": "https://bhuntr.com/tw/competitions/xg3s21loxpci7n64v1"
       }
     ]
   },
   "fee": {
     "value": "required",
-    "amount": "連作（大專組、高中組）每組新台幣 400 元；單張組每件 200 元",
+    "amount": "連作每組新台幣 400 元，單張每件 200 元",
     "basis": "quote",
     "evidence": [
       {
         "url": "https://cdn.bountyhunter.co/file-presign/fa7fefdb-208c-44f4-8714-80cf2014b16d.pdf?dl=2027%20%E5%85%A8%E5%9C%8B%E5%AD%B8%E7%94%9F%E6%94%9D%E5%BD%B1%E6%AF%94%E8%B3%BD%E7%B0%A1%E7%AB%A0%EF%BC%BF271211%EF%BC%BFV2.0%20(1).docx.pdf",
-        "quote": "不限參賽組數，連作項目報名費每組新台幣400元，單張項目報名費每件200元，皆於獎金獵人網站報名，報名前請先註冊獎金獵人帳號。"
+        "quote": "不限參賽組數，連作項目報名費每組新台幣400元，單張項目報名費每件200元"
       }
     ]
   },
   "prizes": {
-    "text": "大專組：金牌 1 名 30,000 元、銀牌 2 名各 10,000 元、銅牌 3 名各 5,000 元，另有優選 10 名（獎品）、SANDISK 特別獎 1 名、入選 15 名；高中組：金牌 1 名 20,000 元、銀牌 2 名各 8,000 元、銅牌 3 名各 3,000 元，另有優選 10 名（獎品）、入選 15 名、特別獎 30 名；單張組：金牌 1 名 10,000 元、銀牌 2 名各 5,000 元、銅牌 3 名各 2,000 元，另有優選 10 名（獎品）、入選 15 名。得獎者皆頒獎狀，另設指導教師獎。",
+    "text": "大專組金牌 1 名獎金 30,000 元、銀牌 2 名獎金 10,000 元、銅牌 3 名獎金 5,000 元；高中組金牌 1 名 20,000 元、銀牌 2 名 8,000 元、銅牌 3 名 3,000 元；單張組金牌 1 名 10,000 元、銀牌 2 名 5,000 元、銅牌 3 名 2,000 元，皆附獎狀。各組另有優選（獎品與獎狀）、入選 15 名（獎狀），高中組另有特別獎 30 名（獎狀）。未到場領獎者只提供獎狀電子檔。",
     "basis": "quote",
     "evidence": [
       {
@@ -172,10 +221,6 @@
       },
       {
         "url": "https://cdn.bountyhunter.co/file-presign/fa7fefdb-208c-44f4-8714-80cf2014b16d.pdf?dl=2027%20%E5%85%A8%E5%9C%8B%E5%AD%B8%E7%94%9F%E6%94%9D%E5%BD%B1%E6%AF%94%E8%B3%BD%E7%B0%A1%E7%AB%A0%EF%BC%BF271211%EF%BC%BFV2.0%20(1).docx.pdf",
-        "quote": "【SANDISK特別獎】 1名 SANDISK外接 SSD乙份、頒發獎狀乙紙。"
-      },
-      {
-        "url": "https://cdn.bountyhunter.co/file-presign/fa7fefdb-208c-44f4-8714-80cf2014b16d.pdf?dl=2027%20%E5%85%A8%E5%9C%8B%E5%AD%B8%E7%94%9F%E6%94%9D%E5%BD%B1%E6%AF%94%E8%B3%BD%E7%B0%A1%E7%AB%A0%EF%BC%BF271211%EF%BC%BFV2.0%20(1).docx.pdf",
         "quote": "【金牌】 1名 獎金20,000元 頒發獎狀乙紙。"
       },
       {
@@ -185,10 +230,6 @@
       {
         "url": "https://cdn.bountyhunter.co/file-presign/fa7fefdb-208c-44f4-8714-80cf2014b16d.pdf?dl=2027%20%E5%85%A8%E5%9C%8B%E5%AD%B8%E7%94%9F%E6%94%9D%E5%BD%B1%E6%AF%94%E8%B3%BD%E7%B0%A1%E7%AB%A0%EF%BC%BF271211%EF%BC%BFV2.0%20(1).docx.pdf",
         "quote": "【銅牌】 3名 獎金3,000元 頒發獎狀乙紙。"
-      },
-      {
-        "url": "https://cdn.bountyhunter.co/file-presign/fa7fefdb-208c-44f4-8714-80cf2014b16d.pdf?dl=2027%20%E5%85%A8%E5%9C%8B%E5%AD%B8%E7%94%9F%E6%94%9D%E5%BD%B1%E6%AF%94%E8%B3%BD%E7%B0%A1%E7%AB%A0%EF%BC%BF271211%EF%BC%BFV2.0%20(1).docx.pdf",
-        "quote": "【特別獎】 30名 頒發獎狀乙紙。（註：高中特別獎無實體展出。）"
       },
       {
         "url": "https://cdn.bountyhunter.co/file-presign/fa7fefdb-208c-44f4-8714-80cf2014b16d.pdf?dl=2027%20%E5%85%A8%E5%9C%8B%E5%AD%B8%E7%94%9F%E6%94%9D%E5%BD%B1%E6%AF%94%E8%B3%BD%E7%B0%A1%E7%AB%A0%EF%BC%BF271211%EF%BC%BFV2.0%20(1).docx.pdf",
@@ -204,23 +245,19 @@
       },
       {
         "url": "https://cdn.bountyhunter.co/file-presign/fa7fefdb-208c-44f4-8714-80cf2014b16d.pdf?dl=2027%20%E5%85%A8%E5%9C%8B%E5%AD%B8%E7%94%9F%E6%94%9D%E5%BD%B1%E6%AF%94%E8%B3%BD%E7%B0%A1%E7%AB%A0%EF%BC%BF271211%EF%BC%BFV2.0%20(1).docx.pdf",
-        "quote": "【優選第1~3名-SANDISK獎】 3名 SANDISK SD 記憶卡乙份、頒發獎狀乙紙。"
-      },
-      {
-        "url": "https://cdn.bountyhunter.co/file-presign/fa7fefdb-208c-44f4-8714-80cf2014b16d.pdf?dl=2027%20%E5%85%A8%E5%9C%8B%E5%AD%B8%E7%94%9F%E6%94%9D%E5%BD%B1%E6%AF%94%E8%B3%BD%E7%B0%A1%E7%AB%A0%EF%BC%BF271211%EF%BC%BFV2.0%20(1).docx.pdf",
-        "quote": "【優選第4~10名】7名 獎品、頒發獎狀乙紙。"
-      },
-      {
-        "url": "https://cdn.bountyhunter.co/file-presign/fa7fefdb-208c-44f4-8714-80cf2014b16d.pdf?dl=2027%20%E5%85%A8%E5%9C%8B%E5%AD%B8%E7%94%9F%E6%94%9D%E5%BD%B1%E6%AF%94%E8%B3%BD%E7%B0%A1%E7%AB%A0%EF%BC%BF271211%EF%BC%BFV2.0%20(1).docx.pdf",
-        "quote": "【優選第三～十名】 8名 獎品、頒發獎狀乙紙。"
-      },
-      {
-        "url": "https://cdn.bountyhunter.co/file-presign/fa7fefdb-208c-44f4-8714-80cf2014b16d.pdf?dl=2027%20%E5%85%A8%E5%9C%8B%E5%AD%B8%E7%94%9F%E6%94%9D%E5%BD%B1%E6%AF%94%E8%B3%BD%E7%B0%A1%E7%AB%A0%EF%BC%BF271211%EF%BC%BFV2.0%20(1).docx.pdf",
         "quote": "【入選】 15名 頒發獎狀乙紙。"
       },
       {
+        "url": "https://cdn.bountyhunter.co/file-presign/fa7fefdb-208c-44f4-8714-80cf2014b16d.pdf?dl=2027%20%E5%85%A8%E5%9C%8B%E5%AD%B8%E7%94%9F%E6%94%9D%E5%BD%B1%E6%AF%94%E8%B3%BD%E7%B0%A1%E7%AB%A0%EF%BC%BF271211%EF%BC%BFV2.0%20(1).docx.pdf",
+        "quote": "【特別獎】 30名 頒發獎狀乙紙。（註：高中特別獎無實體展出。）"
+      },
+      {
+        "url": "https://cdn.bountyhunter.co/file-presign/fa7fefdb-208c-44f4-8714-80cf2014b16d.pdf?dl=2027%20%E5%85%A8%E5%9C%8B%E5%AD%B8%E7%94%9F%E6%94%9D%E5%BD%B1%E6%AF%94%E8%B3%BD%E7%B0%A1%E7%AB%A0%EF%BC%BF271211%EF%BC%BFV2.0%20(1).docx.pdf",
+        "quote": "（如未到場領獎者，恕不另外郵寄實體獎狀與獎品，僅提供獎狀電子檔。）"
+      },
+      {
         "url": "https://bhuntr.com/tw/competitions/xg3s21loxpci7n64v1",
-        "quote": "總獎金\n136,000 TWD"
+        "quote": "獎金總額136,000 TWD（不含獎品價值）"
       }
     ]
   },
@@ -229,22 +266,25 @@
     "basis": "absent",
     "evidence": [
       {
-        "url": "https://bhuntr.com/tw/competitions/xg3s21loxpci7n64v1"
+        "url": "https://cdn.bountyhunter.co/file-presign/fa7fefdb-208c-44f4-8714-80cf2014b16d.pdf?dl=2027%20%E5%85%A8%E5%9C%8B%E5%AD%B8%E7%94%9F%E6%94%9D%E5%BD%B1%E6%AF%94%E8%B3%BD%E7%B0%A1%E7%AB%A0%EF%BC%BF271211%EF%BC%BFV2.0%20(1).docx.pdf"
       },
       {
-        "url": "https://cdn.bountyhunter.co/file-presign/fa7fefdb-208c-44f4-8714-80cf2014b16d.pdf?dl=2027%20%E5%85%A8%E5%9C%8B%E5%AD%B8%E7%94%9F%E6%94%9D%E5%BD%B1%E6%AF%94%E8%B3%BD%E7%B0%A1%E7%AB%A0%EF%BC%BF271211%EF%BC%BFV2.0%20(1).docx.pdf"
+        "url": "https://contest.bhuntr.com/tw/xg3s21loxpci7n64v1"
+      },
+      {
+        "url": "https://bhuntr.com/tw/competitions/xg3s21loxpci7n64v1"
       }
     ]
   },
   "links": {
-    "official": "https://contest.bhuntr.com/tw/xg3s21loxpci7n64v1",
+    "official": "https://contest.bhuntr.com/tw/xg3s21loxpci7n64v1/",
     "rules": [
       {
-        "title": "2027 全國學生攝影比賽簡章",
+        "title": "2027 全國學生攝影比賽簡章（PDF）",
         "url": "https://cdn.bountyhunter.co/file-presign/fa7fefdb-208c-44f4-8714-80cf2014b16d.pdf?dl=2027%20%E5%85%A8%E5%9C%8B%E5%AD%B8%E7%94%9F%E6%94%9D%E5%BD%B1%E6%AF%94%E8%B3%BD%E7%B0%A1%E7%AB%A0%EF%BC%BF271211%EF%BC%BFV2.0%20(1).docx.pdf"
       },
       {
-        "title": "報名表暨作品著作權授權同意書",
+        "title": "報名表暨作品著作權授權同意書（PDF）",
         "url": "https://cdn.bountyhunter.co/file-presign/ab409b8f-bd48-4201-a425-a5b42d7b5561.pdf?dl=2027%20%E5%85%A8%E5%9C%8B%E5%AD%B8%E7%94%9F%E6%94%9D%E5%BD%B1%E6%AF%94%E8%B3%BD%E8%91%97%E4%BD%9C%E6%AC%8A%E5%90%8C%E6%84%8F%E6%9B%B8%EF%BC%BF271211%EF%BC%BFV2.0.docx.pdf"
       }
     ],
@@ -252,12 +292,16 @@
   },
   "found_via": [
     {
+      "name": "cdn.bountyhunter.co",
+      "url": "https://cdn.bountyhunter.co/file-presign/ab409b8f-bd48-4201-a425-a5b42d7b5561.pdf?dl=2027%20%E5%85%A8%E5%9C%8B%E5%AD%B8%E7%94%9F%E6%94%9D%E5%BD%B1%E6%AF%94%E8%B3%BD%E8%91%97%E4%BD%9C%E6%AC%8A%E5%90%8C%E6%84%8F%E6%9B%B8%EF%BC%BF271211%EF%BC%BFV2.0.docx.pdf"
+    },
+    {
       "name": "獎金獵人 競賽平台",
       "url": "https://bhuntr.com/tw/competitions/xg3s21loxpci7n64v1"
     }
   ],
   "verification": {
-    "last_verified": "2026-12-18",
+    "last_verified": "2026-12-21",
     "method": "dual",
     "unread": [],
     "note": null,
@@ -267,6 +311,6 @@
     ]
   },
   "first_seen": "2026-12-18",
-  "updated": "2026-12-18",
-  "conflict": "簡章列世新大學圖文傳播學系與中華攝影教育學會同為主辦單位；獎金獵人比賽頁列中華攝影教育學會為主辦單位，世新大學圖文傳播學系為「協辦/執行」。"
+  "updated": "2026-12-21",
+  "conflict": "比賽簡章列世新大學圖文傳播學系為主辦單位；獎金獵人競賽頁列中華攝影教育學會為主辦單位、世新大學圖文傳播學系為協辦／執行。"
 }

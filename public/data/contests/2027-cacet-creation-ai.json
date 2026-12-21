@@ -3,7 +3,7 @@
   "id": "2027-cacet-creation-ai",
   "title": "2027 全國創意與智慧科技競賽暨 AI 協作挑戰賽",
   "edition": "2027",
-  "summary": "國中至碩士生 1 至 4 人組隊，以人工智慧、機器人或資訊教育跨域應用作品參賽。",
+  "summary": "國中至碩士生 1 至 4 人組隊，製作人工智慧應用系統、機器人或資訊跨域應用作品參賽。",
   "organizers": [
     {
       "name": "國立臺北教育大學資訊科學系",
@@ -27,6 +27,10 @@
     },
     {
       "name": "Google for Education",
+      "role": "協辦"
+    },
+    {
+      "name": "三聯科技股份有限公司",
       "role": "協辦"
     }
   ],
@@ -68,30 +72,34 @@
   "dates": [
     {
       "kind": "registration_deadline",
-      "label": "報名截止",
+      "label": "線上報名截止",
       "date": "2027-03-11",
       "time": "17:00",
-      "original": "03.11 2027 / THU，當天下午 5 時截止",
+      "original": "03.11 2027 / THU 當天下午 5 時截止",
       "basis": "quote",
       "evidence": [
         {
           "url": "https://www.cacet.org/web/2027creation/index.html",
-          "quote": "0103.112027 / THU 報名截止 當天下午 5 時截止"
+          "quote": "0103.112027 / THU\n報名截止\n當天下午 5 時截止"
         },
         {
           "url": "https://bhuntr.com/tw/competitions/v5czmtqmifcpnosv36",
-          "quote": "報名截止 2027‑03‑11(四) 17:00 線上表單報名"
+          "quote": "報名截止2027‑03‑11下午5點，3月12繳交作品，4月29公布晉級名單，6月2日於政大公企中心辦理實體展示與頒獎。"
         }
       ]
     },
     {
       "kind": "submission_deadline",
-      "label": "第一階段文件審查作品繳交截止",
+      "label": "作品文件、海報與影片繳交截止",
       "date": "2027-03-12",
       "time": null,
       "original": "2027.03.12 周五前",
       "basis": "quote",
       "evidence": [
+        {
+          "url": "https://www.cacet.org/web/2027creation/index.html",
+          "quote": "0203.122027 / FRI\n作品繳交\n備妥文件、海報與影片"
+        },
         {
           "url": "https://www.cacet.org/web/2027creation/submission.html",
           "quote": "作品繳交截止時間：2027.03.12 周五前"
@@ -108,25 +116,25 @@
       "evidence": [
         {
           "url": "https://www.cacet.org/web/2027creation/index.html",
-          "quote": "0304.292027 / THU 晉級名單公布 將於本網站公告"
+          "quote": "0304.292027 / THU\n晉級名單公布\n將於本網站公告"
         },
         {
           "url": "https://bhuntr.com/tw/competitions/v5czmtqmifcpnosv36",
-          "quote": "晉級入圍名單公布 2027‑04‑29(四) 官方網站公告"
+          "quote": "報名截止2027‑03‑11下午5點，3月12繳交作品，4月29公布晉級名單，6月2日於政大公企中心辦理實體展示與頒獎。"
         }
       ]
     },
     {
       "kind": "final_event",
-      "label": "第二階段實體展示",
+      "label": "入圍隊伍實體展示與頒獎典禮",
       "date": "2027-06-02",
       "time": null,
-      "original": "2027.06.02",
+      "original": "06.02 2027 / WED",
       "basis": "quote",
       "evidence": [
         {
           "url": "https://www.cacet.org/web/2027creation/index.html",
-          "quote": "0406.022027 / WED 展示作品與頒獎 參賽隊伍須派一名或以上參賽者至會場展示"
+          "quote": "0406.022027 / WED\n展示作品與頒獎\n參賽隊伍須派一名或以上參賽者至會場展示"
         },
         {
           "url": "https://www.cacet.org/web/2027creation/index.html",
@@ -157,7 +165,7 @@
     },
     {
       "stage": "第一階段文件審查",
-      "what": "作品海報圖示檔（寬 21 cm、高 29 cm、200 dpi 的 jpg 或 PowerPoint）、10–15 頁作品說明 PDF、3–5 分鐘作品呈現影片連結，以電子郵件寄送",
+      "what": "作品海報圖示檔（寬 21 cm × 高 29 cm、200 dpi 的 jpg 或 PowerPoint）、10–15 頁作品說明 PDF、3–5 分鐘作品影片連結，寄至主辦電子信箱",
       "how": "online"
     },
     {
@@ -167,31 +175,35 @@
     },
     {
       "stage": "第二階段實體展示（入圍隊伍）",
-      "what": "攤位桌面展示，3–5 分鐘簡報或展示與 3–5 分鐘評審提問，另備作品簡介文件紙本 2 份",
+      "what": "攤位展示與 3–5 分鐘簡報、3–5 分鐘評審提問，另備作品簡介文件紙本 2 份",
       "how": "onsite"
     },
     {
       "stage": "第二階段實體展示（勾選 AI 協作挑戰賽者）",
-      "what": "AI 協作歷程摘要紙本 2 份，現場說明 AI 協作歷程並答辯",
+      "what": "AI 協作歷程摘要紙本 2 份與相關紀錄，現場說明 AI 協作歷程並答詢",
       "how": "onsite"
     }
   ],
   "attendance": {
     "value": "finalists",
-    "where": "政大公企中心 A215 流光中庭（臺北市大安區金華街187號）",
+    "where": "政大公企中心（臺北市大安區金華街187號）A215 流光中庭",
     "basis": "quote",
     "evidence": [
-      {
-        "url": "https://www.cacet.org/web/2027creation/criteria.html",
-        "quote": "競賽採第一階段文件審查 60% ＋ 入圍實體展示 40%。"
-      },
       {
         "url": "https://www.cacet.org/web/2027creation/index.html",
         "quote": "參賽隊伍須派一名或以上參賽者至會場展示"
       },
       {
+        "url": "https://www.cacet.org/web/2027creation/stage-two.html",
+        "quote": "評審將親自前往各參賽隊伍攤位進行評分。"
+      },
+      {
         "url": "https://www.cacet.org/web/2027creation/index.html",
-        "quote": "臺北市大安區金華街187號 A棟2樓 作品展示A215 流光中庭"
+        "quote": "作品展示A215 流光中庭"
+      },
+      {
+        "url": "https://www.cacet.org/web/2027creation/index.html",
+        "quote": "頒獎地點政大公企中心 A2 國際會議廳\n臺北市大安區金華街187號 A棟2樓"
       }
     ]
   },
@@ -211,7 +223,7 @@
     ]
   },
   "prizes": {
-    "text": "中學組與大專組各競賽類別（人工智慧組、機器人創作組，大專組另有資訊教育與跨域應用組）：特優 1 名 2,000 元、優等 1 名 1,000 元、佳作 1 名，皆附獎狀。AI 協作挑戰賽另設年度最佳 AI 協作獎、最佳判斷與驗證獎、最佳跨域整合獎、最佳責任創新獎，各金獎 1 隊 1,000 元附獎狀、銀獎 1 隊獎狀；Google AI 應用獎限大專組，金獎 ASUS Googlebook 一台、銀獎 ASUS Chromebook 一台，附獎狀。",
+    "text": "中學組人工智慧組、機器人創作組及大專組人工智慧組、機器人創作組、資訊教育與跨域應用組，各頒特優 1 名新台幣 2,000 元、優等 1 名 1,000 元、佳作 1 名，皆附獎狀。AI 協作挑戰賽的年度最佳 AI 協作獎、最佳判斷與驗證獎、最佳跨域整合獎、最佳責任創新獎各頒金獎 1 隊 1,000 元與獎狀、銀獎 1 隊獎狀；Google AI 應用獎（限大專組含碩班）金獎 ASUS Googlebook 乙台、銀獎 ASUS Chromebook 乙台，皆附獎狀。未達評審標準得從缺。",
     "basis": "quote",
     "evidence": [
       {
@@ -220,15 +232,23 @@
       },
       {
         "url": "https://www.cacet.org/web/2027creation/awards.html",
-        "quote": "人工智慧組 特優一名 新台幣貳千元整；獎狀乙張 人工智慧組 優等一名 新台幣壹千元整；獎狀乙張 人工智慧組 佳作一名 獎狀乙張"
+        "quote": "特優一名\n新台幣貳千元整；獎狀乙張"
       },
       {
         "url": "https://www.cacet.org/web/2027creation/awards.html",
-        "quote": "年度最佳 AI 協作獎 金獎 1 隊 銀獎 1 隊 依 AI 協作(AI Collaboration)總評選出 2 隊 金獎：新台幣壹千元整；獎狀乙張 銀獎：獎狀乙張"
+        "quote": "優等一名\n新台幣壹千元整；獎狀乙張"
       },
       {
         "url": "https://www.cacet.org/web/2027creation/awards.html",
-        "quote": "限大專組（含碩班）。 依 AI 協作(AI Collaboration)總評，從符合本獎項限制之隊伍中選出 2 隊。 金獎：ASUS Googlebook 乙台；獎狀乙張 銀獎：ASUS Chromebook 乙台；獎狀乙張"
+        "quote": "金獎：新台幣壹千元整；獎狀乙張\n 銀獎：獎狀乙張"
+      },
+      {
+        "url": "https://www.cacet.org/web/2027creation/awards.html",
+        "quote": "金獎：ASUS Googlebook 乙台；獎狀乙張 \n 銀獎：ASUS Chromebook 乙台；獎狀乙張"
+      },
+      {
+        "url": "https://www.cacet.org/web/2027creation/awards.html",
+        "quote": "※ 若參賽作品未達評審標準，主辦單位保留部分獎項從缺之權利 ※"
       }
     ]
   },
@@ -237,12 +257,16 @@
     "basis": "quote",
     "evidence": [
       {
-        "url": "https://www.cacet.org/web/2027creation/eligibility.html",
-        "quote": "若作品發展過程有運用 AI，且願意呈現提問、判斷、測試與修正的過程，得額外勾選參加 AI 協作挑戰賽。"
+        "url": "https://www.cacet.org/web/2027creation/index.html",
+        "quote": "若作品發展過程有運用 AI，且願意呈現提問、判斷、測試與修正的過程，報名時得額外勾選參加 AI 協作挑戰賽，採獨立計分。"
       },
       {
         "url": "https://www.cacet.org/web/2027creation/eligibility.html",
-        "quote": "2. 必須使用 Gemini 內應用程式，包含Gemini Notebook。 3. 不得使用其他平台 AI 工具。"
+        "quote": "2. 必須使用 Gemini 內應用程式，包含Gemini Notebook。"
+      },
+      {
+        "url": "https://www.cacet.org/web/2027creation/eligibility.html",
+        "quote": "3. 不得使用其他平台 AI 工具。"
       }
     ]
   },
@@ -274,6 +298,10 @@
   },
   "found_via": [
     {
+      "name": "www.cacet.org",
+      "url": "https://www.cacet.org/web/2027creation/awards.html"
+    },
+    {
       "name": "forms.gle",
       "url": "https://forms.gle/3eDVxi9NwFHUHdyq6"
     },
@@ -283,14 +311,13 @@
     }
   ],
   "verification": {
-    "last_verified": "2026-12-18",
+    "last_verified": "2026-12-21",
     "method": "dual",
     "unread": [
       "附件一 參賽作品海報圖示製作尺寸",
       "附件二 作品說明範本",
       "附件三 參考書目寫作說明",
-      "附件四 AI 協作歷程紀錄表",
-      "實體展示說明頁"
+      "附件四 AI 協作歷程紀錄表"
     ],
     "note": null,
     "readers": [
@@ -298,9 +325,9 @@
       "claude-opus-5-5"
     ]
   },
-  "conflict": "榮譽獎項頁的 Google AI 應用獎名次欄寫金獎 1 隊、銀獎 2 隊，同列說明寫選出 2 隊。",
   "first_seen": "2026-11-20",
-  "updated": "2026-12-18",
+  "updated": "2026-12-21",
+  "conflict": "榮譽獎項頁的 Google AI 應用獎列金獎 1 隊、銀獎 2 隊，同一欄又寫從符合限制之隊伍中選出 2 隊。",
   "level": "verified",
   "url": "https://yuanaruru.com/tw-hs-contests/contests/2027-cacet-creation-ai/",
   "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2027-cacet-creation-ai.md"
