@@ -3,7 +3,7 @@ title: "STR 賽創爾國際人型機器人格鬥賽"
 description: "隊伍自製二足人型機器人，分輕量級與重量級在擂台上遙控格鬥對戰。"
 appliesTo: "2026 這一屆"
 caveat: "報名已於 2026-12-14 22:59 截止。"
-lastVerified: 2026-12-21
+lastVerified: 2026-12-22
 kind: "contest"
 deadline: "2026-12-14"
 sources:

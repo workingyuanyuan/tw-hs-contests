@@ -3,7 +3,7 @@ title: "115 學年度國際身心障礙者日宣導週活動藝文比賽"
 description: "彰化縣國小至高中職學生以認識與關懷身心障礙者為題，繳交繪畫或作文作品。"
 appliesTo: "115 學年度 這一屆"
 caveat: "報名已於 2026-12-09 截止。"
-lastVerified: 2026-12-21
+lastVerified: 2026-12-22
 kind: "contest"
 deadline: "2026-12-09"
 sources:

@@ -3,7 +3,7 @@ title: "2027高中生面對永續發展目標SDGs探究與實作學習成果國�
 description: "高中職學生1至4人組隊，以中文或英文發表與永續發展相關的探究與實作學習成果。"
 appliesTo: "2027 這一屆"
 caveat: "日期與時間都是臺灣時間。"
-lastVerified: 2026-12-21
+lastVerified: 2026-12-22
 kind: "contest"
 deadline: "2027-02-26"
 sources:

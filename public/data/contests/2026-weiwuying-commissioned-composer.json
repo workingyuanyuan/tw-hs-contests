@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "id": "2026-weiwuying-commissioned-composer",
-  "title": "【衛武營國際音樂節】2027年作曲工作坊 暨 【2028衛武營委創作曲家】 甄選計畫",
+  "title": "【衛武營國際音樂節】2027年作曲工作坊暨【2028衛武營委創作曲家】甄選計畫",
   "edition": "2027年作曲工作坊／2028衛武營委創作曲家",
-  "summary": "40歲以下作曲家以5-20人管絃樂團編制的原創作品提案，爭取作曲工作坊或委託創作資格。",
+  "summary": "40 歲以下作曲家以 5 至 20 人管絃樂團編制的原創作品提案，甄選作曲工作坊學員與委創作曲家。",
   "organizers": [
     {
       "name": "國家表演藝術中心衛武營國家藝術文化中心",
@@ -49,8 +49,22 @@
   },
   "dates": [
     {
+      "kind": "registration_deadline",
+      "label": "線上報名表填寫及資料上傳截止",
+      "date": "2026-12-22",
+      "time": "18:00",
+      "original": "2026年12月22日（二）下午6:00",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://aiap.npac-weiwuying.org/news/6afd58fa4a72cba2958a5d58",
+          "quote": "申請人應自即日起至2026年12月22日（二）下午6:00前填寫【線上報名表】，並按指示上傳相關資料："
+        }
+      ]
+    },
+    {
       "kind": "submission_deadline",
-      "label": "線上報名及資料上傳截止",
+      "label": "甄選收件截止",
       "date": "2026-12-22",
       "time": "18:00",
       "original": "2026年12月22日（二）下午6:00",
@@ -64,7 +78,7 @@
     },
     {
       "kind": "result_announcement",
-      "label": "入選名單公布於衛武營官方網站（此日前）",
+      "label": "入選名單公布（此日前）",
       "date": "2027-01-29",
       "time": null,
       "original": "2027年1月29日（五）前",
@@ -78,7 +92,7 @@
     },
     {
       "kind": "other",
-      "label": "2027年作曲工作坊（4月13-14日，入選者須出席）",
+      "label": "入選者參加2027年作曲工作坊（預定4月13–14日）",
       "date": "2027-04-13",
       "time": null,
       "original": "4月13-14日",
@@ -94,18 +108,23 @@
   "deliverables": [
     {
       "stage": "報名",
-      "what": "提案作品總譜（PDF）及錄音檔或MIDI檔；報名作曲工作坊者1件、報名委創作曲家者2件",
+      "what": "提案作品總譜 PDF（報名作曲工作坊 1 件、報名委創作曲家 2 件）",
       "how": "online"
     },
     {
       "stage": "報名",
-      "what": "中英文樂曲解說與個人簡歷（PDF與DOCX）、身分證或居留證影本、公職人員及關係人身分關係揭露表、作品繳交切結書",
+      "what": "提案作品之錄音檔（MP3、WMA 或 WAV）或 MIDI 檔",
       "how": "online"
     },
     {
-      "stage": "入選後",
-      "what": "出席2027年作曲工作坊；委創作曲家入選者另創作一首10-12分鐘曲目",
-      "how": "onsite"
+      "stage": "報名",
+      "what": "中英文樂曲解說與中英文個人簡歷（PDF 與 DOCX）",
+      "how": "online"
+    },
+    {
+      "stage": "報名",
+      "what": "身分證或居留證正反面影本、簽名之公職人員及關係人身分關係揭露表與作品繳交切結書",
+      "how": "online"
     }
   ],
   "attendance": {
@@ -119,7 +138,7 @@
       },
       {
         "url": "https://aiap.npac-weiwuying.org/news/6afd58fa4a72cba2958a5d58",
-        "quote": "本計畫不提供入選者交通、餐食等參與計畫相關衍生費用。"
+        "quote": "國家表演藝術中心衛武營國家藝術文化中心（下稱本場館）"
       }
     ]
   },
@@ -132,12 +151,12 @@
         "url": "https://aiap.npac-weiwuying.org/news/6afd58fa4a72cba2958a5d58"
       },
       {
-        "url": "https://bhuntr.com/tw/competitions/wupqa9fl3zppn4ofsr"
+        "url": "https://aiap.npac-weiwuying.org/api/files/842f0b42bbf447b23579247602e0b1f0/local/附件二【衛武營國際音樂節】作曲工作坊暨作曲家甄選計畫-個人作品繳交切結書.pdf"
       }
     ]
   },
   "prizes": {
-    "text": "作曲工作坊入選者至多2名，參與2027年衛武營國際音樂節作曲工作坊，由陳銀淑與伯恩．理查．多伊奇指導。委創作曲家入選者至多2名，同樣參與工作坊，並受衛武營委託創作一首10-12分鐘曲目，於衛武營2028年主辦節目中公開演出；編制、費用、期程另行議定並簽署委託創作合約。",
+    "text": "作曲工作坊入選至多 2 名，參與 2027 年衛武營國際音樂節作曲工作坊並接受陳銀淑與伯恩．理查．多伊奇指導；委創作曲家入選至多 2 名，亦參與工作坊，並受託創作一首 10 至 12 分鐘曲目，於衛武營 2028 年主辦節目公開演出，委託費用另行議定。交通、餐食等費用不提供。",
     "basis": "quote",
     "evidence": [
       {
@@ -146,11 +165,15 @@
       },
       {
         "url": "https://aiap.npac-weiwuying.org/news/6afd58fa4a72cba2958a5d58",
-        "quote": "入選者至多2名，可直接參與【2027年衛武營國際音樂節】作曲工作坊，另將由衛武營委託為【2028衛武營委創作曲家】，每位入選者需創作一首長度10-12分鐘之曲目，並於由衛武營擇期於衛武營2028年主辦節目節目中公開演出。"
+        "quote": "入選者至多2名，可直接參與【2027年衛武營國際音樂節】作曲工作坊，另將由衛武營委託為【2028衛武營委創作曲家】，每位入選者需創作一首長度10-12分鐘之曲目"
       },
       {
         "url": "https://aiap.npac-weiwuying.org/news/6afd58fa4a72cba2958a5d58",
-        "quote": "衛武營將與作曲家另行議定委託創作之編制、費用、期程，並簽署委託創作合約書。"
+        "quote": "並於由衛武營擇期於衛武營2028年主辦節目節目中公開演出。衛武營將與作曲家另行議定委託創作之編制、費用、期程，並簽署委託創作合約書。"
+      },
+      {
+        "url": "https://aiap.npac-weiwuying.org/news/6afd58fa4a72cba2958a5d58",
+        "quote": "本計畫不提供入選者交通、餐食等參與計畫相關衍生費用。"
       }
     ]
   },
@@ -182,12 +205,16 @@
   },
   "found_via": [
     {
+      "name": "aiap.npac-weiwuying.org",
+      "url": "https://aiap.npac-weiwuying.org/api/files/4affda727e1481c0bff21343f5bbc771/local/附件一公職人員及關係人身分關係揭露表.pdf"
+    },
+    {
       "name": "獎金獵人 競賽平台",
       "url": "https://bhuntr.com/tw/competitions/wupqa9fl3zppn4ofsr"
     }
   ],
   "verification": {
-    "last_verified": "2026-12-18",
+    "last_verified": "2026-12-22",
     "method": "dual",
     "unread": [],
     "note": null,
@@ -197,7 +224,7 @@
     ]
   },
   "first_seen": "2026-12-18",
-  "updated": "2026-12-18",
+  "updated": "2026-12-22",
   "level": "verified",
   "url": "https://yuanaruru.com/tw-hs-contests/contests/2026-weiwuying-commissioned-composer/",
   "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2026-weiwuying-commissioned-composer.md"

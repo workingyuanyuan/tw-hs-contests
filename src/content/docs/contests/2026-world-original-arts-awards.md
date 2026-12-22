@@ -3,7 +3,7 @@ title: "世界原創藝術大獎（World Original Arts Awards）"
 description: "不限年齡與國籍的創作者，就美術、設計、數位媒體、表演或身體藝術類別各繳交一件原創作品。"
 appliesTo: "2026 這一屆"
 caveat: "報名已於 2026-12-08 23:59 截止。"
-lastVerified: 2026-12-21
+lastVerified: 2026-12-22
 kind: "contest"
 deadline: "2026-12-08"
 sources:

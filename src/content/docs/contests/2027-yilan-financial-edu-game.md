@@ -3,7 +3,7 @@ title: "115學年度高級中等以下學校金融基礎教育融入教學－金
 description: "宜蘭縣高級中等以下學校師生參加以金融基礎教育為主題的互動遊戲甄選。"
 appliesTo: "115 學年度 這一屆"
 caveat: "日期與時間都是臺灣時間。"
-lastVerified: 2026-12-21
+lastVerified: 2026-12-22
 kind: "contest"
 deadline: "2027-02-26"
 sources:

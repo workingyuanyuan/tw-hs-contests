@@ -3,7 +3,7 @@ title: "第五屆中小學生成語故事徵文比賽"
 description: "國小三年級至高中職學生以協會成語故事影音播出的成語為題，寫作成語故事徵文作品投稿。"
 appliesTo: "第五屆 這一屆"
 caveat: "日期與時間都是臺灣時間。"
-lastVerified: 2026-12-21
+lastVerified: 2026-12-22
 kind: "contest"
 deadline: "2027-04-15"
 sources:

@@ -3,7 +3,7 @@ title: "世界綠色永續設計獎 (World Green Sustainable Design Award)"
 description: "學生、設計師、工作室與品牌就 45 個類別之一，提交回應環境議題的永續設計或藝術作品參評。"
 appliesTo: "2027 Spring Season 這一屆"
 caveat: "高中職學生與大專生或社會人士同組評比。"
-lastVerified: 2026-12-21
+lastVerified: 2026-12-22
 kind: "contest"
 deadline: "2027-02-08"
 sources:

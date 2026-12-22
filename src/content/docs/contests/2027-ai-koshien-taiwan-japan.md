@@ -3,7 +3,7 @@ title: "日台高校AI甲子園"
 description: "全國高中職生 1 至 3 人組隊參加工作坊，以 AI 影像辨識實作與日本高校隊伍競賽。"
 appliesTo: "2027 這一屆"
 caveat: "日期與時間都是臺灣時間。"
-lastVerified: 2026-12-21
+lastVerified: 2026-12-22
 kind: "contest"
 deadline: "2027-01-10"
 sources:

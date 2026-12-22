@@ -3,7 +3,7 @@ title: "116 年青年壯遊臺灣─尋找感動地圖實踐計畫"
 description: "青年團隊提出探索臺灣各地的壯遊企劃，入選後實地執行並繳交成果報告與影片。"
 appliesTo: "116 年 這一屆"
 caveat: "日期與時間都是臺灣時間。"
-lastVerified: 2026-12-21
+lastVerified: 2026-12-22
 kind: "contest"
 deadline: "2027-03-31"
 sources:

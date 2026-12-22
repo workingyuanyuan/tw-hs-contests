@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "id": "2026-ia-camera",
-  "title": "2026農田水利之美全國攝影大賽",
+  "title": "2026農田水利之美 全國攝影大賽",
   "edition": "2026",
-  "summary": "愛好攝影者拍攝指定農田水利設施結合人文的照片，分空拍與地面兩組投稿。",
+  "summary": "攝影愛好者拍攝指定農田水利設施結合人文生活的照片，分空拍與地面兩組投稿。",
   "organizers": [
     {
       "name": "農業部農田水利署",
@@ -35,12 +35,16 @@
     "nomination": "none",
     "team_min": 1,
     "team_max": 1,
-    "teacher": "unknown",
+    "teacher": "none",
     "basis": "quote",
     "evidence": [
       {
         "url": "https://theme.ia.gov.tw/camera/Article.aspx?a=221",
         "quote": "全國各界愛好攝影人士。（參賽者未滿18歲者，需請法定代理人或監護人簽寫「法定代理人同意書」）"
+      },
+      {
+        "url": "https://bhuntr.com/tw/competitions/r2fhkbc5a6x54xwsmc",
+        "quote": "全場資格・身分不限"
       },
       {
         "url": "https://theme.ia.gov.tw/camera/Article.aspx?a=221",
@@ -49,35 +53,31 @@
       {
         "url": "https://theme.ia.gov.tw/camera/Article.aspx?a=221",
         "quote": "參賽作品必須為參賽者本人獨立創作之合法攝影作品"
-      },
-      {
-        "url": "https://bhuntr.com/tw/competitions/r2fhkbc5a6x54xwsmc",
-        "quote": "全場資格・身分不限"
       }
     ]
   },
   "dates": [
     {
       "kind": "submission_deadline",
-      "label": "作品收件截止",
+      "label": "線上報名及作品收件截止",
       "date": "2026-12-21",
       "time": "12:00",
-      "original": "2026.12.21 中午12:00止",
+      "original": "即日起至 2026.12.21 中午12:00止",
       "basis": "quote",
       "evidence": [
         {
           "url": "https://theme.ia.gov.tw/camera/Article.aspx?a=221",
-          "quote": "2026.12.21 中午12:00止（GMT+8臺灣標準時間）"
+          "quote": "即日起至 2026.12.21 中午12:00止"
         },
         {
           "url": "https://theme.ia.gov.tw/camera/",
-          "quote": "2026年12月21日 中午 12:00止"
+          "quote": "即日起至 2026年12月21日 中午 12:00止"
         }
       ]
     },
     {
       "kind": "result_announcement",
-      "label": "得獎名單公告（之前）",
+      "label": "決選公告、得獎名單公布（此日前）",
       "date": "2027-02-22",
       "time": null,
       "original": "2027年2月22日前",
@@ -86,23 +86,27 @@
         {
           "url": "https://theme.ia.gov.tw/camera/Article.aspx?a=221",
           "quote": "本活動得獎名單公告訂於：2027年2月22日前，公布於本網站、農業部農田水利署網站及社群粉絲團"
+        },
+        {
+          "url": "https://theme.ia.gov.tw/camera/",
+          "quote": "決選公告 2027年2月22日前"
         }
       ]
     }
   ],
   "deliverables": [
     {
-      "stage": "線上報名投稿",
-      "what": "攝影作品數位檔（JPG、PNG、TIF、RAW，每張 1MB 以上、10MB 以內，至少 3000×3600 pixels 或 800 萬畫素，不得含註記或浮水印）",
+      "stage": "線上報名",
+      "what": "攝影作品數位檔（JPG、PNG、TIF、RAW，每張 1MB 至 10MB，至少 3000×3600 pixels 或 800 萬畫素），不得有註記或浮水印",
       "how": "online"
     },
     {
-      "stage": "線上報名投稿",
-      "what": "建設與人文連結性說明文字（30 字以上、100 字以內）",
+      "stage": "線上報名",
+      "what": "建設與人文連結的說明文字（30 字以上、100 字以內）",
       "how": "online"
     },
     {
-      "stage": "線上報名投稿",
+      "stage": "線上報名",
       "what": "參賽作品授權使用同意書；未滿 18 歲者另附法定代理人同意書",
       "how": "online"
     }
@@ -117,9 +121,6 @@
       },
       {
         "url": "https://theme.ia.gov.tw/camera/"
-      },
-      {
-        "url": "https://bhuntr.com/tw/competitions/r2fhkbc5a6x54xwsmc"
       }
     ]
   },
@@ -133,31 +134,28 @@
       },
       {
         "url": "https://theme.ia.gov.tw/camera/"
-      },
-      {
-        "url": "https://bhuntr.com/tw/competitions/r2fhkbc5a6x54xwsmc"
       }
     ]
   },
   "prizes": {
-    "text": "空拍攝影組與地面攝影組各設：金獎 1 名獎金 20,000 元、銀獎 1 名 15,000 元、銅獎 1 名 10,000 元、佳作 5 名各 1,000 元，皆附獎狀；總獎金 NT$100,000。",
+    "text": "空拍攝影組、地面攝影組各設金獎 1 名（獎金 20,000 元）、銀獎 1 名（15,000 元）、銅獎 1 名（10,000 元）、佳作 5 名（各 1,000 元），皆附獎狀；總獎金 100,000 元。",
     "basis": "quote",
     "evidence": [
       {
         "url": "https://bhuntr.com/tw/competitions/r2fhkbc5a6x54xwsmc",
-        "quote": "獎金20,000元、獎狀乙紙/名"
+        "quote": "金獎 1名 獎金20,000元、獎狀乙紙/名"
       },
       {
         "url": "https://bhuntr.com/tw/competitions/r2fhkbc5a6x54xwsmc",
-        "quote": "獎金15,000元、獎狀乙紙/名"
+        "quote": "銀獎 1名 獎金15,000元、獎狀乙紙/名"
       },
       {
         "url": "https://bhuntr.com/tw/competitions/r2fhkbc5a6x54xwsmc",
-        "quote": "獎金10,000元、獎狀乙紙/名"
+        "quote": "銅獎 1名 獎金10,000元、獎狀乙紙/名"
       },
       {
         "url": "https://bhuntr.com/tw/competitions/r2fhkbc5a6x54xwsmc",
-        "quote": "獎金1,000元、獎狀乙紙/名"
+        "quote": "佳作 5名 獎金1,000元、獎狀乙紙/名"
       },
       {
         "url": "https://theme.ia.gov.tw/camera/",
@@ -174,9 +172,6 @@
       },
       {
         "url": "https://theme.ia.gov.tw/camera/"
-      },
-      {
-        "url": "https://bhuntr.com/tw/competitions/r2fhkbc5a6x54xwsmc"
       }
     ]
   },
@@ -188,17 +183,21 @@
         "url": "https://theme.ia.gov.tw/camera/Article.aspx?a=221"
       },
       {
-        "title": "參賽作品授權使用同意書",
+        "title": "參賽作品授權使用同意書（PDF）",
         "url": "https://theme.ia.gov.tw/camera/common/files/2026農田之美全國攝影大賽-參賽作品授權使用同意書.pdf"
       },
       {
-        "title": "法定代理人同意書",
+        "title": "法定代理人同意書（PDF）",
         "url": "https://theme.ia.gov.tw/camera/common/files/2026農田之美全國攝影大賽-法定代理人同意書.pdf"
       }
     ],
     "registration": "https://theme.ia.gov.tw/camera/Certificate.aspx"
   },
   "found_via": [
+    {
+      "name": "theme.ia.gov.tw",
+      "url": "https://theme.ia.gov.tw/camera/Certificate.aspx"
+    },
     {
       "name": "theme.ia.gov.tw",
       "url": "https://theme.ia.gov.tw/camera/Article.aspx?a=221"
@@ -213,22 +212,21 @@
     }
   ],
   "verification": {
-    "last_verified": "2026-12-21",
-    "method": "dual",
+    "last_verified": "2026-12-22",
+    "method": "single",
     "unread": [
-      "活動網站「活動獎項」頁",
+      "活動獎項頁（獎項說明）",
       "拍攝範圍點位地圖"
     ],
     "note": null,
     "readers": [
-      "claude-opus-5-5",
       "claude-opus-5-5"
     ]
   },
   "first_seen": "2026-11-20",
-  "updated": "2026-12-21",
-  "conflict": "活動網站的活動辦法只要求空拍作品保留拍攝時的衛星定位資料，獎金獵人刊登的簡章則寫所有參賽作品都須保留衛星座標定位資料。",
-  "level": "verified",
+  "updated": "2026-12-22",
+  "conflict": "活動網站的活動辦法規定以空拍形式拍攝的參賽作品須保留拍攝時的衛星定位資料；主辦單位刊登於獎金獵人的活動簡章則寫所有參賽作品都須保留衛星座標定位資料。",
+  "level": "checked",
   "url": "https://yuanaruru.com/tw-hs-contests/contests/2026-ia-camera/",
   "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2026-ia-camera.md"
 }

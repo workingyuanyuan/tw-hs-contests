@@ -3,7 +3,7 @@
   "id": "2026-see-think-wonder",
   "title": "2027 See Think Wonder 思考挑戰賽",
   "edition": "2027",
-  "summary": "國、高中生三人一組，觀察生活中的指定景物，撰寫觀察與思考報告書參賽。",
+  "summary": "國中生、高中生 3 人一組，以觀察、推論與提議的思考模式針對生活景物撰寫報告並提案。",
   "organizers": [
     {
       "name": "雙橡教育",
@@ -11,13 +11,13 @@
     }
   ],
   "categories": [
-    "其他"
+    "社會人文",
+    "創業與企劃"
   ],
   "eligibility": {
     "levels": [
       "國中",
-      "高中",
-      "高職"
+      "高中"
     ],
     "division": "mixed",
     "regions": [
@@ -36,10 +36,6 @@
       {
         "url": "https://www.stwchallenge.org/challengeway",
         "quote": "參賽形式：採團體賽制，每組 3 人，自行組隊後填表報名；亦可獨自填表報名、由主辦單位協助隨機組隊，2027.01.08（五）名單公布後恕無法申請隊伍更換。"
-      },
-      {
-        "url": "https://www.stwchallenge.org/apply",
-        "quote": "不論國籍，只要你對 See Think Wonder 思考挑戰賽有興趣，且正在就讀國、高中（或同等學歷），都歡迎報名參賽！"
       }
     ]
   },
@@ -48,19 +44,19 @@
       "kind": "registration_deadline",
       "label": "報名截止",
       "date": "2026-12-21",
-      "time": "23:59",
-      "original": "2026.12.21（一）11:59 p.m.",
+      "time": null,
+      "original": "2026.12.21（一）",
       "basis": "quote",
       "evidence": [
         {
-          "url": "https://www.stwchallenge.org/apply",
-          "quote": "報名開放至 2026.12.21（一）11:59 p.m."
+          "url": "https://www.stwchallenge.org/challengeway",
+          "quote": "報名截止 2026.12.21（一）"
         }
       ]
     },
     {
       "kind": "other",
-      "label": "書審題目與組隊名單公布",
+      "label": "書審題目公布、組隊名單公布",
       "date": "2027-01-08",
       "time": null,
       "original": "2027.01.08（五）",
@@ -68,7 +64,7 @@
       "evidence": [
         {
           "url": "https://www.stwchallenge.org/challengeway",
-          "quote": "報告書撰寫指引將於 2027.01.08（五）以信件公布"
+          "quote": "書審題目公布 2027.01.08（五）"
         },
         {
           "url": "https://www.stwchallenge.org/challengeway",
@@ -78,7 +74,7 @@
     },
     {
       "kind": "submission_deadline",
-      "label": "報告書提交截止",
+      "label": "報告書書審提交截止",
       "date": "2027-02-19",
       "time": null,
       "original": "2027.01.08（五）- 2027.02.19（五）",
@@ -92,7 +88,7 @@
     },
     {
       "kind": "other",
-      "label": "前 30 名隊伍線上口試",
+      "label": "線上口試（書審前 30 名隊伍）",
       "date": "2027-03-20",
       "time": null,
       "original": "2027.03.20（六）",
@@ -106,7 +102,7 @@
     },
     {
       "kind": "final_event",
-      "label": "前 15 名隊伍實體黑客松（三日，至 4 月 25 日）",
+      "label": "實體黑客松（口試前 15 名隊伍，三日至 4 月 25 日）",
       "date": "2027-04-23",
       "time": null,
       "original": "2027.04.23（五）- 2027.04.25（日）",
@@ -114,7 +110,7 @@
       "evidence": [
         {
           "url": "https://www.stwchallenge.org/challengeway",
-          "quote": "日期：2027.04.23（五）- 2027.04.25（日），於臺灣大學實體進行，具體細節將於晉級後通知，並會協助提供公假之申請公文"
+          "quote": "日期：2027.04.23（五）- 2027.04.25（日），於臺灣大學實體進行"
         }
       ]
     }
@@ -122,17 +118,17 @@
   "deliverables": [
     {
       "stage": "關卡 1｜報告書書審",
-      "what": "每位參賽者各自提交報告書，寫下對指定景物的觀察與思考過程",
+      "what": "每位參賽者各自提交報告書，彙整對指定景物的觀察與思考過程",
       "how": "online"
     },
     {
-      "stage": "關卡 2｜線上口試（前 30 名隊伍）",
-      "what": "小組線上即時問答，每組約 15-20 分鐘，須全員出席",
+      "stage": "關卡 2｜線上口試（書審前 30 名隊伍）",
+      "what": "小組全員線上即時問答，每組約 15-20 分鐘",
       "how": "online"
     },
     {
-      "stage": "關卡 3｜實體黑客松（前 15 名隊伍）",
-      "what": "兩日培訓與團隊討論後，第三日下午提案報告",
+      "stage": "關卡 3｜實體黑客松（口試前 15 名隊伍）",
+      "what": "以真實情境發想創造，三日全員出席，第三日下午提案報告",
       "how": "onsite"
     }
   ],
@@ -143,11 +139,11 @@
     "evidence": [
       {
         "url": "https://www.stwchallenge.org/challengeway",
-        "quote": "日期：2027.04.23（五）- 2027.04.25（日），於臺灣大學實體進行，具體細節將於晉級後通知，並會協助提供公假之申請公文"
+        "quote": "日期：2027.04.23（五）- 2027.04.25（日），於臺灣大學實體進行"
       },
       {
         "url": "https://www.stwchallenge.org/challengeway",
-        "quote": "進行方式：以真實的情境發想創造，前兩日為參賽者培訓及團隊討論，第三日下午為提案報告；三日皆須全員出席"
+        "quote": "報告書書審與線上口試將全程採線上方式進行；晉級黑客松的團隊，則需全程參與為期三天的實體競賽，地點位於台北市，並自行負擔相關旅宿、交通⋯等支出。"
       }
     ]
   },
@@ -158,12 +154,12 @@
     "evidence": [
       {
         "url": "https://www.stwchallenge.org/challengeway",
-        "quote": "A：參賽者不需要付報名費，本賽事由捐款人及雙橡教育贊助。"
+        "quote": "參賽者不需要付報名費，本賽事由捐款人及雙橡教育贊助。"
       }
     ]
   },
   "prizes": {
-    "text": "書審依個人分數頒發金、銀、銅等思考力證書，完整提交未達銅級者得參加證明；晉級黑客松者各得雙橡海外課程獎學金 2 萬元；黑客松冠軍隊伍每人台灣香港來回機票乙張；2028 雙橡美國 HTH 計畫全額贊助 1 名（國一、國二生改頒雙橡海外課程獎學金）；完成黑客松之隊伍得參賽證明。",
+    "text": "書審後頒發金／銀／銅級 See Think Wonder 思考力證書，時限內提交完整報告書而未達銅級者獲參加證明；晉級黑客松者獲雙橡海外課程獎學金 2 萬元；黑客松冠軍隊伍每人台灣香港來回機票乙張；2028 雙橡美國 HTH 計畫全額贊助 1 名（國一、國二生改頒雙橡海外課程獎學金）；完成黑客松之隊伍獲黑客松參賽證明。",
     "basis": "quote",
     "evidence": [
       {
@@ -196,26 +192,30 @@
   "links": {
     "official": "https://www.stwchallenge.org/challengeway",
     "rules": [],
-    "registration": "https://forms.gle/URzz2QWAGcqr72aZ9"
+    "registration": "https://www.stwchallenge.org/apply"
   },
   "found_via": [
+    {
+      "name": "forms.gle",
+      "url": "https://forms.gle/URzz2QWAGcqr72aZ9"
+    },
     {
       "name": "南投高中 最新消息",
       "url": "https://www.ntsh.ntct.edu.tw/ischool/public/news_view/show.php?nid=22592"
     }
   ],
   "verification": {
-    "last_verified": "2026-12-21",
-    "method": "disputed",
+    "last_verified": "2026-12-22",
+    "method": "single",
     "unread": [
       "報告書撰寫指引（2027.01.08 以信件公布）"
     ],
-    "note": "兩次讀取的關鍵事實不一致：參賽對象：['高中', '高職'] 對 ['高中']",
+    "note": null,
     "readers": [
-      "claude-opus-5-5",
       "claude-opus-5-5"
     ]
   },
   "first_seen": "2026-11-20",
-  "updated": "2026-11-24"
+  "updated": "2026-12-22",
+  "conflict": "「本屆賽事」頁的賽事流程寫思考力證書依據個人分數頒發，同頁常見 Q&A 則寫依據各小組成績頒發不同等級的證書。"
 }

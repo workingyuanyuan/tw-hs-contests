@@ -3,7 +3,7 @@
   "id": "2027-cgb-thanks-creation",
   "title": "2027年度感恩創作活動",
   "edition": "2027",
-  "summary": "各年齡參賽者以感恩的人、事、物為主題，創作繪圖、短文、新詩或自拍感恩影片。",
+  "summary": "幼兒、學生與成人以心中感恩的人事物為主題，創作繪圖、短文、新詩或自拍感恩影片。",
   "organizers": [
     {
       "name": "長庚生技",
@@ -28,7 +28,6 @@
       "國小",
       "國中",
       "高中",
-      "高職",
       "大專",
       "社會人士"
     ],
@@ -76,16 +75,12 @@
         {
           "url": "https://www.cgb.com.tw/j2j0n/ThanksActivity.do",
           "quote": "2027/01/01～2027/03/21"
-        },
-        {
-          "url": "https://www.cgb.com.tw/j2j0n/ThanksActivity.do",
-          "quote": "2.掛號寄至：105台北市敦化北路205號2樓，長庚生物科技「感恩創作推展小組」收(收件日以郵戳為憑)"
         }
       ]
     },
     {
       "kind": "submission_deadline",
-      "label": "維康、杏一醫療用品連鎖門市親自交件截止",
+      "label": "親自交件至維康、杏一醫療用品連鎖門市者收件截止",
       "date": "2027-03-15",
       "time": null,
       "original": "2027/1/1~2027/3/15",
@@ -99,7 +94,7 @@
     },
     {
       "kind": "result_announcement",
-      "label": "得獎公佈",
+      "label": "得獎公佈（6月下旬）",
       "date": null,
       "time": null,
       "original": "2027年6月下旬",
@@ -114,18 +109,18 @@
   ],
   "deliverables": [
     {
-      "stage": "繪圖類",
-      "what": "八開圖畫紙繪圖作品（畫具不限），附 20 字內短句說明，作品背面貼報名資料；可親送長庚生技、維康、杏一門市",
+      "stage": "繪圖",
+      "what": "八開圖畫紙上的繪圖作品（畫具不限），附20字內短句說明，背面貼報名資料",
       "how": "mail"
     },
     {
-      "stage": "短文類、新詩類",
-      "what": "寫在 600 字稿紙上的作品（可用印表機列印），作品背面貼報名資料；可親送門市",
+      "stage": "短文、新詩",
+      "what": "寫在600字稿紙上的作品（可用印表機列印），背面貼報名資料",
       "how": "mail"
     },
     {
-      "stage": "自拍感恩影片類",
-      "what": "mp4 格式影片，五分鐘以內，於官網活動頁面報名並上傳",
+      "stage": "自拍感恩影片",
+      "what": "5分鐘內的mp4影片，於報名網頁上傳",
       "how": "online"
     }
   ],
@@ -136,6 +131,9 @@
     "evidence": [
       {
         "url": "https://www.cgb.com.tw/j2j0n/ThanksActivity.do"
+      },
+      {
+        "url": "https://www.cgb.com.tw/j2j0n/ActivityNews/preview/5J780YHQPKH_4140.do"
       }
     ]
   },
@@ -146,11 +144,14 @@
     "evidence": [
       {
         "url": "https://www.cgb.com.tw/j2j0n/ThanksActivity.do"
+      },
+      {
+        "url": "https://www.cgb.com.tw/j2j0n/ActivityNews/preview/5J780YHQPKH_4140.do"
       }
     ]
   },
   "prizes": {
-    "text": "繪圖、短文各組及新詩：第一名獎金 8,000 元、第二名 5,000 元、第三名 3,000 元，前 3 名及佳作各得獎狀及獎品；自拍感恩影片：優選每部獎金 10,000 元，佳作每部長庚生技禮券 2000 元，優選及佳作各得獎狀。",
+    "text": "繪圖、短文、新詩各組第一名獎金8,000元、第二名5,000元、第三名3,000元，前3名及佳作各得獎狀及獎品；感恩影片優選每部獎金10,000元，佳作每部長庚生技禮券2000元，皆得獎狀。",
     "basis": "quote",
     "evidence": [
       {
@@ -212,21 +213,21 @@
     }
   ],
   "verification": {
-    "last_verified": "2026-12-21",
-    "method": "dual",
+    "last_verified": "2026-12-22",
+    "method": "disputed",
     "unread": [
-      "報名表",
+      "報名表（貼於作品背面）",
       "收件明細表"
     ],
-    "note": null,
+    "note": "兩次讀取的關鍵事實不一致：參賽對象：['高中'] 對 ['高中', '高職']",
     "readers": [
       "claude-opus-5-5",
       "claude-opus-5-5"
     ]
   },
   "first_seen": "2026-12-02",
-  "updated": "2026-12-17",
-  "level": "verified",
-  "url": "https://yuanaruru.com/tw-hs-contests/contests/2027-cgb-thanks-creation/",
-  "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2027-cgb-thanks-creation.md"
+  "updated": "2026-12-22",
+  "level": "unverified",
+  "url": null,
+  "markdown": null
 }
