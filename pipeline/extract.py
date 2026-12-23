@@ -611,6 +611,18 @@ def clean_all_links() -> list:
     return changed
 
 
+def still_reads(old, rec) -> bool:
+    """Whether a new reading of the record `old` is still of its edition. When the readers name the edition
+    in two ways that same_edition cannot join (「2027」 and 「2027 第三屆…市集」), the reading becomes `<id>-2` and is
+    judged the same contest once (`pnpm daily same`); from then on it is the record's own reading. Merging
+    it back every time would keep the older content, and the re-check would find the same change every day."""
+    if same_edition(old, rec):
+        return True
+    twin = re.compile(re.escape(old["id"]) + r"-\d+")
+    judged = any(old["id"] in pair and any(twin.fullmatch(x) for x in pair) for pair in load_judged()["same"])
+    return judged and not editions_differ(old, rec)
+
+
 def place(rec, cand, readers, method, note):
     """Fill the fields the script owns and write the record. Returns its id."""
     clean_links(rec)
@@ -618,7 +630,7 @@ def place(rec, cand, readers, method, note):
     old_path = CONTESTS / f"{cand.get('record')}.json"
     if not old_path.exists():  # set aside while it waited to be read again
         old_path = ROOT / "data/stale" / f"{cand.get('record')}.json"
-    if cand.get("record") and old_path.exists() and not same_edition(json.loads(old_path.read_text(encoding="utf-8")), rec):
+    if cand.get("record") and old_path.exists() and not still_reads(json.loads(old_path.read_text(encoding="utf-8")), rec):
         cand["record"] = None  # its page now describes another edition, which is a record of its own
     if cand.get("record"):  # read again for an existing record: keep its id
         rec["id"] = cand["record"]

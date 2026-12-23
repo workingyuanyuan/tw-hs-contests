@@ -366,7 +366,9 @@ def successor(path: str, links: set, written: set, queue) -> str | None:
 
     A contest page: the candidates that share a link with it name the record they now read into.
     Exactly one record other than its own, with a page, is its successor (a renamed or merged
-    record); its own id, several, or none mean no successor. A deadline month: its archive month."""
+    record); its own id means no successor. Several or none (a contest whose links another contest
+    shares): the one record with a page that was judged the same contest (`pnpm daily same`), else
+    no successor. A deadline month: its archive month."""
     folder, name = path.split("/", 1)
     if folder == "deadlines":
         return f"archive/{name}" if f"archive/{name}" in written else None
@@ -377,7 +379,15 @@ def successor(path: str, links: set, written: set, queue) -> str | None:
     if name in records:
         return None
     pages = {f"contests/{r}" for r in records} & written
-    return pages.pop() if len(records) == 1 and len(pages) == 1 else None
+    if len(records) == 1 and len(pages) == 1:
+        return pages.pop()
+    import extract  # noqa: PLC0415  as in update_moved
+    pairs, same, grown = extract.load_judged()["same"], {name}, True
+    while grown:  # judgements join through each other, as in extract.merge_duplicates
+        grown = {x for p in pairs if same & set(p) for x in p} - same
+        same |= grown
+    pages = {f"contests/{r}" for r in same} & written
+    return pages.pop() if len(pages) == 1 else None
 
 
 def edition_overlaps(extract, a, b) -> bool:
