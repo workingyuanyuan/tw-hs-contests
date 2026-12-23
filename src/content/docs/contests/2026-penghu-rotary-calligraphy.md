@@ -3,7 +3,7 @@ title: "2026年澎湖縣「澎湖扶輪社盃」第七屆書法比賽"
 description: "澎湖縣國小中年級至高中職學生以書法書寫七言春聯，分四組評選。"
 appliesTo: "第七屆 這一屆"
 caveat: "報名已於 2026-12-11 截止。"
-lastVerified: 2026-12-22
+lastVerified: 2026-12-23
 kind: "contest"
 deadline: "2026-12-11"
 sources:

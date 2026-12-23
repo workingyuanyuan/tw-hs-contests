@@ -3,7 +3,7 @@ title: "中華民國116年青年獎章"
 description: "18 至 45 歲青年經機關團體、學校或個人推薦，以優良德行與傑出成就事蹟角逐十類青年獎章。"
 appliesTo: "116 年 這一屆"
 caveat: "高中職學生與大專生或社會人士同組評比。"
-lastVerified: 2026-12-22
+lastVerified: 2026-12-23
 kind: "contest"
 deadline: "2026-12-31"
 sources:

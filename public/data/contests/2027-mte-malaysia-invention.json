@@ -1,0 +1,255 @@
+{
+  "schema": 1,
+  "id": "2027-mte-malaysia-invention",
+  "title": "2027年第26屆馬來西亞MTE國際發明展暨發明競賽",
+  "edition": "2027 第 26 屆",
+  "summary": "發明人以發明作品參加馬來西亞 MTE 國際發明展，由大會評審團評鑑並頒發獎牌。",
+  "organizers": [
+    {
+      "name": "中華創新發明學會",
+      "role": "主辦"
+    },
+    {
+      "name": "台灣國際發明得獎協會",
+      "role": "主辦"
+    },
+    {
+      "name": "國際創新發明聯盟總會",
+      "role": "主辦"
+    },
+    {
+      "name": "馬來西亞科技部",
+      "role": "指導"
+    },
+    {
+      "name": "馬來西亞教育部",
+      "role": "指導"
+    }
+  ],
+  "categories": [
+    "工程與製造",
+    "設計"
+  ],
+  "eligibility": {
+    "levels": [
+      "國小",
+      "國中",
+      "高中",
+      "高職",
+      "五專",
+      "大專",
+      "社會人士"
+    ],
+    "division": "mixed",
+    "regions": [
+      "全國"
+    ],
+    "nomination": "none",
+    "team_min": null,
+    "team_max": null,
+    "teacher": "optional",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.innosociety.org/m/404-1649-120814.php?Lang=zh-tw",
+        "quote": "若您全團隊為18歲(含)以下發明人(例如國小/國中/高中學生)，可以有一名成人擔任指導老師，請於E-mail載明報名青少年組，超過二個大人請報一般組。"
+      },
+      {
+        "url": "https://bhuntr.com/tw/competitions/aq7diep16epflzy0ej",
+        "quote": "全場資格・身分不限"
+      },
+      {
+        "url": "https://bhuntr.com/tw/competitions/aq7diep16epflzy0ej",
+        "quote": "全場資格・國籍不限"
+      },
+      {
+        "url": "https://www.innosociety.org/m/404-1649-120814.php?Lang=zh-tw",
+        "quote": "請下載報名表填寫資料，再將所有的報名資料"
+      }
+    ]
+  },
+  "dates": [
+    {
+      "kind": "registration_deadline",
+      "label": "報名截止",
+      "date": "2027-02-22",
+      "time": null,
+      "original": "2027年2月22日(一)前",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.innosociety.org/m/404-1649-120814.php?Lang=zh-tw",
+          "quote": "六、報名日期：即日起至2027年2月22日(一)前截止"
+        }
+      ]
+    },
+    {
+      "kind": "submission_deadline",
+      "label": "報名資料與作品海報、照片等應備資料繳交截止",
+      "date": "2027-02-22",
+      "time": "17:00",
+      "original": "2027-02-22 17:00:00 UTC+08:00",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://bhuntr.com/tw/competitions/aq7diep16epflzy0ej",
+          "quote": "2027-02-22 17:00:00 UTC+08:00"
+        },
+        {
+          "url": "https://www.innosociety.org/m/404-1649-120814.php?Lang=zh-tw",
+          "quote": "請將各項應備資料於2027年2月22日(一)前"
+        }
+      ]
+    },
+    {
+      "kind": "submission_deadline",
+      "label": "線上展作品介紹影片繳交截止",
+      "date": "2027-03-05",
+      "time": null,
+      "original": "2027年3月5日(五)前",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.innosociety.org/m/404-1649-120814.php?Lang=zh-tw",
+          "quote": "線上展影片可至2027年3月5日(五)前繳交。"
+        }
+      ]
+    },
+    {
+      "kind": "final_event",
+      "label": "展覽與評鑑（4 月 8 日至 10 日，吉隆坡太子世貿中心，可選擇線上參展）",
+      "date": "2027-04-08",
+      "time": null,
+      "original": "2027年4月08日(四) ～10日(六)",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.innosociety.org/m/404-1649-120814.php?Lang=zh-tw",
+          "quote": "五、展覽日期：2027年4月08日(四) ～10日(六)"
+        },
+        {
+          "url": "https://www.innosociety.org/m/404-1649-120814.php?Lang=zh-tw",
+          "quote": "大會評審團於參展期間進行評鑑"
+        }
+      ]
+    }
+  ],
+  "deliverables": [
+    {
+      "stage": "報名",
+      "what": "中英文報名表及摘要、作品專利證書影本或國際期刊發表論文、作品照片 2 張",
+      "how": "online"
+    },
+    {
+      "stage": "報名",
+      "what": "作品海報檔案（線上展 21 x 29 cm；實體展寬 70 cm）",
+      "how": "online"
+    },
+    {
+      "stage": "送出報名表後一星期內",
+      "what": "參展同意書及匯款收據的照片或掃描檔",
+      "how": "online"
+    },
+    {
+      "stage": "線上展",
+      "what": "作品介紹影片（2 至 5 分鐘，英文，mp4）",
+      "how": "online"
+    }
+  ],
+  "attendance": {
+    "value": "none",
+    "where": null,
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.innosociety.org/m/404-1649-120814.php?Lang=zh-tw",
+        "quote": "您可以選擇親自前往參展，若無法前往請選擇線上參展"
+      }
+    ]
+  },
+  "fee": {
+    "value": "required",
+    "amount": "每件作品：實體參展基本方案 NT$39,800（共同攤位，獨立攤位另計），線上參展 NT$29,800",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.innosociety.org/m/404-1649-120814.php?Lang=zh-tw",
+        "quote": "實體展報名費：NT 39,800 / 每件參展作品(基本方案,不含其他設備及獨立攤位)"
+      },
+      {
+        "url": "https://www.innosociety.org/m/404-1649-120814.php?Lang=zh-tw",
+        "quote": "線上展報名費：NT 29,800 / 每件參展作品"
+      }
+    ]
+  },
+  "prizes": {
+    "text": "依評鑑等級頒發金牌、銀牌、銅牌等獎項。",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.innosociety.org/m/404-1649-120814.php?Lang=zh-tw",
+        "quote": "優異者依評鑑等級頒發金牌、銀牌、銅牌等獎項"
+      }
+    ]
+  },
+  "ai_policy": {
+    "value": "not_mentioned",
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://www.innosociety.org/m/404-1649-120814.php?Lang=zh-tw"
+      },
+      {
+        "url": "https://www.innosociety.org/bin/downloadfile.php?file=WVhSMFlXTm9MelE1TDNCMFlWODVPVE0zWHpZM05EQTNOVE5mTnpZeU56a3VjR1Jt&fname=KLRPVXOPHCOPHCOPIHSTHC5515VTCDB1ML01JD45GHYXHCCHRLQPDGQPKLYXWT4051RPQL41JDOPGDQPSXB5HD40KLFDSX40SXVTHDFHJDIHGHQL1501UWPK45VT15QP5101CDVXHCZXFHOP4531QP40EDRPOPQPKLA5JD4545STRLEHUTJHEDB5B1OPGDOPJDRPSTQLUX11KOKO"
+      },
+      {
+        "url": "https://www.innosociety.org/bin/downloadfile.php?file=WVhSMFlXTm9MelE1TDNCMFlWODVPVFF6WHpnek5Ea3dPVEZmTnpZeU9ERXVjR1Jt&fname=15RPUWOPMLRPFDEH15013140KLVTGH51ML01CDA5IHUTTWCH51B515RPKLIH25RPJDEDEDOPUXNLB5EH51NL15QPUXML25DDKLVT55FDUX11KOKO"
+      },
+      {
+        "url": "https://www.innosociety.org/bin/downloadfile.php?file=WVhSMFlXTm9MelE1TDNCMFlWODVPVFF5WHpVek56RXpNRjgzTmpJNE1DNWtiMk40&fname=45RPZXPKA5OPFHEHRLIHSXRPEDFDDD50UXRPVT40A5QPKLCDSTIH31OPA5VT4150STJHOPUT15UTCDOLCDA5GDOPSXVTZTQPJDJHHDEHJDA5KLCDSTOP40B5KLIHOL40HDJHSTOPJDOPDG40HDRPHCFHEDOPWTOPEDRPHDFHKLQPFDSX15NLGDSXRLB5MPB1"
+      }
+    ]
+  },
+  "links": {
+    "official": "https://www.innosociety.org/m/404-1649-120814.php?Lang=zh-tw",
+    "rules": [
+      {
+        "title": "參展辦法",
+        "url": "https://www.innosociety.org/bin/downloadfile.php?file=WVhSMFlXTm9MelE1TDNCMFlWODVPVE0zWHpZM05EQTNOVE5mTnpZeU56a3VjR1Jt&fname=KLRPVXOPHCOPHCOPIHSTHC5515VTCDB1ML01JD45GHYXHCCHRLQPDGQPKLYXWT4051RPQL41JDOPGDQPSXB5HD40KLFDSX40SXVTHDFHJDIHGHQL1501UWPK45VT15QP5101CDVXHCZXFHOP4531QP40EDRPOPQPKLA5JD4545STRLEHUTJHEDB5B1OPGDOPJDRPSTQLUX11KOKO"
+      },
+      {
+        "title": "評審標準",
+        "url": "https://www.innosociety.org/bin/downloadfile.php?file=WVhSMFlXTm9MelE1TDNCMFlWODVPVFF6WHpnek5Ea3dPVEZmTnpZeU9ERXVjR1Jt&fname=15RPUWOPMLRPFDEH15013140KLVTGH51ML01CDA5IHUTTWCH51B515RPKLIH25RPJDEDEDOPUXNLB5EH51NL15QPUXML25DDKLVT55FDUX11KOKO"
+      }
+    ],
+    "registration": null
+  },
+  "found_via": [
+    {
+      "name": "獎金獵人 競賽平台",
+      "url": "https://bhuntr.com/tw/competitions/aq7diep16epflzy0ej"
+    }
+  ],
+  "verification": {
+    "last_verified": "2026-12-23",
+    "method": "dual",
+    "unread": [
+      "2027馬來西亞MTE展-中文報名表.doc",
+      "2027馬來西亞MTE展-英文報名表.doc",
+      "2027馬來西亞MTE展-摘要說明.doc",
+      "2027MTE(實體展)-海報尺寸70x100cm.pptx",
+      "2027MTE(線上展)-海報尺寸21X29(參考用).ppt"
+    ],
+    "note": null,
+    "readers": [
+      "claude-opus-5-6",
+      "claude-opus-5-6"
+    ]
+  },
+  "first_seen": "2026-12-23",
+  "updated": "2026-12-23",
+  "conflict": "報名截止日：展訊頁與參展辦法 PDF 為 2027 年 2 月 22 日（一），學會首頁的國際發明展列表為 2 月 23 日（一）。實體展海報尺寸：展訊頁為 70 x 110 cm，參展辦法 PDF 為 70 x 100 cm。",
+  "level": "verified",
+  "url": "https://yuanaruru.com/tw-hs-contests/contests/2027-mte-malaysia-invention/",
+  "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2027-mte-malaysia-invention.md"
+}

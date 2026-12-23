@@ -3,7 +3,7 @@ title: "2027臺灣陶藝獎"
 description: "個人以陶瓷為主要媒材，創作藝術性或實用性陶瓷作品，參加創作獎或實用獎評選。"
 appliesTo: "2027 這一屆"
 caveat: "高中職學生與大專生或社會人士同組評比。"
-lastVerified: 2026-12-22
+lastVerified: 2026-12-23
 kind: "contest"
 deadline: "2027-03-31"
 sources:

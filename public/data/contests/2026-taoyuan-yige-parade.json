@@ -3,12 +3,8 @@
   "id": "2026-taoyuan-yige-parade",
   "title": "2027桃園閩南文化節｜藝閣踩街共創行動徵件",
   "edition": "2027",
-  "summary": "桃園市社區組織、宮廟、學校等團隊提案製作藝閣車，入選者以真人扮裝參加踩街與定點表演。",
+  "summary": "桃園市內的社區組織、人民團體、宮廟、學校等組隊，提案並製作人力推拉的藝閣車，參加踩街與定點表演。",
   "organizers": [
-    {
-      "name": "桃園市政府文化局",
-      "role": "主辦"
-    },
     {
       "name": "桃園市政府",
       "role": "指導"
@@ -16,12 +12,15 @@
     {
       "name": "桃園市議會",
       "role": "指導"
+    },
+    {
+      "name": "桃園市政府文化局",
+      "role": "主辦"
     }
   ],
   "categories": [
-    "技藝與技能",
-    "表演藝術",
-    "設計"
+    "設計",
+    "表演藝術"
   ],
   "eligibility": {
     "levels": [
@@ -60,7 +59,7 @@
   "dates": [
     {
       "kind": "registration_deadline",
-      "label": "報名截止（線上或紙本）",
+      "label": "報名及提案收件截止",
       "date": "2026-12-15",
       "time": "23:59",
       "original": "115‑12‑15 23:59",
@@ -88,63 +87,7 @@
     },
     {
       "kind": "other",
-      "label": "入選團隊藝閣製作體驗共創工作坊",
-      "date": null,
-      "time": null,
-      "original": "116年3月",
-      "basis": "quote",
-      "evidence": [
-        {
-          "url": "https://bhuntr.com/tw/competitions/fi1xpeqoi5tiqg77xx",
-          "quote": "藝閣製作體驗共創工作坊\n116年3月"
-        }
-      ]
-    },
-    {
-      "kind": "other",
-      "label": "入選團隊專業老師輔導訪視",
-      "date": null,
-      "time": null,
-      "original": "116年4月",
-      "basis": "quote",
-      "evidence": [
-        {
-          "url": "https://bhuntr.com/tw/competitions/fi1xpeqoi5tiqg77xx",
-          "quote": "專業老師輔導訪視\n116年4月"
-        }
-      ]
-    },
-    {
-      "kind": "other",
-      "label": "踩街說明會",
-      "date": null,
-      "time": null,
-      "original": "116年5月",
-      "basis": "quote",
-      "evidence": [
-        {
-          "url": "https://bhuntr.com/tw/competitions/fi1xpeqoi5tiqg77xx",
-          "quote": "踩街說明會\n116年5月"
-        }
-      ]
-    },
-    {
-      "kind": "other",
-      "label": "藝閣車公開展示開始（大湳森林公園，展至 2027-06-26）",
-      "date": "2027-06-07",
-      "time": null,
-      "original": "116‑06‑07～06‑26（大湳森林公園）",
-      "basis": "quote",
-      "evidence": [
-        {
-          "url": "https://bhuntr.com/tw/competitions/fi1xpeqoi5tiqg77xx",
-          "quote": "藝閣車公開展示\n116‑06‑07～06‑26（大湳森林公園）"
-        }
-      ]
-    },
-    {
-      "kind": "other",
-      "label": "彩排",
+      "label": "入選團隊彩排",
       "date": "2027-06-11",
       "time": null,
       "original": "116‑06‑11",
@@ -161,7 +104,7 @@
       "label": "踩街暨決賽、定點表演",
       "date": "2027-06-12",
       "time": null,
-      "original": "116‑06‑12（大湳森林公園及周邊）",
+      "original": "116‑06‑12",
       "basis": "quote",
       "evidence": [
         {
@@ -172,7 +115,7 @@
     },
     {
       "kind": "result_announcement",
-      "label": "頒獎典禮",
+      "label": "得獎公布及頒獎典禮",
       "date": "2027-06-26",
       "time": null,
       "original": "116‑06‑26",
@@ -181,24 +124,37 @@
         {
           "url": "https://bhuntr.com/tw/competitions/fi1xpeqoi5tiqg77xx",
           "quote": "頒獎典禮\n116‑06‑26"
+        },
+        {
+          "url": "https://bhuntr.com/tw/competitions/fi1xpeqoi5tiqg77xx",
+          "quote": "得獎公布時間\n 2027-06-26 00:00:00 UTC+08:00"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "藝閣車公開展示結束",
+      "date": "2027-06-26",
+      "time": null,
+      "original": "116‑06‑07～06‑26",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://bhuntr.com/tw/competitions/fi1xpeqoi5tiqg77xx",
+          "quote": "藝閣車公開展示\n116‑06‑07～06‑26（大湳森林公園）"
         }
       ]
     }
   ],
   "deliverables": [
     {
-      "stage": "報名（線上）",
-      "what": "填寫報名表單並上傳圖檔",
+      "stage": "報名",
+      "what": "線上填寫表單並上傳圖檔；或以掛號郵寄、親送紙本報名表與提案計畫書（藝閣車製作、材質工法、踩街表演、單位簡介、完整經費計畫、參考附件），二擇一",
       "how": "online"
     },
     {
-      "stage": "報名（紙本）",
-      "what": "報名表與提案計畫書（藝閣車製作、材質工法、踩街表演、單位簡介、完整經費計畫、參考附件），掛號郵寄或親送",
-      "how": "mail"
-    },
-    {
       "stage": "決賽（入選團隊）",
-      "what": "團隊親自製作的藝閣車（至少一項動力機構、夜間照明），踩街遊行與3分鐘定點表演",
+      "what": "完成的藝閣車（長 3.5 公尺、寬 2.2 公尺、高 3.3 公尺以內，至少一項動力機構）、踩街遊行與 3 分鐘定點表演",
       "how": "onsite"
     }
   ],
@@ -220,16 +176,11 @@
   "fee": {
     "value": "unknown",
     "amount": null,
-    "basis": "quote",
-    "evidence": [
-      {
-        "url": "https://bhuntr.com/tw/competitions/fi1xpeqoi5tiqg77xx",
-        "quote": "費用未載明，請查看佈告資訊 "
-      }
-    ]
+    "basis": "unread",
+    "evidence": []
   },
   "prizes": {
-    "text": "傳統造型組、創新造型組藝閣製作獎各設金獎 1 隊 100,000 元、銀獎 1 隊 50,000 元、銅獎 1 隊 30,000 元、佳作 6 隊各 5,000 元；踩街及定點表演獎金獎 1 隊 80,000 元、銀獎 1 隊 30,000 元、銅獎 2 隊各 10,000 元、佳作 6 隊各 5,000 元；另有最佳在地故事獎 2 隊、永續精神獎 2 隊各 10,000 元，新銳獎 2 隊各 5,000 元，皆附獎座。入選團隊每隊另獲製作經費 135,000 元。",
+    "text": "藝閣製作獎（傳統造型組、創新造型組分別頒發）：金獎 1 隊 100,000 元、銀獎 1 隊 50,000 元、銅獎 1 隊 30,000 元、佳作 6 隊各 5,000 元。踩街及定點表演獎：金獎 1 隊 80,000 元、銀獎 1 隊 30,000 元、銅獎 2 隊各 10,000 元、佳作 6 隊各 5,000 元。特色獎項：最佳在地故事獎（藝閣製作、踩街表演）各 1 隊、永續精神獎（兩組各 1 隊）每隊 10,000 元，新銳獎（首次參賽）2 隊各 5,000 元。以上皆附獎座。入選團隊另有每隊 135,000 元製作經費。",
     "basis": "quote",
     "evidence": [
       {
@@ -246,7 +197,11 @@
       },
       {
         "url": "https://bhuntr.com/tw/competitions/fi1xpeqoi5tiqg77xx",
-        "quote": "最佳在地故事獎(藝閣製作)\n1隊\n獎金10,000元、獎座\n最佳在地故事獎(踩街表演)\n1隊\n獎金10,000元、獎座\n永續精神獎(傳統、創新組各1)\n2隊\n每隊獎金10,000元、獎座\n新銳獎（不分組，首次參賽）\n2隊\n每隊獎金5,000元、獎座"
+        "quote": "最佳在地故事獎(藝閣製作)\n1隊\n獎金10,000元、獎座\n最佳在地故事獎(踩街表演)\n1隊\n獎金10,000元、獎座"
+      },
+      {
+        "url": "https://bhuntr.com/tw/competitions/fi1xpeqoi5tiqg77xx",
+        "quote": "永續精神獎(傳統、創新組各1)\n2隊\n每隊獎金10,000元、獎座\n新銳獎（不分組，首次參賽）\n2隊\n每隊獎金5,000元、獎座"
       },
       {
         "url": "https://bhuntr.com/tw/competitions/fi1xpeqoi5tiqg77xx",
@@ -287,20 +242,20 @@
     }
   ],
   "verification": {
-    "last_verified": "2026-12-22",
+    "last_verified": "2026-12-23",
     "method": "single",
     "unread": [
-      "桃園市政府文化局活動頁所附簡章",
+      "桃園市政府文化局官網的徵件公告與簡章",
       "報名表",
-      "提案計畫書"
+      "智慧財產權授權、藝閣車保固、無償展示相關文件"
     ],
     "note": null,
     "readers": [
-      "claude-opus-5-5"
+      "claude-opus-5-6"
     ]
   },
   "first_seen": "2026-11-24",
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "level": "checked",
   "url": "https://yuanaruru.com/tw-hs-contests/contests/2026-taoyuan-yige-parade/",
   "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2026-taoyuan-yige-parade.md"

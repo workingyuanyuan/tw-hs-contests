@@ -3,7 +3,7 @@ title: "金魚AI短劇大獎賽"
 description: "個人或團隊用生成式 AI 製作原創直式短劇參賽，經觀眾投票、平台評分與評審決審評選。"
 appliesTo: "2026–2027 這一屆"
 caveat: "高中職學生與大專生或社會人士同組評比。"
-lastVerified: 2026-12-21
+lastVerified: 2026-12-23
 kind: "contest"
 deadline: "2027-01-06"
 sources:

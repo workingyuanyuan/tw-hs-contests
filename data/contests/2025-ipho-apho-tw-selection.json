@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "id": "2025-ipho-apho-tw-selection",
-  "title": "第26屆亞洲物理及第56屆國際物理奧林匹亞競賽國家代表隊選拔",
-  "edition": "2026 年第 56 屆",
-  "summary": "國中與高中職在學學生參加物理筆試初選，依成績錄取約 400 名進入複選。",
+  "title": "2026年第26屆亞洲物理及第56屆國際物理奧林匹亞競賽國家代表隊選拔",
+  "edition": "2026",
+  "summary": "國中及高中職在學學生應考物理，爭取代表我國參加亞洲及國際物理奧林匹亞競賽。",
   "organizers": [
     {
       "name": "教育部",
@@ -28,33 +28,37 @@
       "全國"
     ],
     "nomination": "none",
-    "team_min": null,
-    "team_max": null,
+    "team_min": 1,
+    "team_max": 1,
     "teacher": "unknown",
     "basis": "quote",
     "evidence": [
       {
         "url": "https://tpmso.k12ea.gov.tw/ipho/wp-content/uploads/2026/01/2026年物理奧匹選拔要點.pdf",
-        "quote": "貳、 選拔對象：符合下列條件之我國高級中等以下學校（不含國民小學）在學學生："
+        "quote": "選拔對象：符合下列條件之我國高級中等以下學校（不含國民小學）在學學生："
+      },
+      {
+        "url": "https://tpmso.k12ea.gov.tw/ipho/wp-content/uploads/2026/01/2026年物理奧匹選拔要點.pdf",
+        "quote": "一、具有中華民國身分證。"
       },
       {
         "url": "https://tpmso.k12ea.gov.tw/ipho/wp-content/uploads/2026/01/2026年物理奧匹選拔要點.pdf",
         "quote": "二、在2026 年6 月30 日前，年齡不超過20 歲。"
       },
       {
-        "url": "https://tpmso.k12ea.gov.tw/ipho/wp-content/uploads/2026/01/2026年物理奧匹選拔要點.pdf",
-        "quote": "(一) 報名資格：凡對物理有興趣之我國高級中等以下學校（不含國民小學）在學學生，得經由就讀學校彙轉國立臺灣師範大學物理學系報名"
+        "url": "https://tpmso.k12ea.gov.tw/ipho/wp-content/uploads/2025/09/附件2026物理奧匹初選考試簡章1140914.pdf",
+        "quote": "凡對物理有興趣之在學學生，均可向\n所就讀學校自由報名，各校報名人數不限制，由就讀學校彙整名單。"
       },
       {
         "url": "https://tpmso.k12ea.gov.tw/ipho/wp-content/uploads/2026/01/2026年物理奧匹選拔要點.pdf",
-        "quote": "(三) 考試地點：全國分12 考區同時舉行，考試地點另行通知。"
+        "quote": "依成績擇優錄取約400 名，且任一性別比例不低於10%。"
       }
     ]
   },
   "dates": [
     {
-      "kind": "registration_deadline",
-      "label": "彰化高中在校學生校內報名截止",
+      "kind": "other",
+      "label": "彰化高中學生校內報名截止",
       "date": "2025-10-02",
       "time": "16:10",
       "original": "10月02日(四)16:10前",
@@ -67,7 +71,21 @@
       ]
     },
     {
-      "kind": "final_event",
+      "kind": "registration_deadline",
+      "label": "初選考試報名截止（由就讀學校彙整名單）",
+      "date": "2025-10-13",
+      "time": null,
+      "original": "114年10月13日",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://tpmso.k12ea.gov.tw/ipho/wp-content/uploads/2025/09/附件2026物理奧匹初選考試簡章1140914.pdf",
+          "quote": "二、報名日期：自114年9月23日起至114年10月13日止"
+        }
+      ]
+    },
+    {
+      "kind": "other",
       "label": "初選考試",
       "date": "2025-11-01",
       "time": "13:30",
@@ -76,7 +94,7 @@
       "evidence": [
         {
           "url": "https://tpmso.k12ea.gov.tw/ipho/wp-content/uploads/2026/01/2026年物理奧匹選拔要點.pdf",
-          "quote": "(二) 考試時間：民國114 年11 月1 日（星期六）下午1 時30 分至4 時30 分。"
+          "quote": "考試時間：民國114 年11 月1 日（星期六）下午1 時30 分至4 時30 分。"
         }
       ]
     },
@@ -90,13 +108,13 @@
       "evidence": [
         {
           "url": "https://tpmso.k12ea.gov.tw/ipho/wp-content/uploads/2026/01/2026年物理奧匹選拔要點.pdf",
-          "quote": "(二)考試時間：民國115 年1 月31 日（星期六）下午1 時30 分至4 時30 分。"
+          "quote": "考試時間：民國115 年1 月31 日（星期六）下午1 時30 分至4 時30 分。"
         }
       ]
     },
     {
-      "kind": "other",
-      "label": "選訓決賽營開始（複選錄取者等）",
+      "kind": "final_event",
+      "label": "選訓決賽營開始（至 4 月 4 日，考試與訓練並行）",
       "date": "2026-03-16",
       "time": null,
       "original": "民國115 年3 月16 日至4 月4 日",
@@ -104,7 +122,63 @@
       "evidence": [
         {
           "url": "https://tpmso.k12ea.gov.tw/ipho/wp-content/uploads/2026/01/2026年物理奧匹選拔要點.pdf",
-          "quote": "(二)研習時間：民國115 年3 月16 日至4 月4 日（考試與訓練並行）。"
+          "quote": "研習時間：民國115 年3 月16 日至4 月4 日（考試與訓練並行）。"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "國家代表隊賽前集訓研習營(一)開始（至 5 月 15 日）",
+      "date": "2026-04-19",
+      "time": null,
+      "original": "民國115 年4 月19 日至5 月15 日",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://tpmso.k12ea.gov.tw/ipho/wp-content/uploads/2026/01/2026年物理奧匹選拔要點.pdf",
+          "quote": "集訓時間：民國115 年4 月19 日至5 月15 日。"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "亞洲物理奧林匹亞競賽開始（韓國，至 5 月 25 日）",
+      "date": "2026-05-17",
+      "time": null,
+      "original": "民國115 年5 月17 日至5 月25 日",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://tpmso.k12ea.gov.tw/ipho/wp-content/uploads/2026/01/2026年物理奧匹選拔要點.pdf",
+          "quote": "競賽時間及地點：民國115 年5 月17 日至5 月25 日於韓國舉辦。"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "國家代表隊賽前集訓研習營(二)開始（至 7 月 2 日）",
+      "date": "2026-05-31",
+      "time": null,
+      "original": "民國115 年5 月31 日至7 月2 日",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://tpmso.k12ea.gov.tw/ipho/wp-content/uploads/2026/01/2026年物理奧匹選拔要點.pdf",
+          "quote": "集訓時間：民國115 年5 月31 日至7 月2 日。"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "國際物理奧林匹亞競賽開始（哥倫比亞，至 7 月 12 日）",
+      "date": "2026-07-04",
+      "time": null,
+      "original": "民國115 年7 月4 日至7 月12 日",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://tpmso.k12ea.gov.tw/ipho/wp-content/uploads/2026/01/2026年物理奧匹選拔要點.pdf",
+          "quote": "國際賽時間及地點：民國115 年7 月4 日至7 月12 日於哥倫比亞舉辦。"
         }
       ]
     }
@@ -112,82 +186,100 @@
   "deliverables": [
     {
       "stage": "初選考試",
-      "what": "物理筆試（高一基礎物理、高中物理力學與熱學），3 小時",
+      "what": "3 小時考試，範圍為 99 課綱高一基礎物理、高中物理「力學」（含流體）及「熱學」",
       "how": "onsite"
     },
     {
       "stage": "複選考試（初選錄取者）",
-      "what": "物理筆試（力學、熱學、光學、電磁學、波和振動），3 小時",
+      "what": "3 小時考試，範圍為 99 課綱高中物理及訓練教材的力學、熱學、光學、電磁學、波和振動",
+      "how": "onsite"
+    },
+    {
+      "stage": "選訓決賽營",
+      "what": "考試與訓練並行，考試範圍依國際物理奧林匹亞競賽命題大綱",
       "how": "onsite"
     }
   ],
   "attendance": {
     "value": "all",
-    "where": "全國 12 考區（彰化區設於彰化高中）",
+    "where": "初選在全國 12 考區（建國高中、武陵高中、新竹高中、臺中一中、彰化高中、嘉義高中、臺南一中、高雄高中、臺東高中、花蓮高中、宜蘭高中、金城國中），複選在全國 10 考區，選訓決賽營在國立臺灣師範大學物理學系",
     "basis": "quote",
     "evidence": [
       {
         "url": "https://tpmso.k12ea.gov.tw/ipho/wp-content/uploads/2026/01/2026年物理奧匹選拔要點.pdf",
-        "quote": "(三) 考試地點：全國分12 考區同時舉行，考試地點另行通知。"
+        "quote": "考試地點：全國分12 考區同時舉行，考試地點另行通知。"
       },
       {
-        "url": "https://www.chsh.chc.edu.tw/p/406-1009-174160,r70.php?Lang=zh-tw",
-        "quote": "五、初賽日期：114年11月01日，初賽地點：彰化地區(彰化高中)。"
+        "url": "https://tpmso.k12ea.gov.tw/ipho/wp-content/uploads/2025/09/附件2026物理奧匹初選考試簡章1140914.pdf",
+        "quote": "五、考試地點：(考生可任選考區，10月13日報名截止後不受理變更考區。)"
       },
       {
-        "url": "https://www.chsh.chc.edu.tw/p/406-1009-174160,r70.php?Lang=zh-tw",
-        "quote": "※為避免行政資源浪費，請報名考生務必到場應試。"
+        "url": "https://tpmso.k12ea.gov.tw/ipho/wp-content/uploads/2026/01/2026年物理奧匹選拔要點.pdf",
+        "quote": "考試地點：全國分10 考區同時舉行，考試地點另行通知。"
+      },
+      {
+        "url": "https://tpmso.k12ea.gov.tw/ipho/wp-content/uploads/2026/01/2026年物理奧匹選拔要點.pdf",
+        "quote": "研習地點：國立臺灣師範大學物理學系。"
       }
     ]
   },
   "fee": {
-    "value": "none",
+    "value": "unknown",
     "amount": null,
-    "basis": "absent",
-    "evidence": [
-      {
-        "url": "https://tpmso.k12ea.gov.tw/ipho/wp-content/uploads/2026/01/2026年物理奧匹選拔要點.pdf"
-      },
-      {
-        "url": "https://www.chsh.chc.edu.tw/p/406-1009-174160,r70.php?Lang=zh-tw"
-      }
-    ]
+    "basis": "unread",
+    "evidence": []
   },
   "prizes": {
-    "text": "初選：參賽者發給參賽證明；錄取約 400 名，發給初選考試錄取證書及訓練教材第一、二冊，並得報名複選；成績前 25% 發給成績優良證書。複選錄取者發給錄取證書及訓練教材第三冊並參加選訓決賽營；決賽營正取 8 名代表參加第 26 屆亞洲物理奧林匹亞競賽，其後正取 5 名代表參加第 56 屆國際物理奧林匹亞競賽。",
+    "text": "初選：參賽者發給參賽證明；錄取者（約 400 名）發給錄取證書及訓練教材第一、二冊；成績居前 25% 而未錄取者發給成績優良證書。複選：錄取者（正取約 30 名）發給錄取證書及訓練教材第三冊。選訓決賽營：正取 8 名代表我國參加亞洲物理奧林匹亞競賽，再從中選出正取 5 名參加國際物理奧林匹亞競賽；排名前 50% 並獲推薦者得申請推薦入大學物理學系。在亞洲賽或國際賽獲牌者可推薦或保送大學各學系，獎金 5 至 20 萬元不等。",
     "basis": "quote",
     "evidence": [
       {
         "url": "https://tpmso.k12ea.gov.tw/ipho/wp-content/uploads/2026/01/2026年物理奧匹選拔要點.pdf",
-        "quote": "1、凡參賽者，發給參賽證明；錄取者，發給初選考試錄取證書及訓練教材第一、二冊。"
+        "quote": "凡參賽者，發給參賽證明；錄取者，發給初選考試錄取證書及訓練教材第一、二\n冊。"
       },
       {
         "url": "https://tpmso.k12ea.gov.tw/ipho/wp-content/uploads/2026/01/2026年物理奧匹選拔要點.pdf",
-        "quote": "(五) 錄取人數：依成績擇優錄取約400 名，且任一性別比例不低於10%。"
+        "quote": "成績居前25%者，發給成績優良證書。但已領有初選考試錄取證書者，不重複發\n給。"
       },
       {
         "url": "https://tpmso.k12ea.gov.tw/ipho/wp-content/uploads/2026/01/2026年物理奧匹選拔要點.pdf",
-        "quote": "3、成績居前25%者，發給成績優良證書。但已領有初選考試錄取證書者，不重複發給。"
+        "quote": "正取約30 名（包括第2 點第5 款第2 目），並得列備取1 至10 名。"
       },
       {
         "url": "https://tpmso.k12ea.gov.tw/ipho/wp-content/uploads/2026/01/2026年物理奧匹選拔要點.pdf",
-        "quote": "4、獎勵：錄取者，發給複選考試錄取證書及訓練教材第三冊，並得參加亞洲及國際物理奧林匹亞競賽選訓決賽營。"
+        "quote": "獎勵：錄取者，發給複選考試錄取證書及訓練教材第三冊，並得參加亞洲及國際\n物理奧林匹亞競賽選訓決賽營。"
       },
       {
         "url": "https://tpmso.k12ea.gov.tw/ipho/wp-content/uploads/2026/01/2026年物理奧匹選拔要點.pdf",
-        "quote": "(六)錄取人數：正取8 名、備取2 名。"
+        "quote": "錄取人數：正取8 名、備取2 名。"
       },
       {
         "url": "https://tpmso.k12ea.gov.tw/ipho/wp-content/uploads/2026/01/2026年物理奧匹選拔要點.pdf",
-        "quote": "2、正取者，代表我國參加2026 年第26 屆亞洲物理奧林匹亞競賽。"
+        "quote": "正取者，代表我國參加2026 年第26 屆亞洲物理奧林匹亞競賽。"
       },
       {
         "url": "https://tpmso.k12ea.gov.tw/ipho/wp-content/uploads/2026/01/2026年物理奧匹選拔要點.pdf",
-        "quote": "(五)錄取人數：正取5 名，並得視情況備取1 至2 名。"
+        "quote": "錄取人數：正取5 名，並得視情況備取1 至2 名。"
       },
       {
         "url": "https://tpmso.k12ea.gov.tw/ipho/wp-content/uploads/2026/01/2026年物理奧匹選拔要點.pdf",
-        "quote": "2、正取者，代表我國參加2026 年第56 屆國際物理奧林匹亞競賽。"
+        "quote": "正取者，代表我國參加2026 年第56 屆國際物理奧林匹亞競賽。"
+      },
+      {
+        "url": "https://tpmso.k12ea.gov.tw/ipho/wp-content/uploads/2026/01/2026年物理奧匹選拔要點.pdf",
+        "quote": "排名為前百分之五十並獲選訓工作委員會推薦者，得依「參加國際數理學科奧林匹\n亞競賽及國際科學展覽成績優良學生升學優待辦法」規定，申請推薦入大學物理學\n系就讀。"
+      },
+      {
+        "url": "https://tpmso.k12ea.gov.tw/ipho/wp-content/uploads/2025/09/附件2026物理奧匹初選考試簡章1140914.pdf",
+        "quote": "參加亞洲和國際物理奧林匹亞競賽，獲牌"
+      },
+      {
+        "url": "https://tpmso.k12ea.gov.tw/ipho/wp-content/uploads/2025/09/附件2026物理奧匹初選考試簡章1140914.pdf",
+        "quote": "者，可推薦或保送大學各學系；獎金5~20"
+      },
+      {
+        "url": "https://tpmso.k12ea.gov.tw/ipho/wp-content/uploads/2025/09/附件2026物理奧匹初選考試簡章1140914.pdf",
+        "quote": "萬元不等。"
       }
     ]
   },
@@ -199,40 +291,48 @@
         "url": "https://tpmso.k12ea.gov.tw/ipho/wp-content/uploads/2026/01/2026年物理奧匹選拔要點.pdf"
       },
       {
-        "url": "https://www.chsh.chc.edu.tw/p/406-1009-174160,r70.php?Lang=zh-tw"
+        "url": "https://tpmso.k12ea.gov.tw/ipho/wp-content/uploads/2025/09/附件2026物理奧匹初選考試簡章1140914.pdf"
       }
     ]
   },
   "links": {
-    "official": "https://tpmso.k12ea.gov.tw/ipho/",
+    "official": "https://tpmso.org/ipho/",
     "rules": [
       {
         "title": "2026年物理奧匹選拔要點",
         "url": "https://tpmso.k12ea.gov.tw/ipho/wp-content/uploads/2026/01/2026年物理奧匹選拔要點.pdf"
+      },
+      {
+        "title": "2026年初選考試報名簡章",
+        "url": "https://tpmso.k12ea.gov.tw/ipho/wp-content/uploads/2025/09/附件2026物理奧匹初選考試簡章1140914.pdf"
       }
     ],
     "registration": null
   },
   "found_via": [
     {
+      "name": "tpmso.k12ea.gov.tw",
+      "url": "https://tpmso.k12ea.gov.tw/ipho/"
+    },
+    {
       "name": "彰化高中 競賽公告",
       "url": "https://www.chsh.chc.edu.tw/p/406-1009-174160,r70.php?Lang=zh-tw"
     }
   ],
   "verification": {
-    "last_verified": "2026-12-22",
-    "method": "disputed",
+    "last_verified": "2026-12-23",
+    "method": "single",
     "unread": [
+      "物理奧匹官網最新消息的 2026 年初選報名方式",
       "國際物理奧林匹亞競賽命題大綱",
       "參加國際數理學科奧林匹亞競賽及國際科學展覽成績優良學生升學優待辦法",
       "參加國際數理學科奧林匹亞競賽及國際科學展覽成績優良學生出國留學獎學金申請要點"
     ],
-    "note": "兩次讀取的關鍵事實不一致：推薦：none 對 school",
+    "note": null,
     "readers": [
-      "claude-opus-5-5",
-      "claude-opus-5-5"
+      "claude-opus-5-6"
     ]
   },
   "first_seen": "2026-11-24",
-  "updated": "2026-12-01"
+  "updated": "2026-12-23"
 }

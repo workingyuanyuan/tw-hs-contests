@@ -3,7 +3,7 @@ title: "2027第三十屆俄羅斯莫斯科阿基米德國際發明展"
 description: "發明人以發明作品參加莫斯科阿基米德國際發明展，由大會評審團評鑑後頒發獎牌。"
 appliesTo: "第三十屆 這一屆"
 caveat: "報名須繳費：NT 45,000／每件參展作品。"
-lastVerified: 2026-12-22
+lastVerified: 2026-12-23
 kind: "contest"
 deadline: "2027-02-03"
 sources:

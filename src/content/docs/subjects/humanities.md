@@ -1,9 +1,9 @@
 ---
 title: "類別：社會人文"
 description: "社會人文類的比賽 18 則，最早在 2027-01-03 截止。"
-appliesTo: "資料更新至 2026-12-22"
+appliesTo: "資料更新至 2026-12-23"
 caveat: "截止日指新參賽者報名的最後一天，以臺灣時間計。"
-lastVerified: 2026-12-22
+lastVerified: 2026-12-23
 kind: "index"
 sidebar:
   label: "社會人文"

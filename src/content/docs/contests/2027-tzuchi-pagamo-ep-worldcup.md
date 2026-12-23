@@ -3,7 +3,7 @@ title: "慈濟x PaGamO環保防災勇士PK賽 國際盃環境教育電競大賽"
 description: "參賽者個人在 PaGamO 平台答環保防災知識題目占領土地，依積分排名晉級與得獎。"
 appliesTo: "第六屆 這一屆"
 caveat: "高中職學生與大專生或社會人士同組評比。PaGamO 的賽事頁寫全球總決賽為 2027.4.25；BoniO 刊登於獎金獵人的活動簡章寫國際盃全球總決賽「日期及地點另行公告」。"
-lastVerified: 2026-12-22
+lastVerified: 2026-12-23
 kind: "contest"
 deadline: "2027-01-20"
 sources:

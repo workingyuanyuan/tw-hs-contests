@@ -2,8 +2,8 @@
   "schema": 1,
   "id": "2027-real-beat-dance",
   "title": "無毒世代・舞所不在｜REAL BEAT舞蹈競賽",
-  "edition": "2027 第三屆「反毒1加1・讓愛1家1」親子共好反毒公益市集",
-  "summary": "國小至大專學生 2 至 9 人組隊，上傳反毒主題街舞影片初審，前 20 隊到高雄漢神巨蛋現場決賽。",
+  "edition": "2027",
+  "summary": "國小至大專學生 2 至 9 人組隊，以街舞或流行舞蹈編演反毒主題作品。",
   "organizers": [
     {
       "name": "社團法人台灣無毒世界協會",
@@ -23,6 +23,7 @@
       "國中",
       "高中",
       "高職",
+      "五專",
       "大專"
     ],
     "division": "mixed",
@@ -40,6 +41,10 @@
         "quote": "參賽資格：現就讀國內公私立國民小學、國民中學、高中職、大專院校之在學學生（含應屆畢業生），不分學制、不分年級，統一為單一組別競賽。"
       },
       {
+        "url": "https://bhuntr.com/tw/competitions/i8fhq5xk70y8ujbwur",
+        "quote": "全場資格・身分國小、國中、高中、高職、大學、五專、二專、二技、四技"
+      },
+      {
         "url": "https://www.nknush.kh.edu.tw/wp-content/uploads/sites/129/2026/11/無毒世代·舞所不在-｜REAL-BEAT-舞蹈競賽-活動簡章-1.pdf",
         "quote": "每隊人數 2 至 9 人；可跨校、跨年級組隊，每人限報名一隊，不得重複報名。"
       },
@@ -49,22 +54,44 @@
       },
       {
         "url": "https://www.nknush.kh.edu.tw/wp-content/uploads/sites/129/2026/11/無毒世代·舞所不在-｜REAL-BEAT-舞蹈競賽-活動簡章-1.pdf",
-        "quote": "報名方式：請點選Google 表單連結：https://forms.gle/yZAR7an1XTEw3CsZA 或掃描下方QR code 填寫資料完成報名。"
+        "quote": "或掃描下方QR code填寫資料完成報名。"
       }
     ]
   },
   "dates": [
     {
       "kind": "registration_deadline",
-      "label": "報名及初審影片上傳截止",
+      "label": "報名截止",
       "date": "2027-01-17",
-      "time": null,
+      "time": "23:59",
       "original": "116 年01 月17 日",
       "basis": "quote",
       "evidence": [
         {
           "url": "https://www.nknush.kh.edu.tw/wp-content/uploads/sites/129/2026/11/無毒世代·舞所不在-｜REAL-BEAT-舞蹈競賽-活動簡章-1.pdf",
           "quote": "活動公告日起至【116 年01 月17 日】止（逾期恕不受理）"
+        },
+        {
+          "url": "https://bhuntr.com/tw/competitions/i8fhq5xk70y8ujbwur",
+          "quote": "2027-01-17 23:59:00 UTC+08:00"
+        }
+      ]
+    },
+    {
+      "kind": "submission_deadline",
+      "label": "初審影片上傳截止",
+      "date": "2027-01-17",
+      "time": "23:59",
+      "original": "116 年01 月17 日",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.nknush.kh.edu.tw/wp-content/uploads/sites/129/2026/11/無毒世代·舞所不在-｜REAL-BEAT-舞蹈競賽-活動簡章-1.pdf",
+          "quote": "活動公告日起至【116 年01 月17 日】止（逾期恕不受理）"
+        },
+        {
+          "url": "https://bhuntr.com/tw/competitions/i8fhq5xk70y8ujbwur",
+          "quote": "2027-01-17 23:59:00 UTC+08:00"
         }
       ]
     },
@@ -84,10 +111,10 @@
     },
     {
       "kind": "final_event",
-      "label": "現場決賽",
+      "label": "現場決賽（晉級隊伍須於 14:00 市集開幕前完成報到與彩排）",
       "date": "2027-02-27",
       "time": "16:00",
-      "original": "116 年02 月27 日（星期六） 16:00–18:00 舞蹈競賽",
+      "original": "116 年02 月27 日（星期六）",
       "basis": "quote",
       "evidence": [
         {
@@ -97,16 +124,16 @@
       ]
     },
     {
-      "kind": "result_announcement",
+      "kind": "other",
       "label": "頒獎",
       "date": "2027-02-27",
       "time": "18:30",
-      "original": "2027年2月27日（六）……於18:30舉行頒獎典禮",
+      "original": "116 年02 月27 日（星期六）",
       "basis": "quote",
       "evidence": [
         {
-          "url": "https://bhuntr.com/tw/competitions/i8fhq5xk70y8ujbwur",
-          "quote": "現場決賽於2027年2月27日（六）16:00至18:00，在高雄漢神巨蛋購物廣場圓形舞台舉行，由專業評審進行現場評分，於18:30舉行頒獎典禮。"
+          "url": "https://www.nknush.kh.edu.tw/wp-content/uploads/sites/129/2026/11/無毒世代·舞所不在-｜REAL-BEAT-舞蹈競賽-活動簡章-1.pdf",
+          "quote": "【116 年02 月27 日（星期六）】14:00 市集活動開幕典禮 16:00–18:00 舞蹈競賽 、18:30 頒獎（參賽隊伍需於開幕前完成報到與彩排）"
         }
       ]
     }
@@ -114,22 +141,22 @@
   "deliverables": [
     {
       "stage": "報名",
-      "what": "Google 表單報名資料與每隊保證金 100 元匯款",
+      "what": "線上報名表；未滿 18 歲者另繳家長（法定代理人）同意書",
       "how": "online"
     },
     {
-      "stage": "線上初審",
-      "what": "融入反毒精神的街舞或流行舞蹈影片（橫式、1080p 以上、固定機位一鏡到底、不得剪接），寄至報名成功通知信所載信箱",
+      "stage": "初審",
+      "what": "60～90 秒舞蹈影片：橫式、1080p 以上，固定機位一鏡到底、全員全身入鏡，不得剪接、特效或濾鏡，至少出現一次反毒口號",
       "how": "online"
     },
     {
-      "stage": "決賽前",
-      "what": "比賽曲目 MP3 音檔，寄至大會信箱",
+      "stage": "決賽前（晉級隊伍）",
+      "what": "比賽音樂 MP3 音檔與曲目資料",
       "how": "online"
     },
     {
-      "stage": "現場決賽",
-      "what": "每隊 3 至 4 分鐘舞蹈演出",
+      "stage": "決賽（晉級隊伍）",
+      "what": "3 至 4 分鐘圓形舞台舞蹈演出，自備存有比賽曲目的 USB，並攜帶學生證正本等在學證明",
       "how": "onsite"
     }
   ],
@@ -140,52 +167,47 @@
     "evidence": [
       {
         "url": "https://www.nknush.kh.edu.tw/wp-content/uploads/sites/129/2026/11/無毒世代·舞所不在-｜REAL-BEAT-舞蹈競賽-活動簡章-1.pdf",
-        "quote": "由協辦單位邀請之評審依第捌條評分標準進行評選，依總分高低排序，取前20 隊晉級決賽"
+        "quote": "評分標準進行評選，依總分高低排序，取前20 隊晉級決賽"
       },
       {
         "url": "https://www.nknush.kh.edu.tw/wp-content/uploads/sites/129/2026/11/無毒世代·舞所不在-｜REAL-BEAT-舞蹈競賽-活動簡章-1.pdf",
-        "quote": "決賽地點 漢神巨蛋購物廣場圓形舞台"
+        "quote": "報到檢錄：於賽程表指定時間報到，逾時視同棄權"
+      },
+      {
+        "url": "https://www.nknush.kh.edu.tw/wp-content/uploads/sites/129/2026/11/無毒世代·舞所不在-｜REAL-BEAT-舞蹈競賽-活動簡章-1.pdf",
+        "quote": "漢神巨蛋購物廣場圓形舞台"
+      },
+      {
+        "url": "https://www.nknush.kh.edu.tw/wp-content/uploads/sites/129/2026/11/無毒世代·舞所不在-｜REAL-BEAT-舞蹈競賽-活動簡章-1.pdf",
+        "quote": "漢神巨蛋購物廣場（高雄市左營區博愛二路777 號）"
       }
     ]
   },
   "fee": {
-    "value": "deposit",
-    "amount": "每隊新臺幣 100 元保證金，決賽當日可領取面額 100 元之市集園遊券",
-    "basis": "quote",
-    "evidence": [
-      {
-        "url": "https://www.nknush.kh.edu.tw/wp-content/uploads/sites/129/2026/11/無毒世代·舞所不在-｜REAL-BEAT-舞蹈競賽-活動簡章-1.pdf",
-        "quote": "保證金：每隊新臺幣 100 元整。"
-      },
-      {
-        "url": "https://www.nknush.kh.edu.tw/wp-content/uploads/sites/129/2026/11/無毒世代·舞所不在-｜REAL-BEAT-舞蹈競賽-活動簡章-1.pdf",
-        "quote": "保證金之折抵：完成報名及繳費之隊伍，可憑報名編號於決賽當日至服務台領取面額 100 元之市集園遊券，限當日於活動市集攤位使用，不找零、不兌現、不補發、逾期失效。未晉級決賽之隊伍亦可領取。"
-      },
-      {
-        "url": "https://www.nknush.kh.edu.tw/wp-content/uploads/sites/129/2026/11/無毒世代·舞所不在-｜REAL-BEAT-舞蹈競賽-活動簡章-1.pdf",
-        "quote": "保證金於報名截止後不因任何原因退費（已折抵為園遊券）。"
-      }
-    ]
+    "value": "unknown",
+    "amount": "每隊保證金 100 元；決賽當日可憑報名編號領取面額 100 元的市集園遊券（未晉級隊伍亦可），不退現金",
+    "basis": "unread",
+    "evidence": []
   },
   "prizes": {
-    "text": "冠軍 1 隊新臺幣 10,000 元、亞軍 1 隊 8,000 元、季軍 1 隊 6,000 元、佳作 3 隊各 2,000 元，總獎金 30,000 元，獲獎隊伍頒團體獎狀；決賽實際到場不足 12 隊時，獎項名額及獎金由主辦單位公告調整。",
+    "text": "冠軍 1 隊 10,000 元、亞軍 1 隊 8,000 元、季軍 1 隊 6,000 元、佳作 3 隊各 2,000 元，總獎金 30,000 元，獲獎隊伍另頒團體獎狀。決賽實際到場隊數不足 12 隊時，獎項名額及獎金由主辦單位公告調整。",
     "basis": "quote",
     "evidence": [
+      {
+        "url": "https://www.nknush.kh.edu.tw/wp-content/uploads/sites/129/2026/11/無毒世代·舞所不在-｜REAL-BEAT-舞蹈競賽-活動簡章-1.pdf",
+        "quote": "冠軍 1 隊 新臺幣 10,000 元 獎金、團體獎狀 亞軍 1 隊 新臺幣 8,000 元 季軍 1 隊 新臺幣 6,000 元 佳作 3 隊 新臺幣 2,000 元"
+      },
       {
         "url": "https://www.nknush.kh.edu.tw/wp-content/uploads/sites/129/2026/11/無毒世代·舞所不在-｜REAL-BEAT-舞蹈競賽-活動簡章-1.pdf",
         "quote": "共計 6 隊獲獎，總獎金新臺幣 30,000 元，由主辦單位支付。"
       },
       {
+        "url": "https://bhuntr.com/tw/competitions/i8fhq5xk70y8ujbwur",
+        "quote": "總獎金新臺幣30,000元，冠軍獎金10,000元，獲獎隊伍另頒團體獎狀。"
+      },
+      {
         "url": "https://www.nknush.kh.edu.tw/wp-content/uploads/sites/129/2026/11/無毒世代·舞所不在-｜REAL-BEAT-舞蹈競賽-活動簡章-1.pdf",
         "quote": "決賽實際到場隊數不足 12 隊時，獎項名額及獎金由主辦單位公告調整。"
-      },
-      {
-        "url": "https://bhuntr.com/tw/competitions/i8fhq5xk70y8ujbwur",
-        "quote": "本競賽共設冠軍、亞軍、季軍各1隊及佳作3隊，總獎金新臺幣30,000元，冠軍獎金10,000元，獲獎隊伍另頒團體獎狀。"
-      },
-      {
-        "url": "https://bhuntr.com/tw/competitions/i8fhq5xk70y8ujbwur",
-        "quote": "冠軍1隊新臺幣 10,000元亞軍1隊新臺幣8,000元季軍1隊新臺幣 6,000佳作3隊新臺幣 2,000元"
       }
     ]
   },
@@ -200,24 +222,28 @@
     ]
   },
   "links": {
-    "official": null,
+    "official": "https://bhuntr.com/tw/competitions/i8fhq5xk70y8ujbwur",
     "rules": [
       {
-        "title": "活動簡章（PDF，高師大附中公告附件）",
+        "title": "活動簡章",
         "url": "https://www.nknush.kh.edu.tw/wp-content/uploads/sites/129/2026/11/無毒世代·舞所不在-｜REAL-BEAT-舞蹈競賽-活動簡章-1.pdf"
       },
       {
-        "title": "活動完整簡章（Google Drive）",
-        "url": "https://drive.google.com/file/d/1uEnSVIw4-xkpjRV1Vkwst1Gzdpm07Rx0/view"
+        "title": "活動簡章（檔名標示 1030 的版本）",
+        "url": "https://cdn.bountyhunter.co/file-presign/fbc9cae2-e871-4f92-9390-81e574242bad.pdf?dl=%E2%98%85%E7%84%A1%E6%AF%92%E4%B8%96%E4%BB%A3%E8%88%9E%E6%89%80%E4%B8%8D%E5%9C%A8_REAL_BEAT%E6%98%A5%E9%9D%92%E8%88%9E%E8%B9%88%E6%AF%94%E8%B3%BD%E7%B0%A1%E7%AB%A01030.pdf"
       },
       {
-        "title": "報名須知與授權資料（PDF）",
+        "title": "個人資料同意書、參賽資料確認表與授權同意書",
         "url": "https://cdn.bountyhunter.co/file-presign/f88fb3da-bdd7-4d49-8d65-59e74e693d03.pdf?dl=2027%E8%88%9E%E8%B9%88%E7%AB%B6%E8%B3%BD_%E5%A0%B1%E5%90%8D%E9%A0%88%E7%9F%A5%E8%88%87%E6%8E%88%E6%AC%8A%E8%B3%87%E6%96%99.pdf"
       }
     ],
     "registration": "https://forms.gle/yZAR7an1XTEw3CsZA"
   },
   "found_via": [
+    {
+      "name": "cdn.bountyhunter.co",
+      "url": "https://cdn.bountyhunter.co/file-presign/f88fb3da-bdd7-4d49-8d65-59e74e693d03.pdf?dl=2027%E8%88%9E%E8%B9%88%E7%AB%B6%E8%B3%BD_%E5%A0%B1%E5%90%8D%E9%A0%88%E7%9F%A5%E8%88%87%E6%8E%88%E6%AC%8A%E8%B3%87%E6%96%99.pdf"
+    },
     {
       "name": "潮州高中 學生課外活動",
       "url": "https://www.ccsh.ptc.edu.tw/data.php?id=19335&tpl=7"
@@ -231,20 +257,21 @@
       "url": "https://bhuntr.com/tw/competitions/i8fhq5xk70y8ujbwur"
     }
   ],
+  "conflict": "初審影片長度，高師大附中公告所附的活動簡章為 60～90 秒，檔名標示 1030 的活動簡章與獎金獵人活動頁為 3 至 4 分鐘。現場決賽日期，兩份活動簡章與主辦單位來文為 2027 年 2 月 27 日，獎金獵人活動頁的「活動時程」為 2 月 1 日，同頁「活動簡介」為 2 月 27 日；兩份活動簡章與獎金獵人活動頁的報名表單網址也不同。",
   "verification": {
-    "last_verified": "2026-12-17",
+    "last_verified": "2026-12-23",
     "method": "dual",
     "unread": [
       "家長（法定代理人）同意書",
-      "活動海報（高雄市高中_1119007A00_ATTCH2.jpg）"
+      "獎金獵人活動頁連結的 Google 雲端硬碟完整簡章",
+      "報名成功通知信所附相關表格"
     ],
-    "note": null,
+    "note": "兩次讀取不一致，未列出：費用：deposit 對 required",
     "readers": [
-      "claude-opus-5-5",
-      "claude-opus-5-5"
+      "claude-opus-5-6",
+      "claude-opus-5-6"
     ]
   },
   "first_seen": "2026-11-24",
-  "updated": "2026-11-24",
-  "conflict": "高師大附中公告所附活動簡章寫初審影片長度 60~90 秒，獎金獵人所附簡章與活動頁寫 3 至 4 分鐘。獎金獵人活動頁的活動時程寫現場決賽 2027年2月1日、報名連結為另一個 Google 表單，兩份簡章與該頁活動簡介則寫決賽 2027年2月27日。"
+  "updated": "2026-12-23"
 }

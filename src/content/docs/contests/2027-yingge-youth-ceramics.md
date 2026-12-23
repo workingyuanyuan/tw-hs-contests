@@ -3,7 +3,7 @@ title: "2027全國兒少陶藝獎"
 description: "全國國小至高中職學生以「節慶時刻」為題創作陶藝作品，分立體雕塑與平面彩繪兩類競賽。"
 appliesTo: "2027 這一屆"
 caveat: "日期與時間都是臺灣時間。"
-lastVerified: 2026-12-22
+lastVerified: 2026-12-23
 kind: "contest"
 deadline: "2027-04-16"
 sources:

@@ -3,7 +3,7 @@ title: "2026 全國新零售競賽"
 description: "高中職學生組隊以新零售與電子商務為題，佈置電商平台、撰寫企畫書並經營社群行銷。"
 appliesTo: "2026 這一屆"
 caveat: "日期與時間都是臺灣時間。"
-lastVerified: 2026-12-22
+lastVerified: 2026-12-23
 kind: "contest"
 deadline: "2026-12-25"
 sources:

@@ -3,7 +3,7 @@ title: "華人資訊語文競技與創意設計大賞 專業英日文(ESP)詞彙
 description: "國中至大專學生與教師選考一個英日文類科，以電腦作答詞彙、聽寫、文法或口說測驗。"
 appliesTo: "2026-2027（第十五屆） 這一屆"
 caveat: "須由學校推薦或薦送，學生不能自行報名。"
-lastVerified: 2026-12-22
+lastVerified: 2026-12-23
 kind: "contest"
 sources:
   - title: "官方頁面"

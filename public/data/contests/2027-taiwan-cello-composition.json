@@ -1,0 +1,262 @@
+{
+  "schema": 1,
+  "id": "2027-taiwan-cello-composition",
+  "title": "臺灣大提琴作曲比賽",
+  "edition": "2027（第一屆）",
+  "summary": "18 至 35 歲、持臺灣身分證或護照者，個人創作一首 6 至 10 分鐘的大提琴獨奏曲參賽。",
+  "organizers": [
+    {
+      "name": "音樂瑞士之夜",
+      "role": "主辦"
+    },
+    {
+      "name": "臺灣國際大提琴藝術節",
+      "role": "主辦"
+    }
+  ],
+  "categories": [
+    "音樂"
+  ],
+  "eligibility": {
+    "levels": [
+      "高中",
+      "高職",
+      "五專",
+      "大專",
+      "社會人士"
+    ],
+    "division": "mixed",
+    "regions": [
+      "全國"
+    ],
+    "nomination": "none",
+    "team_min": 1,
+    "team_max": 1,
+    "teacher": "none",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.twicf.org/about-competition",
+        "quote": "比賽開放年滿18歲至35歲參賽者報名，且符合以下任一資格："
+      },
+      {
+        "url": "https://www.twicf.org/about-competition",
+        "quote": "持有有效臺灣身分證者"
+      },
+      {
+        "url": "https://www.twicf.org/about-competition",
+        "quote": "持有中華民國（臺灣）護照者"
+      },
+      {
+        "url": "https://www.twicf.org/about-competition",
+        "quote": "*年齡認定以收件截止日為準，出生日應為1991年5月4日至2009年5月3日（含）之間。"
+      },
+      {
+        "url": "https://www.twicf.org/about-competition",
+        "quote": "每位作曲家以1件作品為限。"
+      },
+      {
+        "url": "https://www.twicf.org/about-competition",
+        "quote": "不接受共同創作之作品。"
+      }
+    ]
+  },
+  "dates": [
+    {
+      "kind": "other",
+      "label": "報名與收件開始",
+      "date": "2027-03-02",
+      "time": "10:00",
+      "original": "2027年3月2日10:00起",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.twicf.org/about-competition",
+          "quote": "2027年3月2日10:00起至2027年5月3日18:30止。"
+        }
+      ]
+    },
+    {
+      "kind": "registration_deadline",
+      "label": "報名與報名費繳交截止",
+      "date": "2027-05-03",
+      "time": "18:30",
+      "original": "2027年5月3日18:30止",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.twicf.org/about-competition",
+          "quote": "2027年3月2日10:00起至2027年5月3日18:30止。"
+        },
+        {
+          "url": "https://www.twicf.org/about-competition",
+          "quote": "參賽者須於報名截止日前提交完整參賽資料。"
+        }
+      ]
+    },
+    {
+      "kind": "submission_deadline",
+      "label": "作品收件截止",
+      "date": "2027-05-03",
+      "time": "18:30",
+      "original": "2027年5月3日18:30止",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.twicf.org/about-competition",
+          "quote": "2027年3月2日10:00起至2027年5月3日18:30止。"
+        }
+      ]
+    },
+    {
+      "kind": "result_announcement",
+      "label": "評選結果公布（最遲日期）",
+      "date": "2027-07-05",
+      "time": null,
+      "original": "2027年7月5日前",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.twicf.org/about-competition",
+          "quote": "2027年7月5日前，於TWICF官方網站及Facebook粉絲專頁公告，並同步以E-mail個別通知獲獎者。"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "獲獎者寄送印刷版樂譜截止",
+      "date": "2027-08-02",
+      "time": null,
+      "original": "2027年8月2日（含）前",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.twicf.org/about-competition",
+          "quote": "獲獎者須於2027年8月2日（含）前，將印刷版樂譜寄送至TWICF。"
+        }
+      ]
+    }
+  ],
+  "deliverables": [
+    {
+      "stage": "報名",
+      "what": "線上報名表與報名費",
+      "how": "online"
+    },
+    {
+      "stage": "報名",
+      "what": "作品介紹及創作理念 PDF，中文版 1,000 字元內、英文版 2,000 字元內（含空格）",
+      "how": "online"
+    },
+    {
+      "stage": "報名",
+      "what": "完整樂譜 PDF，A4 或 B4，電腦製譜或清晰易讀的手稿，不得有可辨識身分的資訊",
+      "how": "online"
+    },
+    {
+      "stage": "報名",
+      "what": "完整作品音檔，MP3 或 WAV，可用 MIDI 採樣、電腦音源或實際演出製作；含電子媒體的作品另交預錄電子音訊檔",
+      "how": "online"
+    },
+    {
+      "stage": "獲獎後",
+      "what": "印刷版樂譜，寄送至 TWICF",
+      "how": "mail"
+    }
+  ],
+  "attendance": {
+    "value": "none",
+    "where": null,
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://www.twicf.org/about-competition"
+      },
+      {
+        "url": "https://bhuntr.com/tw/competitions/comfkx5o0oyqenpl5m"
+      }
+    ]
+  },
+  "fee": {
+    "value": "required",
+    "amount": "新臺幣 900 元，繳交後不退還",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.twicf.org/about-competition",
+        "quote": "報名費為新臺幣900元。所有報名資料及報名費均完成繳交後，始視為報名完成。報名費一經繳交，恕不退還。"
+      }
+    ]
+  },
+  "prizes": {
+    "text": "首獎 120,000 元、二獎 60,000 元、三獎 20,000 元（稅前），各附獎狀；獲獎作品於 2027 臺灣國際大提琴藝術節世界首演。評審團得決議獎項從缺、增設、拆分及調整獎金。",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.twicf.org/about-competition",
+        "quote": "首獎：新臺幣120,000元及獎狀乙紙"
+      },
+      {
+        "url": "https://www.twicf.org/about-competition",
+        "quote": "二獎：新臺幣60,000元及獎狀乙紙"
+      },
+      {
+        "url": "https://www.twicf.org/about-competition",
+        "quote": "三獎：新臺幣20,000元及獎狀乙紙"
+      },
+      {
+        "url": "https://www.twicf.org/about-competition",
+        "quote": "* 獎金為稅前金額，相關稅務將依中華民國（臺灣）現行相關法律及規定辦理。"
+      },
+      {
+        "url": "https://www.twicf.org/about-competition",
+        "quote": "* 所有獲獎作品均將於2027臺灣國際大提琴藝術節期間進行世界首演。"
+      },
+      {
+        "url": "https://www.twicf.org/about-competition",
+        "quote": "* 評審團得依評選結果決議各獎項之從缺、增設、拆分及獎金之調整與分配。"
+      }
+    ]
+  },
+  "ai_policy": {
+    "value": "not_mentioned",
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://www.twicf.org/about-competition"
+      },
+      {
+        "url": "https://bhuntr.com/tw/competitions/comfkx5o0oyqenpl5m"
+      }
+    ]
+  },
+  "links": {
+    "official": "https://www.twicf.org/about-competition",
+    "rules": [],
+    "registration": "https://www.twicf.org/application-info"
+  },
+  "found_via": [
+    {
+      "name": "獎金獵人 競賽平台",
+      "url": "https://bhuntr.com/tw/competitions/comfkx5o0oyqenpl5m"
+    }
+  ],
+  "verification": {
+    "last_verified": "2026-12-23",
+    "method": "dual",
+    "unread": [
+      "官網「報名申請 Application」頁",
+      "線上報名表"
+    ],
+    "note": null,
+    "readers": [
+      "claude-opus-5-6",
+      "claude-opus-5-6"
+    ]
+  },
+  "first_seen": "2026-12-23",
+  "updated": "2026-12-23",
+  "level": "verified",
+  "url": "https://yuanaruru.com/tw-hs-contests/contests/2027-taiwan-cello-composition/",
+  "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2027-taiwan-cello-composition.md"
+}

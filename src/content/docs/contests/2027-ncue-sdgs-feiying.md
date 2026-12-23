@@ -3,7 +3,7 @@ title: "116年 SDGs 飛英任務 - 飛英高手風雲榜"
 description: "中小學及高中職學生個人參加，每月挑戰英語口說與寫作學習遊戲的指定關卡，依排行榜名次獲獎。"
 appliesTo: "116年 這一屆"
 caveat: "高中職學生與國小、國中學生同組評比。"
-lastVerified: 2026-12-22
+lastVerified: 2026-12-23
 kind: "contest"
 deadline: "2027-01-25"
 sources:
