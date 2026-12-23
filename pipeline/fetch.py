@@ -31,6 +31,7 @@ import re
 import subprocess
 import sys
 import tempfile
+import threading
 import time
 import urllib.error
 import urllib.parse
@@ -55,6 +56,9 @@ MIN_TEXT = 200  # an HTML page with less text than this is rendered in a browser
 # one process; separate runs are minutes apart.
 CRAWL_DELAY = {"www.k12ea.gov.tw": 120}
 _last_request: dict = {}
+# upstream.py reads several hosts at once in threads: PyMuPDF does not support threads, OCR takes every
+# core it finds, and each Chromium takes memory.
+_pdf_lock, _ocr_lock, _browsers = threading.Lock(), threading.Lock(), threading.Semaphore(2)
 
 
 class FetchError(Exception):
@@ -168,12 +172,15 @@ def from_html(html: str, base: str):
 def from_pdf(body: bytes):
     import pymupdf  # noqa: PLC0415
 
-    doc = pymupdf.open(stream=body, filetype="pdf")
-    texts = [page.get_text() for page in doc]
-    links = [{"text": "", "url": l["uri"]} for page in doc for l in page.get_links() if l.get("uri")]
+    with _pdf_lock:
+        doc = pymupdf.open(stream=body, filetype="pdf")
+        texts = [page.get_text() for page in doc]
+        links = [{"text": "", "url": l["uri"]} for page in doc for l in page.get_links() if l.get("uri")]
+        pages = doc.page_count
+        doc.close()
     # pages with almost no text: scanned, or text drawn as outlines; read by OCR
-    scanned = [i for i in range(doc.page_count) if len(texts[i].strip()) < 50]
-    return texts, unique_links(links), {"pages": doc.page_count}, scanned
+    scanned = [i for i in range(pages) if len(texts[i].strip()) < 50]
+    return texts, unique_links(links), {"pages": pages}, scanned
 
 
 def from_office(body: bytes):
@@ -303,7 +310,7 @@ def browser_text(url: str, scrolls: int = 0):
     from playwright.sync_api import sync_playwright  # noqa: PLC0415
 
     exe = chromium()
-    with sync_playwright() as p:
+    with _browsers, sync_playwright() as p:
         browser = p.chromium.launch(executable_path=exe) if exe else p.chromium.launch()
         page = browser.new_page(user_agent=UA, locale="zh-TW", ignore_https_errors=True)
         resp = page.goto(url, wait_until="load", timeout=60000)
@@ -436,7 +443,8 @@ def ocr(body: bytes, ext: str, pages=()) -> list:
         path.write_bytes(body)
         args = [str(path)] + ([",".join(map(str, pages))] if pages else [])
         try:
-            run = subprocess.run([*cmd, *args], capture_output=True, text=True, timeout=OCR_TIMEOUT, check=False)
+            with _ocr_lock:
+                run = subprocess.run([*cmd, *args], capture_output=True, text=True, timeout=OCR_TIMEOUT, check=False)
         except (OSError, subprocess.TimeoutExpired) as e:
             raise FetchError(f"OCR failed: {type(e).__name__}") from e
     try:

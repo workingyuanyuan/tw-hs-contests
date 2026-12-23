@@ -20,8 +20,10 @@ import json
 import re
 import sys
 import threading
+from concurrent.futures import ThreadPoolExecutor
 from datetime import date, timedelta
 from pathlib import Path
+from urllib.parse import urlparse
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from fetch import FACT_WORDS, cached, fingerprint, meaningful_lines, read  # noqa: E402
@@ -31,6 +33,7 @@ MANIFEST = ROOT / "upstream/manifest.json"
 CONTESTS = ROOT / "data/contests"
 GRACE_DAYS = 14  # a contest stays watched this long after its deadline: an extension can come after it
 STALE_DAYS = 7  # a record whose documents could not be read for this long is reported
+HOSTS_AT_ONCE = 8  # hosts read side by side; one host gets one request at a time
 MAX_NOT_READ = 1 / 3  # more documents than this not read: the comparison was not made
 COLLAPSE = 0.3  # a text shorter than this share of the baseline, with none of its quotes, was not read
 # The text of a link that announces a change to the rules.
@@ -86,15 +89,27 @@ def baseline(text: str, links: list) -> dict:
 
 
 def observe(urls) -> dict:
-    """Fetch each document once, without writing the cache: {url: {body, text, links, info} or {error}}."""
-    seen = {}
+    """Fetch each document once, without writing the cache: {url: {body, text, links, info} or {error}}.
+    Hosts are read side by side, the documents of one host one after another, in the order given."""
+    hosts = {}
     for url in urls:
-        try:
-            body, text, links, info = read(url)
-            seen[url] = {"body": body, "text": text, "links": links, "info": info}
-        except Exception as e:  # noqa: BLE001  one document must not stop the others
-            seen[url] = {"error": f"{type(e).__name__}: {(str(e).splitlines() or [''])[0][:120]}"}
-    return seen
+        hosts.setdefault(urlparse(url).hostname, []).append(url)
+
+    def one_host(batch):
+        got = {}
+        for url in batch:
+            try:
+                body, text, links, info = read(url)
+                got[url] = {"body": body, "text": text, "links": links, "info": info}
+            except Exception as e:  # noqa: BLE001  one document must not stop the others
+                got[url] = {"error": f"{type(e).__name__}: {(str(e).splitlines() or [''])[0][:120]}"}
+        return got
+
+    seen = {}
+    with ThreadPoolExecutor(HOSTS_AT_ONCE) as pool:  # the longest lists first, so that none starts last
+        for got in pool.map(one_host, sorted(hosts.values(), key=len, reverse=True)):
+            seen.update(got)
+    return {url: seen[url] for url in urls}
 
 
 def compare(rec, seen: dict, base: dict) -> dict:
