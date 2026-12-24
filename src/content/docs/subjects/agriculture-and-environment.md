@@ -1,9 +1,9 @@
 ---
 title: "類別：農業與環境"
 description: "農業與環境類的比賽 8 則，最早在 2026-12-31 23:59 截止。"
-appliesTo: "資料更新至 2026-12-23"
+appliesTo: "資料更新至 2026-12-24"
 caveat: "截止日指新參賽者報名的最後一天，以臺灣時間計。"
-lastVerified: 2026-12-23
+lastVerified: 2026-12-24
 kind: "index"
 sidebar:
   label: "農業與環境"

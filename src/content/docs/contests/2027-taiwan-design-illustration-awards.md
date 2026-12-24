@@ -3,7 +3,7 @@ title: "2027 第一屆台灣設計與插畫競賽展"
 description: "學生與社會人士以台灣形象與地標為題創作設計或 AI 作品，兒童以陽明山為題手繪插畫。"
 appliesTo: "2027 第一屆 這一屆"
 caveat: "高中職學生與大專生或社會人士同組評比。"
-lastVerified: 2026-12-23
+lastVerified: 2026-12-24
 kind: "contest"
 deadline: "2027-01-31"
 sources:

@@ -3,7 +3,7 @@ title: "2027 See Think Wonder 思考挑戰賽"
 description: "國中生、高中生 3 人一組，以觀察、推論與提議的思考模式針對生活景物撰寫報告並提案。"
 appliesTo: "2027 這一屆"
 caveat: "報名已於 2026-12-21 截止。「本屆賽事」頁的賽事流程寫思考力證書依據個人分數頒發，同頁常見 Q&A 則寫依據各小組成績頒發不同等級的證書。"
-lastVerified: 2026-12-23
+lastVerified: 2026-12-24
 kind: "contest"
 deadline: "2026-12-21"
 sources:

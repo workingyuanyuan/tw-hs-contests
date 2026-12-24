@@ -3,7 +3,7 @@ title: "2027 ESSC 英語社會解決方案競賽 - AI For Good"
 description: "高中職與大專學生 1 至 3 人一隊，以英語提出運用 AI 解決社會問題的方案。"
 appliesTo: "2027 這一屆"
 caveat: "日期與時間都是臺灣時間。"
-lastVerified: 2026-12-23
+lastVerified: 2026-12-24
 kind: "contest"
 deadline: "2027-01-11"
 sources:

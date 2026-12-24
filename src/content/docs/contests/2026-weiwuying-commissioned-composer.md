@@ -3,7 +3,7 @@ title: "【衛武營國際音樂節】2027年作曲工作坊暨【2028衛武營�
 description: "40 歲以下作曲家以 5 至 20 人管絃樂團編制的原創作品提案，甄選作曲工作坊學員與委創作曲家。"
 appliesTo: "2027年作曲工作坊／2028衛武營委創作曲家 這一屆"
 caveat: "報名已於 2026-12-22 18:00 截止。"
-lastVerified: 2026-12-23
+lastVerified: 2026-12-24
 kind: "contest"
 deadline: "2026-12-22"
 sources:

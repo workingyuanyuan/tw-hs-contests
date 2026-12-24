@@ -3,7 +3,7 @@ title: "2027 START! AI智慧小車全國競賽"
 description: "國小至高中學生 2 至 4 人組隊，以 AI 智慧小車作品參加競賽組、創意組或聯盟組比賽。"
 appliesTo: "第八屆 這一屆"
 caveat: "日期與時間都是臺灣時間。"
-lastVerified: 2026-12-23
+lastVerified: 2026-12-24
 kind: "contest"
 deadline: "2027-02-26"
 sources:

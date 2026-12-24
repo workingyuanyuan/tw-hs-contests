@@ -3,7 +3,7 @@ title: "FU音計畫 AI音樂創作募集"
 description: "不限年齡的民眾以 AI 音樂工具創作一首歌，靈感可取自工作日常、運輸文化或 FUSO 車款。"
 appliesTo: "2026 這一屆"
 caveat: "高中職學生與大專生或社會人士同組評比。活動網站「注意事項」第一條寫得獎名單預計於 116 年 1 月 15 日、1 月 19 日公告於 Facebook 粉絲專頁，第十一條則列 116 年 1 月 14 日至 1 月 22 日分五日公告於活動網站及粉絲專頁。"
-lastVerified: 2026-12-23
+lastVerified: 2026-12-24
 kind: "contest"
 deadline: "2026-12-31"
 sources:

@@ -3,7 +3,7 @@ title: "2027全國創意宋江陣頭大賽"
 description: "各級學校或民間團隊組成至少 24 人跑陣的隊伍，表演融合傳統陣法與創新元素的創意宋江陣。"
 appliesTo: "2027 這一屆"
 caveat: "高中職學生與大專生或社會人士同組評比。"
-lastVerified: 2026-12-23
+lastVerified: 2026-12-24
 kind: "contest"
 deadline: "2026-12-31"
 sources:

@@ -1,13 +1,29 @@
 {
   "schema": 1,
   "id": "2026-aerc-ksu",
-  "title": "2026 第38屆 AERC 亞洲機器人運動競技大賽",
-  "edition": "第38屆",
-  "summary": "國小至社會組參賽者在勤益、德明、崑山三所科技大學賽場進行機器人運動競技比賽。",
+  "title": "2026 第38屆 AERC 亞洲機器人運動競技大賽（崑山科技大學賽場）",
+  "edition": "第 38 屆",
+  "summary": "國小至大專學生及社會人士組成至多 4 人的隊伍，以機器人挑戰循跡、避障、帶球跑等競賽項目。",
   "organizers": [
     {
-      "name": "國立勤益科技大學電機工程系",
-      "role": "承辦"
+      "name": "台灣創新自造者學會",
+      "role": "主辦"
+    },
+    {
+      "name": "勤益科技大學",
+      "role": "主辦"
+    },
+    {
+      "name": "德明財經科技大學",
+      "role": "主辦"
+    },
+    {
+      "name": "崑山科技大學",
+      "role": "主辦"
+    },
+    {
+      "name": "台灣亞競教育科技有限公司",
+      "role": "協辦"
     }
   ],
   "categories": [
@@ -20,66 +36,87 @@
       "國中",
       "高中",
       "高職",
+      "五專",
       "大專",
       "社會人士"
     ],
-    "division": "unknown",
+    "division": "separate",
     "regions": [
       "全國"
     ],
-    "nomination": "unknown",
+    "nomination": "none",
     "team_min": null,
-    "team_max": null,
+    "team_max": 4,
     "teacher": "unknown",
     "basis": "quote",
     "evidence": [
       {
-        "url": "https://www.mlaivs.mlc.edu.tw/ischool/public/news_view/show.php?nid=26515",
-        "quote": "三、參加對象:國小、國中、高中高職、大專院校及社會組。"
+        "url": "https://drive.google.com/file/d/1LnArpHqNvkAl83qB_PfdireLiBoue94g/view",
+        "quote": "五、參加對象：由國內外社會人士暨各級學校推薦師生組隊報名參加競賽。"
+      },
+      {
+        "url": "https://drive.google.com/file/d/1LnArpHqNvkAl83qB_PfdireLiBoue94g/view",
+        "quote": "3. 高中高職：限高中高職學校學生報名參加，每隊最多可報4 名選手。"
+      },
+      {
+        "url": "https://drive.google.com/file/d/1LnArpHqNvkAl83qB_PfdireLiBoue94g/view",
+        "quote": "4. 大專院校：限專科以上學校學生報名參加，每隊最多可報4 名選手。"
+      },
+      {
+        "url": "https://drive.google.com/file/d/1LnArpHqNvkAl83qB_PfdireLiBoue94g/view",
+        "quote": "無限級：不分年齡皆可報名參加，每隊最多可報4 名選手。"
+      },
+      {
+        "url": "https://drive.google.com/file/d/1LnArpHqNvkAl83qB_PfdireLiBoue94g/view",
+        "quote": "本大賽的各賽場皆為全國競賽，不限制報名的地區，參賽隊伍可以跨地區報名競賽。"
+      },
+      {
+        "url": "https://drive.google.com/file/d/1LnArpHqNvkAl83qB_PfdireLiBoue94g/view",
+        "quote": "1. 參賽隊伍統一於大賽官網填寫線上報名表單"
       }
     ]
   },
   "dates": [
     {
-      "kind": "final_event",
-      "label": "勤益科技大學賽場比賽",
-      "date": "2026-11-14",
+      "kind": "registration_deadline",
+      "label": "崑山科技大學賽場報名截止",
+      "date": "2026-11-09",
       "time": null,
-      "original": "115年11月14日(六)",
+      "original": "2026 年 11 月 09 日",
       "basis": "quote",
       "evidence": [
         {
-          "url": "https://www.mlaivs.mlc.edu.tw/ischool/public/news_view/show.php?nid=26515",
-          "quote": "二、本校賽場謹訂於115年11月14日(六)舉行，共有十二項競賽項目，辦法請參閱附件。"
-        },
+          "url": "https://drive.google.com/file/d/1LnArpHqNvkAl83qB_PfdireLiBoue94g/view",
+          "quote": "地址: 台南市永康區崑大路 195 號 報名截止日期: 2026 年 11 月 09 日"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "崑山科技大學賽場報名費匯款截止",
+      "date": "2026-11-11",
+      "time": null,
+      "original": "2026 年 11 月 11 日",
+      "basis": "quote",
+      "evidence": [
         {
-          "url": "https://www.aerc1988.com.tw/custom_cg51089.html",
-          "quote": "勤益科技大學賽場(2026/11/14)"
+          "url": "https://drive.google.com/file/d/1LnArpHqNvkAl83qB_PfdireLiBoue94g/view",
+          "quote": "2026 年 11 月 09 日 報名費匯款截止日期: 2026 年 11 月 11 日"
         }
       ]
     },
     {
       "kind": "final_event",
-      "label": "德明財經科技大學賽場比賽",
-      "date": "2026-12-05",
-      "time": null,
-      "original": "2026/12/05",
-      "basis": "quote",
-      "evidence": [
-        {
-          "url": "https://www.aerc1988.com.tw/custom_cg51089.html",
-          "quote": "德明財經科技大學賽場(2026/12/05)"
-        }
-      ]
-    },
-    {
-      "kind": "final_event",
-      "label": "崑山科技大學賽場比賽",
+      "label": "崑山科技大學賽場競賽",
       "date": "2026-12-12",
       "time": null,
-      "original": "2026/12/12",
+      "original": "2026 年 12 月12 日",
       "basis": "quote",
       "evidence": [
+        {
+          "url": "https://drive.google.com/file/d/1LnArpHqNvkAl83qB_PfdireLiBoue94g/view",
+          "quote": "崑山科技大學賽場 2026 年 12 月12 日 週六"
+        },
         {
           "url": "https://www.aerc1988.com.tw/custom_cg51089.html",
           "quote": "崑山科技大學賽場(2026/12/12)"
@@ -89,75 +126,92 @@
   ],
   "deliverables": [
     {
-      "stage": "賽場比賽",
-      "what": "以機器人參加十二項競賽項目中報名的項目",
+      "stage": "競賽當日",
+      "what": "符合所報機器組別規定的機器人，完成報到與檢錄後下場競賽；選手攜帶有照片的證件核對身分",
       "how": "onsite"
     }
   ],
   "attendance": {
     "value": "all",
-    "where": "勤益科技大學、德明財經科技大學、崑山科技大學賽場",
+    "where": "崑山科技大學（台南市永康區崑大路 195 號）",
     "basis": "quote",
     "evidence": [
       {
-        "url": "https://www.mlaivs.mlc.edu.tw/ischool/public/news_view/show.php?nid=26515",
-        "quote": "二、本校賽場謹訂於115年11月14日(六)舉行，共有十二項競賽項目，辦法請參閱附件。"
+        "url": "https://drive.google.com/file/d/1LnArpHqNvkAl83qB_PfdireLiBoue94g/view",
+        "quote": "報到時間: 所有參賽隊伍請於上午09:00-11:50，至各競賽場地進行報到。"
       },
       {
-        "url": "https://www.aerc1988.com.tw/custom_cg51089.html",
-        "quote": "崑山科技大學賽場(2026/12/12)"
+        "url": "https://drive.google.com/file/d/1LnArpHqNvkAl83qB_PfdireLiBoue94g/view",
+        "quote": "地址: 台南市永康區崑大路 195 號"
       }
     ]
   },
   "fee": {
-    "value": "unknown",
-    "amount": null,
-    "basis": "unread",
-    "evidence": []
+    "value": "required",
+    "amount": "常規項目每隊新台幣 1,000 元",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://drive.google.com/file/d/1LnArpHqNvkAl83qB_PfdireLiBoue94g/view",
+        "quote": "1. 常規項目每隊報名費用為『新台幣1,000 元整』，外國籍參賽隊伍同樣比照收費。"
+      }
+    ]
   },
   "prizes": {
-    "text": null,
-    "basis": "unread",
-    "evidence": []
+    "text": "各競賽項目以機器組別為單位，依參賽隊數錄取名次最多 6 隊及佳作若干隊；名次與佳作隊伍的選手及指導老師獲獎狀電子檔，名次隊伍另獲獎盃一座。",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://drive.google.com/file/d/1LnArpHqNvkAl83qB_PfdireLiBoue94g/view",
+        "quote": "1. 各競賽項目(以機器組別為單位)錄取排列名次者最多6 隊及佳作若干隊"
+      },
+      {
+        "url": "https://drive.google.com/file/d/1LnArpHqNvkAl83qB_PfdireLiBoue94g/view",
+        "quote": "發給指導老師及選手獎狀電子檔進行下載，並提供排列名次的獲獎隊伍一座獎盃。"
+      }
+    ]
   },
   "ai_policy": {
-    "value": "unknown",
-    "basis": "unread",
-    "evidence": []
+    "value": "not_mentioned",
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://drive.google.com/file/d/1LnArpHqNvkAl83qB_PfdireLiBoue94g/view"
+      }
+    ]
   },
   "links": {
     "official": "https://www.aerc1988.com.tw/custom_cg46944.html",
     "rules": [
       {
-        "title": "2026 第38屆 AERC 亞洲機器人運動競技大賽-競賽辦法(260909)修定版",
+        "title": "競賽辦法（2026.09.09 修訂版）",
         "url": "https://drive.google.com/file/d/1LnArpHqNvkAl83qB_PfdireLiBoue94g/view"
-      },
-      {
-        "title": "比賽辦法（檔案下載）",
-        "url": "https://www.aerc1988.com.tw/upload_attach/1788323048.pdf"
       }
     ],
-    "registration": "https://www.aerc1988.com.tw/custom_cg51089.html"
+    "registration": "https://www.aerc1988.com.tw/custom_101145.html"
   },
   "found_via": [
+    {
+      "name": "drive.google.com",
+      "url": "https://drive.google.com/file/d/1LnArpHqNvkAl83qB_PfdireLiBoue94g/view"
+    },
     {
       "name": "苗栗農工 處室公告",
       "url": "https://www.mlaivs.mlc.edu.tw/ischool/public/news_view/show.php?nid=26515"
     }
   ],
   "verification": {
-    "last_verified": "2026-12-23",
+    "last_verified": "2026-12-24",
     "method": "single",
     "unread": [
-      "2026 第38屆 AERC 亞洲機器人運動競技大賽-競賽辦法(260909)修定版.pdf",
-      "比賽辦法檔案下載 PDF"
+      "各競賽項目比賽規則（崑山科技大學賽場比賽資源包）",
+      "競賽公告"
     ],
-    "note": "第二次讀取沒有確認：截止日、分組、推薦",
+    "note": null,
     "readers": [
-      "claude-opus-5-5",
-      "claude-opus-5-5"
+      "claude-opus-5-6"
     ]
   },
   "first_seen": "2026-11-24",
-  "updated": "2026-11-26"
+  "updated": "2026-12-24"
 }

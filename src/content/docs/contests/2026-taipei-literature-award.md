@@ -3,7 +3,7 @@ title: "第29屆臺北文學獎"
 description: "不限身分者以中文創作小說、散文、詩或舞臺劇本參賽，或提出一年寫作計畫申請文學年金。"
 appliesTo: "第 29 屆 這一屆"
 caveat: "高中職學生與大專生或社會人士同組評比。"
-lastVerified: 2026-12-23
+lastVerified: 2026-12-24
 kind: "contest"
 deadline: "2026-12-31"
 sources:

@@ -3,7 +3,7 @@ title: "115 學年度高雄市新住民語文競賽"
 description: "高雄市各級學校學生組隊，以東南亞七國語言說故事，或演唱東南亞歌謠。"
 appliesTo: "115 學年度 這一屆"
 caveat: "須由學校推薦或薦送，學生不能自行報名。"
-lastVerified: 2026-12-23
+lastVerified: 2026-12-24
 kind: "contest"
 deadline: "2027-01-20"
 sources:

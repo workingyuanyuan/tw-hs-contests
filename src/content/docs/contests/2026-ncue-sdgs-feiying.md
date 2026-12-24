@@ -3,7 +3,7 @@ title: "SDGs 飛英任務 - 飛英高手風雲榜"
 description: "全國中小學及高中職學生完成英語口說與寫作任務，登上飛英高手風雲榜。"
 appliesTo: "2026 這一屆"
 caveat: "報名已於 2026-12-21 07:00 截止。"
-lastVerified: 2026-12-23
+lastVerified: 2026-12-24
 kind: "contest"
 deadline: "2026-12-21"
 sources:

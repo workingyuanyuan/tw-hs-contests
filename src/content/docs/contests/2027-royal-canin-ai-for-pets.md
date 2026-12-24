@@ -3,7 +3,7 @@ title: "法國皇家 AI for Pets 創新徵件計畫"
 description: "年滿 18 歲的國人 1 至 5 人組隊，針對貓犬照護需求提出 AI 服務、系統或 App 創新提案。"
 appliesTo: "2026 這一屆"
 caveat: "高中職學生與大專生或社會人士同組評比。"
-lastVerified: 2026-12-23
+lastVerified: 2026-12-24
 kind: "contest"
 deadline: "2027-01-06"
 sources:

@@ -2,8 +2,8 @@
   "schema": 1,
   "id": "2026-yda-youth-volunteer",
   "title": "青年志工行動競賽表揚計畫（青志獎）",
-  "edition": "第 4 屆",
-  "summary": "15 至 35 歲青年 6 人以上組成志工團隊，以當年度志願服務方案與成果參加評選。",
+  "edition": "第4屆",
+  "summary": "15 至 35 歲青年 6 人以上組隊，以當年度在國內從事志願服務的方案與成果參賽。",
   "organizers": [
     {
       "name": "教育部青年發展署",
@@ -17,6 +17,7 @@
     "levels": [
       "高中",
       "高職",
+      "五專",
       "大專",
       "社會人士"
     ],
@@ -27,12 +28,12 @@
     "nomination": "none",
     "team_min": 6,
     "team_max": null,
-    "teacher": "unknown",
+    "teacher": "optional",
     "basis": "quote",
     "evidence": [
       {
         "url": "https://www.tngs.tn.edu.tw/wp-content/uploads/sites/54/2026/11/青年志工行動競賽表揚計畫（青志獎）實施計畫.pdf",
-        "quote": "團隊成員為15 歲至35 歲（如115 年度競賽為例，即民國80 年1 月1 日至民國100 年12 月31 日出生，每年度依此類推）之青年，且每隊 人數6 人以上。"
+        "quote": "團隊成員為15 歲至35 歲（如115 年度競賽為例，即民國80 年1 月1\n日至民國100 年12 月31 日出生，每年度依此類推）之青年，且每隊\n人數6 人以上。"
       },
       {
         "url": "https://www.tngs.tn.edu.tw/wp-content/uploads/sites/54/2026/11/青年志工行動競賽表揚計畫（青志獎）實施計畫.pdf",
@@ -44,19 +45,11 @@
       },
       {
         "url": "https://www.tngs.tn.edu.tw/wp-content/uploads/sites/54/2026/11/青年志工行動競賽表揚計畫（青志獎）實施計畫.pdf",
-        "quote": "大專校院組：成員以18 歲至35 歲大專校院學生為主體之團隊。"
+        "quote": "報名方式：請於報名截止收件日前將申請應備文件上傳至本計畫報名系\n統（https://youthvolunteer.yda.gov.tw/），逾期不予受理。"
       },
       {
         "url": "https://www.tngs.tn.edu.tw/wp-content/uploads/sites/54/2026/11/青年志工行動競賽表揚計畫（青志獎）實施計畫.pdf",
-        "quote": "社會青年組：成員以15 歲至35 歲未具學籍青年為主體之團隊。"
-      },
-      {
-        "url": "https://www.tngs.tn.edu.tw/wp-content/uploads/sites/54/2026/11/青年志工行動競賽表揚計畫（青志獎）實施計畫.pdf",
-        "quote": "如為混合型團隊，請以團隊成員多數作為判別所屬組別。"
-      },
-      {
-        "url": "https://www.tngs.tn.edu.tw/wp-content/uploads/sites/54/2026/11/青年志工行動競賽表揚計畫（青志獎）實施計畫.pdf",
-        "quote": "報名方式：請於報名截止收件日前將申請應備文件上傳至本計畫報名系統"
+        "quote": "以上各獎項得獎團隊於參賽報名提報之指導老師，本署頒發感謝狀；"
       }
     ]
   },
@@ -75,17 +68,13 @@
         },
         {
           "url": "https://www.tngs.tn.edu.tw/wp-content/uploads/sites/54/2026/11/青年志工行動競賽表揚計畫（青志獎）實施計畫.pdf",
-          "quote": "每年12 月20 日中午12 時前。"
-        },
-        {
-          "url": "https://www.tngs.tn.edu.tw/wp-content/uploads/sites/54/2026/11/青年志工行動競賽表揚計畫（青志獎）實施計畫.pdf",
-          "quote": "※如遇假日則順延至上班第一日。"
+          "quote": "每年12 月20 日中午12 時前。 \n※如遇假日則順延至上班第一日。"
         }
       ]
     },
     {
       "kind": "shortlist_announcement",
-      "label": "決選入圍名單公布",
+      "label": "青年志工團隊競賽決選入圍名單公布",
       "date": null,
       "time": null,
       "original": "次年1 月至2 月間",
@@ -93,13 +82,13 @@
       "evidence": [
         {
           "url": "https://www.tngs.tn.edu.tw/wp-content/uploads/sites/54/2026/11/青年志工行動競賽表揚計畫（青志獎）實施計畫.pdf",
-          "quote": "決選入圍名單公布 次年1 月至2 月間。"
+          "quote": "決選入圍名單公布 \n次年1 月至2 月間。"
         }
       ]
     },
     {
       "kind": "final_event",
-      "label": "決選及頒獎",
+      "label": "青年志工團隊競賽決選及頒獎",
       "date": null,
       "time": null,
       "original": "次年3 月上、中旬間",
@@ -107,7 +96,7 @@
       "evidence": [
         {
           "url": "https://www.tngs.tn.edu.tw/wp-content/uploads/sites/54/2026/11/青年志工行動競賽表揚計畫（青志獎）實施計畫.pdf",
-          "quote": "決選及頒獎時間 次年3 月上、中旬間。"
+          "quote": "決選及頒獎時間 \n次年3 月上、中旬間。"
         }
       ]
     }
@@ -115,12 +104,12 @@
   "deliverables": [
     {
       "stage": "報名",
-      "what": "檢核表與封面、報名表、服務計畫內容摘要表（附當年度 5 至 10 張服務相片）、成員一覽表、當年度成果資料、個人資料提供同意書暨切結書",
+      "what": "檢核表與封面、報名表、服務計畫內容摘要表（附 5 至 10 張服務相片）、團隊成員一覽表、當年度服務成果資料、全體成員簽署的個人資料提供同意書暨切結書；有志願服務獎項或表揚證明者一併附上",
       "how": "online"
     },
     {
-      "stage": "決選",
-      "what": "現場簡報 6 分鐘及詢答 4 分鐘，每隊最多 6 人上台",
+      "stage": "決選（入圍團隊）",
+      "what": "6 分鐘現場簡報與 4 分鐘詢答，簡報人數最多 6 人",
       "how": "onsite"
     }
   ],
@@ -131,11 +120,11 @@
     "evidence": [
       {
         "url": "https://www.tngs.tn.edu.tw/wp-content/uploads/sites/54/2026/11/青年志工行動競賽表揚計畫（青志獎）實施計畫.pdf",
-        "quote": "簡報決選：以現場簡報為原則。"
+        "quote": "每一決選團隊進行現場簡報6 分鐘及詢答4 分鐘"
       },
       {
         "url": "https://www.tngs.tn.edu.tw/wp-content/uploads/sites/54/2026/11/青年志工行動競賽表揚計畫（青志獎）實施計畫.pdf",
-        "quote": "決選團隊進行現場簡報及詢答，由評選小組評分並經共識會議， 決定得獎團隊名單。"
+        "quote": "簡報決選：以現場簡報為原則。"
       }
     ]
   },
@@ -153,44 +142,44 @@
     ]
   },
   "prizes": {
-    "text": "高中職組、大專校院組、社會青年組各組分別頒發：青年志霸獎 1 名 5 萬元、績優服務獎 3 至 4 名各 4 萬元（皆附獎座）、志能運用獎 3 至 5 名各 3 萬元、樂苗新秀獎 1 至 3 名各 2 萬元、佳行獎（進入決選未獲上述獎項者）各 1 萬元；另得頒深耕典範獎（每屆至多 2 組）10 萬元、獎座及國內外參訪機會。得獎團隊成員各得獎狀 1 張。",
+    "text": "青年志工團隊競賽每組：青年志霸獎 1 名 5 萬元、績優服務獎 3 至 4 名各 4 萬元、志能運用獎 3 至 5 名各 3 萬元、樂苗新秀獎 1 至 3 名各 2 萬元、佳行獎（進入決選未獲上述獎項者）各 1 萬元，得獎團隊成員各頒獎狀；另設深耕典範獎，每屆至多 2 組，各 10 萬元。各獎項得從缺。推動單位競賽：績優推動單位各 3 萬元、獎狀及獎座。",
     "basis": "quote",
     "evidence": [
       {
         "url": "https://www.tngs.tn.edu.tw/wp-content/uploads/sites/54/2026/11/青年志工行動競賽表揚計畫（青志獎）實施計畫.pdf",
-        "quote": "青年志霸獎"
+        "quote": "5 萬元 \n每組1 名"
       },
       {
         "url": "https://www.tngs.tn.edu.tw/wp-content/uploads/sites/54/2026/11/青年志工行動競賽表揚計畫（青志獎）實施計畫.pdf",
-        "quote": "5 萬元 每組1 名"
+        "quote": "4 萬元 \n每組3-4 名"
       },
       {
         "url": "https://www.tngs.tn.edu.tw/wp-content/uploads/sites/54/2026/11/青年志工行動競賽表揚計畫（青志獎）實施計畫.pdf",
-        "quote": "4 萬元 每組3-4 名"
+        "quote": "3 萬元 \n每組3-5 名"
       },
       {
         "url": "https://www.tngs.tn.edu.tw/wp-content/uploads/sites/54/2026/11/青年志工行動競賽表揚計畫（青志獎）實施計畫.pdf",
-        "quote": "3 萬元 每組3-5 名"
+        "quote": "2 萬元 \n每組1-3 名"
       },
       {
         "url": "https://www.tngs.tn.edu.tw/wp-content/uploads/sites/54/2026/11/青年志工行動競賽表揚計畫（青志獎）實施計畫.pdf",
-        "quote": "2 萬元 每組1-3 名"
+        "quote": "進入決選未能入選上\n述獎項者。 \n1 萬元 \n不限名額"
       },
       {
         "url": "https://www.tngs.tn.edu.tw/wp-content/uploads/sites/54/2026/11/青年志工行動競賽表揚計畫（青志獎）實施計畫.pdf",
-        "quote": "進入決選未能入選上 述獎項者。 1 萬元 不限名額"
+        "quote": "擇優頒發「深耕典範獎」\n（每屆至多2 組），給予10 萬元獎勵金、獎座及國內外參訪機會，"
       },
       {
         "url": "https://www.tngs.tn.edu.tw/wp-content/uploads/sites/54/2026/11/青年志工行動競賽表揚計畫（青志獎）實施計畫.pdf",
-        "quote": "（每屆至多2 組），給予10 萬元獎勵金、獎座及國內外參訪機會"
+        "quote": "以上各獎項，擇優錄取並得從缺，且同一團隊不得重複得獎。"
       },
       {
         "url": "https://www.tngs.tn.edu.tw/wp-content/uploads/sites/54/2026/11/青年志工行動競賽表揚計畫（青志獎）實施計畫.pdf",
         "quote": "以上各獎項得獎團隊提報之成員，頒給獎狀1 張。"
       },
       {
-        "url": "https://www.tngs.tn.edu.tw/2026/11/12/%e3%80%90%e8%bd%89%e7%9f%a5%e3%80%91%e7%ac%ac4%e5%b1%86%e3%80%8c%e9%9d%92%e5%b9%b4%e5%bf%97%e5%b7%a5%e8%a1%8c%e5%8b%95%e7%ab%b6%e8%b3%bd%e8%a1%a8%e6%8f%9a%e8%a8%88%e7%95%ab%ef%bc%88%e9%9d%92%e5%bf%97/",
-        "quote": "各組得獎團隊依獎項頒發獎座、獎狀，最高可獲得新臺幣（以下同）10萬元獎金。"
+        "url": "https://www.tngs.tn.edu.tw/wp-content/uploads/sites/54/2026/11/青年志工行動競賽表揚計畫（青志獎）實施計畫.pdf",
+        "quote": "不分名次，擇優選出績優推動單位（不限名額），得獎單位分\n別頒給獎狀1 張、獎金3 萬元及獎座1 座。"
       }
     ]
   },
@@ -200,6 +189,9 @@
     "evidence": [
       {
         "url": "https://www.tngs.tn.edu.tw/wp-content/uploads/sites/54/2026/11/青年志工行動競賽表揚計畫（青志獎）實施計畫.pdf"
+      },
+      {
+        "url": "https://www.tngs.tn.edu.tw/2026/11/12/%e3%80%90%e8%bd%89%e7%9f%a5%e3%80%91%e7%ac%ac4%e5%b1%86%e3%80%8c%e9%9d%92%e5%b9%b4%e5%bf%97%e5%b7%a5%e8%a1%8c%e5%8b%95%e7%ab%b6%e8%b3%bd%e8%a1%a8%e6%8f%9a%e8%a8%88%e7%95%ab%ef%bc%88%e9%9d%92%e5%bf%97/"
       }
     ]
   },
@@ -207,11 +199,11 @@
     "official": "https://youthvolunteer.yda.gov.tw/",
     "rules": [
       {
-        "title": "青年志工行動競賽表揚計畫（青志獎）實施計畫（PDF）",
+        "title": "青年志工行動競賽表揚計畫（青志獎）實施計畫",
         "url": "https://www.tngs.tn.edu.tw/wp-content/uploads/sites/54/2026/11/青年志工行動競賽表揚計畫（青志獎）實施計畫.pdf"
       }
     ],
-    "registration": "https://youthvolunteer.yda.gov.tw/"
+    "registration": "https://youthvolunteer.yda.gov.tw/content/competition_04_00.php"
   },
   "found_via": [
     {
@@ -232,14 +224,14 @@
     }
   ],
   "verification": {
-    "last_verified": "2026-12-23",
+    "last_verified": "2026-12-24",
     "method": "single",
     "unread": [],
     "note": null,
     "readers": [
-      "claude-opus-5-5"
+      "claude-opus-5-6"
     ]
   },
   "first_seen": "2026-11-20",
-  "updated": "2026-12-22"
+  "updated": "2026-12-24"
 }

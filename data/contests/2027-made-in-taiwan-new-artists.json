@@ -3,15 +3,11 @@
   "id": "2027-made-in-taiwan-new-artists",
   "title": "2027 Made In Taiwan-新人推薦特區",
   "edition": "2027",
-  "summary": "民國 76 年 1 月以後出生的國人，以個人或團體提出不限類型的藝術作品，爭取在台北國際藝術博覽會展出。",
+  "summary": "民國 76 年 1 月以後出生、無畫廊專屬經紀約的創作者以個人或團體提交作品，徵選到台北國際藝術博覽會展出。",
   "organizers": [
     {
       "name": "文化部",
       "role": "主辦"
-    },
-    {
-      "name": "社團法人中華民國畫廊協會",
-      "role": "協辦"
     }
   ],
   "categories": [
@@ -50,15 +46,15 @@
         "quote": "報名團體組別之每一創作者皆需符合前項資格，應於報名時填列團隊名稱、團隊代表人資料及全部創作者名單。"
       },
       {
-        "url": "https://bhuntr.com/tw/competitions/w9wem7g8e4npvo4dqc",
-        "quote": "申請人應於公告申請期間至線上報名系統填寫、上傳相關申請資料"
+        "url": "https://grants.moc.gov.tw/Web/PointDetail.jsp?__viewstate=cLrxa7TesBlN4oUV0w4eHa7FCpADzU5c7oJCOHz4L408lIe/efs7z+WTtc3mBJBkYvZhpy/Mg9Q=",
+        "quote": "已是本站會員請直接登入，非會員者請申請「文化部獎補助資訊網」會員"
       }
     ]
   },
   "dates": [
     {
-      "kind": "registration_deadline",
-      "label": "線上報名及申請資料上傳截止",
+      "kind": "submission_deadline",
+      "label": "線上申請與作品資料上傳截止",
       "date": "2027-02-26",
       "time": "17:00",
       "original": "116年2月26日下午17時",
@@ -67,168 +63,77 @@
         {
           "url": "https://grants.moc.gov.tw/Web/PointDetail.jsp?__viewstate=cLrxa7TesBlN4oUV0w4eHa7FCpADzU5c7oJCOHz4L408lIe/efs7z+WTtc3mBJBkYvZhpy/Mg9Q=",
           "quote": "受理申請期間：即日起至116年2月26日下午17時(GMT+8)截止。"
-        },
-        {
-          "url": "https://bhuntr.com/tw/competitions/w9wem7g8e4npvo4dqc",
-          "quote": "自公告日起至116 年2 月26 日下午5 時止。"
-        }
-      ]
-    },
-    {
-      "kind": "other",
-      "label": "初審會議（暫定）",
-      "date": null,
-      "time": null,
-      "original": "116 年3 月至4 月（暫定）",
-      "basis": "quote",
-      "evidence": [
-        {
-          "url": "https://bhuntr.com/tw/competitions/w9wem7g8e4npvo4dqc",
-          "quote": "116 年3 月至4 月（暫定）"
-        }
-      ]
-    },
-    {
-      "kind": "final_event",
-      "label": "複審會議（通過初審者，暫定）",
-      "date": null,
-      "time": null,
-      "original": "116 年4 月至5 月（暫定）",
-      "basis": "quote",
-      "evidence": [
-        {
-          "url": "https://bhuntr.com/tw/competitions/w9wem7g8e4npvo4dqc",
-          "quote": "116 年4 月至5 月（暫定）"
-        }
-      ]
-    },
-    {
-      "kind": "other",
-      "label": "Art Taipei 2027 台北國際藝術博覽會預展暨開幕晚會（入選者參展）",
-      "date": "2027-10-28",
-      "time": null,
-      "original": "10 月28 日",
-      "basis": "quote",
-      "evidence": [
-        {
-          "url": "https://bhuntr.com/tw/competitions/w9wem7g8e4npvo4dqc",
-          "quote": "116 年10 月29 日至11 月1 日（10 月28 日預展）"
-        }
-      ]
-    },
-    {
-      "kind": "other",
-      "label": "Art Taipei 2027 台北國際藝術博覽會開展，展至 11 月 1 日（入選者於台北世界貿易中心一館參展）",
-      "date": "2027-10-29",
-      "time": null,
-      "original": "116 年10 月29 日至11 月1 日",
-      "basis": "quote",
-      "evidence": [
-        {
-          "url": "https://bhuntr.com/tw/competitions/w9wem7g8e4npvo4dqc",
-          "quote": "「Art Taipei 2027 台北國際藝術博覽會」訂於116 年10 月29 日至11月1 日於台北世界貿易中心一館辦理"
         }
       ]
     }
   ],
   "deliverables": [
     {
-      "stage": "初審",
-      "what": "徵選申請表（含個人資料提供同意書、切結書），簽名後匯出為 PDF",
+      "stage": "申請",
+      "what": "徵選申請表（簡章附件 1，需簽名處完成簽名）PDF 檔",
       "how": "online"
     },
     {
-      "stage": "初審",
-      "what": "作品簡介、作品資料介紹（創作理念 300 字為限）與重要展覽、獲獎及相關經歷，合為一份 PDF",
+      "stage": "申請",
+      "what": "作品簡介（簡章附件 2 至附件 4 依序彙整）PDF 檔",
       "how": "online"
     },
     {
-      "stage": "初審",
-      "what": "作品電子檔：主要作品 1 件、參考作品 5 件；圖片為 JPG，影片為 wmv、avi 或 mp4、至多 3 分鐘",
+      "stage": "申請",
+      "what": "作品原始檔，主要作品與參考作品分別上傳",
       "how": "online"
     },
     {
-      "stage": "複審（通過初審者）",
-      "what": "展出計畫書（A4）與約 5 頁內的簡報",
-      "how": "unknown"
+      "stage": "申請（有影音或補充資料者）",
+      "what": "影音資料檔或其他補充資料",
+      "how": "online"
     },
     {
-      "stage": "複審（通過初審者）",
-      "what": "攜帶作品出席，簡報約 3 分鐘並接受委員面試答詢；作品不便攜帶時得以模型等方式替代",
-      "how": "onsite"
+      "stage": "申請（影片無法上傳者）",
+      "what": "以其他形式寄送的影片，申請截止日前寄出，以郵戳為憑",
+      "how": "mail"
     }
   ],
   "attendance": {
-    "value": "finalists",
+    "value": "unknown",
     "where": null,
-    "basis": "quote",
-    "evidence": [
-      {
-        "url": "https://bhuntr.com/tw/competitions/w9wem7g8e4npvo4dqc",
-        "quote": "通過初審之入圍者，應攜帶作品參加複審會議；如作品因尺寸、媒材、形式或其他因素不便攜帶，得以模型或其他可呈現作品之方式替代。"
-      }
-    ]
+    "basis": "unread",
+    "evidence": []
   },
   "fee": {
-    "value": "none",
+    "value": "unknown",
     "amount": null,
-    "basis": "absent",
-    "evidence": [
-      {
-        "url": "https://bhuntr.com/tw/competitions/w9wem7g8e4npvo4dqc"
-      },
-      {
-        "url": "https://grants.moc.gov.tw/Web/PointDetail.jsp?__viewstate=cLrxa7TesBlN4oUV0w4eHa7FCpADzU5c7oJCOHz4L408lIe/efs7z+WTtc3mBJBkYvZhpy/Mg9Q="
-      }
-    ]
+    "basis": "unread",
+    "evidence": []
   },
   "prizes": {
-    "text": "原則選出入選者 8 位（組）、備取 2 位（組）。入選者獲補助新臺幣 10 萬元，參與 Art Taipei 2027 台北國際藝術博覽會展出，由協辦單位媒合展覽期間的經紀畫廊，並獲得藝術銀行作品購置的複審資格。",
+    "text": "獲選者於「Art Taipei台北國際藝術博覽會」展出，並由文化部協助與畫廊媒合。",
     "basis": "quote",
     "evidence": [
       {
-        "url": "https://bhuntr.com/tw/competitions/w9wem7g8e4npvo4dqc",
-        "quote": "原則選出8 位(組)入選者及2 位(組)備取，惟最終入選人數由評審委員會討論後決議。"
-      },
-      {
-        "url": "https://bhuntr.com/tw/competitions/w9wem7g8e4npvo4dqc",
-        "quote": "入選者將獲得本部補助新臺幣拾萬元參與「Art Taipei 2027 台北國際藝術博覽會」之展出"
-      },
-      {
-        "url": "https://bhuntr.com/tw/competitions/w9wem7g8e4npvo4dqc",
-        "quote": "並將由協辦單位媒合「2027 台北國際藝術博覽會」展覽期間之經紀畫廊，處理展品諮詢、藝術經紀、作品交易等事宜。"
-      },
-      {
-        "url": "https://bhuntr.com/tw/competitions/w9wem7g8e4npvo4dqc",
-        "quote": "入選者將獲得藝術銀行作品購置之複審資格。"
+        "url": "https://grants.moc.gov.tw/Web/PointDetail.jsp?__viewstate=cLrxa7TesBlN4oUV0w4eHa7FCpADzU5c7oJCOHz4L408lIe/efs7z+WTtc3mBJBkYvZhpy/Mg9Q=",
+        "quote": "公開徵選國內優秀年輕藝術家於「Art Taipei台北國際藝術博覽會」展出，並協助藝術家與畫廊媒合"
       }
     ]
   },
   "ai_policy": {
-    "value": "not_mentioned",
-    "basis": "absent",
-    "evidence": [
-      {
-        "url": "https://bhuntr.com/tw/competitions/w9wem7g8e4npvo4dqc"
-      },
-      {
-        "url": "https://grants.moc.gov.tw/Web/PointDetail.jsp?__viewstate=cLrxa7TesBlN4oUV0w4eHa7FCpADzU5c7oJCOHz4L408lIe/efs7z+WTtc3mBJBkYvZhpy/Mg9Q="
-      }
-    ]
+    "value": "unknown",
+    "basis": "unread",
+    "evidence": []
   },
   "links": {
     "official": "https://grants.moc.gov.tw/Web/PointDetail.jsp?__viewstate=cLrxa7TesBlN4oUV0w4eHa7FCpADzU5c7oJCOHz4L408lIe/efs7z+WTtc3mBJBkYvZhpy/Mg9Q=",
     "rules": [
       {
-        "title": "簡章（PDF）",
+        "title": "MIT2027-新人推薦特區簡章",
         "url": "https://grants.moc.gov.tw/Web/API/DownLoad.jsp?__viewstate=0dEG+4nvwCebo566y/ikcZDShW5amBHenI4zEnsMME2ysLVgaRV3fYJWv5BQtqq2cllyxyOQyLEHUz9uwMJJi6loVuFV2xHlJ4/HK1lGGrY="
       },
       {
-        "title": "簡章附件（ODT）",
+        "title": "簡章附件（可編輯）",
         "url": "https://grants.moc.gov.tw/Web/API/DownLoad.jsp?__viewstate=0dEG+4nvwCebo566y/ikcZDShW5amBHegprDACMBCwaysLVgaRV3fYJWv5BQtqq2cllyxyOQyLEHUz9uwMJJi6loVuFV2xHlJ4/HK1lGGrY="
       },
       {
-        "title": "事前揭露表（ODT）",
+        "title": "事前揭露表",
         "url": "https://grants.moc.gov.tw/Web/API/DownLoad.jsp?__viewstate=0dEG+4nvwCebo566y/ikcZDShW5amBHeC5e8ARvsijOysLVgaRV3fYJWv5BQtqq2cllyxyOQyLEHUz9uwMJJi6loVuFV2xHlJ4/HK1lGGrY="
       }
     ],
@@ -236,16 +141,20 @@
   },
   "found_via": [
     {
+      "name": "grants.moc.gov.tw",
+      "url": "https://grants.moc.gov.tw/Web/API/DownLoad.jsp?__viewstate=0dEG+4nvwCebo566y/ikcZDShW5amBHeC5e8ARvsijOysLVgaRV3fYJWv5BQtqq2cllyxyOQyLEHUz9uwMJJi6loVuFV2xHlJ4/HK1lGGrY="
+    },
+    {
       "name": "獎金獵人 競賽平台",
       "url": "https://bhuntr.com/tw/competitions/w9wem7g8e4npvo4dqc"
     }
   ],
   "verification": {
-    "last_verified": "2026-12-23",
+    "last_verified": "2026-12-24",
     "method": "dual",
     "unread": [
-      "MIT2027-新人推薦特區簡章.pdf",
-      "簡章附件（附件 1 至附件 4）",
+      "MIT2027-新人推薦特區簡章",
+      "簡章附件",
       "事前揭露表"
     ],
     "note": null,
@@ -255,5 +164,5 @@
     ]
   },
   "first_seen": "2026-12-23",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
 }

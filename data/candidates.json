@@ -12315,14 +12315,29 @@
   "deadline": null,
   "urls": [
    {
-    "url": "https://www.mlaivs.mlc.edu.tw/ischool/public/news_view/show.php?nid=26521",
-    "role": "announcement",
-    "name": "苗栗農工 處室公告"
+    "url": "https://drive.google.com/file/d/1LnArpHqNvkAl83qB_PfdireLiBoue94g/view",
+    "role": "rules",
+    "name": ""
    },
    {
-    "url": "https://www.pshs.ntct.edu.tw/ischool/public/news_view/show.php?nid=33684",
+    "url": "https://www.aerc1988.com.tw/custom_cg46944.html",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://www.aerc1988.com.tw/custom_cg51089.html",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://www.aerc1988.com.tw/upload_attach/1788323048.pdf",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://www.mlaivs.mlc.edu.tw/ischool/public/news_view/show.php?nid=26515",
     "role": "announcement",
-    "name": "暨大附中 學生研習與競賽活動"
+    "name": "苗栗農工 處室公告"
    }
   ],
   "seen_in": "discover",
@@ -12332,12 +12347,8 @@
   "attempts": 1,
   "record": "2026-aerc-ksu",
   "note": "single, checked",
-  "tried": "2026-11-26",
-  "second": {
-   "attempts": 1,
-   "tried": "2026-11-30",
-   "note": "single"
-  }
+  "tried": "2026-12-24",
+  "change": "8c0b4c864e12b91e"
  },
  {
   "key": "c0364",
@@ -22343,7 +22354,7 @@
   "attempts": 1,
   "record": "2026-taoyuan-yige-parade",
   "note": "single, checked",
-  "tried": "2026-12-23",
+  "tried": "2026-12-24",
   "change": "d40761eb60d532f4"
  },
  {
@@ -22966,8 +22977,8 @@
   "urls": [
    {
     "url": "https://www.penghu.gov.tw/uploaddowndoc?file=msg/202611021052210.pdf&filedisplay=2026%E5%B9%B4%E6%BE%8E%E6%B9%96%E7%B8%A3%E3%80%8C%E6%BE%8E%E6%B9%96%E6%89%B6%E8%BC%AA%E7%A4%BE%E7%9B%83%E3%80%8D%E7%AC%AC%E4%B8%83%E5%B1%86%E6%9B%B8%E6%B3%95%E6%AF%94%E8%B3%BD.pdf&flag=pdf",
-    "role": "rules",
-    "name": ""
+    "role": "announcement",
+    "name": "www.penghu.gov.tw"
    },
    {
     "url": "https://www.penghu.gov.tw/edu/home.jsp?id=93&act=view&dataserno=202611020009&mserno=201707110001",
@@ -23007,8 +23018,8 @@
   "attempts": 1,
   "record": "2026-penghu-rotary-calligraphy",
   "note": "single, checked",
-  "tried": "2026-12-22",
-  "change": "c90e9b083f5ccb76"
+  "tried": "2026-12-24",
+  "change": "8c5c42864ec31007"
  },
  {
   "key": "c0727",
@@ -23730,8 +23741,8 @@
   "attempts": 1,
   "record": "2026-yda-youth-volunteer",
   "note": "single, checked",
-  "change": "4fbb171a5aca6063",
-  "tried": "2026-12-22"
+  "change": "d65eda31abd8399a",
+  "tried": "2026-12-24"
  },
  {
   "key": "c0753",
@@ -24857,12 +24868,12 @@
   "attempts": 1,
   "record": "2026-egoi-tgoi-preliminary",
   "note": "single, checked",
-  "tried": "2026-12-23",
-  "change": "a9769beccf64eff7",
+  "tried": "2026-12-24",
+  "change": "6ad75b31e4738999",
   "second": {
    "attempts": 1,
-   "tried": "2026-12-23",
-   "note": "dual"
+   "tried": "2026-12-24",
+   "note": "single"
   }
  },
  {
@@ -28270,11 +28281,6 @@
   "deadline": null,
   "urls": [
    {
-    "url": "https://www.library.taichung.gov.tw/df_ufiles/137/2026家家有個小書房-A4_工作區域%201(1).jpg",
-    "role": "rules",
-    "name": ""
-   },
-   {
     "url": "https://www.library.taichung.gov.tw/theme/latestevent/Details?Parser=9,51,136,,,,1956",
     "role": "rules",
     "name": ""
@@ -28283,6 +28289,11 @@
     "url": "https://www.library.taichung.gov.tw/df_ufiles/136/s_2026家家有個小書房-a4_工作區域 1(1).jpg",
     "role": "rules",
     "name": ""
+   },
+   {
+    "url": "https://www.library.taichung.gov.tw/df_ufiles/137/2026家家有個小書房-A4_工作區域%201(1).jpg",
+    "role": "announcement",
+    "name": "www.library.taichung.gov.tw"
    },
    {
     "url": "https://www.library.taichung.gov.tw/theme/content/index?Parser=1,51,137",
@@ -28317,11 +28328,11 @@
   "attempts": 1,
   "record": "2026-tcl-family-reading-room",
   "note": "single, checked",
-  "tried": "2026-12-23",
-  "change": "73d4361cc1095fcf",
+  "tried": "2026-12-24",
+  "change": "d1fffa881be3e724",
   "second": {
    "attempts": 1,
-   "tried": "2026-12-23",
+   "tried": "2026-12-24",
    "note": "dual"
   }
  },
@@ -28749,11 +28760,11 @@
   "attempts": 1,
   "record": "2026-zhuqi-yangxiong-painting",
   "note": "single, checked",
-  "tried": "2026-12-21",
-  "change": "71da9da460c68a42",
+  "tried": "2026-12-24",
+  "change": "b97b318a38b2498d",
   "second": {
    "attempts": 1,
-   "tried": "2026-12-21",
+   "tried": "2026-12-24",
    "note": "dual"
   }
  },
@@ -29063,14 +29074,14 @@
   "deadline": null,
   "urls": [
    {
-    "url": "https://science.tyc.edu.tw/",
-    "role": "rules",
-    "name": ""
+    "url": "https://www.sssh.tyc.edu.tw/view-doc/8/桃市第67屆中小學科展-實施計畫.pdf",
+    "role": "announcement",
+    "name": "www.sssh.tyc.edu.tw"
    },
    {
-    "url": "https://www.sssh.tyc.edu.tw/view-doc/8/桃市第67屆中小學科展-實施計畫.pdf",
-    "role": "rules",
-    "name": ""
+    "url": "https://science.tyc.edu.tw/",
+    "role": "announcement",
+    "name": "science.tyc.edu.tw"
    },
    {
     "url": "https://science-registration.tyc.edu.tw/",
@@ -29095,11 +29106,11 @@
   "attempts": 1,
   "record": "2027-tyc-science-fair",
   "note": "single, checked",
-  "tried": "2026-12-23",
-  "change": "fc2aee52f857cd9f",
+  "tried": "2026-12-24",
+  "change": "49d5547d351bcfe3",
   "second": {
    "attempts": 1,
-   "tried": "2026-12-23",
+   "tried": "2026-12-24",
    "note": "dual"
   }
  },
@@ -29391,7 +29402,7 @@
   "deadline": null,
   "urls": [
    {
-    "url": "https://www.ceramics.ntpc.gov.tw/files/file_pool/1/0Q310433702217647287/2027%E5%85%A8%E5%9C%8B%E5%85%92%E5%B0%91%E9%99%B6%E8%97%9D%E7%8D%8E%E5%80%8B%E4%BA%BA%E8%B3%87%E6%96%99%E5%A0%B1%E5%90%8D%E8%A1%A8.pdf",
+    "url": "https://www.ceramics.ntpc.gov.tw/files/file_pool/1/0Q310433702139899132/2027%E5%85%A8%E5%9C%8B%E5%85%92%E5%B0%91%E9%99%B6%E8%97%9D%E7%8D%8E%E5%88%9D%E5%AF%A9%E5%9C%96%E7%A8%BF.pdf",
     "role": "rules",
     "name": ""
    },
@@ -29406,14 +29417,14 @@
     "name": ""
    },
    {
-    "url": "https://www.ceramics.ntpc.gov.tw/files/file_pool/1/0Q310433702139899132/2027%E5%85%A8%E5%9C%8B%E5%85%92%E5%B0%91%E9%99%B6%E8%97%9D%E7%8D%8E%E5%88%9D%E5%AF%A9%E5%9C%96%E7%A8%BF.pdf",
+    "url": "https://www.ceramics.ntpc.gov.tw/files/file_pool/1/0Q310433702773778160/2027%E5%85%A8%E5%9C%8B%E5%85%92%E5%B0%91%E9%99%B6%E8%97%9D%E7%8D%8E%E5%80%8B%E4%BA%BA%E8%B3%87%E6%96%99%E5%A0%B1%E5%90%8D%E8%A1%A8.docx",
     "role": "rules",
     "name": ""
    },
    {
-    "url": "https://www.ceramics.ntpc.gov.tw/files/file_pool/1/0Q310433702773778160/2027%E5%85%A8%E5%9C%8B%E5%85%92%E5%B0%91%E9%99%B6%E8%97%9D%E7%8D%8E%E5%80%8B%E4%BA%BA%E8%B3%87%E6%96%99%E5%A0%B1%E5%90%8D%E8%A1%A8.docx",
-    "role": "rules",
-    "name": ""
+    "url": "https://www.ceramics.ntpc.gov.tw/files/file_pool/1/0Q310433702217647287/2027%E5%85%A8%E5%9C%8B%E5%85%92%E5%B0%91%E9%99%B6%E8%97%9D%E7%8D%8E%E5%80%8B%E4%BA%BA%E8%B3%87%E6%96%99%E5%A0%B1%E5%90%8D%E8%A1%A8.pdf",
+    "role": "announcement",
+    "name": "www.ceramics.ntpc.gov.tw"
    },
    {
     "url": "https://www.ceramics.ntpc.gov.tw/files/file_pool/1/0Q310433528415697143/2027%E5%85%A8%E5%9C%8B%E5%85%92%E5%B0%91%E9%99%B6%E8%97%9D%E7%8D%8E%E5%BE%B5%E4%BB%B6%E7%B0%A1%E7%AB%A0.pdf",
@@ -29433,11 +29444,11 @@
   "attempts": 1,
   "record": "2027-yingge-youth-ceramics",
   "note": "single, checked",
-  "tried": "2026-12-22",
-  "change": "26beb471e1531055",
+  "tried": "2026-12-24",
+  "change": "3527f85a4cdcfdfd",
   "second": {
    "attempts": 1,
-   "tried": "2026-12-22",
+   "tried": "2026-12-24",
    "note": "dual"
   }
  },
@@ -29446,11 +29457,6 @@
   "title": "2027臺灣陶藝獎",
   "deadline": null,
   "urls": [
-   {
-    "url": "https://www.ceramics.ntpc.gov.tw/files/file_pool/1/0Q351421756420408562/2027%E5%8D%93%E8%B6%8A%E8%B2%A2%E7%8D%BB%E7%8D%8E%E6%8E%A8%E8%96%A6%E8%A1%A8%28%E5%85%B13%E8%A1%A8%29.pdf",
-    "role": "rules",
-    "name": ""
-   },
    {
     "url": "https://www.ceramics.ntpc.gov.tw/files/file_pool/1/0Q351423458976122749/2027%E5%89%B5%E4%BD%9C%E7%8D%8E%E5%A0%B1%E5%90%8D%E8%A1%A8%28%E5%85%B13%E8%A1%A8%29.pdf",
     "role": "rules",
@@ -29465,6 +29471,11 @@
     "url": "https://www.ceramics.ntpc.gov.tw/xmdoc/cont?xsmsid=0J148497613881029302&sid=0Q335627811814528197",
     "role": "rules",
     "name": ""
+   },
+   {
+    "url": "https://www.ceramics.ntpc.gov.tw/files/file_pool/1/0Q351421756420408562/2027%E5%8D%93%E8%B6%8A%E8%B2%A2%E7%8D%BB%E7%8D%8E%E6%8E%A8%E8%96%A6%E8%A1%A8%28%E5%85%B13%E8%A1%A8%29.pdf",
+    "role": "announcement",
+    "name": "www.ceramics.ntpc.gov.tw"
    },
    {
     "url": "https://www.ceramics.ntpc.gov.tw/files/file_pool/1/0Q335628955321858235/2027%E8%87%BA%E7%81%A3%E9%99%B6%E8%97%9D%E7%8D%8E%E5%BE%B5%E4%BB%B6%E7%B0%A1%E7%AB%A0.pdf",
@@ -29484,11 +29495,11 @@
   "attempts": 1,
   "record": "2027-taiwan-ceramics-awards",
   "note": "single, checked",
-  "tried": "2026-12-22",
-  "change": "1dec43b215ba5b00",
+  "tried": "2026-12-24",
+  "change": "5c85bb361ac50b06",
   "second": {
    "attempts": 1,
-   "tried": "2026-12-22",
+   "tried": "2026-12-24",
    "note": "dual"
   }
  },
@@ -30307,6 +30318,16 @@
   "deadline": null,
   "urls": [
    {
+    "url": "https://www.twicf.org/about-competition",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://www.twicf.org/application-info",
+    "role": "rules",
+    "name": ""
+   },
+   {
     "url": "https://bhuntr.com/tw/competitions/comfkx5o0oyqenpl5m",
     "role": "announcement",
     "name": "獎金獵人 競賽平台"
@@ -30319,12 +30340,14 @@
   "attempts": 1,
   "record": "2027-taiwan-cello-composition",
   "note": "single, checked",
-  "tried": "2026-12-23",
+  "tried": "2026-12-24",
+  "change": "0703de54c3153a74",
   "second": {
    "attempts": 1,
-   "tried": "2026-12-23",
+   "tried": "2026-12-24",
    "note": "dual"
-  }
+  },
+  "joined": true
  },
  {
   "key": "c0964",
@@ -30372,12 +30395,12 @@
   "deadline": null,
   "urls": [
    {
-    "url": "https://bhuntr.com/tw/competitions/g12isqe8jzljh67i1o",
-    "role": "announcement",
-    "name": "獎金獵人 競賽平台"
+    "url": "https://airtable.com/appNA0PjzuuL7gcjs/pagyDjANA7F1fJYcV/form?prefill_Hub=recCKJ8O6N41OoQHk",
+    "role": "rules",
+    "name": ""
    },
    {
-    "url": "https://hsph.harvard.edu/wp-content/uploads/2026/11/HSIL_Hackathon_Participant_Guide_2027.pdf",
+    "url": "https://hsph.harvard.edu/wp-content/uploads/2026/11/HSIL-Hackathon-2027-Judging-Rubric-Pitch-Tips.pdf",
     "role": "rules",
     "name": ""
    },
@@ -30387,9 +30410,19 @@
     "name": ""
    },
    {
-    "url": "https://hsph.harvard.edu/wp-content/uploads/2026/11/HSIL-Hackathon-2027-Judging-Rubric-Pitch-Tips.pdf",
+    "url": "https://hsph.harvard.edu/wp-content/uploads/2026/11/HSIL_Hackathon_Participant_Guide_2027.pdf",
     "role": "rules",
     "name": ""
+   },
+   {
+    "url": "https://www.hsilhackathontaiwan.com/",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://bhuntr.com/tw/competitions/g12isqe8jzljh67i1o",
+    "role": "announcement",
+    "name": "獎金獵人 競賽平台"
    }
   ],
   "seen_in": "discover",
@@ -30399,10 +30432,11 @@
   "attempts": 1,
   "record": "2027-hsil-hackathon-taiwan",
   "note": "single, checked",
-  "tried": "2026-12-23",
+  "tried": "2026-12-24",
+  "change": "139d3d3644165d00",
   "second": {
    "attempts": 1,
-   "tried": "2026-12-23",
+   "tried": "2026-12-24",
    "note": "dual"
   }
  },
@@ -30432,6 +30466,31 @@
   "deadline": null,
   "urls": [
    {
+    "url": "https://grants.moc.gov.tw/Web/API/DownLoad.jsp?__viewstate=0dEG+4nvwCebo566y/ikcZDShW5amBHeC5e8ARvsijOysLVgaRV3fYJWv5BQtqq2cllyxyOQyLEHUz9uwMJJi6loVuFV2xHlJ4/HK1lGGrY=",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://grants.moc.gov.tw/Web/API/DownLoad.jsp?__viewstate=0dEG+4nvwCebo566y/ikcZDShW5amBHegprDACMBCwaysLVgaRV3fYJWv5BQtqq2cllyxyOQyLEHUz9uwMJJi6loVuFV2xHlJ4/HK1lGGrY=",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://grants.moc.gov.tw/Web/API/DownLoad.jsp?__viewstate=0dEG+4nvwCebo566y/ikcZDShW5amBHenI4zEnsMME2ysLVgaRV3fYJWv5BQtqq2cllyxyOQyLEHUz9uwMJJi6loVuFV2xHlJ4/HK1lGGrY=",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://grants.moc.gov.tw/Web/Apply.jsp?__viewstate=5hyV0xpHud13fuoq9EvfInC68Wu03rAZTeKFFdMOHh2uxQqQA81OXHTUM1rRno4X5ZRfFiTSzm1yWXLHI5DIsVpJ781vb90lB2dhjcALJWkJY7OyxbZrqWkVuNlyj1WI",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://grants.moc.gov.tw/Web/PointDetail.jsp?__viewstate=cLrxa7TesBlN4oUV0w4eHa7FCpADzU5c7oJCOHz4L408lIe/efs7z+WTtc3mBJBkYvZhpy/Mg9Q=",
+    "role": "rules",
+    "name": ""
+   },
+   {
     "url": "https://bhuntr.com/tw/competitions/w9wem7g8e4npvo4dqc",
     "role": "announcement",
     "name": "獎金獵人 競賽平台"
@@ -30444,11 +30503,143 @@
   "attempts": 1,
   "record": "2027-made-in-taiwan-new-artists",
   "note": "single, checked",
-  "tried": "2026-12-23",
+  "tried": "2026-12-24",
+  "change": "67b103e927561cdc",
   "second": {
    "attempts": 1,
-   "tried": "2026-12-23",
+   "tried": "2026-12-24",
    "note": "dual"
   }
+ },
+ {
+  "key": "c0969",
+  "title": "2027銘傳觀光國際研討會－全國高中職學校海報論文評選比賽",
+  "deadline": null,
+  "urls": [
+   {
+    "url": "https://www.chsh.chc.edu.tw/p/406-1009-197704,r70.php?Lang=zh-tw",
+    "role": "announcement",
+    "name": "彰化高中 競賽公告"
+   },
+   {
+    "url": "https://www.cygsh.cy.edu.tw/p/406-1013-187538,r679.php",
+    "role": "announcement",
+    "name": "嘉義女中 競賽與投稿"
+   },
+   {
+    "url": "https://www.mlaivs.mlc.edu.tw/ischool/public/news_view/show.php?nid=27503",
+    "role": "announcement",
+    "name": "苗栗農工 處室公告"
+   },
+   {
+    "url": "https://www.taivs.tp.edu.tw/content?a=T0RESVRsUkJORTU2WnpWTlJGRTl4RUVSTlJ6YTY1RWUwc0dWaW50ZWx5",
+    "role": "announcement",
+    "name": "大安高工 競賽資訊"
+   }
+  ],
+  "seen_in": "discover",
+  "first_seen": "2026-12-24",
+  "last_seen": "2026-12-24",
+  "status": "done",
+  "attempts": 1,
+  "record": "2027-mcu-tourism-poster",
+  "note": "single, checked",
+  "tried": "2026-12-24",
+  "second": {
+   "attempts": 1,
+   "tried": "2026-12-24",
+   "note": "dual"
+  }
+ },
+ {
+  "key": "c0970",
+  "title": "第七屆遠哲文創科學探究競賽",
+  "deadline": null,
+  "urls": [
+   {
+    "url": "https://www.chsh.chc.edu.tw/p/406-1009-194430,r70.php",
+    "role": "announcement",
+    "name": "彰化高中 競賽公告"
+   },
+   {
+    "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/42/pta_224015_9858795_77578.pdf",
+    "role": "rules",
+    "name": ""
+   }
+  ],
+  "seen_in": "discover",
+  "first_seen": "2026-12-24",
+  "last_seen": "2026-12-24",
+  "status": "done",
+  "attempts": 1,
+  "record": "2026-ytlee-sci-inquiry",
+  "note": "joined 2026-ytlee-sci-inquiry; its reading kept (checked)",
+  "tried": "2026-12-24",
+  "joined": true
+ },
+ {
+  "key": "c0971",
+  "title": "臺灣大提琴作曲比賽",
+  "deadline": null,
+  "seen_in": "set aside",
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-24",
+  "record": "2027-taiwan-cello-composition",
+  "status": "done",
+  "attempts": 1,
+  "urls": [
+   {
+    "url": "https://www.twicf.org/about-competition",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://www.twicf.org/application-info",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://bhuntr.com/tw/competitions/comfkx5o0oyqenpl5m",
+    "role": "announcement",
+    "name": "獎金獵人 競賽平台"
+   }
+  ],
+  "note": "single, checked",
+  "tried": "2026-12-24",
+  "second": {
+   "attempts": 1,
+   "tried": "2026-12-24",
+   "note": "dual"
+  }
+ },
+ {
+  "key": "c0972",
+  "title": "2027年度國際發明展",
+  "deadline": null,
+  "urls": [
+   {
+    "url": "https://www.mlsh.mlc.edu.tw/ischool/public/news_view/show.php?nid=29095",
+    "role": "announcement",
+    "name": "苗栗高中 學生校外營隊、活動、比賽"
+   },
+   {
+    "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/29095/%E5%85%AC%E6%96%87.pdf",
+    "role": "rules",
+    "name": ""
+   },
+   {
+    "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/29095/%E5%8F%83%E5%B1%95%E6%97%A5%E6%9C%9F%E8%A1%A8.pdf",
+    "role": "rules",
+    "name": ""
+   }
+  ],
+  "seen_in": "discover",
+  "first_seen": "2026-12-24",
+  "last_seen": "2026-12-24",
+  "status": "skipped",
+  "attempts": 1,
+  "record": null,
+  "note": "文件是台灣發明協會 2027 年率團參加國際發明展的公告與日期表，列出科威特、日內瓦、首爾等十個各自獨立的展會及截止日，不是單一競賽；文件沒有任何一展的評審方式、獎項、參賽資格或報名辦法，無法確認符合收錄條件，也不足以寫成一筆競賽紀錄。",
+  "tried": "2026-12-24"
  }
 ]

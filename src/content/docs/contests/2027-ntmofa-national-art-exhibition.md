@@ -3,7 +3,7 @@ title: "116年全國美術展"
 description: "個人或團體以民國114年以後的美術創作，報名水墨、油畫、攝影、新媒體藝術等 11 類之一參賽。"
 appliesTo: "116 年 這一屆"
 caveat: "高中職學生與大專生或社會人士同組評比。"
-lastVerified: 2026-12-23
+lastVerified: 2026-12-24
 kind: "contest"
 deadline: "2027-01-20"
 sources:

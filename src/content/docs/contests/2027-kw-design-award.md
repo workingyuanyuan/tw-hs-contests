@@ -3,7 +3,7 @@ title: "瓩設計獎 kW Design Award"
 description: "學生或社會人士以「電力合夥人」為題，就節電或用電安全投稿海報、短影音或宣導禮贈品設計。"
 appliesTo: "第 27 屆 這一屆"
 caveat: "日期與時間都是臺灣時間。"
-lastVerified: 2026-12-22
+lastVerified: 2026-12-24
 kind: "contest"
 deadline: "2027-02-25"
 sources:

@@ -3,7 +3,7 @@ title: "World Front Design Award"
 description: "不限年齡與資歷的創作者就九大設計領域提交設計或藝術作品，依評審分數分級獲獎。"
 appliesTo: "2026 Winter Season 這一屆"
 caveat: "高中職學生與大專生或社會人士同組評比。"
-lastVerified: 2026-12-23
+lastVerified: 2026-12-24
 kind: "contest"
 deadline: "2026-12-30"
 sources:

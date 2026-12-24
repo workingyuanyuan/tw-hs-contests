@@ -3,7 +3,7 @@ title: "《中原盃》第三十屆全國書法比賽"
 description: "國小學童至社會人士與長青者分九組，依各組指定詩文書寫書法作品。"
 appliesTo: "第三十屆 這一屆"
 caveat: "日期與時間都是臺灣時間。"
-lastVerified: 2026-12-23
+lastVerified: 2026-12-24
 kind: "contest"
 deadline: "2027-02-19"
 sources:
