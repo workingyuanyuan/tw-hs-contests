@@ -42,6 +42,13 @@ CASES = [
     # the school round's end, but not a step for entrants already through it
     (rec((REG, "2027-03-11", "高中組校內科展辦理完畢及決賽線上報名截止")), ("2027-03-11", "")),
     (rec((REG, "2026-12-01", "報名截止"), (REG, "2027-01-10", "入圍隊伍校內資料確認完成及決賽報名截止")), ("2026-12-01", "")),
+    # senior high enters at the final when only other divisions register for a first round
+    # (2027-tyc-science-fair, readings of 2026-12-24)
+    (rec((REG, "2027-02-26", "國小組、國中組初賽線上報名與表件上傳截止（2 月 11 日起）"), (REG, "2027-03-11", "高中組決賽線上報名截止"),
+         (REG, "2027-03-25", "無學籍之高中階段非學校型態實驗教育學生及外國僑民學校學生紙本報名送件截止")), ("2027-03-11", "")),
+    (rec((REG, "2026-12-01", "國中組、高中組初賽報名截止"), (REG, "2027-01-10", "高中組決賽線上報名截止")), ("2026-12-01", "")),
+    (rec((REG, "2026-12-01", "國中組初賽報名截止"), (REG, "2026-12-05", "高中組報名截止"),
+         (REG, "2027-01-10", "高中組入圍決賽隊伍報名截止")), ("2026-12-05", "")),
     # a place named in the label is no division
     (rec((SUB, "2026-09-30", "報名截止，參賽作品寄達大業國中輔導室（以郵戳日期為憑）")), ("2026-09-30", "")),
     # later rounds still do not count

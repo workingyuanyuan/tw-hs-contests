@@ -425,6 +425,7 @@ def describe(result) -> str:
 
 
 UNKNOWN = ("unknown", None, [])
+DIVISION_NOTE = re.compile(r"\s*[（(][^（）()]*組[）)]$")
 NATIONWIDE = re.compile(r"全國|不限|國內外|境內外|全臺|全台")
 
 
@@ -432,7 +433,8 @@ def key_facts(rec) -> dict:
     """The facts a page needs: the deadline and who may enter. Two readings that contradict on one of
     these give method "disputed" and no page."""
     e = rec["eligibility"]
-    regions = sorted(e["regions"])
+    # 「嘉義縣立竹崎高級中學（高中組）」 is the place 「嘉義縣立竹崎高級中學」: which division it holds for is not the region
+    regions = sorted({DIVISION_NOTE.sub("", r) for r in e["regions"]})
     if regions and all(NATIONWIDE.search(r) for r in regions):
         regions = ["全國"]
     return {

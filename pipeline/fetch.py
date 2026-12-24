@@ -28,6 +28,7 @@ import hashlib
 import io
 import json
 import re
+import ssl
 import subprocess
 import sys
 import tempfile
@@ -56,6 +57,9 @@ MIN_TEXT = 200  # an HTML page with less text than this is rendered in a browser
 # one process; separate runs are minutes apart.
 CRAWL_DELAY = {"www.k12ea.gov.tw": 120}
 _last_request: dict = {}
+# The system's roots, and the intermediate certificates that some school servers fail to send.
+TLS = ssl.create_default_context()
+TLS.load_verify_locations(Path(__file__).resolve().parent / "intermediates.pem")
 # upstream.py reads several hosts at once in threads: PyMuPDF does not support threads, OCR takes every
 # core it finds, and each Chromium takes memory.
 _pdf_lock, _ocr_lock, _browsers = threading.Lock(), threading.Lock(), threading.Semaphore(2)
@@ -280,7 +284,7 @@ def http_fetch(url: str, data: bytes | None = None):
             time.sleep(wait)
         _last_request[host] = time.monotonic()
     try:
-        with urllib.request.urlopen(req, timeout=40) as resp:
+        with urllib.request.urlopen(req, timeout=40, context=TLS) as resp:
             final = resp.geturl()
             return resp.read(), resp.headers.get("Content-Type", ""), resp.status, asked if final == url else final
     except urllib.error.HTTPError as e:

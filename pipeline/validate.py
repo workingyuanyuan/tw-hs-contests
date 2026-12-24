@@ -45,6 +45,11 @@ EVERY_SCHOOL = re.compile(r"各校|各學校|各高")
 # record gives one that holds for senior-high students too, the catalogue's readers meet that one.
 OTHER_LEVELS = re.compile(r"(國小|國中小|國中|大專|大學|研究所|社會)[^、，,（）()高]{0,8}組")
 SENIOR_HIGH = re.compile(r"高中|高職|高級中等|五專|各組")
+# A division that enters at the final, its first round held inside each school (「高中組決賽線上報名截止」 beside
+# 「國小組、國中組初賽線上報名截止」): the final's registration is where a new entrant of that division joins.
+FIRST_ROUND = re.compile(r"初賽|初審|初選")
+FINAL_ENTRY = re.compile(r"(高中|高職|高級中等)[^、，,（）()]{0,6}組[^，。；（）()]{0,4}決賽[^，。；（）()]{0,6}報名")
+FINAL_LEFT = re.compile(r"入圍|晉級|補件|複賽|複審")
 TODAY = os.environ.get("BUILD_DATE") or datetime.now(timezone(timedelta(hours=8))).date().isoformat()
 # Taiwan time of day, so that a deadline at noon is passed by an evening build. Empty under
 # BUILD_DATE: a fixed build date compares whole days.
@@ -68,19 +73,34 @@ def for_senior_high(label: str) -> bool:
     return not OTHER_LEVELS.search(label) or bool(SENIOR_HIGH.search(label))
 
 
+def final_entry(label: str) -> bool:
+    return bool(FINAL_ENTRY.search(label)) and not FINAL_LEFT.search(label)
+
+
+def straight_to_final(rec) -> bool:
+    """Whether only divisions of other levels register for a first round, so that senior high joins at
+    the final (final_entry)."""
+    first = [d["label"] for d in rec["dates"] if d["kind"] == "registration_deadline" and FIRST_ROUND.search(d["label"])]
+    return bool(first) and not any(for_senior_high(label) for label in first)
+
+
 def entry_deadline(rec, today: str = TODAY, now: str = NOW):
     """The deadline a new entrant must meet, as (date, time or ""); None when the documents give none.
 
     Deadlines for entrants already through a round (LATER_ROUND, but for SCHOOL_ROUND_END) and one
-    school's own deadline (ONE_SCHOOL) do not count. Registration deadlines count; without any,
+    school's own deadline (ONE_SCHOOL) do not count; the registration for a final that senior high enters
+    directly does (straight_to_final). Registration deadlines count; without any,
     submission deadlines do; deadlines of a division of other levels only (OTHER_LEVELS) count after
     both. Of those, the first not yet passed at
     `today` `now` (a deadline without a time lasts the whole day; a contest in stages or batches is
     open while one stage is), else the last one: then the contest is closed. Pages, archive,
     re-check and the comparison of two readings use this date."""
+    direct = straight_to_final(rec)
+
     def dated(kind, senior_high):
         return sorted((d["date"], d["time"] or "") for d in rec["dates"]
-                      if d["kind"] == kind and d["date"] and counts(d["label"])
+                      if d["kind"] == kind and d["date"]
+                      and (counts(d["label"]) or direct and kind == "registration_deadline" and final_entry(d["label"]))
                       and for_senior_high(d["label"]) == senior_high)
     found = (dated("registration_deadline", True) or dated("submission_deadline", True)
              or dated("registration_deadline", False) or dated("submission_deadline", False))
