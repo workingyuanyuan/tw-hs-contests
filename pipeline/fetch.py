@@ -503,7 +503,6 @@ def store(url: str, body: bytes, text: str, links: list, info: dict) -> dict:
         (CACHE / name).write_bytes(body)
         info = {**info, "file": name}
     index = load_index()
-    previous = index.get(url, {}).get("sha256")
     index[url] = {
         "sha256": sha,
         "fetched_at": datetime.now(TAIPEI).isoformat(timespec="seconds"),
@@ -512,8 +511,6 @@ def store(url: str, body: bytes, text: str, links: list, info: dict) -> dict:
         "links": len(links),
         **info,
     }
-    if previous and previous != sha:
-        index[url]["previous_sha256"] = previous
     save_index(index)
     return index[url]
 
