@@ -1,19 +1,19 @@
 // Speed for the checks on the built site (check-dist.mjs, prose-review.mjs). Copy this file
 // unchanged between sites.
 //
-// - runPool: runs one function over many pages in worker threads, as many as the machine has
-//   cores, each taking the next page when it is done with one. jsdom parses one page at a time
-//   per thread, so threads are what make the checks fast.
+// - runPool: runs one function over many pages in worker threads (defaultThreads), each taking the
+//   next page when it is done with one. jsdom parses one page at a time per thread, so threads are
+//   what make the checks fast.
 // - PageCache: keeps each page's result under a hash of everything it was computed from (the
 //   page's files, the check scripts, the lockfile, the records it reads). A page whose hash is
 //   unchanged is not parsed again. The cache lives in node_modules/.cache/check-dist/. The deploy
 //   keeps it from one run to the next within an ISO week (.github/workflows/deploy.yml), so the
 //   first deploy of each week checks every page. CHECK_CACHE=0 turns it off.
 // - CHECK_THREADS and CHECK_PER_WORKER set the number of threads and how many pages a thread
-//   takes before a new one replaces it (default: one per core, 400).
+//   takes before a new one replaces it (default: defaultThreads, 400).
 
 import { Worker, isMainThread, parentPort, workerData } from 'node:worker_threads';
-import { availableParallelism } from 'node:os';
+import { availableParallelism, freemem } from 'node:os';
 import { createHash } from 'node:crypto';
 import { readFileSync, writeFileSync, mkdirSync, existsSync, readdirSync, renameSync } from 'node:fs';
 import { join, dirname } from 'node:path';
@@ -53,6 +53,16 @@ export function fileHash(path) {
 	return fileHashes.get(path);
 }
 
+/**
+ * Threads when CHECK_THREADS is not set: half the machine's logical cores (all of them up to 4, as
+ * on a CI runner), and no more than fit in the memory that is free now at 1 GB each. jsdom is bound
+ * by memory more than by cores: on 8 cores with 16 logical ones, 8 threads took as long as 16 for
+ * reverse1999-wiki's 11,856 pages, with 6 GB instead of 12, and left cores to whatever else runs.
+ */
+export function defaultThreads(cores = availableParallelism(), free = freemem()) {
+	return Math.max(1, Math.min(cores, Math.max(4, Math.ceil(cores / 2)), Math.floor(free / 2 ** 30)));
+}
+
 /** Whether this thread is a worker of runPool for the given task name. */
 export const poolTask = (name) => !isMainThread && workerData?.checkPool?.name === name;
 
@@ -67,7 +77,7 @@ export const poolTask = (name) => !isMainThread && workerData?.checkPool?.name =
 // and prose) do not start twice as many jsdom threads; a thread counts until it has exited.
 const slots = { free: null, waiting: [] };
 async function takeSlot() {
-	slots.free ??= Number(process.env.CHECK_THREADS) || availableParallelism();
+	slots.free ??= Number(process.env.CHECK_THREADS) || defaultThreads();
 	if (slots.free > 0) slots.free--;
 	else await new Promise((resolve) => slots.waiting.push(resolve));
 }
@@ -79,7 +89,7 @@ function giveSlot() {
 
 export async function runPool(script, name, items, { minPerThread = 4, perWorker = 400, threads: max } = {}) {
 	if (!items.length) return [];
-	const want = Number(process.env.CHECK_THREADS) || max || availableParallelism();
+	const want = Number(process.env.CHECK_THREADS) || max || defaultThreads();
 	const threads = Math.max(1, Math.min(want, Math.ceil(items.length / minPerThread)));
 	const counter = new SharedArrayBuffer(4);
 	const taken = new Int32Array(counter);
