@@ -33,7 +33,7 @@
 // (llms.txt, index.json, bundles, the index pages' links) run on every page every time.
 
 import { readFileSync, readdirSync, existsSync } from 'node:fs';
-import { join, relative } from 'node:path';
+import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createRequire } from 'node:module';
 import { SITE, LOCALES, LLMS_NOTES, DATA_PATH, localeOf, htmlPath, mdPath, llmsPath, withBase } from '../src/lib/site.mjs';
@@ -314,20 +314,12 @@ async function main() {
 	};
 
 	// Every HTML file in dist must belong to a known page (or be the 404 page).
-	function htmlFiles(dir) {
-		return readdirSync(dir, { withFileTypes: true }).flatMap((e) =>
-			e.isDirectory()
-				? e.name.startsWith('_') || e.name === 'pagefind'
-					? []
-					: htmlFiles(join(dir, e.name))
-				: e.name.endsWith('.html')
-					? [relative(DIST, join(dir, e.name)).replace(/\\/g, '/')]
-					: []
-		);
-	}
+	const htmlFiles = readdirSync(DIST, { recursive: true })
+		.map((f) => f.replace(/\\/g, '/'))
+		.filter((f) => f.endsWith('.html') && !/(^|\/)(_[^/]*|pagefind)\//.test(f));
 	const moved = readMoved();
 	const expectedHtml = new Set([...pages, ...moved].map((p) => fileOf(p.id)));
-	for (const file of htmlFiles(DIST)) {
+	for (const file of htmlFiles) {
 		if (file !== '404.html' && !expectedHtml.has(file)) fail(file, 'HTML page without a content entry');
 	}
 
