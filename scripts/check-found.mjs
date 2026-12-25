@@ -8,7 +8,6 @@
 
 import { readFileSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
-import { createRequire } from 'node:module';
 import { SITE, localeOf, htmlPath, isoDate } from '../src/lib/site.mjs';
 
 /** What check a reads from a page's <head>: title, description and canonical link. */
@@ -20,30 +19,23 @@ export function headFacts(head) {
 	};
 }
 
-/** The <head> of a page's HTML, parsed alone. */
-function parseHead(html) {
-	const { JSDOM } = createRequire(import.meta.url)('jsdom');
-	return new JSDOM(html.slice(0, html.indexOf('</head>') + '</head>'.length)).window.document.head;
-}
-
 /**
  * @param {string} DIST the built site
  * @param {{ id: string, data: Record<string, any> }[]} pages every page, as readPages() gives them
  * @param {(page: string, message: string) => void} fail records one problem
- * @param {{ mayShareDescription?: (page: { id: string, data: Record<string, any> }) => boolean, heads?: Map<string, ReturnType<typeof headFacts>> }} [options]
+ * @param {{ mayShareDescription?: (page: { id: string, data: Record<string, any> }) => boolean, heads: Map<string, ReturnType<typeof headFacts>> }} options
  *   mayShareDescription: pages whose description another page may repeat (their titles must still differ);
- *   heads: headFacts of pages already parsed, by page id, so they are not parsed again
+ *   heads: headFacts of every page in dist/, by page id
  */
-export function checkFound(DIST, pages, fail, { mayShareDescription = () => false, heads = new Map() } = {}) {
+export function checkFound(DIST, pages, fail, { mayShareDescription = () => false, heads }) {
 	const read = (path) => readFileSync(join(DIST, path), 'utf8');
 
 	// a. Head
 	const seen = { title: new Map(), description: new Map() };
 	for (const page of pages) {
 		const { id } = page;
-		const file = (htmlPath(id) + 'index.html').slice(1);
-		if (!existsSync(join(DIST, file))) continue; // check-dist.mjs reports the missing page
-		const facts = heads.get(id) ?? headFacts(parseHead(read(file)));
+		const facts = heads.get(id);
+		if (!facts) continue; // check-dist.mjs reports the missing page
 		const own = { title: facts.title, description: facts.description };
 		for (const [name, text] of Object.entries(own)) {
 			if (!text) {
