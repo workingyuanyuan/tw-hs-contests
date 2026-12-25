@@ -9,15 +9,13 @@ const { siteTitleHref, entry, sidebar } = Astro.locals.starlightRoute;
 const locale = localeOf(entry.id);
 const t = LABELS[locale.lang];
 const links = (entries) => entries.flatMap((e) => (e.type === 'link' ? [e] : links(e.entries)));
-const groups = sidebar
+const sections = sidebar
 	.filter((e) => e.type === 'group')
 	.map((group) => {
 		const inner = links(group.entries);
 		return { label: group.label, href: inner[0]?.href, current: inner.some((e) => e.isCurrent) };
 	})
 	.filter((s) => s.href);
-// A site with one section shows no section links (root AGENTS.md, Visible page).
-const sections = groups.length > 1 ? groups : [];
 ---
 
 <a href={siteTitleHref} class="site-title">{TITLE[locale.lang]}</a>
