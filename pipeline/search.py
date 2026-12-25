@@ -23,30 +23,12 @@ from urllib.parse import urlparse
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import candidates as cq  # noqa: E402
-from extract import CONTESTS, NOT_DOCS, PIPELINE, bigrams, get, title_core  # noqa: E402
+from extract import CONTESTS, NOT_DOCS, PIPELINE, bigrams, get, ordinal, title_core  # noqa: E402
 
 TODAY = cq.TODAY
 MAX_URLS = 5
 NAME_SHARE = 0.6  # share of the name's bigrams that a document must contain
-DIGITS = "零一二三四五六七八九"
 EDITION = re.compile(r"第\s*([0-9０-９]+|[零〇一二三四五六七八九十百]+)\s*屆")
-
-
-def numeral(text: str) -> int | None:
-    """第N屆 as a number: Arabic or full-width digits, or Chinese numerals up to 999."""
-    text = text.translate(str.maketrans("０１２３４５６７８９〇", "0123456789零"))
-    if text.isdigit():
-        return int(text)
-    total, digit = 0, None
-    for ch in text:
-        if ch in DIGITS:
-            digit = DIGITS.index(ch)
-        elif ch in "十百":
-            total += (digit if digit is not None else 1) * (10 if ch == "十" else 100)
-            digit = None
-        else:
-            return None
-    return total + (digit or 0)
 
 
 def hints(cand) -> dict:
@@ -64,7 +46,7 @@ def hints(cand) -> dict:
         years.add(int(cand["deadline"][:4]))
     if not years:  # a school year spans two calendar years
         years = {int(TODAY[:4]), int(TODAY[:4]) + 1}
-    return {"title": title, "edition": numeral(m.group(1)) if m else None, "years": sorted(years)}
+    return {"title": title, "edition": ordinal(m.group(0)) if m else None, "years": sorted(years)}
 
 
 def names_contest(h, text: str) -> str | None:
@@ -74,7 +56,7 @@ def names_contest(h, text: str) -> str | None:
         return "does not name the contest"
     if h["edition"] is not None:  # the first 第N屆 is the document's own; later ones may list past editions
         first = EDITION.search(text)
-        if not first or numeral(first.group(1)) != h["edition"]:
+        if not first or ordinal(first.group(0)) != h["edition"]:
             return f"not the {h['edition']}th edition"
         return None
     for y in h["years"]:
