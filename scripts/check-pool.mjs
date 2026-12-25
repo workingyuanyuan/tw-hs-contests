@@ -17,7 +17,6 @@ import { availableParallelism, freemem } from 'node:os';
 import { createHash } from 'node:crypto';
 import { readFileSync, writeFileSync, mkdirSync, existsSync, readdirSync, renameSync } from 'node:fs';
 import { join, dirname } from 'node:path';
-import { fileURLToPath } from 'node:url';
 
 /** Hash of strings or JSON values, each part delimited. */
 export function hash(...parts) {
@@ -198,6 +197,3 @@ export class PageCache {
 		renameSync(tmp, this.file);
 	}
 }
-
-/** The site's root folder, from a module in its scripts/ folder. */
-export const siteRoot = (moduleUrl) => fileURLToPath(new URL('../', moduleUrl));
