@@ -1,8 +1,6 @@
 import type { APIRoute } from 'astro';
 import { SITE } from '../lib/site.mjs';
 
-export const prerender = true;
-
 // Content signals state how the content may be used after access:
 // search = search indexes, ai-input = grounding AI answers, ai-train = model training.
 // Crawlers read robots.txt at the domain root only. On a project site this file states

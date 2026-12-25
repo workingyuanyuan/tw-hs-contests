@@ -3,8 +3,6 @@ import { getCollection } from 'astro:content';
 import { LOCALES } from '../../lib/site.mjs';
 import { llmsBundle } from '../../lib/llms.mjs';
 
-export const prerender = true;
-
 /** `/llms-full.txt`, `/llms-small.txt` and the same two under each other language's prefix. */
 export const getStaticPaths: GetStaticPaths = async () => {
 	const docs = await getCollection('docs', (doc) => !doc.data.draft);

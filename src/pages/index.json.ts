@@ -2,8 +2,6 @@ import type { APIRoute } from 'astro';
 import { getCollection } from 'astro:content';
 import { SITE, DATA_PATH, localeOf, htmlPath, mdPath, isoDate } from '../lib/site.mjs';
 
-export const prerender = true;
-
 /** Machine-readable list of every page, for agents that cannot run the site search. */
 export const GET: APIRoute = async () => {
 	const docs = await getCollection('docs', (doc) => !doc.data.draft);
