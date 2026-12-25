@@ -45,7 +45,6 @@ const LEDGER = join(ROOT, 'reviews', 'prose-ledger.json');
 const RUBRIC = fileURLToPath(new URL('./prose-rubric.md', import.meta.url));
 const sha = (text) => createHash('sha256').update(text).digest('hex').slice(0, 16);
 const squash = (text) => text.replace(/\s+/g, ' ').trim();
-const CJK = /[぀-ヿ㐀-鿿가-힯]/;
 
 /** Words of a text: a CJK character counts as one, a run of Latin letters or digits as one. */
 const size = (text) => (text.match(/[぀-ヿ㐀-鿿가-힯]|[\p{L}\p{N}]+/gu) || []).length;
