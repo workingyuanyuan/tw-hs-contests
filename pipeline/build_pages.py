@@ -133,6 +133,8 @@ def levels_text(levels) -> str:
 
 # A region named as who enters ("臺北市國小至高中職學生"), not as a subject ("以臺北市為主題").
 REGION_WHO = r"(?:的|各|轄內|所屬|公私立)*(?:國小|國中|高中|高職|五專|大專|大學|學生|在學|在籍|設籍|高級中等|國民中小學|中小學|學校)"
+# The same with the region last ("設籍屏東縣或就讀縣內學校者").
+WHO_REGION = r"(?:設籍|就讀)(?:於|在)?"
 
 
 def region_names(region) -> list:
@@ -148,7 +150,8 @@ def summary_names_regions(rec) -> bool:
     regions = rec["eligibility"]["regions"]
     one = "|".join(re.escape(n) for r in regions for n in sorted(region_names(r), key=len, reverse=True))
     named = set()
-    for m in re.finditer(rf"(?:{one})(?:[、及與和](?:{one}))*{REGION_WHO}", rec["summary"]):
+    listed = rf"(?:{one})(?:[、及與和](?:{one}))*"
+    for m in re.finditer(rf"{listed}{REGION_WHO}|{WHO_REGION}{listed}", rec["summary"]):
         named.update(r for r in regions if any(n in m.group(0) for n in region_names(r)))
     return named >= set(regions)
 
