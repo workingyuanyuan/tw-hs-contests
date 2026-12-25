@@ -23,24 +23,13 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import candidates as cq  # noqa: E402
+from discover import SOURCES  # noqa: E402
 from extract import PIPELINE, TASKS, bigrams  # noqa: E402
 from validate import ROOT, entry_deadline  # noqa: E402
 
-DISCOVERED = ROOT / "data/discovered.json"
-SOURCES = ROOT / "data/sources.json"
 TODAY = cq.TODAY
 BATCH = 150
 ALIKE = 0.6  # share of title bigrams that puts two announcements in one batch
-
-
-def load_discovered():
-    return json.loads(DISCOVERED.read_text(encoding="utf-8")) if DISCOVERED.exists() else {}
-
-
-def save_discovered(discovered):
-    tmp = DISCOVERED.with_suffix(".tmp")
-    tmp.write_text(json.dumps(discovered, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-    tmp.replace(DISCOVERED)
 
 
 def records():

@@ -196,7 +196,7 @@ def prepare(args):
         save_run(run)
 
     queue = cq.load()
-    discovered = triage.load_discovered()
+    discovered = discover.load_json(discover.DISCOVERED, {})
     cq.expire(queue)
     cq.link_records(queue)
     revived = extract.retry(queue)
@@ -235,7 +235,7 @@ def prepare(args):
         search.write_task(folder, cand)
         tasks.append({"folder": rel(folder), "kind": "search", "key": cand["key"], "what": cand["title"]})
     cq.save(queue)
-    triage.save_discovered(discovered)
+    discover.save_json(discover.DISCOVERED, discovered)
     if settled:
         print(f"{settled} announcements matched a candidate or a record by link")
     WORK.mkdir(exist_ok=True)
@@ -270,7 +270,7 @@ def finish(_args):
         sys.exit("nothing to finish: run `pnpm daily prepare` first")
     todo = json.loads(TODO_JSON.read_text(encoding="utf-8"))
     queue = cq.load()
-    discovered = triage.load_discovered()
+    discovered = discover.load_json(discover.DISCOVERED, {})
     by_key = {c["key"]: c for c in queue}
     results = []
     for t in todo["tasks"]:
@@ -310,7 +310,7 @@ def finish(_args):
         # reading would add its reader to the record again.
         t["applied"] = line
         cq.save(queue)
-        triage.save_discovered(discovered)
+        discover.save_json(discover.DISCOVERED, discovered)
         tmp = TODO_JSON.with_suffix(".tmp")
         tmp.write_text(json.dumps(todo, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
         tmp.replace(TODO_JSON)
@@ -327,7 +327,7 @@ def finish(_args):
         print(f"[duplicate?] {line}", flush=True)
     stale = set_aside_failing(queue)
     cq.save(queue)
-    triage.save_discovered(discovered)
+    discover.save_json(discover.DISCOVERED, discovered)
 
     build = subprocess.run([sys.executable, "-I", str(ROOT / "pipeline/build_pages.py")], capture_output=True, text=True)
     print(build.stdout.strip(), build.stderr.strip(), sep="\n")
