@@ -47,6 +47,10 @@ CASES = [
     (dated(*VIDEO), "2026-12-25", "", "open", ("2027-03-10", "23:59")),
     # only entrants already through a round: a deadline still, not 「未定」
     (dated((REG, "2026-12-01", None, "入圍決賽隊伍報名截止")), "2026-12-25", "", "closed", ("2026-12-01", "")),
+    # a first round whose date is not announced: the date of a later one says nothing until it has passed
+    (dated((REG, None, None, "初賽報名截止"), (SUB, "2027-03-15", None, "複審資料繳交截止")), "2026-12-25", "", "open", None),
+    (dated((REG, None, None, "初賽報名截止"), (SUB, "2027-03-15", None, "複審資料繳交截止")), "2027-03-16", "", "closed", ("2027-03-15", "")),
+    (dated((REG, None, None, "第二梯次報名截止"), *PLAIN), "2026-12-25", "", "open", ("2027-01-31", "")),
     # cancelled, whatever the dates say
     (dated(*PLAIN, cancelled=True), "2026-12-25", "", "cancelled", ("2027-01-31", "")),
     (dated(*ESSAY, cancelled=True), "2026-12-25", "", "cancelled", ("2026-03-25", "")),

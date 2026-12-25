@@ -100,8 +100,9 @@ def entry_deadline(rec, today: str = TODAY, now: str = NOW):
     submission deadlines do; deadlines of a division of other levels only (OTHER_LEVELS) count after
     both. When the labels leave out every deadline (「決賽網路報名截止」 as the only one, its first round held in
     each county; 「收件截止（完成作品補件）」), the organizer's deadlines count all the same, those for entrants
-    already through a round (QUALIFIED) last: a deadline is never unknown because of its label. Of
-    those found, the first not yet passed at
+    already through a round (QUALIFIED) last: a deadline is never unknown because of its label. While the
+    documents name a new entrant's deadline without its date (「初賽報名截止：另行公布」), a later round's date that
+    is still to come does not stand in for it. Of those found, the first not yet passed at
     `today` `now` (a deadline without a time lasts the whole day; a contest in stages or batches is
     open while one stage is), else the last one: then the contest is closed. Pages, archive,
     re-check and the comparison of two readings use this date."""
@@ -115,10 +116,13 @@ def entry_deadline(rec, today: str = TODAY, now: str = NOW):
                                    and for_senior_high(d["label"]) == senior_high):
                     return found
         return []
-    found = (dated(lambda d: counts(d["label"])
-                   or direct and d["kind"] == "registration_deadline" and final_entry(d["label"]))
-             or dated(lambda d: not QUALIFIED.search(d["label"]))
-             or dated(lambda d: True))
+    found = dated(lambda d: counts(d["label"])
+                  or direct and d["kind"] == "registration_deadline" and final_entry(d["label"]))
+    if not found:
+        found = dated(lambda d: not QUALIFIED.search(d["label"])) or dated(lambda d: True)
+        undecided = any(d["kind"] in DEADLINES and not d["date"] and counts(d["label"]) for d in rec["dates"])
+        if undecided and found and not passed(found[-1], today, now):
+            return None
     if not found:
         return None
     return next((d for d in found if not passed(d, today, now)), found[-1])
@@ -382,7 +386,7 @@ def check(path: Path, cache: Cache):
                             "registration and submission deadlines are the organizer's")
         elif ok and organizers_deadline(d):
             deadline_ok = True
-    supported["deadline"] = deadline_ok
+    supported["deadline"] = deadline_ok and entry_deadline(rec) is not None
 
     urls = [rec["links"]["official"], rec["links"]["registration"]]
     urls += [l["url"] for l in rec["links"]["rules"]] + [f["url"] for f in rec["found_via"]]
