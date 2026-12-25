@@ -344,13 +344,6 @@ h1#_top {
 	font-weight: 900;
 	font-size: var(--sl-text-h3);
 }
-.sl-markdown-content h3 {
-	margin-top: 1.75rem;
-	font-size: var(--sl-text-sm);
-	font-weight: 700;
-	letter-spacing: 0.2em;
-	color: var(--sl-color-text-accent);
-}
 .sl-markdown-content a:not(:where(.not-content *)) {
 	color: var(--sl-color-white);
 	text-decoration-color: var(--sl-color-accent);
