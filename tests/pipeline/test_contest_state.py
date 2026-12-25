@@ -81,9 +81,16 @@ assert "| 報名截止 | 2027" not in page and "\ndeadline:" not in page, page
 page = pages.contest_page(live)
 assert "| 報名截止 | 2027-01-31 |" in page and "停辦" not in page and '\ndeadline: "2027-01-31"' in page, page
 assert "| 報名截止 | 2026-03-25 |" in pages.contest_page(over)
-home = pages.home_page([gone, live, over], {"2027-01": [live]}, {}, {"2026-03": [over]}, [gone])
-assert "可以報名的比賽有 1 則" in home and "[已停辦](/archive/cancelled/)：1 則" in home, home
+home = pages.home_page([gone, live, over], {"2027-01": [live]}, {}, {"2027-01": [gone], "2026-03": [over]})
+assert "可以報名的比賽有 1 則" in home and "[2027 年 1 月截止](/archive/2027-01/)：1 則" in home, home
 assert not any(word in home for word in ("現在", "即將", "未定")), home
+
+# An archive month: a cancelled contest is listed as such and never counted as closed on its date.
+assert pages.archive_answer("2027 年 1 月", [gone]) == "原訂 2027 年 1 月截止的比賽 1 則已停辦。"
+assert pages.archive_answer("2026 年 3 月", [over]) == "2026 年 3 月已截止的比賽 1 則，最晚在 2026-03-25 截止。"
+assert pages.archive_answer("2026 年 3 月", [over, record("2026-gone", ESSAY, cancelled=True)]) \
+    == "2026 年 3 月已截止的比賽 1 則，最晚在 2026-03-25 截止；另有 1 則已停辦。"
+assert [row.split(" | ")[0] for row in pages.contest_table([gone, over])[2:]] == ["| 2026-03-25", "| 已停辦"]
 
 # The scripts that match announcements and choose readings: only the open record takes part.
 with tempfile.TemporaryDirectory() as tmp:

@@ -7,8 +7,7 @@ Writes, replacing what was there:
   src/content/docs/contests/<id>.md      one page per contest edition
   src/content/docs/deadlines/<yyyy-mm>.md   open contests by deadline month
   src/content/docs/subjects/<slug>.md       open contests by subject
-  src/content/docs/archive/<yyyy-mm>.md     closed contests (the contest pages keep their address)
-  src/content/docs/archive/cancelled.md     cancelled contests, while there are any
+  src/content/docs/archive/<yyyy-mm>.md     closed and cancelled contests (the contest pages keep their address)
   public/data/contests.json, public/data/contests/<id>.json
   data/moved.json                        old addresses of pages that now live elsewhere
 
@@ -24,8 +23,8 @@ Pages show the contest: what to do, the deadline, who may enter, prizes, timelin
 only when one is charged. Attendance, AI rules and the quotes stay in the data files, which
 the private daily report reads; they are not the catalogue's business.
 A contest is open, closed or cancelled as validate.contest_state says: open while a new entrant can
-still register; after that, or once cancelled, it moves to the archive. A contest with a page always
-has a deadline (KEY_FACTS).
+still register; after that, or once cancelled, it moves to the archive, under the month of its deadline.
+A contest with a page always has a deadline (KEY_FACTS).
 There are no hand-written pages.
 """
 import json
@@ -301,7 +300,7 @@ def contest_page(rec, linked_subjects=frozenset(SUBJECT_SLUGS), shared=frozenset
 
 
 def contest_table(items, short=False) -> list:
-    """Rows sorted by deadline. A full list has three
+    """Rows sorted by deadline; a cancelled contest shows 已停辦 in its place. A full list has three
     columns (deadline, contest with its summary, who may enter): the only tables of three columns,
     which the skin (src/styles/site.css) styles by that. A short list (home page) has two."""
     rows = ["| 截止日 | 比賽 |", "| --- | --- |"] if short else ["| 截止日 | 比賽 | 參賽對象 |", "| --- | --- | --- |"]
@@ -310,7 +309,8 @@ def contest_table(items, short=False) -> list:
         if short:
             rows.append(f"| {deadline_text(rec)} | {link} |")
         else:
-            rows.append(f"| {deadline_text(rec)} | {link} {cell(rec['summary'])} | {cell(levels_text(rec['eligibility']['levels']))} |")
+            due = "已停辦" if contest_state(rec).name == "cancelled" else deadline_text(rec)
+            rows.append(f"| {due} | {link} {cell(rec['summary'])} | {cell(levels_text(rec['eligibility']['levels']))} |")
     return rows
 
 
@@ -318,6 +318,16 @@ def first_last(items, which: str) -> str:
     """The answer line of an index page: how many, and the earliest or latest deadline."""
     dates = sorted(deadline_text(r) for r in items)
     return f"{len(items)} 則，{which}在 {dates[0] if which == '最早' else dates[-1]} 截止。"
+
+
+def archive_answer(name: str, items) -> str:
+    """The answer line of an archive month, `name`. A contest called off before its deadline is not 「已截止」."""
+    closed = [r for r in items if contest_state(r).name == "closed"]
+    off = len(items) - len(closed)
+    if not closed:
+        return f"原訂 {name}截止的比賽 {off} 則已停辦。"
+    text = f"{name}已截止的比賽 " + first_last(closed, "最晚")
+    return f"{text.removesuffix('。')}；另有 {off} 則已停辦。" if off else text
 
 
 def last_checked(items) -> str:
@@ -331,7 +341,7 @@ def index_page(title, label, description, applies, items, caveat_text=INDEX_CAVE
     return frontmatter(fields, [{"title": "所有比賽的完整資料", "url": DATA_URL}]) + "\n" + "\n".join(body) + "\n"
 
 
-def home_page(records, months, subjects, archive, cancelled=()) -> str:
+def home_page(records, months, subjects, archive) -> str:
     live = [r for r in records if contest_state(r).name == "open"]
     soon_end = (datetime.fromisoformat(TODAY) + timedelta(days=SOON_DAYS)).date().isoformat()
     soon = [r for r in live if deadline(r)[0] <= soon_end]
@@ -352,11 +362,9 @@ def home_page(records, months, subjects, archive, cancelled=()) -> str:
     body += [f"- [{m[:4]} 年 {int(m[5:])} 月](/deadlines/{m}/)：{len(items)} 則" for m, items in sorted(months.items())]
     body += ["", "## 類別", ""]
     body += [f"- [{name}](/subjects/{SUBJECT_SLUGS[name]}/)：{len(items)} 則" for name, items in subjects.items()]
-    if archive or cancelled:
+    if archive:
         body += ["", "## 封存", ""]
         body += [f"- [{m[:4]} 年 {int(m[5:])} 月截止](/archive/{m}/)：{len(items)} 則" for m, items in sorted(archive.items(), reverse=True)]
-    if cancelled:
-        body.append(f"- [已停辦](/archive/cancelled/)：{len(cancelled)} 則")
     return frontmatter(fields, [{"title": "所有比賽的完整資料", "url": DATA_URL}]) + "\n" + "\n".join(body) + "\n"
 
 
@@ -482,7 +490,7 @@ def main():
         shutil.rmtree(DOCS / folder, ignore_errors=True)
     shutil.rmtree(DATA_OUT, ignore_errors=True)
 
-    months, subjects, archive, cancelled = {}, {}, {}, []
+    months, subjects, archive = {}, {}, {}
     public = []
     paged = []
     for rec in records:
@@ -494,9 +502,7 @@ def main():
             continue
         paged.append(rec)
         state, d = contest_state(rec)
-        if state == "cancelled":
-            cancelled.append(rec)
-        elif state == "closed":
+        if state != "open":
             archive.setdefault(d[0][:7], []).append(rec)
         else:
             months.setdefault(d[0][:7], []).append(rec)
@@ -518,17 +524,13 @@ def main():
     for m, items in archive.items():
         name = f"{m[:4]} 年 {int(m[5:])} 月"
         write(DOCS / "archive" / f"{m}.md",
-              index_page(f"{name}截止的比賽（封存）", f"{name}截止", f"{name}已截止的比賽 " + first_last(items, "最晚"),
+              index_page(f"{name}截止的比賽（封存）", f"{name}截止", archive_answer(name, items),
                          f"資料更新至 {last_checked(items)}", items, ARCHIVE_CAVEAT))
-    if cancelled:
-        write(DOCS / "archive/cancelled.md",
-              index_page("已停辦的比賽", "已停辦", f"主辦單位停辦這一屆的比賽 {len(cancelled)} 則。",
-                         f"資料更新至 {last_checked(cancelled)}", cancelled, ARCHIVE_CAVEAT))
     for name, items in subjects.items():
         write(DOCS / "subjects" / f"{SUBJECT_SLUGS[name]}.md",
               index_page(f"類別：{name}", name, f"{name}類的比賽 " + first_last(items, "最早"),
                          f"資料更新至 {last_checked(items)}", items))
-    write(DOCS / "index.md", home_page(paged, months, subjects, archive, cancelled))
+    write(DOCS / "index.md", home_page(paged, months, subjects, archive))
     write(DATA_OUT / "contests.json", json.dumps(
         {"site": SITE, "generated": TODAY, "timezone": "Asia/Taipei", "count": len(public), "contests": public},
         ensure_ascii=False, indent=2) + "\n")
@@ -537,7 +539,7 @@ def main():
     moved = update_moved(before, written)
 
     print(f"{len(paged)} contest pages ({len(records) - len(paged)} records without a page), {len(months)} deadline pages, "
-          f"{len(subjects)} subject pages, {len(archive) + bool(cancelled)} archive pages written; {len(moved)} old addresses kept")
+          f"{len(subjects)} subject pages, {len(archive)} archive pages written; {len(moved)} old addresses kept")
     for name, errors in rejected:
         print(f"left out: {name}: {errors[0]}", file=sys.stderr)
     sys.exit(1 if rejected else 0)
