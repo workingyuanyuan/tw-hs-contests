@@ -3,7 +3,7 @@ title: "2027臺灣大提琴作曲比賽"
 description: "持臺灣身分證或護照的 18 至 35 歲作曲者，個人創作並提交一首 6 至 10 分鐘的大提琴獨奏曲。"
 appliesTo: "2027 這一屆"
 caveat: "高中職學生與大專生或社會人士同組評比。"
-lastVerified: 2026-12-24
+lastVerified: 2026-12-25
 kind: "contest"
 deadline: "2027-05-03"
 sources:

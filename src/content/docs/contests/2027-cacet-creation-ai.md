@@ -3,7 +3,7 @@ title: "2027 全國創意與智慧科技競賽暨 AI 協作挑戰賽"
 description: "國中至碩士生 1 至 4 人組隊，製作人工智慧應用系統、機器人或資訊跨域應用作品參賽。"
 appliesTo: "2027 這一屆"
 caveat: "高中職學生與大專生或社會人士同組評比。榮譽獎項頁的 Google AI 應用獎列金獎 1 隊、銀獎 2 隊，同一欄又寫從符合限制之隊伍中選出 2 隊。"
-lastVerified: 2026-12-24
+lastVerified: 2026-12-25
 kind: "contest"
 deadline: "2027-03-11"
 sources:

@@ -3,7 +3,7 @@ title: "2027「埔里雀語」南投縣青銀共好公益寫生大賽"
 description: "5 歲以上幼童至高中職學生在埔里福興溫泉園區寫生，以自備平面媒材完成一幅畫作。"
 appliesTo: "2027 這一屆"
 caveat: "只限南投縣、臺中市、彰化縣、苗栗縣、雲林縣的學生參加。"
-lastVerified: 2026-12-14
+lastVerified: 2026-12-25
 kind: "contest"
 deadline: "2026-12-30"
 sources:

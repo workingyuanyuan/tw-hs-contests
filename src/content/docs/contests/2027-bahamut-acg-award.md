@@ -3,7 +3,7 @@ title: "2027 ACG 創作大賽"
 description: "業餘及學生創作者個人或團體，分動畫、漫畫、遊戲三組繳交主題不限的原創作品。"
 appliesTo: "2027 這一屆"
 caveat: "高中職學生與大專生或社會人士同組評比。"
-lastVerified: 2026-12-24
+lastVerified: 2026-12-25
 kind: "contest"
 deadline: "2027-05-20"
 sources:

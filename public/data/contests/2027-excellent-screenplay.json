@@ -1,0 +1,207 @@
+{
+  "schema": 1,
+  "id": "2027-excellent-screenplay",
+  "title": "第49屆徵選優良電影劇本",
+  "edition": "第49屆",
+  "summary": "具中華民國國民身分的編劇，以演出時間 60 分鐘以上的原創或改編電影劇本參選。",
+  "organizers": [
+    {
+      "name": "文化部影視及流行音樂產業局",
+      "role": "主辦"
+    },
+    {
+      "name": "財團法人中華民國電影事業發展基金會／台北金馬影展執行委員會",
+      "role": "承辦"
+    }
+  ],
+  "categories": [
+    "語文與寫作",
+    "影音"
+  ],
+  "eligibility": {
+    "levels": [
+      "國小",
+      "國中",
+      "高中",
+      "高職",
+      "五專",
+      "大專",
+      "社會人士"
+    ],
+    "division": "mixed",
+    "regions": [
+      "全國"
+    ],
+    "nomination": "none",
+    "team_min": 1,
+    "team_max": null,
+    "teacher": "unknown",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://ghsa.org.tw/esa/competition/regulation",
+        "quote": "以具有中華民國國民身分證明，且為參選劇本之著作人為限。"
+      },
+      {
+        "url": "https://ghsa.org.tw/esa/competition/regulation",
+        "quote": "影視局及本會之員工、約聘僱人員、勞務派遣及承攬人員創作之電影劇本不得參選。"
+      },
+      {
+        "url": "https://ghsa.org.tw/esa/competition/regulation",
+        "quote": "獲獎劇本屬二人以上合著者，獎座各一，獎金平均分配。"
+      },
+      {
+        "url": "https://ghsa.org.tw/esa/competition/regulation",
+        "quote": "報名表（報名者應於線上報名表內填妥真實姓名、電話及地址）。"
+      }
+    ]
+  },
+  "dates": [
+    {
+      "kind": "other",
+      "label": "線上報名開始",
+      "date": "2026-12-28",
+      "time": "12:00",
+      "original": "中華民國115年12月28日（星期一）中午12點",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://ghsa.org.tw/esa/competition/regulation",
+          "quote": "本會將於中華民國115年12月28日（星期一）中午12點後開始受理線上報名。"
+        }
+      ]
+    },
+    {
+      "kind": "registration_deadline",
+      "label": "線上報名截止（劇本與應備文件同時繳齊）",
+      "date": "2027-01-18",
+      "time": "18:00",
+      "original": "中華民國116年1月18日（星期一）18:00",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://ghsa.org.tw/esa/competition/regulation",
+          "quote": "報名者須於中華民國116年1月18日（星期一）18:00前完成線上報名。"
+        },
+        {
+          "url": "https://ghsa.org.tw/esa/competition/regulation",
+          "quote": "報名文件不全者，逾期不補正，不得參加評選。"
+        }
+      ]
+    }
+  ],
+  "deliverables": [
+    {
+      "stage": "報名",
+      "what": "劇本 PDF 檔：直式橫書正體中文 12 級字，附 800 至 1,200 字長版劇情大綱與人物介紹，內文不得署名，並壓上指定浮水印",
+      "how": "online"
+    },
+    {
+      "stage": "報名",
+      "what": "線上報名表、國民身分證明文件電子檔、親簽後彩色掃描的切結書（須揭露是否使用 AI 軟體輔助創作）",
+      "how": "online"
+    },
+    {
+      "stage": "報名（改編作品）",
+      "what": "原著作品及原著著作財產權人同意改編的授權文件影本；改編自本人已發表作品者附證明",
+      "how": "online"
+    },
+    {
+      "stage": "獲獎後",
+      "what": "獲獎劇本 PDF 檔全本一套，供國家電影及視聽文化中心存檔典藏",
+      "how": "unknown"
+    }
+  ],
+  "attendance": {
+    "value": "none",
+    "where": null,
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://ghsa.org.tw/esa/competition/regulation"
+      }
+    ]
+  },
+  "fee": {
+    "value": "none",
+    "amount": null,
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://ghsa.org.tw/esa/competition/regulation"
+      }
+    ]
+  },
+  "prizes": {
+    "text": "首獎獎座及獎金 600,000 元；特優劇本獎每名獎座及獎金 350,000 元；優等劇本獎每名獎座及獎金 100,000 元；入圍未獲獎者每名獎金 30,000 元。入圍者皆獲入圍證書；二人以上合著者獎座各一，獎金平均分配。",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://ghsa.org.tw/esa/competition/regulation",
+        "quote": "（一）首獎，頒發獎座乙座及獎金新臺幣六十萬元。"
+      },
+      {
+        "url": "https://ghsa.org.tw/esa/competition/regulation",
+        "quote": "（二）特優劇本獎，每名各獲獎座乙座及獎金新臺幣三十五萬元。"
+      },
+      {
+        "url": "https://ghsa.org.tw/esa/competition/regulation",
+        "quote": "（三）優等劇本獎，每名各獲獎座乙座及獎金新臺幣十萬元。"
+      },
+      {
+        "url": "https://ghsa.org.tw/esa/competition/regulation",
+        "quote": "（四）入圍未獲獎者，每名各獲獎金新臺幣三萬元。"
+      },
+      {
+        "url": "https://ghsa.org.tw/esa/competition/regulation",
+        "quote": "凡入圍者將獲得入圍證書，入圍但未獲獎者將獲得入圍獎金，獲獎者頒發獎座及得獎獎金。"
+      },
+      {
+        "url": "https://ghsa.org.tw/esa/competition/regulation",
+        "quote": "獲獎劇本屬二人以上合著者，獎座各一，獎金平均分配。"
+      }
+    ]
+  },
+  "ai_policy": {
+    "value": "allowed",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://ghsa.org.tw/esa/competition/regulation",
+        "quote": "報名劇本如有使用生成式AI軟體輔助進行創作，創作者應保留所有使用紀錄。"
+      },
+      {
+        "url": "https://ghsa.org.tw/esa/competition/regulation",
+        "quote": "並應於作者切結書內揭露是否使用AI軟體進行創作輔助。"
+      }
+    ]
+  },
+  "links": {
+    "official": "https://ghsa.org.tw/esa/competition/regulation",
+    "rules": [],
+    "registration": "https://ghsa.org.tw/esa/home/entry"
+  },
+  "found_via": [
+    {
+      "name": "獎金獵人 競賽平台",
+      "url": "https://bhuntr.com/tw/competitions/q1bvuxao7rfviu1mqs"
+    }
+  ],
+  "verification": {
+    "last_verified": "2026-12-25",
+    "method": "dual",
+    "unread": [
+      "切結書（附件格式）"
+    ],
+    "note": null,
+    "readers": [
+      "claude-opus-5-6",
+      "claude-opus-5-6"
+    ]
+  },
+  "first_seen": "2026-12-25",
+  "updated": "2026-12-25",
+  "level": "verified",
+  "url": "https://yuanaruru.com/tw-hs-contests/contests/2027-excellent-screenplay/",
+  "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2027-excellent-screenplay.md"
+}

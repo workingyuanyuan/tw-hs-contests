@@ -3,7 +3,7 @@ title: "2027 COOL酷酷比-我是實業˙城市全國大專校院暨高中職創
 description: "大專與高中職師生組隊，以創新創業點子製作簡報，或為本土品牌、產品拍攝創意行銷影片。"
 appliesTo: "第十二屆 這一屆"
 caveat: "日期與時間都是臺灣時間。"
-lastVerified: 2026-12-16
+lastVerified: 2026-12-25
 kind: "contest"
 deadline: "2027-03-05"
 sources:

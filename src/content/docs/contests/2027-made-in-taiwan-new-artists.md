@@ -3,7 +3,7 @@ title: "2027 Made In Taiwan-新人推薦特區"
 description: "民國 76 年 1 月以後出生、無畫廊專屬經紀約的創作者以個人或團體提交作品，徵選到台北國際藝術博覽會展出。"
 appliesTo: "2027 這一屆"
 caveat: "高中職學生與大專生或社會人士同組評比。"
-lastVerified: 2026-12-24
+lastVerified: 2026-12-25
 kind: "contest"
 deadline: "2027-02-26"
 sources:

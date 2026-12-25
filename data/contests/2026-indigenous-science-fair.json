@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "id": "2026-indigenous-science-fair",
-  "title": "原住民族文化與科學展覽會",
+  "title": "115學年度原住民族文化與科學展覽會",
   "edition": "115 學年度",
-  "summary": "以原住民族學生為主的團隊，以原住民族知識與科學的對話為題做研究，繳交研究成果並參加科展。",
+  "summary": "國小至高中職學生組隊，成員至少半數具原住民身分，以科學方法研究原住民族文化主題，完成科展作品。",
   "organizers": [
     {
       "name": "教育部國民及學前教育署",
@@ -18,7 +18,7 @@
       "role": "承辦"
     },
     {
-      "name": "各直轄市、各縣（市）政府",
+      "name": "各直轄市及各縣市政府",
       "role": "協辦"
     }
   ],
@@ -37,39 +37,31 @@
     "regions": [
       "全國"
     ],
-    "nomination": "school",
+    "nomination": "none",
     "team_min": 2,
     "team_max": 4,
     "teacher": "required",
     "basis": "quote",
     "evidence": [
       {
-        "url": "https://drive.google.com/file/d/1TglIGY42aA5w2UqtlQAQhYLH9mlsnu4H/view?usp=sharing",
-        "quote": "以公、私立高級中等以下學校及參與高級中等以下教育階段非學校型態實驗教育之原住民族（含平埔族群）學生為主，組隊報名參賽，並區分為國小組、國中組及高中組。"
+        "url": "https://ieiw.k12ea.gov.tw/ScienceFair/Brochure",
+        "quote": "以公、私立高級中等以下學校及參與高級中等以下教育階段非學校型態實驗教育之原住民族（含平埔族群）學生為主，組隊報名參賽，並能區分為國小組、國中組及高中組。"
       },
       {
-        "url": "https://drive.google.com/file/d/1TglIGY42aA5w2UqtlQAQhYLH9mlsnu4H/view?usp=sharing",
-        "quote": "高中組學生隊員限2至4名，其中至少半數具原住民身分"
+        "url": "https://ieiw.k12ea.gov.tw/ScienceFair/Brochure",
+        "quote": "高中組學生隊員限2至4名，其中至少半數具原住民身分。"
       },
       {
-        "url": "https://drive.google.com/file/d/1TglIGY42aA5w2UqtlQAQhYLH9mlsnu4H/view?usp=sharing",
-        "quote": "國小組及國中組學生隊員限2至6名，其中至少半數具原住民身分"
+        "url": "https://ieiw.k12ea.gov.tw/ScienceFair/Brochure",
+        "quote": "1 或 2 位，可由教師（不限具原住民身分者）、家長或部落耆老擔任。"
       },
       {
-        "url": "https://drive.google.com/file/d/1TglIGY42aA5w2UqtlQAQhYLH9mlsnu4H/view?usp=sharing",
-        "quote": "1或2位，可由教師（不限原住民身分者）、家長或部落耆老擔任。"
-      },
-      {
-        "url": "https://drive.google.com/file/d/1TglIGY42aA5w2UqtlQAQhYLH9mlsnu4H/view?usp=sharing",
-        "quote": "團隊應由學校或立案人民團體報名參賽。跨校組隊者，應協調由其中1校負責報名及相關行政作業事宜。"
-      },
-      {
-        "url": "https://drive.google.com/file/d/1TglIGY42aA5w2UqtlQAQhYLH9mlsnu4H/view?usp=sharing",
-        "quote": "十二、原住民族議題相關其他主題（例如：高中技術類科運用其科技專業於原住民族發展）。"
+        "url": "https://ieiw.k12ea.gov.tw/ScienceFair/Brochure",
+        "quote": "團隊應由學校或立案人民團體報名參賽。"
       },
       {
         "url": "https://ieiw.k12ea.gov.tw/ScienceFair/News/Detail/693380eb-7225-4d13-94c3-3cae771ef9ac",
-        "quote": "歡迎全國高級中等以下學校、國中小(及非學校型態實驗教育)原民師生組隊報名參賽"
+        "quote": "參加組別：高中組/國中組/國小組，歡迎全國高級中等以下學校、國中小(及非學校型態實驗教育)原民師生組隊報名參賽"
       }
     ]
   },
@@ -79,66 +71,80 @@
       "label": "線上報名截止",
       "date": "2026-12-17",
       "time": null,
-      "original": "115年12月17日（星期四）",
+      "original": "115年 12 月 17 日（四）",
       "basis": "quote",
       "evidence": [
-        {
-          "url": "https://drive.google.com/file/d/1TglIGY42aA5w2UqtlQAQhYLH9mlsnu4H/view?usp=sharing",
-          "quote": "採線上報名，自即日起至115年12月17日（星期四）止；以報名系統時間為憑，逾期不受理。"
-        },
         {
           "url": "https://ieiw.k12ea.gov.tw/ScienceFair/Brochure",
           "quote": "採線上報名，自即日起至 115年 12 月 17 日（四）止，以報名系統時間為憑，逾期不受理。"
+        },
+        {
+          "url": "https://ieiw.k12ea.gov.tw/ScienceFair/News/Detail/693380eb-7225-4d13-94c3-3cae771ef9ac",
+          "quote": "報名時間 即日起至 115年12月17日（四）截止"
         }
       ]
     },
     {
       "kind": "other",
-      "label": "國中、小組北、中區及南區原生科學家高峰營實體研習（至1月22日）",
+      "label": "原生科學家高峰營開始（國小組、國中組北中區與南區，為期 2 天）",
       "date": "2027-01-21",
       "time": null,
-      "original": "116年1月21日至1月22日（星期四、五）",
+      "original": "116年1月21日（星期四）至1月22日（星期五）",
       "basis": "quote",
       "evidence": [
         {
-          "url": "https://drive.google.com/file/d/1TglIGY42aA5w2UqtlQAQhYLH9mlsnu4H/view?usp=sharing",
-          "quote": "(1) 北、中區（臺北IEAT會議中心）：116年1月21日至1月22日（星期四、五）。"
+          "url": "https://ieiw.k12ea.gov.tw/ScienceFair/News/Detail/31193622-493a-4aed-8e4f-a406f37164bf",
+          "quote": "活動日期：116年1月21日（星期四）至1月22日（星期五）"
         },
         {
-          "url": "https://drive.google.com/file/d/1TglIGY42aA5w2UqtlQAQhYLH9mlsnu4H/view?usp=sharing",
-          "quote": "(2) 南區（國立中山大學）：116年1月21日至1月22日（星期四、五）。"
+          "url": "https://ieiw.k12ea.gov.tw/ScienceFair/Brochure",
+          "quote": "南區：116 年 1 月 21 日（四）、1 月 22 日（五）國立中山大學"
         }
       ]
     },
     {
       "kind": "other",
-      "label": "國中、小組東區原生科學家高峰營實體研習（至1月24日）",
+      "label": "原生科學家高峰營開始（國小組、國中組東區，為期 2 天）",
       "date": "2027-01-23",
       "time": null,
-      "original": "116年1月23日至1月24日（星期六、日）",
+      "original": "116 年1 月 23 日（六）、1 月 24 日（日）",
       "basis": "quote",
       "evidence": [
         {
-          "url": "https://drive.google.com/file/d/1TglIGY42aA5w2UqtlQAQhYLH9mlsnu4H/view?usp=sharing",
-          "quote": "(3) 東區（國立東華大學）：116年1月23日至1月24日（星期六、日）。"
+          "url": "https://ieiw.k12ea.gov.tw/ScienceFair/Brochure",
+          "quote": "東區：116 年1 月 23 日（六）、1 月 24 日（日）國立東華大學"
         }
       ]
     },
     {
       "kind": "other",
-      "label": "高中組原生科學家高峰營實體研習（至1月27日）",
+      "label": "原生科學家高峰營開始（高中組各區，為期 2 天）",
       "date": "2027-01-26",
       "time": null,
-      "original": "116年1月26日至1月27日（星期二、三）",
+      "original": "116 年 1 月 26 日（二）、1 月 27 日（三）",
       "basis": "quote",
       "evidence": [
         {
-          "url": "https://drive.google.com/file/d/1TglIGY42aA5w2UqtlQAQhYLH9mlsnu4H/view?usp=sharing",
-          "quote": "(1) 北、中、南區（臺中教育大學）：116年1月26日至1月27日（星期二、三）。"
+          "url": "https://ieiw.k12ea.gov.tw/ScienceFair/Brochure",
+          "quote": "北、中、南區：116 年 1 月 26 日（二）、1 月 27 日（三）國立臺中教育大學"
         },
         {
-          "url": "https://drive.google.com/file/d/1TglIGY42aA5w2UqtlQAQhYLH9mlsnu4H/view?usp=sharing",
-          "quote": "(2) 東區（國立東華大學）：116年1月26日至1月27日（星期二、三）。"
+          "url": "https://ieiw.k12ea.gov.tw/ScienceFair/Brochure",
+          "quote": "東區：116 年 1 月 26 日（二）、1 月 27 日（三）國立東華大學"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "線上研習課程影片觀看期限",
+      "date": "2027-02-03",
+      "time": null,
+      "original": "116年 2 月 3 日（三）前",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://ieiw.k12ea.gov.tw/ScienceFair/Brochure",
+          "quote": "線上研習 116年 2 月 3 日（三）前至官方網站觀看授課影片"
         }
       ]
     },
@@ -147,13 +153,9 @@
       "label": "研究成果報告線上繳交截止",
       "date": "2027-04-22",
       "time": null,
-      "original": "116年4月22日（星期四）",
+      "original": "116 年 4 月 22 日（四）",
       "basis": "quote",
       "evidence": [
-        {
-          "url": "https://drive.google.com/file/d/1TglIGY42aA5w2UqtlQAQhYLH9mlsnu4H/view?usp=sharing",
-          "quote": "研究成果報告繳交期限為116年4月22日（星期四），採線上繳交。"
-        },
         {
           "url": "https://ieiw.k12ea.gov.tw/ScienceFair/Brochure",
           "quote": "研究成果報告繳交期限為 116 年 4 月 22 日（四）止，採線上繳交。"
@@ -162,72 +164,74 @@
     },
     {
       "kind": "final_event",
-      "label": "實體科展（暫訂，日期及地點另行公告）",
+      "label": "實體科展與頒獎（暫訂 2027 年 7 月）",
       "date": null,
       "time": null,
-      "original": "116年7月間",
+      "original": "116年 7 月",
       "basis": "quote",
       "evidence": [
         {
-          "url": "https://drive.google.com/file/d/1TglIGY42aA5w2UqtlQAQhYLH9mlsnu4H/view?usp=sharing",
-          "quote": "暫訂於116年7月間舉辦實體科展；舉辦日期及地點，由主辦單位另行公告。"
+          "url": "https://ieiw.k12ea.gov.tw/ScienceFair/Brochure",
+          "quote": "暫訂於 116年 7 月舉辦實體科展，舉辦日期及地點，由主辦單位另行公告。"
         }
       ]
     }
   ],
   "deliverables": [
     {
-      "stage": "報名",
-      "what": "團隊基本資料表、研究構想書（500字以內）、身分確認書（含學生資料證明）",
+      "stage": "第一階段：報名",
+      "what": "團隊基本資料表、研究構想摘要（500 字以內）、學生身分確認書（含學籍證明）",
       "how": "online"
     },
     {
-      "stage": "第二階段（高峰營後 1 週內）",
-      "what": "簡要版研究計畫書，至少 3 頁",
+      "stage": "第二階段：高峰營結束後 1 週",
+      "what": "簡要版研究計畫書至少 3 頁",
       "how": "online"
     },
     {
-      "stage": "第三階段研究期間",
-      "what": "至少 3 次研究週誌（文字或研究歷程照片、影片）",
+      "stage": "第三階段：研究作品製作",
+      "what": "研究成果報告書（Word 檔與 PDF，含約 250 字作品摘要）、至少 3 次研究週誌、研究歷程照片 10 張、3 分鐘內研究歷程短片，另附紙本著作權授權同意書",
       "how": "online"
     },
     {
-      "stage": "第三階段研究成果",
-      "what": "研究成果報告書（Word 與 PDF，含約 250 字摘要）、研究週誌一整份、研究歷程照片 10 張、3 分鐘內 avi 研究歷程短片",
-      "how": "online"
-    },
-    {
-      "stage": "第三階段研究成果",
-      "what": "著作權授權同意書 1 份（紙本）",
-      "how": "unknown"
-    },
-    {
-      "stage": "第三階段視訊審查",
+      "stage": "第三階段：視訊審查",
       "what": "學生簡報 10 分鐘、問答 10 分鐘",
       "how": "online"
     },
     {
-      "stage": "第四階段實體科展（入圍團隊）",
-      "what": "展版海報及實物展品，10 分鐘簡報及 10 至 15 分鐘現場問答",
+      "stage": "第四階段：實體科展（入圍團隊）",
+      "what": "展版海報及實物，現場簡報 10 分鐘與問答 10 至 15 分鐘",
       "how": "onsite"
     }
   ],
   "attendance": {
     "value": "finalists",
-    "where": "原生科學家高峰營高中組於國立臺中教育大學或國立東華大學；實體科展地點另行公告",
+    "where": "通過第一階段審查者參加原生科學家高峰營（高中組北、中、南區在國立臺中教育大學，東區在國立東華大學）；入圍者參加實體科展，地點由主辦單位另行公告",
     "basis": "quote",
     "evidence": [
       {
-        "url": "https://drive.google.com/file/d/1TglIGY42aA5w2UqtlQAQhYLH9mlsnu4H/view?usp=sharing",
-        "quote": "研究構想書經審查通過之團隊成員（包括全體師生），須參 加「原生科學家高峰營」研習。"
+        "url": "https://ieiw.k12ea.gov.tw/ScienceFair/Brochure",
+        "quote": "研究構想摘要經審查通過團隊成員（包括全體師生），須參加「原生科學家高峰營」研習。"
       },
       {
-        "url": "https://drive.google.com/file/d/1TglIGY42aA5w2UqtlQAQhYLH9mlsnu4H/view?usp=sharing",
-        "quote": "各團隊應製作展品（包括展版海報及實物）於科展現場展出，並進行10分鐘簡報及現場問答10-15分鐘，以供審查委員現場評分。"
+        "url": "https://ieiw.k12ea.gov.tw/ScienceFair/Brochure",
+        "quote": "北、中、南區：116 年 1 月 26 日（二）、1 月 27 日（三）國立臺中教育大學"
       },
       {
-        "url": "https://drive.google.com/file/d/1TglIGY42aA5w2UqtlQAQhYLH9mlsnu4H/view?usp=sharing",
-        "quote": "暫訂於116年7月間舉辦實體科展；舉辦日期及地點，由主辦單位另行公告。"
+        "url": "https://ieiw.k12ea.gov.tw/ScienceFair/Brochure",
+        "quote": "東區：116 年 1 月 26 日（二）、1 月 27 日（三）國立東華大學"
+      },
+      {
+        "url": "https://ieiw.k12ea.gov.tw/ScienceFair/Brochure",
+        "quote": "實體科展競賽規則及注意事項，將於入圍名單公告後傳送給各團隊。"
+      },
+      {
+        "url": "https://ieiw.k12ea.gov.tw/ScienceFair/Brochure",
+        "quote": "各團隊應製作展品（包括展版海報及實物）於科展現場展出，並進行 10 分鐘簡報及現場問答 10-15 分鐘，以供審查委員現場評分。"
+      },
+      {
+        "url": "https://ieiw.k12ea.gov.tw/ScienceFair/Brochure",
+        "quote": "暫訂於 116年 7 月舉辦實體科展，舉辦日期及地點，由主辦單位另行公告。"
       }
     ]
   },
@@ -237,48 +241,51 @@
     "basis": "absent",
     "evidence": [
       {
+        "url": "https://ieiw.k12ea.gov.tw/ScienceFair/Brochure"
+      },
+      {
         "url": "https://drive.google.com/file/d/1TglIGY42aA5w2UqtlQAQhYLH9mlsnu4H/view?usp=sharing"
       },
       {
-        "url": "https://ieiw.k12ea.gov.tw/ScienceFair/Brochure"
+        "url": "https://ieiw.k12ea.gov.tw/ScienceFair/News/Detail/693380eb-7225-4d13-94c3-3cae771ef9ac"
       }
     ]
   },
   "prizes": {
-    "text": "高中組：金熊獎 1 組、銀熊獎 1 組、銅熊獎 2 組、佳作獎 3 組，學生及指導教師每人分別得 1 萬元、8 仟元、6 仟元、2 仟 5 佰元，並有團隊獎盃及每人獎狀；得獎組數依各組實際報名隊數比例調整。另有探索精神獎、原住民族科學傳播獎（獎狀），以及原住民族科學榮譽團體獎、傑出指導教師獎、飛鼠獎（獎狀）。",
+    "text": "高中組：金熊獎 1 組，學生獎學金每人 1 萬元；銀熊獎 1 組，每人 8,000 元；銅熊獎 2 組，每人 6,000 元；佳作獎 3 組，每人 2,500 元；指導教師每人獎金同額，皆附團隊獎盃與每人獎狀，得獎組數依實際報名隊數比例調整。另有探索精神獎（獎盃、獎狀）、原住民族科學傳播獎（獎狀）；進入第三階段審查而未獲其他獎項者，師生每人頒飛鼠獎獎狀。",
     "basis": "quote",
     "evidence": [
       {
-        "url": "https://drive.google.com/file/d/1TglIGY42aA5w2UqtlQAQhYLH9mlsnu4H/view?usp=sharing",
-        "quote": "第一名金熊獎（1組）學生獎學金每人1萬元，教師 指導獎金每人1萬元，團隊獎盃1座，每人獎狀1張。"
+        "url": "https://ieiw.k12ea.gov.tw/ScienceFair/Brochure",
+        "quote": "第一名金熊獎（1組）學生獎學金每人 1 萬元，教師指導獎金每人 1 萬元，團隊獎盃乙座，每人獎狀乙張。"
       },
       {
-        "url": "https://drive.google.com/file/d/1TglIGY42aA5w2UqtlQAQhYLH9mlsnu4H/view?usp=sharing",
-        "quote": "第二名銀熊獎（1組）學生獎學金每人8仟元，教師 指導獎金每人8仟元，團隊獎盃1座，每人獎狀1張。"
+        "url": "https://ieiw.k12ea.gov.tw/ScienceFair/Brochure",
+        "quote": "第二名銀熊獎（1組）學生獎學金每人 8 仟元，教師指導獎金每人 8 仟元，團隊獎盃乙座，每人獎狀乙張。"
       },
       {
-        "url": "https://drive.google.com/file/d/1TglIGY42aA5w2UqtlQAQhYLH9mlsnu4H/view?usp=sharing",
-        "quote": "第三名銅熊獎（2組）學生獎學金每人6仟元，教師 指導獎金每人6仟元，團隊獎盃1座，每人獎狀1張。"
+        "url": "https://ieiw.k12ea.gov.tw/ScienceFair/Brochure",
+        "quote": "第三名銅熊獎（2組）學生獎學金每人 6 仟元，教師指導獎金每人 6 仟元，團隊獎盃乙座，每人獎狀乙張。"
       },
       {
-        "url": "https://drive.google.com/file/d/1TglIGY42aA5w2UqtlQAQhYLH9mlsnu4H/view?usp=sharing",
-        "quote": "佳作獎（3組）學生獎學金每人2仟5佰元，教師指導 獎金每人2仟5佰元，團隊獎盃1座，每人獎狀1張。"
+        "url": "https://ieiw.k12ea.gov.tw/ScienceFair/Brochure",
+        "quote": "佳作獎（3組）學生獎學金每人 2仟5佰元，教師指導獎金每人 2 仟5佰元，團隊獎盃乙座，每人獎狀乙張。"
       },
       {
-        "url": "https://drive.google.com/file/d/1TglIGY42aA5w2UqtlQAQhYLH9mlsnu4H/view?usp=sharing",
-        "quote": "以上得獎組數依各組實際報名隊 數之比例調整得獎獎項數。"
+        "url": "https://ieiw.k12ea.gov.tw/ScienceFair/Brochure",
+        "quote": "以上得獎組數依各組實際報名隊數之比例調整得獎獎項數。"
       },
       {
-        "url": "https://drive.google.com/file/d/1TglIGY42aA5w2UqtlQAQhYLH9mlsnu4H/view?usp=sharing",
-        "quote": "本獎項由入 圍第四階段之團隊中決選，各組酌取若干件，團隊獎盃1座、 指導教師及學生各獎狀1張。"
+        "url": "https://ieiw.k12ea.gov.tw/ScienceFair/Brochure",
+        "quote": "本獎項由入圍第四階段之團隊中決選，各組酌取若干件，團隊獎盃1座、指導教師及學生各獎狀1張。"
       },
       {
-        "url": "https://drive.google.com/file/d/1TglIGY42aA5w2UqtlQAQhYLH9mlsnu4H/view?usp=sharing",
-        "quote": "經各組委員決選後，各組酌取若干件，指導教師及 學生各獎狀1張。"
+        "url": "https://ieiw.k12ea.gov.tw/ScienceFair/Brochure",
+        "quote": "經各組委員決選後，各組酌取若干件，指導教師及學生各獎狀1張。"
       },
       {
-        "url": "https://drive.google.com/file/d/1TglIGY42aA5w2UqtlQAQhYLH9mlsnu4H/view?usp=sharing",
-        "quote": "凡參加本活動，進入第三階段審查，但未獲前述任何 競賽或榮譽獎項且中途未退賽，師生每人獎狀1張。"
+        "url": "https://ieiw.k12ea.gov.tw/ScienceFair/Brochure",
+        "quote": "凡參加本活動， 進入第三階段審查，但未獲前述任何競賽或榮譽獎項且中途未退賽，師生每人獎狀1張。"
       }
     ]
   },
@@ -287,10 +294,13 @@
     "basis": "absent",
     "evidence": [
       {
+        "url": "https://ieiw.k12ea.gov.tw/ScienceFair/Brochure"
+      },
+      {
         "url": "https://drive.google.com/file/d/1TglIGY42aA5w2UqtlQAQhYLH9mlsnu4H/view?usp=sharing"
       },
       {
-        "url": "https://ieiw.k12ea.gov.tw/ScienceFair/Brochure"
+        "url": "https://ieiw.k12ea.gov.tw/ScienceFair/News/Detail/693380eb-7225-4d13-94c3-3cae771ef9ac"
       }
     ]
   },
@@ -302,13 +312,17 @@
         "url": "https://drive.google.com/file/d/1TglIGY42aA5w2UqtlQAQhYLH9mlsnu4H/view?usp=sharing"
       },
       {
-        "title": "參賽簡章網頁",
+        "title": "參賽簡章網頁與表件下載",
         "url": "https://ieiw.k12ea.gov.tw/ScienceFair/Brochure"
       }
     ],
     "registration": "https://ieiw.k12ea.gov.tw/ScienceFair/Team/ContactInfo"
   },
   "found_via": [
+    {
+      "name": "ieiw.k12ea.gov.tw",
+      "url": "https://ieiw.k12ea.gov.tw/ScienceFair/News/Detail/31193622-493a-4aed-8e4f-a406f37164bf"
+    },
     {
       "name": "ieiw.k12ea.gov.tw",
       "url": "https://ieiw.k12ea.gov.tw/ScienceFair/Brochure"
@@ -327,25 +341,25 @@
     }
   ],
   "verification": {
-    "last_verified": "2026-12-24",
-    "method": "dual",
+    "last_verified": "2026-12-25",
+    "method": "single",
     "unread": [
-      "團隊基本資料表",
-      "1.1.研究構想摘要",
-      "1.2.身分確認書",
-      "3.1.研究成果報告書",
-      "3.2.研究週誌",
-      "3.3.著作權授權同意書",
-      "作品曾報名其他競賽聲明書",
-      "常見問題頁"
+      "研究構想摘要",
+      "身分確認書",
+      "研究計畫書",
+      "研究成果報告書",
+      "研究週誌",
+      "著作權授權同意書",
+      "諮詢費用領據",
+      "個資同意書",
+      "作品曾報名其他競賽聲明書"
     ],
     "note": null,
     "readers": [
-      "claude-opus-5-5",
-      "claude-opus-5-5"
+      "claude-opus-5-6"
     ]
   },
+  "conflict": "線上研習影片的觀看期限不一致：參賽簡章網頁寫 116 年 2 月 3 日前，參賽簡章 PDF 寫各場次高峰營辦理前。",
   "first_seen": "2026-11-20",
-  "updated": "2026-12-17",
-  "conflict": "網站參賽簡章頁寫線上研習須於116年2月3日前至官方網站觀看授課影片；115學年度參賽簡章PDF則寫線上研習課程於第一階段審查結果公告時開放，須於各場次高峰營辦理前觀看。"
+  "updated": "2026-12-25"
 }

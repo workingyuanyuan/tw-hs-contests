@@ -3,7 +3,7 @@
   "id": "2026-taoyuan-yige-parade",
   "title": "2027桃園閩南文化節｜藝閣踩街共創行動徵件",
   "edition": "2027",
-  "summary": "桃園市內的學校、社區組織、人民團體與宮廟組隊，以傳統或創新題材打造藝閣車並上街表演。",
+  "summary": "桃園市內社區組織、人民團體、宮廟、學校等組隊，共創傳統或創新造型的藝閣車與踩街表演。",
   "organizers": [
     {
       "name": "桃園市政府文化局",
@@ -59,15 +59,15 @@
   "dates": [
     {
       "kind": "registration_deadline",
-      "label": "徵件報名截止",
+      "label": "報名截止（線上、紙本同日）",
       "date": "2026-12-15",
       "time": "23:59",
-      "original": "115‑12‑15 23:59",
+      "original": "115‑11‑02～115‑12‑15 23:59",
       "basis": "quote",
       "evidence": [
         {
           "url": "https://bhuntr.com/tw/competitions/fi1xpeqoi5tiqg77xx",
-          "quote": "線上、紙本二擇一報名，截止115‑12‑15 23:59。"
+          "quote": "115‑11‑02～115‑12‑15 23:59"
         }
       ]
     },
@@ -81,13 +81,69 @@
       "evidence": [
         {
           "url": "https://bhuntr.com/tw/competitions/fi1xpeqoi5tiqg77xx",
-          "quote": "初審結果公告\n116年1月"
+          "quote": "116年1月"
         }
       ]
     },
     {
       "kind": "other",
-      "label": "入選團隊彩排",
+      "label": "藝閣製作體驗共創工作坊",
+      "date": null,
+      "time": null,
+      "original": "116年3月",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://bhuntr.com/tw/competitions/fi1xpeqoi5tiqg77xx",
+          "quote": "116年3月"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "專業老師輔導訪視",
+      "date": null,
+      "time": null,
+      "original": "116年4月",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://bhuntr.com/tw/competitions/fi1xpeqoi5tiqg77xx",
+          "quote": "116年4月"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "踩街說明會",
+      "date": null,
+      "time": null,
+      "original": "116年5月",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://bhuntr.com/tw/competitions/fi1xpeqoi5tiqg77xx",
+          "quote": "116年5月"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "藝閣車公開展示開始（展至 6 月 26 日）",
+      "date": "2027-06-07",
+      "time": null,
+      "original": "116‑06‑07～06‑26（大湳森林公園）",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://bhuntr.com/tw/competitions/fi1xpeqoi5tiqg77xx",
+          "quote": "116‑06‑07～06‑26（大湳森林公園）"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "彩排",
       "date": "2027-06-11",
       "time": null,
       "original": "116‑06‑11",
@@ -95,7 +151,7 @@
       "evidence": [
         {
           "url": "https://bhuntr.com/tw/competitions/fi1xpeqoi5tiqg77xx",
-          "quote": "彩排\n116‑06‑11"
+          "quote": "116‑06‑11"
         }
       ]
     },
@@ -104,26 +160,12 @@
       "label": "踩街暨決賽、定點表演",
       "date": "2027-06-12",
       "time": null,
-      "original": "116‑06‑12",
+      "original": "116‑06‑12（大湳森林公園及周邊）",
       "basis": "quote",
       "evidence": [
         {
           "url": "https://bhuntr.com/tw/competitions/fi1xpeqoi5tiqg77xx",
-          "quote": "踩街暨決賽、定點表演\n116‑06‑12（大湳森林公園及周邊）"
-        }
-      ]
-    },
-    {
-      "kind": "other",
-      "label": "藝閣車公開展示結束",
-      "date": "2027-06-26",
-      "time": null,
-      "original": "116‑06‑07～06‑26",
-      "basis": "quote",
-      "evidence": [
-        {
-          "url": "https://bhuntr.com/tw/competitions/fi1xpeqoi5tiqg77xx",
-          "quote": "藝閣車公開展示\n116‑06‑07～06‑26（大湳森林公園）"
+          "quote": "116‑06‑12（大湳森林公園及周邊）"
         }
       ]
     },
@@ -137,29 +179,25 @@
       "evidence": [
         {
           "url": "https://bhuntr.com/tw/competitions/fi1xpeqoi5tiqg77xx",
-          "quote": "頒獎典禮\n116‑06‑26"
-        },
-        {
-          "url": "https://bhuntr.com/tw/competitions/fi1xpeqoi5tiqg77xx",
-          "quote": "得獎公布時間\n 2027-06-26 00:00:00 UTC+08:00"
+          "quote": "116‑06‑26"
         }
       ]
     }
   ],
   "deliverables": [
     {
-      "stage": "報名（線上）",
-      "what": "線上表單與圖檔",
+      "stage": "線上報名（與紙本報名擇一）",
+      "what": "填寫報名表單並上傳圖檔",
       "how": "online"
     },
     {
-      "stage": "報名（紙本，郵寄或親送）",
-      "what": "報名表、提案計畫書（藝閣車製作、材質工法、踩街表演、單位簡介、完整經費計畫、參考附件）",
+      "stage": "紙本報名（與線上報名擇一）",
+      "what": "報名表與提案計畫書（藝閣車製作、材質工法、踩街表演、單位簡介、完整經費計畫、參考附件），掛號郵寄或親送",
       "how": "mail"
     },
     {
-      "stage": "決賽（入選團隊，至多 25 組）",
-      "what": "完成的藝閣車（長 3.5 m、寬 2.2 m、高 3.3 m 以內，具至少一項動力機構與夜間照明）、踩街遊行與 3 分鐘定點表演",
+      "stage": "決賽（入選團隊）",
+      "what": "完成的實體藝閣車（長 3.5m、寬 2.2m、高 3.3m 以內，至少一項動力機構，車上至少 1 名真人扮裝）、踩街遊行與 3 分鐘定點表演",
       "how": "onsite"
     }
   ],
@@ -170,7 +208,7 @@
     "evidence": [
       {
         "url": "https://bhuntr.com/tw/competitions/fi1xpeqoi5tiqg77xx",
-        "quote": "入選團隊可獲製作經費補助與硬體資源支援，須完成藝閣車製作，並組隊參加踩街遊行與3分鐘定點表演"
+        "quote": "本活動分傳統造型組、創新造型組兩組徵件，採書面初審選出至多25組入圍團隊。入選團隊可獲製作經費補助與硬體資源支援，須完成藝閣車製作，並組隊參加踩街遊行與3分鐘定點表演；活動包含共創工作坊、專家輔導訪視，現場辦理決賽評審、藝閣車公開展示以及頒獎典禮，設置多項製作、表演、特色獎項。"
       },
       {
         "url": "https://bhuntr.com/tw/competitions/fi1xpeqoi5tiqg77xx",
@@ -185,7 +223,7 @@
     "evidence": []
   },
   "prizes": {
-    "text": "藝閣製作獎（傳統造型組、創新造型組分別頒發）：金獎 1 隊 100,000 元、銀獎 1 隊 50,000 元、銅獎 1 隊 30,000 元、佳作 6 隊各 5,000 元。踩街及定點表演獎：金獎 1 隊 80,000 元、銀獎 1 隊 30,000 元、銅獎 2 隊各 10,000 元、佳作 6 隊各 5,000 元。特色獎項：最佳在地故事獎 2 隊各 10,000 元、永續精神獎 2 隊各 10,000 元、新銳獎 2 隊各 5,000 元。得獎者皆獲獎座。入選團隊另有每隊 135,000 元製作經費補助。",
+    "text": "傳統造型組、創新造型組藝閣製作獎（兩組各頒）：金獎 1 隊 100,000 元、銀獎 1 隊 50,000 元、銅獎 1 隊 30,000 元、佳作 6 隊各 5,000 元。踩街及定點表演獎：金獎 1 隊 80,000 元、銀獎 1 隊 30,000 元、銅獎 2 隊各 10,000 元、佳作 6 隊各 5,000 元。特色獎項：最佳在地故事獎（藝閣製作、踩街表演各 1 隊）與永續精神獎（傳統、創新組各 1 隊）每隊 10,000 元，新銳獎（首次參賽）2 隊各 5,000 元。以上皆附獎座。入選團隊每隊另有製作經費補助 135,000 元。",
     "basis": "quote",
     "evidence": [
       {
@@ -202,15 +240,11 @@
       },
       {
         "url": "https://bhuntr.com/tw/competitions/fi1xpeqoi5tiqg77xx",
-        "quote": "最佳在地故事獎(藝閣製作)\n1隊\n獎金10,000元、獎座\n最佳在地故事獎(踩街表演)\n1隊\n獎金10,000元、獎座"
+        "quote": "最佳在地故事獎(藝閣製作)\n1隊\n獎金10,000元、獎座\n最佳在地故事獎(踩街表演)\n1隊\n獎金10,000元、獎座\n永續精神獎(傳統、創新組各1)\n2隊\n每隊獎金10,000元、獎座\n新銳獎（不分組，首次參賽）\n2隊\n每隊獎金5,000元、獎座"
       },
       {
         "url": "https://bhuntr.com/tw/competitions/fi1xpeqoi5tiqg77xx",
-        "quote": "永續精神獎(傳統、創新組各1)\n2隊\n每隊獎金10,000元、獎座\n新銳獎（不分組，首次參賽）\n2隊\n每隊獎金5,000元、獎座"
-      },
-      {
-        "url": "https://bhuntr.com/tw/competitions/fi1xpeqoi5tiqg77xx",
-        "quote": "經費：每隊新臺幣135,000元"
+        "quote": "經費：每隊新臺幣135,000元（涵蓋創作、人事、材料、照明音響、踩街人員化妝服裝保險稅金等）。"
       }
     ]
   },
@@ -247,11 +281,12 @@
     }
   ],
   "verification": {
-    "last_verified": "2026-12-24",
+    "last_verified": "2026-12-25",
     "method": "single",
     "unread": [
-      "桃園市政府文化局活動公告頁",
-      "報名表"
+      "桃園市政府文化局官網的活動簡章",
+      "報名表",
+      "智慧財產權授權、藝閣車保固、無償展示相關文件"
     ],
     "note": null,
     "readers": [
@@ -259,5 +294,5 @@
     ]
   },
   "first_seen": "2026-11-24",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
 }

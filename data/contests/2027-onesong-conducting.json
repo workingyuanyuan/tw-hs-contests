@@ -1,0 +1,324 @@
+{
+  "schema": 1,
+  "id": "2027-onesong-conducting",
+  "title": "2027 灣聲國際音樂大賽——指揮大賽",
+  "edition": "第三屆",
+  "summary": "1992 年 1 月 15 日（含）以後出生的青年指揮繳交指揮影片，入選者現場指揮灣聲樂團演出臺灣作品。",
+  "organizers": [
+    {
+      "name": "灣聲樂團",
+      "role": "主辦"
+    }
+  ],
+  "categories": [
+    "音樂"
+  ],
+  "eligibility": {
+    "levels": [
+      "國小",
+      "國中",
+      "高中",
+      "高職",
+      "五專",
+      "大專",
+      "社會人士"
+    ],
+    "division": "mixed",
+    "regions": [
+      "全國"
+    ],
+    "nomination": "none",
+    "team_min": 1,
+    "team_max": 1,
+    "teacher": "none",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://competition.onesongorchestra.com/competition/rules",
+        "quote": "Entrants of any nationality, academic or professional background, and training are welcome to apply."
+      },
+      {
+        "url": "https://competition.onesongorchestra.com/competition/rules",
+        "quote": "Age limit: 35 or under, that is, born on or after January 15, 1992. Entrants under 18 must submit a consent form (Annex 1) signed by their legal guardian."
+      },
+      {
+        "url": "https://competition.onesongorchestra.com/competition/rules",
+        "quote": "Submit applications online through the official website of the OneSong International Music Competition."
+      }
+    ]
+  },
+  "dates": [
+    {
+      "kind": "registration_deadline",
+      "label": "線上報名、上傳影片與文件及繳費截止",
+      "date": "2027-01-15",
+      "time": "23:59",
+      "original": "2027 年 1 月 15 日 23:59",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://competition.onesongorchestra.com/application?lang=zh-Hant",
+          "quote": "報名收件截止時間為 2027 年 1 月 15 日 23:59（臺北時間，UTC+8）。"
+        },
+        {
+          "url": "https://competition.onesongorchestra.com/competition/rules",
+          "quote": "Deadline: 23:59 on January 15, 2027 (Taipei time, UTC+8)."
+        }
+      ]
+    },
+    {
+      "kind": "shortlist_announcement",
+      "label": "初賽結果（八強賽名單）公布",
+      "date": "2027-03-12",
+      "time": null,
+      "original": "March 12, 2027",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://competition.onesongorchestra.com/competition/rules",
+          "quote": "The list of quarterfinalists will be announced on Friday, March 12, 2027."
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "八強賽出場順序抽籤直播",
+      "date": "2027-07-07",
+      "time": null,
+      "original": "July 7, 2027",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://competition.onesongorchestra.com/competition/rules",
+          "quote": "Order of appearance: determined by a draw livestreamed on the OneSong International Music Competition YouTube channel on Wednesday, July 7, 2027."
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "八強賽，賽後公布準決賽名單",
+      "date": "2027-07-14",
+      "time": null,
+      "original": "July 14, 2027",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://competition.onesongorchestra.com/competition/rules",
+          "quote": "Date: Wednesday, July 14, 2027"
+        },
+        {
+          "url": "https://competition.onesongorchestra.com/competition/rules",
+          "quote": "determined by a draw held on site on Wednesday, July 14, 2027, once the semifinalists have been announced at the close of the quarterfinal round."
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "準決賽，賽後公布決賽名單",
+      "date": "2027-07-16",
+      "time": null,
+      "original": "July 16, 2027",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://competition.onesongorchestra.com/competition/rules",
+          "quote": "Date: Friday, July 16, 2027"
+        },
+        {
+          "url": "https://competition.onesongorchestra.com/competition/rules",
+          "quote": "determined by a draw held on site on Friday, July 16, 2027, once the semifinal round concludes and the finalists are announced."
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "決賽入選者與樂團彩排",
+      "date": "2027-07-17",
+      "time": null,
+      "original": "July 17, 2027",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://competition.onesongorchestra.com/competition/rules",
+          "quote": "Closed rehearsals with OneSong Orchestra take place on Saturday, July 17, 2027"
+        }
+      ]
+    },
+    {
+      "kind": "final_event",
+      "label": "決賽",
+      "date": "2027-07-18",
+      "time": null,
+      "original": "July 18, 2027",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://competition.onesongorchestra.com/competition/rules",
+          "quote": "Date: Sunday, July 18, 2027"
+        }
+      ]
+    },
+    {
+      "kind": "result_announcement",
+      "label": "決賽後公布所有獎項得主",
+      "date": "2027-07-18",
+      "time": null,
+      "original": "July 18, 2027",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://competition.onesongorchestra.com/competition/rules",
+          "quote": "Date: Sunday, July 18, 2027"
+        },
+        {
+          "url": "https://competition.onesongorchestra.com/competition/rules",
+          "quote": "Immediately afterward, the jury deliberates and announces the winners of all prizes."
+        }
+      ]
+    }
+  ],
+  "deliverables": [
+    {
+      "stage": "報名與初賽",
+      "what": "排練與音樂會指揮影片各一支，合計不超過 30 分鐘，錄製日期不早於 2025 年 1 月 15 日，須從正面拍攝；上傳至 YouTube 或 Vimeo，連結至 2027 年 3 月 31 日須有效",
+      "how": "online"
+    },
+    {
+      "stage": "報名與初賽",
+      "what": "影片曲目總譜 PDF、英文簡歷（300 字以內）、照片、身分證正反面或護照影本、利益衝突聲明書、影音肖像授權書；未滿 18 歲者另附法定監護人同意書",
+      "how": "online"
+    },
+    {
+      "stage": "八強賽（最多 20 人）",
+      "what": "當日從兩首指定曲抽出一首，不經排練，完整指揮",
+      "how": "onsite"
+    },
+    {
+      "stage": "準決賽（最多 10 人）",
+      "what": "指揮協奏曲與弦樂團作品各一首，排練與演出合計 40 分鐘以內",
+      "how": "onsite"
+    },
+    {
+      "stage": "決賽（最多 5 人）",
+      "what": "在公開售票音樂會指揮抽籤決定的一組四首曲目，並以中文或英文簡短說明詮釋",
+      "how": "onsite"
+    }
+  ],
+  "attendance": {
+    "value": "finalists",
+    "where": "臺北中山堂中正廳",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://competition.onesongorchestra.com/competition/rules",
+        "quote": "Apart from the preliminary round, which is adjudicated on the video submitted by the entrant, all rounds are conducted live."
+      },
+      {
+        "url": "https://competition.onesongorchestra.com/competition/rules",
+        "quote": "From the quarterfinal round onward, every round is performed by OneSong Orchestra and held in the Zhongzheng Auditorium of Zhongshan Hall, Taipei."
+      }
+    ]
+  },
+  "fee": {
+    "value": "required",
+    "amount": "新臺幣 3,000 元",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://competition.onesongorchestra.com/competition/rules",
+        "quote": "Entry fee: NT$3,000."
+      },
+      {
+        "url": "https://competition.onesongorchestra.com/application?lang=zh-Hant",
+        "quote": "本大賽報名費（NT$3,000）係用於支應資格審查、影音初審及相關行政運營成本"
+      }
+    ]
+  },
+  "prizes": {
+    "text": "首獎 1 名：30,000 美元、獎狀、獎盃，以及灣聲樂團樂季音樂會與大型演出各一場的客席指揮合約；二獎 1 名：20,000 美元、獎狀、獎盃；三獎 1 名：10,000 美元、獎狀、獎盃；榮譽獎 2 名：3,000 美元、獎狀；觀眾人氣獎與樂團選擇獎（Orchestra’s Choice Prize）各 1 名：獎狀。獎金為稅前金額。",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://competition.onesongorchestra.com/static/common/file/1.%202027%20OneSong%20International%20Music%20Competition%20—%20Conducting%20Competition%20Prospectus%20and%20Application%20Guidelines.pdf",
+        "quote": "First Prize 1 US$30,000 in Prize Money Certificate and Trophy"
+      },
+      {
+        "url": "https://competition.onesongorchestra.com/static/common/file/1.%202027%20OneSong%20International%20Music%20Competition%20—%20Conducting%20Competition%20Prospectus%20and%20Application%20Guidelines.pdf",
+        "quote": "Guest-Conducting Engagement Contract for one concert of OneSong Orchestra’s Regular season Guest-Conducting Engagement Contract for one Major performance"
+      },
+      {
+        "url": "https://competition.onesongorchestra.com/static/common/file/1.%202027%20OneSong%20International%20Music%20Competition%20—%20Conducting%20Competition%20Prospectus%20and%20Application%20Guidelines.pdf",
+        "quote": "Second Prize 1 US$20,000 in Prize Money Certificate and Trophy"
+      },
+      {
+        "url": "https://competition.onesongorchestra.com/static/common/file/1.%202027%20OneSong%20International%20Music%20Competition%20—%20Conducting%20Competition%20Prospectus%20and%20Application%20Guidelines.pdf",
+        "quote": "Third Prize 1 US$10,000 in Prize Money Certificate and Trophy"
+      },
+      {
+        "url": "https://competition.onesongorchestra.com/static/common/file/1.%202027%20OneSong%20International%20Music%20Competition%20—%20Conducting%20Competition%20Prospectus%20and%20Application%20Guidelines.pdf",
+        "quote": "Laureate Prize 2 US$3,000 in Prize Money Certificate"
+      },
+      {
+        "url": "https://competition.onesongorchestra.com/static/common/file/1.%202027%20OneSong%20International%20Music%20Competition%20—%20Conducting%20Competition%20Prospectus%20and%20Application%20Guidelines.pdf",
+        "quote": "Audience Favorite Prize 1 Certificate Orchestra’s Choice Prize 1 Certificate"
+      },
+      {
+        "url": "https://competition.onesongorchestra.com/static/common/file/1.%202027%20OneSong%20International%20Music%20Competition%20—%20Conducting%20Competition%20Prospectus%20and%20Application%20Guidelines.pdf",
+        "quote": "The prize amounts above are stated before tax."
+      }
+    ]
+  },
+  "ai_policy": {
+    "value": "not_mentioned",
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://competition.onesongorchestra.com/competition/rules"
+      },
+      {
+        "url": "https://competition.onesongorchestra.com/static/common/file/1.%202027%20OneSong%20International%20Music%20Competition%20—%20Conducting%20Competition%20Prospectus%20and%20Application%20Guidelines.pdf"
+      },
+      {
+        "url": "https://competition.onesongorchestra.com/application?lang=zh-Hant"
+      }
+    ]
+  },
+  "links": {
+    "official": "https://competition.onesongorchestra.com/",
+    "rules": [
+      {
+        "title": "賽制章程（網頁）",
+        "url": "https://competition.onesongorchestra.com/competition/rules"
+      },
+      {
+        "title": "章程與報名簡章（英文 PDF，2026-12-15 修訂第 2 版）",
+        "url": "https://competition.onesongorchestra.com/static/common/file/1.%202027%20OneSong%20International%20Music%20Competition%20—%20Conducting%20Competition%20Prospectus%20and%20Application%20Guidelines.pdf"
+      }
+    ],
+    "registration": "https://competition.onesongorchestra.com/application"
+  },
+  "found_via": [
+    {
+      "name": "獎金獵人 競賽平台",
+      "url": "https://bhuntr.com/tw/competitions/xl0nd08hdz31729uiv"
+    }
+  ],
+  "verification": {
+    "last_verified": "2026-12-25",
+    "method": "dual",
+    "unread": [
+      "章程中文版",
+      "未成年參賽者法定監護人同意書（附件一）",
+      "利益衝突聲明書（附件二）",
+      "個人資料蒐集、處理及利用同意書（附件三）",
+      "參賽者影音肖像授權書（附件四）"
+    ],
+    "note": null,
+    "readers": [
+      "claude-opus-5-6",
+      "claude-opus-5-6"
+    ]
+  },
+  "first_seen": "2026-12-25",
+  "updated": "2026-12-25"
+}

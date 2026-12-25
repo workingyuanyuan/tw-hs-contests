@@ -3,7 +3,7 @@ title: "2026士林官邸菊展-攝影比賽"
 description: "愛好攝影者以士林官邸菊展的展區景觀、園藝植栽與花藝佈置為題材，投稿攝影作品。"
 appliesTo: "2026 這一屆"
 caveat: "報名已於 2026-12-13 23:59 截止。"
-lastVerified: 2026-12-24
+lastVerified: 2026-12-25
 kind: "contest"
 deadline: "2026-12-13"
 sources:

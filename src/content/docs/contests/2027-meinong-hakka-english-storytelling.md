@@ -3,7 +3,7 @@ title: "2027 美濃區廣越盃雙語（客＋英）說故事比賽"
 description: "美濃區中小學生及設籍美濃的高中職、大專生，個人或組隊以客語和英語現場說故事。"
 appliesTo: "2027 這一屆"
 caveat: "高中職學生與大專生或社會人士同組評比。"
-lastVerified: 2026-12-24
+lastVerified: 2026-12-25
 kind: "contest"
 deadline: "2027-01-08"
 sources:

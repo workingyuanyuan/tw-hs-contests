@@ -1,9 +1,9 @@
 ---
 title: "高中職競賽目錄"
-description: "臺灣高中職學生現在可以報名的比賽 154 則，37 則在 14 天內截止。"
-appliesTo: "資料更新至 2026-12-24"
+description: "臺灣高中職學生現在可以報名的比賽 157 則，37 則在 14 天內截止。"
+appliesTo: "資料更新至 2026-12-25"
 caveat: "日期皆為臺灣時間 (UTC+8)；截止日是新參賽者報名的最後一天。"
-lastVerified: 2026-12-24
+lastVerified: 2026-12-25
 kind: "page"
 sources:
   - title: "所有比賽的完整資料"
@@ -25,12 +25,12 @@ sources:
 
 ## 截止月份
 
-- [2026 年 12 月](/deadlines/2026-12/)：26 則
-- [2027 年 1 月](/deadlines/2027-01/)：51 則
-- [2027 年 2 月](/deadlines/2027-02/)：29 則
-- [2027 年 3 月](/deadlines/2027-03/)：29 則
+- [2026 年 12 月](/deadlines/2026-12/)：23 則
+- [2027 年 1 月](/deadlines/2027-01/)：53 則
+- [2027 年 2 月](/deadlines/2027-02/)：30 則
+- [2027 年 3 月](/deadlines/2027-03/)：31 則
 - [2027 年 4 月](/deadlines/2027-04/)：6 則
-- [2027 年 5 月](/deadlines/2027-05/)：3 則
+- [2027 年 5 月](/deadlines/2027-05/)：4 則
 - [2027 年 6 月](/deadlines/2027-06/)：1 則
 - [2027 年 7 月](/deadlines/2027-07/)：2 則
 - [截止日未定](/deadlines/undated/)：7 則
@@ -40,28 +40,28 @@ sources:
 - [資訊與 AI](/subjects/ai-and-computing/)：21 則
 - [自然科學](/subjects/science/)：12 則
 - [數學](/subjects/math/)：4 則
-- [語文與寫作](/subjects/language-and-writing/)：31 則
+- [語文與寫作](/subjects/language-and-writing/)：33 則
 - [外語](/subjects/foreign-languages/)：16 則
 - [社會人文](/subjects/humanities/)：19 則
 - [商管與行銷](/subjects/business/)：11 則
-- [創業與企劃](/subjects/entrepreneurship/)：13 則
+- [創業與企劃](/subjects/entrepreneurship/)：14 則
 - [設計](/subjects/design/)：19 則
-- [美術](/subjects/fine-arts/)：28 則
-- [影音](/subjects/video/)：31 則
-- [音樂](/subjects/music/)：14 則
+- [美術](/subjects/fine-arts/)：27 則
+- [影音](/subjects/video/)：33 則
+- [音樂](/subjects/music/)：15 則
 - [表演藝術](/subjects/performing-arts/)：13 則
 - [體育](/subjects/sports/)：1 則
-- [技藝與技能](/subjects/skills/)：4 則
+- [技藝與技能](/subjects/skills/)：3 則
 - [餐旅](/subjects/hospitality/)：6 則
 - [工程與製造](/subjects/engineering/)：11 則
-- [農業與環境](/subjects/agriculture-and-environment/)：8 則
+- [農業與環境](/subjects/agriculture-and-environment/)：9 則
 - [醫護與照顧](/subjects/health-and-care/)：4 則
-- [其他](/subjects/other/)：4 則
+- [其他](/subjects/other/)：3 則
 
 ## 封存
 
-- [2026 年 12 月截止](/archive/2026-12/)：47 則
-- [2026 年 11 月截止](/archive/2026-11/)：86 則
+- [2026 年 12 月截止](/archive/2026-12/)：50 則
+- [2026 年 11 月截止](/archive/2026-11/)：87 則
 - [2026 年 10 月截止](/archive/2026-10/)：87 則
 - [2026 年 9 月截止](/archive/2026-09/)：80 則
 - [2026 年 8 月截止](/archive/2026-08/)：15 則

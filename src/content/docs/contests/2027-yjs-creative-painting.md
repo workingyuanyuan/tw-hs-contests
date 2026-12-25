@@ -3,7 +3,7 @@ title: "2027裕珍馨創意繪畫比賽"
 description: "國小學童至銀髮族依畫稿上印製的圖形聯想創作，繳交一幅繪畫作品。"
 appliesTo: "2027 這一屆"
 caveat: "裕珍馨官網活動頁與活動簡章 PDF 寫作品可用八開圖畫紙或以 A3 印製；海報寫創作請以 8 開圖畫紙參賽、尺寸不符將喪失參賽資格，獎金獵人刊登的活動簡章也寫尺寸限定為八開圖畫紙。"
-lastVerified: 2026-12-24
+lastVerified: 2026-12-25
 kind: "contest"
 deadline: "2027-03-31"
 sources:

@@ -31,76 +31,6 @@
     "corrections": []
    }
   },
-  "2026-aerc-ksu": {
-   "https://drive.google.com/file/d/1LnArpHqNvkAl83qB_PfdireLiBoue94g/view": {
-    "fingerprint": "ade8016b1e23c76be09ab059003e41f5630e0d6a583c6e00d0821751d32fc282",
-    "chars": 7159,
-    "facts": [
-     "023ad23175587911",
-     "0a3126b01dd599d4",
-     "166740a483ef6aea",
-     "1e77dc339d1a8be8",
-     "288a0a4f7f2a5f18",
-     "28d37604cac0d2ba",
-     "2db306b481fed567",
-     "3ef11a8ddcb15d7f",
-     "3fa85b0b8a65f9a7",
-     "40213ac11be0ff87",
-     "4603f316917b6035",
-     "47de8db0b107719a",
-     "5204f73478dfd37c",
-     "597c0c281cf70f34",
-     "608f3de273bf69b2",
-     "69ccbe1728a29a0e",
-     "719b759305bd9ab9",
-     "721eb9c1ce8dc355",
-     "745aa86b3adfb0cb",
-     "75aae3e48288a579",
-     "78475256715ff4b8",
-     "793092d944e98d86",
-     "7fc3dfd0ad8a9e04",
-     "915da98501c90704",
-     "96702f8338b71f77",
-     "9a17694c59bb67e1",
-     "9d05cee19a8d8f01",
-     "a0b77da7d7bfd313",
-     "ab6fef4862cddac0",
-     "b4c929eacf13b012",
-     "bfc70f679dee62eb",
-     "c175e0dd59e7528f",
-     "c5070dda3fe2301c",
-     "c710d00ad737908e",
-     "c94ed9aaa917113f",
-     "cb1bf95a430c3d87",
-     "d046286278c8f0e5",
-     "d2618dad6e4f20e6",
-     "dccbfbae7d92be1a",
-     "e455e19fc2f60855",
-     "ea0a46aa3778f3bc",
-     "eadb14fba42d2f3b",
-     "f8c23ec921a5d242",
-     "f934da44d18be6ea"
-    ],
-    "corrections": []
-   },
-   "https://www.aerc1988.com.tw/custom_cg46944.html": {
-    "fingerprint": "5dc1547c66a2bc3aff12a0eaf7cf29018746d54528c2b53a7edb6be110650112",
-    "chars": 570,
-    "facts": [],
-    "corrections": []
-   },
-   "https://www.aerc1988.com.tw/custom_cg51089.html": {
-    "fingerprint": "bed5bcdec59cb9931b341a63662b4821e1514410b9510b72462a6f89541d330d",
-    "chars": 529,
-    "facts": [
-     "6c6b6ef70fe74b60",
-     "80a21dac34d7c121",
-     "8466afbe708f5297",
-     "b19525352fb23906"
-    ],
-    "corrections": []
-   }
-  },
   "2026-cheer100-tainan-music": {
    "https://www.cheer100music.com/": {
     "fingerprint": "6a3f855b3e4a3ac22d0742fa7b8ddecbdb43c2f2aaf85ba4e725123cf7e6c63f",
@@ -1587,19 +1517,21 @@
     "corrections": []
    },
    "https://ieiw.k12ea.gov.tw/ScienceFair/": {
-    "fingerprint": "5958817dad89169b8f0d0275b9c31b14665e08ec7ff8e7e14c29b778c0383a32",
-    "chars": 628,
+    "fingerprint": "a94fe003ebf5b5c9a020bbcec481477b0fde2e40b89ae1fee8a36cf887f89c6b",
+    "chars": 651,
     "facts": [
-     "4d2158eb4f20b2fb",
+     "29e7dc91460ae3ce",
      "6c6b6ef70fe74b60",
      "6fee9af8eced3591",
-     "83a4fd43aa28666e"
+     "b1f8c3ccc391da48"
     ],
-    "corrections": []
+    "corrections": [
+     "8f43553745774a31"
+    ]
    },
    "https://ieiw.k12ea.gov.tw/ScienceFair/Brochure": {
-    "fingerprint": "8618aa55932406f52ed23a808d0aa5095aaa6fc2cc469450f37fbbd493cdf8f8",
-    "chars": 10071,
+    "fingerprint": "05ae1e3f630ef3a798c4d4548326c4b3e858c219c6df0bd18c643a59f7d78e32",
+    "chars": 10069,
     "facts": [
      "0a71a053d1a7263b",
      "0de5a56d74f8b5c4",
@@ -1613,6 +1545,7 @@
      "3e41827ff866c729",
      "42b442d7b210fa3a",
      "4e1f5cf2fc8cd961",
+     "5015bbf7f0b4f7c9",
      "5c6905e5677e337a",
      "5cd4cebb03e28d86",
      "65f8201077aa4fe6",
@@ -1627,7 +1560,6 @@
      "b5bfce694eb13ea1",
      "b83ac3c31686eb94",
      "bd19dd3eb6c1b807",
-     "c3521bef261516d8",
      "c44a5292bc5e32f3",
      "c7624f84dd474e10",
      "d10fdd8835b34921",
@@ -1638,6 +1570,20 @@
      "d98c463dcfad5b30",
      "dc63e1a6e5734b4c",
      "f5a10b7024c3ee2b"
+    ],
+    "corrections": []
+   },
+   "https://ieiw.k12ea.gov.tw/ScienceFair/News/Detail/31193622-493a-4aed-8e4f-a406f37164bf": {
+    "fingerprint": "43ca737e83c98bfe125bd06cae2602ee054a7fcd4f4ccf6cc88284633168a09d",
+    "chars": 505,
+    "facts": [
+     "26bdadfae2084b30",
+     "29e7dc91460ae3ce",
+     "6c6b6ef70fe74b60",
+     "79c47d981427aa67",
+     "aeaa9822bead50c7",
+     "ce9834135d65b114",
+     "e47c1ee7fe3b8776"
     ],
     "corrections": []
    },
@@ -1774,6 +1720,48 @@
     "corrections": []
    }
   },
+  "2026-ltu-smarttech-ai": {
+   "https://www.hssh.tp.edu.tw/app/index.php?Action=downloadfile&file=WVhSMFlXTm9Mek01TDNCMFlWODFPRGM0TTE4eU5EUTNNVE0wWHpFeE1EVTBMbkJrWmc9PQ==&fname=WSGGUWQKUS44A110EDLKSW24KK30OO35DGUWSS20A1IDCCFCSSECVTPOUSSSPKPO&cg=540": {
+    "fingerprint": "f8a3a04b1abec234c40278ab11c528cc99d73978d8f67c047fcbc0ef74655744",
+    "chars": 2008,
+    "facts": [
+     "3e7e9816cd7a69bb",
+     "3f08c4dbc14b48d9",
+     "48db31a998768417",
+     "63185368d74fbd57",
+     "7a3dc5da70212a55",
+     "8d708768b3a4d5fe",
+     "aaa8114f7a1a77a6",
+     "acffd5da2dfb71dd",
+     "bba0264687d004c4",
+     "d12ae6a0dd39af15",
+     "e5b280dd8fe382f6",
+     "e61a164b22cb7669",
+     "e89fada4c9724371",
+     "f5f968c20ffe537b",
+     "f93c1b519ee42dce",
+     "fe4d1ed9c5baa621"
+    ],
+    "corrections": []
+   },
+   "https://www.hssh.tp.edu.tw/p/405-1000-52710,c540.php": {
+    "fingerprint": "ff0bee2a65056995d0c2e6a38e940f6de46e5b1df8142bb464035ed9edacaa4b",
+    "chars": 2188,
+    "facts": [
+     "189e4e21b702163b",
+     "1a320ab40c1ab7ef",
+     "26066df850d3fa5b",
+     "447ae694341e4988",
+     "9619a3484b90194d",
+     "a77b89002133473a",
+     "a926a3258e480e6e",
+     "ad793101b65e3b0b",
+     "bb2adb029f2f2ba0",
+     "e742f9ebc862d909"
+    ],
+    "corrections": []
+   }
+  },
   "2026-national-student-creative-drama": {
    "https://web.arte.gov.tw/drama/": {
     "fingerprint": "a19e53655abf34bbb043fe05e5b22d48cfad7d441380301bd9d77cffc4f59dee",
@@ -1860,8 +1848,8 @@
     "corrections": []
    },
    "https://www.k12ea.gov.tw/Tw/Annc/Detail?filter=AC097895-3399-4890-8891-FC005A77CCB3&id=aeae2a34-f75a-44ed-bf27-23e8dec87f65": {
-    "fingerprint": "09a560f449b003e0d3c3539737ef486f706f696d5df14ba8b5af4c09e6193a8c",
-    "chars": 2624,
+    "fingerprint": "ba4765a8e5c396ef654bff750c597a613c563ca948a162302889a01edfd970be",
+    "chars": 2569,
     "facts": [
      "388e3f41438bd8c6",
      "5d9551e92a7cac5a",
@@ -2174,7 +2162,7 @@
     "corrections": []
    },
    "https://khh.travel/zh-tw/event/news/8192/": {
-    "fingerprint": "482a4584b13e514174109fffa3665f04f73be13a51f76fa82fad2f245c5d5891",
+    "fingerprint": "ded48205ffbd6840b4e6f12b55840e7dd0a1e8a29de78f0bf0552de425b21894",
     "chars": 1165,
     "facts": [
      "24d8162fe3c02b01",
@@ -2598,7 +2586,7 @@
     "corrections": []
    },
    "https://www.ccsh.ptc.edu.tw/data.php?id=19013&tpl=5": {
-    "fingerprint": "95938e5673800a354c702243d29d753cd2b88b6fc8ec36afae885312030b5586",
+    "fingerprint": "75302f1065bf8ff68a8f4e2439a4a1e50dd7d5e5b3cb1b12d89e2a47363ea1b1",
     "chars": 2186,
     "facts": [
      "2cadf6feac3886b5",
@@ -2793,12 +2781,12 @@
   },
   "2026-penghu-rotary-calligraphy": {
    "https://www.penghu.gov.tw/edu/home.jsp?id=93&act=view&dataserno=202611020009&mserno=201707110001": {
-    "fingerprint": "bb694ffe313da5d6ca04484b5a3b49c9848ce06d6320fd0c784ffb32644ca689",
+    "fingerprint": "007752310df20ae0d2bf25ca04ddfda307ef4d99a8c1f422ae064cc66a9c5302",
     "chars": 3035,
     "facts": [
-     "22ac8e9cf2ea0ca1",
      "30d55dc6f5e00cfc",
      "3c2e095b62bf7fe2",
+     "8ffc53aa1c38ecf6",
      "921b62a73bdac2a0",
      "c19b46d7b9c57808",
      "d6ee3f6daa3e8857",
@@ -2817,17 +2805,6 @@
      "5395fefbf9b8b3c1",
      "cf037c4837b7665e",
      "db443d7c423577c0"
-    ],
-    "corrections": []
-   },
-   "https://www.penghu.gov.tw/uploaddowndoc?file=msg/202611021052210.pdf&filedisplay=2026%E5%B9%B4%E6%BE%8E%E6%B9%96%E7%B8%A3%E3%80%8C%E6%BE%8E%E6%B9%96%E6%89%B6%E8%BC%AA%E7%A4%BE%E7%9B%83%E3%80%8D%E7%AC%AC%E4%B8%83%E5%B1%86%E6%9B%B8%E6%B3%95%E6%AF%94%E8%B3%BD.pdf&flag=pdf": {
-    "fingerprint": "8d969621dfb9eb6739ab24b22df1e65b9347b2d7cfeb7ffd06a578bab07aed0a",
-    "chars": 1263,
-    "facts": [
-     "13fc4fa93dce210a",
-     "3eb2f82d171120c8",
-     "c3d67e2a8755dbae",
-     "f453da6d99c21bec"
     ],
     "corrections": []
    },
@@ -2962,6 +2939,36 @@
    }
   },
   "2026-puli-sparrow-sketch": {
+   "https://reurl.cc/8YrKAj": {
+    "fingerprint": "c87b507717aafc9ebaf5a15b34d8c5bf12f0542fed37de514551f9c9f1a1e7f7",
+    "chars": 2528,
+    "facts": [
+     "0ef0fb2ab7278a39",
+     "3538eae1c9975d88",
+     "43d066dd0e568ca8",
+     "4e9ecd7479d10317",
+     "5ca55a9350c2db41",
+     "5eb812e6c11c1691",
+     "63ff71704467dfdd",
+     "75885d9055324fde",
+     "77a5933f2fb5f8d4",
+     "7887a801b405605b",
+     "7e856dcc6b66c29b",
+     "828a1f90b398f535",
+     "8c49d1df4f600954",
+     "8f7d08f94d3c9e14",
+     "902b77f54dc8df77",
+     "9ebf81460de02a8f",
+     "b541abec595ee3fa",
+     "badc2284d48606e3",
+     "c5773429656e9bc1",
+     "d2ae0598ac82ea01",
+     "eb66250fe8e6c7da",
+     "ef2a2a2753f71259",
+     "fadd2b0b81d75c08"
+    ],
+    "corrections": []
+   },
    "https://www.mlsh.mlc.edu.tw/ischool/news/attached/28989/%E5%A0%B1%E5%90%8D%E7%B0%A1%E7%AB%A0.pdf": {
     "fingerprint": "51408758cdc246d9d801bd76e0b4227ec1df1bea5b96b7fd70157f60985f53ee",
     "chars": 6467,
@@ -3006,8 +3013,8 @@
     "corrections": []
    },
    "https://www.tlsh.ylc.edu.tw/2026/12/10/69962/": {
-    "fingerprint": "7a2953f2ddc00c1d193f4e370a04642996b3768991cef4c5da8f47272d4e84a9",
-    "chars": 1420,
+    "fingerprint": "3703f6e0329f1ae4927c87b89ba84d2832ea7c3e4822cc8cdcbd90b79dd57b14",
+    "chars": 1451,
     "facts": [
      "5b803fb91cb56e7e",
      "631059c9587bfadb",
@@ -3280,7 +3287,7 @@
    },
    "https://www.shs.edu.tw/Customer/Information/EssayIndex": {
     "fingerprint": "ead9a4f4bf011e75de9045aefb74e7583578db450d61b1b886ae449955ac9258",
-    "chars": 1324,
+    "chars": 1321,
     "facts": [
      "101a4355506e9953",
      "24970ce7bcfced53",
@@ -3655,15 +3662,15 @@
   },
   "2026-tcl-family-reading-room": {
    "https://gov.tw/wcq": {
-    "fingerprint": "6c5b95a92a78d48d9dae681fca5005c1f38647d0373bbd5988a18e72d795968c",
-    "chars": 3880,
+    "fingerprint": "c6b5e7f1841dec81941b48b15481bcc0eb5a50d17a83013ed08b7313520d0ca3",
+    "chars": 3801,
     "facts": [
      "52063a32a87470c9",
      "6477814c92386c15",
-     "69e6aff41a6f025f",
      "95a396e9503a4809",
      "9d850e08a2a7759d",
-     "b0bd32f062a59529"
+     "b0bd32f062a59529",
+     "e1b1052ebd8b9156"
     ],
     "corrections": [
      "a74417221bc11206"
@@ -3680,41 +3687,17 @@
     "corrections": []
    },
    "https://www.library.taichung.gov.tw/theme/content/index?Parser=1,51,137": {
-    "fingerprint": "3629dac30fc3fa348d7b1c090473b6fbacb31259c57362215f082461e8d6b504",
+    "fingerprint": "a6616fbdf04b2eead849acc8247d1f3dd3bc0c2bff62432c3859e63597eb0398",
     "chars": 1727,
     "facts": [
      "4f6ebfc49d7bfc5c",
      "56165db8f938d3e8",
      "5e76291bb4c55117",
+     "7847fb517ef3d59e",
      "7c03a2cfaff816d1",
-     "83cc1066b7070bdf",
      "85b33a9941b16a6f",
      "d77c92565ab54c83",
      "f2c84124f56e1e62"
-    ],
-    "corrections": []
-   },
-   "https://www.library.taichung.gov.tw/theme/index?51": {
-    "fingerprint": "22d1c45a61b0a9c20c7e712b009b83f7cd2ed85dff80b61e2d95c1fb100a70b9",
-    "chars": 601,
-    "facts": [
-     "135a65c2272a6f58",
-     "83cc1066b7070bdf",
-     "96aa6bf8893f4eb0",
-     "c9c37f3f041ea469"
-    ],
-    "corrections": []
-   },
-   "https://www.library.taichung.gov.tw/theme/latestevent/Details?Parser=9,51,136,,,,1956": {
-    "fingerprint": "4ebf636e6c960f3b97a9b3880cb372bef3e13081015a2facb25d28f87806d8ba",
-    "chars": 907,
-    "facts": [
-     "147b2f7e6a552ebb",
-     "83cc1066b7070bdf",
-     "a546277a25507e73",
-     "c9c37f3f041ea469",
-     "cb80b41b151a934a",
-     "cd47d9e62e9b5fc8"
     ],
     "corrections": []
    }
@@ -3948,33 +3931,6 @@
      "aa66931ec9add42a",
      "c3ac1da511261d23",
      "e81b5d2a36f495b2"
-    ],
-    "corrections": []
-   }
-  },
-  "2026-tku-chung-ling-chemistry": {
-   "https://www.fg.tp.edu.tw/wp-content/uploads/doc/equip/2026第二十一屆鍾靈化學創意競賽.pdf": {
-    "fingerprint": "49c7d42622bbe9979ff689894d324622f2e354c2066d6f6eef632218651c6b7a",
-    "chars": 284,
-    "facts": [
-     "601e5bec21342a2f",
-     "c31779d8cc78b46d"
-    ],
-    "corrections": []
-   },
-   "https://www.fg.tp.edu.tw/wp-content/uploads/doc/equip/2026第二十一屆鍾靈化學創意競賽辦法.pdf": {
-    "fingerprint": "50c11c42bb4632028182d586b07253b4aaabdace8c62a2ab911616e6b47d4efb",
-    "chars": 2010,
-    "facts": [
-     "0a9f1fd8ef7a4ab3",
-     "135e4e7a0a603f84",
-     "1f5b040f9ae8e515",
-     "29d19932f5720bfd",
-     "305a558bcb0fdd3a",
-     "9592580ce6229809",
-     "dda0a876804c2d01",
-     "ddda2a290622011d",
-     "f7331ee781b066b9"
     ],
     "corrections": []
    }
@@ -4514,16 +4470,15 @@
     "corrections": []
    },
    "https://youthvolunteer.yda.gov.tw/": {
-    "fingerprint": "8e3d01ff50e0c979256b43f49755271950074c0f04f59fd88f114ca70f527743",
-    "chars": 2227,
+    "fingerprint": "8b4ec7863a058b0e07d7b4d8c6701a0e52300793eae9d458ff66b2784dc5ba6d",
+    "chars": 2211,
     "facts": [
-     "1fa2d30b1dd63a63",
      "26e2652b0ec90283",
      "35e0165d2a0e6d6e",
      "43db3cb95c2941e2",
      "8cf7e84e772af381",
-     "cee6bc9e5aa64c5b",
-     "e39095f3e0511fd9"
+     "e39095f3e0511fd9",
+     "f02c3d16039faf43"
     ],
     "corrections": []
    }
@@ -4557,16 +4512,16 @@
   },
   "2026-yizhen-cup-singing": {
    "https://bhuntr.com/tw/competitions/a0860kazp2osw5el3p": {
-    "fingerprint": "002fef44d8fdf164207eea641e77f557d6539b8521bfa0d8dae4c6f14cf42e12",
+    "fingerprint": "f3b1cb777c5c140a2ded5ca804569cf9e7bcf6fa1abe65340d04fb52c8541e55",
     "chars": 1648,
     "facts": [
      "02665f7b210759bf",
      "04a54fdecd1ea87e",
      "14eca7e1d03b28a3",
+     "681ed99063edb09f",
      "789efcc48eb28ad8",
      "80724980867141a0",
      "8d2a2c76560538b5",
-     "91b9eecb186bf6b1",
      "99669f04c15f55dd",
      "9e467f9c9ee4a7c4",
      "a2b5ba8cd8d9bffe",
@@ -4851,8 +4806,8 @@
   },
   "2027-bahamut-acg-award": {
    "https://forum.gamer.com.tw/C.php?bsn=60550&snA=96&tnum=1": {
-    "fingerprint": "e95d575947241ab14b7ddb735a0548d326225c2e5940ce52894144acf00e9f57",
-    "chars": 10058,
+    "fingerprint": "6b90970f516e453b57280edb3017882968ce5ff77ee4fb1b81b06ee22f020da1",
+    "chars": 10070,
     "facts": [
      "0424ac6b79517527",
      "0792054987a9b448",
@@ -5231,28 +5186,8 @@
    }
   },
   "2027-cgb-thanks-creation": {
-   "https://www.cgb.com.tw/j2j0n/ActivityNews/preview/5J780YHQPKH_4140.do": {
-    "fingerprint": "d24fd851e92ba67f41adcaa42eb89e9b6227523c37f497c5058339c1c088b069",
-    "chars": 1017,
-    "facts": [
-     "1010a48410dee8fe",
-     "5c627837659a087e",
-     "5d0fee614fa8f4ca",
-     "740d1bbb62daf57c",
-     "8596803a4e9fc1f8",
-     "8598a50162012deb",
-     "9e00920723a55f6d",
-     "a3945d1f9f9f2ac1",
-     "a9005b9594759f3a",
-     "b7ac96883f3570de",
-     "c7767d23735b0de7",
-     "e2340b9af34de50a",
-     "e69e4389cf430698"
-    ],
-    "corrections": []
-   },
    "https://www.cgb.com.tw/j2j0n/ThanksActivity.do": {
-    "fingerprint": "f532ecab105366631521543cf47006cdbb272c3e5387006cc0e54bfbeb570a96",
+    "fingerprint": "08304735bbc84ffdfa4081aeab2f8266853d4c7feb0976b8ffdff46b9b90d8ac",
     "chars": 6665,
     "facts": [
      "04ec075accb8e011",
@@ -5275,12 +5210,12 @@
      "942dd7dd7c11f022",
      "947c41e771cb6abc",
      "97d33de833d73ed2",
-     "9e00920723a55f6d",
      "a3945d1f9f9f2ac1",
      "a7a1f605e961ea18",
      "b2ebe97c9dc65815",
      "b7dafe0f5717681a",
      "c3e9d438cc7da418",
+     "ce6b9fec29709a59",
      "cfabb7acb21da77e",
      "d4eb1d8dc801ee5d",
      "ebc4418275b05fc3",
@@ -5357,6 +5292,26 @@
      "adde54d3f6306a83",
      "c05cee075b73dcfc",
      "cf2baedf730c6bce"
+    ],
+    "corrections": []
+   }
+  },
+  "2027-chaozhou-mayor-calligraphy": {
+   "https://www.ccsh.ptc.edu.tw/images/file/data19445/506bc87a52d5191de42c7699dc7a3898.pdf": {
+    "fingerprint": "9bb968572170b4d9032044253c66e73917319ca79a4825d7d4f91c9450fd9ac7",
+    "chars": 2900,
+    "facts": [
+     "0af2528ae7864f71",
+     "2c7daf7e673bcf49",
+     "31ecdd4ab5608452",
+     "4c437c36f1eb75c5",
+     "7e7151459fa97fa8",
+     "7fd3c81cd92686f7",
+     "a354f73bf48084a1",
+     "b5f16142684e1bff",
+     "bf545d402dec581d",
+     "de8c9a21fddf27b9",
+     "f243bd02977adaca"
     ],
     "corrections": []
    }
@@ -6161,6 +6116,40 @@
     "corrections": []
    }
   },
+  "2027-excellent-screenplay": {
+   "https://ghsa.org.tw/esa/competition/regulation": {
+    "fingerprint": "12d44361068646f100b8c0011875d5c107f8d16f8fff458a0a73d811a008aa97",
+    "chars": 3326,
+    "facts": [
+     "0a735c9e58e43e7c",
+     "0ccb103d70e70a07",
+     "117d7135dc5e8ddf",
+     "22a487f03e5fdcc7",
+     "2948f74fe973bed2",
+     "3b19a80a7241f052",
+     "3f363d750caf8905",
+     "6976023b19baf934",
+     "718ba3a1174dd508",
+     "83826d5ee52b988d",
+     "85d5be2d23125440",
+     "91f54ba0a12bd44d",
+     "962028db08167e3f",
+     "a488674ef2176097",
+     "c03696ffdbc28802",
+     "c140c1402217224d",
+     "c6896da1be3ccbb3",
+     "dd111af206c828a7",
+     "e6755f1054c7ed00",
+     "e71a61c6dec0d55d",
+     "e9cb8960bb8ea3ff",
+     "ef6ccddd2ddc519a",
+     "f043504819b78171",
+     "f8918a1975546342",
+     "f9bf6bc933c0c394"
+    ],
+    "corrections": []
+   }
+  },
   "2027-fab-rising-stars": {
    "https://www.fabmall.com.tw/activity-detail/331/": {
     "fingerprint": "187f0a870e1d858f0355fbefa6f8f4b7597b285d9dfcf9ba4ba83609b432998d",
@@ -6236,8 +6225,8 @@
     "corrections": []
    },
    "https://www.ganjingworld.com/article/1ipm7ju60ok2brmeBhARSbVNC1lo1c": {
-    "fingerprint": "93214d74b8780da4e09c18ac40ba1a9bd36f7918d70ff4f9015b263a3c6d0791",
-    "chars": 6712,
+    "fingerprint": "8a2227b834b7ef14f9d15edc698e92b1e400907fd9af8583a00e3f5b0af8c1d3",
+    "chars": 6925,
     "facts": [
      "3622ab77e3609183",
      "3c5b590c978bd7c9",
@@ -6261,8 +6250,8 @@
     "corrections": []
    },
    "https://www.ganjingworld.com/s/3R4W9AypXb": {
-    "fingerprint": "689b205514c9ebdb9d7ae353bf57b9c00d89546d628b828572e409b9ac1abc9c",
-    "chars": 6682,
+    "fingerprint": "51050b65bc620789d46e58fbcb7ada25042a2e7a3b16696d87479301e555487e",
+    "chars": 6895,
     "facts": [
      "3622ab77e3609183",
      "3c5b590c978bd7c9",
@@ -6624,6 +6613,12 @@
     "chars": 7271,
     "facts": [],
     "corrections": []
+   },
+   "https://hannstarfoundation.org/greencreativeaward": {
+    "fingerprint": "6127adb9e567daefcebe94bf2e04323a568cc2dcb972968ca89e715ccb518488",
+    "chars": 1290,
+    "facts": [],
+    "corrections": []
    }
   },
   "2027-hakka-choir": {
@@ -6949,8 +6944,8 @@
     "corrections": []
    },
    "https://icook.tw/campaigns/mizkan": {
-    "fingerprint": "0942b795854bd8bb64e26ee0ad05cf88c87c9e134e0c51d29f84ee070324f5c0",
-    "chars": 5097,
+    "fingerprint": "852573f5e6a21a6ff3a57ca18567a11b2678f4d07c5f8a6ed0836142160c7290",
+    "chars": 5111,
     "facts": [
      "0395fc52fa828cf6",
      "0aade55a69acb9b5",
@@ -7176,6 +7171,27 @@
      "747b439bd36cff07",
      "a9769fca6c67b432",
      "fd243614bce626c3"
+    ],
+    "corrections": []
+   }
+  },
+  "2027-just-mind-map": {
+   "https://www.mlsh.mlc.edu.tw/ischool/news/attached/29123/%E7%AB%B6%E8%B3%BD%E8%BE%A6%E6%B3%95.pdf": {
+    "fingerprint": "30c3b5c35932b27cb8f09e661b7c42e57c1b587f8c184532d66afd51516676c6",
+    "chars": 1625,
+    "facts": [
+     "0d72525ac2de24e2",
+     "1981a6e46fdb1cc1",
+     "247b29c487963d9e",
+     "9a27993aa1dc878f",
+     "9a8385fee7856698",
+     "acc36d81cdb1bcc8",
+     "b6e7596f64b42379",
+     "bffb82581a5ba43c",
+     "df6005fb105d1fed",
+     "e3aba60670016115",
+     "e69e4389cf430698",
+     "ed92aec5b50c25fe"
     ],
     "corrections": []
    }
@@ -7721,8 +7737,8 @@
     "corrections": []
    },
    "https://brandstorm.loreal.com/en?utm_campaign=oa_brde_brandstorm-taiwan_campus-talk&utm_medium=qrcode&utm_source=campus": {
-    "fingerprint": "f93596573c630f932e63ef1bea9485c93df881ec20b727e72c9cc99de5f4ddba",
-    "chars": 1585,
+    "fingerprint": "6193d8a6d2db287933d1efc8bd6b8497fb9372be0b0c3a8535b67971fc0df87b",
+    "chars": 1686,
     "facts": [],
     "corrections": []
    }
@@ -9640,7 +9656,24 @@
    }
   },
   "2027-ntpc-ai-startup": {
-   "https://www.jhsh.ntpc.edu.tw/app/index.php?Action=downloadfile&file=WVhSMFlXTm9Mekl2Y0hSaFh6TXhNVGs0WHpNeU5URTROVGxmTmpjeE9UUXVjR1Jt&fname=0054ROB0RKWWTXHHIGXS30MORK30OKLKDGFGGCMKGG05DCTSZWUSYWA4LOLKB0OKNOTSFHYX2004LKLOIGNKTS24DGB0QLXWTX35XWTSSWMKCDUWUSGGWXPKYW00GDZXDGA0SW14VW30400014B0MO10UTRLQP21UWDCUSA4340045US4444YTJH4410DGGDKOJGPKICWSFGCGGCUTQLNOCCSWROPOB420PORPB0LO44LLZX24NONKMOST30FHHCWSJCDCNKIHRLSWTSFCB424DG1454FCTTZTTSTTXXB004TXWWVWDGGGHCOPB0GCGCHDA1MLMLSWB0POVWUSOOYWA0TWLKCDYXFGXWFC14TWMOA1A1USNOCCNPLPGDLO50YSB4PPDGDGOOTSA0A440XTXXLO04EGZWQOB410NPDGIC04HCMLFDXSQPPOROGHLLWSGGUWGHWWTS450124FGDHJG": {
+   "https://drive.google.com/file/d/1B56rio4UM6IGvlG9caitg4Z2Msn_nY-Z/view?usp=drive_link": {
+    "fingerprint": "3e689424b79f689263de0a09e53974655f1756d4acd45f76702190ddc4eb0160",
+    "chars": 599,
+    "facts": [
+     "032289280058d5fe",
+     "0e4dedd029bcbe6f",
+     "510bbdc2349f7620",
+     "54796fae5c2f731b",
+     "69d6d9a3b183509b",
+     "70d0c1b33626ba4b",
+     "99d67d8735a23f17",
+     "bd14ff771e846051",
+     "e65ff3b423e1c185",
+     "f13741f4e53768b3"
+    ],
+    "corrections": []
+   },
+   "https://drive.google.com/file/d/1SZlQq7ocL6shILQ_rfvuHNlnw5XWmTpd/view?usp=sharing": {
     "fingerprint": "01ee3b89e0f93e26415ddb6885c71486be6fcdb4c1e6b72b958ff3a75827c89a",
     "chars": 5759,
     "facts": [
@@ -9679,32 +9712,38 @@
     ],
     "corrections": []
    },
-   "https://www.jhsh.ntpc.edu.tw/app/index.php?Action=downloadfile&file=WVhSMFlXTm9Mekl2Y0hSaFh6TXhNVGszWHprd09ERTJPVFJmTmpjeE9UUXVjR1Jt&fname=0054ROB0RKWWTXHHIGXS30MORK30OKLKDGFGNO04LP25SWA5OKUSA0A434OKZWPKGCCC45ML44ZSFCXT34DGMOYSQOB0FHXWJDYTVSMLYSMKB4US14SSA0USGCLKCC2100LKUWJGRKB4USGCWSFGYW35IHXTIGTSA0B4YSUWDGGG10PKYWQOYT05JC10A0WSQO14KKKKOPA0FHMO4435JGFCYS30GHDG14GGIGGHYWXWFD15LOXWIG34MK30GDB1OPQKNO24UT51UTEGWSJCPPDGB01001OKPOWWID10FGB0MO30TWJC30XSIGICNKKK21XTMLVSYSB001A450OOXS50WWXWDDZX44LKUWXTVWPKCG00WXICWSMKNPGDTTDGUWQOCD0114TSLKECMKXWHDHH00POWWZWFC30LK25FGEGDCNPMLUXJGCCSSB4YWPOQODCKLUSNO40LP00WWZSTSMOZSMOKO35WSUWRLQLXXB5NLNL": {
-    "fingerprint": "3e689424b79f689263de0a09e53974655f1756d4acd45f76702190ddc4eb0160",
-    "chars": 599,
+   "https://sites.google.com/tssh.ntpc.edu.tw/tsshpracticum/%E5%89%B5%E6%A5%AD%E6%8C%91%E6%88%B0%E8%B3%BD/2027-ai-start-up": {
+    "fingerprint": "182476f3529cff57fd93257fd45f4bca50fcad77e90075440c01f6526225c382",
+    "chars": 418,
     "facts": [
-     "032289280058d5fe",
-     "0e4dedd029bcbe6f",
-     "510bbdc2349f7620",
-     "54796fae5c2f731b",
-     "69d6d9a3b183509b",
-     "70d0c1b33626ba4b",
-     "99d67d8735a23f17",
-     "bd14ff771e846051",
-     "e65ff3b423e1c185",
-     "f13741f4e53768b3"
+     "8f79943c3926dc1d"
     ],
     "corrections": []
-   },
-   "https://www.jhsh.ntpc.edu.tw/p/406-1000-21439,r51.php?Lang=zh-tw": {
-    "fingerprint": "19f0d8a01c20efae9d4fbcafd6a64a10fe319374e2d7f5e485b54997344be1a7",
-    "chars": 1742,
+   }
+  },
+  "2027-ntpc-documentary-award": {
+   "https://bhuntr.com/tw/competitions/9don4sczjsx0ksgut6": {
+    "fingerprint": "94e73ec3b1aa66d320d04e24a4c6eff9380ef34825977f13487f44009c9af05a",
+    "chars": 2181,
     "facts": [
-     "007b796ce0bd7a53",
-     "27f6926e4a042a73",
-     "51f9d65372420895",
-     "deab2c4cbb9e6cea",
-     "ff4b77907f4747bd"
+     "0d3715a0699a8e3c",
+     "21bd6f229c609ef7",
+     "39bd5f0b3e4e1343",
+     "45e37f5a19941ae7",
+     "785cec2e847a81fa",
+     "7f7725a7f1fc6b0b",
+     "9f5790dd4c39f149",
+     "bc2e2ce74249224d",
+     "c1d9ad3552c382e4",
+     "c5fd2f372e9fcfc4",
+     "c74f8c2cde1e0f90",
+     "c98f56ea05cc156f",
+     "caee9b7a52e1877a",
+     "d2ae0598ac82ea01",
+     "d6282f2d8fff6411",
+     "e8d1392cd43527b1",
+     "ec2945ab5fb9dd30",
+     "f488bce703a1f0f3"
     ],
     "corrections": []
    }
@@ -9857,6 +9896,50 @@
     "facts": [
      "091083a09e94c984",
      "0f1414f4b5f3bc17"
+    ],
+    "corrections": []
+   }
+  },
+  "2027-onesong-conducting": {
+   "https://competition.onesongorchestra.com/": {
+    "fingerprint": "921406bf7cedaffc118be3f1b4e39f81d172246cac4230bb4f57fe30255c707e",
+    "chars": 1503,
+    "facts": [],
+    "corrections": []
+   },
+   "https://competition.onesongorchestra.com/application?lang=zh-Hant": {
+    "fingerprint": "36897fa86356de37137331111184826103b26f2a1c1e05afea666fb1d052d78f",
+    "chars": 1262,
+    "facts": [
+     "040a5fa05a4dee3b",
+     "160ef4644533944f",
+     "2537394150e8695e",
+     "34ff80745924f6fb",
+     "366cdb93205e8846",
+     "4298669a85d70cd4",
+     "64c8af6d043309c5",
+     "8c2b013945054872",
+     "a7191a76408d4f1e",
+     "d283ecbe4438557c",
+     "d2ae0598ac82ea01",
+     "e885055a0f9a17a4",
+     "f243a858c40f4492"
+    ],
+    "corrections": []
+   },
+   "https://competition.onesongorchestra.com/competition/rules": {
+    "fingerprint": "11c6d2aae16c9da358ec9f0b7c35c61405a489637ad8356780ef37eb5c0578d0",
+    "chars": 20278,
+    "facts": [
+     "4897051a72ff32b7"
+    ],
+    "corrections": []
+   },
+   "https://competition.onesongorchestra.com/static/common/file/1.%202027%20OneSong%20International%20Music%20Competition%20—%20Conducting%20Competition%20Prospectus%20and%20Application%20Guidelines.pdf": {
+    "fingerprint": "c048baaa4a0b4f5937b322b5cf90de14f0023d48b23ee40898110f4ae856943d",
+    "chars": 22084,
+    "facts": [
+     "e26d512d7ab42292"
     ],
     "corrections": []
    }
@@ -10647,8 +10730,8 @@
   },
   "2027-stust-kamishibai": {
    "https://japan.stust.edu.tw/": {
-    "fingerprint": "ab8b445c72ffa37536549586a3f74ee0ca34b505330b8d68f4b0bfa6cf93ebd3",
-    "chars": 5063,
+    "fingerprint": "08d636187156341810d33c4f339b7a9d3af337b7c342c720b950708f3d6cd142",
+    "chars": 5069,
     "facts": [
      "23a6e1b8342f7035",
      "263b7eaea8488831",
@@ -10659,13 +10742,12 @@
      "56fe3a07c792ee3c",
      "6296c5338e72d17c",
      "652117c50f75981a",
-     "6a98726a74c3faf8",
      "79eda74cbb251bb3",
      "7f09cc43a7ef6221",
      "9258b12a613704b6",
      "ad2bafa692bbbd22",
      "ca25effa585a298a",
-     "cceda65f760cb464",
+     "cc1dee8f78825b92",
      "d7e37e13e153e441",
      "e0de6bad1a801bf9",
      "e1f3f344d46c3df6",
@@ -10736,6 +10818,15 @@
     "chars": 335,
     "facts": [
      "2e27e14089132e37"
+    ],
+    "corrections": []
+   },
+   "https://www.taivs.tp.edu.tw/static/webroot/G156956170803920/application/NN179394481399785.pdf": {
+    "fingerprint": "3dea583eda7d880dc9e3f9d8ae24e6d26370470547b37a169ab328806f6d6e01",
+    "chars": 720,
+    "facts": [
+     "5ec77a26aacef683",
+     "75d706dff1384310"
     ],
     "corrections": []
    }
@@ -11034,8 +11125,53 @@
     ],
     "corrections": []
    },
+   "https://www.ceramics.ntpc.gov.tw/files/file_pool/1/0Q351421756420408562/2027%E5%8D%93%E8%B6%8A%E8%B2%A2%E7%8D%BB%E7%8D%8E%E6%8E%A8%E8%96%A6%E8%A1%A8%28%E5%85%B13%E8%A1%A8%29.pdf": {
+    "fingerprint": "bcb7d7499777a8a2a792095b2c990db35dc1908a596d0a380070722d5b962145",
+    "chars": 1453,
+    "facts": [
+     "5c85ff5ebcf2f3a1",
+     "65193120adc0575b",
+     "ab1fca1da22a1a7e",
+     "af846bb944013531",
+     "bb65413eec8e1b50",
+     "d9e507a2143eb78a"
+    ],
+    "corrections": []
+   },
+   "https://www.ceramics.ntpc.gov.tw/files/file_pool/1/0Q351423458976122749/2027%E5%89%B5%E4%BD%9C%E7%8D%8E%E5%A0%B1%E5%90%8D%E8%A1%A8%28%E5%85%B13%E8%A1%A8%29.pdf": {
+    "fingerprint": "6bbc8378dd4bd5ef8cc6e01120213dec139897f14d028e47e959c08d9a83649a",
+    "chars": 1832,
+    "facts": [
+     "01233f03edbe371c",
+     "0fab17f7af85880b",
+     "2260ae0fe7264ed8",
+     "686c1d718243c74e",
+     "7454463fa9e867db",
+     "80a038cb01f09ebc",
+     "84d06a5fde9b8329",
+     "944c73ee809a3290",
+     "fcaf542aad93cb76"
+    ],
+    "corrections": []
+   },
+   "https://www.ceramics.ntpc.gov.tw/files/file_pool/1/0Q351423803248506263/2027%E5%AF%A6%E7%94%A8%E7%8D%8E%E5%A0%B1%E5%90%8D%E8%A1%A8%28%E5%85%B13%E8%A1%A8%29.pdf": {
+    "fingerprint": "ba94211355918d50b3a6e7cf8adbc94b4b930ff2c5a340d135d3d5a1531e697d",
+    "chars": 1832,
+    "facts": [
+     "01233f03edbe371c",
+     "0473705543dabad9",
+     "0fab17f7af85880b",
+     "2260ae0fe7264ed8",
+     "339f8b7bbdfb71b4",
+     "84d06a5fde9b8329",
+     "944c73ee809a3290",
+     "ae92bb2e36ba8a05",
+     "b99785dad58be7af"
+    ],
+    "corrections": []
+   },
    "https://www.ceramics.ntpc.gov.tw/xmdoc/cont?xsmsid=0J148497613881029302&sid=0Q335627811814528197": {
-    "fingerprint": "b92019448dba0c410b6d1d7e01e5c869ca48cc3ba2f3b3b0d92926fba51aa547",
+    "fingerprint": "f55d282b2fed76fe0c1062109ebb1b26ab705ab059d9dbb358772252437b4a1a",
     "chars": 10079,
     "facts": [
      "076f9fcc89d0de44",
@@ -11048,6 +11184,7 @@
      "2931f05b9b1c3b0d",
      "35fc2e38841f6e42",
      "3649de9ba55d1a8a",
+     "38b3b597fe76b89f",
      "3d027796b8438812",
      "3d0f0812bca3e72b",
      "4181617ba12a66d5",
@@ -11057,7 +11194,6 @@
      "4e3df439d558fcfc",
      "5dc7f5dd38c065ea",
      "6048e181b706712b",
-     "61195f0e321480d9",
      "616396d26744e15e",
      "6ac343fca5391e07",
      "6cd8d40bf6fff9a8",
@@ -11435,7 +11571,7 @@
   },
   "2027-taoyuan-xinsanmei-video": {
    "https://www.sssh.tyc.edu.tw/news/115%e5%b9%b4%e5%ba%a6%e5%bf%83%e4%b8%89%e7%be%8e%e5%85%b8%e7%af%84%e9%81%b4%e9%81%b8%e6%b4%bb%e5%8b%95%e5%af%a6%e6%96%bd%e8%a8%88%e7%95%ab/": {
-    "fingerprint": "7ec33fdcccfbe079a5101f9c418bb77595bdac0271c622a60c86dd635be0e9ba",
+    "fingerprint": "cb87e960bd3b5ee5d828b5c28eaac12d5108127c7370b2b82e5ba2de556ef2a6",
     "chars": 2820,
     "facts": [
      "0066b048f71cc969",
@@ -11790,9 +11926,27 @@
    }
   },
   "2027-tpcu-cool-entrepreneurship": {
+   "https://mba.tpcu.edu.tw/": {
+    "fingerprint": "3f0a7615106b4d393a274d16cf65132a1e36a366bef1d87142e32f5fc4cba7e3",
+    "chars": 1339,
+    "facts": [
+     "056ebd45af9b39ba",
+     "40c1519885a8cba2",
+     "490ac63d84eae16b",
+     "4f82fa1d0c69c64a",
+     "5ef2d8c8a905e881",
+     "7491dd33aafb5e7c",
+     "cd3af2c65bc838d0",
+     "cf8aaba35a9a1b8c",
+     "da51cd4e27172dbf",
+     "e90c73e27bd79b14",
+     "ec57fda92880798c"
+    ],
+    "corrections": []
+   },
    "https://www.jhsh.ntpc.edu.tw/p/406-1000-21570,r51.php?Lang=zh-tw": {
-    "fingerprint": "6e2f591d87a11b7fc38eb7fc755dc71936cb07aca40203df45220040e106b1f6",
-    "chars": 780,
+    "fingerprint": "dcd0dfc6e08427add3c8ab8678600caa463fedb5de58f3eb23ba9ec3e8ddbe1a",
+    "chars": 775,
     "facts": [
      "6317abb5e6a09ccf",
      "a0b04e930d5f5db8",
@@ -11992,8 +12146,8 @@
     "corrections": []
    },
    "https://www.tlsh.ylc.edu.tw/2026/08/18/66025/": {
-    "fingerprint": "53b877d55027ceb473e18b762e472fa3920ca5f124744164e3aee93ef4cc5e78",
-    "chars": 1311,
+    "fingerprint": "78e6832645e4616056e0715a97c3bdca08a28f75b942547a4e5cc95a6c4c7db5",
+    "chars": 1340,
     "facts": [
      "34f9b09ad6b71d9c",
      "5b4036cc5b8fca47",
@@ -12085,6 +12239,40 @@
     "corrections": []
    }
   },
+  "2027-tsmc-short-story-newcomer": {
+   "https://www.inksudu.com.tw/front/bin/ptlist.phtml?Category=471681": {
+    "fingerprint": "dcef4c14c15127983c2c083f03ed153760ac31f1dd4792a56596fac68e2e0f16",
+    "chars": 3599,
+    "facts": [
+     "10d044ba2bccf725",
+     "12206ad9171c1d0a",
+     "1ec26cbff6fb13d9",
+     "1f5249b4bd873809",
+     "2c8c66c1e92f7dfa",
+     "315035bf8f4b3f24",
+     "457428210d79815d",
+     "46dcc59bc7b4b0a3",
+     "509656cc7339445a",
+     "55227c26ed1a45b4",
+     "700870dd1eb04c4e",
+     "710c098e891c286c",
+     "91cafecbeceba956",
+     "91f05bd4d776ff61",
+     "928f3735b82502a8",
+     "983a31b238660156",
+     "9e8b67d61412f579",
+     "af3f668bf4909c61",
+     "b0c43b4d09b4e11e",
+     "bc28537cb28b7443",
+     "c1f5626cb3da0b21",
+     "c6cc3ac344ef15c9",
+     "ef2d8a124bf81037",
+     "f224b2de5b1661de",
+     "f6a138bdeece4e77"
+    ],
+    "corrections": []
+   }
+  },
   "2027-tw-geography-olympiad": {
    "https://drive.google.com/file/d/1Zy69ln1HHhcOH1ftN2hvLszeweQy4M53/view?usp=drive_link": {
     "fingerprint": "d99f6c96848012df54684551452a91d262515d4f8fb0a312b4d7256226ef37d5",
@@ -12134,7 +12322,7 @@
   },
   "2027-tyc-science-fair": {
    "https://science.tyc.edu.tw/": {
-    "fingerprint": "ca9cfe1776f3c3d5564484501154eb71f7479c19204853773f4eceb294eea81b",
+    "fingerprint": "778865ce3c7f2f9d9d6dd4af684f37a7605074819d88973d7352151ff53fadbc",
     "chars": 866,
     "facts": [
      "02e34fc6ff12ba70",
@@ -12143,13 +12331,43 @@
      "44fa34774310a3a1",
      "6e2c1227ad090db7",
      "7f2453e646303ad8",
-     "a6dd3f97304d02bc",
+     "aa378320ff892bb0",
      "b3d6e3bee3358011",
      "babc9af860c50a59",
      "daa356a68366f483",
      "dd9f7d1968f25d7a",
      "f08ef4e45ec263db",
      "f59817f0f3bb885a"
+    ],
+    "corrections": []
+   },
+   "https://www.sssh.tyc.edu.tw/news/%e8%bd%89%e7%9f%a5%ef%bc%9a%e6%aa%a2%e9%80%81%e6%a1%83%e5%9c%92%e5%b8%82%e3%80%8c%e7%ac%ac67%e5%b1%86%e4%b8%ad%e5%b0%8f%e5%ad%b8%e7%a7%91%e5%ad%b8%e5%b1%95%e8%a6%bd%e6%9c%83%e5%af%a6%e6%96%bd%e8%a8%88/": {
+    "fingerprint": "4119accb499a7321b5deddd27eff24a48eb90a8923f1432d08b64f29969d908e",
+    "chars": 2363,
+    "facts": [
+     "1121da964928edb2",
+     "11bfef1790cc4f06",
+     "26ce50a9c9ae1b0c",
+     "287b68a57b502676",
+     "43db3cb95c2941e2",
+     "56fe3a07c792ee3c",
+     "57cac9f860ba5974",
+     "6b86d244ac3f86ca",
+     "772ec56887c924a0",
+     "99152b4921026dd5",
+     "a787105c2efc24f8",
+     "b72cbcfbf26386f0",
+     "b87847266a8529b8",
+     "bf2fa8c8ab18f173",
+     "bfec5ce0fd2d1ffd",
+     "c3b799ddb7d0c664",
+     "c758e18d5adeb770",
+     "c780130d2fdc7da1",
+     "c9c37f3f041ea469",
+     "cee6bc9e5aa64c5b",
+     "e2fdea29fbbfd4f5",
+     "ee878260e683b5ff",
+     "f21a3611d157896c"
     ],
     "corrections": []
    },
@@ -12508,7 +12726,7 @@
     "corrections": []
    },
    "https://esports.pagamo.org/register/2026tzuchi_ep_worldcup_taiwan/information": {
-    "fingerprint": "94dc33b30cb4858b95aca4b2c5a5e556db0655dc1c7e07fb037b24afd3806cda",
+    "fingerprint": "f40b04bb1a19cac1ef484cbe30fb8c55c6bb0f47e521fcdfede95da1140c2d37",
     "chars": 502,
     "facts": [
      "2337eb564062dc4e",
@@ -12976,20 +13194,20 @@
     ],
     "corrections": []
    },
-   "https://www.ceramics.ntpc.gov.tw/files/file_pool/1/0Q310433702773778160/2027%E5%85%A8%E5%9C%8B%E5%85%92%E5%B0%91%E9%99%B6%E8%97%9D%E7%8D%8E%E5%80%8B%E4%BA%BA%E8%B3%87%E6%96%99%E5%A0%B1%E5%90%8D%E8%A1%A8.docx": {
-    "fingerprint": "cf05ff2706175c01078ed67fbae8c080d58d52ed418e304ea9f69292189b5cb0",
-    "chars": 898,
+   "https://www.ceramics.ntpc.gov.tw/files/file_pool/1/0Q310433702217647287/2027%E5%85%A8%E5%9C%8B%E5%85%92%E5%B0%91%E9%99%B6%E8%97%9D%E7%8D%8E%E5%80%8B%E4%BA%BA%E8%B3%87%E6%96%99%E5%A0%B1%E5%90%8D%E8%A1%A8.pdf": {
+    "fingerprint": "9c2f0e51239f1376631c56b0240d9b9a85d72d3c7e4a4ac50b8b30e9f73cfcfc",
+    "chars": 996,
     "facts": [
-     "0550770c359d44eb",
-     "05d0f6f46b5e572e",
-     "157e61c408a6bc5a",
      "239675d4575f843b",
      "3e53d141e8b205f5",
-     "4e48dcfdafe3ecee",
-     "86f646c8c862ce74",
+     "5e54b14e8350dee8",
+     "8153700e139720b8",
+     "858439822b7ff5e3",
+     "8849451ec63ec971",
+     "92072da30a0c8ca3",
      "92cf5781c563f9ee",
-     "aa8f86e744e9d8ca",
-     "e6342ceb1f75b1fc"
+     "a66398ecb4306b5f",
+     "fa72e7bc1a0f367d"
     ],
     "corrections": []
    },
@@ -13009,7 +13227,7 @@
     "corrections": []
    },
    "https://www.ceramics.ntpc.gov.tw/xmdoc/cont?xsmsid=0J148497613881029302&sid=0P315388029599408533": {
-    "fingerprint": "a9485f4f59aa111b62d768b40ff778ac7fd6fd33ec70ecd56f730650d2884e98",
+    "fingerprint": "a26ff9432521ea43121c287a4b746553c1f8381606f2e84e5583267e0541741a",
     "chars": 6690,
     "facts": [
      "0518613b48b7e537",
@@ -13022,12 +13240,12 @@
      "21e15a2cd3a5fb36",
      "23fd49f7102769c5",
      "362b59d42b5f87e6",
+     "38b3b597fe76b89f",
      "43bdb313a666e4f9",
      "579df8a796d93770",
      "58af3db16f205998",
      "59640e74bab31806",
      "5e8c37dc00678b26",
-     "61195f0e321480d9",
      "6134bc7402ac1af4",
      "6224bdeca4bc355d",
      "6465615a98ba8239",

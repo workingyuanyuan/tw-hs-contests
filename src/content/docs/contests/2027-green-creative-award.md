@@ -3,7 +3,7 @@ title: "第二屆綠影創作獎"
 description: "生態學校師生團隊或年滿 18 歲社會大眾，以「100種綠色生活的可能」為題創作永續短片。"
 appliesTo: "第二屆 這一屆"
 caveat: "高中職學生與大專生或社會人士同組評比。"
-lastVerified: 2026-12-21
+lastVerified: 2026-12-25
 kind: "contest"
 deadline: "2027-03-31"
 sources:

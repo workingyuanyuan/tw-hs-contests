@@ -3,7 +3,7 @@ title: "2027彰化詩歌節—小小詩想家新詩徵稿"
 description: "彰化縣國小至高中職學生以華語或臺語、客語創作主題不限的新詩投稿。"
 appliesTo: "2027 這一屆"
 caveat: "日期與時間都是臺灣時間。"
-lastVerified: 2026-12-24
+lastVerified: 2026-12-25
 kind: "contest"
 deadline: "2027-03-09"
 sources:
