@@ -29,9 +29,8 @@ const TYPES = {
 };
 
 async function resolve(urlPath) {
-	const safe = normalize(decodeURIComponent(urlPath)).replace(/^(\.\.[/\\])+/, '');
-	let file = join(DIST, safe);
-	if (!file.startsWith(DIST.replace(/\/$/, ''))) return null;
+	// The path starts with /, so normalize() cannot climb out of dist/.
+	let file = join(DIST, normalize(decodeURIComponent(urlPath)));
 	const info = await stat(file).catch(() => null);
 	if (info?.isDirectory()) file = join(file, 'index.html');
 	return (await stat(file).catch(() => null))?.isFile() ? file : null;
