@@ -55,7 +55,7 @@ pnpm daily finish   # apply the tasks that were done, write the pages; says whet
 pnpm publish-daily  # verify, commit and push the data and pages (deploys). RUN.md has the whole update
 pnpm upstream    # compare the documents of the watched contests with what their records were read from; changes nothing
 pnpm discover    # read the sources' list pages; record every announcement in data/discovered.json
-pnpm fetch <url> [<url> ...]   # cache the text and links of a document
+pnpm run fetch <url> [<url> ...]   # cache the text and links of a document (`pnpm fetch` is pnpm's own command)
 pnpm pages       # check the records, then write the pages and data files from them
 pnpm verify      # build the site, then run the acceptance checks. Run this before you call a change done.
 pnpm preview     # serve dist/ at http://127.0.0.1:4399/tw-hs-contests/ ; pass another port when 4399 is taken

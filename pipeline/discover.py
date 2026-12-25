@@ -44,7 +44,8 @@ A source is read page by page until one of these, which the run records as its s
          (sites repeat the last page past the end), or a page after the first answers 404
   max    max_pages read while the page still held new, recent announcements: status partial
   error  a page could not be read: status failed (partial when page 1 was read)
-Pages of one source are read one after another, at least a second apart.
+Pages of one source are read one after another, at least a second apart; sources on different hosts
+are read side by side, HOSTS_AT_ONCE at a time, and recorded in the order of data/sources.json.
 A source whose first page gives no announcement at all, or far fewer than the last run, is failed:
 the page or its markup changed, not the source's activity.
 
@@ -57,6 +58,7 @@ import json
 import re
 import sys
 import time
+from concurrent.futures import ThreadPoolExecutor
 from datetime import date, timedelta
 from pathlib import Path
 from urllib.parse import parse_qs, urlencode, urlparse
@@ -71,6 +73,7 @@ DISCOVERED = ROOT / "data/discovered.json"
 RUNS = ROOT / "data/runs"
 OLD_DAYS = 120
 MIN_TITLE = 6
+HOSTS_AT_ONCE = 8  # hosts read side by side; one host gets one request at a time
 PAUSE = 1.0  # seconds at least between two pages of one source
 ISCHOOL_ROWS = 100  # announcements asked for per page of an ischool board
 # A title with one of these is not a contest announcement. Only words that never name a contest:
@@ -283,6 +286,23 @@ def read_source(src, discovered, last_count):
     return entry, found
 
 
+def read_sources(sources, discovered, last):
+    """read_source of every source, in the order given. Each is compared with the announcements known
+    from it before this run."""
+    hosts = {}
+    for i, src in enumerate(sources):
+        known = {k: v for k, v in discovered.items() if src["id"] in v["sources"]}
+        hosts.setdefault(urlparse(src["url"]).hostname, []).append((i, src, known))
+
+    def one_host(batch):
+        return [(i, read_source(src, known, (last.get(src["id"]) or {}).get("first_page")))
+                for i, src, known in batch]
+
+    with ThreadPoolExecutor(HOSTS_AT_ONCE) as pool:
+        got = dict(pair for pairs in pool.map(one_host, hosts.values()) for pair in pairs)
+    return [got[i] for i in range(len(sources))]
+
+
 def record(discovered, src, items, today):
     new = 0
     for it in items:
@@ -317,9 +337,7 @@ def main():
             if last:
                 break
     ledger = {}
-    for src in sources:
-        known = {k: v for k, v in discovered.items() if src["id"] in v["sources"]}
-        entry, items = read_source(src, known, (last.get(src["id"]) or {}).get("first_page"))
+    for src, (entry, items) in zip(sources, read_sources(sources, discovered, last)):
         if args.dry_run:
             entry["new"] = sum(1 for it in items if same_url(it["url"]) not in discovered)
             print(f"{src['id']:<14} {entry['status']:<8} pages {entry['pages']:>2}  seen {entry['seen']:>3}  "
