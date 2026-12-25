@@ -172,9 +172,7 @@ export class PageCache {
 		if (this.on && existsSync(this.file)) {
 			try {
 				this.old = new Map(Object.entries(JSON.parse(readFileSync(this.file, 'utf8'))));
-			} catch {
-				this.old = new Map();
-			}
+			} catch {} // a damaged cache starts empty
 		}
 	}
 	has(key) {
