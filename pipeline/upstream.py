@@ -26,7 +26,7 @@ from pathlib import Path
 from urllib.parse import urlparse
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from fetch import FACT_WORDS, cached, fingerprint, meaningful_lines, read  # noqa: E402
+from fetch import FACT_WORDS, GONE, cached, fingerprint, meaningful_lines, read  # noqa: E402
 from validate import ROOT, TODAY, entry_deadline, normalize  # noqa: E402
 
 MANIFEST = ROOT / "upstream/manifest.json"
@@ -38,7 +38,6 @@ MAX_NOT_READ = 1 / 3  # more documents than this not read: the comparison was no
 COLLAPSE = 0.3  # a text shorter than this share of the baseline, with none of its quotes, was not read
 # The text of a link that announces a change to the rules.
 CORRECTION = re.compile(r"更正|修正|勘誤|延期|延長|展延|補充|異動|取消|停辦")
-GONE = re.compile(r"\bHTTP (404|410)\b")
 # Lines that the report shows but that do not count as differences in the daily run.
 REPORT_ONLY = {"not in the manifest", "not read for a week"}
 
