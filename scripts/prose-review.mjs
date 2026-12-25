@@ -51,8 +51,7 @@ const size = (text) => (text.match(/[぀-ヿ㐀-鿿가-힯]|[\p{L}\p{N}]+/gu) ||
 
 /** The pages of the built site, from dist/index.json: path below the base, language and contract fields. */
 export function sitePages(dist = DIST) {
-	const entries = JSON.parse(readFileSync(join(dist, 'index.json'), 'utf8'));
-	const list = Array.isArray(entries) ? entries : entries.pages;
+	const list = JSON.parse(readFileSync(join(dist, 'index.json'), 'utf8')).pages;
 	const base = list.map((e) => new URL(e.url).pathname).filter((p) => p.endsWith('/')).sort((a, b) => a.length - b.length)[0];
 	return list.map((e) => ({ ...e, path: new URL(e.url).pathname.slice(base.length), base }));
 }
