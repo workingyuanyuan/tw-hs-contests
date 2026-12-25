@@ -2,9 +2,10 @@
 title: "115學年度全國學生舞蹈比賽"
 description: "學生參賽團隊在比賽現場演出舞蹈作品，評定成績。"
 appliesTo: "115 學年度 這一屆"
-caveat: "日期與時間都是臺灣時間。"
+caveat: "報名已於 2026-12-03 截止。"
 lastVerified: 2026-12-25
 kind: "contest"
+deadline: "2026-12-03"
 sources:
   - title: "官方頁面"
     url: "http://studentdance.perdc.ntnu.edu.tw/"
@@ -18,6 +19,7 @@ sources:
 
 | 項目 | 內容 |
 | --- | --- |
+| 報名截止 | 2026-12-03 |
 | 地區 | 全國 |
 | 主辦 | 國立臺灣師範大學體育室 |
 | 類別 | [表演藝術](/subjects/performing-arts/) |

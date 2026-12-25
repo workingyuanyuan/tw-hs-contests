@@ -25,7 +25,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import candidates as cq  # noqa: E402
 from discover import SOURCES  # noqa: E402
 from extract import PIPELINE, TASKS, bigrams  # noqa: E402
-from validate import ROOT, entry_deadline  # noqa: E402
+from validate import ROOT, contest_state  # noqa: E402
 
 TODAY = cq.TODAY
 BATCH = 150
@@ -56,8 +56,7 @@ def match_known(discovered, queue) -> int:
 
 
 def open_record(rec) -> bool:
-    due = entry_deadline(rec)
-    return not due or due[0] >= TODAY
+    return contest_state(rec).name == "open"
 
 
 def known_contests(queue) -> list:

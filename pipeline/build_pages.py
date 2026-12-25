@@ -7,7 +7,7 @@ Writes, replacing what was there:
   src/content/docs/contests/<id>.md      one page per contest edition
   src/content/docs/deadlines/<yyyy-mm>.md   open contests by deadline month
   src/content/docs/subjects/<slug>.md       open contests by subject
-  src/content/docs/archive/<yyyy-mm>.md     closed contests (the contest pages keep their address)
+  src/content/docs/archive/<yyyy-mm>.md     closed and cancelled contests (the contest pages keep their address)
   public/data/contests.json, public/data/contests/<id>.json
   data/moved.json                        old addresses of pages that now live elsewhere
 
@@ -22,8 +22,9 @@ A record whose key facts are not checked gets no page: it is in contests.json on
 Pages show the contest: what to do, the deadline, who may enter, prizes, timeline, and a fee
 only when one is charged. Attendance, AI rules and the quotes stay in the data files, which
 the private daily report reads; they are not the catalogue's business.
-A contest is open while a new entrant can still register (validate.entry_deadline); after
-that it moves to the archive.
+A contest is open, closed or cancelled as validate.contest_state says: open while a new entrant can
+still register; after that, or once cancelled, it moves to the archive, under the month of its deadline.
+A contest with a page always has a deadline (KEY_FACTS).
 There are no hand-written pages.
 """
 import json
@@ -37,8 +38,7 @@ from pathlib import Path
 from urllib.parse import urlparse
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from validate import ROOT, Cache, check, passed  # noqa: E402
-from validate import entry_deadline as deadline  # noqa: E402
+from validate import ROOT, Cache, check, contest_state  # noqa: E402
 import candidates as cq  # noqa: E402
 
 SITE = os.environ.get("SITE_URL", "https://yuanaruru.com/tw-hs-contests").rstrip("/")
@@ -80,21 +80,20 @@ def frontmatter(fields: dict, sources: list) -> str:
             lines.append(f"{key}:")
             lines += [f"  {k}: {ystr(v)}" for k, v in value.items()]
         else:
-            lines.append(f"{key}: {value if key == 'lastVerified' else ystr(value)}")
+            lines.append(f"{key}: {value if key == 'lastVerified' else json.dumps(value) if value is True else ystr(value)}")
     lines.append("sources:")
     for s in sources:
         lines += [f"  - title: {ystr(s['title'])}", f"    url: {ystr(s['url'])}"]
     return "\n".join(lines + ["---", ""])
 
 
-def is_open(rec) -> bool:
-    d = deadline(rec)
-    return d is None or not passed(d)
+def deadline(rec):
+    """The last day a new entrant can join, as (date, time)."""
+    return contest_state(rec).deadline
 
 
 def deadline_text(rec) -> str:
-    d = deadline(rec)
-    return "" if not d else f"{d[0]} {d[1]}".strip()
+    return " ".join(deadline(rec)).strip()
 
 
 
@@ -158,7 +157,10 @@ def mixed_with(levels) -> str:
 def caveat(rec) -> str:
     """The one qualifier a reader most likely misses, as a sentence that stands alone."""
     e, f = rec["eligibility"], rec["fee"]
-    if not is_open(rec):
+    state = contest_state(rec).name
+    if state == "cancelled":
+        main = "這一屆已停辦。"
+    elif state == "closed":
         main = f"報名已於 {deadline_text(rec)} 截止。"
     elif e["nomination"] == "school":
         main = "須由學校推薦或薦送，學生不能自行報名。"
@@ -241,8 +243,10 @@ def contest_page(rec, linked_subjects=frozenset(SUBJECT_SLUGS), shared=frozenset
         parts.append(teacher)
     # The row gives the date only: a built page does not change when the deadline passes (../AGENTS.md,
     # Research and provenance). The caveat names the deadline of a contest closed at build time.
+    # A cancelled contest takes no entries: the first row says so in place of the deadline.
+    cancelled = contest_state(rec).name == "cancelled"
     rows = [
-        ("報名截止", deadline_text(rec)),
+        ("辦理情形", "已停辦") if cancelled else ("報名截止", deadline_text(rec)),
         ("參賽對象", who),
         ("地區", "、".join(e["regions"])),
         ("報名方式", "須由學校推薦或薦送" if e["nomination"] == "school" else ""),
@@ -280,31 +284,42 @@ def contest_page(rec, linked_subjects=frozenset(SUBJECT_SLUGS), shared=frozenset
         "lastVerified": rec["verification"]["last_verified"] or rec["updated"],
         "kind": "contest",
     }
-    if deadline(rec):
+    if cancelled:
+        fields["cancelled"] = True  # the announcement text for class groups (src/components/Footer.astro)
+    else:
         fields["deadline"] = deadline(rec)[0]
     return frontmatter(fields, contest_sources(rec)) + "\n" + "\n".join(body) + "\n"
 
 
 def contest_table(items, short=False) -> list:
-    """Rows sorted by deadline; contests without a known deadline come last. A full list has three
+    """Rows sorted by deadline; a cancelled contest shows 已停辦 in its place. A full list has three
     columns (deadline, contest with its summary, who may enter): the only tables of three columns,
     which the skin (src/styles/site.css) styles by that. A short list (home page) has two."""
     rows = ["| 截止日 | 比賽 |", "| --- | --- |"] if short else ["| 截止日 | 比賽 | 參賽對象 |", "| --- | --- | --- |"]
-    for rec in sorted(items, key=lambda r: (deadline(r) or ("9999", ""), r["id"])):
+    for rec in sorted(items, key=lambda r: (deadline(r), r["id"])):
         link = f"[{cell(rec['title'])}](/contests/{rec['id']}/)"
         if short:
             rows.append(f"| {deadline_text(rec)} | {link} |")
         else:
-            rows.append(f"| {deadline_text(rec)} | {link} {cell(rec['summary'])} | {cell(levels_text(rec['eligibility']['levels']))} |")
+            due = "已停辦" if contest_state(rec).name == "cancelled" else deadline_text(rec)
+            rows.append(f"| {due} | {link} {cell(rec['summary'])} | {cell(levels_text(rec['eligibility']['levels']))} |")
     return rows
 
 
 def first_last(items, which: str) -> str:
     """The answer line of an index page: how many, and the earliest or latest deadline."""
-    dates = sorted(deadline_text(r) for r in items if deadline(r))
-    if not dates:
-        return f"{len(items)} 則，截止日未定。"
+    dates = sorted(deadline_text(r) for r in items)
     return f"{len(items)} 則，{which}在 {dates[0] if which == '最早' else dates[-1]} 截止。"
+
+
+def archive_answer(name: str, items) -> str:
+    """The answer line of an archive month, `name`. A contest called off before its deadline is not 「已截止」."""
+    closed = [r for r in items if contest_state(r).name == "closed"]
+    off = len(items) - len(closed)
+    if not closed:
+        return f"原訂 {name}截止的比賽 {off} 則已停辦。"
+    text = f"{name}已截止的比賽 " + first_last(closed, "最晚")
+    return f"{text.removesuffix('。')}；另有 {off} 則已停辦。" if off else text
 
 
 def last_checked(items) -> str:
@@ -319,25 +334,24 @@ def index_page(title, label, description, applies, items, caveat_text=INDEX_CAVE
 
 
 def home_page(records, months, subjects, archive) -> str:
-    live = [r for r in records if is_open(r)]
+    live = [r for r in records if contest_state(r).name == "open"]
     soon_end = (datetime.fromisoformat(TODAY) + timedelta(days=SOON_DAYS)).date().isoformat()
-    soon = [r for r in live if deadline(r) and deadline(r)[0] <= soon_end]
+    soon = [r for r in live if deadline(r)[0] <= soon_end]
+    # Days without an update keep this page as it is, so it gives dates, never 「現在」 or 「14 天內」
     fields = {
         "title": "高中職競賽目錄",
-        "description": f"臺灣高中職學生現在可以報名的比賽 {len(live)} 則，{len(soon)} 則在 {SOON_DAYS} 天內截止。",
+        "description": f"截至 {TODAY}，臺灣高中職學生可以報名的比賽有 {len(live)} 則，其中 {len(soon)} 則在 {soon_end} 以前截止。",
         "appliesTo": f"資料更新至 {last_checked(records)}",
         "caveat": "日期皆為臺灣時間 (UTC+8)；截止日是新參賽者報名的最後一天。",
         "lastVerified": last_checked(records),
         "kind": "page",
     }
-    body = [f"## 即將截止（{SOON_DAYS} 天內）", ""]
+    body = [f"## {TODAY} 至 {soon_end} 截止", ""]
     # The home lists are short (date and name): the home page must reach every other page within the
     # first 5,000 characters an agent's fetch returns (scripts/check-dist.mjs). Columns go before pages.
     body += contest_table(soon[:HOME_ROWS], short=True) if soon else [f"{soon_end} 之前沒有截止的比賽。"]
     body += ["", "## 截止月份", ""]
-    body += [f"- [{m[:4]} 年 {int(m[5:])} 月](/deadlines/{m}/)：{len(items)} 則" for m, items in sorted(months.items()) if m != "undated"]
-    if "undated" in months:
-        body.append(f"- [截止日未定](/deadlines/undated/)：{len(months['undated'])} 則")
+    body += [f"- [{m[:4]} 年 {int(m[5:])} 月](/deadlines/{m}/)：{len(items)} 則" for m, items in sorted(months.items())]
     body += ["", "## 類別", ""]
     body += [f"- [{name}](/subjects/{SUBJECT_SLUGS[name]}/)：{len(items)} 則" for name, items in subjects.items()]
     if archive:
@@ -479,11 +493,11 @@ def main():
             write(DATA_OUT / "contests" / f"{rec['id']}.json", json.dumps(out, ensure_ascii=False, indent=2) + "\n")
             continue
         paged.append(rec)
-        d = deadline(rec)
-        if not is_open(rec):
+        state, d = contest_state(rec)
+        if state != "open":
             archive.setdefault(d[0][:7], []).append(rec)
         else:
-            months.setdefault(d[0][:7] if d else "undated", []).append(rec)
+            months.setdefault(d[0][:7], []).append(rec)
             for c in rec["categories"]:
                 subjects.setdefault(c, []).append(rec)
         out = {**rec, "level": level, "url": f"{SITE}/contests/{rec['id']}/", "markdown": f"{SITE}/contests/{rec['id']}.md"}
@@ -495,18 +509,14 @@ def main():
         write(DOCS / "contests" / f"{rec['id']}.md", contest_page(rec, set(subjects), shared))
 
     for m, items in months.items():
-        if m == "undated":
-            page = index_page("截止日未定的比賽", "截止日未定", f"截止日未定的比賽 {len(items)} 則，主辦單位尚未公布截止日。",
-                              f"資料更新至 {last_checked(items)}", items)
-        else:
-            name = f"{m[:4]} 年 {int(m[5:])} 月"
-            page = index_page(f"{name}截止的比賽", name, f"{name}截止的比賽 " + first_last(items, "最早"),
-                              f"資料更新至 {last_checked(items)}", items)
-        write(DOCS / "deadlines" / f"{m}.md", page)
+        name = f"{m[:4]} 年 {int(m[5:])} 月"
+        write(DOCS / "deadlines" / f"{m}.md",
+              index_page(f"{name}截止的比賽", name, f"{name}截止的比賽 " + first_last(items, "最早"),
+                         f"資料更新至 {last_checked(items)}", items))
     for m, items in archive.items():
         name = f"{m[:4]} 年 {int(m[5:])} 月"
         write(DOCS / "archive" / f"{m}.md",
-              index_page(f"{name}截止的比賽（封存）", f"{name}截止", f"{name}已截止的比賽 " + first_last(items, "最晚"),
+              index_page(f"{name}截止的比賽（封存）", f"{name}截止", archive_answer(name, items),
                          f"資料更新至 {last_checked(items)}", items, ARCHIVE_CAVEAT))
     for name, items in subjects.items():
         write(DOCS / "subjects" / f"{SUBJECT_SLUGS[name]}.md",

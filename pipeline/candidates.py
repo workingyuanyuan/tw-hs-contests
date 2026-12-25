@@ -61,14 +61,13 @@ def expire(queue):
 
 def link_records(queue):
     """Mark candidates whose links already belong to an open record. A candidate that reads a record
-    again (`record` set by the daily re-check) is left as it is. A closed record is not matched: its
+    again (`record` set by the daily re-check) is left as it is. A closed or cancelled record is not matched: its
     organizer may reuse the page for the next edition, which is read as a record of its own."""
-    from validate import entry_deadline, passed  # noqa: PLC0415  (needs jsonschema, which the pipeline has)
+    from validate import contest_state  # noqa: PLC0415  (needs jsonschema, which the pipeline has)
 
     for path in sorted((ROOT / "data/contests").glob("*.json")):
         rec = json.loads(path.read_text(encoding="utf-8"))
-        due = entry_deadline(rec)
-        if due and passed(due):
+        if contest_state(rec).name != "open":
             continue
         urls = {same_url(u) for u in record_urls(rec)}
         for c in queue:

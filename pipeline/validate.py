@@ -17,6 +17,7 @@ import sys
 import os
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
+from typing import NamedTuple
 
 from jsonschema import Draft202012Validator
 
@@ -69,6 +70,11 @@ def one_school(label: str) -> bool:
     return bool(ONE_SCHOOL.search(label)) and not EVERY_SCHOOL.search(label)
 
 
+def organizers_deadline(d) -> bool:
+    """Whether an entry of `dates` is a registration or submission deadline that the organizer sets, with its date."""
+    return d["kind"] in DEADLINES and bool(d["date"]) and not one_school(d["label"])
+
+
 def for_senior_high(label: str) -> bool:
     return not OTHER_LEVELS.search(label) or bool(SENIOR_HIGH.search(label))
 
@@ -85,25 +91,38 @@ def straight_to_final(rec) -> bool:
 
 
 def entry_deadline(rec, today: str = TODAY, now: str = NOW):
-    """The deadline a new entrant must meet, as (date, time or ""); None when the documents give none.
+    """The deadline a new entrant must meet, as (date, time or ""); None when the documents give no deadline
+    of the organizer's. contest_state says whether the contest is still open.
 
     Deadlines for entrants already through a round (LATER_ROUND, but for SCHOOL_ROUND_END) and one
     school's own deadline (ONE_SCHOOL) do not count; the registration for a final that senior high enters
     directly does (straight_to_final). Registration deadlines count; without any,
     submission deadlines do; deadlines of a division of other levels only (OTHER_LEVELS) count after
-    both. Of those, the first not yet passed at
+    both. When the labels leave out every deadline (「決賽網路報名截止」 as the only one, its first round held in
+    each county; 「收件截止（完成作品補件）」), the organizer's deadlines count all the same, those for entrants
+    already through a round (QUALIFIED) last: a deadline is never unknown because of its label. While the
+    documents name a new entrant's deadline without its date (「初賽報名截止：另行公布」), a later round's date that
+    is still to come does not stand in for it. Of those found, the first not yet passed at
     `today` `now` (a deadline without a time lasts the whole day; a contest in stages or batches is
     open while one stage is), else the last one: then the contest is closed. Pages, archive,
     re-check and the comparison of two readings use this date."""
     direct = straight_to_final(rec)
 
-    def dated(kind, senior_high):
-        return sorted((d["date"], d["time"] or "") for d in rec["dates"]
-                      if d["kind"] == kind and d["date"]
-                      and (counts(d["label"]) or direct and kind == "registration_deadline" and final_entry(d["label"]))
-                      and for_senior_high(d["label"]) == senior_high)
-    found = (dated("registration_deadline", True) or dated("submission_deadline", True)
-             or dated("registration_deadline", False) or dated("submission_deadline", False))
+    def dated(binds):
+        for senior_high in (True, False):
+            for kind in ("registration_deadline", "submission_deadline"):
+                if found := sorted((d["date"], d["time"] or "") for d in rec["dates"]
+                                   if d["kind"] == kind and organizers_deadline(d) and binds(d)
+                                   and for_senior_high(d["label"]) == senior_high):
+                    return found
+        return []
+    found = dated(lambda d: counts(d["label"])
+                  or direct and d["kind"] == "registration_deadline" and final_entry(d["label"]))
+    if not found:
+        found = dated(lambda d: not QUALIFIED.search(d["label"])) or dated(lambda d: True)
+        undecided = any(d["kind"] in DEADLINES and not d["date"] and counts(d["label"]) for d in rec["dates"])
+        if undecided and found and not passed(found[-1], today, now):
+            return None
     if not found:
         return None
     return next((d for d in found if not passed(d, today, now)), found[-1])
@@ -113,6 +132,24 @@ def passed(deadline, today: str = TODAY, now: str = NOW) -> bool:
     """True when a (date, time or "") deadline is over at `today` `now`, Taiwan time."""
     day, time = deadline
     return day < today or (day == today and bool(time) and bool(now) and time < now)
+
+
+class State(NamedTuple):
+    """`name`: "open", "closed" or "cancelled". `deadline`: entry_deadline, kept in every state; None only
+    for a record whose documents give no deadline of the organizer's, which gets no page (KEY_FACTS) and
+    counts as open, so that it is still watched and read again."""
+    name: str
+    deadline: tuple | None
+
+
+def contest_state(rec, today: str = TODAY, now: str = NOW) -> State:
+    """Whether a contest is open, closed or cancelled at `today` `now`, Taiwan time. The only place that
+    decides it: the pages, triage, the queue and the re-check ask here."""
+    due = entry_deadline(rec, today, now)
+    if rec.get("cancelled"):
+        return State("cancelled", due)
+    return State("closed" if due and passed(due, today, now) else "open", due)
+
 
 # Look-alikes some PDFs carry in place of ideographs: CJK compatibility ideographs (「年」 for 「年」),
 # Kangxi radicals and CJK radical supplements (「⽣」 for 「生」)
@@ -347,9 +384,9 @@ def check(path: Path, cache: Cache):
         if d["kind"] in DEADLINES and one_school(d["label"]):
             warnings.append(f"{name}: one school's own deadline for its students is kind 'other'; "
                             "registration and submission deadlines are the organizer's")
-        elif ok and d["kind"] in DEADLINES and d["date"]:
+        elif ok and organizers_deadline(d):
             deadline_ok = True
-    supported["deadline"] = deadline_ok
+    supported["deadline"] = deadline_ok and entry_deadline(rec) is not None
 
     urls = [rec["links"]["official"], rec["links"]["registration"]]
     urls += [l["url"] for l in rec["links"]["rules"]] + [f["url"] for f in rec["found_via"]]
