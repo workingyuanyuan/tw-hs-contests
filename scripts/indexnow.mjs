@@ -5,7 +5,7 @@
 // (`/indexnow.json`, written here into dist/), or the page is new. One request to the live site:
 // fetching every live twin takes a minute or more per thousand pages, and with about 9,500 gets
 // HTTP 429 from GitHub Pages. The twin is built from the content only, so a change to the skin
-// submits nothing. Before the live site has the file, each twin is compared with the live one.
+// submits nothing.
 //
 // The deploy replaces the live hashes, so a change that is not submitted now is never seen again:
 // when the comparison fails, every page counts as changed; and with INDEXNOW_STATE set (the deploy
@@ -47,19 +47,6 @@ const hashes = Object.fromEntries(
 	})
 );
 writeFileSync(join(DIST, 'indexnow.json'), JSON.stringify(hashes) + '\n');
-/** The live twin, or null when there is none (404, a new page); tried twice. */
-async function liveTwin(url) {
-	for (let attempt = 0; ; attempt++) {
-		try {
-			const res = await fetch(url, { signal: AbortSignal.timeout(15000) });
-			if (res.ok) return await res.text();
-			if (res.status === 404) return null;
-			throw new Error(`${url} returned ${res.status}`);
-		} catch (e) {
-			if (attempt) throw e;
-		}
-	}
-}
 
 let changed;
 try {
@@ -67,14 +54,6 @@ try {
 	if (res.ok) {
 		const live = await res.json();
 		changed = locs.filter((loc) => live[loc] !== hashes[loc]);
-	} else if (res.status === 404) {
-		// The live site has no hashes yet: the first deploy with this file compares the twins themselves.
-		changed = [];
-		for (const loc of locs) {
-			const twin = twinUrl(loc);
-			const local = readFileSync(join(DIST, twin.slice(SITE.length + 1)), 'utf8');
-			if ((await liveTwin(twin)) !== local) changed.push(loc);
-		}
 	} else throw new Error(`${SITE}/indexnow.json returned ${res.status}`);
 } catch (e) {
 	console.error(`indexnow: the comparison failed (${e.message}); every page counts as changed`);
