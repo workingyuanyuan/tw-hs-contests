@@ -38,8 +38,6 @@
 	--sl-color-accent-low: #f6e3df;
 	--sl-color-accent: #b3261e;
 	--sl-color-accent-high: #8c1d17;
-	--sl-color-bg-nav: var(--sl-color-black);
-	--sl-color-bg-sidebar: var(--sl-color-black);
 }
 
 /* Header: the name of the site in serif over a double rule. */
