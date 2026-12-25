@@ -25,7 +25,7 @@
 // Header and page text: the header links the first page of each sidebar group (deadlines,
 //     subjects, archive) in order; the page notes link the Markdown twin, llms.txt and
 //     index.json; no text in <main> is about the site or the page; every footnote links a listed source (scripts/check-page-text.mjs).
-// Being found: title, description, canonical, hreflang and sitemap (scripts/check-found.mjs).
+// Being found: title, description, canonical and sitemap (scripts/check-found.mjs).
 //
 // Speed (scripts/check-pool.mjs): the checks that parse a page's HTML run in worker threads, and
 // their result is kept under a hash of the page's files, its frontmatter and these scripts, so an

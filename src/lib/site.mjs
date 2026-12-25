@@ -37,13 +37,6 @@ export function bareId(id) {
 	return id === dir ? 'index' : id.slice(dir.length + 1);
 }
 
-/** Entry id of the same page in another locale. */
-export function idInLocale(id, locale) {
-	const bare = bareId(id);
-	if (!locale.dir) return bare;
-	return bare === 'index' ? locale.dir : `${locale.dir}/${bare}`;
-}
-
 /** Site path of the HTML page for an entry id. */
 export function htmlPath(id) {
 	return id === 'index' ? '/' : `/${id}/`;
