@@ -37,7 +37,8 @@ from pathlib import Path
 from urllib.parse import urlparse
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from validate import ROOT, Cache, check, entry_deadline, passed  # noqa: E402
+from validate import ROOT, Cache, check, passed  # noqa: E402
+from validate import entry_deadline as deadline  # noqa: E402
 import candidates as cq  # noqa: E402
 
 SITE = os.environ.get("SITE_URL", "https://yuanaruru.com/tw-hs-contests").rstrip("/")
@@ -84,11 +85,6 @@ def frontmatter(fields: dict, sources: list) -> str:
     for s in sources:
         lines += [f"  - title: {ystr(s['title'])}", f"    url: {ystr(s['url'])}"]
     return "\n".join(lines + ["---", ""])
-
-
-def deadline(rec):
-    """The last day a new entrant can join, as (date, time); None when unknown."""
-    return entry_deadline(rec)
 
 
 def is_open(rec) -> bool:
