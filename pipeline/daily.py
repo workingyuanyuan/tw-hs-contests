@@ -311,9 +311,7 @@ def finish(_args):
         t["applied"] = line
         cq.save(queue)
         discover.save_json(discover.DISCOVERED, discovered)
-        tmp = TODO_JSON.with_suffix(".tmp")
-        tmp.write_text(json.dumps(todo, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-        tmp.replace(TODO_JSON)
+        discover.save_json(TODO_JSON, todo)
     try:
         merged = extract.merge_duplicates(queue)
     except Exception as e:  # noqa: BLE001  a record that cannot be compared must not stop the round
