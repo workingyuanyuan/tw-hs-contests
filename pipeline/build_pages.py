@@ -72,12 +72,6 @@ def cell(text) -> str:
     return str(text).replace("|", "\\|").replace("\n", " ")
 
 
-def quote_md(text: str) -> str:
-    for ch in "\\*_`<":
-        text = text.replace(ch, "\\" + ch)
-    return "> " + " ".join(text.split())
-
-
 def frontmatter(fields: dict, sources: list) -> str:
     lines = ["---"]
     for key, value in fields.items():
