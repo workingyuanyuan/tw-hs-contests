@@ -24,7 +24,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import candidates as cq  # noqa: E402
 from extract import bigrams  # noqa: E402
-from validate import ROOT, entry_deadline  # noqa: E402
+from validate import ROOT, contest_state  # noqa: E402
 
 TASKS = ROOT / "work/tasks"
 PIPELINE = ROOT / "pipeline"
@@ -69,8 +69,7 @@ def match_known(discovered, queue) -> int:
 
 
 def open_record(rec) -> bool:
-    due = entry_deadline(rec)
-    return not due or due[0] >= TODAY
+    return contest_state(rec).name == "open"
 
 
 def known_contests(queue) -> list:

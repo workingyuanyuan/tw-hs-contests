@@ -16,6 +16,8 @@ const contract = z.object({
 	kind: z.enum(['contest', 'index', 'page']).default('page'),
 	/** Registration or submission deadline of a contest page, YYYY-MM-DD. */
 	deadline: z.string().regex(/^\d{4}-\d{2}-\d{2}$/).optional(),
+	/** The organizer called this edition off; the page then has no `deadline`. */
+	cancelled: z.boolean().optional(),
 	sources: z.array(z.object({ title: z.string(), url: z.string().url() })).min(1),
 });
 

@@ -27,7 +27,7 @@ from urllib.parse import urlparse
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from fetch import FACT_WORDS, cached, fingerprint, meaningful_lines, read  # noqa: E402
-from validate import ROOT, TODAY, entry_deadline, normalize  # noqa: E402
+from validate import ROOT, TODAY, contest_state, entry_deadline, normalize  # noqa: E402
 
 MANIFEST = ROOT / "upstream/manifest.json"
 CONTESTS = ROOT / "data/contests"
@@ -245,7 +245,7 @@ def main():
         print(f"{kind}: {rid}: {detail}")
     for kind, rid, detail in notes:
         print(f"note: {kind}: {rid}: {detail}")
-    closed = sum(1 for _, rec in records if (d := entry_deadline(rec)) and d[0] < TODAY)
+    closed = sum(1 for _, rec in records if contest_state(rec).name == "closed")
     print(f"{len(records)} contests watched ({closed} closed within {GRACE_DAYS} days), {len(urls)} documents, "
           f"{len(urls) - len(unread)} read; {len(diffs)} differences, {len(notes)} notes.")
 
