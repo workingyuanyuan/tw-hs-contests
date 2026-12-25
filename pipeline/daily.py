@@ -128,12 +128,7 @@ def recheck():
             continue  # another candidate reads it again already, and sees the change: one reading per round
         # every document of the record, the links that announce the change first, so that the readers see them
         urls = extract.reading_urls(rec, first=r["targets"], keep=(cand or {}).get("urls") or ())
-        if not cand:
-            cand = {"key": cq.next_key(queue), "title": rec["title"], "deadline": None, "urls": urls,
-                    "seen_in": "recheck", "first_seen": rec["first_seen"], "last_seen": TODAY, "attempts": 0}
-            queue.append(cand)
-        cand.pop("joined", None)  # it reads the record's own documents now
-        cand.update(status="new", record=rec["id"], attempts=0, change=change, urls=urls, note=REASONS[diffs[0][0]])
+        extract.queue_reading(queue, rec, "recheck", urls, REASONS[diffs[0][0]], change=change)
     cq.save(queue)
     up.save_baselines(renewed, keep={rec["id"] for _, rec in records})
     return result
@@ -156,12 +151,7 @@ def set_aside_failing(queue):
             continue
         cand = extract.reading_candidate(queue, rec["id"])
         urls = extract.reading_urls(rec, keep=(cand or {}).get("urls") or ())
-        if not cand:
-            cand = {"key": cq.next_key(queue), "title": rec["title"], "deadline": None, "seen_in": "set aside",
-                    "first_seen": rec["first_seen"], "last_seen": TODAY, "record": rec["id"]}
-            queue.append(cand)
-        cand.pop("joined", None)
-        cand.update(status="new", attempts=0, urls=urls, note="不符檢查而暫不刊登，重新讀取")
+        extract.queue_reading(queue, rec, "set aside", urls, "不符檢查而暫不刊登，重新讀取")
     return stale
 
 
@@ -372,13 +362,8 @@ def reread(args):
             print(f"{rid}: already queued")
             continue
         urls = extract.reading_urls(rec, keep=(cand or {}).get("urls") or ())
-        if not cand:
-            cand = {"key": cq.next_key(queue), "title": rec["title"], "deadline": None, "urls": urls,
-                    "seen_in": "reread", "first_seen": rec["first_seen"], "last_seen": TODAY, "attempts": 0}
-            queue.append(cand)
+        cand = extract.queue_reading(queue, rec, "reread", urls, "重新讀取：用語未通過審讀")
         cand.pop("need", None)
-        cand.pop("joined", None)  # it reads the record's own documents now
-        cand.update(status="new", record=rid, attempts=0, urls=urls, note="重新讀取：用語未通過審讀")
         print(f"{rid}: queued ({cand['key']})")
     cq.save(queue)
 

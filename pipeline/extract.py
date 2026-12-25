@@ -751,6 +751,18 @@ def reading_candidate(queue, rid):
     return next((c for c in reversed(named) if not c.get("joined")), named[-1] if named else None)
 
 
+def queue_reading(queue, rec, seen_in, urls, note, **more) -> dict:
+    """Queue `rec` to be read again by the candidate that reads it, made when there is none. Returns it."""
+    cand = reading_candidate(queue, rec["id"])
+    if not cand:
+        cand = {"key": cq.next_key(queue), "title": rec["title"], "deadline": None, "seen_in": seen_in,
+                "first_seen": rec["first_seen"], "last_seen": TODAY}
+        queue.append(cand)
+    cand.pop("joined", None)  # it reads the record's own documents now
+    cand.update(status="new", record=rec["id"], attempts=0, urls=urls, note=note, **more)
+    return cand
+
+
 def editions_differ(a, b) -> bool:
     """Two editions for certain: two ordinals that differ, or two sets of years with none shared (in the
     edition and the title)."""
@@ -848,15 +860,9 @@ def merge_duplicates(queue) -> list:
     for g, cid, best, rec, changes in plans:
         if not changes or any(c.get("record") == cid and c["status"] in ("new", "failed", "search") for c in queue):
             continue
-        cand = reading_candidate(queue, cid)
-        if not cand:
-            cand = {"key": cq.next_key(queue), "title": rec["title"], "deadline": None, "seen_in": "recheck",
-                    "first_seen": rec["first_seen"], "last_seen": TODAY, "record": cid}
-            queue.append(cand)
-        cand.pop("joined", None)
+        urls = reading_urls(rec, keep=(reading_candidate(queue, cid) or {}).get("urls") or ())
+        cand = queue_reading(queue, rec, "recheck", urls, changes[0].get("note"), change=changes[0]["change"])
         cand.pop("need", None)
-        cand.update(status="new", attempts=0, urls=reading_urls(rec, keep=cand.get("urls") or ()), change=changes[0]["change"],
-                    note=changes[0].get("note"))
     cq.save(queue)
     save_merged(merged)
     baselines = (up.load_manifest() or {}).get("records") or {}
