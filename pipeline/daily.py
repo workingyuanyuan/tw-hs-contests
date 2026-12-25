@@ -243,7 +243,6 @@ def prepare(args):
     if not tasks:  # the re-check may still have changed records: write the pages now
         print("no tasks: nothing to read")
         finish(args)
-        return
     labels = {"triage": "sort announcements", 1: "first reading", 2: "second reading", "search": "search"}
     lines = [
         f"# Tasks of {TODAY}", "",
