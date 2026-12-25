@@ -426,15 +426,6 @@ h1#_top {
 	color: var(--sl-color-gray-2);
 }
 
-/* Sentences quoted from the organizer's documents. */
-.sl-markdown-content blockquote {
-	border-inline-start: 1px solid var(--rule);
-	padding-inline-start: 1rem;
-	font-family: var(--serif);
-	font-weight: 700;
-	color: var(--sl-color-gray-1);
-}
-
 /* Page notes after the body, under a double rule. */
 .sl-markdown-content .facts {
 	display: grid;
