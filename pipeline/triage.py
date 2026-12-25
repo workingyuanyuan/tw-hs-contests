@@ -23,11 +23,9 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import candidates as cq  # noqa: E402
-from extract import bigrams  # noqa: E402
+from extract import PIPELINE, TASKS, bigrams  # noqa: E402
 from validate import ROOT, entry_deadline  # noqa: E402
 
-TASKS = ROOT / "work/tasks"
-PIPELINE = ROOT / "pipeline"
 DISCOVERED = ROOT / "data/discovered.json"
 SOURCES = ROOT / "data/sources.json"
 TODAY = cq.TODAY
