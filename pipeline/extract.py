@@ -45,7 +45,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import candidates as cq  # noqa: E402
 import upstream as up  # noqa: E402
 from fetch import CACHE, cached, fetch, load_index, mark_gone  # noqa: E402
-from validate import ROOT, Cache, check, entry_deadline, passed  # noqa: E402
+from validate import ROOT, Cache, check, entry_deadline, passed, zh_number  # noqa: E402
 
 TASKS = ROOT / "work/tasks"
 PIPELINE = ROOT / "pipeline"
@@ -483,29 +483,10 @@ def compare(a, b):
     return "dual", "；".join(notes) or None
 
 
-CN_DIGITS = {"〇": 0, "零": 0, "一": 1, "二": 2, "兩": 2, "三": 3, "四": 4, "五": 5, "六": 6, "七": 7, "八": 8, "九": 9}
-
-
-def cn_number(s: str):
-    """An ordinal written in digits or in Chinese numerals (十七, 二十四, 一百零二); None for anything else."""
-    if s.isdigit():
-        return int(s)
-    total, num = 0, 0
-    for ch in s:
-        if ch in CN_DIGITS:
-            num = CN_DIGITS[ch]
-        elif ch in "十百":
-            total += (num or 1) * (10 if ch == "十" else 100)
-            num = 0
-        else:
-            return None
-    return total + num
-
-
 def ordinal(edition: str):
     """The N of 「第 N 屆」 in an edition, or None."""
     m = re.search(r"第\s*([0-9０-９]{1,4}|[〇零一二兩三四五六七八九十百]{1,6})\s*[屆届]", edition)
-    return cn_number(m.group(1)) if m else None
+    return (int(m.group(1)) if m.group(1).isdigit() else zh_number(m.group(1))) if m else None
 
 
 def years(text: str) -> set:
