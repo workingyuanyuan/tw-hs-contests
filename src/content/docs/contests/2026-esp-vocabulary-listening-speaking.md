@@ -2,9 +2,10 @@
 title: "華人資訊語文競技與創意設計大賞 專業英日文(ESP)詞彙與聽寫說能力大賽"
 description: "國中至大專學生與教師選考一個英日文類科，以電腦作答詞彙、聽寫、文法或口說測驗。"
 appliesTo: "2026-2027（第十五屆） 這一屆"
-caveat: "須由學校推薦或薦送，學生不能自行報名。"
+caveat: "報名已於 2026-12-04 截止。"
 lastVerified: 2026-12-25
 kind: "contest"
+deadline: "2026-12-04"
 sources:
   - title: "官方頁面"
     url: "https://sites.google.com/view/gladworldcontest"
@@ -40,6 +41,7 @@ sources:
 
 | 項目 | 內容 |
 | --- | --- |
+| 報名截止 | 2026-12-04 |
 | 參賽對象 | 國中、高中職、五專、大專；高中職自成一組 |
 | 地區 | 全國 |
 | 報名方式 | 須由學校推薦或薦送 |

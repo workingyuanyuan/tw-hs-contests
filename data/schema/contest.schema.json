@@ -480,7 +480,8 @@
       }
     },
     "cancelled": {
-      "type": "boolean"
+      "type": "boolean",
+      "description": "true when a document says the organizer called this edition off (停辦, 取消辦理). Left out otherwise."
     },
     "verification": {
       "type": "object",

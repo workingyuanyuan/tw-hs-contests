@@ -45,7 +45,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import candidates as cq  # noqa: E402
 import upstream as up  # noqa: E402
 from fetch import CACHE, cached, fetch, load_index, mark_gone  # noqa: E402
-from validate import ROOT, Cache, check, entry_deadline, passed  # noqa: E402
+from validate import ROOT, Cache, check, contest_state, entry_deadline  # noqa: E402
 
 TASKS = ROOT / "work/tasks"
 PIPELINE = ROOT / "pipeline"
@@ -1063,9 +1063,9 @@ def second_todo(queue, limit: int) -> list:
     todo = []
     for path in sorted(CONTESTS.glob("*.json")):
         rec = json.loads(path.read_text(encoding="utf-8"))
-        due = entry_deadline(rec)
+        state, due = contest_state(rec)
         v = rec["verification"]
-        if v["method"] != "single" or len(v.get("readers") or []) >= 2 or (due and passed(due)):
+        if v["method"] != "single" or len(v.get("readers") or []) >= 2 or state != "open":
             continue  # a second reading that left a key fact unconfirmed keeps the record single
         cand = by_record.get(rec["id"])
         if rec["id"] in pending or cand and (cand.get("second") or {}).get("attempts", 0) >= cq.MAX_ATTEMPTS:
@@ -1091,10 +1091,10 @@ def retry(queue):
     before = (date.fromisoformat(TODAY) - timedelta(days=RETRY_DAYS)).isoformat()
     revived = 0
     for c in queue:
-        due = c.get("deadline")
-        if c.get("record") and (CONTESTS / f"{c['record']}.json").exists():
-            due = (entry_deadline(json.loads((CONTESTS / f"{c['record']}.json").read_text(encoding="utf-8"))) or (None,))[0]
-        if due and due < TODAY:
+        if c.get("record") and (path := CONTESTS / f"{c['record']}.json").exists():
+            if contest_state(json.loads(path.read_text(encoding="utf-8"))).name != "open":
+                continue
+        elif c.get("deadline") and c["deadline"] < TODAY:
             continue
         if c["status"] == "given_up" and not c.get("retried") and c.get("tried", "") <= before:
             c.update(status="new", attempts=0, retried=TODAY)
