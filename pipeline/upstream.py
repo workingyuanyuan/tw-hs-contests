@@ -220,7 +220,6 @@ def main():
     ap.add_argument("--write", action="store_true", help="record what was read for every contest without a difference")
     args = ap.parse_args()
 
-    failures = []
     try:
         manifest = load_manifest()
     except (ValueError, json.JSONDecodeError) as e:
@@ -235,8 +234,6 @@ def main():
     seen = observe(urls)
     results = compare_all(records, seen, manifest)
     unread = {u for r in results.values() for u in r["unread"]}
-    if urls and len(unread) > MAX_NOT_READ * len(urls):
-        failures.append(f"{len(unread)} of {len(urls)} documents could not be read (the network, or a missing browser)")
 
     diffs = [(kind, rid, detail) for rid, r in results.items() for kind, detail in r["diffs"]]
     notes = [(kind, rid, detail) for rid, r in results.items() for kind, detail in r["notes"]]
@@ -248,9 +245,8 @@ def main():
     print(f"{len(records)} contests watched ({closed} closed within {GRACE_DAYS} days), {len(urls)} documents, "
           f"{len(urls) - len(unread)} read; {len(diffs)} differences, {len(notes)} notes.")
 
-    if failures:
-        for f in failures:
-            print(f"check not made: {f}")
+    if urls and len(unread) > MAX_NOT_READ * len(urls):
+        print(f"check not made: {len(unread)} of {len(urls)} documents could not be read (the network, or a missing browser)")
         sys.exit(2)
     if args.write:
         entries = {rec["id"]: baseline_from_seen(rec, seen) for _, rec in records
