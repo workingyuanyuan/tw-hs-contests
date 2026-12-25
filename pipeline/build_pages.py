@@ -217,8 +217,6 @@ def contest_sources(rec) -> list:
         if url and url not in seen and not (titles[url] == "官方頁面" and any(s["title"] == "官方頁面" for s in out)):
             seen.add(url)
             out.append({"title": titles[url], "url": url})
-    if not out:
-        out = [{"title": f["name"], "url": f["url"]} for f in rec["found_via"] if f["url"]]
     return out
 
 
