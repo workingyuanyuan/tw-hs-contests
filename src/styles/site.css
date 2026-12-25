@@ -532,7 +532,6 @@ h1#_top {
 		animation: ink 0.7s cubic-bezier(0.2, 0.7, 0.2, 1) both;
 	}
 	.sl-markdown-content .answer {
-		animation-delay: 0.12s;
 		border-bottom-color: transparent;
 		background: linear-gradient(var(--rule), var(--rule)) left bottom / 100% 1px no-repeat;
 		animation-name: ink, rule;
