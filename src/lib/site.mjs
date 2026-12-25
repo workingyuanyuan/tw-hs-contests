@@ -95,7 +95,6 @@ export const LABELS = {
 		caveat: '注意事項',
 		lastVerified: '最後查證',
 		sources: '出處',
-		markdown: 'Markdown',
 		page: '頁面',
 		allPages: '所有頁面',
 		home: '首頁',
