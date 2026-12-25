@@ -2,9 +2,10 @@
 title: "115 學年度全國師生本土語及新住民語歌謠比賽"
 description: "各級學校師生組成合唱團，以本土語或新住民語演唱歌謠，由評審評定等第。"
 appliesTo: "115 學年度 這一屆"
-caveat: "須由學校推薦或薦送，學生不能自行報名。"
+caveat: "報名已於 2026-12-25 17:00 截止。"
 lastVerified: 2026-12-25
 kind: "contest"
+deadline: "2026-12-25"
 sources:
   - title: "官方頁面"
     url: "https://web.arte.gov.tw/country/news_M/disp.asp?id=166"
@@ -48,6 +49,7 @@ sources:
 
 | 項目 | 內容 |
 | --- | --- |
+| 報名截止 | 2026-12-25 17:00 |
 | 參賽對象 | 國小、國中、高中職、五專；高中職自成一組 |
 | 地區 | 全國 |
 | 報名方式 | 須由學校推薦或薦送 |

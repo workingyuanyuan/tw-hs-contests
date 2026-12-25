@@ -5,6 +5,7 @@ appliesTo: "2026–2027 這一屆"
 caveat: "高中職學生與大專生或社會人士同組評比。"
 lastVerified: 2026-12-25
 kind: "contest"
+deadline: "2027-03-10"
 sources:
   - title: "官方頁面"
     url: "https://park.lukemedia.com.tw/taiwanese-short-video/"
@@ -20,6 +21,7 @@ sources:
 
 | 項目 | 內容 |
 | --- | --- |
+| 報名截止 | 2027-03-10 23:59 |
 | 參賽對象 | 國小、國中、高中職、五專、大專；高中職與其他對象同組評比 |
 | 地區 | 全國 |
 | 隊伍 | 可有指導老師 |

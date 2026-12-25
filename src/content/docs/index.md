@@ -1,6 +1,6 @@
 ---
 title: "高中職競賽目錄"
-description: "臺灣高中職學生現在可以報名的比賽 157 則，37 則在 14 天內截止。"
+description: "截至 2026-12-25，臺灣高中職學生可以報名的比賽有 151 則，其中 37 則在 2027-01-08 以前截止。"
 appliesTo: "資料更新至 2026-12-25"
 caveat: "日期皆為臺灣時間 (UTC+8)；截止日是新參賽者報名的最後一天。"
 lastVerified: 2026-12-25
@@ -10,7 +10,7 @@ sources:
     url: "https://yuanaruru.com/tw-hs-contests/data/contests.json"
 ---
 
-## 即將截止（14 天內）
+## 2026-12-25 至 2027-01-08 截止
 
 | 截止日 | 比賽 |
 | --- | --- |
@@ -28,28 +28,27 @@ sources:
 - [2026 年 12 月](/deadlines/2026-12/)：23 則
 - [2027 年 1 月](/deadlines/2027-01/)：53 則
 - [2027 年 2 月](/deadlines/2027-02/)：30 則
-- [2027 年 3 月](/deadlines/2027-03/)：31 則
+- [2027 年 3 月](/deadlines/2027-03/)：32 則
 - [2027 年 4 月](/deadlines/2027-04/)：6 則
 - [2027 年 5 月](/deadlines/2027-05/)：4 則
 - [2027 年 6 月](/deadlines/2027-06/)：1 則
 - [2027 年 7 月](/deadlines/2027-07/)：2 則
-- [截止日未定](/deadlines/undated/)：7 則
 
 ## 類別
 
 - [資訊與 AI](/subjects/ai-and-computing/)：21 則
-- [自然科學](/subjects/science/)：12 則
+- [自然科學](/subjects/science/)：11 則
 - [數學](/subjects/math/)：4 則
-- [語文與寫作](/subjects/language-and-writing/)：33 則
-- [外語](/subjects/foreign-languages/)：16 則
+- [語文與寫作](/subjects/language-and-writing/)：32 則
+- [外語](/subjects/foreign-languages/)：14 則
 - [社會人文](/subjects/humanities/)：19 則
 - [商管與行銷](/subjects/business/)：11 則
 - [創業與企劃](/subjects/entrepreneurship/)：14 則
 - [設計](/subjects/design/)：19 則
 - [美術](/subjects/fine-arts/)：27 則
 - [影音](/subjects/video/)：33 則
-- [音樂](/subjects/music/)：15 則
-- [表演藝術](/subjects/performing-arts/)：13 則
+- [音樂](/subjects/music/)：14 則
+- [表演藝術](/subjects/performing-arts/)：11 則
 - [體育](/subjects/sports/)：1 則
 - [技藝與技能](/subjects/skills/)：3 則
 - [餐旅](/subjects/hospitality/)：6 則
@@ -60,8 +59,8 @@ sources:
 
 ## 封存
 
-- [2026 年 12 月截止](/archive/2026-12/)：50 則
-- [2026 年 11 月截止](/archive/2026-11/)：87 則
+- [2026 年 12 月截止](/archive/2026-12/)：54 則
+- [2026 年 11 月截止](/archive/2026-11/)：88 則
 - [2026 年 10 月截止](/archive/2026-10/)：87 則
 - [2026 年 9 月截止](/archive/2026-09/)：80 則
 - [2026 年 8 月截止](/archive/2026-08/)：15 則
@@ -69,7 +68,7 @@ sources:
 - [2026 年 6 月截止](/archive/2026-06/)：16 則
 - [2026 年 5 月截止](/archive/2026-05/)：13 則
 - [2026 年 4 月截止](/archive/2026-04/)：3 則
-- [2026 年 3 月截止](/archive/2026-03/)：4 則
+- [2026 年 3 月截止](/archive/2026-03/)：5 則
 - [2026 年 2 月截止](/archive/2026-02/)：1 則
 - [2026 年 1 月截止](/archive/2026-01/)：3 則
 - [2025 年 12 月截止](/archive/2025-12/)：4 則
