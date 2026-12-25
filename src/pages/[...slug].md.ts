@@ -2,8 +2,6 @@ import type { APIRoute, GetStaticPaths } from 'astro';
 import { getCollection } from 'astro:content';
 import { pageMarkdown } from '../lib/page-md.mjs';
 
-export const prerender = true;
-
 /** One Markdown twin per page: `/contests/x/` -> `/contests/x.md`, `/` -> `/index.md`. */
 export const getStaticPaths: GetStaticPaths = async () => {
 	const docs = await getCollection('docs', (doc) => !doc.data.draft);

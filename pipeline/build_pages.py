@@ -73,12 +73,6 @@ def cell(text) -> str:
     return str(text).replace("|", "\\|").replace("\n", " ")
 
 
-def quote_md(text: str) -> str:
-    for ch in "\\*_`<":
-        text = text.replace(ch, "\\" + ch)
-    return "> " + " ".join(text.split())
-
-
 def frontmatter(fields: dict, sources: list) -> str:
     lines = ["---"]
     for key, value in fields.items():
@@ -225,8 +219,6 @@ def contest_sources(rec) -> list:
         if url and url not in seen and not (titles[url] == "官方頁面" and any(s["title"] == "官方頁面" for s in out)):
             seen.add(url)
             out.append({"title": titles[url], "url": url})
-    if not out:
-        out = [{"title": f["name"], "url": f["url"]} for f in rec["found_via"] if f["url"]]
     return out
 
 

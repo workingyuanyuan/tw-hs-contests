@@ -18,8 +18,6 @@
 //
 // These patterns catch only phrasings already seen. Text about the page in other words, and a
 // sentence that restates another, are left to the prose ledger (scripts/prose-review.mjs).
-//
-// Copy this file unchanged between sites; site-specific words go in `extra`.
 
 export const SELF_REFERENCE = [
 	/本站|本網站|本网站|(?<!版)本[頁页]|這一?頁|这一?页|此[頁页]/,
@@ -55,13 +53,13 @@ export function checkHeaderAndOutputs(doc, id, fail, { sections, outputs }) {
 }
 
 /** Fails for text in <main> (code blocks aside) that is about the site or the page, or that names its source as the speaker. */
-export function checkSelfReference(doc, id, fail, extra = []) {
+export function checkSelfReference(doc, id, fail) {
 	const main = doc.querySelector('main');
 	if (!main) return;
 	const copy = main.cloneNode(true);
 	for (const el of copy.querySelectorAll('pre, script, style')) el.remove();
 	const text = copy.textContent.replace(/\s+/g, ' ');
-	for (const pattern of [...SELF_REFERENCE, ...extra]) {
+	for (const pattern of SELF_REFERENCE) {
 		const m = text.match(pattern);
 		if (m) {
 			const at = Math.max(0, m.index - 30);

@@ -38,8 +38,6 @@
 	--sl-color-accent-low: #f6e3df;
 	--sl-color-accent: #b3261e;
 	--sl-color-accent-high: #8c1d17;
-	--sl-color-bg-nav: var(--sl-color-black);
-	--sl-color-bg-sidebar: var(--sl-color-black);
 }
 
 /* Header: the name of the site in serif over a double rule. */
@@ -346,13 +344,6 @@ h1#_top {
 	font-weight: 900;
 	font-size: var(--sl-text-h3);
 }
-.sl-markdown-content h3 {
-	margin-top: 1.75rem;
-	font-size: var(--sl-text-sm);
-	font-weight: 700;
-	letter-spacing: 0.2em;
-	color: var(--sl-color-text-accent);
-}
 .sl-markdown-content a:not(:where(.not-content *)) {
 	color: var(--sl-color-white);
 	text-decoration-color: var(--sl-color-accent);
@@ -433,15 +424,6 @@ h1#_top {
 	width: 8em;
 	white-space: normal;
 	color: var(--sl-color-gray-2);
-}
-
-/* Sentences quoted from the organizer's documents. */
-.sl-markdown-content blockquote {
-	border-inline-start: 1px solid var(--rule);
-	padding-inline-start: 1rem;
-	font-family: var(--serif);
-	font-weight: 700;
-	color: var(--sl-color-gray-1);
 }
 
 /* Page notes after the body, under a double rule. */
@@ -550,7 +532,6 @@ h1#_top {
 		animation: ink 0.7s cubic-bezier(0.2, 0.7, 0.2, 1) both;
 	}
 	.sl-markdown-content .answer {
-		animation-delay: 0.12s;
 		border-bottom-color: transparent;
 		background: linear-gradient(var(--rule), var(--rule)) left bottom / 100% 1px no-repeat;
 		animation-name: ink, rule;

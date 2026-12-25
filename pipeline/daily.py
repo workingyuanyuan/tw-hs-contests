@@ -128,12 +128,7 @@ def recheck():
             continue  # another candidate reads it again already, and sees the change: one reading per round
         # every document of the record, the links that announce the change first, so that the readers see them
         urls = extract.reading_urls(rec, first=r["targets"], keep=(cand or {}).get("urls") or ())
-        if not cand:
-            cand = {"key": cq.next_key(queue), "title": rec["title"], "deadline": None, "urls": urls,
-                    "seen_in": "recheck", "first_seen": rec["first_seen"], "last_seen": TODAY, "attempts": 0}
-            queue.append(cand)
-        cand.pop("joined", None)  # it reads the record's own documents now
-        cand.update(status="new", record=rec["id"], attempts=0, change=change, urls=urls, note=REASONS[diffs[0][0]])
+        extract.queue_reading(queue, rec, "recheck", urls, REASONS[diffs[0][0]], change=change)
     cq.save(queue)
     up.save_baselines(renewed, keep={rec["id"] for _, rec in records})
     return result
@@ -156,12 +151,7 @@ def set_aside_failing(queue):
             continue
         cand = extract.reading_candidate(queue, rec["id"])
         urls = extract.reading_urls(rec, keep=(cand or {}).get("urls") or ())
-        if not cand:
-            cand = {"key": cq.next_key(queue), "title": rec["title"], "deadline": None, "seen_in": "set aside",
-                    "first_seen": rec["first_seen"], "last_seen": TODAY, "record": rec["id"]}
-            queue.append(cand)
-        cand.pop("joined", None)
-        cand.update(status="new", attempts=0, urls=urls, note="不符檢查而暫不刊登，重新讀取")
+        extract.queue_reading(queue, rec, "set aside", urls, "不符檢查而暫不刊登，重新讀取")
     return stale
 
 
@@ -196,7 +186,7 @@ def prepare(args):
         save_run(run)
 
     queue = cq.load()
-    discovered = triage.load_discovered()
+    discovered = discover.load_json(discover.DISCOVERED, {})
     cq.expire(queue)
     cq.link_records(queue)
     revived = extract.retry(queue)
@@ -235,7 +225,7 @@ def prepare(args):
         search.write_task(folder, cand)
         tasks.append({"folder": rel(folder), "kind": "search", "key": cand["key"], "what": cand["title"]})
     cq.save(queue)
-    triage.save_discovered(discovered)
+    discover.save_json(discover.DISCOVERED, discovered)
     if settled:
         print(f"{settled} announcements matched a candidate or a record by link")
     WORK.mkdir(exist_ok=True)
@@ -243,7 +233,6 @@ def prepare(args):
     if not tasks:  # the re-check may still have changed records: write the pages now
         print("no tasks: nothing to read")
         finish(args)
-        return
     labels = {"triage": "sort announcements", 1: "first reading", 2: "second reading", "search": "search"}
     lines = [
         f"# Tasks of {TODAY}", "",
@@ -270,7 +259,7 @@ def finish(_args):
         sys.exit("nothing to finish: run `pnpm daily prepare` first")
     todo = json.loads(TODO_JSON.read_text(encoding="utf-8"))
     queue = cq.load()
-    discovered = triage.load_discovered()
+    discovered = discover.load_json(discover.DISCOVERED, {})
     by_key = {c["key"]: c for c in queue}
     results = []
     for t in todo["tasks"]:
@@ -310,10 +299,8 @@ def finish(_args):
         # reading would add its reader to the record again.
         t["applied"] = line
         cq.save(queue)
-        triage.save_discovered(discovered)
-        tmp = TODO_JSON.with_suffix(".tmp")
-        tmp.write_text(json.dumps(todo, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-        tmp.replace(TODO_JSON)
+        discover.save_json(discover.DISCOVERED, discovered)
+        discover.save_json(TODO_JSON, todo)
     try:
         merged = extract.merge_duplicates(queue)
     except Exception as e:  # noqa: BLE001  a record that cannot be compared must not stop the round
@@ -327,7 +314,7 @@ def finish(_args):
         print(f"[duplicate?] {line}", flush=True)
     stale = set_aside_failing(queue)
     cq.save(queue)
-    triage.save_discovered(discovered)
+    discover.save_json(discover.DISCOVERED, discovered)
 
     build = subprocess.run([sys.executable, "-I", str(ROOT / "pipeline/build_pages.py")], capture_output=True, text=True)
     print(build.stdout.strip(), build.stderr.strip(), sep="\n")
@@ -375,13 +362,8 @@ def reread(args):
             print(f"{rid}: already queued")
             continue
         urls = extract.reading_urls(rec, keep=(cand or {}).get("urls") or ())
-        if not cand:
-            cand = {"key": cq.next_key(queue), "title": rec["title"], "deadline": None, "urls": urls,
-                    "seen_in": "reread", "first_seen": rec["first_seen"], "last_seen": TODAY, "attempts": 0}
-            queue.append(cand)
+        cand = extract.queue_reading(queue, rec, "reread", urls, "重新讀取：用語未通過審讀")
         cand.pop("need", None)
-        cand.pop("joined", None)  # it reads the record's own documents now
-        cand.update(status="new", record=rid, attempts=0, urls=urls, note="重新讀取：用語未通過審讀")
         print(f"{rid}: queued ({cand['key']})")
     cq.save(queue)
 

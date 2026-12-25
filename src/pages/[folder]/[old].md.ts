@@ -2,8 +2,6 @@ import type { APIRoute, GetStaticPaths } from 'astro';
 import { readMoved } from '../../lib/content-index.mjs';
 import { SITE, htmlPath, mdPath } from '../../lib/site.mjs';
 
-export const prerender = true;
-
 /** The Markdown twin of an old address (`/contests/x.md`) names where the page is now. */
 export const getStaticPaths: GetStaticPaths = () =>
 	readMoved().map((page) => ({

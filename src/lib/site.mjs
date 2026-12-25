@@ -37,13 +37,6 @@ export function bareId(id) {
 	return id === dir ? 'index' : id.slice(dir.length + 1);
 }
 
-/** Entry id of the same page in another locale. */
-export function idInLocale(id, locale) {
-	const bare = bareId(id);
-	if (!locale.dir) return bare;
-	return bare === 'index' ? locale.dir : `${locale.dir}/${bare}`;
-}
-
 /** Site path of the HTML page for an entry id. */
 export function htmlPath(id) {
 	return id === 'index' ? '/' : `/${id}/`;
@@ -91,7 +84,6 @@ export const LLMS_NOTES = {
 		digest: '每一頁的答案、注意事項、日期與出處，不含內文',
 		json: '所有頁面的清單，JSON 格式',
 		data: '所有比賽的完整資料（含簡章原句），JSON 格式',
-		otherLanguage: '本索引的其他語言',
 		more: '更多',
 	},
 };
@@ -103,9 +95,7 @@ export const LABELS = {
 		caveat: '注意事項',
 		lastVerified: '最後查證',
 		sources: '出處',
-		markdown: 'Markdown',
 		page: '頁面',
-		otherLanguage: '其他語言',
 		allPages: '所有頁面',
 		home: '首頁',
 		pageList: '所有頁面清單',

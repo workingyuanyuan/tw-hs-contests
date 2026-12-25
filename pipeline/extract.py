@@ -45,7 +45,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import candidates as cq  # noqa: E402
 import upstream as up  # noqa: E402
 from fetch import CACHE, cached, fetch, load_index, mark_gone  # noqa: E402
-from validate import ROOT, Cache, check, contest_state, entry_deadline  # noqa: E402
+from validate import ROOT, Cache, check, contest_state, entry_deadline, zh_number  # noqa: E402
 
 TASKS = ROOT / "work/tasks"
 PIPELINE = ROOT / "pipeline"
@@ -483,29 +483,10 @@ def compare(a, b):
     return "dual", "；".join(notes) or None
 
 
-CN_DIGITS = {"〇": 0, "零": 0, "一": 1, "二": 2, "兩": 2, "三": 3, "四": 4, "五": 5, "六": 6, "七": 7, "八": 8, "九": 9}
-
-
-def cn_number(s: str):
-    """An ordinal written in digits or in Chinese numerals (十七, 二十四, 一百零二); None for anything else."""
-    if s.isdigit():
-        return int(s)
-    total, num = 0, 0
-    for ch in s:
-        if ch in CN_DIGITS:
-            num = CN_DIGITS[ch]
-        elif ch in "十百":
-            total += (num or 1) * (10 if ch == "十" else 100)
-            num = 0
-        else:
-            return None
-    return total + num
-
-
 def ordinal(edition: str):
     """The N of 「第 N 屆」 in an edition, or None."""
     m = re.search(r"第\s*([0-9０-９]{1,4}|[〇零一二兩三四五六七八九十百]{1,6})\s*[屆届]", edition)
-    return cn_number(m.group(1)) if m else None
+    return (int(m.group(1)) if m.group(1).isdigit() else zh_number(m.group(1))) if m else None
 
 
 def years(text: str) -> set:
@@ -523,15 +504,14 @@ def same_edition(a, b) -> bool:
     ya, yb = years(ea), years(eb)
     if oa is not None and ob is not None:
         return oa == ob and not (ya and yb and not ya & yb)
+    only_years = r"(?<!\d)20\d\d(?!\d)|1\d\d(?=學?年)|學|年|度|[-–—~～、，,.．()（）]"
     if (oa is None) != (ob is None):  # 「2027」 and 「2027 年第八屆」: the years decide, when the other names only years
         (plain, yp), (ord_side, ord_rec, yo) = ((eb, yb), (ea, a, ya)) if oa is not None else ((ea, ya), (eb, b, yb))
-        only_years = r"(?<!\d)20\d\d(?!\d)|1\d\d(?=學?年)|學|年|度|[-–—~～、，,.．()（）]"
         if re.sub(only_years, "", re.sub(r"第([0-9]{1,4}|[〇零一二兩三四五六七八九十百]{1,6})[屆届]", "", ord_side)):
             return False  # 「第 38 屆（秋季）」 is not the whole of 「2026」
         # an edition that names only its ordinal takes the years of its title: 「第 38 屆」 of 「2026第38屆AERC…」
         yo = yo or years(re.sub(r"\s+", "", unicodedata.normalize("NFKC", ord_rec.get("title") or "")))
         return bool(yp) and yp == yo and not re.sub(only_years, "", plain)
-    only_years = r"(?<!\d)20\d\d(?!\d)|1\d\d(?=學?年)|學|年|度|[-–—~～、，,.．()（）]"
     if ya and yb and not re.sub(only_years, "", ea) and not re.sub(only_years, "", eb):
         return ya == yb  # 「2026」 and 「115 年」
     return ea == eb
@@ -771,6 +751,18 @@ def reading_candidate(queue, rid):
     return next((c for c in reversed(named) if not c.get("joined")), named[-1] if named else None)
 
 
+def queue_reading(queue, rec, seen_in, urls, note, **more) -> dict:
+    """Queue `rec` to be read again by the candidate that reads it, made when there is none. Returns it."""
+    cand = reading_candidate(queue, rec["id"])
+    if not cand:
+        cand = {"key": cq.next_key(queue), "title": rec["title"], "deadline": None, "seen_in": seen_in,
+                "first_seen": rec["first_seen"], "last_seen": TODAY}
+        queue.append(cand)
+    cand.pop("joined", None)  # it reads the record's own documents now
+    cand.update(status="new", record=rec["id"], attempts=0, urls=urls, note=note, **more)
+    return cand
+
+
 def editions_differ(a, b) -> bool:
     """Two editions for certain: two ordinals that differ, or two sets of years with none shared (in the
     edition and the title)."""
@@ -868,15 +860,9 @@ def merge_duplicates(queue) -> list:
     for g, cid, best, rec, changes in plans:
         if not changes or any(c.get("record") == cid and c["status"] in ("new", "failed", "search") for c in queue):
             continue
-        cand = reading_candidate(queue, cid)
-        if not cand:
-            cand = {"key": cq.next_key(queue), "title": rec["title"], "deadline": None, "seen_in": "recheck",
-                    "first_seen": rec["first_seen"], "last_seen": TODAY, "record": cid}
-            queue.append(cand)
-        cand.pop("joined", None)
+        urls = reading_urls(rec, keep=(reading_candidate(queue, cid) or {}).get("urls") or ())
+        cand = queue_reading(queue, rec, "recheck", urls, changes[0].get("note"), change=changes[0]["change"])
         cand.pop("need", None)
-        cand.update(status="new", attempts=0, urls=reading_urls(rec, keep=cand.get("urls") or ()), change=changes[0]["change"],
-                    note=changes[0].get("note"))
     cq.save(queue)
     save_merged(merged)
     baselines = (up.load_manifest() or {}).get("records") or {}
