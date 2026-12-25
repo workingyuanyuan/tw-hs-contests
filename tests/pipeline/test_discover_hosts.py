@@ -32,10 +32,19 @@ def page_items(src, url):
 
 
 discover.page_items = page_items
+discover.socket = type("S", (), {"gethostbyname": staticmethod(lambda host: host)})  # no DNS in a test
 got = discover.read_sources(SOURCES, {}, {})
 assert [entry["name"] for entry, _ in got] == [s["name"] for s in SOURCES], "not in the order of the sources"
 assert [items[0]["title"] for _, items in got if items] == [f"announcement of s{i}" for i in range(8) if i != 3]
 assert got[3][0]["status"] == "failed", "a source that does not answer is not failed"
 assert most["one"] == 1, "two requests at once to one host"
 assert most["hosts"] > 1, "hosts were read one after another"
+
+# Two names of one server count as one host, and a broken address fails alone.
+discover.socket = type("S", (), {"gethostbyname": staticmethod(lambda host: "192.0.2.1")})
+most.update(hosts=0, one=0)
+got = discover.read_sources(SOURCES[:3] + [{"id": "s9", "name": "s9", "url": "https://[bad", "read": "html", "item": "."},
+                                           {"id": "s10", "name": "s10", "url": [], "read": "html", "item": "."}], {}, {})
+assert most["hosts"] == 1, "two requests at once to one server"
+assert [entry["status"] for entry, _ in got] == ["ok", "ok", "ok", "failed", "failed"], "a broken address stops the others"
 print("ok")
