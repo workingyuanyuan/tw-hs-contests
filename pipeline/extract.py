@@ -504,15 +504,14 @@ def same_edition(a, b) -> bool:
     ya, yb = years(ea), years(eb)
     if oa is not None and ob is not None:
         return oa == ob and not (ya and yb and not ya & yb)
+    only_years = r"(?<!\d)20\d\d(?!\d)|1\d\d(?=學?年)|學|年|度|[-–—~～、，,.．()（）]"
     if (oa is None) != (ob is None):  # 「2027」 and 「2027 年第八屆」: the years decide, when the other names only years
         (plain, yp), (ord_side, ord_rec, yo) = ((eb, yb), (ea, a, ya)) if oa is not None else ((ea, ya), (eb, b, yb))
-        only_years = r"(?<!\d)20\d\d(?!\d)|1\d\d(?=學?年)|學|年|度|[-–—~～、，,.．()（）]"
         if re.sub(only_years, "", re.sub(r"第([0-9]{1,4}|[〇零一二兩三四五六七八九十百]{1,6})[屆届]", "", ord_side)):
             return False  # 「第 38 屆（秋季）」 is not the whole of 「2026」
         # an edition that names only its ordinal takes the years of its title: 「第 38 屆」 of 「2026第38屆AERC…」
         yo = yo or years(re.sub(r"\s+", "", unicodedata.normalize("NFKC", ord_rec.get("title") or "")))
         return bool(yp) and yp == yo and not re.sub(only_years, "", plain)
-    only_years = r"(?<!\d)20\d\d(?!\d)|1\d\d(?=學?年)|學|年|度|[-–—~～、，,.．()（）]"
     if ya and yb and not re.sub(only_years, "", ea) and not re.sub(only_years, "", eb):
         return ya == yb  # 「2026」 and 「115 年」
     return ea == eb
