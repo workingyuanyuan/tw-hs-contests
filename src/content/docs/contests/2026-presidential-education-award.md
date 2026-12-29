@@ -3,7 +3,7 @@ title: "2027 總統教育獎"
 description: "學校或社會團體推薦逆境中奮發向上的學生，寄送推薦資料與佐證，經初審與複審訪視遴選。"
 appliesTo: "2027 這一屆"
 caveat: "報名已於 2026-12-24 截止。"
-lastVerified: 2026-12-25
+lastVerified: 2026-12-29
 kind: "contest"
 deadline: "2026-12-24"
 sources:

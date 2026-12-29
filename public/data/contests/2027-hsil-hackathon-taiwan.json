@@ -3,12 +3,8 @@
   "id": "2027-hsil-hackathon-taiwan",
   "title": "HSIL Hackathon 2027 臺灣站 健康與醫療系統創新黑客松",
   "edition": "2027",
-  "summary": "年滿 15 歲者組隊（建議 3 至 5 人），兩天內以 AI 發展健康與醫療問題的解決方案並向評審發表。",
+  "summary": "年滿 15 歲者個人或組隊，在兩天內以 AI 發展解決健康與醫療問題的方案，並向評審簡報。",
   "organizers": [
-    {
-      "name": "哈佛大學陳曾熙公共衛生學院 Health Systems Innovation Lab（HSIL）",
-      "role": "主辦"
-    },
     {
       "name": "國立臺灣大學健康政策與管理研究所 Health Economics and Artificial Intelligence Lab（HEAL）",
       "role": "主辦"
@@ -24,11 +20,15 @@
     {
       "name": "台灣微軟（Microsoft Taiwan）",
       "role": "主辦"
+    },
+    {
+      "name": "哈佛大學陳曾熙公共衛生學院 Health Systems Innovation Lab（HSIL）",
+      "role": "主辦"
     }
   ],
   "categories": [
-    "醫護與照顧",
     "資訊與 AI",
+    "醫護與照顧",
     "創業與企劃"
   ],
   "eligibility": {
@@ -50,12 +50,12 @@
     "basis": "quote",
     "evidence": [
       {
-        "url": "https://bhuntr.com/tw/competitions/g12isqe8jzljh67i1o",
-        "quote": "全場資格・身分高中、高職、大學、五專、二專、二技、四技、碩士（一般生）、碩士（在職生）、博士（一般生）、博士（在職生）、社會人士、活動首日年滿 15 歲者皆可"
-      },
-      {
         "url": "https://www.hsilhackathontaiwan.com/",
         "quote": "活動首日（2027 年 4 月 17 日）年滿 15 歲即可報名，不限國籍、居住地、科系、職業與年資，也不需具備程式能力；未滿 18 歲須取得法定代理人同意。"
+      },
+      {
+        "url": "https://bhuntr.com/tw/competitions/g12isqe8jzljh67i1o",
+        "quote": "全場資格・身分高中、高職、大學、五專、二專、二技、四技、碩士（一般生）、碩士（在職生）、博士（一般生）、博士（在職生）、社會人士、活動首日年滿 15 歲者皆可"
       },
       {
         "url": "https://www.hsilhackathontaiwan.com/",
@@ -63,18 +63,22 @@
       },
       {
         "url": "https://www.hsilhackathontaiwan.com/",
-        "quote": "可整隊報名，也可個人報名；已組隊者，每位成員仍須各自填寫報名表。"
+        "quote": "每隊建議 3 至 5 人，我們也會協助個人報名者組隊"
       },
       {
         "url": "https://www.hsilhackathontaiwan.com/",
-        "quote": "若最後隊伍人數較少，或未能找到隊友而獨自一人，仍可參賽，但請留意評分規準包含「團隊」一項。"
+        "quote": "若最後隊伍人數較少，或未能找到隊友而獨自一人，仍可參賽"
+      },
+      {
+        "url": "https://www.hsilhackathontaiwan.com/",
+        "quote": "可整隊報名，也可個人報名；已組隊者，每位成員仍須各自填寫報名表。"
       }
     ]
   },
   "dates": [
     {
       "kind": "registration_deadline",
-      "label": "報名截止",
+      "label": "線上報名截止",
       "date": "2027-03-07",
       "time": "23:59",
       "original": "2027 年 3 月 7 日",
@@ -92,15 +96,15 @@
     },
     {
       "kind": "final_event",
-      "label": "黑客松第一天（報到、組隊、實作）",
+      "label": "臺灣站黑客松第一天（報到、組隊與實作，暫定時程）",
       "date": "2027-04-17",
       "time": "08:30",
-      "original": "2027 年 4 月 17–18 日",
+      "original": "4 月 17 日（週六） 08:30–21:00",
       "basis": "quote",
       "evidence": [
         {
           "url": "https://www.hsilhackathontaiwan.com/",
-          "quote": "2027 年 4 月 17–18 日週六、週日兩天，不過夜"
+          "quote": "2027 年 4 月 17–18 日 臺北市（臺大校內）"
         },
         {
           "url": "https://www.hsilhackathontaiwan.com/",
@@ -110,7 +114,7 @@
     },
     {
       "kind": "submission_deadline",
-      "label": "簡報投影片繳交截止",
+      "label": "活動現場繳交簡報投影片截止（暫定時程）",
       "date": "2027-04-18",
       "time": "12:20",
       "original": "4 月 18 日（週日） 12:20",
@@ -128,33 +132,29 @@
     },
     {
       "kind": "final_event",
-      "label": "黑客松第二天（12:50 初賽、16:10 決賽）",
+      "label": "臺灣站黑客松第二天（12:50 初賽、16:10 決賽，暫定時程）",
       "date": "2027-04-18",
       "time": "12:50",
-      "original": "4 月 18 日（週日） 12:50",
+      "original": "4 月 18 日（週日） 08:00–約 19:30",
       "basis": "quote",
       "evidence": [
-        {
-          "url": "https://www.hsilhackathontaiwan.com/",
-          "quote": "2027 年 4 月 17–18 日週六、週日兩天，不過夜"
-        },
         {
           "url": "https://www.hsilhackathontaiwan.com/",
           "quote": "4 月 18 日（週日） 08:00–約 19:30"
         },
         {
           "url": "https://www.hsilhackathontaiwan.com/",
-          "quote": "12:50 初賽"
+          "quote": "分為數個評審室同時進行，每室由 3 位評審評分。"
         },
         {
           "url": "https://www.hsilhackathontaiwan.com/",
-          "quote": "16:10 決賽"
+          "quote": "時程為暫定規劃，以活動前公告為準。"
         }
       ]
     },
     {
       "kind": "result_announcement",
-      "label": "頒獎並公布前三名隊伍",
+      "label": "公布臺灣站前三名並頒獎（暫定時程）",
       "date": "2027-04-18",
       "time": "18:55",
       "original": "4 月 18 日（週日） 18:55",
@@ -166,17 +166,13 @@
         },
         {
           "url": "https://www.hsilhackathontaiwan.com/",
-          "quote": "18:55 頒獎"
-        },
-        {
-          "url": "https://www.hsilhackathontaiwan.com/",
           "quote": "公布臺灣站前三名隊伍，三隊皆晉級 HSIL Bootcamp I，並頒發贊助夥伴提供的獎項。"
         }
       ]
     },
     {
       "kind": "other",
-      "label": "前三名隊伍參加 HSIL Bootcamp I 線上訓練營（至 4 月 30 日）",
+      "label": "臺灣站前三名隊伍參加 HSIL Bootcamp I 線上訓練營（至 4 月 30 日）",
       "date": "2027-04-19",
       "time": null,
       "original": "4 月 19–30 日",
@@ -190,7 +186,35 @@
     },
     {
       "kind": "other",
-      "label": "通過 HSIL 所有階段的隊伍於波士頓 Demo Day 發表",
+      "label": "獲選隊伍參加 HSIL Bootcamp II（線上，至 5 月 14 日）",
+      "date": "2027-05-03",
+      "time": null,
+      "original": "5 月 3–14 日",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.hsilhackathontaiwan.com/",
+          "quote": "5 月 3–14 日\nBootcamp II\n由 HSIL 自 Bootcamp I 隊伍中進一步遴選晉級團隊。"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "獲選隊伍參加 HSIL Venture Building Immersion（線上，至 6 月 18 日）",
+      "date": "2027-05-24",
+      "time": null,
+      "original": "5 月 24 日 – 6 月 18 日",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.hsilhackathontaiwan.com/",
+          "quote": "5 月 24 日 – 6 月 18 日\nVenture Building Immersion"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "通過所有階段的隊伍在波士頓 Demo Day 發表",
       "date": "2027-09-29",
       "time": null,
       "original": "9 月 29 日",
@@ -199,10 +223,6 @@
         {
           "url": "https://www.hsilhackathontaiwan.com/",
           "quote": "通過所有階段的隊伍將受邀於 9 月 29 日前往波士頓，在 Demo Day 發表成果。"
-        },
-        {
-          "url": "https://hsph.harvard.edu/wp-content/uploads/2026/11/HSIL_Hackathon_Participant_Guide_2027.pdf",
-          "quote": "September 29, 2027, to present to investors, funders and ecosystem leaders."
         }
       ]
     }
@@ -210,22 +230,17 @@
   "deliverables": [
     {
       "stage": "報名",
-      "what": "英文報名表，含約 100 字簡答，每位成員各自填寫；未滿 18 歲須取得法定代理人同意",
-      "how": "online"
-    },
-    {
-      "stage": "錄取後",
-      "what": "錄取通知所附表單：補充資料與同意活動規範",
+      "what": "HSIL 英文報名表，每位成員各自填寫，含約 100 字簡答，說明能為隊伍帶來什麼；已有構想者另以約 100 字說明想解決的問題",
       "how": "online"
     },
     {
       "stage": "初賽",
-      "what": "簡報投影片，3 分鐘簡報與 5 分鐘評審問答，中文或英文",
+      "what": "簡報投影片，3 分鐘簡報與 5 分鐘評審問答，中文或英文皆可",
       "how": "onsite"
     },
     {
       "stage": "決賽（各評審室成績領先的隊伍）",
-      "what": "3 分鐘簡報與 7 分鐘問答，中文或英文",
+      "what": "3 分鐘簡報與 7 分鐘問答",
       "how": "onsite"
     }
   ],
@@ -255,12 +270,12 @@
     "evidence": [
       {
         "url": "https://www.hsilhackathontaiwan.com/",
-        "quote": "不用，報名與參賽皆免費，活動期間亦提供餐點；交通與住宿須自理。"
+        "quote": "報名與參賽皆免費，活動期間亦提供餐點；交通與住宿須自理。"
       }
     ]
   },
   "prizes": {
-    "text": "前三名隊伍晉級 HSIL Bootcamp I；第一名隊伍每位成員獲得 ElevenLabs Pro 方案 3 個月；Best Project Built with ElevenLabs 隊伍每位成員獲得 ElevenLabs Scale 方案 3 個月。每位參賽者獲得 ElevenLabs Creator 方案 1 個月，活動期間可使用 Miro Enterprise 方案；到場並完成報到者獲得參賽證書。",
+    "text": "前三名隊伍晉級 HSIL Bootcamp I 線上訓練營。第一名隊伍每位成員獲 ElevenLabs Pro 方案 3 個月；Best Project Built with ElevenLabs 隊伍每位成員獲 ElevenLabs Scale 方案 3 個月。每位參賽者獲 ElevenLabs Creator 方案 1 個月，活動期間可使用 Miro Enterprise 方案；到場並完成報到者獲參賽證書。",
     "basis": "quote",
     "evidence": [
       {
@@ -291,7 +306,11 @@
       },
       {
         "url": "https://www.hsilhackathontaiwan.com/",
-        "quote": "ElevenLabs 支持本屆活動，提供每位參賽者 1 個月的 Creator 方案，可將 AI 語音用於作品。"
+        "quote": "提供每位參賽者 1 個月的 Creator 方案，可將 AI 語音用於作品。"
+      },
+      {
+        "url": "https://www.hsilhackathontaiwan.com/",
+        "quote": "2027 年 4 月，世界各地的團隊將一起用 AI 解決健康與醫療難題。"
       }
     ]
   },
@@ -299,21 +318,25 @@
     "official": "https://www.hsilhackathontaiwan.com/",
     "rules": [
       {
-        "title": "HSIL 報名指南（英文）",
+        "title": "HSIL 報名指南（英文 PDF）",
         "url": "https://hsph.harvard.edu/wp-content/uploads/2026/11/HSIL_Hackathon_Applicant_Guide_2027_1.pdf"
       },
       {
-        "title": "HSIL 參賽者指南（英文）",
+        "title": "HSIL 參賽者指南（英文 PDF）",
         "url": "https://hsph.harvard.edu/wp-content/uploads/2026/11/HSIL_Hackathon_Participant_Guide_2027.pdf"
       },
       {
-        "title": "HSIL 評分規準與簡報建議（英文）",
+        "title": "HSIL 評分規準與簡報建議（英文 PDF）",
         "url": "https://hsph.harvard.edu/wp-content/uploads/2026/11/HSIL-Hackathon-2027-Judging-Rubric-Pitch-Tips.pdf"
       }
     ],
     "registration": "https://airtable.com/appNA0PjzuuL7gcjs/pagyDjANA7F1fJYcV/form?prefill_Hub=recCKJ8O6N41OoQHk"
   },
   "found_via": [
+    {
+      "name": "hsph.harvard.edu",
+      "url": "https://hsph.harvard.edu/wp-content/uploads/2026/11/HSIL-Hackathon-2027-Judging-Rubric-Pitch-Tips.pdf"
+    },
     {
       "name": "airtable.com",
       "url": "https://airtable.com/appNA0PjzuuL7gcjs/pagyDjANA7F1fJYcV/form?prefill_Hub=recCKJ8O6N41OoQHk"
@@ -324,12 +347,11 @@
     }
   ],
   "verification": {
-    "last_verified": "2026-12-25",
+    "last_verified": "2026-12-29",
     "method": "dual",
     "unread": [
       "HSIL 簡報範本（英文 PPT）",
-      "錄取通知所附的活動規範",
-      "HSIL Hackathon FAQ"
+      "錄取通知所附的補充資料表單與活動規範"
     ],
     "note": null,
     "readers": [
@@ -337,8 +359,9 @@
       "claude-opus-5-6"
     ]
   },
+  "conflict": "HSIL 的報名指南、參賽者指南與報名表寫活動日期為 4 月 16–17 日；臺灣站官網寫 4 月 16–17 日是全球活動日期，臺灣站於 4 月 17–18 日舉行。",
   "first_seen": "2026-12-23",
-  "updated": "2026-12-24",
+  "updated": "2026-12-29",
   "level": "verified",
   "url": "https://yuanaruru.com/tw-hs-contests/contests/2027-hsil-hackathon-taiwan/",
   "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2027-hsil-hackathon-taiwan.md"

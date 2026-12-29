@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "id": "2026-nkut-sustainable-travel-ai-image",
-  "title": "2026 南開盃全國永續旅遊AI 圖像創作競賽",
+  "title": "2026 南開盃全國永續旅遊 AI 圖像創作競賽",
   "edition": "2026",
-  "summary": "高中職及大專學生個人以指定生成式 AI 工具，創作一張南投永續旅遊主題圖像。",
+  "summary": "大專與高中職學生個人參賽，以南投縣的永續旅遊為題，用指定的生成式 AI 工具創作圖像。",
   "organizers": [
     {
       "name": "教育部",
@@ -32,8 +32,7 @@
   ],
   "categories": [
     "資訊與 AI",
-    "美術",
-    "餐旅"
+    "設計"
   ],
   "eligibility": {
     "levels": [
@@ -80,18 +79,22 @@
       "label": "大專組報名截止",
       "date": "2026-12-23",
       "time": "23:59",
-      "original": "2026/12/23（三）23:59",
+      "original": "2026/12/23 (三) 23:59 前",
       "basis": "quote",
       "evidence": [
         {
           "url": "https://www.ltivs.ilc.edu.tw/app/index.php?Action=downloadfile&file=MUpvTmFnbnZnNERWSVlmejk1cVhmYTlGdGlFOFFhVHl2SENMS3gzR3c0V3QzQUNvM3lkMEdYNUNPNlZ1MlFYS1pQWjdIdDhEYWFCVEtPUkJReVJQWmlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=NnlHV0NqdWRpRnAyR2Z6SEFhZG5pakxwd1ZWdDFtM3JqZkFuQ1RkeGwxWT0=",
-          "quote": "報名截止：2026/12/23（三）23:59"
+          "quote": "即日起~2026/12/23 (三) 23:59 前"
+        },
+        {
+          "url": "https://sustaintravelai.nkut.net/",
+          "quote": "報名截止日期：2026/12/23 (大專組)、12/30(高中職組)，皆已額滿"
         }
       ]
     },
     {
       "kind": "other",
-      "label": "大專組作品繳交開放",
+      "label": "大專組作品繳交開始",
       "date": "2026-12-28",
       "time": "10:00",
       "original": "2026/12/28（一）10:00",
@@ -100,6 +103,24 @@
         {
           "url": "https://www.ltivs.ilc.edu.tw/app/index.php?Action=downloadfile&file=MUpvTmFnbnZnNERWSVlmejk1cVhmYTlGdGlFOFFhVHl2SENMS3gzR3c0V3QzQUNvM3lkMEdYNUNPNlZ1MlFYS1pQWjdIdDhEYWFCVEtPUkJReVJQWmlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=NnlHV0NqdWRpRnAyR2Z6SEFhZG5pakxwd1ZWdDFtM3JqZkFuQ1RkeGwxWT0=",
           "quote": "作品繳交：2026/12/28（一）10:00～2027/01/04（一）23:59"
+        }
+      ]
+    },
+    {
+      "kind": "registration_deadline",
+      "label": "高中職組報名截止",
+      "date": "2026-12-30",
+      "time": "23:59",
+      "original": "2026/12/30 (三) 23:59 前",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.ltivs.ilc.edu.tw/app/index.php?Action=downloadfile&file=MUpvTmFnbnZnNERWSVlmejk1cVhmYTlGdGlFOFFhVHl2SENMS3gzR3c0V3QzQUNvM3lkMEdYNUNPNlZ1MlFYS1pQWjdIdDhEYWFCVEtPUkJReVJQWmlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=NnlHV0NqdWRpRnAyR2Z6SEFhZG5pakxwd1ZWdDFtM3JqZkFuQ1RkeGwxWT0=",
+          "quote": "即日起~2026/12/30 (三) 23:59 前"
+        },
+        {
+          "url": "https://sustaintravelai.nkut.net/",
+          "quote": "報名截止日期：2026/12/23 (大專組)、12/30(高中職組)，皆已額滿"
         }
       ]
     },
@@ -114,44 +135,16 @@
         {
           "url": "https://www.ltivs.ilc.edu.tw/app/index.php?Action=downloadfile&file=MUpvTmFnbnZnNERWSVlmejk1cVhmYTlGdGlFOFFhVHl2SENMS3gzR3c0V3QzQUNvM3lkMEdYNUNPNlZ1MlFYS1pQWjdIdDhEYWFCVEtPUkJReVJQWmlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=NnlHV0NqdWRpRnAyR2Z6SEFhZG5pakxwd1ZWdDFtM3JqZkFuQ1RkeGwxWT0=",
           "quote": "作品繳交：2026/12/28（一）10:00～2027/01/04（一）23:59"
-        }
-      ]
-    },
-    {
-      "kind": "result_announcement",
-      "label": "大專組得獎名單公布",
-      "date": "2027-01-14",
-      "time": "17:00",
-      "original": "2027/01/14 (四) 17:00 前",
-      "basis": "quote",
-      "evidence": [
-        {
-          "url": "https://sustaintravelai.nkut.net/",
-          "quote": "得獎名單公布：2027/01/14 (四) 17:00 前"
         },
         {
-          "url": "https://www.ltivs.ilc.edu.tw/app/index.php?Action=downloadfile&file=MUpvTmFnbnZnNERWSVlmejk1cVhmYTlGdGlFOFFhVHl2SENMS3gzR3c0V3QzQUNvM3lkMEdYNUNPNlZ1MlFYS1pQWjdIdDhEYWFCVEtPUkJReVJQWmlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=NnlHV0NqdWRpRnAyR2Z6SEFhZG5pakxwd1ZWdDFtM3JqZkFuQ1RkeGwxWT0=",
-          "quote": "得獎名單公布：2027/01/14（四）"
-        }
-      ]
-    },
-    {
-      "kind": "registration_deadline",
-      "label": "高中職組報名截止",
-      "date": "2026-12-30",
-      "time": "23:59",
-      "original": "2026/12/30（三）23:59",
-      "basis": "quote",
-      "evidence": [
-        {
-          "url": "https://www.ltivs.ilc.edu.tw/app/index.php?Action=downloadfile&file=MUpvTmFnbnZnNERWSVlmejk1cVhmYTlGdGlFOFFhVHl2SENMS3gzR3c0V3QzQUNvM3lkMEdYNUNPNlZ1MlFYS1pQWjdIdDhEYWFCVEtPUkJReVJQWmlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=NnlHV0NqdWRpRnAyR2Z6SEFhZG5pakxwd1ZWdDFtM3JqZkFuQ1RkeGwxWT0=",
-          "quote": "報名截止：2026/12/30（三）23:59"
+          "url": "https://sustaintravelai.nkut.net/",
+          "quote": "作品繳交日期：2027/1/4(大專組)、2027/1/11(高中職組)"
         }
       ]
     },
     {
       "kind": "other",
-      "label": "高中職組作品繳交開放",
+      "label": "高中職組作品繳交開始",
       "date": "2027-01-04",
       "time": "19:00",
       "original": "2027/01/04（一）19:00",
@@ -174,6 +167,24 @@
         {
           "url": "https://www.ltivs.ilc.edu.tw/app/index.php?Action=downloadfile&file=MUpvTmFnbnZnNERWSVlmejk1cVhmYTlGdGlFOFFhVHl2SENMS3gzR3c0V3QzQUNvM3lkMEdYNUNPNlZ1MlFYS1pQWjdIdDhEYWFCVEtPUkJReVJQWmlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=NnlHV0NqdWRpRnAyR2Z6SEFhZG5pakxwd1ZWdDFtM3JqZkFuQ1RkeGwxWT0=",
           "quote": "作品繳交：2027/01/04（一）19:00～2027/01/11（一）23:59"
+        },
+        {
+          "url": "https://sustaintravelai.nkut.net/",
+          "quote": "作品繳交日期：2027/1/4(大專組)、2027/1/11(高中職組)"
+        }
+      ]
+    },
+    {
+      "kind": "result_announcement",
+      "label": "大專組得獎名單公布",
+      "date": "2027-01-14",
+      "time": "17:00",
+      "original": "2027/01/14 (四) 17:00 前",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://sustaintravelai.nkut.net/",
+          "quote": "得獎名單公布：2027/01/14 (四) 17:00 前"
         }
       ]
     },
@@ -188,10 +199,6 @@
         {
           "url": "https://sustaintravelai.nkut.net/",
           "quote": "得獎名單公布：2027/01/19 (二) 17:00 前"
-        },
-        {
-          "url": "https://www.ltivs.ilc.edu.tw/app/index.php?Action=downloadfile&file=MUpvTmFnbnZnNERWSVlmejk1cVhmYTlGdGlFOFFhVHl2SENMS3gzR3c0V3QzQUNvM3lkMEdYNUNPNlZ1MlFYS1pQWjdIdDhEYWFCVEtPUkJReVJQWmlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=NnlHV0NqdWRpRnAyR2Z6SEFhZG5pakxwd1ZWdDFtM3JqZkFuQ1RkeGwxWT0=",
-          "quote": "得獎名單公布：2027/01/19（二）"
         }
       ]
     }
@@ -199,22 +206,27 @@
   "deliverables": [
     {
       "stage": "報名",
-      "what": "經官方 LINE 帳號上傳學生證（或在學證明）與基本資料；審核後以 Gmail 註冊 Nily AI 並回傳註冊完成截圖",
+      "what": "學生證或在學證明、基本資料，以及以 Gmail 註冊 Nily AI 完成的截圖與該 Gmail 信箱",
       "how": "online"
     },
     {
       "stage": "作品繳交",
-      "what": "以 Nily AI 指定模組生成的完成作品原檔 1 張（PNG、JPG 或 JPEG）",
+      "what": "1 張作品原檔（PNG、JPG 或 JPEG，比例 16:9、1:1 或 9:16）",
       "how": "online"
     },
     {
       "stage": "作品繳交",
-      "what": "Nily AI 生成紀錄截圖、完整提詞與所設定之模組及風格",
+      "what": "Nily AI「History（Image Generation）」介面中該作品的生成紀錄截圖",
       "how": "online"
     },
     {
       "stage": "作品繳交",
-      "what": "創作理念 150–300 字，及作品所呈現之南投縣鄉鎮市與具體地點",
+      "what": "完整提詞（Prompt）與生成時所設定的 AI Model、Style",
+      "how": "online"
+    },
+    {
+      "stage": "作品繳交",
+      "what": "150–300 字創作理念，以及作品呈現的南投縣鄉鎮市與具體地點",
       "how": "online"
     }
   ],
@@ -224,10 +236,10 @@
     "basis": "absent",
     "evidence": [
       {
-        "url": "https://www.ltivs.ilc.edu.tw/app/index.php?Action=downloadfile&file=MUpvTmFnbnZnNERWSVlmejk1cVhmYTlGdGlFOFFhVHl2SENMS3gzR3c0V3QzQUNvM3lkMEdYNUNPNlZ1MlFYS1pQWjdIdDhEYWFCVEtPUkJReVJQWmlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=NnlHV0NqdWRpRnAyR2Z6SEFhZG5pakxwd1ZWdDFtM3JqZkFuQ1RkeGwxWT0="
+        "url": "https://sustaintravelai.nkut.net/"
       },
       {
-        "url": "https://sustaintravelai.nkut.net/"
+        "url": "https://www.ltivs.ilc.edu.tw/app/index.php?Action=downloadfile&file=MUpvTmFnbnZnNERWSVlmejk1cVhmYTlGdGlFOFFhVHl2SENMS3gzR3c0V3QzQUNvM3lkMEdYNUNPNlZ1MlFYS1pQWjdIdDhEYWFCVEtPUkJReVJQWmlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=NnlHV0NqdWRpRnAyR2Z6SEFhZG5pakxwd1ZWdDFtM3JqZkFuQ1RkeGwxWT0="
       },
       {
         "url": "https://www.ltivs.ilc.edu.tw/p/406-1000-5571,r12.php?Lang=zh-tw"
@@ -242,16 +254,20 @@
       {
         "url": "https://www.ltivs.ilc.edu.tw/app/index.php?Action=downloadfile&file=MUpvTmFnbnZnNERWSVlmejk1cVhmYTlGdGlFOFFhVHl2SENMS3gzR3c0V3QzQUNvM3lkMEdYNUNPNlZ1MlFYS1pQWjdIdDhEYWFCVEtPUkJReVJQWmlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=NnlHV0NqdWRpRnAyR2Z6SEFhZG5pakxwd1ZWdDFtM3JqZkFuQ1RkeGwxWT0=",
         "quote": "報名費用：完全免費參加。"
+      },
+      {
+        "url": "https://www.ltivs.ilc.edu.tw/p/406-1000-5571,r12.php?Lang=zh-tw",
+        "quote": "並依指示加入本競賽 LINE 官方帳號完成線上報名；免報名費。"
       }
     ]
   },
   "prizes": {
-    "text": "大專組、高中職組分別頒發：冠軍獎金 3,000 元、亞軍 2,000 元、季軍 1,000 元、佳作 4 名各 500 元，皆附獎狀；作品未達水準者獎項得從缺。",
+    "text": "大專組與高中職組各設：冠軍獎金 3,000 元、亞軍 2,000 元、季軍 1,000 元、佳作 4 名各 500 元，皆附獎狀；作品未達水準者獎項得從缺。完成作品繳交者於競賽結束時獲參賽證明電子檔。",
     "basis": "quote",
     "evidence": [
       {
         "url": "https://www.ltivs.ilc.edu.tw/app/index.php?Action=downloadfile&file=MUpvTmFnbnZnNERWSVlmejk1cVhmYTlGdGlFOFFhVHl2SENMS3gzR3c0V3QzQUNvM3lkMEdYNUNPNlZ1MlFYS1pQWjdIdDhEYWFCVEtPUkJReVJQWmlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=NnlHV0NqdWRpRnAyR2Z6SEFhZG5pakxwd1ZWdDFtM3JqZkFuQ1RkeGwxWT0=",
-        "quote": "獎項：分大專組及高中職組"
+        "quote": "九、獎項：分大專組及高中職組"
       },
       {
         "url": "https://www.ltivs.ilc.edu.tw/app/index.php?Action=downloadfile&file=MUpvTmFnbnZnNERWSVlmejk1cVhmYTlGdGlFOFFhVHl2SENMS3gzR3c0V3QzQUNvM3lkMEdYNUNPNlZ1MlFYS1pQWjdIdDhEYWFCVEtPUkJReVJQWmlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=NnlHV0NqdWRpRnAyR2Z6SEFhZG5pakxwd1ZWdDFtM3JqZkFuQ1RkeGwxWT0=",
@@ -271,7 +287,11 @@
       },
       {
         "url": "https://www.ltivs.ilc.edu.tw/app/index.php?Action=downloadfile&file=MUpvTmFnbnZnNERWSVlmejk1cVhmYTlGdGlFOFFhVHl2SENMS3gzR3c0V3QzQUNvM3lkMEdYNUNPNlZ1MlFYS1pQWjdIdDhEYWFCVEtPUkJReVJQWmlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=NnlHV0NqdWRpRnAyR2Z6SEFhZG5pakxwd1ZWdDFtM3JqZkFuQ1RkeGwxWT0=",
-        "quote": "評審委員認為作品未達水準者，獎項得從缺。"
+        "quote": "委員認為作品未達水準者，獎項得從缺。"
+      },
+      {
+        "url": "https://www.ltivs.ilc.edu.tw/app/index.php?Action=downloadfile&file=MUpvTmFnbnZnNERWSVlmejk1cVhmYTlGdGlFOFFhVHl2SENMS3gzR3c0V3QzQUNvM3lkMEdYNUNPNlZ1MlFYS1pQWjdIdDhEYWFCVEtPUkJReVJQWmlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=NnlHV0NqdWRpRnAyR2Z6SEFhZG5pakxwd1ZWdDFtM3JqZkFuQ1RkeGwxWT0=",
+        "quote": "參賽者完成作品繳交後，競賽結束時將提供參賽證明電子檔"
       }
     ]
   },
@@ -281,11 +301,15 @@
     "evidence": [
       {
         "url": "https://www.ltivs.ilc.edu.tw/app/index.php?Action=downloadfile&file=MUpvTmFnbnZnNERWSVlmejk1cVhmYTlGdGlFOFFhVHl2SENMS3gzR3c0V3QzQUNvM3lkMEdYNUNPNlZ1MlFYS1pQWjdIdDhEYWFCVEtPUkJReVJQWmlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=NnlHV0NqdWRpRnAyR2Z6SEFhZG5pakxwd1ZWdDFtM3JqZkFuQ1RkeGwxWT0=",
-        "quote": "作品須以報名時登記之 Gmail 所註冊的 Nily AI 帳號，並使用主辦單位發放之點數生成，限用 Seedream 4.5、Seedream 4.0、Flux Pro 1.1 三種模組；"
+        "quote": "指定工具：作品須以報名時登記之 Gmail 所註冊的 Nily AI 帳號，並使用主辦單位發放之點數生成，限用 Seedream 4.5、Seedream 4.0、Flux Pro 1.1 三種模組"
       },
       {
         "url": "https://www.ltivs.ilc.edu.tw/app/index.php?Action=downloadfile&file=MUpvTmFnbnZnNERWSVlmejk1cVhmYTlGdGlFOFFhVHl2SENMS3gzR3c0V3QzQUNvM3lkMEdYNUNPNlZ1MlFYS1pQWjdIdDhEYWFCVEtPUkJReVJQWmlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=NnlHV0NqdWRpRnAyR2Z6SEFhZG5pakxwd1ZWdDFtM3JqZkFuQ1RkeGwxWT0=",
         "quote": "不得使用其他 Nily AI 帳號、自行加購之點數、平台內其他模型或外部生成式 AI 工具。"
+      },
+      {
+        "url": "https://www.ltivs.ilc.edu.tw/app/index.php?Action=downloadfile&file=MUpvTmFnbnZnNERWSVlmejk1cVhmYTlGdGlFOFFhVHl2SENMS3gzR3c0V3QzQUNvM3lkMEdYNUNPNlZ1MlFYS1pQWjdIdDhEYWFCVEtPUkJReVJQWmlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=NnlHV0NqdWRpRnAyR2Z6SEFhZG5pakxwd1ZWdDFtM3JqZkFuQ1RkeGwxWT0=",
+        "quote": "提詞（Prompt）：須由參賽者親自撰寫，不得抄襲或引用他人內容。"
       }
     ]
   },
@@ -293,13 +317,17 @@
     "official": "https://sustaintravelai.nkut.net/",
     "rules": [
       {
-        "title": "簡章",
+        "title": "競賽簡章（PDF）",
         "url": "https://www.ltivs.ilc.edu.tw/app/index.php?Action=downloadfile&file=MUpvTmFnbnZnNERWSVlmejk1cVhmYTlGdGlFOFFhVHl2SENMS3gzR3c0V3QzQUNvM3lkMEdYNUNPNlZ1MlFYS1pQWjdIdDhEYWFCVEtPUkJReVJQWmlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=NnlHV0NqdWRpRnAyR2Z6SEFhZG5pakxwd1ZWdDFtM3JqZkFuQ1RkeGwxWT0="
       }
     ],
     "registration": "https://lin.ee/OWTBOXY"
   },
   "found_via": [
+    {
+      "name": "sustaintravelai.nkut.net",
+      "url": "https://sustaintravelai.nkut.net/"
+    },
     {
       "name": "lin.ee",
       "url": "https://lin.ee/OWTBOXY"
@@ -310,18 +338,20 @@
     }
   ],
   "verification": {
-    "last_verified": "2026-12-25",
+    "last_verified": "2026-12-29",
     "method": "dual",
     "unread": [
-      "競賽官方網站「競賽規範」頁",
-      "競賽官方網站「作品規格與評分方式」頁"
+      "官方網站「競賽規範」頁",
+      "官方網站「作品規格與評分方式」頁",
+      "官方網站「範例作品示範區」頁",
+      "官方 LINE 帳號發送的作品繳交表單"
     ],
     "note": null,
     "readers": [
-      "claude-opus-5-5",
-      "claude-opus-5-5"
+      "claude-opus-5-6",
+      "claude-opus-5-6"
     ]
   },
   "first_seen": "2026-12-09",
-  "updated": "2026-12-17"
+  "updated": "2026-12-29"
 }

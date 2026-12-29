@@ -3,7 +3,7 @@
   "id": "2026-egoi-tgoi-preliminary",
   "title": "2027年歐洲女子資訊奧林匹亞競賽(EGOI)初選",
   "edition": "2027",
-  "summary": "高級中等以下學校的女學生參加 C++ 程式設計上機測驗，爭取歐洲女子資訊奧林匹亞競賽選訓營名額。",
+  "summary": "高級中等以下教育階段的生理性別女學生個人應試，寫程式解題，爭取進入 EGOI 選訓營。",
   "organizers": [
     {
       "name": "國立臺灣師範大學資訊工程學系",
@@ -28,7 +28,7 @@
     "regions": [
       "全國"
     ],
-    "nomination": "unknown",
+    "nomination": "school",
     "team_min": 1,
     "team_max": 1,
     "teacher": "unknown",
@@ -44,50 +44,26 @@
       },
       {
         "url": "https://tpmso.k12ea.gov.tw/toi/index.php/2026/11/24/9818/",
-        "quote": "各校承辦人或各該直轄市、縣(市)主管機關須先註冊聯絡人"
+        "quote": "各校承辦人或各該直轄市、縣(市)主管機關須先註冊聯絡人(下載聯絡人註冊表)，待審核通過後，始可幫學生進行報名"
       },
       {
-        "url": "https://tpmso.k12ea.gov.tw/toi/index.php/2026/11/24/9818/",
-        "quote": "初選錄取以25名為原則，高一(含9年級以下)、高二、高三各年級最多先取前四名，其餘名額再依總成績擇優錄取。"
+        "url": "https://dlsh.tc.edu.tw/p/406-1068-654106,r2145.php",
+        "quote": "學生應由就讀學校於各學科選訓計畫規定期間內，向承辦大學或機構報名。"
       },
       {
         "url": "https://tpmso.k12ea.gov.tw/toi/wp-content/uploads/2026/11/TGOI初選報名說明_1151120.pdf",
         "quote": "年級：國小組1~6、國中組7~9、高中組10~12"
+      },
+      {
+        "url": "https://tpmso.k12ea.gov.tw/toi/index.php/2026/11/24/9818/",
+        "quote": "初選錄取以25名為原則，高一(含9年級以下)、高二、高三各年級最多先取前四名，其餘名額再依總成績擇優錄取。"
       }
     ]
   },
   "dates": [
     {
-      "kind": "other",
-      "label": "國立臺南女子高級中學學生校內報名截止",
-      "date": "2026-12-11",
-      "time": null,
-      "original": "12月11日",
-      "basis": "quote",
-      "evidence": [
-        {
-          "url": "https://www.tngs.tn.edu.tw/2026/11/30/2027%e5%b9%b4%e6%ad%90%e6%b4%b2%e5%a5%b3%e5%ad%90%e8%b3%87%e8%a8%8a%e5%a5%a7%e6%9e%97%e5%8c%b9%e4%ba%9e%e7%ab%b6%e8%b3%bd%e9%81%b8%e8%a8%93%e7%87%9f/",
-          "quote": "符合資格欲報名之同學，請於12月11日前至設備組報名。"
-        }
-      ]
-    },
-    {
-      "kind": "other",
-      "label": "國立新竹女子高級中學學生校內團體報名截止",
-      "date": "2026-12-18",
-      "time": "16:00",
-      "original": "12/18(週五)下午16時",
-      "basis": "quote",
-      "evidence": [
-        {
-          "url": "https://www.hgsh.hc.edu.tw/news/2027%e5%b9%b4%e6%ad%90%e6%b4%b2%e5%a5%b3%e5%ad%90%e8%b3%87%e8%a8%8a%e5%a5%a7%e6%9e%97%e5%8c%b9%e4%ba%9e%e7%ab%b6%e8%b3%bdegoi%e5%88%9d%e9%81%b8-%e6%a0%a1%e5%85%a7%e5%9c%98%e9%ab%94%e5%a0%b1%e5%90%8d/",
-          "quote": "本校團體報名至12/18(週五)下午16時截止，以便統一報名作業。"
-        }
-      ]
-    },
-    {
       "kind": "registration_deadline",
-      "label": "初選報名截止（由學校或縣市主管機關代學生報名）",
+      "label": "初選報名截止（由學校或縣市主管機關代為報名，已延長）",
       "date": "2026-12-30",
       "time": null,
       "original": "12月30日",
@@ -96,12 +72,16 @@
         {
           "url": "https://tpmso.k12ea.gov.tw/toi/index.php/2026/11/24/9818/",
           "quote": "初選報名期限延長至12月30日止。"
+        },
+        {
+          "url": "https://tpmso.k12ea.gov.tw/toi/index.php/2026/11/24/9818/",
+          "quote": "2027年歐洲女子資訊奧林匹亞競賽(EGOI)初選報名簡章(報名延長至12/30止)"
         }
       ]
     },
     {
       "kind": "final_event",
-      "label": "初選上機測驗（13:15 起報到，14:00 開始測驗）",
+      "label": "初選上機實測（13:15 至 13:45 報到）",
       "date": "2027-01-09",
       "time": "14:00",
       "original": "2027年1月9日(星期六)",
@@ -114,6 +94,10 @@
         {
           "url": "https://tpmso.k12ea.gov.tw/toi/index.php/2026/11/24/9818/",
           "quote": "上機實測 14:00~17:00"
+        },
+        {
+          "url": "https://tpmso.k12ea.gov.tw/toi/index.php/2026/11/24/9818/",
+          "quote": "報到時間 13:15~13:45"
         }
       ]
     }
@@ -121,17 +105,12 @@
   "deliverables": [
     {
       "stage": "報名",
-      "what": "學校或縣市主管機關承辦人先註冊聯絡人，再以 E-mail 寄出加密的學生報名表",
-      "how": "online"
-    },
-    {
-      "stage": "報名佐證",
-      "what": "APCS 成績證明或資訊學科能力競賽全國決賽參與證明（擇一），以及簽章後的學生報名表掃描檔",
+      "what": "學生報名表（Excel 檔與教師簽章後的掃描檔），以及 APCS 成績證明或資訊學科能力競賽全國決賽參與證明",
       "how": "online"
     },
     {
       "stage": "初選",
-      "what": "3 小時程式設計上機測驗，程式語言限 C++",
+      "what": "3 小時上機測驗中以 C++ 撰寫的解題程式",
       "how": "onsite"
     }
   ],
@@ -140,6 +119,10 @@
     "where": "北部：國立臺灣師範大學；中部：國立彰化師範大學進德校區；南部：國立高雄大學",
     "basis": "quote",
     "evidence": [
+      {
+        "url": "https://tpmso.k12ea.gov.tw/toi/index.php/2026/11/24/9818/",
+        "quote": "上機實測 14:00~17:00"
+      },
       {
         "url": "https://tpmso.k12ea.gov.tw/toi/index.php/2026/11/24/9818/",
         "quote": "北部：國立臺灣師範大學 (考區代碼 TP)"
@@ -151,10 +134,6 @@
       {
         "url": "https://tpmso.k12ea.gov.tw/toi/index.php/2026/11/24/9818/",
         "quote": "南部：國立高雄大學 (考區代碼 KH)"
-      },
-      {
-        "url": "https://tpmso.k12ea.gov.tw/toi/index.php/2026/11/24/9818/",
-        "quote": "實際應試校區及考場教室請以考生通知單為準。"
       }
     ]
   },
@@ -165,12 +144,12 @@
     "evidence": [
       {
         "url": "https://www.hgsh.hc.edu.tw/news/2027%e5%b9%b4%e6%ad%90%e6%b4%b2%e5%a5%b3%e5%ad%90%e8%b3%87%e8%a8%8a%e5%a5%a7%e6%9e%97%e5%8c%b9%e4%ba%9e%e7%ab%b6%e8%b3%bdegoi%e5%88%9d%e9%81%b8-%e6%a0%a1%e5%85%a7%e5%9c%98%e9%ab%94%e5%a0%b1%e5%90%8d/",
-        "quote": "本測驗由教育部全額補助"
+        "quote": "本測驗由教育部全額補助，為避免浪費資源，請報名者，務必自行前往應試"
       }
     ]
   },
   "prizes": {
-    "text": "以錄取 25 名為原則，高一（含 9 年級以下）、高二、高三各年級最多先取前四名，其餘依總成績擇優錄取；錄取者參與後續培訓，選拔代表我國參加 EGOI 的選手。",
+    "text": "初選錄取以 25 名為原則，錄取者參與後續培訓，選拔代表我國參加 EGOI 的選手；應試學生獲寄成績證明。",
     "basis": "quote",
     "evidence": [
       {
@@ -180,23 +159,37 @@
       {
         "url": "https://tpmso.k12ea.gov.tw/toi/index.php/2026/11/24/9818/",
         "quote": "透過辦理初選，遴選具潛力的學生參與後續培訓，以選拔出優秀選手代表我國參加EGOI。"
+      },
+      {
+        "url": "https://tpmso.k12ea.gov.tw/toi/wp-content/uploads/2026/11/TGOI初選報名說明_1151120.pdf",
+        "quote": "用來寄發通知單及成績證明給學生"
       }
     ]
   },
   "ai_policy": {
-    "value": "unknown",
-    "basis": "unread",
-    "evidence": []
+    "value": "not_mentioned",
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://tpmso.k12ea.gov.tw/toi/index.php/2026/11/24/9818/"
+      },
+      {
+        "url": "https://tpmso.k12ea.gov.tw/toi/wp-content/uploads/2026/11/TGOI初選報名說明_1151120.pdf"
+      },
+      {
+        "url": "https://dlsh.tc.edu.tw/p/406-1068-654106,r2145.php"
+      }
+    ]
   },
   "links": {
     "official": "https://tpmso.k12ea.gov.tw/toi/index.php/2026/11/24/9818/",
     "rules": [
       {
-        "title": "TGOI初選報名流程（PDF）",
+        "title": "TGOI 初選報名流程說明",
         "url": "https://tpmso.k12ea.gov.tw/toi/wp-content/uploads/2026/11/TGOI初選報名說明_1151120.pdf"
       },
       {
-        "title": "EGOI代表隊遴選作業要點",
+        "title": "EGOI 國家代表隊遴選作業要點",
         "url": "https://tpmso.k12ea.gov.tw/toi/index.php/egoi/"
       }
     ],
@@ -265,21 +258,21 @@
     }
   ],
   "verification": {
-    "last_verified": "2026-12-25",
-    "method": "single",
+    "last_verified": "2026-12-29",
+    "method": "dual",
     "unread": [
       "歐洲女子資訊奧林匹亞競賽國家代表隊遴選作業要點",
-      "應試須知",
       "聯絡人註冊表",
-      "學生報名表"
+      "學生報名表",
+      "應試須知"
     ],
-    "note": "第二次讀取沒有確認：推薦",
+    "note": null,
     "readers": [
       "claude-opus-5-6",
       "claude-opus-5-6"
     ]
   },
   "first_seen": "2026-11-30",
-  "updated": "2026-12-24",
-  "conflict": "初選報名簡章開頭依 12 月 21 日選訓會決議，將報名延至 12 月 30 日並放寬報名條件；同一簡章第三項仍寫 12 月 23 日 18:00 止，第一項仍要求 APCS 實作題二級分以上或全國決賽參賽資格，臺灣師範大學 11 月 27 日函的期限與條件也是如此。"
+  "updated": "2026-12-29",
+  "conflict": "初選報名簡章開頭的 115 年 12 月 21 日選訓會決議把報名延長至 12 月 30 日，並開放符合 EGOI 參賽資格者報名；同一簡章的報名期間仍寫至 12 月 23 日 18:00，報名資格仍列 APCS 二級分或全國決賽參賽的條件；臺師大 11 月 27 日函的截止日為 12 月 23 日，條件相同。"
 }

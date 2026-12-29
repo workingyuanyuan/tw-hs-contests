@@ -1,0 +1,241 @@
+{
+  "schema": 1,
+  "id": "2027-seeulair-online-curation",
+  "title": "美好域見2027「線上策展大賞」",
+  "edition": "2027",
+  "summary": "不限身分的創作者自選主題，策劃並佈置一座線上 3D 展間，每四個月評選一次。",
+  "organizers": [
+    {
+      "name": "Seeulair 域見",
+      "role": "主辦"
+    }
+  ],
+  "categories": [
+    "設計"
+  ],
+  "eligibility": {
+    "levels": [
+      "國小",
+      "國中",
+      "高中",
+      "高職",
+      "五專",
+      "大專",
+      "社會人士"
+    ],
+    "division": "mixed",
+    "regions": [
+      "全國"
+    ],
+    "nomination": "none",
+    "team_min": null,
+    "team_max": null,
+    "teacher": "unknown",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://bhuntr.com/tw/competitions/fb31rl6ehaemklz6xy",
+        "quote": "全場資格・身分不限"
+      },
+      {
+        "url": "https://bhuntr.com/tw/competitions/fb31rl6ehaemklz6xy",
+        "quote": "全場資格・國籍不限"
+      },
+      {
+        "url": "https://seeulair.com/journal/content/OnlineCurationAwards?lang=zh-cht",
+        "quote": "不論你是策展新手、創作者還是設計愛好者，只要註冊 Seeulair域見，發揮創意打造專屬的線上 3D 展間"
+      },
+      {
+        "url": "https://seeulair.com/journal/content/OnlineCurationAwards?lang=zh-cht",
+        "quote": "在展間標題中加上文字 #線上策展大賞，即代表完成報名！"
+      }
+    ]
+  },
+  "dates": [
+    {
+      "kind": "submission_deadline",
+      "label": "第一期展間公開發布並標註活動標籤截止",
+      "date": "2027-04-25",
+      "time": "23:59",
+      "original": "2027年 4/25 23:59",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://seeulair.com/journal/content/OnlineCurationAwards?lang=zh-cht",
+          "quote": "2027年 4/25、8/25、12/25 23:59（台灣時間）※首期截止日為 2027/04/25"
+        }
+      ]
+    },
+    {
+      "kind": "result_announcement",
+      "label": "第一期入選名單公布（最晚日期）",
+      "date": "2027-04-30",
+      "time": null,
+      "original": "2027年 4/30 前",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://seeulair.com/journal/content/OnlineCurationAwards?lang=zh-cht",
+          "quote": "2027年 4/30、8/31、12/31 前，於 Seeulair域見 FB、IG 粉專公布。"
+        }
+      ]
+    },
+    {
+      "kind": "submission_deadline",
+      "label": "第二期展間公開發布並標註活動標籤截止",
+      "date": "2027-08-25",
+      "time": "23:59",
+      "original": "2027年 8/25 23:59",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://seeulair.com/journal/content/OnlineCurationAwards?lang=zh-cht",
+          "quote": "2027年 4/25、8/25、12/25 23:59（台灣時間）※首期截止日為 2027/04/25"
+        }
+      ]
+    },
+    {
+      "kind": "result_announcement",
+      "label": "第二期入選名單公布（最晚日期）",
+      "date": "2027-08-31",
+      "time": null,
+      "original": "2027年 8/31 前",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://seeulair.com/journal/content/OnlineCurationAwards?lang=zh-cht",
+          "quote": "2027年 4/30、8/31、12/31 前，於 Seeulair域見 FB、IG 粉專公布。"
+        }
+      ]
+    },
+    {
+      "kind": "submission_deadline",
+      "label": "第三期展間公開發布並標註活動標籤截止",
+      "date": "2027-12-25",
+      "time": "23:59",
+      "original": "2027年 12/25 23:59",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://seeulair.com/journal/content/OnlineCurationAwards?lang=zh-cht",
+          "quote": "2027年 4/25、8/25、12/25 23:59（台灣時間）※首期截止日為 2027/04/25"
+        }
+      ]
+    },
+    {
+      "kind": "result_announcement",
+      "label": "第三期入選名單公布（最晚日期）",
+      "date": "2027-12-31",
+      "time": null,
+      "original": "2027年 12/31 前",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://seeulair.com/journal/content/OnlineCurationAwards?lang=zh-cht",
+          "quote": "2027年 4/30、8/31、12/31 前，於 Seeulair域見 FB、IG 粉專公布。"
+        }
+      ]
+    }
+  ],
+  "deliverables": [
+    {
+      "stage": "各期投稿",
+      "what": "2026/12/21 起新建的 3D 展間（Quick Design 或 Full Edition 模式），權限設為「公開發布」，標題加上 #線上策展大賞；同一帳號可投多件，每期最多入選一件",
+      "how": "online"
+    }
+  ],
+  "attendance": {
+    "value": "none",
+    "where": null,
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://seeulair.com/journal/content/OnlineCurationAwards?lang=zh-cht"
+      },
+      {
+        "url": "https://bhuntr.com/tw/competitions/fb31rl6ehaemklz6xy"
+      }
+    ]
+  },
+  "fee": {
+    "value": "none",
+    "amount": null,
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://seeulair.com/journal/content/OnlineCurationAwards?lang=zh-cht",
+        "quote": "只要完成以下三個步驟，即自動獲得當期評選資格："
+      },
+      {
+        "url": "https://seeulair.com/journal/content/OnlineCurationAwards?lang=zh-cht",
+        "quote": "免費建立並登入你的帳號。"
+      }
+    ]
+  },
+  "prizes": {
+    "text": "每期選出 3 名入選展間（未達評選標準得從缺）：半年份 Premium 會員資格、首頁精選推薦，另有不定期加碼驚喜獎項；獎項不得折現、轉讓、轉售。",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://seeulair.com/journal/content/OnlineCurationAwards?lang=zh-cht",
+        "quote": "每期選出 3 名 入選展間。"
+      },
+      {
+        "url": "https://seeulair.com/journal/content/OnlineCurationAwards?lang=zh-cht",
+        "quote": "若當期參賽作品未達評選標準，得視情況從缺"
+      },
+      {
+        "url": "https://seeulair.com/journal/content/OnlineCurationAwards?lang=zh-cht",
+        "quote": "Seeulair域見「半年份 Premium 會員資格」"
+      },
+      {
+        "url": "https://seeulair.com/journal/content/OnlineCurationAwards?lang=zh-cht",
+        "quote": "登陸 Seeulair 域見「首頁精選推薦」"
+      },
+      {
+        "url": "https://seeulair.com/journal/content/OnlineCurationAwards?lang=zh-cht",
+        "quote": "不定期加碼驚喜獎項"
+      },
+      {
+        "url": "https://seeulair.com/journal/content/OnlineCurationAwards?lang=zh-cht",
+        "quote": "*獎項不得要求折現、轉讓、轉售或更換其他贈品。"
+      }
+    ]
+  },
+  "ai_policy": {
+    "value": "allowed",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://seeulair.com/journal/content/OnlineCurationAwards?lang=zh-cht",
+        "quote": "是否善用平台內的特色功能（如VR語音導覽、SHOWCASE佈置等）、多媒體互動素材或 AI 輔助工具（如 AI 導覽、內容生成等），提升觀展時的趣味性、參與感與沉浸體驗。"
+      }
+    ]
+  },
+  "links": {
+    "official": "https://seeulair.com/journal/content/OnlineCurationAwards?lang=zh-cht",
+    "rules": [],
+    "registration": "https://account.seeulair.com/signup"
+  },
+  "found_via": [
+    {
+      "name": "獎金獵人 競賽平台",
+      "url": "https://bhuntr.com/tw/competitions/fb31rl6ehaemklz6xy"
+    }
+  ],
+  "verification": {
+    "last_verified": "2026-12-29",
+    "method": "dual",
+    "unread": [],
+    "note": null,
+    "readers": [
+      "claude-opus-5-6",
+      "claude-opus-5-6"
+    ]
+  },
+  "first_seen": "2026-12-29",
+  "updated": "2026-12-29",
+  "level": "verified",
+  "url": "https://yuanaruru.com/tw-hs-contests/contests/2027-seeulair-online-curation/",
+  "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2027-seeulair-online-curation.md"
+}

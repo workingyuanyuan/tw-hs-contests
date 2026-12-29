@@ -3,7 +3,7 @@
   "id": "2026-uch-new-retail",
   "title": "2026 全國新零售競賽",
   "edition": "2026",
-  "summary": "高中職學生組隊以新零售與電子商務為題，佈置電商平台、撰寫企畫書並經營社群行銷。",
+  "summary": "高中職學生 1 至 6 人組隊，經營一個電商平台網站，並為推廣的產品或服務做行銷企劃與社群行銷。",
   "organizers": [
     {
       "name": "和盟電子商務股份有限公司",
@@ -71,11 +71,15 @@
     "evidence": [
       {
         "url": "https://drive.google.com/file/d/1ZTZ0tKwAy-dipVeFrJzv0gY-Kurdb-Tl/view",
-        "quote": "1. 全國高中職在學學生。"
+        "quote": "全國高中職在學學生。"
       },
       {
         "url": "https://drive.google.com/file/d/1ZTZ0tKwAy-dipVeFrJzv0gY-Kurdb-Tl/view",
-        "quote": "3. 每隊人數為1~6 名學生，每隊皆需要一名指導老師。"
+        "quote": "可跨班/跨科/跨校組隊。"
+      },
+      {
+        "url": "https://drive.google.com/file/d/1ZTZ0tKwAy-dipVeFrJzv0gY-Kurdb-Tl/view",
+        "quote": "每隊人數為1~6 名學生，每隊皆需要一名指導老師。"
       },
       {
         "url": "https://drive.google.com/file/d/1ZTZ0tKwAy-dipVeFrJzv0gY-Kurdb-Tl/view",
@@ -86,12 +90,16 @@
   "dates": [
     {
       "kind": "registration_deadline",
-      "label": "報名截止",
+      "label": "線上報名截止",
       "date": "2026-12-25",
       "time": null,
-      "original": "即日起至2026/12/25(五)止",
+      "original": "2026/12/25(五)止",
       "basis": "quote",
       "evidence": [
+        {
+          "url": "https://drive.google.com/file/d/1ZTZ0tKwAy-dipVeFrJzv0gY-Kurdb-Tl/view",
+          "quote": "至2026/12/25(五)止"
+        },
         {
           "url": "https://bhuntr.com/tw/competitions/widw7q1v1uftpzb4va",
           "quote": "報名截止時間：即日起至2026/12/25(五)止"
@@ -103,9 +111,13 @@
       "label": "競賽成果上傳截止",
       "date": "2026-12-31",
       "time": "24:00",
-      "original": "即日起至2026/12/31(四)24:00 止",
+      "original": "2026/12/31(四)24:00 止",
       "basis": "quote",
       "evidence": [
+        {
+          "url": "https://drive.google.com/file/d/1ZTZ0tKwAy-dipVeFrJzv0gY-Kurdb-Tl/view",
+          "quote": "至2026/12/31(四)24:00 止"
+        },
         {
           "url": "https://bhuntr.com/tw/competitions/widw7q1v1uftpzb4va",
           "quote": "投稿截止時間：2026/12/31(四)24:00 止"
@@ -114,15 +126,41 @@
     },
     {
       "kind": "result_announcement",
-      "label": "公佈競賽結果（於此日前）",
+      "label": "公佈競賽結果（最晚日期，得視作業情形調整）",
       "date": "2027-02-03",
       "time": null,
       "original": "2027/02/03(三)前",
       "basis": "quote",
       "evidence": [
         {
+          "url": "https://drive.google.com/file/d/1ZTZ0tKwAy-dipVeFrJzv0gY-Kurdb-Tl/view",
+          "quote": "2027/02/03(三)前"
+        },
+        {
           "url": "https://bhuntr.com/tw/competitions/widw7q1v1uftpzb4va",
           "quote": "得獎公布時間：2027/02/03(三)前"
+        },
+        {
+          "url": "https://drive.google.com/file/d/1ZTZ0tKwAy-dipVeFrJzv0gY-Kurdb-Tl/view",
+          "quote": "實際公告日期得視作業情形酌予調整。"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "頒獎典禮（健行科技大學）",
+      "date": null,
+      "time": null,
+      "original": "2027 年3 月",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://drive.google.com/file/d/1ZTZ0tKwAy-dipVeFrJzv0gY-Kurdb-Tl/view",
+          "quote": "2027 年3 月"
+        },
+        {
+          "url": "https://drive.google.com/file/d/1ZTZ0tKwAy-dipVeFrJzv0gY-Kurdb-Tl/view",
+          "quote": "地點：健行科技大學"
         }
       ]
     }
@@ -130,27 +168,27 @@
   "deliverables": [
     {
       "stage": "競賽成果上傳",
-      "what": "佈置主辦單位開通的電商平台網站",
+      "what": "佈置完成的電商平台網站（主辦單位為每隊開通，占 35%）",
       "how": "online"
     },
     {
       "stage": "競賽成果上傳",
-      "what": "一頁企畫書 PDF（檔名「隊伍名稱_一頁企畫書」）",
+      "what": "一頁企畫書 PDF，內容與電商平台主題相關（占 35%）",
       "how": "online"
     },
     {
       "stage": "競賽成果上傳",
-      "what": "Facebook 粉絲專頁與公開的 Instagram 帳號",
+      "what": "FaceBook 粉絲專頁與公開的 Instagram 帳號（占 30%）",
       "how": "online"
     },
     {
       "stage": "競賽成果上傳（加分項目）",
-      "what": "30 秒（±5 秒）行銷影片，上傳 YouTube 並提供連結",
+      "what": "30 秒（±5 秒）行銷短影音，上傳 YouTube 並提供連結（加總成績 1-10 分）",
       "how": "online"
     },
     {
       "stage": "競賽成果上傳",
-      "what": "參賽者著作權聲明及授權同意書（簡章附件一）",
+      "what": "參賽者著作權聲明及授權同意書，全隊與指導老師簽名",
       "how": "online"
     }
   ],
@@ -173,40 +211,17 @@
     "basis": "absent",
     "evidence": [
       {
-        "url": "https://bhuntr.com/tw/competitions/widw7q1v1uftpzb4va"
-      },
-      {
         "url": "https://drive.google.com/file/d/1ZTZ0tKwAy-dipVeFrJzv0gY-Kurdb-Tl/view"
       }
     ]
   },
   "prizes": {
-    "text": "第一名 1 隊 10,000 元、第二名 1 隊 8,000 元、第三名 1 隊 6,000 元、優等若干隊每隊 1,000 元、佳作若干隊每隊 500 元，皆頒獎狀與獎金；全程參與並完成繳件者獲頒挑戰完成證明。",
+    "text": "第一名 1 隊 10,000 元、第二名 1 隊 8,000 元、第三名 1 隊 6,000 元、優等若干隊每隊 1,000 元、佳作若干隊每隊 500 元，皆附獎狀。全程參與並完成繳件者獲頒挑戰完成證明。",
     "basis": "quote",
     "evidence": [
       {
         "url": "https://drive.google.com/file/d/1ZTZ0tKwAy-dipVeFrJzv0gY-Kurdb-Tl/view",
-        "quote": "每隊10,000 元"
-      },
-      {
-        "url": "https://drive.google.com/file/d/1ZTZ0tKwAy-dipVeFrJzv0gY-Kurdb-Tl/view",
-        "quote": "每隊8,000 元"
-      },
-      {
-        "url": "https://drive.google.com/file/d/1ZTZ0tKwAy-dipVeFrJzv0gY-Kurdb-Tl/view",
-        "quote": "每隊6,000 元"
-      },
-      {
-        "url": "https://drive.google.com/file/d/1ZTZ0tKwAy-dipVeFrJzv0gY-Kurdb-Tl/view",
-        "quote": "每隊 1,000 元"
-      },
-      {
-        "url": "https://drive.google.com/file/d/1ZTZ0tKwAy-dipVeFrJzv0gY-Kurdb-Tl/view",
-        "quote": "每隊 500 元"
-      },
-      {
-        "url": "https://drive.google.com/file/d/1ZTZ0tKwAy-dipVeFrJzv0gY-Kurdb-Tl/view",
-        "quote": "※ 以上頒發獎狀與獎金。"
+        "quote": "第一名 \n（1 隊） \n第二名 \n（1 隊） \n第三名 \n（1 隊） \n優等 \n（若干隊） \n佳作 \n（若干隊） \n每隊10,000 元 \n每隊8,000 元 \n每隊6,000 元 \n每隊 1,000 元 \n每隊 500 元 \n※ 以上頒發獎狀與獎金。"
       },
       {
         "url": "https://drive.google.com/file/d/1ZTZ0tKwAy-dipVeFrJzv0gY-Kurdb-Tl/view",
@@ -220,7 +235,11 @@
     "evidence": [
       {
         "url": "https://bhuntr.com/tw/competitions/widw7q1v1uftpzb4va",
-        "quote": "引導參賽者從商業模式設計到電商平台規劃，並鼓勵應用 AI 工具進行創新的行銷策略。"
+        "quote": "亦鼓勵應用 AI 工具，進行創新的行銷策略"
+      },
+      {
+        "url": "https://drive.google.com/file/d/1ZTZ0tKwAy-dipVeFrJzv0gY-Kurdb-Tl/view",
+        "quote": "亦鼓勵應用AI 工具"
       }
     ]
   },
@@ -228,13 +247,17 @@
     "official": null,
     "rules": [
       {
-        "title": "競賽簡章",
+        "title": "2026 全國新零售競賽簡章（PDF）",
         "url": "https://drive.google.com/file/d/1ZTZ0tKwAy-dipVeFrJzv0gY-Kurdb-Tl/view"
       }
     ],
     "registration": "https://forms.gle/vwpv3CQ1kPziU5SS9"
   },
   "found_via": [
+    {
+      "name": "forms.gle",
+      "url": "https://forms.gle/ktGKEhVE37gxqu8x8"
+    },
     {
       "name": "forms.gle",
       "url": "https://forms.gle/vwpv3CQ1kPziU5SS9"
@@ -249,18 +272,19 @@
     }
   ],
   "verification": {
-    "last_verified": "2026-12-25",
-    "method": "dual",
-    "unread": [],
+    "last_verified": "2026-12-29",
+    "method": "single",
+    "unread": [
+      "一頁企畫書範例檔案"
+    ],
     "note": null,
     "readers": [
-      "claude-opus-5-5",
-      "claude-opus-5-5"
+      "claude-opus-5-6"
     ]
   },
   "first_seen": "2026-11-20",
-  "updated": "2026-12-21",
-  "level": "verified",
+  "updated": "2026-12-29",
+  "level": "checked",
   "url": "https://yuanaruru.com/tw-hs-contests/contests/2026-uch-new-retail/",
   "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2026-uch-new-retail.md"
 }

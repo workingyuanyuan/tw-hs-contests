@@ -1,0 +1,130 @@
+{
+  "schema": 1,
+  "id": "2027-nantou-fire-prevention-poster-calligraphy",
+  "title": "南投縣116年防火宣導教育壁報、書法比賽",
+  "edition": "116年",
+  "summary": "南投縣國小五年級至高中職學生參加防火宣導教育比賽，繳交壁報或書法作品。",
+  "organizers": [
+    {
+      "name": "南投縣政府",
+      "role": "主辦"
+    }
+  ],
+  "categories": [
+    "美術"
+  ],
+  "eligibility": {
+    "levels": [
+      "國小",
+      "國中",
+      "高中",
+      "高職"
+    ],
+    "division": "separate",
+    "regions": [
+      "南投縣"
+    ],
+    "nomination": "unknown",
+    "team_min": null,
+    "team_max": null,
+    "teacher": "unknown",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.pshs.ntct.edu.tw/ischool/news/attached/34412/1150008624.pdf",
+        "quote": "參加對象：本縣各公私立高中（職）、國中一至三年級、國小五至六年級學生。"
+      },
+      {
+        "url": "https://www.pshs.ntct.edu.tw/ischool/news/attached/34412/1150008624.pdf",
+        "quote": "高中組：本縣高中（職）學生。"
+      }
+    ]
+  },
+  "dates": [
+    {
+      "kind": "submission_deadline",
+      "label": "作品收件截止（以郵戳或親自繳件日期為準）",
+      "date": "2027-03-05",
+      "time": "17:30",
+      "original": "116年3月2日起至116年3月5日17時30分止",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.pshs.ntct.edu.tw/ischool/news/attached/34412/1150008624.pdf",
+          "quote": "收件日期：116年3月2日起至116年3月5日17時30分止（以郵戳或親自繳件日期為準，逾時者均不列入評分）。"
+        }
+      ]
+    }
+  ],
+  "deliverables": [
+    {
+      "stage": "壁報組",
+      "what": "以自備的全開壁報紙繪製，未使用全開紙張者不列入評分；郵寄或親自繳交",
+      "how": "mail"
+    },
+    {
+      "stage": "書法組",
+      "what": "以自備的四開宣紙（34x69cm）直式書寫，字體、大小不拘，不需裱褙；郵寄或親自繳交",
+      "how": "mail"
+    }
+  ],
+  "attendance": {
+    "value": "unknown",
+    "where": null,
+    "basis": "unread",
+    "evidence": []
+  },
+  "fee": {
+    "value": "unknown",
+    "amount": null,
+    "basis": "unread",
+    "evidence": []
+  },
+  "prizes": {
+    "text": null,
+    "basis": "unread",
+    "evidence": []
+  },
+  "ai_policy": {
+    "value": "unknown",
+    "basis": "unread",
+    "evidence": []
+  },
+  "links": {
+    "official": null,
+    "rules": [
+      {
+        "title": "南投縣政府函",
+        "url": "https://www.pshs.ntct.edu.tw/ischool/news/attached/34412/1150008624.pdf"
+      },
+      {
+        "title": "實施計畫",
+        "url": "https://www.pshs.ntct.edu.tw/ischool/news/attached/34412/1150008624_1.xls"
+      }
+    ],
+    "registration": null
+  },
+  "found_via": [
+    {
+      "name": "暨大附中 學生研習與競賽活動",
+      "url": "https://www.pshs.ntct.edu.tw/ischool/public/news_view/show.php?nid=34412"
+    }
+  ],
+  "verification": {
+    "last_verified": "2026-12-29",
+    "method": "dual",
+    "unread": [
+      "南投縣116年防火宣導教育壁報、書法比賽實施計畫"
+    ],
+    "note": null,
+    "readers": [
+      "claude-opus-5-6",
+      "claude-opus-5-6"
+    ]
+  },
+  "first_seen": "2026-12-29",
+  "updated": "2026-12-29",
+  "level": "verified",
+  "url": "https://yuanaruru.com/tw-hs-contests/contests/2027-nantou-fire-prevention-poster-calligraphy/",
+  "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2027-nantou-fire-prevention-poster-calligraphy.md"
+}

@@ -3,23 +3,23 @@
   "id": "2026-cheer100-tainan-music",
   "title": "2027大台南國際音樂大賽",
   "edition": "2027",
-  "summary": "各級學校學生及社會人士以樂器獨奏、重奏或齊奏參賽，演奏自選曲目。",
+  "summary": "學生與社會人士個人或組隊參加鋼琴、管樂、弦樂、國樂、直笛或室內樂比賽，演奏自選曲目。",
   "organizers": [
+    {
+      "name": "牧群室內樂團",
+      "role": "承辦"
+    },
     {
       "name": "臺南市政府",
       "role": "指導"
     },
     {
       "name": "臺南市政府文化局",
-      "role": "主辦"
+      "role": "協辦"
     },
     {
       "name": "台南市音樂協會",
-      "role": "主辦"
-    },
-    {
-      "name": "牧群室內樂團",
-      "role": "承辦"
+      "role": "協辦"
     },
     {
       "name": "牧群教育機構",
@@ -50,10 +50,6 @@
     "basis": "quote",
     "evidence": [
       {
-        "url": "https://www.cheer100music.com/notice.php",
-        "quote": "●參賽對象：本大賽鼓勵國內外喜好音樂之在籍各級學校學生及社會人士。"
-      },
-      {
         "url": "https://www.cheer100music.com/applicationForm.php",
         "quote": "1.本大賽鼓勵喜好音樂之學生及社會人士，個人或團體踴躍報名參賽，不分國籍及年齡。"
       },
@@ -63,19 +59,19 @@
       },
       {
         "url": "https://www.cheer100music.com/news-content.php?N_Id=509",
-        "quote": "2008.9.1~以前 大專成人"
+        "quote": "2009.9.2~2010.9.1 高中二年級"
+      },
+      {
+        "url": "https://www.cheer100music.com/news-content.php?N_Id=509",
+        "quote": "2008.9.2~2009.9.1 高中三年級"
       },
       {
         "url": "https://www.cheer100music.com/applicationForm.php",
-        "quote": "6. 為鼓勵更多音樂愛好者踴躍參賽，本大賽特別增設成人組，凡五專四五年級、大學、研究所學生及社會人士，皆可參賽不分音樂班與非音樂班組，歡迎踴躍報名。"
+        "quote": "本大賽特別增設成人組，凡五專四五年級、大學、研究所學生及社會人士，皆可參賽不分音樂班與非音樂班組，歡迎踴躍報名。"
       },
       {
         "url": "https://www.cheer100music.com/applicationForm.php",
-        "quote": "其餘高中職以下組別(不包括成人組)各樂器比賽項目都有分A組音樂班"
-      },
-      {
-        "url": "https://www.cheer100music.com/applicationForm.php",
-        "quote": "5. 為配合參賽組別賽程，凡各組參賽人數少於10位或隊數少於10隊以下，將併組評審。"
+        "quote": "專科之五專、七年一貫一至三年級音樂科系同學屬高中職。"
       },
       {
         "url": "https://www.cheer100music.com/applicationForm.php",
@@ -83,14 +79,32 @@
       },
       {
         "url": "https://www.cheer100music.com/applicationForm.php",
-        "quote": "但網路線上報名請務必詳細標示指導老師姓名、學生姓名及寄送地點及聯絡電話，每年每位老師只以一張為限"
+        "quote": "本大賽全部採取網路線上報名方式"
+      },
+      {
+        "url": "https://www.cheer100music.com/applicationForm.php",
+        "quote": "網路線上報名請務必詳細標示指導老師姓名、學生姓名及寄送地點及聯絡電話，每年每位老師只以一張為限"
       }
     ]
   },
   "dates": [
     {
+      "kind": "other",
+      "label": "網路報名開始",
+      "date": "2026-12-05",
+      "time": null,
+      "original": "2026年12月05日",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.cheer100music.com/applicationForm.php",
+          "quote": "網路線上報名時間：自2026年12月05日起至12月16日截止"
+        }
+      ]
+    },
+    {
       "kind": "registration_deadline",
-      "label": "網路線上報名截止（延期後）",
+      "label": "網路報名截止（延長後）",
       "date": "2026-12-20",
       "time": null,
       "original": "12月20日",
@@ -98,34 +112,34 @@
       "evidence": [
         {
           "url": "https://www.cheer100music.com/news-content.php?N_Id=511",
-          "quote": "快訊！為方便報名作業的程序，特將報名截止日期延至12月20日截止，敬請把握機會，絕不再延期。"
+          "quote": "2.為方便報名作業的程序，特將報名截止日期延至12月20日截止，敬請把握機會，絕不再延期。"
         },
         {
-          "url": "https://www.cheer100music.com/",
+          "url": "https://www.cheer100music.com/news-content.php?N_Id=511",
           "quote": "2027大台南國際音樂大賽2026-12-05 - 2026-12-20開放報名！"
         }
       ]
     },
     {
       "kind": "other",
-      "label": "退出比賽申請退費截止（扣手續費和郵資300元）",
+      "label": "申請退費截止（扣 300 元）",
       "date": "2026-12-31",
       "time": null,
-      "original": "2026年12月31日",
+      "original": "2026年12月31日前",
       "basis": "quote",
       "evidence": [
         {
           "url": "https://www.cheer100music.com/applicationForm.php",
-          "quote": "1. 報名後因故無法參賽者，得於報名截止日期後，2026年12月31日前以信函、e-mail或傳真等書面方式正式申請退出比賽，大會將扣除手續費和郵資共300元而退費之。"
+          "quote": "得於報名截止日期後，2026年12月31日前以信函、e-mail或傳真等書面方式正式申請退出比賽，大會將扣除手續費和郵資共300元而退費之。"
         }
       ]
     },
     {
       "kind": "other",
-      "label": "參賽資料更改書面申請截止",
+      "label": "更改參賽資料截止",
       "date": "2027-01-10",
       "time": null,
-      "original": "2027年1月10日",
+      "original": "2027年1月10日以前",
       "basis": "quote",
       "evidence": [
         {
@@ -136,21 +150,21 @@
     },
     {
       "kind": "other",
-      "label": "退出比賽申請截止（收行政事務費1,000元）",
+      "label": "申請退費截止（收 1,000 元）",
       "date": "2027-01-15",
       "time": null,
-      "original": "2027年1月1日起至1月15日止",
+      "original": "1月15日止",
       "basis": "quote",
       "evidence": [
         {
           "url": "https://www.cheer100music.com/applicationForm.php",
-          "quote": "2. 2027年1月1日起至1月15日止正式申請退出比賽者，大會將收取行政事務費1,000元，餘額退還參賽者。"
+          "quote": "2027年1月1日起至1月15日止正式申請退出比賽者，大會將收取行政事務費1,000元，餘額退還參賽者。"
         }
       ]
     },
     {
       "kind": "final_event",
-      "label": "管樂獨奏、長笛獨奏、薩克斯風獨奏、鋼琴獨奏、鋼琴四手聯彈比賽",
+      "label": "管樂獨奏、鋼琴獨奏、鋼琴四手聯彈比賽",
       "date": "2027-02-27",
       "time": null,
       "original": "2027年2月27日（六）",
@@ -159,10 +173,6 @@
         {
           "url": "https://www.cheer100music.com/applicationForm.php",
           "quote": "＊ 2027年2月27日（六）"
-        },
-        {
-          "url": "https://www.cheer100music.com/applicationForm.php",
-          "quote": "項目：鋼琴獨奏、鋼琴四手聯彈"
         }
       ]
     },
@@ -177,10 +187,6 @@
         {
           "url": "https://www.cheer100music.com/applicationForm.php",
           "quote": "＊ 2027年2月28日（日）"
-        },
-        {
-          "url": "https://www.cheer100music.com/applicationForm.php",
-          "quote": "直笛獨奏、直笛重奏(二、三、四、五重奏)"
         }
       ]
     },
@@ -195,10 +201,6 @@
         {
           "url": "https://www.cheer100music.com/applicationForm.php",
           "quote": "＊ 2027年3月6日（六）～3月7日（日）"
-        },
-        {
-          "url": "https://www.cheer100music.com/applicationForm.php",
-          "quote": "項目：小提琴獨奏、小提琴四人齊奏"
         }
       ]
     },
@@ -213,10 +215,6 @@
         {
           "url": "https://www.cheer100music.com/applicationForm.php",
           "quote": "＊2027年3月7日（日）"
-        },
-        {
-          "url": "https://www.cheer100music.com/applicationForm.php",
-          "quote": "項目：中提琴獨奏、大提琴獨奏、低音提琴獨奏、"
         }
       ]
     }
@@ -224,24 +222,20 @@
   "deliverables": [
     {
       "stage": "報名",
-      "what": "個人基本資料、參賽組別、自選曲目，並完成繳費",
+      "what": "個人基本資料、參賽組別與自選曲目；齊奏、四手聯彈與重奏每人各填一份報名表，另填團體報名表同意書",
       "how": "online"
     },
     {
-      "stage": "比賽（直接決賽）",
-      "what": "持參賽證報到，背譜演奏自選曲目（室內樂組除外），鋼琴以外樂器自備",
+      "stage": "比賽",
+      "what": "背譜演奏與報名表一致的曲目（室內樂組免背譜），一律直接決賽；鋼琴由大會準備，其他樂器自備，並攜帶參賽證報到",
       "how": "onsite"
     }
   ],
   "attendance": {
     "value": "all",
-    "where": "歸仁文化中心（臺南市歸仁區）",
+    "where": "歸仁文化中心（臺南市歸仁區信義南路78號）",
     "basis": "quote",
     "evidence": [
-      {
-        "url": "https://www.cheer100music.com/applicationForm.php",
-        "quote": "2.比賽一律直接決賽，大賽為讓參賽者即早練習準備並充分發揮自己的專技，所有各項樂器之比賽項目均只需演奏自選曲目，沒有指定曲目"
-      },
       {
         "url": "https://www.cheer100music.com/applicationForm.php",
         "quote": "參賽者請務必於比賽當日攜帶參賽證至報到處報到，並於出賽時佩帶上場。"
@@ -254,26 +248,26 @@
   },
   "fee": {
     "value": "required",
-    "amount": "獨奏組每人次新台幣2,800元；2人以下重奏團體組4,800元；3人以上重奏／齊奏團體組5,200元",
+    "amount": "獨奏組每人次 2,800 元；2 人重奏組每組 4,800 元；3 人以上重奏或齊奏組每組 5,200 元",
     "basis": "quote",
     "evidence": [
       {
         "url": "https://www.cheer100music.com/applicationForm.php",
-        "quote": "報名費：獨奏組每人次新台幣貳仟捌佰元整，團體組每２人以下重奏組新台幣肆仟捌佰元整，團體組每３人以上重奏/齊奏組新台幣伍仟貳佰元整(國外參賽者請刷卡換算)"
+        "quote": "報名費：獨奏組每人次新台幣貳仟捌佰元整，團體組每２人以下重奏組新台幣肆仟捌佰元整，團體組每３人以上重奏/齊奏組新台幣伍仟貳佰元整"
       }
     ]
   },
   "prizes": {
-    "text": "各組依參賽人數錄取第一至第十名（須達85分），另有特優（90分以上）、優等（85-89分）、甲等（80-84分）若干名。特優或獲名次者得臺南市市長獎狀及琉璃原木獎座，優等得市長獎狀及隨行杯，甲等得市長獎狀；另設跳級特別榮譽獎。",
+    "text": "各組依參賽人數錄取第一至第十名（成績須達 85 分），另有特優、優等、甲等。特優或得名次者獲臺南市市長獎狀與琉璃原木獎座；優等獲市長獎狀與隨行杯；甲等獲市長獎狀。",
     "basis": "quote",
     "evidence": [
       {
         "url": "https://www.cheer100music.com/applicationForm.php",
-        "quote": "本大賽將各項目各組之名次及獎牌，每組依參賽人數多寡得錄取第一至第十名，特優（90分以上）、優等（85-89分）、甲等（80-84分以上）各若干名"
+        "quote": "每組依參賽人數多寡得錄取第一至第十名，特優（90分以上）、優等（85-89分）、甲等（80-84分以上）各若干名"
       },
       {
         "url": "https://www.cheer100music.com/applicationForm.php",
-        "quote": "※請注意：為維持本大賽之水準，分數未達85分者，均只列等第，不予列入名次。"
+        "quote": "分數未達85分者，均只列等第，不予列入名次。"
       },
       {
         "url": "https://www.cheer100music.com/news-content.php?N_Id=510",
@@ -286,10 +280,6 @@
       {
         "url": "https://www.cheer100music.com/news-content.php?N_Id=510",
         "quote": "甲等頒贈臺南市市長獎狀乙幀。"
-      },
-      {
-        "url": "https://www.cheer100music.com/applicationForm.php",
-        "quote": "5. 本大賽特設「跳級特別榮譽獎」，即曾經榮獲本大賽該樂器項目第一名同學，希望能跳級參賽，且得名次者，則給予「跳級特別榮譽獎」。"
       }
     ]
   },
@@ -301,10 +291,10 @@
         "url": "https://www.cheer100music.com/applicationForm.php"
       },
       {
-        "url": "https://www.cheer100music.com/applicationForm_en.php"
+        "url": "https://www.cheer100music.com/notice.php"
       },
       {
-        "url": "https://www.cheer100music.com/notice.php"
+        "url": "https://www.cheer100music.com/qnalist.php"
       }
     ]
   },
@@ -316,17 +306,17 @@
         "url": "https://www.cheer100music.com/applicationForm.php"
       },
       {
-        "title": "Application Form（英文簡章）",
-        "url": "https://www.cheer100music.com/applicationForm_en.php"
-      },
-      {
-        "title": "注意事項＆特別聲明",
-        "url": "https://www.cheer100music.com/notice.php"
+        "title": "參賽年齡分組表",
+        "url": "https://www.cheer100music.com/news-content.php?N_Id=509"
       }
     ],
-    "registration": "http://www.cheer100music.com"
+    "registration": "https://www.cheer100music.com/notice.php"
   },
   "found_via": [
+    {
+      "name": "www.cheer100music.com",
+      "url": "http://www.cheer100music.com"
+    },
     {
       "name": "www.cheer100music.com",
       "url": "https://www.cheer100music.com/applicationForm.php"
@@ -348,18 +338,18 @@
       "url": "https://bhuntr.com/tw/competitions/28o7gk201wre3mu5g0"
     }
   ],
+  "conflict": "活動簡章與 2026-11-13 的活動快訊寫報名至 2026 年 12 月 16 日截止；2026-12-14 的活動快訊把截止日延至 12 月 20 日，網站首頁也寫開放報名至 2026-12-20。",
   "verification": {
-    "last_verified": "2026-12-25",
+    "last_verified": "2026-12-29",
     "method": "single",
     "unread": [
       "團體報名表同意書"
     ],
     "note": null,
     "readers": [
-      "claude-opus-5-5"
+      "claude-opus-5-6"
     ]
   },
   "first_seen": "2026-11-24",
-  "updated": "2026-12-22",
-  "conflict": "活動簡章、注意事項＆特別聲明頁與2026-11-13報名公告寫網路報名至2026年12月16日截止；2026-12-14快訊公告與官網首頁橫幅寫報名延至12月20日截止。"
+  "updated": "2026-12-29"
 }
