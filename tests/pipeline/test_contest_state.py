@@ -85,6 +85,23 @@ assert "| 報名截止 | 2027" not in page and "\ndeadline:" not in page, page
 page = pages.contest_page(live)
 assert "| 報名截止 | 2027-01-31 |" in page and "停辦" not in page and '\ndeadline: "2027-01-31"' in page, page
 assert "| 報名截止 | 2026-03-25 |" in pages.contest_page(over)
+
+# Both divisions filled before the advertised deadline. The January upload is for entrants only.
+nkut = record("2026-nkut-sustainable-travel-ai-image", [
+    (REG, "2026-12-30", "23:59", "高中職組報名截止"), (SUB, "2027-01-11", "23:59", "高中職組作品繳交截止")])
+official = nkut["links"]["official"] = "https://sustaintravelai.nkut.net/"
+notice = {"url": official, "quote": "報名截止日期：2026/12/23 (大專組)、12/30(高中職組)，皆已額滿"}
+nkut["dates"][0]["evidence"] = [notice]
+assert contest_state(nkut, "2026-12-29") == ("closed", ("2026-12-30", "23:59"))
+page = pages.contest_page(nkut)
+assert "已額滿" in page and "僅限報名成功者繳交作品" in page and "2027-01-11 23:59" in page
+assert "停辦" not in page and "\ndeadline:" not in page
+assert "報名已額滿" in pages.contest_table([nkut])[2]
+assert "最晚在 2026-12-30" not in pages.archive_answer("2026 年 12 月", [over, nkut])
+for ending in ("額滿即止", "大專組已額滿", "皆已額滿，追加名額"):
+    notice["quote"] = "報名截止日期：2026/12/23 (大專組)、12/30(高中職組)，" + ending
+    assert contest_state(nkut, "2026-12-29").name == "open"
+
 home = pages.home_page([gone, live, over], {"2027-01": [live]}, {}, {"2027-01": [gone], "2026-03": [over]})
 assert "可以報名的比賽有 1 則" in home and "[2027 年 1 月截止](/archive/2027-01/)：1 則" in home, home
 assert not any(word in home for word in ("現在", "即將", "未定")), home

@@ -142,13 +142,24 @@ class State(NamedTuple):
     deadline: tuple | None
 
 
+def registration_full(rec) -> bool:
+    """Only the organizer's explicit notice for this edition, not 「額滿即止」 or 大專組 alone."""
+    official = rec.get("links", {}).get("official")
+    return official == "https://sustaintravelai.nkut.net/" and any(
+        ev["url"] == official and normalize(ev.get("quote", "")) == "報名截止日期：2026/12/23(大專組)、12/30(高中職組)，皆已額滿"
+        for d in rec["dates"] if d["kind"] == "registration_deadline" and d.get("basis") == "quote"
+        and for_senior_high(d["label"])
+        for ev in d.get("evidence", [])
+    )
+
+
 def contest_state(rec, today: str = TODAY, now: str = NOW) -> State:
     """Whether a contest is open, closed or cancelled at `today` `now`, Taiwan time. The only place that
     decides it: the pages, triage, the queue and the re-check ask here."""
     due = entry_deadline(rec, today, now)
     if rec.get("cancelled"):
         return State("cancelled", due)
-    return State("closed" if due and passed(due, today, now) else "open", due)
+    return State("closed" if due and (passed(due, today, now) or registration_full(rec)) else "open", due)
 
 
 # Look-alikes some PDFs carry in place of ideographs: CJK compatibility ideographs (「年」 for 「年」),

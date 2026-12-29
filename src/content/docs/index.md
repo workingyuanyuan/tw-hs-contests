@@ -1,6 +1,6 @@
 ---
 title: "高中職競賽目錄"
-description: "截至 2026-12-29，臺灣高中職學生可以報名的比賽有 152 則，其中 41 則在 2027-01-12 以前截止。"
+description: "截至 2026-12-29，臺灣高中職學生可以報名的比賽有 151 則，其中 40 則在 2027-01-12 以前截止。"
 appliesTo: "資料更新至 2026-12-29"
 caveat: "日期皆為臺灣時間 (UTC+8)；截止日是新參賽者報名的最後一天。"
 lastVerified: 2026-12-29
@@ -16,16 +16,16 @@ sources:
 | --- | --- |
 | 2026-12-30 | [2027年歐洲女子資訊奧林匹亞競賽(EGOI)初選](/contests/2026-egoi-tgoi-preliminary/) |
 | 2026-12-30 18:00 | [2027 第四屆林燈盃智慧鐵人選拔賽](/contests/2026-linteng-cup-intelligent-ironman/) |
-| 2026-12-30 23:59 | [2026 南開盃全國永續旅遊 AI 圖像創作競賽](/contests/2026-nkut-sustainable-travel-ai-image/) |
 | 2026-12-31 | [中華民國116年青年獎章](/contests/2026-cyc-youth-medal/) |
 | 2026-12-31 | [第二屆 2027 羊年紅包袋插畫設計比賽](/contests/2026-deglobalart-red-envelope/) |
 | 2026-12-31 | [第十四屆「夯歌妙曲」2026年華語台語英語日語流行音樂詞曲創作甄選](/contests/2026-hsmedia-hit-song-writing/) |
 | 2026-12-31 | [2027全國創意宋江陣頭大賽](/contests/2026-neimen-creative-songjiang/) |
 | 2026-12-31 23:59 | [FU音計畫 AI音樂創作募集](/contests/2026-fuso-ai-music/) |
+| 2026-12-31 23:59 | [「為地球種下一棵樹」115年植樹微電影競賽](/contests/2026-ntpc-tree-planting-film/) |
 
 ## 截止月份
 
-- [2026 年 12 月](/deadlines/2026-12/)：19 則
+- [2026 年 12 月](/deadlines/2026-12/)：18 則
 - [2027 年 1 月](/deadlines/2027-01/)：54 則
 - [2027 年 2 月](/deadlines/2027-02/)：30 則
 - [2027 年 3 月](/deadlines/2027-03/)：35 則
@@ -36,7 +36,7 @@ sources:
 
 ## 類別
 
-- [資訊與 AI](/subjects/ai-and-computing/)：21 則
+- [資訊與 AI](/subjects/ai-and-computing/)：20 則
 - [自然科學](/subjects/science/)：10 則
 - [數學](/subjects/math/)：5 則
 - [語文與寫作](/subjects/language-and-writing/)：32 則
@@ -44,7 +44,7 @@ sources:
 - [社會人文](/subjects/humanities/)：19 則
 - [商管與行銷](/subjects/business/)：9 則
 - [創業與企劃](/subjects/entrepreneurship/)：12 則
-- [設計](/subjects/design/)：22 則
+- [設計](/subjects/design/)：21 則
 - [美術](/subjects/fine-arts/)：27 則
 - [影音](/subjects/video/)：33 則
 - [音樂](/subjects/music/)：12 則
@@ -59,7 +59,7 @@ sources:
 
 ## 封存
 
-- [2026 年 12 月截止](/archive/2026-12/)：58 則
+- [2026 年 12 月截止](/archive/2026-12/)：59 則
 - [2026 年 11 月截止](/archive/2026-11/)：88 則
 - [2026 年 10 月截止](/archive/2026-10/)：86 則
 - [2026 年 9 月截止](/archive/2026-09/)：80 則
