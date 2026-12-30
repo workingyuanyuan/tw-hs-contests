@@ -136512,24 +136512,16 @@
     {
       "schema": 1,
       "id": "2027-shs-reading-reflection",
-      "title": "全國高級中等學校閱讀心得與小論文寫作比賽",
-      "edition": "115 學年度",
-      "summary": "全國高中職學生每學期投稿一篇課外書閱讀心得，或個人或三人內小組撰寫小論文。",
+      "title": "115學年度全國高級中等學校閱讀心得寫作比賽",
+      "edition": "115學年度",
+      "summary": "全國高中職在學學生（含同階段非學校型態實驗教育學生）選讀有頁碼的中、英文課外書，獨立撰寫閱讀心得，每學期限投一篇。",
       "organizers": [
         {
           "name": "教育部國民及學前教育署",
           "role": "指導"
         },
         {
-          "name": "全國高級中等學校圖書館輔導團（國立中興高級中學）",
-          "role": "主辦"
-        },
-        {
           "name": "國立嘉義高級工業職業學校",
-          "role": "承辦"
-        },
-        {
-          "name": "國立中興大學附屬高級中學",
           "role": "承辦"
         }
       ],
@@ -136547,36 +136539,24 @@
         ],
         "nomination": "school",
         "team_min": 1,
-        "team_max": 3,
+        "team_max": 1,
         "teacher": "required",
         "basis": "quote",
         "evidence": [
           {
             "url": "https://www.tngs.tn.edu.tw/wp-content/uploads/sites/54/2026/08/115閱讀心得實施計畫.pdf",
-            "quote": "全國高級中等學校在學學生（含高級中等教育階段非學校型態實驗教育學生，註冊事宜請洽全國高級中等學校圖書館輔導團）。"
+            "quote": "全國高級中等學校在學學生（含高級中等教育階段非學校型態實驗教育學\n生，註冊事宜請洽全國高級中等學校圖書館輔導團）。"
           },
           {
             "url": "https://www.tngs.tn.edu.tw/wp-content/uploads/sites/54/2026/08/115閱讀心得實施計畫.pdf",
-            "quote": "二、每位在學學生每學期僅能投稿一篇作品，每篇作品須為單一作者，不接受聯名投稿（休學生，請於復學後再行投稿）。"
-          },
-          {
-            "url": "https://www.tngs.tn.edu.tw/wp-content/uploads/sites/54/2026/08/115小論文比賽實施計畫.pdf",
-            "quote": "五、個人或小組參賽皆可，惟小組成員須同校同年級（可不同班），且最多3人為一小組。"
-          },
-          {
-            "url": "https://www.tngs.tn.edu.tw/wp-content/uploads/sites/54/2026/08/115小論文比賽實施計畫.pdf",
-            "quote": "二、參賽學校應先辦理校內初賽，再擇優作品參加投稿"
+            "quote": "每位在學學生每學期僅能投稿一篇作品，每篇作品須為單一作者，不接\n受聯名投稿（休學生，請於復學後再行投稿）。"
           },
           {
             "url": "https://www.tngs.tn.edu.tw/wp-content/uploads/sites/54/2026/08/115閱讀心得實施計畫.pdf",
-            "quote": "參賽學校於截稿後依表訂時間，透過校內篩選機制自行控管參賽數量。"
+            "quote": "參賽學校可參賽篇數為其班級數的兩倍（含進修學校，不含國中部）參賽\n作品須繳交切結書至承辦處室留存備查，未繳交者，請學校逕至中學生網站\n後臺刪除該作品。參賽學校於截稿後依表訂時間，透過校內篩選機制自行控\n管參賽數量。"
           },
           {
             "url": "https://www.tngs.tn.edu.tw/wp-content/uploads/sites/54/2026/08/115閱讀心得實施計畫.pdf",
-            "quote": "指導老師簽名："
-          },
-          {
-            "url": "https://www.tngs.tn.edu.tw/wp-content/uploads/sites/54/2026/08/115小論文比賽實施計畫.pdf",
             "quote": "指導老師簽名："
           }
         ]
@@ -136584,7 +136564,7 @@
       "dates": [
         {
           "kind": "other",
-          "label": "閱讀心得與小論文第一學期開放投稿",
+          "label": "第一學期投稿開始",
           "date": "2026-09-01",
           "time": null,
           "original": "115年9月1日",
@@ -136593,19 +136573,15 @@
             {
               "url": "https://www.tngs.tn.edu.tw/wp-content/uploads/sites/54/2026/08/115閱讀心得實施計畫.pdf",
               "quote": "第一學期：115年9月1日（星期二）至10月8日（星期四）中午12時止。"
-            },
-            {
-              "url": "https://www.tngs.tn.edu.tw/wp-content/uploads/sites/54/2026/08/115小論文比賽實施計畫.pdf",
-              "quote": "第一學期自115年9月1日（星期二）起至10月15日（星期四）中午12時止。"
             }
           ]
         },
         {
           "kind": "submission_deadline",
-          "label": "閱讀心得第一學期投稿截止",
+          "label": "第一學期閱讀心得投稿截止",
           "date": "2026-10-08",
           "time": "12:00",
-          "original": "115年9月1日（星期二）至10月8日（星期四）中午12時止",
+          "original": "10月8日（星期四）中午12時",
           "basis": "quote",
           "evidence": [
             {
@@ -136615,22 +136591,78 @@
           ]
         },
         {
-          "kind": "submission_deadline",
-          "label": "小論文第一學期投稿截止",
+          "kind": "other",
+          "label": "第一學期學校篩選作品並刪除未交切結書者",
           "date": "2026-10-15",
-          "time": "12:00",
-          "original": "115年9月1日（星期二）起至10月15日（星期四）中午12時止",
+          "time": null,
+          "original": "10月15日前",
           "basis": "quote",
           "evidence": [
             {
-              "url": "https://www.tngs.tn.edu.tw/wp-content/uploads/sites/54/2026/08/115小論文比賽實施計畫.pdf",
-              "quote": "第一學期自115年9月1日（星期二）起至10月15日（星期四）中午12時止。"
+              "url": "https://www.tngs.tn.edu.tw/wp-content/uploads/sites/54/2026/08/115閱讀心得實施計畫.pdf",
+              "quote": "參賽學校篩選參賽作品與刪除未繳交切\n結書之作品 \n10月15日前 \n3月15日前"
+            }
+          ]
+        },
+        {
+          "kind": "other",
+          "label": "第一學期系統刪除超出學校限額的作品",
+          "date": "2026-10-16",
+          "time": null,
+          "original": "10月16日",
+          "basis": "quote",
+          "evidence": [
+            {
+              "url": "https://www.tngs.tn.edu.tw/wp-content/uploads/sites/54/2026/08/115閱讀心得實施計畫.pdf",
+              "quote": "系統刪除參賽學校超出參賽篇數 \n10月16日 \n3月16日"
+            }
+          ]
+        },
+        {
+          "kind": "other",
+          "label": "第一學期分區召集學校分配評審學校截止",
+          "date": "2026-10-21",
+          "time": null,
+          "original": "10月21日",
+          "basis": "quote",
+          "evidence": [
+            {
+              "url": "https://www.tngs.tn.edu.tw/wp-content/uploads/sites/54/2026/08/115閱讀心得實施計畫.pdf",
+              "quote": "分區召集學校協調及分配負責評審學校 \n10月17日至 \n10月21日 \n3月17日至 \n3月21日"
+            }
+          ]
+        },
+        {
+          "kind": "other",
+          "label": "第一學期評審學校初審截止",
+          "date": "2026-11-05",
+          "time": null,
+          "original": "11月5日",
+          "basis": "quote",
+          "evidence": [
+            {
+              "url": "https://www.tngs.tn.edu.tw/wp-content/uploads/sites/54/2026/08/115閱讀心得實施計畫.pdf",
+              "quote": "評審學校初審，若遇疑似抄襲作品，請兩\n評審學校討論一致，並於中學生網站填\n寫抄襲紀錄。 \n10月22日至 \n11月5日 \n3月22日至 \n4月7日"
+            }
+          ]
+        },
+        {
+          "kind": "other",
+          "label": "第一學期分區召集學校複審截止",
+          "date": "2026-11-11",
+          "time": null,
+          "original": "11月11日",
+          "basis": "quote",
+          "evidence": [
+            {
+              "url": "https://www.tngs.tn.edu.tw/wp-content/uploads/sites/54/2026/08/115閱讀心得實施計畫.pdf",
+              "quote": "分區召集學校複審 \n11月6日至 \n11月11日 \n4月8日至 \n4月13日"
             }
           ]
         },
         {
           "kind": "result_announcement",
-          "label": "閱讀心得第一學期成績公告",
+          "label": "第一學期成績公告（分區未完成評審則順延）",
           "date": "2026-11-14",
           "time": null,
           "original": "115年11月14日前",
@@ -136638,27 +136670,41 @@
           "evidence": [
             {
               "url": "https://www.tngs.tn.edu.tw/wp-content/uploads/sites/54/2026/08/115閱讀心得實施計畫.pdf",
-              "quote": "一、 第一學期：115年11月14日前；第二學期：116年4月16日前。"
-            }
-          ]
-        },
-        {
-          "kind": "result_announcement",
-          "label": "小論文第一學期公布得獎名單",
-          "date": "2026-11-26",
-          "time": null,
-          "original": "115-11-26前",
-          "basis": "quote",
-          "evidence": [
-            {
-              "url": "https://www.tngs.tn.edu.tw/wp-content/uploads/sites/54/2026/08/115小論文比賽實施計畫.pdf",
-              "quote": "第一學期 115-11-26前"
+              "quote": "第一學期：115年11月14日前；第二學期：116年4月16日前。 \n二、 成績公告於中學生網站【https://www.shs.edu.tw】，點選「得獎作品」， \n若分區召集學校尚未完成評審工作，該分區得獎公告日期順延。"
             }
           ]
         },
         {
           "kind": "other",
-          "label": "閱讀心得與小論文第二學期開放投稿",
+          "label": "第一學期學校回報得獎作者姓名亂碼更正資料截止",
+          "date": "2026-11-18",
+          "time": null,
+          "original": "11月18日前",
+          "basis": "quote",
+          "evidence": [
+            {
+              "url": "https://www.tngs.tn.edu.tw/wp-content/uploads/sites/54/2026/08/115閱讀心得實施計畫.pdf",
+              "quote": "得獎作者姓名若有亂碼，請參賽學校將\n正確資料Email至輔導團總召集學校中\n興高中圖書館 \n11月18日前 \n4月20日前"
+            }
+          ]
+        },
+        {
+          "kind": "other",
+          "label": "第一學期總召集學校寄出獎狀期限",
+          "date": "2026-12-26",
+          "time": null,
+          "original": "12月26日前",
+          "basis": "quote",
+          "evidence": [
+            {
+              "url": "https://www.tngs.tn.edu.tw/wp-content/uploads/sites/54/2026/08/115閱讀心得實施計畫.pdf",
+              "quote": "圖書館輔導團總召集學校寄出獎狀 \n12月26日前 \n5月26日前"
+            }
+          ]
+        },
+        {
+          "kind": "other",
+          "label": "第二學期投稿開始",
           "date": "2027-02-01",
           "time": null,
           "original": "116年2月1日",
@@ -136667,19 +136713,15 @@
             {
               "url": "https://www.tngs.tn.edu.tw/wp-content/uploads/sites/54/2026/08/115閱讀心得實施計畫.pdf",
               "quote": "第二學期：116年2月1日（星期一）至3月10日（星期三）中午12時止。"
-            },
-            {
-              "url": "https://www.tngs.tn.edu.tw/wp-content/uploads/sites/54/2026/08/115小論文比賽實施計畫.pdf",
-              "quote": "第二學期自116年2月1日（星期一）起至3月15日（星期一）中午12時止。"
             }
           ]
         },
         {
           "kind": "submission_deadline",
-          "label": "閱讀心得第二學期投稿截止",
+          "label": "第二學期閱讀心得投稿截止",
           "date": "2027-03-10",
           "time": "12:00",
-          "original": "116年2月1日（星期一）至3月10日（星期三）中午12時止",
+          "original": "3月10日（星期三）中午12時",
           "basis": "quote",
           "evidence": [
             {
@@ -136689,22 +136731,78 @@
           ]
         },
         {
-          "kind": "submission_deadline",
-          "label": "小論文第二學期投稿截止",
+          "kind": "other",
+          "label": "第二學期學校篩選作品並刪除未交切結書者",
           "date": "2027-03-15",
-          "time": "12:00",
-          "original": "116年2月1日（星期一）起至3月15日（星期一）中午12時止",
+          "time": null,
+          "original": "3月15日前",
           "basis": "quote",
           "evidence": [
             {
-              "url": "https://www.tngs.tn.edu.tw/wp-content/uploads/sites/54/2026/08/115小論文比賽實施計畫.pdf",
-              "quote": "第二學期自116年2月1日（星期一）起至3月15日（星期一）中午12時止。"
+              "url": "https://www.tngs.tn.edu.tw/wp-content/uploads/sites/54/2026/08/115閱讀心得實施計畫.pdf",
+              "quote": "參賽學校篩選參賽作品與刪除未繳交切\n結書之作品 \n10月15日前 \n3月15日前"
+            }
+          ]
+        },
+        {
+          "kind": "other",
+          "label": "第二學期系統刪除超出學校限額的作品",
+          "date": "2027-03-16",
+          "time": null,
+          "original": "3月16日",
+          "basis": "quote",
+          "evidence": [
+            {
+              "url": "https://www.tngs.tn.edu.tw/wp-content/uploads/sites/54/2026/08/115閱讀心得實施計畫.pdf",
+              "quote": "系統刪除參賽學校超出參賽篇數 \n10月16日 \n3月16日"
+            }
+          ]
+        },
+        {
+          "kind": "other",
+          "label": "第二學期分區召集學校分配評審學校截止",
+          "date": "2027-03-21",
+          "time": null,
+          "original": "3月21日",
+          "basis": "quote",
+          "evidence": [
+            {
+              "url": "https://www.tngs.tn.edu.tw/wp-content/uploads/sites/54/2026/08/115閱讀心得實施計畫.pdf",
+              "quote": "分區召集學校協調及分配負責評審學校 \n10月17日至 \n10月21日 \n3月17日至 \n3月21日"
+            }
+          ]
+        },
+        {
+          "kind": "other",
+          "label": "第二學期評審學校初審截止",
+          "date": "2027-04-07",
+          "time": null,
+          "original": "4月7日",
+          "basis": "quote",
+          "evidence": [
+            {
+              "url": "https://www.tngs.tn.edu.tw/wp-content/uploads/sites/54/2026/08/115閱讀心得實施計畫.pdf",
+              "quote": "評審學校初審，若遇疑似抄襲作品，請兩\n評審學校討論一致，並於中學生網站填\n寫抄襲紀錄。 \n10月22日至 \n11月5日 \n3月22日至 \n4月7日"
+            }
+          ]
+        },
+        {
+          "kind": "other",
+          "label": "第二學期分區召集學校複審截止",
+          "date": "2027-04-13",
+          "time": null,
+          "original": "4月13日",
+          "basis": "quote",
+          "evidence": [
+            {
+              "url": "https://www.tngs.tn.edu.tw/wp-content/uploads/sites/54/2026/08/115閱讀心得實施計畫.pdf",
+              "quote": "分區召集學校複審 \n11月6日至 \n11月11日 \n4月8日至 \n4月13日"
             }
           ]
         },
         {
           "kind": "result_announcement",
-          "label": "閱讀心得第二學期成績公告",
+          "label": "第二學期成績公告（分區未完成評審則順延）",
           "date": "2027-04-16",
           "time": null,
           "original": "116年4月16日前",
@@ -136712,112 +136810,101 @@
           "evidence": [
             {
               "url": "https://www.tngs.tn.edu.tw/wp-content/uploads/sites/54/2026/08/115閱讀心得實施計畫.pdf",
-              "quote": "一、 第一學期：115年11月14日前；第二學期：116年4月16日前。"
+              "quote": "第一學期：115年11月14日前；第二學期：116年4月16日前。 \n二、 成績公告於中學生網站【https://www.shs.edu.tw】，點選「得獎作品」， \n若分區召集學校尚未完成評審工作，該分區得獎公告日期順延。"
             }
           ]
         },
         {
-          "kind": "result_announcement",
-          "label": "小論文第二學期公布得獎名單",
-          "date": "2027-04-26",
+          "kind": "other",
+          "label": "第二學期學校回報得獎作者姓名亂碼更正資料截止",
+          "date": "2027-04-20",
           "time": null,
-          "original": "116-04-26 前",
+          "original": "4月20日前",
           "basis": "quote",
           "evidence": [
             {
-              "url": "https://www.tngs.tn.edu.tw/wp-content/uploads/sites/54/2026/08/115小論文比賽實施計畫.pdf",
-              "quote": "第二學期 116-04-26 前"
+              "url": "https://www.tngs.tn.edu.tw/wp-content/uploads/sites/54/2026/08/115閱讀心得實施計畫.pdf",
+              "quote": "得獎作者姓名若有亂碼，請參賽學校將\n正確資料Email至輔導團總召集學校中\n興高中圖書館 \n11月18日前 \n4月20日前"
+            }
+          ]
+        },
+        {
+          "kind": "other",
+          "label": "第二學期總召集學校寄出獎狀期限",
+          "date": "2027-05-26",
+          "time": null,
+          "original": "5月26日前",
+          "basis": "quote",
+          "evidence": [
+            {
+              "url": "https://www.tngs.tn.edu.tw/wp-content/uploads/sites/54/2026/08/115閱讀心得實施計畫.pdf",
+              "quote": "圖書館輔導團總召集學校寄出獎狀 \n12月26日前 \n5月26日前"
             }
           ]
         }
       ],
       "deliverables": [
         {
-          "stage": "閱讀心得投稿",
-          "what": "中文或英文課外書的閱讀心得，含圖書作者與內容簡介、內容摘錄、我的觀點、討論議題四項，不得有圖片或表格",
+          "stage": "投稿",
+          "what": "在中學生網站依選書語言用繁體中文或英文撰寫，包含圖書作者與內容簡介、標明頁碼的內容摘錄、我的觀點（中文至少 1000 字或英文至少 600 字）和至少一個討論議題。作品不得含圖表、姓名或校名。",
           "how": "online"
         },
         {
-          "stage": "小論文投稿",
-          "what": "21 類主題擇一、以中文或英文撰寫的小論文，A4 直式 4 至 10 頁，依六大架構書寫，PDF 檔 5MB 內",
-          "how": "online"
-        },
-        {
-          "stage": "投稿後",
-          "what": "參賽作品切結書，交參賽學校留存",
-          "how": "unknown"
+          "stage": "校內繳交",
+          "what": "將參賽作品切結書交至學校承辦處室留存，未繳交者由學校刪除作品。",
+          "how": "onsite"
         }
       ],
       "attendance": {
-        "value": "none",
         "where": null,
+        "value": "none",
         "basis": "absent",
         "evidence": [
           {
-            "url": "https://www.tngs.tn.edu.tw/2026/08/03/%e3%80%90%e9%87%8d%e8%a6%81%e5%85%ac%e5%91%8a%e3%80%91113%e5%ad%b8%e5%b9%b4%e5%ba%a6%e5%85%a8%e5%9c%8b%e9%ab%98%e7%b4%9a%e4%b8%ad%e7%ad%89%e5%ad%b8%e6%a0%a1%e9%96%b1%e8%ae%80%e5%bf%83%e5%be%97/"
-          },
-          {
             "url": "https://www.tngs.tn.edu.tw/wp-content/uploads/sites/54/2026/08/115閱讀心得實施計畫.pdf"
-          },
-          {
-            "url": "https://www.tngs.tn.edu.tw/wp-content/uploads/sites/54/2026/08/115小論文比賽實施計畫.pdf"
           }
         ]
       },
       "fee": {
-        "value": "none",
         "amount": null,
+        "value": "none",
         "basis": "absent",
         "evidence": [
           {
-            "url": "https://www.tngs.tn.edu.tw/2026/08/03/%e3%80%90%e9%87%8d%e8%a6%81%e5%85%ac%e5%91%8a%e3%80%91113%e5%ad%b8%e5%b9%b4%e5%ba%a6%e5%85%a8%e5%9c%8b%e9%ab%98%e7%b4%9a%e4%b8%ad%e7%ad%89%e5%ad%b8%e6%a0%a1%e9%96%b1%e8%ae%80%e5%bf%83%e5%be%97/"
-          },
-          {
             "url": "https://www.tngs.tn.edu.tw/wp-content/uploads/sites/54/2026/08/115閱讀心得實施計畫.pdf"
-          },
-          {
-            "url": "https://www.tngs.tn.edu.tw/wp-content/uploads/sites/54/2026/08/115小論文比賽實施計畫.pdf"
           }
         ]
       },
       "prizes": {
-        "text": "閱讀心得與小論文皆依年級評分，分特優、優等、甲等三種等第，頒發獎狀。",
+        "text": "依年級評分，分為特優、優等、甲等，得獎者各獲獎狀一張。",
         "basis": "quote",
         "evidence": [
           {
             "url": "https://www.tngs.tn.edu.tw/wp-content/uploads/sites/54/2026/08/115閱讀心得實施計畫.pdf",
-            "quote": "四、 獎勵：比賽依年級評分，評審評比分為特優、優等、甲等三種等第，由執行單位頒發獎狀乙張，以資鼓勵。"
-          },
-          {
-            "url": "https://www.tngs.tn.edu.tw/wp-content/uploads/sites/54/2026/08/115小論文比賽實施計畫.pdf",
-            "quote": "二、獎勵：比賽依年級評分，評審評比分為特優、優等、甲等三種等第，頒發獎狀以資鼓勵。"
+            "quote": "比賽依年級評分，評審評比分為特優、優等、甲等三種等第，由執行單位\n頒發獎狀乙張，以資鼓勵。"
           }
         ]
       },
       "ai_policy": {
-        "value": "restricted",
+        "value": "banned",
         "basis": "quote",
         "evidence": [
           {
             "url": "https://www.tngs.tn.edu.tw/wp-content/uploads/sites/54/2026/08/115閱讀心得實施計畫.pdf",
-            "quote": "五、不得使用任何AI 工具輔助參賽。"
+            "quote": "不得使用任何AI 工具輔助參賽。"
           },
           {
-            "url": "https://www.tngs.tn.edu.tw/wp-content/uploads/sites/54/2026/08/115小論文比賽實施計畫.pdf",
-            "quote": "三、學生可利用AI工具進行主題之發想，但文章內容（含摘要、改寫、圖表等）不得以任何AI工具生成。"
+            "url": "https://www.tngs.tn.edu.tw/wp-content/uploads/sites/54/2026/08/115閱讀心得實施計畫.pdf",
+            "quote": "4. 參賽作品係由AI\n工具生成或修潤。"
           }
         ]
       },
       "links": {
-        "official": null,
+        "official": "https://www.shs.edu.tw",
         "rules": [
           {
-            "title": "115 學年度閱讀心得寫作比賽實施計畫",
+            "title": "115學年度閱讀心得寫作比賽實施計畫",
             "url": "https://www.tngs.tn.edu.tw/wp-content/uploads/sites/54/2026/08/115閱讀心得實施計畫.pdf"
-          },
-          {
-            "title": "115 學年度小論文寫作比賽實施計畫",
-            "url": "https://www.tngs.tn.edu.tw/wp-content/uploads/sites/54/2026/08/115小論文比賽實施計畫.pdf"
           }
         ],
         "registration": "https://www.shs.edu.tw"
@@ -136832,17 +136919,16 @@
         "last_verified": "2026-12-30",
         "method": "dual",
         "unread": [
-          "中學生網站「小論文寫作比賽」的「全國高級中等學校小論文寫作比賽格式說明暨評審要點」"
+          "中學生網站常見問題／如何投稿"
         ],
         "note": null,
         "readers": [
-          "claude-opus-5-5",
-          "claude-opus-5-5"
+          "gpt-6",
+          "gpt-6"
         ]
       },
       "first_seen": "2026-11-20",
-      "updated": "2026-12-01",
-      "conflict": "國立臺南女中公告頁寫小論文第2學期投稿至116年3月13日中午12時止，小論文實施計畫寫至116年3月15日（星期一）中午12時止。",
+      "updated": "2026-12-29",
       "level": "verified",
       "url": "https://yuanaruru.com/tw-hs-contests/contests/2027-shs-reading-reflection/",
       "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2027-shs-reading-reflection.md"

@@ -154,6 +154,17 @@ def mixed_with(levels) -> str:
     return "、".join(younger) + "學生" if younger else "其他對象"
 
 
+def screened_after_submission(rec) -> bool:
+    """Some schools select among works already submitted by students."""
+    e = rec["eligibility"]
+    if e["nomination"] != "school" or any(d["kind"] == "registration_deadline" for d in rec["dates"]):
+        return False
+    if not any(d["kind"] == "submission_deadline" for d in rec["dates"]):
+        return False
+    return any(re.search(r"截稿後(?:依表訂時間)?[，,]?透過校內篩選", re.sub(r"\s+", "", ev.get("quote", "")))
+               for ev in e["evidence"])
+
+
 def caveat(rec) -> str:
     """The one qualifier a reader most likely misses, as a sentence that stands alone."""
     e, f = rec["eligibility"], rec["fee"]
@@ -163,7 +174,10 @@ def caveat(rec) -> str:
     elif registration_full(rec):
         main = "高中職組與大專組皆已額滿，僅限報名成功者繳交作品。"
     elif state == "closed":
-        main = f"報名已於 {deadline_text(rec)} 截止。"
+        action = "投稿" if screened_after_submission(rec) else "報名"
+        main = f"{action}已於 {deadline_text(rec)} 截止。"
+    elif screened_after_submission(rec):
+        main = "學生先投稿，學校在截稿後篩選作品。"
     elif e["nomination"] == "school":
         main = "須由學校推薦或薦送，學生不能自行報名。"
     elif e["regions"] and e["regions"] != ["全國"] and not summary_names_regions(rec):
@@ -247,18 +261,19 @@ def contest_page(rec, linked_subjects=frozenset(SUBJECT_SLUGS), shared=frozenset
     # Research and provenance). The caveat names the deadline of a contest closed at build time.
     # A cancelled contest takes no entries: the first row says so in place of the deadline.
     cancelled = contest_state(rec).name == "cancelled"
+    screened = screened_after_submission(rec)
     full = not cancelled and registration_full(rec)
     if cancelled:
         entry = ("辦理情形", "已停辦")
     elif full:
         entry = ("高中職組報名", f"已額滿（原訂 {deadline_text(rec)} 截止），僅限報名成功者繳交作品")
     else:
-        entry = ("報名截止", deadline_text(rec))
+        entry = ("投稿截止" if screened else "報名截止", deadline_text(rec))
     rows = [
         entry,
         ("參賽對象", who),
         ("地區", "、".join(e["regions"])),
-        ("報名方式", "須由學校推薦或薦送" if e["nomination"] == "school" else ""),
+        ("報名方式", "須由學校推薦或薦送" if e["nomination"] == "school" and not screened else ""),
         ("隊伍", "；".join(parts)),
         ("費用", fee_text(rec)),
         ("主辦", organizers(rec)),
