@@ -3,7 +3,7 @@ title: "數學無國界大賽"
 description: "1 至 12 年級學生個人參加兩輪英文數學測驗，依成績或配額晉級在保加利亞舉行的夏季總決賽。"
 appliesTo: "2026-2027 賽季 這一屆"
 caveat: "高中職學生與國小、國中學生同組評比。簡章對第二輪競賽學校自辦考場繳交學生答題檔案的期限，英文寫 2 月 20 日前（Before Feb.20），中文寫 2 月 22 日前。"
-lastVerified: 2026-12-29
+lastVerified: 2026-12-30
 kind: "contest"
 deadline: "2027-02-02"
 sources:
