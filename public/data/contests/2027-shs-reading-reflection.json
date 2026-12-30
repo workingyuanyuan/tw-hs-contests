@@ -29,7 +29,7 @@
     "nomination": "school",
     "team_min": 1,
     "team_max": 1,
-    "teacher": "unknown",
+    "teacher": "required",
     "basis": "quote",
     "evidence": [
       {
@@ -43,6 +43,10 @@
       {
         "url": "https://www.tngs.tn.edu.tw/wp-content/uploads/sites/54/2026/08/115閱讀心得實施計畫.pdf",
         "quote": "參賽學校可參賽篇數為其班級數的兩倍（含進修學校，不含國中部）參賽\n作品須繳交切結書至承辦處室留存備查，未繳交者，請學校逕至中學生網站\n後臺刪除該作品。參賽學校於截稿後依表訂時間，透過校內篩選機制自行控\n管參賽數量。"
+      },
+      {
+        "url": "https://www.tngs.tn.edu.tw/wp-content/uploads/sites/54/2026/08/115閱讀心得實施計畫.pdf",
+        "quote": "指導老師簽名："
       }
     ]
   },
@@ -401,7 +405,7 @@
     }
   ],
   "verification": {
-    "last_verified": "2026-12-29",
+    "last_verified": "2026-12-30",
     "method": "dual",
     "unread": [
       "中學生網站常見問題／如何投稿"

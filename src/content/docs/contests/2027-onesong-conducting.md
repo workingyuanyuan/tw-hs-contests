@@ -3,7 +3,7 @@ title: "2027 灣聲國際音樂大賽——指揮大賽"
 description: "1992 年 1 月 15 日（含）以後出生的青年指揮繳交指揮影片，入選者現場指揮灣聲樂團演出臺灣作品。"
 appliesTo: "第三屆 這一屆"
 caveat: "高中職學生與大專生或社會人士同組評比。"
-lastVerified: 2026-12-29
+lastVerified: 2026-12-30
 kind: "contest"
 deadline: "2027-01-15"
 sources:

@@ -12,7 +12,7 @@ const data = entry.data;
 const id = pageId(entry.id);
 const isContest = data.kind === 'contest';
 const lines = isContest
-	? [data.title, data.cancelled ? '這一屆已停辦' : data.deadline ? `報名截止：${data.deadline}` : '', data.description, `${SITE}/${id}/`].filter(Boolean)
+	? [data.title, data.cancelled ? '這一屆已停辦' : data.deadline ? `報名截止：${data.deadline}` : data.caveat, data.description, `${SITE}/${id}/`].filter(Boolean)
 	: [];
 const text = lines.join('\n');
 const lineHref = `https://line.me/R/share?text=${encodeURIComponent(text)}`;

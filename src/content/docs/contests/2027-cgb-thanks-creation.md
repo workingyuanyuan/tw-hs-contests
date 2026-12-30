@@ -3,7 +3,7 @@ title: "2027年度感恩創作活動"
 description: "從幼稚園學童到成人，以感恩的人、事、物為主題，繳交繪圖、短文、新詩或自拍影片作品。"
 appliesTo: "2027 這一屆"
 caveat: "高中職學生與大專生或社會人士同組評比。"
-lastVerified: 2026-12-29
+lastVerified: 2026-12-30
 kind: "contest"
 deadline: "2027-03-15"
 sources:

@@ -3,7 +3,7 @@ title: "南投縣116年防火宣導教育壁報、書法比賽"
 description: "南投縣國小五年級至高中職學生參加防火宣導教育比賽，繳交壁報或書法作品。"
 appliesTo: "116年 這一屆"
 caveat: "日期與時間都是臺灣時間。"
-lastVerified: 2026-12-29
+lastVerified: 2026-12-30
 kind: "contest"
 deadline: "2027-03-05"
 sources:

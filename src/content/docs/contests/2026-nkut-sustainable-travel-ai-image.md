@@ -2,14 +2,13 @@
 title: "2026 南開盃全國永續旅遊 AI 圖像創作競賽"
 description: "大專與高中職學生個人參賽，以南投縣的永續旅遊為題，用指定的生成式 AI 工具創作圖像。"
 appliesTo: "2026 這一屆"
-caveat: "日期與時間都是臺灣時間。"
-lastVerified: 2026-12-29
+caveat: "高中職組與大專組皆已額滿，僅限報名成功者繳交作品。"
+lastVerified: 2026-12-30
 kind: "contest"
-deadline: "2026-12-30"
 sources:
   - title: "官方頁面"
     url: "https://sustaintravelai.nkut.net/"
-  - title: "報名頁面"
+  - title: "作品繳交與詢問"
     url: "https://lin.ee/OWTBOXY"
   - title: "競賽簡章（PDF）"
     url: "https://www.ltivs.ilc.edu.tw/app/index.php?Action=downloadfile&file=MUpvTmFnbnZnNERWSVlmejk1cVhmYTlGdGlFOFFhVHl2SENMS3gzR3c0V3QzQUNvM3lkMEdYNUNPNlZ1MlFYS1pQWjdIdDhEYWFCVEtPUkJReVJQWmlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=NnlHV0NqdWRpRnAyR2Z6SEFhZG5pakxwd1ZWdDFtM3JqZkFuQ1RkeGwxWT0="
@@ -21,7 +20,7 @@ sources:
 
 | 項目 | 內容 |
 | --- | --- |
-| 報名截止 | 2026-12-30 23:59 |
+| 高中職組報名 | 已額滿（原訂 2026-12-30 23:59 截止），僅限報名成功者繳交作品 |
 | 參賽對象 | 高中職、五專、大專；高中職自成一組 |
 | 地區 | 全國 |
 | 隊伍 | 1 人；可有指導老師 |
@@ -44,9 +43,9 @@ sources:
 
 | 日期 | 事項 |
 | --- | --- |
-| 2026-12-23 23:59 | 大專組報名截止 |
+| 2026-12-23 23:59 | 大專組報名截止（原訂，已額滿） |
 | 2026-12-28 10:00 | 大專組作品繳交開始 |
-| 2026-12-30 23:59 | 高中職組報名截止 |
+| 2026-12-30 23:59 | 高中職組報名截止（原訂，已額滿） |
 | 2027-01-04 19:00 | 高中職組作品繳交開始 |
 | 2027-01-04 23:59 | 大專組作品繳交截止 |
 | 2027-01-11 23:59 | 高中職組作品繳交截止 |

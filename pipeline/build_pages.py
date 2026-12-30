@@ -38,7 +38,7 @@ from pathlib import Path
 from urllib.parse import urlparse
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from validate import ROOT, Cache, check, contest_state  # noqa: E402
+from validate import ROOT, Cache, check, contest_state, registration_full  # noqa: E402
 import candidates as cq  # noqa: E402
 
 SITE = os.environ.get("SITE_URL", "https://yuanaruru.com/tw-hs-contests").rstrip("/")
@@ -171,6 +171,8 @@ def caveat(rec) -> str:
     state = contest_state(rec).name
     if state == "cancelled":
         main = "這一屆已停辦。"
+    elif registration_full(rec):
+        main = "高中職組與大專組皆已額滿，僅限報名成功者繳交作品。"
     elif state == "closed":
         action = "投稿" if screened_after_submission(rec) else "報名"
         main = f"{action}已於 {deadline_text(rec)} 截止。"
@@ -200,7 +202,7 @@ def source_titles(rec) -> dict:
     for link in rec["links"]["rules"]:
         titles[link["url"]] = link["title"]
     if rec["links"]["registration"]:
-        titles[rec["links"]["registration"]] = "報名頁面"
+        titles[rec["links"]["registration"]] = "作品繳交與詢問" if registration_full(rec) else "報名頁面"
     if rec["links"]["official"]:
         titles[rec["links"]["official"]] = "官方頁面"
     # A cached page may be the official page under a longer address (index.html); another page
@@ -260,8 +262,15 @@ def contest_page(rec, linked_subjects=frozenset(SUBJECT_SLUGS), shared=frozenset
     # A cancelled contest takes no entries: the first row says so in place of the deadline.
     cancelled = contest_state(rec).name == "cancelled"
     screened = screened_after_submission(rec)
+    full = not cancelled and registration_full(rec)
+    if cancelled:
+        entry = ("辦理情形", "已停辦")
+    elif full:
+        entry = ("高中職組報名", f"已額滿（原訂 {deadline_text(rec)} 截止），僅限報名成功者繳交作品")
+    else:
+        entry = ("投稿截止" if screened else "報名截止", deadline_text(rec))
     rows = [
-        ("辦理情形", "已停辦") if cancelled else ("投稿截止" if screened else "報名截止", deadline_text(rec)),
+        entry,
         ("參賽對象", who),
         ("地區", "、".join(e["regions"])),
         ("報名方式", "須由學校推薦或薦送" if e["nomination"] == "school" and not screened else ""),
@@ -289,7 +298,11 @@ def contest_page(rec, linked_subjects=frozenset(SUBJECT_SLUGS), shared=frozenset
     if dated:
         # A conflict between the organizer's documents is in the caveat (page notes); one fact appears once.
         body += ["", "## 時程", "", "| 日期 | 事項 |", "| --- | --- |"]
-        body += [f"| {d['date']} {d['time'] or ''} | {cell(d['label'])} |".replace("  |", " |") for d in dated]
+        for d in dated:
+            label = d["label"]
+            if full and d["kind"] == "registration_deadline":
+                label += "（原訂，已額滿）"
+            body.append(f"| {d['date']} {d['time'] or ''} | {cell(label)} |".replace("  |", " |"))
 
     fields = {
         "title": f"{rec['title']}（{rec['edition']}）" if rec["title"] in shared else rec["title"],
@@ -301,7 +314,7 @@ def contest_page(rec, linked_subjects=frozenset(SUBJECT_SLUGS), shared=frozenset
     }
     if cancelled:
         fields["cancelled"] = True  # the announcement text for class groups (src/components/Footer.astro)
-    else:
+    elif not full:
         fields["deadline"] = deadline(rec)[0]
     return frontmatter(fields, contest_sources(rec)) + "\n" + "\n".join(body) + "\n"
 
@@ -316,7 +329,12 @@ def contest_table(items, short=False) -> list:
         if short:
             rows.append(f"| {deadline_text(rec)} | {link} |")
         else:
-            due = "已停辦" if contest_state(rec).name == "cancelled" else deadline_text(rec)
+            if contest_state(rec).name == "cancelled":
+                due = "已停辦"
+            elif registration_full(rec):
+                due = "報名已額滿"
+            else:
+                due = deadline_text(rec)
             rows.append(f"| {due} | {link} {cell(rec['summary'])} | {cell(levels_text(rec['eligibility']['levels']))} |")
     return rows
 
@@ -333,7 +351,11 @@ def archive_answer(name: str, items) -> str:
     off = len(items) - len(closed)
     if not closed:
         return f"原訂 {name}截止的比賽 {off} 則已停辦。"
-    text = f"{name}已截止的比賽 " + first_last(closed, "最晚")
+    full = sum(registration_full(r) for r in closed)
+    if full:
+        text = f"{name}有 {len(closed)} 則比賽停止受理報名，其中 {full} 則名額已滿。"
+    else:
+        text = f"{name}已截止的比賽 " + first_last(closed, "最晚")
     return f"{text.removesuffix('。')}；另有 {off} 則已停辦。" if off else text
 
 

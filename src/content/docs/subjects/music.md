@@ -1,9 +1,9 @@
 ---
 title: "類別：音樂"
 description: "音樂類的比賽 12 則，最早在 2026-12-31 截止。"
-appliesTo: "資料更新至 2026-12-29"
+appliesTo: "資料更新至 2026-12-30"
 caveat: "截止日指新參賽者報名的最後一天，以臺灣時間計。"
-lastVerified: 2026-12-29
+lastVerified: 2026-12-30
 kind: "index"
 sidebar:
   label: "音樂"

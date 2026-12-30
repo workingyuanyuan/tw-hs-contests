@@ -3,7 +3,7 @@ title: "HSIL Hackathon 2027 臺灣站 健康與醫療系統創新黑客松"
 description: "年滿 15 歲者個人或組隊，在兩天內以 AI 發展解決健康與醫療問題的方案，並向評審簡報。"
 appliesTo: "2027 這一屆"
 caveat: "高中職學生與大專生或社會人士同組評比。HSIL 的報名指南、參賽者指南與報名表寫活動日期為 4 月 16–17 日；臺灣站官網寫 4 月 16–17 日是全球活動日期，臺灣站於 4 月 17–18 日舉行。"
-lastVerified: 2026-12-29
+lastVerified: 2026-12-30
 kind: "contest"
 deadline: "2027-03-07"
 sources:
