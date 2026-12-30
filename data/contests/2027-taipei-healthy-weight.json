@@ -1,0 +1,354 @@
+{
+  "schema": 1,
+  "id": "2027-taipei-healthy-weight",
+  "title": "健康體位比賽",
+  "edition": "116年度",
+  "summary": "臺北市高中職以下學生同校 10 人組隊，累積 8 週健康行為積點，登錄積點並繳交證明，以全隊平均積點排名。",
+  "organizers": [
+    {
+      "name": "臺北市政府教育局",
+      "role": "主辦"
+    },
+    {
+      "name": "臺北市松山區健康國民小學",
+      "role": "承辦"
+    }
+  ],
+  "categories": [
+    "醫護與照顧",
+    "體育"
+  ],
+  "eligibility": {
+    "levels": [
+      "國小",
+      "國中",
+      "高中",
+      "高職"
+    ],
+    "division": "separate",
+    "regions": [
+      "臺北市"
+    ],
+    "nomination": "none",
+    "team_min": 10,
+    "team_max": 10,
+    "teacher": "unknown",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.csghs.tp.edu.tw/wp-content/uploads/doc/zs233/健康體位活動簡章比賽.odt",
+        "quote": "活動對象：本市高中職以下在籍學生，以同校學生10人組隊報名參加，每校不限隊數，分為國小1-3年級組、4-6年級組、國中組、高中職組共4組分組競賽。"
+      },
+      {
+        "url": "https://www.csghs.tp.edu.tw/wp-content/uploads/doc/zs233/健康體位活動簡章比賽.odt",
+        "quote": "參賽者須於前述時間內於校內健康中心進行體位前測，由健康中心核章證明上傳，並於網站上點選報名登入，進行身體質量指數(BMI)試算"
+      }
+    ]
+  },
+  "dates": [
+    {
+      "kind": "registration_deadline",
+      "label": "報名截止（含體位前測與證明文件上傳）",
+      "date": "2027-03-12",
+      "time": null,
+      "original": "116年3月2日(星期二)至3月12日(星期五)止",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.csghs.tp.edu.tw/wp-content/uploads/doc/zs233/健康體位活動簡章比賽.odt",
+          "quote": "報名時間：116年3月2日(星期二)至3月12日(星期五)止。"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "比賽開始",
+      "date": "2027-03-15",
+      "time": null,
+      "original": "116年3月15日(星期一)",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.csghs.tp.edu.tw/wp-content/uploads/doc/zs233/健康體位活動簡章比賽.odt",
+          "quote": "比賽期間：116年3月15日(星期一)至116年5月9日(週日)，共計8週。"
+        }
+      ]
+    },
+    {
+      "kind": "submission_deadline",
+      "label": "第一週積點與師長證明文件上傳截止",
+      "date": "2027-03-23",
+      "time": "23:59",
+      "original": "3月22日(星期一) 00:00-3月23日(星期二) 23:59止",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.csghs.tp.edu.tw/wp-content/uploads/doc/zs233/健康體位活動簡章比賽.odt",
+          "quote": "第一週：3月22日(星期一) 00:00-3月23日(星期二) 23:59止"
+        },
+        {
+          "url": "https://www.csghs.tp.edu.tw/wp-content/uploads/doc/zs233/健康體位活動簡章比賽.odt",
+          "quote": "上傳文件日期：116年3月22日起每週一00:00-每週二23:59止，共8次。"
+        }
+      ]
+    },
+    {
+      "kind": "submission_deadline",
+      "label": "第二週積點與師長證明文件上傳截止",
+      "date": "2027-03-30",
+      "time": "23:59",
+      "original": "3月29日(星期一) 00:00-3月30日(星期二) 23:59止",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.csghs.tp.edu.tw/wp-content/uploads/doc/zs233/健康體位活動簡章比賽.odt",
+          "quote": "第二週：3月29日(星期一) 00:00-3月30日(星期二) 23:59止"
+        },
+        {
+          "url": "https://www.csghs.tp.edu.tw/wp-content/uploads/doc/zs233/健康體位活動簡章比賽.odt",
+          "quote": "上傳文件日期：116年3月22日起每週一00:00-每週二23:59止，共8次。"
+        }
+      ]
+    },
+    {
+      "kind": "submission_deadline",
+      "label": "第三週積點與師長證明文件上傳截止",
+      "date": "2027-04-08",
+      "time": "23:59",
+      "original": "4月7日(星期三) 00:00-4月8日(星期四) 23:59止",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.csghs.tp.edu.tw/wp-content/uploads/doc/zs233/健康體位活動簡章比賽.odt",
+          "quote": "第三週：4月7日(星期三) 00:00-4月8日(星期四) 23:59止"
+        },
+        {
+          "url": "https://www.csghs.tp.edu.tw/wp-content/uploads/doc/zs233/健康體位活動簡章比賽.odt",
+          "quote": "上傳文件日期：116年3月22日起每週一00:00-每週二23:59止，共8次。"
+        }
+      ]
+    },
+    {
+      "kind": "submission_deadline",
+      "label": "第四週積點與師長證明文件上傳截止",
+      "date": "2027-04-13",
+      "time": "23:59",
+      "original": "4月12日(星期一) 00:00-4月13日(星期二) 23:59止",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.csghs.tp.edu.tw/wp-content/uploads/doc/zs233/健康體位活動簡章比賽.odt",
+          "quote": "第四週：4月12日(星期一) 00:00-4月13日(星期二) 23:59止"
+        },
+        {
+          "url": "https://www.csghs.tp.edu.tw/wp-content/uploads/doc/zs233/健康體位活動簡章比賽.odt",
+          "quote": "上傳文件日期：116年3月22日起每週一00:00-每週二23:59止，共8次。"
+        }
+      ]
+    },
+    {
+      "kind": "submission_deadline",
+      "label": "第五週積點與師長證明文件上傳截止",
+      "date": "2027-04-20",
+      "time": "23:59",
+      "original": "4月19日(星期一) 00:00-4月20日(星期二) 23:59止",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.csghs.tp.edu.tw/wp-content/uploads/doc/zs233/健康體位活動簡章比賽.odt",
+          "quote": "第五週：4月19日(星期一) 00:00-4月20日(星期二) 23:59止"
+        },
+        {
+          "url": "https://www.csghs.tp.edu.tw/wp-content/uploads/doc/zs233/健康體位活動簡章比賽.odt",
+          "quote": "上傳文件日期：116年3月22日起每週一00:00-每週二23:59止，共8次。"
+        }
+      ]
+    },
+    {
+      "kind": "submission_deadline",
+      "label": "第六週積點與師長證明文件上傳截止",
+      "date": "2027-04-27",
+      "time": "23:59",
+      "original": "4月26日(星期一) 00:00-4月27日(星期二) 23:59止",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.csghs.tp.edu.tw/wp-content/uploads/doc/zs233/健康體位活動簡章比賽.odt",
+          "quote": "第六週：4月26日(星期一) 00:00-4月27日(星期二) 23:59止"
+        },
+        {
+          "url": "https://www.csghs.tp.edu.tw/wp-content/uploads/doc/zs233/健康體位活動簡章比賽.odt",
+          "quote": "上傳文件日期：116年3月22日起每週一00:00-每週二23:59止，共8次。"
+        }
+      ]
+    },
+    {
+      "kind": "submission_deadline",
+      "label": "第七週積點與師長證明文件上傳截止",
+      "date": "2027-05-04",
+      "time": "23:59",
+      "original": "5月3日(星期一) 00:00-5月4日(星期二) 23:59止",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.csghs.tp.edu.tw/wp-content/uploads/doc/zs233/健康體位活動簡章比賽.odt",
+          "quote": "第七週：5月3日(星期一) 00:00-5月4日(星期二) 23:59止"
+        },
+        {
+          "url": "https://www.csghs.tp.edu.tw/wp-content/uploads/doc/zs233/健康體位活動簡章比賽.odt",
+          "quote": "上傳文件日期：116年3月22日起每週一00:00-每週二23:59止，共8次。"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "比賽結束",
+      "date": "2027-05-09",
+      "time": null,
+      "original": "116年5月9日(週日)",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.csghs.tp.edu.tw/wp-content/uploads/doc/zs233/健康體位活動簡章比賽.odt",
+          "quote": "比賽期間：116年3月15日(星期一)至116年5月9日(週日)，共計8週。"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "體位後測開始（至 5 月 14 日止，核章後上傳證明文件）",
+      "date": "2027-05-10",
+      "time": null,
+      "original": "116年5月10日-14日間",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.csghs.tp.edu.tw/wp-content/uploads/doc/zs233/健康體位活動簡章比賽.odt",
+          "quote": "後測時間：116年5月10日-14日間於學校健康中心完成體位後測，經健康中心核章後上傳證明文件（附件1）。"
+        }
+      ]
+    },
+    {
+      "kind": "submission_deadline",
+      "label": "第八週積點與師長證明文件上傳截止",
+      "date": "2027-05-11",
+      "time": "23:59",
+      "original": "5月10日(星期一) 00:00-5月11日(星期二) 23:59止",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.csghs.tp.edu.tw/wp-content/uploads/doc/zs233/健康體位活動簡章比賽.odt",
+          "quote": "第八週：5月10日(星期一) 00:00-5月11日(星期二) 23:59止"
+        },
+        {
+          "url": "https://www.csghs.tp.edu.tw/wp-content/uploads/doc/zs233/健康體位活動簡章比賽.odt",
+          "quote": "上傳文件日期：116年3月22日起每週一00:00-每週二23:59止，共8次。"
+        }
+      ]
+    }
+  ],
+  "deliverables": [
+    {
+      "stage": "報名",
+      "what": "全隊體位前測資料（附件1，學校健康中心核章），並在活動網站試算 BMI",
+      "how": "online"
+    },
+    {
+      "stage": "比賽期間（每週）",
+      "what": "前一週的多喝水、減少含糖飲料、多運動、多吃蔬菜、吃優質蛋白、睡飽飽積點，以及教師簽章的每週師長證明（附件2）",
+      "how": "online"
+    },
+    {
+      "stage": "賽後",
+      "what": "全隊體位後測資料（附件1，學校健康中心核章）",
+      "how": "online"
+    }
+  ],
+  "attendance": {
+    "value": "none",
+    "where": null,
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://www.csghs.tp.edu.tw/wp-content/uploads/doc/zs233/健康體位活動簡章比賽.odt"
+      }
+    ]
+  },
+  "fee": {
+    "value": "none",
+    "amount": null,
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://www.csghs.tp.edu.tw/wp-content/uploads/doc/zs233/健康體位活動簡章比賽.odt"
+      }
+    ]
+  },
+  "prizes": {
+    "text": "優勝獎（各組分別取前 3 名）：第一名禮券 2,000 元、第二名 1,000 元、第三名 800 元。學校健康獎（依各組參與率與參與隊數積分，頒給學校）：第一名禮券 10,000 元、第二名 8,000 元、第三名 6,000 元；參與率過低時名次得從缺。",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.csghs.tp.edu.tw/wp-content/uploads/doc/zs233/健康體位活動簡章比賽.odt",
+        "quote": "優勝奬：各組分別取前3名，獲得禮券如下表："
+      },
+      {
+        "url": "https://www.csghs.tp.edu.tw/wp-content/uploads/doc/zs233/健康體位活動簡章比賽.odt",
+        "quote": "禮券 2,000元 1,000元 800元"
+      },
+      {
+        "url": "https://www.csghs.tp.edu.tw/wp-content/uploads/doc/zs233/健康體位活動簡章比賽.odt",
+        "quote": "健康獎積分計算：各組參與率×50%＋各組參與隊數積分，總分最高之學校，可獲學校健康獎"
+      },
+      {
+        "url": "https://www.csghs.tp.edu.tw/wp-content/uploads/doc/zs233/健康體位活動簡章比賽.odt",
+        "quote": "禮券 10,000元 8,000元 6,000元"
+      },
+      {
+        "url": "https://www.csghs.tp.edu.tw/wp-content/uploads/doc/zs233/健康體位活動簡章比賽.odt",
+        "quote": "各組學校健康獎若參與率過低，主辦單位有權將名次從缺。"
+      }
+    ]
+  },
+  "ai_policy": {
+    "value": "not_mentioned",
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://www.csghs.tp.edu.tw/wp-content/uploads/doc/zs233/健康體位活動簡章比賽.odt"
+      }
+    ]
+  },
+  "links": {
+    "official": "https://eatingright.tp.edu.tw/mybmi/index.php",
+    "rules": [
+      {
+        "title": "116年度「健康體位比賽」活動簡章（ODT）",
+        "url": "https://www.csghs.tp.edu.tw/wp-content/uploads/doc/zs233/健康體位活動簡章比賽.odt"
+      }
+    ],
+    "registration": "https://eatingright.tp.edu.tw/mybmi/index.php"
+  },
+  "found_via": [
+    {
+      "name": "eatingright.tp.edu.tw",
+      "url": "https://eatingright.tp.edu.tw/mybmi/index.php"
+    },
+    {
+      "name": "中山女高 最新消息",
+      "url": "https://www.csghs.tp.edu.tw/news/%e6%95%99%e8%82%b2%e5%b1%80%e8%88%89%e8%be%a6116%e5%b9%b4%e5%ba%a6%e3%80%8c%e5%81%a5%e5%ba%b7%e9%ab%94%e4%bd%8d%e6%af%94%e8%b3%bd%e3%80%8d/"
+    }
+  ],
+  "verification": {
+    "last_verified": "2026-12-30",
+    "method": "dual",
+    "unread": [],
+    "note": null,
+    "readers": [
+      "claude-opus-5-6",
+      "claude-opus-5-6"
+    ]
+  },
+  "first_seen": "2026-12-30",
+  "updated": "2026-12-30"
+}

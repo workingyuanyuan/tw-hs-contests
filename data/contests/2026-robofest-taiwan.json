@@ -1,0 +1,251 @@
+{
+  "schema": 1,
+  "id": "2026-robofest-taiwan",
+  "title": "2026-2027 Robofest 世界機器人大賽台灣選拔賽",
+  "edition": "2026-2027（第八屆全國賽）",
+  "summary": "1 至 5 人組隊，就主題賽、水瓶相撲、科展創意、無人機等賽項設計機器人或程式參賽。",
+  "organizers": [
+    {
+      "name": "國際AI教育協會(IAIEA)",
+      "role": "主辦"
+    },
+    {
+      "name": "元智大學",
+      "role": "主辦"
+    },
+    {
+      "name": "數位發展部數位產業署",
+      "role": "指導"
+    },
+    {
+      "name": "桃園市政府青年事務局",
+      "role": "指導"
+    }
+  ],
+  "categories": [
+    "工程與製造",
+    "資訊與 AI"
+  ],
+  "eligibility": {
+    "levels": [
+      "國小",
+      "國中",
+      "高中",
+      "高職",
+      "五專",
+      "大專"
+    ],
+    "division": "mixed",
+    "regions": [
+      "全國"
+    ],
+    "nomination": "none",
+    "team_min": 1,
+    "team_max": 5,
+    "teacher": "required",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.k12ea.gov.tw/Tw/Common/Downloader?id=f62640a9-1da1-4f35-8cb8-b2da52ad992d",
+        "quote": "全國各級大學、高中、高職、五專、國中、小學、幼兒園"
+      },
+      {
+        "url": "https://www.k12ea.gov.tw/Tw/Common/Downloader?id=f62640a9-1da1-4f35-8cb8-b2da52ad992d",
+        "quote": "比賽項目依不同年齡區分為入門組/探索組、初級組、高級組、大專組進行選拔："
+      },
+      {
+        "url": "https://www.k12ea.gov.tw/Tw/Common/Downloader?id=f62640a9-1da1-4f35-8cb8-b2da52ad992d",
+        "quote": "高級組 \n9-12 年級 \n9-12 年級 \n9-12 年級 \n高級輕量組 9-12 年級 \n高級重量組 9-12 年級"
+      },
+      {
+        "url": "https://www.k12ea.gov.tw/Tw/Common/Downloader?id=f62640a9-1da1-4f35-8cb8-b2da52ad992d",
+        "quote": "1～5 人 \n1～2 位成年指導老師 \n1～4 人 \n1～2 位成年指導老師"
+      },
+      {
+        "url": "https://www.k12ea.gov.tw/Tw/Common/Downloader?id=f62640a9-1da1-4f35-8cb8-b2da52ad992d",
+        "quote": "報名方式：採線上報名"
+      }
+    ]
+  },
+  "dates": [
+    {
+      "kind": "registration_deadline",
+      "label": "線上報名及匯款截止",
+      "date": "2026-12-30",
+      "time": "23:59",
+      "original": "2026/12/30(星期三)23:59",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.k12ea.gov.tw/Tw/Common/Downloader?id=f62640a9-1da1-4f35-8cb8-b2da52ad992d",
+          "quote": "即日起至 2026/12/30(星期三)23:59 止，請於時間內完成報名及匯款。"
+        },
+        {
+          "url": "https://www.k12ea.gov.tw/Tw/Annc/Detail?filter=AC097895-3399-4890-8891-FC005A77CCB3&id=3ba35f11-46bc-4645-b8f0-c27e3d4c3b02",
+          "quote": "報名時間: 即日起至2026/12/30 (星期三)23:59 止"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "教練會議（線上）",
+      "date": "2027-01-05",
+      "time": "13:00",
+      "original": "2027 年 1 月 5 日(二) 13:00-14:30",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.k12ea.gov.tw/Tw/Common/Downloader?id=f62640a9-1da1-4f35-8cb8-b2da52ad992d",
+          "quote": "教練會議日期:2027 年 1 月 5 日(二) 13:00-14:30 線上會議"
+        }
+      ]
+    },
+    {
+      "kind": "final_event",
+      "label": "競賽第一天（主題賽、醫療機器人、藝術機器人、水瓶相撲賽等；賽程暫定）",
+      "date": "2027-03-06",
+      "time": null,
+      "original": "2027 年3 月6 日(星期六)",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.k12ea.gov.tw/Tw/Common/Downloader?id=f62640a9-1da1-4f35-8cb8-b2da52ad992d",
+          "quote": "競賽日期:2027 年3 月6 日(星期六)、2027 年3 月7 日(星期日)"
+        }
+      ]
+    },
+    {
+      "kind": "final_event",
+      "label": "競賽第二天（未知任務挑戰賽、跟隨領航者、科展創意賽、視覺辨識主題賽等）及頒獎典禮（賽程暫定）",
+      "date": "2027-03-07",
+      "time": null,
+      "original": "2027 年3 月7 日(星期日)",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.k12ea.gov.tw/Tw/Common/Downloader?id=f62640a9-1da1-4f35-8cb8-b2da52ad992d",
+          "quote": "競賽日期:2027 年3 月6 日(星期六)、2027 年3 月7 日(星期日)"
+        },
+        {
+          "url": "https://www.k12ea.gov.tw/Tw/Common/Downloader?id=f62640a9-1da1-4f35-8cb8-b2da52ad992d",
+          "quote": "【閉幕典禮 17:30-18:30】閉幕暨頒獎典禮"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "世界賽開始（台灣代表隊，韓國首爾，至 5 月 31 日）",
+      "date": "2027-05-28",
+      "time": null,
+      "original": "2027/5/28-5/31",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.k12ea.gov.tw/Tw/Common/Downloader?id=f62640a9-1da1-4f35-8cb8-b2da52ad992d",
+          "quote": "28 屆Robofest 世界賽於2027/5/28-5/31 於韓國首爾舉行"
+        }
+      ]
+    }
+  ],
+  "deliverables": [
+    {
+      "stage": "報名",
+      "what": "比賽報名表；匯款繳費後再填匯款完成表單",
+      "how": "online"
+    },
+    {
+      "stage": "競賽",
+      "what": "自備比賽器材、軟體及電腦，由選手親自操作，教練不得進場指導",
+      "how": "onsite"
+    }
+  ],
+  "attendance": {
+    "value": "all",
+    "where": "元智大學體育館（桃園市中壢區遠東路135號）",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.k12ea.gov.tw/Tw/Common/Downloader?id=f62640a9-1da1-4f35-8cb8-b2da52ad992d",
+        "quote": "比賽地點：元智大學體育館（桃園市中壢區遠東路135 號）"
+      },
+      {
+        "url": "https://www.k12ea.gov.tw/Tw/Common/Downloader?id=f62640a9-1da1-4f35-8cb8-b2da52ad992d",
+        "quote": "參賽隊伍需自備比賽器材、軟體及電腦。"
+      }
+    ]
+  },
+  "fee": {
+    "value": "required",
+    "amount": "高中職可參加的賽項 6,700 元，其中水瓶相撲賽 5,900 元；全隊皆為偏遠地區學校學生者減免 20%（5,360 元、4,720 元）",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.k12ea.gov.tw/Tw/Common/Downloader?id=f62640a9-1da1-4f35-8cb8-b2da52ad992d",
+        "quote": "報名費 \n6,700 元 \n6,700 元 \n6,700 元 \n5,900 元 \n偏遠地區 \n報名費 \n5,360 元 \n5,360 元 \n5,360 元 \n4,720 元"
+      },
+      {
+        "url": "https://www.k12ea.gov.tw/Tw/Common/Downloader?id=f62640a9-1da1-4f35-8cb8-b2da52ad992d",
+        "quote": "偏遠地區學校必需整隊選手皆為偏遠地區學校學生組成才享有報名費減免"
+      }
+    ]
+  },
+  "prizes": {
+    "text": "主題賽、未知任務挑戰賽、水瓶相撲賽、無人機、視覺辨識賽項設第一至第三名、多名佳作和裁判獎；科展創意賽、藝術機器人、醫療機器人設第一至第三名及多名金獎、銀獎、銅獎、裁判獎。每位參賽者可獲美國勞倫斯理工大學英文參賽證書與參賽獎牌，並選出台灣代表隊參加世界賽。",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.k12ea.gov.tw/Tw/Common/Downloader?id=f62640a9-1da1-4f35-8cb8-b2da52ad992d",
+        "quote": "依照參賽人數設置第一名、第二名、第三名以及多名佳作和裁判獎。"
+      },
+      {
+        "url": "https://www.k12ea.gov.tw/Tw/Common/Downloader?id=f62640a9-1da1-4f35-8cb8-b2da52ad992d",
+        "quote": "依照總成績設置第一名、第二名、第三名，以及多名金獎、銀獎、銅獎及裁判獎。"
+      },
+      {
+        "url": "https://www.k12ea.gov.tw/Tw/Common/Downloader?id=f62640a9-1da1-4f35-8cb8-b2da52ad992d",
+        "quote": "每位參賽者可獲得美國勞倫斯理工大學英文參賽證書、參賽獎牌"
+      },
+      {
+        "url": "https://www.k12ea.gov.tw/Tw/Common/Downloader?id=f62640a9-1da1-4f35-8cb8-b2da52ad992d",
+        "quote": "裁判依照比賽內容及規則選出台灣代\n表隊伍參加世界賽。"
+      }
+    ]
+  },
+  "ai_policy": {
+    "value": "unknown",
+    "basis": "unread",
+    "evidence": []
+  },
+  "links": {
+    "official": "https://robofest.me/",
+    "rules": [
+      {
+        "title": "報名簡章",
+        "url": "https://www.k12ea.gov.tw/Tw/Common/Downloader?id=f62640a9-1da1-4f35-8cb8-b2da52ad992d"
+      }
+    ],
+    "registration": "https://forms.gle/aUjzAbhBx4ct57ug7"
+  },
+  "found_via": [
+    {
+      "name": "教育部國民及學前教育署 公文公告平台",
+      "url": "https://www.k12ea.gov.tw/Tw/Annc/Detail?filter=AC097895-3399-4890-8891-FC005A77CCB3&id=3ba35f11-46bc-4645-b8f0-c27e3d4c3b02"
+    }
+  ],
+  "verification": {
+    "last_verified": "2026-12-30",
+    "method": "dual",
+    "unread": [
+      "各賽項賽規（比賽網站）",
+      "比賽報名表",
+      "匯款完成表單"
+    ],
+    "note": null,
+    "readers": [
+      "claude-opus-5-6",
+      "claude-opus-5-6"
+    ]
+  },
+  "first_seen": "2026-12-30",
+  "updated": "2026-12-30"
+}

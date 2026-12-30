@@ -2,7 +2,7 @@
 
 Run: uv run -q --isolated --with pymupdf --with playwright python -I pipeline/fetch.py <url> [<url> ...]
 
-Handles HTML, plain text, PDF, Word (.docx), PowerPoint (.pptx), Google Docs, Sheets and
+Handles HTML, plain text, PDF, Word (.docx), PowerPoint (.pptx), OpenDocument text (.odt), Google Docs, Sheets and
 Slides (exported as text), Google Drive files (downloaded) and Google Drive folders (the
 list of files). A page whose content is drawn by JavaScript is rendered in headless
 Chromium. Images, and the pages of a PDF with almost no text (scanned, or text drawn as outlines), are read by OCR
@@ -187,10 +187,27 @@ def from_pdf(body: bytes):
     return texts, unique_links(links), {"pages": pages}, scanned
 
 
+def from_odt(xml: str):
+    """(text, links) of an OpenDocument text's content.xml: one paragraph, heading or line break per
+    line, without comments and the text that tracked changes deleted."""
+    import html as htmllib  # noqa: PLC0415
+
+    xml = re.sub(r"<(office:annotation|text:tracked-changes)[ >].*?</\1>", "", xml, flags=re.S)
+    links = [{"text": " ".join(htmllib.unescape(re.sub(r"<[^>]+>", "", inner)).split()), "url": htmllib.unescape(url)}
+             for url, inner in re.findall(r'<text:a [^>]*?xlink:href="(https?://[^"]+)"[^>]*>(.*?)</text:a>', xml, re.S)]
+    xml = re.sub(r"\s*\n\s*", " ", xml)  # a line end in the XML is a space, not a paragraph
+    xml = re.sub(r"<text:(?:s|tab)(?: [^>]*)?/>", " ", xml)
+    xml = re.sub(r"<text:line-break\s*/>|</text:(?:p|h)>", "\n", xml)
+    return tidy(htmllib.unescape(re.sub(r"<[^>]+>", "", xml))), unique_links(links)
+
+
 def from_office(body: bytes):
-    """Text of a .docx or .pptx: the w:t / a:t runs, one paragraph per line."""
+    """Text of a .docx or .pptx (the w:t / a:t runs, one paragraph per line) or of an .odt (from_odt)."""
     with zipfile.ZipFile(io.BytesIO(body)) as z:
         names = z.namelist()
+        if "mimetype" in names and z.read("mimetype").startswith(b"application/vnd.oasis.opendocument.text"):
+            text, links = from_odt(z.read("content.xml").decode("utf-8", errors="replace"))
+            return text, links, {"kind": "odt"}
         if "word/document.xml" in names:
             parts = ["word/document.xml"]
             kind = "docx"
@@ -199,7 +216,7 @@ def from_office(body: bytes):
                            key=lambda n: int(re.search(r"(\d+)", n.rsplit("/", 1)[1]).group(1)))
             kind = "pptx"
         if not parts:
-            raise FetchError("zip file that is neither .docx nor .pptx")
+            raise FetchError("zip file that is not .docx, .pptx or .odt")
         lines = []
         for name in parts:
             xml = z.read(name).decode("utf-8", errors="replace")

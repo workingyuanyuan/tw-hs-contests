@@ -3,7 +3,7 @@
   "id": "2027-yjs-creative-painting",
   "title": "2027裕珍馨創意繪畫比賽",
   "edition": "2027",
-  "summary": "國小學童至銀髮族依畫稿上印製的圖形聯想創作，繳交一幅繪畫作品。",
+  "summary": "國小學生到 65 歲以上長者分七組，各依畫紙上印製的圖形展開聯想，畫一幅主題不限的作品。",
   "organizers": [
     {
       "name": "財團法人裕珍馨文化基金會",
@@ -46,12 +46,12 @@
     "nomination": "none",
     "team_min": 1,
     "team_max": 1,
-    "teacher": "unknown",
+    "teacher": "none",
     "basis": "quote",
     "evidence": [
       {
         "url": "https://www.yjs.com.tw/Foundation/Detail/675",
-        "quote": "本次 2027 繪畫比賽開放兒童、學生及社會大眾參加，活動詳情如下"
+        "quote": "本次 2027 繪畫比賽開放兒童、學生及社會大眾參加"
       },
       {
         "url": "https://www.yjs.com.tw/Foundation/Detail/675",
@@ -59,11 +59,7 @@
       },
       {
         "url": "https://www.yjs.com.tw/Foundation/Detail/675",
-        "quote": "繪畫材料及表現方式不限；每位參賽者限參加 1 幅作品，且不得共同創作。"
-      },
-      {
-        "url": "https://cdn.bountyhunter.co/file-presign/7bdaad5b-cf05-436b-b719-de2ef235d430.jpg?dl=2027-%E8%A3%95%E7%8F%8D%E9%A6%A8%E5%89%B5%E6%84%8F%E7%B9%AA%E7%95%AB%E6%AF%94%E8%B3%BD%E6%B5%B7%E5%A0%B1.jpg",
-        "quote": "作品完成後填寫背面報名資訊"
+        "quote": "每位參賽者限參加 1 幅作品，且不得共同創作。"
       },
       {
         "url": "https://bhuntr.com/tw/competitions/unlw3vgk5b7vy0a9wh",
@@ -77,7 +73,7 @@
       "label": "營業點開始發放畫稿",
       "date": "2026-12-24",
       "time": null,
-      "original": "2026/12/24",
+      "original": "2026 年 12 月 24 日起",
       "basis": "quote",
       "evidence": [
         {
@@ -87,30 +83,20 @@
       ]
     },
     {
-      "kind": "other",
-      "label": "開始徵件",
-      "date": "2027-02-15",
+      "kind": "submission_deadline",
+      "label": "作品收件截止（郵寄以郵戳為憑，親送以營業點營業時間為準）",
+      "date": "2027-03-31",
       "time": null,
       "original": "2027 年 2 月 15 日至 3 月 31 日（含）止",
       "basis": "quote",
       "evidence": [
         {
           "url": "https://www.yjs.com.tw/Foundation/Detail/675",
-          "quote": "2027 年 2 月 15 日至 3 月 31 日（含）止。"
-        }
-      ]
-    },
-    {
-      "kind": "submission_deadline",
-      "label": "徵件截止（郵寄以郵戳為憑，親送以營業點營業時間為準）",
-      "date": "2027-03-31",
-      "time": null,
-      "original": "郵寄以 2027 年 3 月 31 日（含）郵戳為憑",
-      "basis": "quote",
-      "evidence": [
+          "quote": "2027 年 2 月 15 日至 3 月 31 日（含）止。參賽作品可親送裕珍馨營業點或郵寄；親送以營業點營業時間為準，郵寄以 2027 年 3 月 31 日（含）郵戳為憑，逾期恕不受理。"
+        },
         {
-          "url": "https://www.yjs.com.tw/Foundation/Detail/675",
-          "quote": "參賽作品可親送裕珍馨營業點或郵寄；親送以營業點營業時間為準，郵寄以 2027 年 3 月 31 日（含）郵戳為憑，逾期恕不受理。"
+          "url": "https://drive.google.com/file/d/1Exdg3C6znN3hr2zjjkdqe58CkLxziWfE/view",
+          "quote": "一、徵件期間：2027年2月15日至3月31日(含)止。"
         }
       ]
     },
@@ -124,13 +110,17 @@
       "evidence": [
         {
           "url": "https://www.yjs.com.tw/Foundation/Detail/675",
-          "quote": "得獎名單將於 2027 年 5 月 3 日 公布於裕珍馨官方網站，主辦單位並將依報名資料通知。"
+          "quote": "得獎名單將於 2027 年 5 月 3 日 公布於裕珍馨官方網站"
+        },
+        {
+          "url": "https://drive.google.com/file/d/1Exdg3C6znN3hr2zjjkdqe58CkLxziWfE/view",
+          "quote": "得獎名單將於2027年5月3日公布於裕珍馨官方網站"
         }
       ]
     },
     {
       "kind": "other",
-      "label": "得獎作品展覽開始（至 2027-07-18，裕珍馨大甲三寶文化館）",
+      "label": "得獎作品展覽開始（預計展至 7 月 18 日）",
       "date": "2027-06-05",
       "time": null,
       "original": "2027 年 6 月 5 日至 7 月 18 日",
@@ -138,21 +128,21 @@
       "evidence": [
         {
           "url": "https://www.yjs.com.tw/Foundation/Detail/675",
-          "quote": "預計於 2027 年 6 月 5 日至 7 月 18 日 在裕珍馨大甲三寶文化館公開展出；展覽日期如有變動，以公告為主。"
+          "quote": "預計於 2027 年 6 月 5 日至 7 月 18 日 在裕珍馨大甲三寶文化館公開展出"
         }
       ]
     },
     {
       "kind": "other",
-      "label": "得獎作品展覽結束",
-      "date": "2027-07-18",
+      "label": "頒獎典禮（預計 2027 年 6 月，臺中市大甲中正紀念堂）",
+      "date": null,
       "time": null,
-      "original": "2027 年 6 月 5 日至 7 月 18 日",
+      "original": "2027 年 6 月",
       "basis": "quote",
       "evidence": [
         {
           "url": "https://www.yjs.com.tw/Foundation/Detail/675",
-          "quote": "預計於 2027 年 6 月 5 日至 7 月 18 日 在裕珍馨大甲三寶文化館公開展出；展覽日期如有變動，以公告為主。"
+          "quote": "預計於 2027 年 6 月 在臺中市大甲中正紀念堂舉行"
         }
       ]
     }
@@ -160,7 +150,7 @@
   "deliverables": [
     {
       "stage": "徵件",
-      "what": "畫在八開圖畫紙（約 26 × 38 公分）或 A3 印製畫稿上的作品 1 幅，不收立體剪貼或數位作品，背面填寫報名資料；郵寄或親送裕珍馨營業點",
+      "what": "用裕珍馨畫稿（八開約 26 × 38 公分，或以 A3 雙面列印）完成的原作 1 幅，並填妥背面的參賽者資料；材料不限，不收立體剪貼與數位作品；郵寄或親送裕珍馨營業點",
       "how": "mail"
     }
   ],
@@ -170,13 +160,10 @@
     "basis": "absent",
     "evidence": [
       {
-        "url": "https://www.yjs.com.tw/Foundation/Detail/675"
-      },
-      {
         "url": "https://drive.google.com/file/d/1Exdg3C6znN3hr2zjjkdqe58CkLxziWfE/view"
       },
       {
-        "url": "https://bhuntr.com/tw/competitions/unlw3vgk5b7vy0a9wh"
+        "url": "https://www.yjs.com.tw/Foundation/Detail/675"
       }
     ]
   },
@@ -186,31 +173,20 @@
     "basis": "absent",
     "evidence": [
       {
-        "url": "https://www.yjs.com.tw/Foundation/Detail/675"
-      },
-      {
         "url": "https://drive.google.com/file/d/1Exdg3C6znN3hr2zjjkdqe58CkLxziWfE/view"
       },
       {
-        "url": "https://bhuntr.com/tw/competitions/unlw3vgk5b7vy0a9wh"
+        "url": "https://www.yjs.com.tw/Foundation/Detail/675"
       }
     ]
   },
   "prizes": {
-    "text": "每組金牌獎 1 名獎金 5,000 元、銀牌獎 2 名各 3,000 元、銅牌獎 3 名各 1,000 元，皆附獎狀乙只及裕珍馨禮盒乙盒；佳作 5 名獎狀乙只及禮盒乙盒。收件不足或未達水準得從缺。",
+    "text": "每組金牌獎 1 名 5,000 元、銀牌獎 2 名各 3,000 元、銅牌獎 3 名各 1,000 元、佳作 5 名，皆附獎狀與裕珍馨禮盒。作品未達水準或件數不足時，獎項得從缺。",
     "basis": "quote",
     "evidence": [
       {
-        "url": "https://bhuntr.com/tw/competitions/unlw3vgk5b7vy0a9wh",
-        "quote": "金牌獎(每組1名，共 7名)：獎金5,000元、獎狀乙只、裕珍馨禮盒乙盒。"
-      },
-      {
-        "url": "https://bhuntr.com/tw/competitions/unlw3vgk5b7vy0a9wh",
-        "quote": "銀牌獎(每組2名，共14名)：獎金3,000元、獎狀乙只、裕珍馨禮盒乙盒。"
-      },
-      {
-        "url": "https://bhuntr.com/tw/competitions/unlw3vgk5b7vy0a9wh",
-        "quote": "銅牌獎(每組3名，共21名)：獎金1,000元、獎狀乙只、裕珍馨禮盒乙盒。"
+        "url": "https://www.yjs.com.tw/Foundation/Detail/675",
+        "quote": "各組設金牌獎 1 名（獎金 5,000 元）、銀牌獎 2 名（每名 3,000 元）、銅牌獎 3 名（每名 1,000 元）及佳作 5 名"
       },
       {
         "url": "https://bhuntr.com/tw/competitions/unlw3vgk5b7vy0a9wh",
@@ -223,21 +199,30 @@
     ]
   },
   "ai_policy": {
-    "value": "unknown",
-    "basis": "unread",
-    "evidence": []
+    "value": "restricted",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.yjs.com.tw/Foundation/Detail/675",
+        "quote": "不接受立體剪貼作品、數位作品；不得使用生成式 AI 直接產製參賽作品。"
+      }
+    ]
   },
   "links": {
     "official": "https://www.yjs.com.tw/Foundation/Detail/675",
     "rules": [
       {
-        "title": "2027裕珍馨創意繪畫比賽活動簡章與畫稿（PDF）",
+        "title": "活動簡章、報名資料表與畫稿（PDF）",
         "url": "https://drive.google.com/file/d/1Exdg3C6znN3hr2zjjkdqe58CkLxziWfE/view"
       }
     ],
     "registration": null
   },
   "found_via": [
+    {
+      "name": "drive.google.com",
+      "url": "https://drive.google.com/file/d/1Exdg3C6znN3hr2zjjkdqe58CkLxziWfE/view"
+    },
     {
       "name": "drive.google.com",
       "url": "https://drive.google.com/drive/folders/1mHAzVp-asxZWXQYYXcIoVWrihThV2ITO?usp=drive_link"
@@ -252,18 +237,18 @@
     }
   ],
   "verification": {
-    "last_verified": "2026-12-29",
+    "last_verified": "2026-12-30",
     "method": "dual",
     "unread": [],
-    "note": "兩次讀取不一致，未列出：AI 規定：banned 對 restricted",
+    "note": null,
     "readers": [
-      "claude-opus-5-5",
-      "claude-opus-5-5"
+      "claude-opus-5-6",
+      "claude-opus-5-6"
     ]
   },
   "first_seen": "2026-11-24",
-  "updated": "2026-12-21",
-  "conflict": "裕珍馨官網活動頁與活動簡章 PDF 寫作品可用八開圖畫紙或以 A3 印製；海報寫創作請以 8 開圖畫紙參賽、尺寸不符將喪失參賽資格，獎金獵人刊登的活動簡章也寫尺寸限定為八開圖畫紙。",
+  "updated": "2026-12-30",
+  "conflict": "作品尺寸的規定不一：活動簡章 PDF 與官網活動頁允許八開圖畫紙或以 A3 印製，獎金獵人刊登的簡章限定八開，活動海報寫「8開圖畫紙(B4)」且尺寸不符將喪失參賽資格。",
   "level": "verified",
   "url": "https://yuanaruru.com/tw-hs-contests/contests/2027-yjs-creative-painting/",
   "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2027-yjs-creative-painting.md"

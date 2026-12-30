@@ -3,7 +3,7 @@ title: "2026 南開盃全國永續旅遊 AI 圖像創作競賽"
 description: "大專與高中職學生個人參賽，以南投縣的永續旅遊為題，用指定的生成式 AI 工具創作圖像。"
 appliesTo: "2026 這一屆"
 caveat: "高中職組與大專組皆已額滿，僅限報名成功者繳交作品。"
-lastVerified: 2026-12-29
+lastVerified: 2026-12-30
 kind: "contest"
 sources:
   - title: "官方頁面"

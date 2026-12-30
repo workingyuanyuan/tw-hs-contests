@@ -3,7 +3,7 @@ title: "第一屆 116 年度竹藝美學設計競賽"
 description: "個人或 2 人共同創作者以竹材為主要媒材，創作茶盤、茶則、茶席擺飾等茶器具參賽。"
 appliesTo: "第一屆 這一屆"
 caveat: "高中職學生與大專生或社會人士同組評比。"
-lastVerified: 2026-12-29
+lastVerified: 2026-12-30
 kind: "contest"
 deadline: "2027-03-31"
 sources:
