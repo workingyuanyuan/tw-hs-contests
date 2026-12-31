@@ -116,7 +116,8 @@ def attachment_score(link, title_grams) -> int:
     return score
 
 
-URL_IN_TEXT = re.compile(r"https?://[^\s<>\"'，。、；：！？（）「」『』【】《》〈〉｜／]+", re.I)
+# A school's editor can escape an address's punctuation (「https\://violin.ntdtv.com」)
+URL_IN_TEXT = re.compile(r"https?\\?:\\?/\\?/[^\s<>\"'，。、；：！？（）「」『』【】《》〈〉｜／]+", re.I)
 
 
 # Up to three short ASCII pieces right after an address: a short piece or one with a digit or URL punctuation
@@ -131,7 +132,8 @@ def printed_urls(text: str, links: list) -> list:
     have = {l["url"] for l in links}
     found = []
     for m in URL_IN_TEXT.finditer(text):
-        parts = re.split(r",(?=https?://)", m.group(0), flags=re.I)
+        printed = re.sub(r"\\([^A-Za-z0-9\s\\])", r"\1", m.group(0))
+        parts = re.split(r",(?=https?://)", printed, flags=re.I)
         # PDF text can break an address's path over spaces or lines (「https://x.com/news/v i ew/34」):
         # offer the address as cut, then with each of up to three following ASCII pieces joined to it
         last = parts[-1].rstrip(".,;:!?'")
