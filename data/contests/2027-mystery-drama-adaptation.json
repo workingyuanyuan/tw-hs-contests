@@ -3,7 +3,7 @@
   "id": "2027-mystery-drama-adaptation",
   "title": "第一屆《推理》短劇改編獎",
   "edition": "第一屆",
-  "summary": "個人或團隊挑選《推理》雜誌復刊後刊載的原創小說，取得改編授權後改編成推理短劇影片參賽。",
+  "summary": "個人或團隊選一篇《推理》雜誌復刊後刊載的原創小說，取得授權後改編成短劇影片。",
   "organizers": [
     {
       "name": "《推理》雜誌編輯部",
@@ -49,25 +49,11 @@
   },
   "dates": [
     {
-      "kind": "other",
-      "label": "授權申請與徵件開始",
-      "date": "2026-12-01",
-      "time": null,
-      "original": "2026 年 12 月 1 日",
-      "basis": "quote",
-      "evidence": [
-        {
-          "url": "https://beguiling-creative.com/awards/mystery-drama-1/",
-          "quote": "授權申請與徵件期間：2026 年 12 月 1 日至 2027 年 2 月 28 日"
-        }
-      ]
-    },
-    {
       "kind": "registration_deadline",
-      "label": "改編授權申請與報名截止",
+      "label": "報名截止",
       "date": "2027-02-28",
       "time": "23:59",
-      "original": "2027 年 2 月 28 日，截止日 23:59（台北時間）",
+      "original": "2026 年 12 月 1 日至 2027 年 2 月 28 日，截止日 23:59（台北時間）",
       "basis": "quote",
       "evidence": [
         {
@@ -76,16 +62,16 @@
         },
         {
           "url": "https://beguiling-creative.com/awards/mystery-drama-1/",
-          "quote": "授權申請與徵件期間：2026 年 12 月 1 日至 2027 年 2 月 28 日"
+          "quote": "於徵件截止前填寫報名表"
         }
       ]
     },
     {
       "kind": "submission_deadline",
-      "label": "報名表與影片網址提交截止",
+      "label": "短劇影片連結繳交截止",
       "date": "2027-02-28",
       "time": "23:59",
-      "original": "2027 年 2 月 28 日，截止日 23:59（台北時間）",
+      "original": "2026 年 12 月 1 日至 2027 年 2 月 28 日，截止日 23:59（台北時間）",
       "basis": "quote",
       "evidence": [
         {
@@ -94,13 +80,35 @@
         },
         {
           "url": "https://beguiling-creative.com/awards/mystery-drama-1/",
-          "quote": "完成報名：於徵件截止前填寫報名表（https://beguiling-creative.com/awards/mystery-drama-1/apply/），填入授權編號與影片連結。"
+          "quote": "填入授權編號與影片連結。徵件截止前如需更換影片，可更新連結一次"
         }
       ]
     },
     {
       "kind": "other",
-      "label": "Manus 專屬獎參賽者各集於 Facebook 發布期間最後一天",
+      "label": "改編授權申請期間最後一日（確認收款後五個工作天內寄發授權編號，有編號才能報名）",
+      "date": "2027-02-28",
+      "time": null,
+      "original": "2026 年 12 月 1 日至 2027 年 2 月 28 日",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://beguiling-creative.com/awards/mystery-drama-1/",
+          "quote": "授權申請與徵件期間：2026 年 12 月 1 日至 2027 年 2 月 28 日"
+        },
+        {
+          "url": "https://beguiling-creative.com/awards/mystery-drama-1/",
+          "quote": "本刊於確認收款後五個工作天內，寄發參賽改編授權書及授權編號。"
+        },
+        {
+          "url": "https://beguiling-creative.com/awards/mystery-drama-1/",
+          "quote": "拿到授權編號才能報名，請把等待授權的五個工作天算進製作時間。"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "參加 Manus 專屬獎者在 Facebook 發布各集並繳交 Facebook 作品網址截止（各集須於 2 月 21 日至 28 日之間發布）",
       "date": "2027-02-28",
       "time": null,
       "original": "2027 年 2 月 21 日至 2 月 28 日",
@@ -108,27 +116,13 @@
       "evidence": [
         {
           "url": "https://beguiling-creative.com/awards/mystery-drama-1/",
-          "quote": "各集均須於 2027 年 2 月 21 日至 2 月 28 日之間在 Facebook 發布。"
-        }
-      ]
-    },
-    {
-      "kind": "submission_deadline",
-      "label": "Manus 專屬獎參賽者 Facebook 作品網址交件截止",
-      "date": "2027-02-28",
-      "time": null,
-      "original": "2027 年 2 月 28 日前",
-      "basis": "quote",
-      "evidence": [
-        {
-          "url": "https://beguiling-creative.com/awards/mystery-drama-1/",
-          "quote": "除一般報名須交的作品網址外，須於 2027 年 2 月 28 日前多交一個 Facebook 作品網址。"
+          "quote": "各集於 2027 年 2 月 21 日至 2 月 28 日之間在 Facebook 發布；Facebook 作品網址於 2027 年 2 月 28 日前交件"
         }
       ]
     },
     {
       "kind": "other",
-      "label": "Manus 統計 Manus 專屬獎播放量",
+      "label": "Manus 專屬獎播放量統計，參賽者同日自行截圖備查",
       "date": "2027-03-31",
       "time": null,
       "original": "2027 年 3 月 31 日",
@@ -136,13 +130,13 @@
       "evidence": [
         {
           "url": "https://beguiling-creative.com/awards/mystery-drama-1/",
-          "quote": "Manus 於 2027 年 3 月 31 日統一計算，各集播放量合計最高的作品獲得 Manus 專屬獎。"
+          "quote": "Manus 於 2027 年 3 月 31 日統一計算，各集播放量合計最高的作品獲得 Manus 專屬獎。參賽者也須於 2027 年 3 月 31 日自行截圖播放量備查。"
         }
       ]
     },
     {
       "kind": "result_announcement",
-      "label": "得獎公布（預計）",
+      "label": "得獎公布（預計 2027 年 5 月）",
       "date": null,
       "time": null,
       "original": "2027 年 5 月（預計）",
@@ -158,17 +152,27 @@
   "deliverables": [
     {
       "stage": "申請改編授權",
-      "what": "填寫改編授權申請表並繳交授權費，取得授權編號",
+      "what": "改編授權申請表與改編授權費，每件授權對應一篇原著、一件參賽作品",
       "how": "online"
     },
     {
       "stage": "報名",
-      "what": "報名表填入授權編號與可公開閱覽的短劇影片網址；片長 3 至 20 分鐘，附繁體中文字幕，須為徵件期間內首次公開的新作",
+      "what": "報名表，填入授權編號與可公開閱覽的影片網址；影片長三分鐘以上、二十分鐘以下，附繁體中文字幕並標示原著出處，為徵件期間內首次公開的新作",
       "how": "online"
     },
     {
-      "stage": "Manus 專屬獎（選擇參加者）",
-      "what": "在自己的 Facebook 發布每集 1 至 3 分鐘、5 集以內的分集作品，另交 Facebook 作品網址",
+      "stage": "報名（未滿十八歲者）",
+      "what": "法定代理人同意書",
+      "how": "unknown"
+    },
+    {
+      "stage": "報名（以 AI 生成真實人物肖像或聲音者）",
+      "what": "肖像與聲音使用同意書",
+      "how": "unknown"
+    },
+    {
+      "stage": "Manus 專屬獎（自由參加）",
+      "what": "以 Manus AI 製作的分集短劇，每集一至三分鐘、五集以內，另交一個 Facebook 作品網址，第一集文字介紹附 Manus session link",
       "how": "online"
     }
   ],
@@ -178,16 +182,16 @@
     "basis": "absent",
     "evidence": [
       {
-        "url": "https://beguiling-creative.com/assets/events/mystery-drama-1/04e3d46d6b.pdf"
+        "url": "https://beguiling-creative.com/awards/mystery-drama-1/"
       },
       {
-        "url": "https://beguiling-creative.com/awards/mystery-drama-1/"
+        "url": "https://beguiling-creative.com/assets/events/mystery-drama-1/04e3d46d6b.pdf"
       }
     ]
   },
   "fee": {
     "value": "required",
-    "amount": "改編授權費每篇新台幣 500 元（不以人數計），繳交後不退還",
+    "amount": "改編授權費每篇新台幣 500 元，不以人數計；繳交後不予退還，活動取消則全額退還",
     "basis": "quote",
     "evidence": [
       {
@@ -197,15 +201,11 @@
       {
         "url": "https://beguiling-creative.com/awards/mystery-drama-1/",
         "quote": "授權費繳交後不予退還，本刊若取消活動則全額退還。"
-      },
-      {
-        "url": "https://beguiling-creative.com/awards/mystery-drama-1/",
-        "quote": "參賽者須先向本刊取得有償改編授權，始得以該篇原著製作參賽作品。未取得授權者，不受理報名。"
       }
     ]
   },
   "prizes": {
-    "text": "一般獎項：首獎 1 名新台幣 80,000 元、佳作 2 名各 10,000 元，得從缺或不足額錄取。Manus 專屬獎：各集播放量合計最高的作品得現金美金 1,000 元。",
+    "text": "首獎 1 名 80,000 元、佳作 2 名各 10,000 元，未達評審標準時得從缺或不足額錄取。另設 Manus 專屬獎，現金美金 1,000 元，由各集 Facebook 播放量合計最高的作品獲得。",
     "basis": "quote",
     "evidence": [
       {
@@ -226,7 +226,7 @@
       },
       {
         "url": "https://beguiling-creative.com/awards/mystery-drama-1/",
-        "quote": "Manus 於 2027 年 3 月 31 日統一計算，各集播放量合計最高的作品獲得 Manus 專屬獎。"
+        "quote": "各集播放量合計最高的作品獲得 Manus 專屬獎。"
       }
     ]
   },
@@ -265,6 +265,10 @@
   "found_via": [
     {
       "name": "beguiling-creative.com",
+      "url": "https://beguiling-creative.com/awards/mystery-drama-1/"
+    },
+    {
+      "name": "beguiling-creative.com",
       "url": "https://beguiling-creative.com/assets/events/mystery-drama-1/04e3d46d6b.pdf"
     },
     {
@@ -273,18 +277,17 @@
     }
   ],
   "verification": {
-    "last_verified": "2026-12-30",
+    "last_verified": "2026-12-31",
     "method": "dual",
     "unread": [
-      "改編授權申請表",
-      "法定代理人同意書"
+      "改編授權申請表"
     ],
     "note": null,
     "readers": [
-      "claude-opus-5-5",
-      "claude-opus-5-5"
+      "claude-opus-5-6",
+      "claude-opus-5-6"
     ]
   },
   "first_seen": "2026-12-16",
-  "updated": "2026-12-21"
+  "updated": "2026-12-31"
 }

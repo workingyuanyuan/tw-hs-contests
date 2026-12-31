@@ -1,9 +1,9 @@
 ---
 title: "類別：創業與企劃"
 description: "創業與企劃類的比賽 13 則，最早在 2027-01-06 17:00 截止。"
-appliesTo: "資料更新至 2026-12-30"
+appliesTo: "資料更新至 2026-12-31"
 caveat: "截止日指新參賽者報名的最後一天，以臺灣時間計。"
-lastVerified: 2026-12-30
+lastVerified: 2026-12-31
 kind: "index"
 sidebar:
   label: "創業與企劃"

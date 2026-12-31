@@ -3,7 +3,7 @@ title: "2027 JUST技高普高學校心智圖創意延伸競賽"
 description: "高中職學生 3 至 6 人同校組隊，以 AI 機器人為題手繪心智圖，並延伸出創業發想與創意應用。"
 appliesTo: "2027 這一屆"
 caveat: "日期與時間都是臺灣時間。"
-lastVerified: 2026-12-30
+lastVerified: 2026-12-31
 kind: "contest"
 deadline: "2027-03-12"
 sources:

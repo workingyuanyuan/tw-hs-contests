@@ -1,10 +1,14 @@
 {
   "schema": 1,
   "id": "2027-bamboo-craft-design",
-  "title": "第一屆 116 年度竹藝美學設計競賽",
-  "edition": "第一屆",
-  "summary": "個人或 2 人共同創作者以竹材為主要媒材，創作茶盤、茶則、茶席擺飾等茶器具參賽。",
+  "title": "第一屆116年度竹藝美學設計競賽",
+  "edition": "第一屆（116 年度）",
+  "summary": "個人或 2 人共同以竹材設計製作茶杯墊、茶盤、茶則等茶席器具。",
   "organizers": [
+    {
+      "name": "南投縣政府文化局",
+      "role": "指導"
+    },
     {
       "name": "財團法人南投縣鄉讚文化藝術基金會",
       "role": "主辦"
@@ -12,10 +16,6 @@
     {
       "name": "南投縣竹藝學會",
       "role": "承辦"
-    },
-    {
-      "name": "南投縣政府文化局",
-      "role": "指導"
     }
   ],
   "categories": [
@@ -44,32 +44,36 @@
     "evidence": [
       {
         "url": "https://www.culture.ntpc.gov.tw/xceventsnews/cont?xsmsid=0g295700334178642420&sid=0Q316785169024490900",
-        "quote": "具中華民國國籍或合法居留資格，對竹工藝創作有興趣之個人創作者均可報名。"
+        "quote": "具中華民國國籍或合法居留資格，對竹工藝創作有興趣之個人創作者均可報名。每人以二件作品為上限（共同創作最多 2 人）。"
       },
       {
-        "url": "https://www.culture.ntpc.gov.tw/xceventsnews/cont?xsmsid=0g295700334178642420&sid=0Q316785169024490900",
-        "quote": "每人以二件作品為上限（共同創作最多 2 人）。"
+        "url": "https://bhuntr.com/tw/competitions/0vz1p4qsm1y90t099r",
+        "quote": "全場資格・身分不限"
       }
     ]
   },
   "dates": [
     {
       "kind": "registration_deadline",
-      "label": "報名及初審資料繳交截止",
+      "label": "線上報名及初審資料繳交截止",
       "date": "2027-03-31",
-      "time": "24:00",
+      "time": "23:59",
       "original": "116 年 3 月 31 日 24:00 止",
       "basis": "quote",
       "evidence": [
         {
           "url": "https://www.culture.ntpc.gov.tw/xceventsnews/cont?xsmsid=0g295700334178642420&sid=0Q316785169024490900",
           "quote": "報名截止：116 年 3 月 31 日 24:00 止，逾時不予受理。"
+        },
+        {
+          "url": "https://bhuntr.com/tw/competitions/0vz1p4qsm1y90t099r",
+          "quote": "2027-03-31 23:59:00 UTC+08:00"
         }
       ]
     },
     {
       "kind": "shortlist_announcement",
-      "label": "初審入圍名單公告（最晚日期）",
+      "label": "初審入圍名單公告",
       "date": "2027-04-27",
       "time": null,
       "original": "116 年 4 月 1 日～4 月 27 日",
@@ -97,7 +101,7 @@
     },
     {
       "kind": "shortlist_announcement",
-      "label": "複審入選名單公告（最晚日期）",
+      "label": "複審入選名單公告",
       "date": "2027-05-31",
       "time": null,
       "original": "116 年 5 月 15 日～5 月 31 日",
@@ -111,7 +115,7 @@
     },
     {
       "kind": "result_announcement",
-      "label": "得獎名單公布（最晚日期）",
+      "label": "決審得獎名單公布（最晚日期）",
       "date": "2027-09-04",
       "time": null,
       "original": "116 年 9 月 4 日前",
@@ -136,31 +140,17 @@
           "quote": "116 年 9 月（預計）：頒獎暨作品展覽"
         }
       ]
-    },
-    {
-      "kind": "other",
-      "label": "參展作品退件（預計）",
-      "date": null,
-      "time": null,
-      "original": "116 年 10 月（預計）",
-      "basis": "quote",
-      "evidence": [
-        {
-          "url": "https://www.culture.ntpc.gov.tw/xceventsnews/cont?xsmsid=0g295700334178642420&sid=0Q316785169024490900",
-          "quote": "116 年 10 月（預計）：參展作品退件"
-        }
-      ]
     }
   ],
   "deliverables": [
     {
       "stage": "報名及初審",
-      "what": "報名表單、報名資料與作品圖像（影像檔）；每人最多 2 件，作品須為三年內未公開發表之原創，竹材占比 65% 以上",
+      "what": "報名表單、報名資料及作品圖像（影像檔），每人最多 2 件作品",
       "how": "online"
     },
     {
       "stage": "複審（入圍者）",
-      "what": "實體作品；茶杯墊等單一小型器具原則以 4 件組成一組",
+      "what": "實體作品，竹材占比 65% 以上，三年內未公開發表；茶杯墊等單一小型器具原則以 4 件為一組",
       "how": "unknown"
     }
   ],
@@ -182,7 +172,7 @@
     ]
   },
   "prizes": {
-    "text": "金獎 1 名：獎金 10 萬元、獎座、獎狀、典藏專輯；優選 2 名：獎金 5 萬元、獎座、獎狀、典藏專輯；佳作 10 名：獎金 5,000 元、獎狀、典藏專輯。作品未符評審標準時得從缺或不足額錄取。",
+    "text": "金獎 1 名：獎金 10 萬元；優選 2 名：獎金各 5 萬元；兩者皆附獎座、獎狀及典藏專輯。佳作 10 名：獎金各 5,000 元，附獎狀及典藏專輯。作品未符評審標準時，得從缺或不足額錄取。",
     "basis": "quote",
     "evidence": [
       {
@@ -200,6 +190,10 @@
       {
         "url": "https://www.culture.ntpc.gov.tw/xceventsnews/cont?xsmsid=0g295700334178642420&sid=0Q316785169024490900",
         "quote": "作品未符評審標準，得從缺或不足額錄取。"
+      },
+      {
+        "url": "https://bhuntr.com/tw/competitions/0vz1p4qsm1y90t099r",
+        "quote": "獎金總額250,000 TWD（不含獎品價值）"
       }
     ]
   },
@@ -210,22 +204,21 @@
   },
   "links": {
     "official": null,
-    "rules": [
-      {
-        "title": "徵件訊息（新北市政府文化局轉知）",
-        "url": "https://www.culture.ntpc.gov.tw/xceventsnews/cont?xsmsid=0g295700334178642420&sid=0Q316785169024490900"
-      }
-    ],
+    "rules": [],
     "registration": null
   },
   "found_via": [
+    {
+      "name": "www.culture.ntpc.gov.tw",
+      "url": "https://www.culture.ntpc.gov.tw/xceventsnews/cont?xsmsid=0g295700334178642420&sid=0Q316785169024490900"
+    },
     {
       "name": "獎金獵人 競賽平台",
       "url": "https://bhuntr.com/tw/competitions/0vz1p4qsm1y90t099r"
     }
   ],
   "verification": {
-    "last_verified": "2026-12-30",
+    "last_verified": "2026-12-31",
     "method": "dual",
     "unread": [
       "競賽簡章",
@@ -238,5 +231,5 @@
     ]
   },
   "first_seen": "2026-12-29",
-  "updated": "2026-12-29"
+  "updated": "2026-12-31"
 }

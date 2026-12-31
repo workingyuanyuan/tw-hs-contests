@@ -1,0 +1,259 @@
+{
+  "schema": 1,
+  "id": "2027-ntd-violin",
+  "title": "2027新唐人國際小提琴大賽",
+  "edition": "2027",
+  "summary": "1998-09-17 至 2011-09-16 出生的各國小提琴手以演奏影片報名，入選者到紐約現場比賽。",
+  "organizers": [
+    {
+      "name": "New Tang Dynasty Television",
+      "role": "主辦"
+    }
+  ],
+  "categories": [
+    "音樂"
+  ],
+  "eligibility": {
+    "levels": [
+      "高中",
+      "高職",
+      "五專",
+      "大專",
+      "社會人士"
+    ],
+    "division": "mixed",
+    "regions": [
+      "全國"
+    ],
+    "nomination": "none",
+    "team_min": 1,
+    "team_max": 1,
+    "teacher": "unknown",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://violin.ntdtv.com",
+        "quote": "The competition is open to violinists of all nationalities."
+      },
+      {
+        "url": "https://violin.ntdtv.com",
+        "quote": "Contestants must have been born on or after September 17, 1998, and on or before September 16, 2011."
+      },
+      {
+        "url": "https://violin.ntdtv.com",
+        "quote": "The signature of a legal guardian is required if the applicant is under 18 years old."
+      }
+    ]
+  },
+  "dates": [
+    {
+      "kind": "other",
+      "label": "早鳥報名費優惠截止",
+      "date": "2027-03-16",
+      "time": null,
+      "original": "March 16, 2027",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://violin.ntdtv.com",
+          "quote": "Early Bird Rate: US$100 (for applications submitted by March 16, 2027)"
+        }
+      ]
+    },
+    {
+      "kind": "registration_deadline",
+      "label": "線上報名截止（美東時間 23:59，即臺灣時間 6 月 17 日 11:59）",
+      "date": "2027-06-16",
+      "time": null,
+      "original": "11:59 p.m. Eastern Time on June 16, 2027",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://violin2.ntdtv.com/violin-competition/faq/",
+          "quote": "The online application form, application videos, and all required materials must be submitted by 11:59 p.m. Eastern Time on June 16, 2027."
+        }
+      ]
+    },
+    {
+      "kind": "submission_deadline",
+      "label": "報名影片與資料繳交截止（美東時間 23:59，即臺灣時間 6 月 17 日 11:59）",
+      "date": "2027-06-16",
+      "time": null,
+      "original": "11:59 p.m. Eastern Time on June 16, 2027",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://violin2.ntdtv.com/violin-competition/faq/",
+          "quote": "The online application form, application videos, and all required materials must be submitted by 11:59 p.m. Eastern Time on June 16, 2027."
+        }
+      ]
+    },
+    {
+      "kind": "shortlist_announcement",
+      "label": "以電子郵件通知報名者是否入選（最晚日期）",
+      "date": "2027-07-08",
+      "time": null,
+      "original": "no later than July 8, 2027",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://violin.ntdtv.com",
+          "quote": "Applicants will be notified by email of their acceptance status no later than July 8, 2027."
+        }
+      ]
+    },
+    {
+      "kind": "final_event",
+      "label": "紐約現場比賽（2027 年 9 月）",
+      "date": null,
+      "time": null,
+      "original": "September 2027",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://violin2.ntdtv.com/violin-competition/faq/",
+          "quote": "The competition is scheduled for September 2027. Additional schedule details will be announced."
+        }
+      ]
+    }
+  ],
+  "deliverables": [
+    {
+      "stage": "報名",
+      "what": "線上報名表（未滿 18 歲須法定監護人簽名）、12 個月內拍攝的彩色大頭照、政府核發且有照片的身分證件影本",
+      "how": "online"
+    },
+    {
+      "stage": "報名影片",
+      "what": "三段未剪輯的演奏影片（YouTube 連結），畫面須全程有計時器：Paganini 隨想曲一首、Bach 無伴奏奏鳴曲指定兩個樂章、指定協奏曲第一樂章",
+      "how": "online"
+    },
+    {
+      "stage": "初賽",
+      "what": "Paganini 隨想曲一首、Bach 組曲（Partita）一部、Beethoven 或 Brahms 奏鳴曲一首、浪漫派風格旋律性安可曲一首",
+      "how": "onsite"
+    },
+    {
+      "stage": "準決賽",
+      "what": "Mozart 第 3、4 或 5 號協奏曲、8 至 15 分鐘的浪漫派炫技曲、大賽委託創作曲（背譜）",
+      "how": "onsite"
+    },
+    {
+      "stage": "決賽",
+      "what": "與管弦樂團合奏一首完整協奏曲，曲目與報名影片所選相同",
+      "how": "onsite"
+    }
+  ],
+  "attendance": {
+    "value": "finalists",
+    "where": "美國紐約市",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://violin2.ntdtv.com/violin-competition/faq/",
+        "quote": "Yes, earning an invitation to the live rounds in New York City is a significant artistic achievement."
+      },
+      {
+        "url": "https://violin2.ntdtv.com/violin-competition/faq/",
+        "quote": "Traveling and lodging expenses are the contestant’s responsibility."
+      },
+      {
+        "url": "https://violin2.ntdtv.com/violin-competition/faq/",
+        "quote": "Awards must be accepted in person. Absence from the Award Ceremony constitutes forfeiture of the award and prize."
+      }
+    ]
+  },
+  "fee": {
+    "value": "required",
+    "amount": "2027-03-16 以前報名 100 美元，之後至 2027-06-16 報名 150 美元，概不退費",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://violin2.ntdtv.com/violin-competition/faq/",
+        "quote": "The non-refundable Early Bird fee is US$100 for applications submitted by March 16, 2027."
+      },
+      {
+        "url": "https://violin2.ntdtv.com/violin-competition/faq/",
+        "quote": "The Standard fee is US$150 for applications submitted by June 16, 2027. Applications cannot be processed without payment."
+      }
+    ]
+  },
+  "prizes": {
+    "text": "金獎 1 名 10,000 美元、銀獎 1 名 6,000 美元、銅獎 1 名 3,000 美元、委託創作曲最佳演繹獎 1 名 3,000 美元。須親自出席頒獎典禮領獎，否則視為放棄；非美國公民或永久居民的獎金須預扣 30% 稅款，居住國與美國有租稅協定者可能例外。",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://violin.ntdtv.com",
+        "quote": "Gold Award, 1 winner, US$10,000"
+      },
+      {
+        "url": "https://violin.ntdtv.com",
+        "quote": "Silver Award, 1 winner, US$6,000"
+      },
+      {
+        "url": "https://violin.ntdtv.com",
+        "quote": "Bronze Award, 1 winner, US$3,000"
+      },
+      {
+        "url": "https://violin.ntdtv.com",
+        "quote": "Best Rendition Award of the Commissioned Composition, 1 winner, US$3,000"
+      },
+      {
+        "url": "https://violin2.ntdtv.com/violin-competition/faq/",
+        "quote": "Absence from the Award Ceremony constitutes forfeiture of the award and prize."
+      },
+      {
+        "url": "https://violin2.ntdtv.com/violin-competition/faq/",
+        "quote": "he or she must complete a W-8 form and the cash prize is subject to a 30% tax withholding requirement."
+      },
+      {
+        "url": "https://violin2.ntdtv.com/violin-competition/faq/",
+        "quote": "an exception to the withholding tax may apply if the U.S. has a tax treaty with that country."
+      }
+    ]
+  },
+  "ai_policy": {
+    "value": "unknown",
+    "basis": "unread",
+    "evidence": []
+  },
+  "links": {
+    "official": "https://violin.ntdtv.com",
+    "rules": [
+      {
+        "title": "比賽規則（英文）",
+        "url": "https://violin2.ntdtv.com/violin-competition/competition/"
+      },
+      {
+        "title": "常見問題（英文）",
+        "url": "https://violin2.ntdtv.com/violin-competition/faq/"
+      }
+    ],
+    "registration": "https://reg.ntd.com/en/?for=violin"
+  },
+  "found_via": [
+    {
+      "name": "大同高中 學生競賽活動",
+      "url": "https://www.ttsh.tp.edu.tw/news/%e3%80%8a2027%e6%96%b0%e5%94%90%e4%ba%ba%e5%9c%8b%e9%9a%9b%e5%b0%8f%e6%8f%90%e7%90%b4%e5%a4%a7%e8%b3%bd%e3%80%8b/"
+    }
+  ],
+  "verification": {
+    "last_verified": "2026-12-31",
+    "method": "dual",
+    "unread": [
+      "Competition 頁（Schedule、Rules and Regulations）",
+      "Repertoire 頁",
+      "線上報名表"
+    ],
+    "note": null,
+    "readers": [
+      "claude-opus-5-6",
+      "claude-opus-5-6"
+    ]
+  },
+  "first_seen": "2026-12-31",
+  "updated": "2026-12-31",
+  "level": "verified",
+  "url": "https://yuanaruru.com/tw-hs-contests/contests/2027-ntd-violin/",
+  "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2027-ntd-violin.md"
+}

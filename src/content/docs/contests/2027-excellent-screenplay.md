@@ -3,7 +3,7 @@ title: "第49屆徵選優良電影劇本"
 description: "具中華民國國民身分的編劇，以演出時間 60 分鐘以上的原創或改編電影劇本參選。"
 appliesTo: "第49屆 這一屆"
 caveat: "高中職學生與大專生或社會人士同組評比。"
-lastVerified: 2026-12-30
+lastVerified: 2026-12-31
 kind: "contest"
 deadline: "2027-01-18"
 sources:

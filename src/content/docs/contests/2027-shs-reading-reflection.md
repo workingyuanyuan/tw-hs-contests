@@ -3,7 +3,7 @@ title: "115學年度全國高級中等學校閱讀心得寫作比賽"
 description: "全國高中職在學學生（含同階段非學校型態實驗教育學生）選讀有頁碼的中、英文課外書，獨立撰寫閱讀心得，每學期限投一篇。"
 appliesTo: "115學年度 這一屆"
 caveat: "學生先投稿，學校在截稿後篩選作品。"
-lastVerified: 2026-12-30
+lastVerified: 2026-12-31
 kind: "contest"
 deadline: "2027-03-10"
 sources:

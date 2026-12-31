@@ -3,7 +3,7 @@
   "id": "2027-geopark-landscape-reading",
   "title": "第七屆臺灣地質公園學會讀景比賽",
   "edition": "第七屆",
-  "summary": "高中職學生選一張臺灣地景照片，蒐集資料解讀與詮釋地景，撰寫自訂標題的讀景短文。",
+  "summary": "高中職學生以個人名義選一張臺灣地景照片，自訂主題撰寫解讀與詮釋地景的短文。",
   "organizers": [
     {
       "name": "臺灣地質公園學會",
@@ -28,8 +28,8 @@
   ],
   "categories": [
     "自然科學",
-    "社會人文",
-    "語文與寫作"
+    "語文與寫作",
+    "農業與環境"
   ],
   "eligibility": {
     "levels": [
@@ -43,23 +43,31 @@
     "nomination": "none",
     "team_min": 1,
     "team_max": 1,
-    "teacher": "unknown",
+    "teacher": "optional",
     "basis": "quote",
     "evidence": [
       {
-        "url": "http://www.geopark.org.tw/Front/Template/News.aspx?id=zTq4pS6u2k8=&Sn=126",
+        "url": "http://www.geopark.org.tw/Download.aspx?dir=News&file=F6-A0-EB-3A-C4-BD-BF-DE-83-E1-AC-72-36-7A-63-07.pdf&filename=%e7%ac%ac%e4%b8%83%e5%b1%86%e8%87%ba%e7%81%a3%e5%9c%b0%e8%b3%aa%e5%85%ac%e5%9c%92%e5%ad%b8%e6%9c%83%e8%ae%80%e6%99%af%e6%af%94%e8%b3%bd%e7%b0%a1%e7%ab%a0(%e5%ae%9a%e7%a8%bf)pdf%e6%aa%94",
         "quote": "國內、外之公、私立高中職學生，以及同等級自學學生，皆可以個人資格參加比賽。"
       },
       {
         "url": "http://www.geopark.org.tw/Front/Template/News.aspx?id=zTq4pS6u2k8=&Sn=126",
         "quote": "參賽作品限定以個人資格參賽，一人限一件作品。"
+      },
+      {
+        "url": "http://www.geopark.org.tw/Download.aspx?dir=News&file=F6-A0-EB-3A-C4-BD-BF-DE-83-E1-AC-72-36-7A-63-07.pdf&filename=%e7%ac%ac%e4%b8%83%e5%b1%86%e8%87%ba%e7%81%a3%e5%9c%b0%e8%b3%aa%e5%85%ac%e5%9c%92%e5%ad%b8%e6%9c%83%e8%ae%80%e6%99%af%e6%af%94%e8%b3%bd%e7%b0%a1%e7%ab%a0(%e5%ae%9a%e7%a8%bf)pdf%e6%aa%94",
+        "quote": "所有報名應為本人自發性行為，不可冒名使用他人資料。"
+      },
+      {
+        "url": "http://www.geopark.org.tw/Download.aspx?dir=News&file=F6-A0-EB-3A-C4-BD-BF-DE-83-E1-AC-72-36-7A-63-07.pdf&filename=%e7%ac%ac%e4%b8%83%e5%b1%86%e8%87%ba%e7%81%a3%e5%9c%b0%e8%b3%aa%e5%85%ac%e5%9c%92%e5%ad%b8%e6%9c%83%e8%ae%80%e6%99%af%e6%af%94%e8%b3%bd%e7%b0%a1%e7%ab%a0(%e5%ae%9a%e7%a8%bf)pdf%e6%aa%94",
+        "quote": "特優作品得獎者及其指導老師，將受邀參加頒獎典禮"
       }
     ]
   },
   "dates": [
     {
-      "kind": "submission_deadline",
-      "label": "線上報名及作品上傳截止",
+      "kind": "registration_deadline",
+      "label": "線上報名截止",
       "date": "2027-01-22",
       "time": "23:59",
       "original": "116年01月04日（一）至01月22日（五） 23:59截止收件",
@@ -68,10 +76,24 @@
         {
           "url": "http://www.geopark.org.tw/Front/Template/News.aspx?id=zTq4pS6u2k8=&Sn=126",
           "quote": "報名時間：116年01月04日（一）至01月22日（五） 23:59截止收件。"
-        },
+        }
+      ]
+    },
+    {
+      "kind": "submission_deadline",
+      "label": "作品上傳截止",
+      "date": "2027-01-22",
+      "time": "23:59",
+      "original": "116年01月04日（一）至01月22日（五） 23:59截止收件",
+      "basis": "quote",
+      "evidence": [
         {
           "url": "http://www.geopark.org.tw/Download.aspx?dir=News&file=F6-A0-EB-3A-C4-BD-BF-DE-83-E1-AC-72-36-7A-63-07.pdf&filename=%e7%ac%ac%e4%b8%83%e5%b1%86%e8%87%ba%e7%81%a3%e5%9c%b0%e8%b3%aa%e5%85%ac%e5%9c%92%e5%ad%b8%e6%9c%83%e8%ae%80%e6%99%af%e6%af%94%e8%b3%bd%e7%b0%a1%e7%ab%a0(%e5%ae%9a%e7%a8%bf)pdf%e6%aa%94",
           "quote": "作品上傳：116 年01 月04 日（一）至01 月22 日（五）。"
+        },
+        {
+          "url": "http://www.geopark.org.tw/Front/Template/News.aspx?id=zTq4pS6u2k8=&Sn=126",
+          "quote": "報名時間：116年01月04日（一）至01月22日（五） 23:59截止收件。"
         }
       ]
     },
@@ -105,7 +127,7 @@
     },
     {
       "kind": "other",
-      "label": "特優作品頒獎典禮（臺灣地質公園年會期間）",
+      "label": "頒獎典禮（臺灣地質公園學會年會期間）",
       "date": "2027-03-12",
       "time": null,
       "original": "116 年3 月12 日（五）",
@@ -113,20 +135,20 @@
       "evidence": [
         {
           "url": "http://www.geopark.org.tw/Download.aspx?dir=News&file=F6-A0-EB-3A-C4-BD-BF-DE-83-E1-AC-72-36-7A-63-07.pdf&filename=%e7%ac%ac%e4%b8%83%e5%b1%86%e8%87%ba%e7%81%a3%e5%9c%b0%e8%b3%aa%e5%85%ac%e5%9c%92%e5%ad%b8%e6%9c%83%e8%ae%80%e6%99%af%e6%af%94%e8%b3%bd%e7%b0%a1%e7%ab%a0(%e5%ae%9a%e7%a8%bf)pdf%e6%aa%94",
-          "quote": "頒獎典禮：配合116 年3 月12 日（五）臺灣地質公園年會期間舉行。"
+          "quote": "頒獎典禮：配合116 年3 月12 日（五）臺灣地質公園學會年會期間舉行。"
         }
       ]
     }
   ],
   "deliverables": [
     {
-      "stage": "作品上傳",
-      "what": "線上報名表、讀景報告 Word 檔與 PDF 檔（2,000 字以內、至多 4 頁，含標題、本文、延伸探討、參考資料）",
+      "stage": "線上報名與送件",
+      "what": "讀景報告的 Word 檔與 PDF 檔：2,000 字以內（含內文圖表，不含參考文獻）、至多 4 頁，含標題、本文、延伸探討與 APA 格式的參考資料",
       "how": "online"
     },
     {
-      "stage": "作品上傳",
-      "what": "親筆簽名的參賽切結書與著作財產權使用同意書（拍照或轉 PDF）",
+      "stage": "線上報名與送件",
+      "what": "線上報名表、親筆簽名的參賽切結書與著作財產權使用同意書（限用本屆版本）",
       "how": "online"
     }
   ],
@@ -155,7 +177,7 @@
     ]
   },
   "prizes": {
-    "text": "分特優、優選、佳作三等第，得獎者頒發獎狀 1 只；通過第一階段審核者發給參賽證明（電子檔）。特優作品得獎者及其指導老師受邀參加頒獎典禮，並有機會獲得參訪日本地質公園的來回機票。",
+    "text": "分特優、優選及佳作三等第，得獎者頒發獎狀；特優學生及其一位指導老師預定於 2027 年 7 月由學會提供機票參訪日本地質公園。作品符合比賽規定者發給參賽證明（電子檔）。獎項得從缺。",
     "basis": "quote",
     "evidence": [
       {
@@ -168,7 +190,11 @@
       },
       {
         "url": "http://www.geopark.org.tw/Download.aspx?dir=News&file=F6-A0-EB-3A-C4-BD-BF-DE-83-E1-AC-72-36-7A-63-07.pdf&filename=%e7%ac%ac%e4%b8%83%e5%b1%86%e8%87%ba%e7%81%a3%e5%9c%b0%e8%b3%aa%e5%85%ac%e5%9c%92%e5%ad%b8%e6%9c%83%e8%ae%80%e6%99%af%e6%af%94%e8%b3%bd%e7%b0%a1%e7%ab%a0(%e5%ae%9a%e7%a8%bf)pdf%e6%aa%94",
-        "quote": "特優作品得獎者及其指導老師，將受邀參加頒獎典禮，以及有機會獲得參加日本地質公園交流、考察活動之來回機票。"
+        "quote": "特優奬學生及其一位指導老師，預定於 116 年7 月由學會提供機票以參訪日本地質公園。"
+      },
+      {
+        "url": "http://www.geopark.org.tw/Download.aspx?dir=News&file=F6-A0-EB-3A-C4-BD-BF-DE-83-E1-AC-72-36-7A-63-07.pdf&filename=%e7%ac%ac%e4%b8%83%e5%b1%86%e8%87%ba%e7%81%a3%e5%9c%b0%e8%b3%aa%e5%85%ac%e5%9c%92%e5%ad%b8%e6%9c%83%e8%ae%80%e6%99%af%e6%af%94%e8%b3%bd%e7%b0%a1%e7%ab%a0(%e5%ae%9a%e7%a8%bf)pdf%e6%aa%94",
+        "quote": "參賽作品未符合水準，獎項得從缺。"
       }
     ]
   },
@@ -186,25 +212,29 @@
     "official": "http://www.geopark.org.tw/Front/Template/News.aspx?id=zTq4pS6u2k8=&Sn=126",
     "rules": [
       {
-        "title": "第七屆臺灣地質公園學會讀景比賽簡章(定稿)pdf檔",
+        "title": "比賽簡章",
         "url": "http://www.geopark.org.tw/Download.aspx?dir=News&file=F6-A0-EB-3A-C4-BD-BF-DE-83-E1-AC-72-36-7A-63-07.pdf&filename=%e7%ac%ac%e4%b8%83%e5%b1%86%e8%87%ba%e7%81%a3%e5%9c%b0%e8%b3%aa%e5%85%ac%e5%9c%92%e5%ad%b8%e6%9c%83%e8%ae%80%e6%99%af%e6%af%94%e8%b3%bd%e7%b0%a1%e7%ab%a0(%e5%ae%9a%e7%a8%bf)pdf%e6%aa%94"
       },
       {
-        "title": "附錄一、第七屆臺灣地質公園學會讀景比賽格式範例pdf檔",
+        "title": "附錄一：格式範例",
         "url": "http://www.geopark.org.tw/Download.aspx?dir=News&file=5B-77-7F-FA-E0-79-D6-67-7C-83-AF-74-95-E2-6D-0D.pdf&filename=%e9%99%84%e9%8c%84%e4%b8%80%e3%80%81%e7%ac%ac%e4%b8%83%e5%b1%86%e8%87%ba%e7%81%a3%e5%9c%b0%e8%b3%aa%e5%85%ac%e5%9c%92%e5%ad%b8%e6%9c%83%e8%ae%80%e6%99%af%e6%af%94%e8%b3%bd%e6%a0%bc%e5%bc%8f%e7%af%84%e4%be%8bpdf%e6%aa%94"
       },
       {
-        "title": "附錄二、參賽切結書pdf檔",
+        "title": "附錄二：參賽切結書",
         "url": "http://www.geopark.org.tw/Download.aspx?dir=News&file=DE-D4-7F-41-FC-BB-68-2B-04-E2-9D-4B-C0-30-A9-F3.pdf&filename=%e9%99%84%e9%8c%84%e4%ba%8c%e3%80%81%e5%8f%83%e8%b3%bd%e5%88%87%e7%b5%90%e6%9b%b8pdf%e6%aa%94"
       },
       {
-        "title": "附錄三、著作財產權使用同意書pdf檔",
+        "title": "附錄三：著作財產權使用同意書",
         "url": "http://www.geopark.org.tw/Download.aspx?dir=News&file=5A-A0-DF-C0-F4-FA-30-41-2D-5D-31-D8-83-E5-DD-67.pdf&filename=%e9%99%84%e9%8c%84%e4%b8%89%e3%80%81%e8%91%97%e4%bd%9c%e8%b2%a1%e7%94%a2%e6%ac%8a%e4%bd%bf%e7%94%a8%e5%90%8c%e6%84%8f%e6%9b%b8pdf%e6%aa%94"
       }
     ],
     "registration": "https://forms.gle/oKaViYoBY7d8Z5Xi6"
   },
   "found_via": [
+    {
+      "name": "www.geopark.org.tw",
+      "url": "http://www.geopark.org.tw/Download.aspx?dir=News&file=5A-A0-DF-C0-F4-FA-30-41-2D-5D-31-D8-83-E5-DD-67.pdf&filename=%e9%99%84%e9%8c%84%e4%b8%89%e3%80%81%e8%91%97%e4%bd%9c%e8%b2%a1%e7%94%a2%e6%ac%8a%e4%bd%bf%e7%94%a8%e5%90%8c%e6%84%8f%e6%9b%b8pdf%e6%aa%94"
+    },
     {
       "name": "www.geopark.org.tw",
       "url": "http://www.geopark.org.tw/"
@@ -215,17 +245,17 @@
     }
   ],
   "verification": {
-    "last_verified": "2026-12-30",
+    "last_verified": "2026-12-31",
     "method": "dual",
     "unread": [
-      "本活動的隱私權政策"
+      "線上報名表單"
     ],
     "note": null,
     "readers": [
-      "claude-opus-5-5",
-      "claude-opus-5-5"
+      "claude-opus-5-6",
+      "claude-opus-5-6"
     ]
   },
   "first_seen": "2026-11-24",
-  "updated": "2026-11-30"
+  "updated": "2026-12-31"
 }

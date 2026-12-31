@@ -1,0 +1,431 @@
+{
+  "schema": 1,
+  "id": "2027-foreign-language-group-project-creativity",
+  "title": "全國高級中等學校外語群116年專題實作及創意競賽複賽",
+  "edition": "116 年",
+  "summary": "高中職專業群科學生以外語群的專題研究或創意作品參賽，並撰寫作品說明書，優勝作品晉級全國決賽。",
+  "organizers": [
+    {
+      "name": "教育部國民及學前教育署",
+      "role": "主辦"
+    },
+    {
+      "name": "外語群科中心(國立臺南高級商業職業學校)",
+      "role": "承辦"
+    }
+  ],
+  "categories": [
+    "外語"
+  ],
+  "eligibility": {
+    "levels": [
+      "高中",
+      "高職"
+    ],
+    "division": "hs_only",
+    "regions": [
+      "全國"
+    ],
+    "nomination": "school",
+    "team_min": 1,
+    "team_max": 5,
+    "teacher": "required",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.sssh.tyc.edu.tw/view-doc/35/全國高級中等學校外語群116年專題實作及創意競賽複賽實施計畫.pdf",
+        "quote": "一、全國高級中等學校專業群科及綜合高中-專門學程在學學生（含非學校型態實驗教育取得學籍者）。"
+      },
+      {
+        "url": "https://www.sssh.tyc.edu.tw/view-doc/35/全國高級中等學校外語群116年專題實作及創意競賽複賽實施計畫.pdf",
+        "quote": "每件參賽作品限2 至5 位高二以上在學學生報名。"
+      },
+      {
+        "url": "https://www.sssh.tyc.edu.tw/view-doc/35/全國高級中等學校外語群116年專題實作及創意競賽複賽實施計畫.pdf",
+        "quote": "每件參賽作品以3 位在學學生報名為上限，報名群別不受就讀科別限制。"
+      },
+      {
+        "url": "https://www.sssh.tyc.edu.tw/view-doc/35/全國高級中等學校外語群116年專題實作及創意競賽複賽實施計畫.pdf",
+        "quote": "各校必須事先自行辦理校內初賽後，推派件數參與「專題組」及「創意組」複賽。"
+      },
+      {
+        "url": "https://www.sssh.tyc.edu.tw/view-doc/35/全國高級中等學校外語群116年專題實作及創意競賽複賽實施計畫.pdf",
+        "quote": "參賽作品之組員及指導教師皆須屬於同一學校，指導教師最多2 名且須為該校編制內或代理教師。"
+      },
+      {
+        "url": "https://www.sssh.tyc.edu.tw/view-doc/35/全國高級中等學校外語群116年專題實作及創意競賽複賽實施計畫.pdf",
+        "quote": "參賽師生應於報名前詳閱聲明書之說明，並同意簽署之。"
+      }
+    ]
+  },
+  "dates": [
+    {
+      "kind": "other",
+      "label": "未取得學籍的非學校型態實驗教育學生校內初賽報名截止（由直轄市、縣市主管機關報名）",
+      "date": "2026-12-30",
+      "time": null,
+      "original": "115 年12 月30 日(三)前",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.sssh.tyc.edu.tw/view-doc/35/全國高級中等學校外語群116年專題實作及創意競賽複賽實施計畫.pdf",
+          "quote": "需由所屬直轄市、縣(市)主管機關於115 年12 月30 日(三)前，向各群科中心學校之校內初賽報名參賽。"
+        }
+      ]
+    },
+    {
+      "kind": "registration_deadline",
+      "label": "複賽網路報名及作品電子檔上傳截止",
+      "date": "2027-02-12",
+      "time": "23:59",
+      "original": "116 年1 月11 日(一)起至 2 月12 日(五)23:59 止",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.sssh.tyc.edu.tw/view-doc/35/全國高級中等學校外語群116年專題實作及創意競賽複賽實施計畫.pdf",
+          "quote": "116 年1 月11 日(一)起至2 月12 日(五)23:59 止"
+        },
+        {
+          "url": "https://www.sssh.tyc.edu.tw/view-doc/35/全國高級中等學校外語群116年專題實作及創意競賽複賽實施計畫.pdf",
+          "quote": "收件截止日23:59 前上傳作品電子檔至"
+        }
+      ]
+    },
+    {
+      "kind": "submission_deadline",
+      "label": "複賽紙本資料掛號寄出截止（郵戳為憑）",
+      "date": "2027-02-12",
+      "time": null,
+      "original": "116 年1 月11 日(星期一)至2 月12 日(星期五)止",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.sssh.tyc.edu.tw/view-doc/35/全國高級中等學校外語群116年專題實作及創意競賽複賽實施計畫.pdf",
+          "quote": "116 年1 月11 日(星期一)至2 月12 日(星期五)止（以郵戳為憑，逾時不受理。）"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "報名缺失補件截止（作品說明書及作品簡介不予補件）",
+      "date": "2027-02-17",
+      "time": "17:00",
+      "original": "116 年2 月15 日10:00(一)起至2 月17 日(三)17:00 止",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.sssh.tyc.edu.tw/view-doc/35/全國高級中等學校外語群116年專題實作及創意競賽複賽實施計畫.pdf",
+          "quote": "缺失補件日期:116 年2 月15 日10:00(一)起至2 月17 日(三)17:00 止(紙本以郵戳為憑)"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "公告報名繳件不合格作品",
+      "date": "2027-02-18",
+      "time": null,
+      "original": "116 年2 月18 日(四)",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.sssh.tyc.edu.tw/view-doc/35/全國高級中等學校外語群116年專題實作及創意競賽複賽實施計畫.pdf",
+          "quote": "116 年2 月18 日(四) 公告報名繳件不合格之作品名稱"
+        }
+      ]
+    },
+    {
+      "kind": "shortlist_announcement",
+      "label": "專題組第二階段口頭問答入圍名單公告",
+      "date": "2027-03-02",
+      "time": "17:00",
+      "original": "116 年3 月2 日(星期二) 17:00 後",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.sssh.tyc.edu.tw/view-doc/35/全國高級中等學校外語群116年專題實作及創意競賽複賽實施計畫.pdf",
+          "quote": "專題組：116 年3 月2 日(星期二) 17:00 後公告於外語群科中心網站"
+        }
+      ]
+    },
+    {
+      "kind": "shortlist_announcement",
+      "label": "創意組第二階段口頭問答入圍名單公告",
+      "date": "2027-03-03",
+      "time": "17:00",
+      "original": "116 年3 月3 日(星期三) 17:00 後",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.sssh.tyc.edu.tw/view-doc/35/全國高級中等學校外語群116年專題實作及創意競賽複賽實施計畫.pdf",
+          "quote": "創意組：116 年3 月3 日(星期三) 17:00 後公告於外語群科中心網站"
+        }
+      ]
+    },
+    {
+      "kind": "submission_deadline",
+      "label": "專題組入圍隊伍簡報檔收件截止",
+      "date": "2027-03-09",
+      "time": null,
+      "original": "116 年3 月2 日(星期二)至3 月9 日(星期二)",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.sssh.tyc.edu.tw/view-doc/35/全國高級中等學校外語群116年專題實作及創意競賽複賽實施計畫.pdf",
+          "quote": "專題組：116 年3 月2 日(星期二)至3 月9 日(星期二)"
+        }
+      ]
+    },
+    {
+      "kind": "submission_deadline",
+      "label": "創意組入圍隊伍簡報檔收件截止",
+      "date": "2027-03-10",
+      "time": null,
+      "original": "116 年3 月3 日(星期三)至3 月10 日(星期三)",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.sssh.tyc.edu.tw/view-doc/35/全國高級中等學校外語群116年專題實作及創意競賽複賽實施計畫.pdf",
+          "quote": "創意組：116 年3 月3 日(星期三)至3 月10 日(星期三)"
+        }
+      ]
+    },
+    {
+      "kind": "final_event",
+      "label": "專題組第二階段口頭問答",
+      "date": "2027-03-16",
+      "time": null,
+      "original": "116 年3 月16 日(星期二)",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.sssh.tyc.edu.tw/view-doc/35/全國高級中等學校外語群116年專題實作及創意競賽複賽實施計畫.pdf",
+          "quote": "競賽時間 專題組：116 年3 月16 日(星期二)"
+        }
+      ]
+    },
+    {
+      "kind": "result_announcement",
+      "label": "專題組複賽結果公告",
+      "date": "2027-03-16",
+      "time": "18:00",
+      "original": "116 年3 月16 日(星期二)18:00 後",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.sssh.tyc.edu.tw/view-doc/35/全國高級中等學校外語群116年專題實作及創意競賽複賽實施計畫.pdf",
+          "quote": "專題組：116 年3 月16 日(星期二)18:00 後公告於外語群科中心網站"
+        }
+      ]
+    },
+    {
+      "kind": "final_event",
+      "label": "創意組第二階段口頭問答",
+      "date": "2027-03-17",
+      "time": null,
+      "original": "116 年3 月17 日(星期三)",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.sssh.tyc.edu.tw/view-doc/35/全國高級中等學校外語群116年專題實作及創意競賽複賽實施計畫.pdf",
+          "quote": "創意組：116 年3 月17 日(星期三) 競賽地點 國立臺南高級商業職業學校"
+        }
+      ]
+    },
+    {
+      "kind": "result_announcement",
+      "label": "創意組複賽結果公告",
+      "date": "2027-03-17",
+      "time": "18:00",
+      "original": "116 年3 月17 日(星期三)18:00 後",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.sssh.tyc.edu.tw/view-doc/35/全國高級中等學校外語群116年專題實作及創意競賽複賽實施計畫.pdf",
+          "quote": "創意組：116 年3 月17 日(星期三)18:00 後公告於外語群科中心網站"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "複賽結果異議提出截止（由學校行文）",
+      "date": "2027-03-19",
+      "time": "14:00",
+      "original": "116 年3 月18 日(四)09:00 起 至3 月19 日(五)14:00 止",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.sssh.tyc.edu.tw/view-doc/35/全國高級中等學校外語群116年專題實作及創意競賽複賽實施計畫.pdf",
+          "quote": "116 年3 月18 日(四)09:00 起至3 月19 日(五)14:00 止"
+        }
+      ]
+    },
+    {
+      "kind": "submission_deadline",
+      "label": "晉級全國決賽的專題組作品介紹影音檔上傳截止",
+      "date": "2027-03-24",
+      "time": "23:59",
+      "original": "116 年3 月24 日(三) 23:59 前",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.sssh.tyc.edu.tw/view-doc/35/全國高級中等學校外語群116年專題實作及創意競賽複賽實施計畫.pdf",
+          "quote": "專題組作品介紹MP4 影音檔116 年3 月24 日(三) 23:59 前上傳完成"
+        }
+      ]
+    },
+    {
+      "kind": "registration_deadline",
+      "label": "晉級隊伍全國決賽報名截止",
+      "date": "2027-03-26",
+      "time": "17:00",
+      "original": "116 年3 月22 日(一) 09:00 起 至3 月26 日(五) 17:00 止",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.sssh.tyc.edu.tw/view-doc/35/全國高級中等學校外語群116年專題實作及創意競賽複賽實施計畫.pdf",
+          "quote": "116 年3 月22 日(一) 09:00 起至3 月26 日(五) 17:00 止請參加決賽師生至決賽報名系統連結填寫報名資料。"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "全國決賽評審（複賽優勝作品參加）",
+      "date": "2027-04-29",
+      "time": "09:00",
+      "original": "116年4月29日(四)09：00-17：00",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.sssh.tyc.edu.tw/view-doc/35/全國高級中等學校專業群科116年專題實作及創意競賽.pdf",
+          "quote": "評審日時間：116年4月29日(四)09：00-17：00。"
+        }
+      ]
+    }
+  ],
+  "deliverables": [
+    {
+      "stage": "複賽網路報名",
+      "what": "報名表及聲明書、作品說明書、作品簡介（專題組含課程對應表）、心得報告的電子檔；創意組另附 3 至 6 分鐘作品介紹 MP4；曾參加其他競賽的作品另附參賽歷程異同表及該作品說明書",
+      "how": "online"
+    },
+    {
+      "stage": "複賽紙本報名",
+      "what": "核章的報名表及聲明書 1 份、裝訂成冊的作品說明書 5 份、作品簡介（專題組含課程對應表）1 份；曾參加其他競賽的作品另附參賽歷程異同表 1 份",
+      "how": "mail"
+    },
+    {
+      "stage": "第二階段（入圍隊伍）",
+      "what": "簡報 PPT 檔",
+      "how": "unknown"
+    },
+    {
+      "stage": "第二階段口頭問答（入圍隊伍）",
+      "what": "6 分鐘作品解說與 5 至 7 分鐘詢答，每組至少一名學生參與",
+      "how": "onsite"
+    },
+    {
+      "stage": "全國決賽報名（專題組優勝作品）",
+      "what": "3 至 6 分鐘作品介紹 MP4 影音檔",
+      "how": "online"
+    }
+  ],
+  "attendance": {
+    "value": "finalists",
+    "where": "國立臺南高級商業職業學校",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.sssh.tyc.edu.tw/view-doc/35/全國高級中等學校外語群116年專題實作及創意競賽複賽實施計畫.pdf",
+        "quote": "經第一階段書面審查後，專題組最多取決賽送件數3 倍及創意組最多取決賽送件數2 倍之組數參加口頭問答。"
+      },
+      {
+        "url": "https://www.sssh.tyc.edu.tw/view-doc/35/全國高級中等學校外語群116年專題實作及創意競賽複賽實施計畫.pdf",
+        "quote": "每組至少應派一名參賽學生參與。"
+      },
+      {
+        "url": "https://www.sssh.tyc.edu.tw/view-doc/35/全國高級中等學校外語群116年專題實作及創意競賽複賽實施計畫.pdf",
+        "quote": "競賽地點 國立臺南高級商業職業學校"
+      }
+    ]
+  },
+  "fee": {
+    "value": "none",
+    "amount": null,
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://www.sssh.tyc.edu.tw/view-doc/35/全國高級中等學校外語群116年專題實作及創意競賽複賽實施計畫.pdf"
+      }
+    ]
+  },
+  "prizes": {
+    "text": "專題組優勝 10 件、佳作若干件；創意組優勝依複賽收件數取 5 至 12 件、佳作若干件。優勝及佳作頒發獎狀及指導證明書，優勝作品推薦參加全國決賽；未獲獎且達參賽標準者頒發入選證明書。全國決賽第一名、第二名、第三名及佳作獎金依序為 25,000 元、18,000 元、13,000 元、10,000 元。",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.sssh.tyc.edu.tw/view-doc/35/全國高級中等學校外語群116年專題實作及創意競賽複賽實施計畫.pdf",
+        "quote": "「專題組」錄取優勝10 件及佳作若干件，「創意組」錄取優勝及佳作若干件，優勝作品推薦參加｢全國高級中等學校專業群科116年專題實作及創意競賽決賽｣。"
+      },
+      {
+        "url": "https://www.sssh.tyc.edu.tw/view-doc/35/全國高級中等學校外語群116年專題實作及創意競賽複賽實施計畫.pdf",
+        "quote": "決賽送件數 5 件 6 件 7 件 8 件 9 件 10 件 12 件"
+      },
+      {
+        "url": "https://www.sssh.tyc.edu.tw/view-doc/35/全國高級中等學校外語群116年專題實作及創意競賽複賽實施計畫.pdf",
+        "quote": "優勝及佳作作品頒發獎狀及指導老師指導證明書，由外語群科中心寄交各校代為轉頒。未獲獎者，則頒發入選證明書"
+      },
+      {
+        "url": "https://www.sssh.tyc.edu.tw/view-doc/35/全國高級中等學校專業群科116年專題實作及創意競賽.pdf",
+        "quote": "第一名、第二名、第三名及佳作之得獎隊伍分別頒發新臺幣貳萬伍仟元、壹萬捌仟元、壹萬參仟元及壹萬元之獎金。"
+      }
+    ]
+  },
+  "ai_policy": {
+    "value": "restricted",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.sssh.tyc.edu.tw/view-doc/35/全國高級中等學校外語群116年專題實作及創意競賽複賽實施計畫.pdf",
+        "quote": "參賽者得使用人工智慧或生成式人工智慧（AI 科技）做為協作工具或創作之合作夥伴，將其做為創作過程的輔助工具之一，但不可用於直接生成最終的設計成果。"
+      },
+      {
+        "url": "https://www.sssh.tyc.edu.tw/view-doc/35/全國高級中等學校外語群116年專題實作及創意競賽複賽實施計畫.pdf",
+        "quote": "參賽者應誠實揭露相關資訊於作品說明書中"
+      }
+    ]
+  },
+  "links": {
+    "official": "https://vtedu.k12ea.gov.tw/nss/s/FL",
+    "rules": [
+      {
+        "title": "外語群116年專題實作及創意競賽複賽實施計畫",
+        "url": "https://www.sssh.tyc.edu.tw/view-doc/35/全國高級中等學校外語群116年專題實作及創意競賽複賽實施計畫.pdf"
+      },
+      {
+        "title": "專業群科116年專題實作及創意競賽實施計畫（含全國決賽）",
+        "url": "https://www.sssh.tyc.edu.tw/view-doc/35/全國高級中等學校專業群科116年專題實作及創意競賽.pdf"
+      }
+    ],
+    "registration": "https://forms.gle/o9SkCGfBY7Sykgew9"
+  },
+  "found_via": [
+    {
+      "name": "壽山高中 校外競賽",
+      "url": "https://www.sssh.tyc.edu.tw/news/%e5%85%a8%e5%9c%8b%e9%ab%98%e7%b4%9a%e4%b8%ad%e7%ad%89%e5%ad%b8%e6%a0%a1%e5%a4%96%e8%aa%9e%e7%be%a4116%e5%b9%b4%e5%b0%88%e9%a1%8c%e5%af%a6%e4%bd%9c%e5%8f%8a%e5%89%b5%e6%84%8f%e7%ab%b6%e8%b3%bd/"
+    }
+  ],
+  "verification": {
+    "last_verified": "2026-12-31",
+    "method": "dual",
+    "unread": [
+      "「四技二專甄選入學」及「四技二專技優甄審入學」簡章"
+    ],
+    "note": null,
+    "readers": [
+      "claude-opus-5-6",
+      "claude-opus-5-6"
+    ]
+  },
+  "first_seen": "2026-12-31",
+  "updated": "2026-12-31"
+}

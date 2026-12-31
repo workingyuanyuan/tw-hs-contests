@@ -3,7 +3,7 @@ title: "健康體位比賽"
 description: "臺北市高中職以下學生同校 10 人組隊，累積 8 週健康行為積點，登錄積點並繳交證明，以全隊平均積點排名。"
 appliesTo: "116年度 這一屆"
 caveat: "日期與時間都是臺灣時間。"
-lastVerified: 2026-12-30
+lastVerified: 2026-12-31
 kind: "contest"
 deadline: "2027-03-12"
 sources:

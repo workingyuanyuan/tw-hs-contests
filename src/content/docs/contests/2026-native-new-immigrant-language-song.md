@@ -3,7 +3,7 @@ title: "115 學年度全國師生本土語及新住民語歌謠比賽"
 description: "各級學校師生組成合唱團，以本土語或新住民語演唱歌謠，由評審評定等第。"
 appliesTo: "115 學年度 這一屆"
 caveat: "報名已於 2026-12-25 17:00 截止。"
-lastVerified: 2026-12-30
+lastVerified: 2026-12-31
 kind: "contest"
 deadline: "2026-12-25"
 sources:

@@ -1,8 +1,8 @@
 {
   "site": "https://yuanaruru.com/tw-hs-contests",
-  "generated": "2026-12-30",
+  "generated": "2026-12-31",
   "timezone": "Asia/Taipei",
-  "count": 575,
+  "count": 578,
   "contests": [
     {
       "schema": 1,
@@ -325,7 +325,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [
           "活動通活動頁的詳細獎項說明"
@@ -8532,7 +8532,7 @@
       ],
       "conflict": "活動簡章與 2026-11-13 的活動快訊寫報名至 2026 年 12 月 16 日截止；2026-12-14 的活動快訊把截止日延至 12 月 20 日，網站首頁也寫開放報名至 2026-12-20。",
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "single",
         "unread": [
           "團體報名表同意書"
@@ -11239,7 +11239,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [],
         "note": null,
@@ -11898,7 +11898,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [],
         "note": null,
@@ -15770,7 +15770,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [],
         "note": null,
@@ -17127,7 +17127,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [],
         "note": null,
@@ -18278,7 +18278,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [
           "賽制圖（PDF）"
@@ -18546,7 +18546,7 @@
       "id": "2026-egoi-tgoi-preliminary",
       "title": "2027年歐洲女子資訊奧林匹亞競賽(EGOI)初選",
       "edition": "2027",
-      "summary": "高級中等以下教育階段的女學生個人參加程式設計測驗，爭取歐洲女子資訊奧林匹亞競賽選訓營名額。",
+      "summary": "高中以下女學生個人參加程式設計測驗，爭取進入 EGOI 國家代表隊的選訓營。",
       "organizers": [
         {
           "name": "國立臺灣師範大學資訊工程學系",
@@ -18586,26 +18586,26 @@
             "quote": "本次初選放寬報名條件，凡對資訊競賽有興趣且符合EGOI參賽資格之學生，均歡迎報名參加；惟報名人數超過考場容量時，將優先安排具備APCS實作題二級分以上成績證明者。"
           },
           {
-            "url": "https://tpmso.k12ea.gov.tw/toi/index.php/2026/11/24/9818/",
-            "quote": "各校承辦人或各該直轄市、縣(市)主管機關須先註冊聯絡人(下載聯絡人註冊表)，待審核通過後，始可幫學生進行報名(下載學生報名表)"
+            "url": "https://tpmso.k12ea.gov.tw/toi/wp-content/uploads/2026/11/TGOI初選報名說明_1151120.pdf",
+            "quote": "年級：國小組1~6、國中組7~9、高中組10~12"
           },
           {
             "url": "https://tpmso.k12ea.gov.tw/toi/index.php/2026/11/24/9818/",
             "quote": "初選錄取以25名為原則，高一(含9年級以下)、高二、高三各年級最多先取前四名，其餘名額再依總成績擇優錄取。"
           },
           {
-            "url": "https://tpmso.k12ea.gov.tw/toi/wp-content/uploads/2026/11/TGOI初選報名說明_1151120.pdf",
-            "quote": "年級：國小組1~6、國中組7~9、高中組10~12"
+            "url": "https://dlsh.tc.edu.tw/p/406-1068-654106,r2145.php",
+            "quote": "學生應由就讀學校於各學科選訓計畫規定期間內，向承辦大學或機構報名。"
           }
         ]
       },
       "dates": [
         {
           "kind": "other",
-          "label": "國立臺南女子高級中學校內報名截止",
+          "label": "臺南女中校內報名截止",
           "date": "2026-12-11",
           "time": null,
-          "original": "12月11日前",
+          "original": "12月11日",
           "basis": "quote",
           "evidence": [
             {
@@ -18616,7 +18616,7 @@
         },
         {
           "kind": "other",
-          "label": "國立新竹女子高級中學校內團體報名截止",
+          "label": "新竹女中校內團體報名截止",
           "date": "2026-12-18",
           "time": "16:00",
           "original": "12/18(週五)下午16時",
@@ -18624,27 +18624,13 @@
           "evidence": [
             {
               "url": "https://www.hgsh.hc.edu.tw/news/2027%e5%b9%b4%e6%ad%90%e6%b4%b2%e5%a5%b3%e5%ad%90%e8%b3%87%e8%a8%8a%e5%a5%a7%e6%9e%97%e5%8c%b9%e4%ba%9e%e7%ab%b6%e8%b3%bdegoi%e5%88%9d%e9%81%b8-%e6%a0%a1%e5%85%a7%e5%9c%98%e9%ab%94%e5%a0%b1%e5%90%8d/",
-              "quote": "5.本校團體報名至12/18(週五)下午16時截止，以便統一報名作業。"
+              "quote": "本校團體報名至12/18(週五)下午16時截止，以便統一報名作業。"
             }
           ]
         },
         {
           "kind": "other",
-          "label": "報名狀態查詢截止",
-          "date": "2026-12-23",
-          "time": null,
-          "original": "12月23日",
-          "basis": "quote",
-          "evidence": [
-            {
-              "url": "https://tpmso.k12ea.gov.tw/toi/index.php/2026/11/24/9818/",
-              "quote": "查詢時間自12月16日至12月23日止"
-            }
-          ]
-        },
-        {
-          "kind": "other",
-          "label": "臺北市立第一女子高級中學校內報名截止",
+          "label": "北一女中校內報名截止",
           "date": "2026-12-27",
           "time": null,
           "original": "2026年12月27日（日）",
@@ -18652,7 +18638,7 @@
           "evidence": [
             {
               "url": "https://www.fg.tp.edu.tw/news/%e3%80%90%e7%ab%b6%e8%b3%bd%e8%a8%8a%e6%81%af%e3%80%912027%e5%b9%b4%e6%ad%90%e6%b4%b2%e5%a5%b3%e5%ad%90%e8%b3%87%e8%a8%8a%e5%a5%a7%e6%9e%97%e5%8c%b9%e4%ba%9e%e7%ab%b6%e8%b3%bd%e9%81%b8%e8%a8%93/",
-              "quote": "（二）校內報名截止時間：2026年12月27日（日）止"
+              "quote": "校內報名截止時間：2026年12月27日（日）止，請有意報名的同學務必於期限內填寫校內報名表單"
             }
           ]
         },
@@ -18672,7 +18658,7 @@
         },
         {
           "kind": "final_event",
-          "label": "初選上機實測",
+          "label": "初選上機測驗（13:15 起報到）",
           "date": "2027-01-09",
           "time": "14:00",
           "original": "2027年1月9日(星期六)",
@@ -18692,12 +18678,12 @@
       "deliverables": [
         {
           "stage": "報名",
-          "what": "學生報名表與佐證資料，由學校或縣市主管機關的聯絡人以電子郵件寄送",
+          "what": "由學校或縣市主管機關承辦人以電子郵件寄出學生報名表、簽章後的報名表掃描檔，以及 APCS 成績證明或資訊學科能力競賽全國決賽參與證明",
           "how": "online"
         },
         {
           "stage": "初選",
-          "what": "3 小時上機實測，程式語言限用 C++",
+          "what": "3 小時上機測驗，限用 C++",
           "how": "onsite"
         }
       ],
@@ -18706,10 +18692,6 @@
         "where": "北部：國立臺灣師範大學公館校區；中部：國立彰化師範大學進德校區；南部：國立高雄大學",
         "basis": "quote",
         "evidence": [
-          {
-            "url": "https://tpmso.k12ea.gov.tw/toi/index.php/2026/11/24/9818/",
-            "quote": "上機實測 14:00~17:00"
-          },
           {
             "url": "https://tpmso.k12ea.gov.tw/toi/index.php/2026/11/24/9818/",
             "quote": "北部：國立臺灣師範大學公館校區 (考區代碼 TP)"
@@ -18721,6 +18703,10 @@
           {
             "url": "https://tpmso.k12ea.gov.tw/toi/index.php/2026/11/24/9818/",
             "quote": "南部：國立高雄大學 (考區代碼 KH)"
+          },
+          {
+            "url": "https://tpmso.k12ea.gov.tw/toi/index.php/2026/11/24/9818/",
+            "quote": "上機實測 14:00~17:00"
           }
         ]
       },
@@ -18736,7 +18722,7 @@
         ]
       },
       "prizes": {
-        "text": "錄取以 25 名為原則，參與後續培訓，選拔代表我國參加 EGOI 的選手。高一（含 9 年級以下）、高二、高三各年級最多先取前四名，其餘名額依總成績擇優錄取。",
+        "text": "初選錄取以 25 名為原則，錄取者參與後續培訓，選拔出的選手代表我國參加 EGOI；學生會收到成績證明。",
         "basis": "quote",
         "evidence": [
           {
@@ -18746,20 +18732,38 @@
           {
             "url": "https://tpmso.k12ea.gov.tw/toi/index.php/2026/11/24/9818/",
             "quote": "透過辦理初選，遴選具潛力的學生參與後續培訓，以選拔出優秀選手代表我國參加EGOI。"
+          },
+          {
+            "url": "https://tpmso.k12ea.gov.tw/toi/wp-content/uploads/2026/11/TGOI初選報名說明_1151120.pdf",
+            "quote": "用來寄發通知單及成績證明給學生"
           }
         ]
       },
       "ai_policy": {
-        "value": "unknown",
-        "basis": "unread",
-        "evidence": []
+        "value": "not_mentioned",
+        "basis": "absent",
+        "evidence": [
+          {
+            "url": "https://tpmso.k12ea.gov.tw/toi/index.php/2026/11/24/9818/"
+          },
+          {
+            "url": "https://tpmso.k12ea.gov.tw/toi/wp-content/uploads/2026/11/TGOI初選報名說明_1151120.pdf"
+          },
+          {
+            "url": "https://dlsh.tc.edu.tw/p/406-1068-654106,r2145.php"
+          }
+        ]
       },
       "links": {
         "official": "https://tpmso.k12ea.gov.tw/toi/index.php/2026/11/24/9818/",
         "rules": [
           {
-            "title": "TGOI初選報名流程說明",
+            "title": "TGOI 初選報名流程說明",
             "url": "https://tpmso.k12ea.gov.tw/toi/wp-content/uploads/2026/11/TGOI初選報名說明_1151120.pdf"
+          },
+          {
+            "title": "EGOI 國家代表隊遴選作業要點",
+            "url": "https://tpmso.k12ea.gov.tw/toi/index.php/egoi/"
           }
         ],
         "registration": null
@@ -18827,23 +18831,22 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
-        "method": "dual",
+        "last_verified": "2026-12-31",
+        "method": "single",
         "unread": [
           "歐洲女子資訊奧林匹亞競賽國家代表隊遴選作業要點",
-          "應試須知",
           "聯絡人註冊表",
           "學生報名表"
         ],
         "note": null,
         "readers": [
-          "claude-opus-5-6",
           "claude-opus-5-6"
         ]
       },
       "first_seen": "2026-11-30",
-      "updated": "2026-12-30",
-      "level": "verified",
+      "updated": "2026-12-31",
+      "conflict": "初選報名簡章開頭依 12 月 21 日選訓會決議，把報名延長至 12 月 30 日並放寬報名條件；同一簡章的「報名期間」與臺師大 11 月 27 日的函仍寫到 12 月 23 日，也仍要求 APCS 實作題二級分以上或曾參加資訊學科能力競賽全國決賽。",
+      "level": "checked",
       "url": "https://yuanaruru.com/tw-hs-contests/contests/2026-egoi-tgoi-preliminary/",
       "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2026-egoi-tgoi-preliminary.md"
     },
@@ -19017,7 +19020,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [
           "教育部遴選學生參加國際數理學科奧林匹亞競賽作業要點",
@@ -19424,7 +19427,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [],
         "note": null,
@@ -22278,7 +22281,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [],
         "note": null,
@@ -28065,7 +28068,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "single",
         "unread": [
           "創意闖關比賽題目與規則（預定公告於比賽網站）"
@@ -31443,7 +31446,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [
           "報名表（2026第十四屆-浩翔「夯歌妙曲」甄選活動_報名表.doc）"
@@ -31645,7 +31648,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [
           "公文.pdf",
@@ -32309,7 +32312,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "single",
         "unread": [
           "活動獎項頁（獎項說明）",
@@ -34025,7 +34028,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [],
         "note": null,
@@ -35214,7 +35217,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "single",
         "unread": [
           "研究構想摘要",
@@ -40480,7 +40483,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [
           "法定代理人同意書.docx",
@@ -42786,7 +42789,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [],
         "note": null,
@@ -49622,7 +49625,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [
           "線上報名表單",
@@ -54403,7 +54406,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "single",
         "unread": [],
         "note": "第二次讀取沒有確認：截止日",
@@ -54960,7 +54963,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "single",
         "unread": [
           "各縣市學生音樂比賽初賽實施要點",
@@ -55468,7 +55471,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [
           "各縣市初賽辦法",
@@ -56079,7 +56082,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "single",
         "unread": [
           "「SDGs 飛英任務 - 飛英高手風雲榜」活動辦法",
@@ -56548,7 +56551,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [
           "附件1-報名表-2027宋江陣_空白(.odt)"
@@ -59469,7 +59472,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [
           "官方網站「競賽規範」頁",
@@ -60826,7 +60829,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "disputed",
         "unread": [],
         "note": "兩次讀取的關鍵事實不一致：截止日：2026-11-27 對 2026-10-02",
@@ -64691,7 +64694,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [
           "高雄高工公告所附活動海報"
@@ -66107,7 +66110,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [],
         "note": null,
@@ -67055,7 +67058,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "single",
         "unread": [
           "第九屆全國高中職新農業行銷實作競賽簡章",
@@ -69614,7 +69617,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [],
         "note": null,
@@ -69853,7 +69856,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [],
         "note": null,
@@ -70359,7 +70362,7 @@
       "id": "2026-puli-sparrow-sketch",
       "title": "2027「埔里雀語」南投縣青銀共好公益寫生大賽",
       "edition": "2027",
-      "summary": "5 歲以上幼童至高中職學生在埔里福興溫泉園區寫生，以自備平面媒材完成一幅畫作。",
+      "summary": "幼童至高中職學生到南投縣埔里鎮福興溫泉園區寫生，當場完成一幅平面畫作。",
       "organizers": [
         {
           "name": "美國「兩隻麻雀」非營利組織（Two Sparrows Organization）",
@@ -70406,156 +70409,148 @@
         ],
         "division": "separate",
         "regions": [
-          "南投縣",
-          "臺中市",
-          "彰化縣",
-          "苗栗縣",
-          "雲林縣"
+          "全國"
         ],
         "nomination": "none",
-        "team_min": null,
-        "team_max": null,
+        "team_min": 1,
+        "team_max": 1,
         "teacher": "unknown",
         "basis": "quote",
         "evidence": [
           {
-            "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/28989/%E5%A0%B1%E5%90%8D%E7%B0%A1%E7%AB%A0.pdf",
-            "quote": "幼童組：限 5 歲以上，須有已報名其他組別之兄姊共同報名（手足同行）"
+            "url": "https://reurl.cc/8YrKAj",
+            "quote": "【重要公告】「2027 埔里雀語」1/1 起開放全台灣自由報名！ （推薦單 改為選項）"
           },
           {
-            "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/28989/%E5%A0%B1%E5%90%8D%E7%B0%A1%E7%AB%A0.pdf",
-            "quote": "國小低年級組（1-2 年級）：限額 200 名（候補 20 名）"
+            "url": "https://2sparrowsorg.org/wp-content/uploads/2026/11/2027_contest_registration_prospectus_v3.pdf",
+            "quote": "高中職（非美術專業班組） ：限額 150 名（候補 15 名）"
           },
           {
-            "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/28989/%E5%A0%B1%E5%90%8D%E7%B0%A1%E7%AB%A0.pdf",
-            "quote": "國中組（7-9 年級）：限額 200 名（候補 20 名）"
+            "url": "https://2sparrowsorg.org/wp-content/uploads/2026/11/2027_contest_registration_prospectus_v3.pdf",
+            "quote": "高中職（美術專業班組）：限額 200 名（候補 20 名）"
           },
           {
-            "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/28989/%E5%A0%B1%E5%90%8D%E7%B0%A1%E7%AB%A0.pdf",
-            "quote": "高中職（南投非美術專業班組） ：限額 150 名（候補 15 名）"
+            "url": "https://2sparrowsorg.org/wp-content/uploads/2026/11/2027_contest_registration_prospectus_v3.pdf",
+            "quote": "國小低年級組（1-2年級）：限額 200 名（候補 20 名）"
           },
           {
-            "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/28989/%E5%A0%B1%E5%90%8D%E7%B0%A1%E7%AB%A0.pdf",
-            "quote": "高中職（中彰投苗雲美術專業班組）：限額 200 名（候補 20 名）"
+            "url": "https://2sparrowsorg.org/wp-content/uploads/2026/11/2027_contest_registration_prospectus_v3.pdf",
+            "quote": "國中組（7-9年級）：限額 200 名（候補 20 名）"
           },
           {
-            "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/28989/%E5%A0%B1%E5%90%8D%E7%B0%A1%E7%AB%A0.pdf",
-            "quote": "本賽事採全線上報名，請掃描 QR Code 至「兩隻麻雀」非營利組織官方 報名系統填寫資料（12/01 開始報名至 12/30，額滿為止）。"
-          },
-          {
-            "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/28989/%E5%A0%B1%E5%90%8D%E7%B0%A1%E7%AB%A0.pdf",
-            "quote": "【簽署認可單】 翻至本簡章下一頁（亦可於官網直接下載電子檔列印），填妥並請 推薦人親筆簽署（拍照備用）。"
+            "url": "https://2sparrowsorg.org/wp-content/uploads/2026/11/%E5%8F%83%E8%B3%BD%E4%BD%9C%E5%93%81%E5%8E%9F%E5%89%B5%E8%88%87%E7%84%A1%E5%84%9F%E6%8D%90%E8%B4%88%E7%BE%A9%E8%B3%A3%E5%88%87%E7%B5%90%E6%9B%B8.pdf",
+            "quote": "本人切結參賽作品確為本人親自現場創作之原創作品"
           }
         ]
       },
       "dates": [
         {
           "kind": "registration_deadline",
-          "label": "線上報名截止（額滿為止）",
+          "label": "第一階段報名截止（南投縣境內學校學生，以及台中、彰化、南投、苗栗、雲林高中職美術班與廣設科學生）",
           "date": "2026-12-30",
           "time": null,
-          "original": "12/01 開始報名至 12/30",
+          "original": "12/30",
           "basis": "quote",
           "evidence": [
             {
-              "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/28989/%E5%A0%B1%E5%90%8D%E7%B0%A1%E7%AB%A0.pdf",
-              "quote": "報名系統填寫資料（12/01 開始報名至 12/30，額滿為止）。"
+              "url": "https://2sparrowsorg.org/wp-content/uploads/2026/11/2027_contest_registration_prospectus_v3.pdf",
+              "quote": "報名系統填寫資料（第一階段 12/01 開始報名至 12/30，額滿為止）。"
+            }
+          ]
+        },
+        {
+          "kind": "other",
+          "label": "開放全台灣學生報名",
+          "date": "2027-01-01",
+          "time": null,
+          "original": "1/1",
+          "basis": "quote",
+          "evidence": [
+            {
+              "url": "https://reurl.cc/8YrKAj",
+              "quote": "【重要公告】「2027 埔里雀語」1/1 起開放全台灣自由報名！ （推薦單 改為選項）"
+            }
+          ]
+        },
+        {
+          "kind": "registration_deadline",
+          "label": "全台灣開放報名截止",
+          "date": "2027-01-31",
+          "time": null,
+          "original": "01/31",
+          "basis": "quote",
+          "evidence": [
+            {
+              "url": "https://reurl.cc/8YrKAj",
+              "quote": "報名日期：01/01 - 01/31"
             }
           ]
         },
         {
           "kind": "final_event",
-          "label": "現場寫生比賽（08:30 起報到領紙）",
+          "label": "現場寫生比賽（08:30 至 09:30 報到領紙）",
           "date": "2027-02-20",
           "time": "08:30",
-          "original": "2027 年 02 月 20 日（星期六）早上 08:30 – 中午12:00",
+          "original": "2027 年 02 月 20 日（星期六）早上 08:30",
           "basis": "quote",
           "evidence": [
             {
-              "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/28989/%E5%A0%B1%E5%90%8D%E7%B0%A1%E7%AB%A0.pdf",
+              "url": "https://2sparrowsorg.org/wp-content/uploads/2026/11/2027_contest_registration_prospectus_v3.pdf",
               "quote": "比賽日期：2027 年 02 月 20 日（星期六）早上 08:30 – 中午12:00"
             },
             {
-              "url": "https://www.tlsh.ylc.edu.tw/2026/12/10/69962/",
-              "quote": "並訂於116年2月20日（六）假本縣福興溫泉區（埔里）舉行"
+              "url": "https://2sparrowsorg.org/wp-content/uploads/2026/11/2027_contest_registration_prospectus_v3.pdf",
+              "quote": "早上 08:30 - 09:30 開放現場報到領紙"
             }
           ]
         },
         {
           "kind": "submission_deadline",
-          "label": "現場交件截止（下雨時順延至 15:00）",
+          "label": "現場交件截止（遇雨順延至 15:00）",
           "date": "2027-02-20",
           "time": "12:00",
-          "original": "2027 年 02 月 20 日（星期六）……中午12:00 截止交件",
+          "original": "中午12:00 截止交件",
           "basis": "quote",
           "evidence": [
             {
-              "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/28989/%E5%A0%B1%E5%90%8D%E7%B0%A1%E7%AB%A0.pdf",
+              "url": "https://2sparrowsorg.org/wp-content/uploads/2026/11/2027_contest_registration_prospectus_v3.pdf",
               "quote": "比賽日期：2027 年 02 月 20 日（星期六）早上 08:30 – 中午12:00"
             },
             {
-              "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/28989/%E5%A0%B1%E5%90%8D%E7%B0%A1%E7%AB%A0.pdf",
+              "url": "https://2sparrowsorg.org/wp-content/uploads/2026/11/2027_contest_registration_prospectus_v3.pdf",
               "quote": "中午12:00 截止交件"
             },
             {
-              "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/28989/%E5%A0%B1%E5%90%8D%E7%B0%A1%E7%AB%A0.pdf",
-              "quote": "若下 雨，作品交件時間順延至下午 3 點止。"
-            }
-          ]
-        },
-        {
-          "kind": "other",
-          "label": "線上初審結束",
-          "date": "2027-03-09",
-          "time": null,
-          "original": "116 年 2 月 28 日（日）– 3 月 9 日（二）",
-          "basis": "quote",
-          "evidence": [
-            {
-              "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/28989/%E5%A0%B1%E5%90%8D%E7%B0%A1%E7%AB%A0.pdf",
-              "quote": "線上初審：116 年 2 月 28 日（日）– 3 月 9 日（二）"
-            }
-          ]
-        },
-        {
-          "kind": "other",
-          "label": "線上決審合議會議結束",
-          "date": "2027-03-12",
-          "time": null,
-          "original": "116 年 3 月 10 日（三）– 3 月 12 日（五）",
-          "basis": "quote",
-          "evidence": [
-            {
-              "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/28989/%E5%A0%B1%E5%90%8D%E7%B0%A1%E7%AB%A0.pdf",
-              "quote": "線上決審合議會議：116 年 3 月 10 日（三）– 3 月 12 日（五）"
+              "url": "https://2sparrowsorg.org/wp-content/uploads/2026/11/2027_contest_registration_prospectus_v3.pdf",
+              "quote": "若下雨，作品交件時間順延至下午 3 點止。"
             }
           ]
         },
         {
           "kind": "result_announcement",
-          "label": "得獎名單正式公告",
+          "label": "得獎名單公告",
           "date": "2027-03-15",
           "time": null,
           "original": "116 年 3 月 15 日（一）",
           "basis": "quote",
           "evidence": [
             {
-              "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/28989/%E5%A0%B1%E5%90%8D%E7%B0%A1%E7%AB%A0.pdf",
+              "url": "https://2sparrowsorg.org/wp-content/uploads/2026/11/2027_contest_registration_prospectus_v3.pdf",
               "quote": "得獎名單正式公告：116 年 3 月 15 日（一）"
             }
           ]
         },
         {
           "kind": "other",
-          "label": "頒獎典禮（埔里田園藝廊，依主辦單位最終公告為準）",
+          "label": "頒獎典禮暨首展（南投縣埔里田園藝廊）",
           "date": "2027-04-24",
           "time": "10:00",
-          "original": "04/24 上午 10:00 頒獎典禮",
+          "original": "04/24 上午 10:00",
           "basis": "quote",
           "evidence": [
             {
-              "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/28989/%E5%A0%B1%E5%90%8D%E7%B0%A1%E7%AB%A0.pdf",
-              "quote": "首展暨頒獎典禮 ：南投縣埔里「田園藝廊」展覽室（規劃展期 2027/04/24 – 05/05；04/24 上午 10:00 頒獎典禮；實際展期、場地，依主辦單位最終公告為準）。"
+              "url": "https://2sparrowsorg.org/wp-content/uploads/2026/11/2027_contest_registration_prospectus_v3.pdf",
+              "quote": "04/24 上午 10:00 頒獎典禮；實際展期、場地，依主辦單位最終公告為準"
             }
           ]
         }
@@ -70563,12 +70558,12 @@
       "deliverables": [
         {
           "stage": "報名",
-          "what": "報名資料與推薦人親筆簽署之認可單照片（檔案不超過 3MB）",
+          "what": "填寫報名資料；第一階段須上傳推薦人簽名的推薦單照片（3MB 以內），2027 年 1 月 1 日起改為選附",
           "how": "online"
         },
         {
-          "stage": "比賽當天",
-          "what": "畫在大會發放、加蓋鋼印畫紙上的寫生作品；水彩、彩色鉛筆、蠟筆、素描等平面媒材不限，禁用油畫、壓克力厚塗",
+          "stage": "比賽當日",
+          "what": "畫在大會發放並蓋鋼印的畫紙上，可用水彩、彩色鉛筆、蠟筆、素描等，畫具自備，禁用油畫與壓克力厚塗",
           "how": "onsite"
         }
       ],
@@ -70578,12 +70573,12 @@
         "basis": "quote",
         "evidence": [
           {
-            "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/28989/%E5%A0%B1%E5%90%8D%E7%B0%A1%E7%AB%A0.pdf",
-            "quote": "寫生地點：南投縣埔里鎮福興溫泉園區（涵蓋遊客中心、親子公園、溫泉泡腳池區及 周邊綠地步道）"
+            "url": "https://2sparrowsorg.org/wp-content/uploads/2026/11/2027_contest_registration_prospectus_v3.pdf",
+            "quote": "寫生地點：南投縣埔里鎮福興溫泉園區"
           },
           {
-            "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/28989/%E5%A0%B1%E5%90%8D%E7%B0%A1%E7%AB%A0.pdf",
-            "quote": "畫紙規範：統一使用大會現場發放並加蓋專用鋼印之畫紙。"
+            "url": "https://2sparrowsorg.org/wp-content/uploads/2026/11/2027_contest_registration_prospectus_v3.pdf",
+            "quote": "凡完成報名並於規定時間內現場交件者"
           }
         ]
       },
@@ -70593,42 +70588,46 @@
         "basis": "quote",
         "evidence": [
           {
-            "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/28989/%E5%A0%B1%E5%90%8D%E7%B0%A1%E7%AB%A0.pdf",
-            "quote": "本活動為「兩隻麻雀」非營利組織與社團法人南投縣蒙愛家庭關懷 協會共同主辦之在地免費藝文公益活動"
+            "url": "https://2sparrowsorg.org/wp-content/uploads/2026/11/2027_contest_registration_prospectus_v3.pdf",
+            "quote": "協會共同主辦之在地免費藝文公益活動"
+          },
+          {
+            "url": "https://reurl.cc/8YrKAj",
+            "quote": "全免費與完賽禮"
           }
         ]
       },
       "prizes": {
-        "text": "各組設「埔里雀語」首獎 1 名、特優 7 名、佳作 7 名（佳作頒獎狀），美術專業組增設優選 7 名。高中職普通組（南投非美術專業班）首獎 NT$10,000、特優 NT$5,000；高中職美術專業組（中彰投苗雲美術專業班）首獎 NT$20,000、特優 NT$10,000、優選 NT$5,000。國中組首獎 NT$7,000、特優 NT$3,500，國小各組首獎 NT$2,000 至 NT$5,000。高中職組獲獎學生優先取得「中台灣青苗藝術門徒育成計畫」徵選資格。",
+        "text": "各組設首獎 1 名、特優 7 名、佳作 7 名，高中職美術專業組另設優選 7 名。高中職美術專業組：首獎 20,000 元、特優 10,000 元、優選 5,000 元；高中職普通組：首獎 10,000 元、特優 5,000 元；國中組：首獎 7,000 元、特優 3,500 元；國小與幼童各組：首獎 1,000 至 5,000 元、特優 500 至 2,500 元；佳作皆為獎狀。活動歡樂鏡頭特別獎 12 名，獎金 1,000 元。",
         "basis": "quote",
         "evidence": [
           {
-            "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/28989/%E5%A0%B1%E5%90%8D%E7%B0%A1%E7%AB%A0.pdf",
-            "quote": "例行獎項（各組設「埔里雀語」首獎 1 名、特優 7 名、佳作 7 名，美術專業組增設優 選 7 名）"
+            "url": "https://2sparrowsorg.org/wp-content/uploads/2026/11/2027_contest_registration_prospectus_v3.pdf",
+            "quote": "例行獎項（各組設「埔里雀語」首獎 1 名、特優 7 名、佳作 7 名，美術專業組增設優\n選 7 名）"
           },
           {
-            "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/28989/%E5%A0%B1%E5%90%8D%E7%B0%A1%E7%AB%A0.pdf",
-            "quote": "高中職 普通組 南投 非美術專業班 NT$10,000 NT$5,000 NA 獎狀乙紙"
+            "url": "https://2sparrowsorg.org/wp-content/uploads/2026/11/2027_contest_registration_prospectus_v3.pdf",
+            "quote": "美術專業班\nNT$20,000\nNT$10,000\nNT$5,000\n獎狀乙紙"
           },
           {
-            "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/28989/%E5%A0%B1%E5%90%8D%E7%B0%A1%E7%AB%A0.pdf",
-            "quote": "高中職 美術專業組 中彰投苗雲 美術專業班 NT$20,000 NT$10,000 NT$5,000 獎狀乙紙"
+            "url": "https://2sparrowsorg.org/wp-content/uploads/2026/11/2027_contest_registration_prospectus_v3.pdf",
+            "quote": "非美術專業班\nNT$10,000\nNT$5,000\nNA\n獎狀乙紙"
           },
           {
-            "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/28989/%E5%A0%B1%E5%90%8D%E7%B0%A1%E7%AB%A0.pdf",
-            "quote": "國中組 7-9 年級 NT$7,000 NT$3,500 NA 獎狀乙紙"
+            "url": "https://2sparrowsorg.org/wp-content/uploads/2026/11/2027_contest_registration_prospectus_v3.pdf",
+            "quote": "7-9年級\nNT$7,000\nNT$3,500\nNA\n獎狀乙紙"
           },
           {
-            "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/28989/%E5%A0%B1%E5%90%8D%E7%B0%A1%E7%AB%A0.pdf",
-            "quote": "國小低年級組 1-2 年級 NT$2,000 NT$1,000 NA 獎狀乙紙"
+            "url": "https://2sparrowsorg.org/wp-content/uploads/2026/11/2027_contest_registration_prospectus_v3.pdf",
+            "quote": "5-6年級\nNT$5,000\nNT$2,500\nNA\n獎狀乙紙"
           },
           {
-            "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/28989/%E5%A0%B1%E5%90%8D%E7%B0%A1%E7%AB%A0.pdf",
-            "quote": "國小高年級組 5-6 年級 NT$5,000 NT$2,500 NA 獎狀乙紙"
+            "url": "https://2sparrowsorg.org/wp-content/uploads/2026/11/2027_contest_registration_prospectus_v3.pdf",
+            "quote": "NT$1,000\nNT$500\nNA\n獎狀乙紙\n不參加義賣"
           },
           {
-            "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/28989/%E5%A0%B1%E5%90%8D%E7%B0%A1%E7%AB%A0.pdf",
-            "quote": "本賽事高中職組獲獎學生，優先取得「中台灣青苗藝術門徒育成計畫」之徵選資 格。"
+            "url": "https://2sparrowsorg.org/wp-content/uploads/2026/11/2027_contest_registration_prospectus_v3.pdf",
+            "quote": "線上票選前 12 名獲頒 NT$ 1,000 獎金"
           }
         ]
       },
@@ -70637,26 +70636,34 @@
         "basis": "quote",
         "evidence": [
           {
-            "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/28989/%E5%A0%B1%E5%90%8D%E7%B0%A1%E7%AB%A0.pdf",
-            "quote": "嚴禁使用生成式 AI（Artificial Intelligence）工具進行現場生成、構圖、靈感輔助。"
+            "url": "https://2sparrowsorg.org/wp-content/uploads/2026/11/2027_contest_registration_prospectus_v3.pdf",
+            "quote": "嚴禁使用生成式 AI（Artificial \nIntelligence）工具進行現場生成、構圖、靈感輔助。"
           },
           {
-            "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/28989/%E5%A0%B1%E5%90%8D%E7%B0%A1%E7%AB%A0.pdf",
-            "quote": "凡經查證或現場舉報使用 AI 或 數位輔助者，大會將立即取消其參賽與得獎資格。"
+            "url": "https://2sparrowsorg.org/wp-content/uploads/2026/11/2027_contest_registration_prospectus_v3.pdf",
+            "quote": "凡經查證或現場舉報使用 AI 或\n數位輔助者，大會將立即取消其參賽與得獎資格。"
           }
         ]
       },
       "links": {
-        "official": "https://reurl.cc/8YrKAj",
+        "official": "https://2sparrowsorg.org/2027_charity_plein_air_painting_contest/",
         "rules": [
           {
-            "title": "報名簡章（PDF）",
-            "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/28989/%E5%A0%B1%E5%90%8D%E7%B0%A1%E7%AB%A0.pdf"
+            "title": "報名簡章",
+            "url": "https://2sparrowsorg.org/wp-content/uploads/2026/11/2027_contest_registration_prospectus_v3.pdf"
+          },
+          {
+            "title": "作品原創與捐贈義賣切結書",
+            "url": "https://2sparrowsorg.org/wp-content/uploads/2026/11/%E5%8F%83%E8%B3%BD%E4%BD%9C%E5%93%81%E5%8E%9F%E5%89%B5%E8%88%87%E7%84%A1%E5%84%9F%E6%8D%90%E8%B4%88%E7%BE%A9%E8%B3%A3%E5%88%87%E7%B5%90%E6%9B%B8.pdf"
           }
         ],
-        "registration": null
+        "registration": "https://2sparrowsorg.org/2027_puli_contest_register/"
       },
       "found_via": [
+        {
+          "name": "reurl.cc",
+          "url": "https://reurl.cc/8YrKAj"
+        },
         {
           "name": "苗栗高中 學生校外營隊、活動、比賽",
           "url": "https://www.mlsh.mlc.edu.tw/ischool/public/news_view/show.php?nid=28989"
@@ -70667,21 +70674,20 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-29",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [
-          "活動官網（評選辦法與評分比重）",
-          "美術與設計相關科系學校一覽表.pdf",
-          "海報.pdf"
+          "官網第二階段開放時間與名額公告",
+          "官網評選辦法與評分比重公告"
         ],
         "note": null,
         "readers": [
-          "claude-opus-5-5",
-          "claude-opus-5-5"
+          "claude-opus-5-6",
+          "claude-opus-5-6"
         ]
       },
       "first_seen": "2026-12-14",
-      "updated": "2026-12-14",
+      "updated": "2026-12-31",
       "level": "verified",
       "url": "https://yuanaruru.com/tw-hs-contests/contests/2026-puli-sparrow-sketch/",
       "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2026-puli-sparrow-sketch.md"
@@ -73503,7 +73509,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "single",
         "unread": [
           "報告書撰寫指引（2027.01.08 以信件公布）"
@@ -75235,7 +75241,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [
           "中學生網站常見問題「如何投稿」"
@@ -78839,7 +78845,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [
           "2027 SYM 三陽創新設計大賽｜著作授權同意書.pdf"
@@ -84175,7 +84181,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [],
         "note": null,
@@ -86201,7 +86207,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [],
         "note": null,
@@ -90210,9 +90216,9 @@
     {
       "schema": 1,
       "id": "2026-tcl-family-reading-room",
-      "title": "2026「家家有個小書房」徵件活動",
+      "title": "2026「家家有個小書房」",
       "edition": "2026",
-      "summary": "持有臺中市立圖書館家庭借閱證的讀者以「讀家光景」為主題，拍攝人與書的合照並寫下推薦文字。",
+      "summary": "臺中市立圖書館家庭借閱證讀者以「讀家光景」為主題，繳交與推薦書籍的合照及分享文字。",
       "organizers": [
         {
           "name": "臺中市立圖書館",
@@ -90220,8 +90226,8 @@
         }
       ],
       "categories": [
-        "語文與寫作",
-        "影音"
+        "影音",
+        "語文與寫作"
       ],
       "eligibility": {
         "levels": [
@@ -90252,6 +90258,10 @@
             "quote": "請於表單上完整填寫各項資料及上傳投稿作品，提交完成後系統將自動回覆至信箱供參賽者確認。"
           },
           {
+            "url": "https://tcfsh.tc.edu.tw/p/406-1076-658402,r4385.php",
+            "quote": "投稿符合參賽資格，另致贈參加獎，歡迎鼓勵學校師生踴躍參與。"
+          },
+          {
             "url": "https://gov.tw/wcq",
             "quote": "辦證須知（設籍於外縣市也可以辦理）"
           }
@@ -90263,18 +90273,22 @@
           "label": "線上報名並上傳作品截止",
           "date": "2026-12-31",
           "time": null,
-          "original": "115年12月31日止",
+          "original": "115年12月31日",
           "basis": "quote",
           "evidence": [
             {
               "url": "https://www.library.taichung.gov.tw/theme/content/index?Parser=1,51,137",
               "quote": "五、徵件期間：115年11月1日至115年12月31日止(逾期不受理)。"
+            },
+            {
+              "url": "https://www.library.taichung.gov.tw/theme/latestevent/Details?Parser=9,51,136,,,,1956",
+              "quote": "活動期間：2026 年 11 月 1 日（日）至 12 月 31 日（四）"
             }
           ]
         },
         {
           "kind": "result_announcement",
-          "label": "評選結果於活動網頁公布（預計 116 年 1 月底前）",
+          "label": "評選結果公布",
           "date": null,
           "time": null,
           "original": "116年1月底前",
@@ -90290,12 +90304,17 @@
       "deliverables": [
         {
           "stage": "投稿",
-          "what": "與最喜歡或最想推薦的一本書的合照（畫面須有人與書，檔案 1MB 以上、10MB 以下），附至少 100 字分享說明；重複投稿以最後收到的作品為準",
+          "what": "與最喜歡或最想推薦的一本書的合照，畫面須同時有人與書，照片檔案 1MB 以上、10MB 以下",
           "how": "online"
         },
         {
-          "stage": "獲選優選、佳作後",
-          "what": "專屬利用授權同意書",
+          "stage": "投稿",
+          "what": "至少 100 字的分享說明，例如推薦這本書或喜歡它的理由",
+          "how": "online"
+        },
+        {
+          "stage": "獲選優選或佳作後",
+          "what": "填寫並回傳專屬利用授權同意書",
           "how": "unknown"
         }
       ],
@@ -90309,9 +90328,6 @@
           },
           {
             "url": "https://www.library.taichung.gov.tw/theme/latestevent/Details?Parser=9,51,136,,,,1956"
-          },
-          {
-            "url": "https://tcfsh.tc.edu.tw/p/406-1076-658402,r4385.php"
           }
         ]
       },
@@ -90325,16 +90341,17 @@
           },
           {
             "url": "https://www.library.taichung.gov.tw/theme/latestevent/Details?Parser=9,51,136,,,,1956"
-          },
-          {
-            "url": "https://tcfsh.tc.edu.tw/p/406-1076-658402,r4385.php"
           }
         ]
       },
       "prizes": {
-        "text": "整體優選 3 名各 5,000 元、整體佳作 5 名各 2,000 元、照片佳作 10 名各 1,000 元、文案佳作 10 名各 1,000 元，皆為電子禮券；作品未達評審認定標準者獎項得從缺。投稿符合參賽主題資格者可獲參加獎 100 元電子禮券 1 份，限發 1 次。",
+        "text": "整體優選 3 名，各 5,000 元電子禮券；整體佳作 5 名，各 2,000 元；照片佳作、文案佳作各 10 名，每名 1,000 元。投稿符合參賽主題資格者可獲參加獎 100 元電子禮券 1 份。作品未達評審認定標準者，獎項得從缺。",
         "basis": "quote",
         "evidence": [
+          {
+            "url": "https://tcfsh.tc.edu.tw/p/406-1076-658402,r4385.php",
+            "quote": "參賽作品經評選，擇優選出整體優選3名、整體佳作5名及照片佳作、文案佳作各10名"
+          },
           {
             "url": "https://tcfsh.tc.edu.tw/p/406-1076-658402,r4385.php",
             "quote": "整體優選致贈5,000元電子禮券。"
@@ -90348,20 +90365,12 @@
             "quote": "照片及文案佳作則各致贈1,000元電子禮券。"
           },
           {
-            "url": "https://tcfsh.tc.edu.tw/p/406-1076-658402,r4385.php",
-            "quote": "擇優選出整體優選3名、整體佳作5名及照片佳作、文案佳作各10名"
-          },
-          {
-            "url": "https://www.library.taichung.gov.tw/theme/content/index?Parser=1,51,137",
-            "quote": "作品未達評審認定標準者，獎項得從缺。"
-          },
-          {
             "url": "https://www.library.taichung.gov.tw/theme/content/index?Parser=1,51,137",
             "quote": "凡投稿符合參賽主題資格，可獲得參加獎100元電子禮券1份。"
           },
           {
             "url": "https://www.library.taichung.gov.tw/theme/content/index?Parser=1,51,137",
-            "quote": "可重複投稿，作品認定最後投稿件，惟參加獎僅發放1次。"
+            "quote": "作品未達評審認定標準者，獎項得從缺。"
           }
         ]
       },
@@ -90374,9 +90383,6 @@
           },
           {
             "url": "https://www.library.taichung.gov.tw/theme/latestevent/Details?Parser=9,51,136,,,,1956"
-          },
-          {
-            "url": "https://tcfsh.tc.edu.tw/p/406-1076-658402,r4385.php"
           }
         ]
       },
@@ -90424,7 +90430,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [
           "線上報名表單",
@@ -90437,8 +90443,8 @@
         ]
       },
       "first_seen": "2026-12-15",
-      "updated": "2026-12-30",
-      "conflict": "報名連結有兩個：活動簡章為 https://forms.gle/NGzZkjBAE1tSDeaU9，2026-10-30 的活動開跑公告為 https://forms.gle/KTkF3wg2cVij6dqi9。",
+      "updated": "2026-12-31",
+      "conflict": "報名表單的連結不一致：活動簡章給 https://forms.gle/NGzZkjBAE1tSDeaU9 ，2026-10-30 的最新消息給 https://forms.gle/KTkF3wg2cVij6dqi9 ，活動海報的 QR code 則是 https://forms.gle/6Jg42wjK5MTEobuN8 。",
       "level": "verified",
       "url": "https://yuanaruru.com/tw-hs-contests/contests/2026-tcl-family-reading-room/",
       "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2026-tcl-family-reading-room.md"
@@ -91159,7 +91165,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [],
         "note": "兩次讀取不一致，未列出：到場：all 對 none",
@@ -92271,7 +92277,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [],
         "note": null,
@@ -92457,7 +92463,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [],
         "note": null,
@@ -92793,7 +92799,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [
           "各競賽項目附件競賽規則",
@@ -97996,7 +98002,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [],
         "note": "兩次讀取不一致，未列出：AI 規定：not_mentioned 對 banned",
@@ -100679,7 +100685,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "single",
         "unread": [
           "一頁企畫書範例檔案"
@@ -102828,7 +102834,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [
           "海報「活動報名詳情」QR code 所連文件"
@@ -103970,7 +103976,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "disputed",
         "unread": [
           "各群科中心網站公告之各群複賽實施計畫"
@@ -104445,7 +104451,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [],
         "note": null,
@@ -105068,12 +105074,12 @@
     {
       "schema": 1,
       "id": "2026-wfda-winter",
-      "title": "World Front Design Award",
+      "title": "世界前瞻設計獎（World Front Design Award，WFDA）",
       "edition": "2026 Winter Season",
-      "summary": "不限年齡與資歷的創作者就九大設計領域提交設計或藝術作品，依評審分數分級獲獎。",
+      "summary": "不限年齡、身分與國籍的創作者，提出建築、產品、傳達、影像等領域的設計或藝術作品，參加國際評選。",
       "organizers": [
         {
-          "name": "Global Arts Group Limited",
+          "name": "Global Arts Group",
           "role": "主辦"
         }
       ],
@@ -105107,23 +105113,23 @@
             "quote": "Open to participants of all ages and career stages, it offers expert support and an engaging, inspiring experience for artists and designers worldwide."
           },
           {
-            "url": "https://www.worldfrontdesign.com/terms",
-            "quote": "Applications from candidates who are under the age of 18 must be filled and submitted by a parent or legal guardian."
-          },
-          {
             "url": "https://bhuntr.com/tw/competitions/lr74iwl9ln9schuha3",
             "quote": "全場資格・身分不限"
           },
           {
             "url": "https://bhuntr.com/tw/competitions/lr74iwl9ln9schuha3",
             "quote": "全場資格・國籍不限"
+          },
+          {
+            "url": "https://www.worldfrontdesign.com/terms",
+            "quote": "Applications from candidates who are under the age of 18 must be filled and submitted by a parent or legal guardian."
           }
         ]
       },
       "dates": [
         {
           "kind": "submission_deadline",
-          "label": "2026 冬季賽報名與作品繳交截止",
+          "label": "報名與作品送件截止",
           "date": "2026-12-30",
           "time": "23:59",
           "original": "2026-12-30 15:59:00 UTC+00:00",
@@ -105141,7 +105147,7 @@
         },
         {
           "kind": "result_announcement",
-          "label": "2026 冬季賽結果公布",
+          "label": "公布評選結果",
           "date": "2027-01-28",
           "time": null,
           "original": "28th January 2027",
@@ -105157,7 +105163,17 @@
       "deliverables": [
         {
           "stage": "報名",
-          "what": "每個參賽類別各填一份線上報名表，附作品檔案連結（影片類以 Google Drive、Vimeo 或 YouTube 連結）、封面圖與作品說明",
+          "what": "線上報名表：作品名稱、參賽領域、封面圖與作品說明；每個類別分開填一份，未滿 18 歲由家長或法定監護人填寫並送出",
+          "how": "online"
+        },
+        {
+          "stage": "送件（影片類）",
+          "what": "Google Drive、Vimeo 或 YouTube 影片連結",
+          "how": "online"
+        },
+        {
+          "stage": "送件（圖像類）",
+          "what": "成品或草圖的圖檔，直接上傳到報名表或提供 Google Drive 下載連結",
           "how": "online"
         }
       ],
@@ -105169,17 +105185,21 @@
           {
             "url": "https://www.worldfrontdesign.com/terms",
             "quote": "The competition is held by online submission eg. through Google Drive upload."
+          },
+          {
+            "url": "https://www.worldfrontdesign.com",
+            "quote": "World Front Design Award (WFDA), organized by the UK-based Global Arts Group, is an online competition blending professionalism, fairness, and a global outlook."
           }
         ]
       },
       "fee": {
         "value": "required",
-        "amount": "每個類別 £65，繳交後不退費",
+        "amount": "每個類別 65 英鎊（£65），繳交後不退費",
         "basis": "quote",
         "evidence": [
           {
-            "url": "https://www.worldfrontdesign.com/apply",
-            "quote": "Entry fee: £65"
+            "url": "https://www.worldfrontdesign.com/categories",
+            "quote": "The application fee for each category is £65."
           },
           {
             "url": "https://www.worldfrontdesign.com/terms",
@@ -105188,20 +105208,20 @@
         ]
       },
       "prizes": {
-        "text": "各類別依評分頒獎：97–100 分 Grand Prize、91–96 分 Platinum Prize、85–90 分 Gold Prize、80–84 分 Silver Prize，各級名額不限；獲獎者得電子證書與海報、電子徽章。所有參賽者皆得電子證書，80 分以下僅得參賽電子證書。",
+        "text": "依評審分數給獎，各獎級不限名額：97–100 分 Grand Prize、91–96 分 Platinum Prize、85–90 分 Gold Prize、80–84 分 Silver Prize，得獎者獲電子證書、獲獎海報與電子徽章；未達 80 分者獲電子參賽證書。護貝證書與獎盃須另外付費購買。",
         "basis": "quote",
         "evidence": [
           {
             "url": "https://www.worldfrontdesign.com/awards",
-            "quote": "In each category, candidates who receive 97-100 points will become Grand Prize Winners; 91-96 points will become Platinum Prize Winners, 85-90 points will become Gold Prize Winners, 80-84 points will become the Silver Prize Winners."
+            "quote": "In each category, candidates who receive 97-100 points will become Grand Prize Winners; 91-96 points will become Platinum Prize Winners"
+          },
+          {
+            "url": "https://www.worldfrontdesign.com/awards",
+            "quote": "85-90 points will become Gold Prize Winners, 80-84 points will become the Silver Prize Winners."
           },
           {
             "url": "https://www.worldfrontdesign.com/awards",
             "quote": "Below 80 points will only receive the e-certificate of participation. There can be more than one Winner in each tier."
-          },
-          {
-            "url": "https://www.worldfrontdesign.com/awards",
-            "quote": "All contestants will receive e-certificate."
           },
           {
             "url": "https://www.worldfrontdesign.com/awards",
@@ -105210,6 +105230,10 @@
           {
             "url": "https://www.worldfrontdesign.com/awards",
             "quote": "Winner E-badge"
+          },
+          {
+            "url": "https://www.worldfrontdesign.com/awards",
+            "quote": "All participants are eligible to purchase laminated certificate & trophy at an additional cost"
           }
         ]
       },
@@ -105217,6 +105241,9 @@
         "value": "not_mentioned",
         "basis": "absent",
         "evidence": [
+          {
+            "url": "https://www.worldfrontdesign.com/terms"
+          },
           {
             "url": "https://www.worldfrontdesign.com/about"
           },
@@ -105230,12 +105257,6 @@
             "url": "https://www.worldfrontdesign.com/categories"
           },
           {
-            "url": "https://www.worldfrontdesign.com/terms"
-          },
-          {
-            "url": "https://www.worldfrontdesign.com"
-          },
-          {
             "url": "https://bhuntr.com/tw/competitions/lr74iwl9ln9schuha3"
           }
         ]
@@ -105244,21 +105265,25 @@
         "official": "https://www.worldfrontdesign.com",
         "rules": [
           {
-            "title": "Terms & Conditions",
+            "title": "Terms & Conditions（參賽條款）",
             "url": "https://www.worldfrontdesign.com/terms"
           },
           {
-            "title": "Categories",
+            "title": "Categories（參賽類別）",
             "url": "https://www.worldfrontdesign.com/categories"
           },
           {
-            "title": "Awards",
+            "title": "Awards（獎項與分數）",
             "url": "https://www.worldfrontdesign.com/awards"
           }
         ],
         "registration": "https://www.worldfrontdesign.com/apply"
       },
       "found_via": [
+        {
+          "name": "www.worldfrontdesign.com",
+          "url": "https://www.worldfrontdesign.com/apply"
+        },
         {
           "name": "www.worldfrontdesign.com",
           "url": "https://www.worldfrontdesign.com/about"
@@ -105273,18 +105298,19 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
-        "method": "dual",
-        "unread": [],
+        "last_verified": "2026-12-31",
+        "method": "single",
+        "unread": [
+          "Privacy Policy（隱私權政策）"
+        ],
         "note": null,
         "readers": [
-          "claude-opus-5-5",
-          "claude-opus-5-5"
+          "claude-opus-5-6"
         ]
       },
       "first_seen": "2026-11-24",
-      "updated": "2026-12-21",
-      "level": "verified",
+      "updated": "2026-12-31",
+      "level": "checked",
       "url": "https://yuanaruru.com/tw-hs-contests/contests/2026-wfda-winter/",
       "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2026-wfda-winter.md"
     },
@@ -105672,7 +105698,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [],
         "note": null,
@@ -107247,7 +107273,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "single",
         "unread": [],
         "note": null,
@@ -107410,7 +107436,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "single",
         "unread": [
           "附件一（競賽海報）"
@@ -107642,7 +107668,7 @@
       ],
       "conflict": "獎金獵人頁面的作品收件欄寫 2026-12-25 00:00 截止，同頁的活動簡章寫報名至 115 年 12 月 25 日 24:00 止。",
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [
           "比賽海報（含報名 QR code）"
@@ -108517,7 +108543,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [
           "官網競賽辦法各類分頁（參加資格、競賽時程、競賽獎項等）",
@@ -110087,7 +110113,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [
           "作品卡（附件一）",
@@ -110646,7 +110672,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [
           "Excel 報名表範例檔",
@@ -110842,7 +110868,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [],
         "note": null,
@@ -111081,7 +111107,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [],
         "note": "兩次讀取不一致，未列出：AI 規定：required 對 allowed",
@@ -111439,7 +111465,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [],
         "note": null,
@@ -111457,10 +111483,14 @@
     {
       "schema": 1,
       "id": "2027-bamboo-craft-design",
-      "title": "第一屆 116 年度竹藝美學設計競賽",
-      "edition": "第一屆",
-      "summary": "個人或 2 人共同創作者以竹材為主要媒材，創作茶盤、茶則、茶席擺飾等茶器具參賽。",
+      "title": "第一屆116年度竹藝美學設計競賽",
+      "edition": "第一屆（116 年度）",
+      "summary": "個人或 2 人共同以竹材設計製作茶杯墊、茶盤、茶則等茶席器具。",
       "organizers": [
+        {
+          "name": "南投縣政府文化局",
+          "role": "指導"
+        },
         {
           "name": "財團法人南投縣鄉讚文化藝術基金會",
           "role": "主辦"
@@ -111468,10 +111498,6 @@
         {
           "name": "南投縣竹藝學會",
           "role": "承辦"
-        },
-        {
-          "name": "南投縣政府文化局",
-          "role": "指導"
         }
       ],
       "categories": [
@@ -111500,32 +111526,36 @@
         "evidence": [
           {
             "url": "https://www.culture.ntpc.gov.tw/xceventsnews/cont?xsmsid=0g295700334178642420&sid=0Q316785169024490900",
-            "quote": "具中華民國國籍或合法居留資格，對竹工藝創作有興趣之個人創作者均可報名。"
+            "quote": "具中華民國國籍或合法居留資格，對竹工藝創作有興趣之個人創作者均可報名。每人以二件作品為上限（共同創作最多 2 人）。"
           },
           {
-            "url": "https://www.culture.ntpc.gov.tw/xceventsnews/cont?xsmsid=0g295700334178642420&sid=0Q316785169024490900",
-            "quote": "每人以二件作品為上限（共同創作最多 2 人）。"
+            "url": "https://bhuntr.com/tw/competitions/0vz1p4qsm1y90t099r",
+            "quote": "全場資格・身分不限"
           }
         ]
       },
       "dates": [
         {
           "kind": "registration_deadline",
-          "label": "報名及初審資料繳交截止",
+          "label": "線上報名及初審資料繳交截止",
           "date": "2027-03-31",
-          "time": "24:00",
+          "time": "23:59",
           "original": "116 年 3 月 31 日 24:00 止",
           "basis": "quote",
           "evidence": [
             {
               "url": "https://www.culture.ntpc.gov.tw/xceventsnews/cont?xsmsid=0g295700334178642420&sid=0Q316785169024490900",
               "quote": "報名截止：116 年 3 月 31 日 24:00 止，逾時不予受理。"
+            },
+            {
+              "url": "https://bhuntr.com/tw/competitions/0vz1p4qsm1y90t099r",
+              "quote": "2027-03-31 23:59:00 UTC+08:00"
             }
           ]
         },
         {
           "kind": "shortlist_announcement",
-          "label": "初審入圍名單公告（最晚日期）",
+          "label": "初審入圍名單公告",
           "date": "2027-04-27",
           "time": null,
           "original": "116 年 4 月 1 日～4 月 27 日",
@@ -111553,7 +111583,7 @@
         },
         {
           "kind": "shortlist_announcement",
-          "label": "複審入選名單公告（最晚日期）",
+          "label": "複審入選名單公告",
           "date": "2027-05-31",
           "time": null,
           "original": "116 年 5 月 15 日～5 月 31 日",
@@ -111567,7 +111597,7 @@
         },
         {
           "kind": "result_announcement",
-          "label": "得獎名單公布（最晚日期）",
+          "label": "決審得獎名單公布（最晚日期）",
           "date": "2027-09-04",
           "time": null,
           "original": "116 年 9 月 4 日前",
@@ -111592,31 +111622,17 @@
               "quote": "116 年 9 月（預計）：頒獎暨作品展覽"
             }
           ]
-        },
-        {
-          "kind": "other",
-          "label": "參展作品退件（預計）",
-          "date": null,
-          "time": null,
-          "original": "116 年 10 月（預計）",
-          "basis": "quote",
-          "evidence": [
-            {
-              "url": "https://www.culture.ntpc.gov.tw/xceventsnews/cont?xsmsid=0g295700334178642420&sid=0Q316785169024490900",
-              "quote": "116 年 10 月（預計）：參展作品退件"
-            }
-          ]
         }
       ],
       "deliverables": [
         {
           "stage": "報名及初審",
-          "what": "報名表單、報名資料與作品圖像（影像檔）；每人最多 2 件，作品須為三年內未公開發表之原創，竹材占比 65% 以上",
+          "what": "報名表單、報名資料及作品圖像（影像檔），每人最多 2 件作品",
           "how": "online"
         },
         {
           "stage": "複審（入圍者）",
-          "what": "實體作品；茶杯墊等單一小型器具原則以 4 件組成一組",
+          "what": "實體作品，竹材占比 65% 以上，三年內未公開發表；茶杯墊等單一小型器具原則以 4 件為一組",
           "how": "unknown"
         }
       ],
@@ -111638,7 +111654,7 @@
         ]
       },
       "prizes": {
-        "text": "金獎 1 名：獎金 10 萬元、獎座、獎狀、典藏專輯；優選 2 名：獎金 5 萬元、獎座、獎狀、典藏專輯；佳作 10 名：獎金 5,000 元、獎狀、典藏專輯。作品未符評審標準時得從缺或不足額錄取。",
+        "text": "金獎 1 名：獎金 10 萬元；優選 2 名：獎金各 5 萬元；兩者皆附獎座、獎狀及典藏專輯。佳作 10 名：獎金各 5,000 元，附獎狀及典藏專輯。作品未符評審標準時，得從缺或不足額錄取。",
         "basis": "quote",
         "evidence": [
           {
@@ -111656,6 +111672,10 @@
           {
             "url": "https://www.culture.ntpc.gov.tw/xceventsnews/cont?xsmsid=0g295700334178642420&sid=0Q316785169024490900",
             "quote": "作品未符評審標準，得從缺或不足額錄取。"
+          },
+          {
+            "url": "https://bhuntr.com/tw/competitions/0vz1p4qsm1y90t099r",
+            "quote": "獎金總額250,000 TWD（不含獎品價值）"
           }
         ]
       },
@@ -111666,22 +111686,21 @@
       },
       "links": {
         "official": null,
-        "rules": [
-          {
-            "title": "徵件訊息（新北市政府文化局轉知）",
-            "url": "https://www.culture.ntpc.gov.tw/xceventsnews/cont?xsmsid=0g295700334178642420&sid=0Q316785169024490900"
-          }
-        ],
+        "rules": [],
         "registration": null
       },
       "found_via": [
+        {
+          "name": "www.culture.ntpc.gov.tw",
+          "url": "https://www.culture.ntpc.gov.tw/xceventsnews/cont?xsmsid=0g295700334178642420&sid=0Q316785169024490900"
+        },
         {
           "name": "獎金獵人 競賽平台",
           "url": "https://bhuntr.com/tw/competitions/0vz1p4qsm1y90t099r"
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [
           "競賽簡章",
@@ -111694,7 +111713,7 @@
         ]
       },
       "first_seen": "2026-12-29",
-      "updated": "2026-12-29",
+      "updated": "2026-12-31",
       "level": "verified",
       "url": "https://yuanaruru.com/tw-hs-contests/contests/2027-bamboo-craft-design/",
       "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2027-bamboo-craft-design.md"
@@ -111968,7 +111987,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [],
         "note": null,
@@ -112222,7 +112241,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [],
         "note": null,
@@ -112551,7 +112570,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [
           "附件一 參賽作品海報圖示製作尺寸",
@@ -112575,9 +112594,9 @@
     {
       "schema": 1,
       "id": "2027-cgb-thanks-creation",
-      "title": "2027年度感恩創作活動",
+      "title": "感恩創作活動",
       "edition": "2027",
-      "summary": "從幼稚園學童到成人，以感恩的人、事、物為主題，繳交繪圖、短文、新詩或自拍影片作品。",
+      "summary": "幼兒到成人皆可，以感恩的人、事、物為主題，創作繪圖、短文、新詩或自拍影片參加評選。",
       "organizers": [
         {
           "name": "長庚生技",
@@ -112619,30 +112638,26 @@
         "evidence": [
           {
             "url": "https://www.cgb.com.tw/j2j0n/ThanksActivity.do",
-            "quote": "國中、高中組"
+            "quote": "國小高年級組\n國中、高中組\n成人組"
           },
           {
             "url": "https://www.cgb.com.tw/j2j0n/ThanksActivity.do",
-            "quote": "高中以上及成人組"
+            "quote": "國小組\n國中組\n高中以上及成人組"
           },
           {
             "url": "https://www.cgb.com.tw/j2j0n/ThanksActivity.do",
-            "quote": "不限年齡"
+            "quote": "不限年齡\n以自拍影片表達感恩的"
           },
           {
             "url": "https://www.cgb.com.tw/j2j0n/ThanksActivity.do",
             "quote": "►報名方式個人(團體): 點我連結報名網址"
-          },
-          {
-            "url": "https://www.cgb.com.tw/j2j0n/ThanksActivity.do",
-            "quote": "1.請點選於線上填妥報名表送出，將收到主辦單位Email的確認報名資料"
           }
         ]
       },
       "dates": [
         {
           "kind": "submission_deadline",
-          "label": "送交維康、杏一醫療用品連鎖門市的作品收件截止",
+          "label": "作品親送維康、杏一醫療用品連鎖門市截止",
           "date": "2027-03-15",
           "time": null,
           "original": "2027/3/15",
@@ -112656,7 +112671,7 @@
         },
         {
           "kind": "submission_deadline",
-          "label": "作品收件截止（掛號郵寄以郵戳為憑，或送交長庚生技直營門市；影片線上上傳）",
+          "label": "作品收件截止（掛號郵寄以郵戳為憑、親送長庚生技門市、影片上傳）",
           "date": "2027-03-21",
           "time": null,
           "original": "2027/03/21",
@@ -112664,7 +112679,7 @@
           "evidence": [
             {
               "url": "https://www.cgb.com.tw/j2j0n/ThanksActivity.do",
-              "quote": "2027/01/01～2027/03/21"
+              "quote": "►收件時間\n2027/01/01～2027/03/21"
             },
             {
               "url": "https://www.cgb.com.tw/j2j0n/ThanksActivity.do",
@@ -112674,7 +112689,7 @@
         },
         {
           "kind": "result_announcement",
-          "label": "得獎名單於長庚生技網站公佈",
+          "label": "得獎名單於長庚生技網站公布",
           "date": null,
           "time": null,
           "original": "2027年6月下旬",
@@ -112689,23 +112704,23 @@
       ],
       "deliverables": [
         {
-          "stage": "報名",
-          "what": "線上填寫報名表，並將 Email 收到的報名資料與報名序號列印貼於作品背面，或手填紙本報名表貼上；繪圖特殊組另附身心障礙證明影本",
-          "how": "online"
-        },
-        {
-          "stage": "繪圖類",
-          "what": "八開圖畫紙作品，畫具不限，另附 20 字內短句說明；郵寄或親送門市",
+          "stage": "繪圖",
+          "what": "八開圖畫紙作品，畫具不限，另附 20 字內短句說明；報名資料貼於作品背面",
           "how": "mail"
         },
         {
-          "stage": "短文類、新詩類",
-          "what": "寫在 600 字稿紙上的作品，印表機列印亦可；郵寄或親送門市",
+          "stage": "短文",
+          "what": "寫在 600 字稿紙上的短文，可用印表機列印；報名資料貼於作品背面",
           "how": "mail"
         },
         {
-          "stage": "自拍感恩影片類",
-          "what": "5 分鐘以內的 mp4 影片，於長庚生技官網活動頁面報名並上傳",
+          "stage": "新詩",
+          "what": "寫在 600 字稿紙上的新詩，可用印表機列印；報名資料貼於作品背面",
+          "how": "mail"
+        },
+        {
+          "stage": "自拍感恩影片",
+          "what": "5 分鐘以內的 mp4 影片",
           "how": "online"
         }
       ],
@@ -112730,36 +112745,20 @@
         ]
       },
       "prizes": {
-        "text": "繪圖、短文各組與新詩：第一名獎金 8,000 元、第二名 5,000 元、第三名 3,000 元，前 3 名及佳作各得獎狀及獎品乙份。自拍感恩影片：優選每部獎金 10,000 元，佳作每部長庚生技禮券 2,000 元，優選及佳作每部各得獎狀乙份。",
+        "text": "繪圖、短文各組及新詩：第一名 8,000 元、第二名 5,000 元、第三名 3,000 元，前 3 名及佳作各得獎狀及獎品。自拍感恩影片：優選每部 10,000 元、佳作每部長庚生技禮券 2,000 元，皆附獎狀。",
         "basis": "quote",
         "evidence": [
           {
             "url": "https://www.cgb.com.tw/j2j0n/ThanksActivity.do",
-            "quote": "各組第一名：奬金8,000元"
+            "quote": "各組第一名：奬金8,000元\n各組第二名：奬金5,000元\n各組第三名：奬金3,000元\n前3名及佳作各得獎狀及獎品乙份"
           },
           {
             "url": "https://www.cgb.com.tw/j2j0n/ThanksActivity.do",
-            "quote": "各組第二名：奬金5,000元"
+            "quote": "第一名：奬金8,000元\n第二名：奬金5,000元\n第三名：奬金3,000元\n前3名及佳作各得獎狀及獎品乙份"
           },
           {
             "url": "https://www.cgb.com.tw/j2j0n/ThanksActivity.do",
-            "quote": "各組第三名：奬金3,000元"
-          },
-          {
-            "url": "https://www.cgb.com.tw/j2j0n/ThanksActivity.do",
-            "quote": "前3名及佳作各得獎狀及獎品乙份"
-          },
-          {
-            "url": "https://www.cgb.com.tw/j2j0n/ThanksActivity.do",
-            "quote": "優選-每部影片發放獎金10,000元"
-          },
-          {
-            "url": "https://www.cgb.com.tw/j2j0n/ThanksActivity.do",
-            "quote": "佳作-每部影片可得長庚生技禮券2000元"
-          },
-          {
-            "url": "https://www.cgb.com.tw/j2j0n/ThanksActivity.do",
-            "quote": "每部優選及佳作影片可得獎狀乙份"
+            "quote": "優選-每部影片發放獎金10,000元\n佳作-每部影片可得長庚生技禮券2000元\n每部優選及佳作影片可得獎狀乙份"
           }
         ]
       },
@@ -112792,11 +112791,11 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [
-          "2027 年度線上報名表",
-          "可影印使用的紙本報名表"
+          "紙本報名表",
+          "團體收件標示及收件明細表"
         ],
         "note": null,
         "readers": [
@@ -112805,7 +112804,7 @@
         ]
       },
       "first_seen": "2026-12-02",
-      "updated": "2026-12-29",
+      "updated": "2026-12-31",
       "level": "verified",
       "url": "https://yuanaruru.com/tw-hs-contests/contests/2027-cgb-thanks-creation/",
       "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2027-cgb-thanks-creation.md"
@@ -112995,7 +112994,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [],
         "note": null,
@@ -113197,7 +113196,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [],
         "note": null,
@@ -113413,7 +113412,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [],
         "note": null,
@@ -113603,7 +113602,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [
           "範例參考"
@@ -113843,7 +113842,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [],
         "note": null,
@@ -114161,7 +114160,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [],
         "note": null,
@@ -114344,7 +114343,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "single",
         "unread": [
           "正修科技大學土木與空間資訊系網站「木橋競賽線上報名」專區的報名及競賽說明"
@@ -114535,7 +114534,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [],
         "note": null,
@@ -114724,7 +114723,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [],
         "note": null,
@@ -114952,7 +114951,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [
           "活動海報"
@@ -115160,7 +115159,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [
           "海報（附件2）"
@@ -115333,7 +115332,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [],
         "note": "兩次讀取不一致，未列出：AI 規定：banned 對 restricted",
@@ -115516,7 +115515,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [],
         "note": null,
@@ -115778,7 +115777,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [
           "《大和獎》感人真實分享組-報名表20260815.docx",
@@ -116032,7 +116031,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [
           "報名表（含授權同意書）"
@@ -116352,7 +116351,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [],
         "note": null,
@@ -116560,7 +116559,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [],
         "note": null,
@@ -116811,7 +116810,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [
           "Confidentiality disclaimer and Intellectual Property 頁面"
@@ -117111,7 +117110,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [],
         "note": null,
@@ -117317,7 +117316,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [
           "切結書（附件格式）"
@@ -117583,7 +117582,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [],
         "note": null,
@@ -117597,6 +117596,440 @@
       "level": "verified",
       "url": "https://yuanaruru.com/tw-hs-contests/contests/2027-fab-rising-stars/",
       "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2027-fab-rising-stars.md"
+    },
+    {
+      "schema": 1,
+      "id": "2027-foreign-language-group-project-creativity",
+      "title": "全國高級中等學校外語群116年專題實作及創意競賽複賽",
+      "edition": "116 年",
+      "summary": "高中職專業群科學生以外語群的專題研究或創意作品參賽，並撰寫作品說明書，優勝作品晉級全國決賽。",
+      "organizers": [
+        {
+          "name": "教育部國民及學前教育署",
+          "role": "主辦"
+        },
+        {
+          "name": "外語群科中心(國立臺南高級商業職業學校)",
+          "role": "承辦"
+        }
+      ],
+      "categories": [
+        "外語"
+      ],
+      "eligibility": {
+        "levels": [
+          "高中",
+          "高職"
+        ],
+        "division": "hs_only",
+        "regions": [
+          "全國"
+        ],
+        "nomination": "school",
+        "team_min": 1,
+        "team_max": 5,
+        "teacher": "required",
+        "basis": "quote",
+        "evidence": [
+          {
+            "url": "https://www.sssh.tyc.edu.tw/view-doc/35/全國高級中等學校外語群116年專題實作及創意競賽複賽實施計畫.pdf",
+            "quote": "一、全國高級中等學校專業群科及綜合高中-專門學程在學學生（含非學校型態實驗教育取得學籍者）。"
+          },
+          {
+            "url": "https://www.sssh.tyc.edu.tw/view-doc/35/全國高級中等學校外語群116年專題實作及創意競賽複賽實施計畫.pdf",
+            "quote": "每件參賽作品限2 至5 位高二以上在學學生報名。"
+          },
+          {
+            "url": "https://www.sssh.tyc.edu.tw/view-doc/35/全國高級中等學校外語群116年專題實作及創意競賽複賽實施計畫.pdf",
+            "quote": "每件參賽作品以3 位在學學生報名為上限，報名群別不受就讀科別限制。"
+          },
+          {
+            "url": "https://www.sssh.tyc.edu.tw/view-doc/35/全國高級中等學校外語群116年專題實作及創意競賽複賽實施計畫.pdf",
+            "quote": "各校必須事先自行辦理校內初賽後，推派件數參與「專題組」及「創意組」複賽。"
+          },
+          {
+            "url": "https://www.sssh.tyc.edu.tw/view-doc/35/全國高級中等學校外語群116年專題實作及創意競賽複賽實施計畫.pdf",
+            "quote": "參賽作品之組員及指導教師皆須屬於同一學校，指導教師最多2 名且須為該校編制內或代理教師。"
+          },
+          {
+            "url": "https://www.sssh.tyc.edu.tw/view-doc/35/全國高級中等學校外語群116年專題實作及創意競賽複賽實施計畫.pdf",
+            "quote": "參賽師生應於報名前詳閱聲明書之說明，並同意簽署之。"
+          }
+        ]
+      },
+      "dates": [
+        {
+          "kind": "other",
+          "label": "未取得學籍的非學校型態實驗教育學生校內初賽報名截止（由直轄市、縣市主管機關報名）",
+          "date": "2026-12-30",
+          "time": null,
+          "original": "115 年12 月30 日(三)前",
+          "basis": "quote",
+          "evidence": [
+            {
+              "url": "https://www.sssh.tyc.edu.tw/view-doc/35/全國高級中等學校外語群116年專題實作及創意競賽複賽實施計畫.pdf",
+              "quote": "需由所屬直轄市、縣(市)主管機關於115 年12 月30 日(三)前，向各群科中心學校之校內初賽報名參賽。"
+            }
+          ]
+        },
+        {
+          "kind": "registration_deadline",
+          "label": "複賽網路報名及作品電子檔上傳截止",
+          "date": "2027-02-12",
+          "time": "23:59",
+          "original": "116 年1 月11 日(一)起至 2 月12 日(五)23:59 止",
+          "basis": "quote",
+          "evidence": [
+            {
+              "url": "https://www.sssh.tyc.edu.tw/view-doc/35/全國高級中等學校外語群116年專題實作及創意競賽複賽實施計畫.pdf",
+              "quote": "116 年1 月11 日(一)起至2 月12 日(五)23:59 止"
+            },
+            {
+              "url": "https://www.sssh.tyc.edu.tw/view-doc/35/全國高級中等學校外語群116年專題實作及創意競賽複賽實施計畫.pdf",
+              "quote": "收件截止日23:59 前上傳作品電子檔至"
+            }
+          ]
+        },
+        {
+          "kind": "submission_deadline",
+          "label": "複賽紙本資料掛號寄出截止（郵戳為憑）",
+          "date": "2027-02-12",
+          "time": null,
+          "original": "116 年1 月11 日(星期一)至2 月12 日(星期五)止",
+          "basis": "quote",
+          "evidence": [
+            {
+              "url": "https://www.sssh.tyc.edu.tw/view-doc/35/全國高級中等學校外語群116年專題實作及創意競賽複賽實施計畫.pdf",
+              "quote": "116 年1 月11 日(星期一)至2 月12 日(星期五)止（以郵戳為憑，逾時不受理。）"
+            }
+          ]
+        },
+        {
+          "kind": "other",
+          "label": "報名缺失補件截止（作品說明書及作品簡介不予補件）",
+          "date": "2027-02-17",
+          "time": "17:00",
+          "original": "116 年2 月15 日10:00(一)起至2 月17 日(三)17:00 止",
+          "basis": "quote",
+          "evidence": [
+            {
+              "url": "https://www.sssh.tyc.edu.tw/view-doc/35/全國高級中等學校外語群116年專題實作及創意競賽複賽實施計畫.pdf",
+              "quote": "缺失補件日期:116 年2 月15 日10:00(一)起至2 月17 日(三)17:00 止(紙本以郵戳為憑)"
+            }
+          ]
+        },
+        {
+          "kind": "other",
+          "label": "公告報名繳件不合格作品",
+          "date": "2027-02-18",
+          "time": null,
+          "original": "116 年2 月18 日(四)",
+          "basis": "quote",
+          "evidence": [
+            {
+              "url": "https://www.sssh.tyc.edu.tw/view-doc/35/全國高級中等學校外語群116年專題實作及創意競賽複賽實施計畫.pdf",
+              "quote": "116 年2 月18 日(四) 公告報名繳件不合格之作品名稱"
+            }
+          ]
+        },
+        {
+          "kind": "shortlist_announcement",
+          "label": "專題組第二階段口頭問答入圍名單公告",
+          "date": "2027-03-02",
+          "time": "17:00",
+          "original": "116 年3 月2 日(星期二) 17:00 後",
+          "basis": "quote",
+          "evidence": [
+            {
+              "url": "https://www.sssh.tyc.edu.tw/view-doc/35/全國高級中等學校外語群116年專題實作及創意競賽複賽實施計畫.pdf",
+              "quote": "專題組：116 年3 月2 日(星期二) 17:00 後公告於外語群科中心網站"
+            }
+          ]
+        },
+        {
+          "kind": "shortlist_announcement",
+          "label": "創意組第二階段口頭問答入圍名單公告",
+          "date": "2027-03-03",
+          "time": "17:00",
+          "original": "116 年3 月3 日(星期三) 17:00 後",
+          "basis": "quote",
+          "evidence": [
+            {
+              "url": "https://www.sssh.tyc.edu.tw/view-doc/35/全國高級中等學校外語群116年專題實作及創意競賽複賽實施計畫.pdf",
+              "quote": "創意組：116 年3 月3 日(星期三) 17:00 後公告於外語群科中心網站"
+            }
+          ]
+        },
+        {
+          "kind": "submission_deadline",
+          "label": "專題組入圍隊伍簡報檔收件截止",
+          "date": "2027-03-09",
+          "time": null,
+          "original": "116 年3 月2 日(星期二)至3 月9 日(星期二)",
+          "basis": "quote",
+          "evidence": [
+            {
+              "url": "https://www.sssh.tyc.edu.tw/view-doc/35/全國高級中等學校外語群116年專題實作及創意競賽複賽實施計畫.pdf",
+              "quote": "專題組：116 年3 月2 日(星期二)至3 月9 日(星期二)"
+            }
+          ]
+        },
+        {
+          "kind": "submission_deadline",
+          "label": "創意組入圍隊伍簡報檔收件截止",
+          "date": "2027-03-10",
+          "time": null,
+          "original": "116 年3 月3 日(星期三)至3 月10 日(星期三)",
+          "basis": "quote",
+          "evidence": [
+            {
+              "url": "https://www.sssh.tyc.edu.tw/view-doc/35/全國高級中等學校外語群116年專題實作及創意競賽複賽實施計畫.pdf",
+              "quote": "創意組：116 年3 月3 日(星期三)至3 月10 日(星期三)"
+            }
+          ]
+        },
+        {
+          "kind": "final_event",
+          "label": "專題組第二階段口頭問答",
+          "date": "2027-03-16",
+          "time": null,
+          "original": "116 年3 月16 日(星期二)",
+          "basis": "quote",
+          "evidence": [
+            {
+              "url": "https://www.sssh.tyc.edu.tw/view-doc/35/全國高級中等學校外語群116年專題實作及創意競賽複賽實施計畫.pdf",
+              "quote": "競賽時間 專題組：116 年3 月16 日(星期二)"
+            }
+          ]
+        },
+        {
+          "kind": "result_announcement",
+          "label": "專題組複賽結果公告",
+          "date": "2027-03-16",
+          "time": "18:00",
+          "original": "116 年3 月16 日(星期二)18:00 後",
+          "basis": "quote",
+          "evidence": [
+            {
+              "url": "https://www.sssh.tyc.edu.tw/view-doc/35/全國高級中等學校外語群116年專題實作及創意競賽複賽實施計畫.pdf",
+              "quote": "專題組：116 年3 月16 日(星期二)18:00 後公告於外語群科中心網站"
+            }
+          ]
+        },
+        {
+          "kind": "final_event",
+          "label": "創意組第二階段口頭問答",
+          "date": "2027-03-17",
+          "time": null,
+          "original": "116 年3 月17 日(星期三)",
+          "basis": "quote",
+          "evidence": [
+            {
+              "url": "https://www.sssh.tyc.edu.tw/view-doc/35/全國高級中等學校外語群116年專題實作及創意競賽複賽實施計畫.pdf",
+              "quote": "創意組：116 年3 月17 日(星期三) 競賽地點 國立臺南高級商業職業學校"
+            }
+          ]
+        },
+        {
+          "kind": "result_announcement",
+          "label": "創意組複賽結果公告",
+          "date": "2027-03-17",
+          "time": "18:00",
+          "original": "116 年3 月17 日(星期三)18:00 後",
+          "basis": "quote",
+          "evidence": [
+            {
+              "url": "https://www.sssh.tyc.edu.tw/view-doc/35/全國高級中等學校外語群116年專題實作及創意競賽複賽實施計畫.pdf",
+              "quote": "創意組：116 年3 月17 日(星期三)18:00 後公告於外語群科中心網站"
+            }
+          ]
+        },
+        {
+          "kind": "other",
+          "label": "複賽結果異議提出截止（由學校行文）",
+          "date": "2027-03-19",
+          "time": "14:00",
+          "original": "116 年3 月18 日(四)09:00 起 至3 月19 日(五)14:00 止",
+          "basis": "quote",
+          "evidence": [
+            {
+              "url": "https://www.sssh.tyc.edu.tw/view-doc/35/全國高級中等學校外語群116年專題實作及創意競賽複賽實施計畫.pdf",
+              "quote": "116 年3 月18 日(四)09:00 起至3 月19 日(五)14:00 止"
+            }
+          ]
+        },
+        {
+          "kind": "submission_deadline",
+          "label": "晉級全國決賽的專題組作品介紹影音檔上傳截止",
+          "date": "2027-03-24",
+          "time": "23:59",
+          "original": "116 年3 月24 日(三) 23:59 前",
+          "basis": "quote",
+          "evidence": [
+            {
+              "url": "https://www.sssh.tyc.edu.tw/view-doc/35/全國高級中等學校外語群116年專題實作及創意競賽複賽實施計畫.pdf",
+              "quote": "專題組作品介紹MP4 影音檔116 年3 月24 日(三) 23:59 前上傳完成"
+            }
+          ]
+        },
+        {
+          "kind": "registration_deadline",
+          "label": "晉級隊伍全國決賽報名截止",
+          "date": "2027-03-26",
+          "time": "17:00",
+          "original": "116 年3 月22 日(一) 09:00 起 至3 月26 日(五) 17:00 止",
+          "basis": "quote",
+          "evidence": [
+            {
+              "url": "https://www.sssh.tyc.edu.tw/view-doc/35/全國高級中等學校外語群116年專題實作及創意競賽複賽實施計畫.pdf",
+              "quote": "116 年3 月22 日(一) 09:00 起至3 月26 日(五) 17:00 止請參加決賽師生至決賽報名系統連結填寫報名資料。"
+            }
+          ]
+        },
+        {
+          "kind": "other",
+          "label": "全國決賽評審（複賽優勝作品參加）",
+          "date": "2027-04-29",
+          "time": "09:00",
+          "original": "116年4月29日(四)09：00-17：00",
+          "basis": "quote",
+          "evidence": [
+            {
+              "url": "https://www.sssh.tyc.edu.tw/view-doc/35/全國高級中等學校專業群科116年專題實作及創意競賽.pdf",
+              "quote": "評審日時間：116年4月29日(四)09：00-17：00。"
+            }
+          ]
+        }
+      ],
+      "deliverables": [
+        {
+          "stage": "複賽網路報名",
+          "what": "報名表及聲明書、作品說明書、作品簡介（專題組含課程對應表）、心得報告的電子檔；創意組另附 3 至 6 分鐘作品介紹 MP4；曾參加其他競賽的作品另附參賽歷程異同表及該作品說明書",
+          "how": "online"
+        },
+        {
+          "stage": "複賽紙本報名",
+          "what": "核章的報名表及聲明書 1 份、裝訂成冊的作品說明書 5 份、作品簡介（專題組含課程對應表）1 份；曾參加其他競賽的作品另附參賽歷程異同表 1 份",
+          "how": "mail"
+        },
+        {
+          "stage": "第二階段（入圍隊伍）",
+          "what": "簡報 PPT 檔",
+          "how": "unknown"
+        },
+        {
+          "stage": "第二階段口頭問答（入圍隊伍）",
+          "what": "6 分鐘作品解說與 5 至 7 分鐘詢答，每組至少一名學生參與",
+          "how": "onsite"
+        },
+        {
+          "stage": "全國決賽報名（專題組優勝作品）",
+          "what": "3 至 6 分鐘作品介紹 MP4 影音檔",
+          "how": "online"
+        }
+      ],
+      "attendance": {
+        "value": "finalists",
+        "where": "國立臺南高級商業職業學校",
+        "basis": "quote",
+        "evidence": [
+          {
+            "url": "https://www.sssh.tyc.edu.tw/view-doc/35/全國高級中等學校外語群116年專題實作及創意競賽複賽實施計畫.pdf",
+            "quote": "經第一階段書面審查後，專題組最多取決賽送件數3 倍及創意組最多取決賽送件數2 倍之組數參加口頭問答。"
+          },
+          {
+            "url": "https://www.sssh.tyc.edu.tw/view-doc/35/全國高級中等學校外語群116年專題實作及創意競賽複賽實施計畫.pdf",
+            "quote": "每組至少應派一名參賽學生參與。"
+          },
+          {
+            "url": "https://www.sssh.tyc.edu.tw/view-doc/35/全國高級中等學校外語群116年專題實作及創意競賽複賽實施計畫.pdf",
+            "quote": "競賽地點 國立臺南高級商業職業學校"
+          }
+        ]
+      },
+      "fee": {
+        "value": "none",
+        "amount": null,
+        "basis": "absent",
+        "evidence": [
+          {
+            "url": "https://www.sssh.tyc.edu.tw/view-doc/35/全國高級中等學校外語群116年專題實作及創意競賽複賽實施計畫.pdf"
+          }
+        ]
+      },
+      "prizes": {
+        "text": "專題組優勝 10 件、佳作若干件；創意組優勝依複賽收件數取 5 至 12 件、佳作若干件。優勝及佳作頒發獎狀及指導證明書，優勝作品推薦參加全國決賽；未獲獎且達參賽標準者頒發入選證明書。全國決賽第一名、第二名、第三名及佳作獎金依序為 25,000 元、18,000 元、13,000 元、10,000 元。",
+        "basis": "quote",
+        "evidence": [
+          {
+            "url": "https://www.sssh.tyc.edu.tw/view-doc/35/全國高級中等學校外語群116年專題實作及創意競賽複賽實施計畫.pdf",
+            "quote": "「專題組」錄取優勝10 件及佳作若干件，「創意組」錄取優勝及佳作若干件，優勝作品推薦參加｢全國高級中等學校專業群科116年專題實作及創意競賽決賽｣。"
+          },
+          {
+            "url": "https://www.sssh.tyc.edu.tw/view-doc/35/全國高級中等學校外語群116年專題實作及創意競賽複賽實施計畫.pdf",
+            "quote": "決賽送件數 5 件 6 件 7 件 8 件 9 件 10 件 12 件"
+          },
+          {
+            "url": "https://www.sssh.tyc.edu.tw/view-doc/35/全國高級中等學校外語群116年專題實作及創意競賽複賽實施計畫.pdf",
+            "quote": "優勝及佳作作品頒發獎狀及指導老師指導證明書，由外語群科中心寄交各校代為轉頒。未獲獎者，則頒發入選證明書"
+          },
+          {
+            "url": "https://www.sssh.tyc.edu.tw/view-doc/35/全國高級中等學校專業群科116年專題實作及創意競賽.pdf",
+            "quote": "第一名、第二名、第三名及佳作之得獎隊伍分別頒發新臺幣貳萬伍仟元、壹萬捌仟元、壹萬參仟元及壹萬元之獎金。"
+          }
+        ]
+      },
+      "ai_policy": {
+        "value": "restricted",
+        "basis": "quote",
+        "evidence": [
+          {
+            "url": "https://www.sssh.tyc.edu.tw/view-doc/35/全國高級中等學校外語群116年專題實作及創意競賽複賽實施計畫.pdf",
+            "quote": "參賽者得使用人工智慧或生成式人工智慧（AI 科技）做為協作工具或創作之合作夥伴，將其做為創作過程的輔助工具之一，但不可用於直接生成最終的設計成果。"
+          },
+          {
+            "url": "https://www.sssh.tyc.edu.tw/view-doc/35/全國高級中等學校外語群116年專題實作及創意競賽複賽實施計畫.pdf",
+            "quote": "參賽者應誠實揭露相關資訊於作品說明書中"
+          }
+        ]
+      },
+      "links": {
+        "official": "https://vtedu.k12ea.gov.tw/nss/s/FL",
+        "rules": [
+          {
+            "title": "外語群116年專題實作及創意競賽複賽實施計畫",
+            "url": "https://www.sssh.tyc.edu.tw/view-doc/35/全國高級中等學校外語群116年專題實作及創意競賽複賽實施計畫.pdf"
+          },
+          {
+            "title": "專業群科116年專題實作及創意競賽實施計畫（含全國決賽）",
+            "url": "https://www.sssh.tyc.edu.tw/view-doc/35/全國高級中等學校專業群科116年專題實作及創意競賽.pdf"
+          }
+        ],
+        "registration": "https://forms.gle/o9SkCGfBY7Sykgew9"
+      },
+      "found_via": [
+        {
+          "name": "壽山高中 校外競賽",
+          "url": "https://www.sssh.tyc.edu.tw/news/%e5%85%a8%e5%9c%8b%e9%ab%98%e7%b4%9a%e4%b8%ad%e7%ad%89%e5%ad%b8%e6%a0%a1%e5%a4%96%e8%aa%9e%e7%be%a4116%e5%b9%b4%e5%b0%88%e9%a1%8c%e5%af%a6%e4%bd%9c%e5%8f%8a%e5%89%b5%e6%84%8f%e7%ab%b6%e8%b3%bd/"
+        }
+      ],
+      "verification": {
+        "last_verified": "2026-12-31",
+        "method": "dual",
+        "unread": [
+          "「四技二專甄選入學」及「四技二專技優甄審入學」簡章"
+        ],
+        "note": null,
+        "readers": [
+          "claude-opus-5-6",
+          "claude-opus-5-6"
+        ]
+      },
+      "first_seen": "2026-12-31",
+      "updated": "2026-12-31",
+      "level": "verified",
+      "url": "https://yuanaruru.com/tw-hs-contests/contests/2027-foreign-language-group-project-creativity/",
+      "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2027-foreign-language-group-project-creativity.md"
     },
     {
       "schema": 1,
@@ -117834,7 +118267,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [],
         "note": null,
@@ -118121,7 +118554,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [],
         "note": null,
@@ -118327,7 +118760,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [
           "來文附件_0009002A00_ATTCH9.doc",
@@ -118351,7 +118784,7 @@
       "id": "2027-geopark-landscape-reading",
       "title": "第七屆臺灣地質公園學會讀景比賽",
       "edition": "第七屆",
-      "summary": "高中職學生選一張臺灣地景照片，蒐集資料解讀與詮釋地景，撰寫自訂標題的讀景短文。",
+      "summary": "高中職學生以個人名義選一張臺灣地景照片，自訂主題撰寫解讀與詮釋地景的短文。",
       "organizers": [
         {
           "name": "臺灣地質公園學會",
@@ -118376,8 +118809,8 @@
       ],
       "categories": [
         "自然科學",
-        "社會人文",
-        "語文與寫作"
+        "語文與寫作",
+        "農業與環境"
       ],
       "eligibility": {
         "levels": [
@@ -118391,23 +118824,31 @@
         "nomination": "none",
         "team_min": 1,
         "team_max": 1,
-        "teacher": "unknown",
+        "teacher": "optional",
         "basis": "quote",
         "evidence": [
           {
-            "url": "http://www.geopark.org.tw/Front/Template/News.aspx?id=zTq4pS6u2k8=&Sn=126",
+            "url": "http://www.geopark.org.tw/Download.aspx?dir=News&file=F6-A0-EB-3A-C4-BD-BF-DE-83-E1-AC-72-36-7A-63-07.pdf&filename=%e7%ac%ac%e4%b8%83%e5%b1%86%e8%87%ba%e7%81%a3%e5%9c%b0%e8%b3%aa%e5%85%ac%e5%9c%92%e5%ad%b8%e6%9c%83%e8%ae%80%e6%99%af%e6%af%94%e8%b3%bd%e7%b0%a1%e7%ab%a0(%e5%ae%9a%e7%a8%bf)pdf%e6%aa%94",
             "quote": "國內、外之公、私立高中職學生，以及同等級自學學生，皆可以個人資格參加比賽。"
           },
           {
             "url": "http://www.geopark.org.tw/Front/Template/News.aspx?id=zTq4pS6u2k8=&Sn=126",
             "quote": "參賽作品限定以個人資格參賽，一人限一件作品。"
+          },
+          {
+            "url": "http://www.geopark.org.tw/Download.aspx?dir=News&file=F6-A0-EB-3A-C4-BD-BF-DE-83-E1-AC-72-36-7A-63-07.pdf&filename=%e7%ac%ac%e4%b8%83%e5%b1%86%e8%87%ba%e7%81%a3%e5%9c%b0%e8%b3%aa%e5%85%ac%e5%9c%92%e5%ad%b8%e6%9c%83%e8%ae%80%e6%99%af%e6%af%94%e8%b3%bd%e7%b0%a1%e7%ab%a0(%e5%ae%9a%e7%a8%bf)pdf%e6%aa%94",
+            "quote": "所有報名應為本人自發性行為，不可冒名使用他人資料。"
+          },
+          {
+            "url": "http://www.geopark.org.tw/Download.aspx?dir=News&file=F6-A0-EB-3A-C4-BD-BF-DE-83-E1-AC-72-36-7A-63-07.pdf&filename=%e7%ac%ac%e4%b8%83%e5%b1%86%e8%87%ba%e7%81%a3%e5%9c%b0%e8%b3%aa%e5%85%ac%e5%9c%92%e5%ad%b8%e6%9c%83%e8%ae%80%e6%99%af%e6%af%94%e8%b3%bd%e7%b0%a1%e7%ab%a0(%e5%ae%9a%e7%a8%bf)pdf%e6%aa%94",
+            "quote": "特優作品得獎者及其指導老師，將受邀參加頒獎典禮"
           }
         ]
       },
       "dates": [
         {
-          "kind": "submission_deadline",
-          "label": "線上報名及作品上傳截止",
+          "kind": "registration_deadline",
+          "label": "線上報名截止",
           "date": "2027-01-22",
           "time": "23:59",
           "original": "116年01月04日（一）至01月22日（五） 23:59截止收件",
@@ -118416,10 +118857,24 @@
             {
               "url": "http://www.geopark.org.tw/Front/Template/News.aspx?id=zTq4pS6u2k8=&Sn=126",
               "quote": "報名時間：116年01月04日（一）至01月22日（五） 23:59截止收件。"
-            },
+            }
+          ]
+        },
+        {
+          "kind": "submission_deadline",
+          "label": "作品上傳截止",
+          "date": "2027-01-22",
+          "time": "23:59",
+          "original": "116年01月04日（一）至01月22日（五） 23:59截止收件",
+          "basis": "quote",
+          "evidence": [
             {
               "url": "http://www.geopark.org.tw/Download.aspx?dir=News&file=F6-A0-EB-3A-C4-BD-BF-DE-83-E1-AC-72-36-7A-63-07.pdf&filename=%e7%ac%ac%e4%b8%83%e5%b1%86%e8%87%ba%e7%81%a3%e5%9c%b0%e8%b3%aa%e5%85%ac%e5%9c%92%e5%ad%b8%e6%9c%83%e8%ae%80%e6%99%af%e6%af%94%e8%b3%bd%e7%b0%a1%e7%ab%a0(%e5%ae%9a%e7%a8%bf)pdf%e6%aa%94",
               "quote": "作品上傳：116 年01 月04 日（一）至01 月22 日（五）。"
+            },
+            {
+              "url": "http://www.geopark.org.tw/Front/Template/News.aspx?id=zTq4pS6u2k8=&Sn=126",
+              "quote": "報名時間：116年01月04日（一）至01月22日（五） 23:59截止收件。"
             }
           ]
         },
@@ -118453,7 +118908,7 @@
         },
         {
           "kind": "other",
-          "label": "特優作品頒獎典禮（臺灣地質公園年會期間）",
+          "label": "頒獎典禮（臺灣地質公園學會年會期間）",
           "date": "2027-03-12",
           "time": null,
           "original": "116 年3 月12 日（五）",
@@ -118461,20 +118916,20 @@
           "evidence": [
             {
               "url": "http://www.geopark.org.tw/Download.aspx?dir=News&file=F6-A0-EB-3A-C4-BD-BF-DE-83-E1-AC-72-36-7A-63-07.pdf&filename=%e7%ac%ac%e4%b8%83%e5%b1%86%e8%87%ba%e7%81%a3%e5%9c%b0%e8%b3%aa%e5%85%ac%e5%9c%92%e5%ad%b8%e6%9c%83%e8%ae%80%e6%99%af%e6%af%94%e8%b3%bd%e7%b0%a1%e7%ab%a0(%e5%ae%9a%e7%a8%bf)pdf%e6%aa%94",
-              "quote": "頒獎典禮：配合116 年3 月12 日（五）臺灣地質公園年會期間舉行。"
+              "quote": "頒獎典禮：配合116 年3 月12 日（五）臺灣地質公園學會年會期間舉行。"
             }
           ]
         }
       ],
       "deliverables": [
         {
-          "stage": "作品上傳",
-          "what": "線上報名表、讀景報告 Word 檔與 PDF 檔（2,000 字以內、至多 4 頁，含標題、本文、延伸探討、參考資料）",
+          "stage": "線上報名與送件",
+          "what": "讀景報告的 Word 檔與 PDF 檔：2,000 字以內（含內文圖表，不含參考文獻）、至多 4 頁，含標題、本文、延伸探討與 APA 格式的參考資料",
           "how": "online"
         },
         {
-          "stage": "作品上傳",
-          "what": "親筆簽名的參賽切結書與著作財產權使用同意書（拍照或轉 PDF）",
+          "stage": "線上報名與送件",
+          "what": "線上報名表、親筆簽名的參賽切結書與著作財產權使用同意書（限用本屆版本）",
           "how": "online"
         }
       ],
@@ -118503,7 +118958,7 @@
         ]
       },
       "prizes": {
-        "text": "分特優、優選、佳作三等第，得獎者頒發獎狀 1 只；通過第一階段審核者發給參賽證明（電子檔）。特優作品得獎者及其指導老師受邀參加頒獎典禮，並有機會獲得參訪日本地質公園的來回機票。",
+        "text": "分特優、優選及佳作三等第，得獎者頒發獎狀；特優學生及其一位指導老師預定於 2027 年 7 月由學會提供機票參訪日本地質公園。作品符合比賽規定者發給參賽證明（電子檔）。獎項得從缺。",
         "basis": "quote",
         "evidence": [
           {
@@ -118516,7 +118971,11 @@
           },
           {
             "url": "http://www.geopark.org.tw/Download.aspx?dir=News&file=F6-A0-EB-3A-C4-BD-BF-DE-83-E1-AC-72-36-7A-63-07.pdf&filename=%e7%ac%ac%e4%b8%83%e5%b1%86%e8%87%ba%e7%81%a3%e5%9c%b0%e8%b3%aa%e5%85%ac%e5%9c%92%e5%ad%b8%e6%9c%83%e8%ae%80%e6%99%af%e6%af%94%e8%b3%bd%e7%b0%a1%e7%ab%a0(%e5%ae%9a%e7%a8%bf)pdf%e6%aa%94",
-            "quote": "特優作品得獎者及其指導老師，將受邀參加頒獎典禮，以及有機會獲得參加日本地質公園交流、考察活動之來回機票。"
+            "quote": "特優奬學生及其一位指導老師，預定於 116 年7 月由學會提供機票以參訪日本地質公園。"
+          },
+          {
+            "url": "http://www.geopark.org.tw/Download.aspx?dir=News&file=F6-A0-EB-3A-C4-BD-BF-DE-83-E1-AC-72-36-7A-63-07.pdf&filename=%e7%ac%ac%e4%b8%83%e5%b1%86%e8%87%ba%e7%81%a3%e5%9c%b0%e8%b3%aa%e5%85%ac%e5%9c%92%e5%ad%b8%e6%9c%83%e8%ae%80%e6%99%af%e6%af%94%e8%b3%bd%e7%b0%a1%e7%ab%a0(%e5%ae%9a%e7%a8%bf)pdf%e6%aa%94",
+            "quote": "參賽作品未符合水準，獎項得從缺。"
           }
         ]
       },
@@ -118534,25 +118993,29 @@
         "official": "http://www.geopark.org.tw/Front/Template/News.aspx?id=zTq4pS6u2k8=&Sn=126",
         "rules": [
           {
-            "title": "第七屆臺灣地質公園學會讀景比賽簡章(定稿)pdf檔",
+            "title": "比賽簡章",
             "url": "http://www.geopark.org.tw/Download.aspx?dir=News&file=F6-A0-EB-3A-C4-BD-BF-DE-83-E1-AC-72-36-7A-63-07.pdf&filename=%e7%ac%ac%e4%b8%83%e5%b1%86%e8%87%ba%e7%81%a3%e5%9c%b0%e8%b3%aa%e5%85%ac%e5%9c%92%e5%ad%b8%e6%9c%83%e8%ae%80%e6%99%af%e6%af%94%e8%b3%bd%e7%b0%a1%e7%ab%a0(%e5%ae%9a%e7%a8%bf)pdf%e6%aa%94"
           },
           {
-            "title": "附錄一、第七屆臺灣地質公園學會讀景比賽格式範例pdf檔",
+            "title": "附錄一：格式範例",
             "url": "http://www.geopark.org.tw/Download.aspx?dir=News&file=5B-77-7F-FA-E0-79-D6-67-7C-83-AF-74-95-E2-6D-0D.pdf&filename=%e9%99%84%e9%8c%84%e4%b8%80%e3%80%81%e7%ac%ac%e4%b8%83%e5%b1%86%e8%87%ba%e7%81%a3%e5%9c%b0%e8%b3%aa%e5%85%ac%e5%9c%92%e5%ad%b8%e6%9c%83%e8%ae%80%e6%99%af%e6%af%94%e8%b3%bd%e6%a0%bc%e5%bc%8f%e7%af%84%e4%be%8bpdf%e6%aa%94"
           },
           {
-            "title": "附錄二、參賽切結書pdf檔",
+            "title": "附錄二：參賽切結書",
             "url": "http://www.geopark.org.tw/Download.aspx?dir=News&file=DE-D4-7F-41-FC-BB-68-2B-04-E2-9D-4B-C0-30-A9-F3.pdf&filename=%e9%99%84%e9%8c%84%e4%ba%8c%e3%80%81%e5%8f%83%e8%b3%bd%e5%88%87%e7%b5%90%e6%9b%b8pdf%e6%aa%94"
           },
           {
-            "title": "附錄三、著作財產權使用同意書pdf檔",
+            "title": "附錄三：著作財產權使用同意書",
             "url": "http://www.geopark.org.tw/Download.aspx?dir=News&file=5A-A0-DF-C0-F4-FA-30-41-2D-5D-31-D8-83-E5-DD-67.pdf&filename=%e9%99%84%e9%8c%84%e4%b8%89%e3%80%81%e8%91%97%e4%bd%9c%e8%b2%a1%e7%94%a2%e6%ac%8a%e4%bd%bf%e7%94%a8%e5%90%8c%e6%84%8f%e6%9b%b8pdf%e6%aa%94"
           }
         ],
         "registration": "https://forms.gle/oKaViYoBY7d8Z5Xi6"
       },
       "found_via": [
+        {
+          "name": "www.geopark.org.tw",
+          "url": "http://www.geopark.org.tw/Download.aspx?dir=News&file=5A-A0-DF-C0-F4-FA-30-41-2D-5D-31-D8-83-E5-DD-67.pdf&filename=%e9%99%84%e9%8c%84%e4%b8%89%e3%80%81%e8%91%97%e4%bd%9c%e8%b2%a1%e7%94%a2%e6%ac%8a%e4%bd%bf%e7%94%a8%e5%90%8c%e6%84%8f%e6%9b%b8pdf%e6%aa%94"
+        },
         {
           "name": "www.geopark.org.tw",
           "url": "http://www.geopark.org.tw/"
@@ -118563,19 +119026,19 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [
-          "本活動的隱私權政策"
+          "線上報名表單"
         ],
         "note": null,
         "readers": [
-          "claude-opus-5-5",
-          "claude-opus-5-5"
+          "claude-opus-5-6",
+          "claude-opus-5-6"
         ]
       },
       "first_seen": "2026-11-24",
-      "updated": "2026-11-30",
+      "updated": "2026-12-31",
       "level": "verified",
       "url": "https://yuanaruru.com/tw-hs-contests/contests/2027-geopark-landscape-reading/",
       "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2027-geopark-landscape-reading.md"
@@ -118754,7 +119217,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [],
         "note": null,
@@ -118988,7 +119451,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [
           "第五屆報名表及得獎作品著作授權書",
@@ -119294,7 +119757,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [
           "FAQ 與常見問題"
@@ -119573,7 +120036,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [
           "附件一 指定曲曲目",
@@ -119802,7 +120265,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-29",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [],
         "note": null,
@@ -120222,7 +120685,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [],
         "note": null,
@@ -120586,7 +121049,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [
           "HSIL 簡報範本（英文 PPT）",
@@ -120823,7 +121286,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [],
         "note": null,
@@ -121025,7 +121488,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [
           "2027競賽簡章",
@@ -121331,7 +121794,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "disputed",
         "unread": [
           "推薦學生名單（附件2）",
@@ -121593,7 +122056,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "disputed",
         "unread": [],
         "note": "兩次讀取的關鍵事實不一致：參賽對象：['高中', '高職'] 對 ['高中']",
@@ -122117,7 +122580,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [
           "海報"
@@ -122312,7 +122775,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [],
         "note": null,
@@ -122492,7 +122955,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [],
         "note": null,
@@ -122809,7 +123272,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [],
         "note": null,
@@ -123076,7 +123539,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [
           "室內樂組費用表（Google 雲端連結）",
@@ -123383,7 +123846,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [
           "附件一：違規內容清單",
@@ -123617,7 +124080,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [
           "獎狀及參賽證書樣式圖"
@@ -123950,7 +124413,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [],
         "note": null,
@@ -124183,7 +124646,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [
           "來文.pdf",
@@ -124352,7 +124815,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [],
         "note": null,
@@ -124795,7 +125258,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [],
         "note": null,
@@ -125042,7 +125505,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "disputed",
         "unread": [],
         "note": "兩次讀取的關鍵事實不一致：推薦：school 對 none",
@@ -125209,7 +125672,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [
           "MIT2027-新人推薦特區簡章",
@@ -125406,7 +125869,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [
           "活動報名表",
@@ -125587,7 +126050,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [
           "38投稿單-高中職組.docx",
@@ -125833,7 +126296,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [
           "海報論文模板",
@@ -126042,7 +126505,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [
           "72472752_11570630200A0C_ATTCH1.odt"
@@ -126217,7 +126680,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [
           "大賽章程",
@@ -126486,7 +126949,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [
           "苗栗縣18鄉鎮市英文演講比賽獎勵計畫"
@@ -126758,7 +127221,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [],
         "note": null,
@@ -126955,7 +127418,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [
           "點擊投稿步驟說明"
@@ -127216,7 +127679,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [],
         "note": null,
@@ -127499,7 +127962,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [
           "著作授權同意書",
@@ -127709,7 +128172,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [
           "2.2027莫斯科阿基米德-中文報名表.doc",
@@ -127962,7 +128425,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [
           "2027馬來西亞MTE展-中文報名表.doc",
@@ -127989,7 +128452,7 @@
       "id": "2027-mystery-drama-adaptation",
       "title": "第一屆《推理》短劇改編獎",
       "edition": "第一屆",
-      "summary": "個人或團隊挑選《推理》雜誌復刊後刊載的原創小說，取得改編授權後改編成推理短劇影片參賽。",
+      "summary": "個人或團隊選一篇《推理》雜誌復刊後刊載的原創小說，取得授權後改編成短劇影片。",
       "organizers": [
         {
           "name": "《推理》雜誌編輯部",
@@ -128035,25 +128498,11 @@
       },
       "dates": [
         {
-          "kind": "other",
-          "label": "授權申請與徵件開始",
-          "date": "2026-12-01",
-          "time": null,
-          "original": "2026 年 12 月 1 日",
-          "basis": "quote",
-          "evidence": [
-            {
-              "url": "https://beguiling-creative.com/awards/mystery-drama-1/",
-              "quote": "授權申請與徵件期間：2026 年 12 月 1 日至 2027 年 2 月 28 日"
-            }
-          ]
-        },
-        {
           "kind": "registration_deadline",
-          "label": "改編授權申請與報名截止",
+          "label": "報名截止",
           "date": "2027-02-28",
           "time": "23:59",
-          "original": "2027 年 2 月 28 日，截止日 23:59（台北時間）",
+          "original": "2026 年 12 月 1 日至 2027 年 2 月 28 日，截止日 23:59（台北時間）",
           "basis": "quote",
           "evidence": [
             {
@@ -128062,16 +128511,16 @@
             },
             {
               "url": "https://beguiling-creative.com/awards/mystery-drama-1/",
-              "quote": "授權申請與徵件期間：2026 年 12 月 1 日至 2027 年 2 月 28 日"
+              "quote": "於徵件截止前填寫報名表"
             }
           ]
         },
         {
           "kind": "submission_deadline",
-          "label": "報名表與影片網址提交截止",
+          "label": "短劇影片連結繳交截止",
           "date": "2027-02-28",
           "time": "23:59",
-          "original": "2027 年 2 月 28 日，截止日 23:59（台北時間）",
+          "original": "2026 年 12 月 1 日至 2027 年 2 月 28 日，截止日 23:59（台北時間）",
           "basis": "quote",
           "evidence": [
             {
@@ -128080,13 +128529,35 @@
             },
             {
               "url": "https://beguiling-creative.com/awards/mystery-drama-1/",
-              "quote": "完成報名：於徵件截止前填寫報名表（https://beguiling-creative.com/awards/mystery-drama-1/apply/），填入授權編號與影片連結。"
+              "quote": "填入授權編號與影片連結。徵件截止前如需更換影片，可更新連結一次"
             }
           ]
         },
         {
           "kind": "other",
-          "label": "Manus 專屬獎參賽者各集於 Facebook 發布期間最後一天",
+          "label": "改編授權申請期間最後一日（確認收款後五個工作天內寄發授權編號，有編號才能報名）",
+          "date": "2027-02-28",
+          "time": null,
+          "original": "2026 年 12 月 1 日至 2027 年 2 月 28 日",
+          "basis": "quote",
+          "evidence": [
+            {
+              "url": "https://beguiling-creative.com/awards/mystery-drama-1/",
+              "quote": "授權申請與徵件期間：2026 年 12 月 1 日至 2027 年 2 月 28 日"
+            },
+            {
+              "url": "https://beguiling-creative.com/awards/mystery-drama-1/",
+              "quote": "本刊於確認收款後五個工作天內，寄發參賽改編授權書及授權編號。"
+            },
+            {
+              "url": "https://beguiling-creative.com/awards/mystery-drama-1/",
+              "quote": "拿到授權編號才能報名，請把等待授權的五個工作天算進製作時間。"
+            }
+          ]
+        },
+        {
+          "kind": "other",
+          "label": "參加 Manus 專屬獎者在 Facebook 發布各集並繳交 Facebook 作品網址截止（各集須於 2 月 21 日至 28 日之間發布）",
           "date": "2027-02-28",
           "time": null,
           "original": "2027 年 2 月 21 日至 2 月 28 日",
@@ -128094,27 +128565,13 @@
           "evidence": [
             {
               "url": "https://beguiling-creative.com/awards/mystery-drama-1/",
-              "quote": "各集均須於 2027 年 2 月 21 日至 2 月 28 日之間在 Facebook 發布。"
-            }
-          ]
-        },
-        {
-          "kind": "submission_deadline",
-          "label": "Manus 專屬獎參賽者 Facebook 作品網址交件截止",
-          "date": "2027-02-28",
-          "time": null,
-          "original": "2027 年 2 月 28 日前",
-          "basis": "quote",
-          "evidence": [
-            {
-              "url": "https://beguiling-creative.com/awards/mystery-drama-1/",
-              "quote": "除一般報名須交的作品網址外，須於 2027 年 2 月 28 日前多交一個 Facebook 作品網址。"
+              "quote": "各集於 2027 年 2 月 21 日至 2 月 28 日之間在 Facebook 發布；Facebook 作品網址於 2027 年 2 月 28 日前交件"
             }
           ]
         },
         {
           "kind": "other",
-          "label": "Manus 統計 Manus 專屬獎播放量",
+          "label": "Manus 專屬獎播放量統計，參賽者同日自行截圖備查",
           "date": "2027-03-31",
           "time": null,
           "original": "2027 年 3 月 31 日",
@@ -128122,13 +128579,13 @@
           "evidence": [
             {
               "url": "https://beguiling-creative.com/awards/mystery-drama-1/",
-              "quote": "Manus 於 2027 年 3 月 31 日統一計算，各集播放量合計最高的作品獲得 Manus 專屬獎。"
+              "quote": "Manus 於 2027 年 3 月 31 日統一計算，各集播放量合計最高的作品獲得 Manus 專屬獎。參賽者也須於 2027 年 3 月 31 日自行截圖播放量備查。"
             }
           ]
         },
         {
           "kind": "result_announcement",
-          "label": "得獎公布（預計）",
+          "label": "得獎公布（預計 2027 年 5 月）",
           "date": null,
           "time": null,
           "original": "2027 年 5 月（預計）",
@@ -128144,17 +128601,27 @@
       "deliverables": [
         {
           "stage": "申請改編授權",
-          "what": "填寫改編授權申請表並繳交授權費，取得授權編號",
+          "what": "改編授權申請表與改編授權費，每件授權對應一篇原著、一件參賽作品",
           "how": "online"
         },
         {
           "stage": "報名",
-          "what": "報名表填入授權編號與可公開閱覽的短劇影片網址；片長 3 至 20 分鐘，附繁體中文字幕，須為徵件期間內首次公開的新作",
+          "what": "報名表，填入授權編號與可公開閱覽的影片網址；影片長三分鐘以上、二十分鐘以下，附繁體中文字幕並標示原著出處，為徵件期間內首次公開的新作",
           "how": "online"
         },
         {
-          "stage": "Manus 專屬獎（選擇參加者）",
-          "what": "在自己的 Facebook 發布每集 1 至 3 分鐘、5 集以內的分集作品，另交 Facebook 作品網址",
+          "stage": "報名（未滿十八歲者）",
+          "what": "法定代理人同意書",
+          "how": "unknown"
+        },
+        {
+          "stage": "報名（以 AI 生成真實人物肖像或聲音者）",
+          "what": "肖像與聲音使用同意書",
+          "how": "unknown"
+        },
+        {
+          "stage": "Manus 專屬獎（自由參加）",
+          "what": "以 Manus AI 製作的分集短劇，每集一至三分鐘、五集以內，另交一個 Facebook 作品網址，第一集文字介紹附 Manus session link",
           "how": "online"
         }
       ],
@@ -128164,16 +128631,16 @@
         "basis": "absent",
         "evidence": [
           {
-            "url": "https://beguiling-creative.com/assets/events/mystery-drama-1/04e3d46d6b.pdf"
+            "url": "https://beguiling-creative.com/awards/mystery-drama-1/"
           },
           {
-            "url": "https://beguiling-creative.com/awards/mystery-drama-1/"
+            "url": "https://beguiling-creative.com/assets/events/mystery-drama-1/04e3d46d6b.pdf"
           }
         ]
       },
       "fee": {
         "value": "required",
-        "amount": "改編授權費每篇新台幣 500 元（不以人數計），繳交後不退還",
+        "amount": "改編授權費每篇新台幣 500 元，不以人數計；繳交後不予退還，活動取消則全額退還",
         "basis": "quote",
         "evidence": [
           {
@@ -128183,15 +128650,11 @@
           {
             "url": "https://beguiling-creative.com/awards/mystery-drama-1/",
             "quote": "授權費繳交後不予退還，本刊若取消活動則全額退還。"
-          },
-          {
-            "url": "https://beguiling-creative.com/awards/mystery-drama-1/",
-            "quote": "參賽者須先向本刊取得有償改編授權，始得以該篇原著製作參賽作品。未取得授權者，不受理報名。"
           }
         ]
       },
       "prizes": {
-        "text": "一般獎項：首獎 1 名新台幣 80,000 元、佳作 2 名各 10,000 元，得從缺或不足額錄取。Manus 專屬獎：各集播放量合計最高的作品得現金美金 1,000 元。",
+        "text": "首獎 1 名 80,000 元、佳作 2 名各 10,000 元，未達評審標準時得從缺或不足額錄取。另設 Manus 專屬獎，現金美金 1,000 元，由各集 Facebook 播放量合計最高的作品獲得。",
         "basis": "quote",
         "evidence": [
           {
@@ -128212,7 +128675,7 @@
           },
           {
             "url": "https://beguiling-creative.com/awards/mystery-drama-1/",
-            "quote": "Manus 於 2027 年 3 月 31 日統一計算，各集播放量合計最高的作品獲得 Manus 專屬獎。"
+            "quote": "各集播放量合計最高的作品獲得 Manus 專屬獎。"
           }
         ]
       },
@@ -128251,6 +128714,10 @@
       "found_via": [
         {
           "name": "beguiling-creative.com",
+          "url": "https://beguiling-creative.com/awards/mystery-drama-1/"
+        },
+        {
+          "name": "beguiling-creative.com",
           "url": "https://beguiling-creative.com/assets/events/mystery-drama-1/04e3d46d6b.pdf"
         },
         {
@@ -128259,20 +128726,19 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [
-          "改編授權申請表",
-          "法定代理人同意書"
+          "改編授權申請表"
         ],
         "note": null,
         "readers": [
-          "claude-opus-5-5",
-          "claude-opus-5-5"
+          "claude-opus-5-6",
+          "claude-opus-5-6"
         ]
       },
       "first_seen": "2026-12-16",
-      "updated": "2026-12-21",
+      "updated": "2026-12-31",
       "level": "verified",
       "url": "https://yuanaruru.com/tw-hs-contests/contests/2027-mystery-drama-adaptation/",
       "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2027-mystery-drama-adaptation.md"
@@ -128390,7 +128856,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [
           "南投縣116年防火宣導教育壁報、書法比賽實施計畫"
@@ -128674,7 +129140,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [
           "簡章賽事資訊（Dropbox 資料夾）"
@@ -129472,7 +129938,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [
           "附錄一（永續發展目標項目）"
@@ -129856,7 +130322,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [],
         "note": null,
@@ -130123,7 +130589,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [],
         "note": null,
@@ -130583,7 +131049,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [
           "每月報名表單與任務連結（因材網首頁最新消息）",
@@ -130781,7 +131247,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [
           "專用報名表、第27屆東華奇萊文學獎切結書",
@@ -130930,7 +131396,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "single",
         "unread": [
           "公文附件海報 23屆電子創意競賽2027OK.JPG",
@@ -131217,7 +131683,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [
           "投稿資料表",
@@ -131618,7 +132084,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [
           "線上報名指南（PDF）",
@@ -131828,7 +132294,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [],
         "note": null,
@@ -131843,6 +132309,265 @@
       "level": "verified",
       "url": "https://yuanaruru.com/tw-hs-contests/contests/2027-nownews-crossroad-resilience/",
       "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2027-nownews-crossroad-resilience.md"
+    },
+    {
+      "schema": 1,
+      "id": "2027-ntd-violin",
+      "title": "2027新唐人國際小提琴大賽",
+      "edition": "2027",
+      "summary": "1998-09-17 至 2011-09-16 出生的各國小提琴手以演奏影片報名，入選者到紐約現場比賽。",
+      "organizers": [
+        {
+          "name": "New Tang Dynasty Television",
+          "role": "主辦"
+        }
+      ],
+      "categories": [
+        "音樂"
+      ],
+      "eligibility": {
+        "levels": [
+          "高中",
+          "高職",
+          "五專",
+          "大專",
+          "社會人士"
+        ],
+        "division": "mixed",
+        "regions": [
+          "全國"
+        ],
+        "nomination": "none",
+        "team_min": 1,
+        "team_max": 1,
+        "teacher": "unknown",
+        "basis": "quote",
+        "evidence": [
+          {
+            "url": "https://violin.ntdtv.com",
+            "quote": "The competition is open to violinists of all nationalities."
+          },
+          {
+            "url": "https://violin.ntdtv.com",
+            "quote": "Contestants must have been born on or after September 17, 1998, and on or before September 16, 2011."
+          },
+          {
+            "url": "https://violin.ntdtv.com",
+            "quote": "The signature of a legal guardian is required if the applicant is under 18 years old."
+          }
+        ]
+      },
+      "dates": [
+        {
+          "kind": "other",
+          "label": "早鳥報名費優惠截止",
+          "date": "2027-03-16",
+          "time": null,
+          "original": "March 16, 2027",
+          "basis": "quote",
+          "evidence": [
+            {
+              "url": "https://violin.ntdtv.com",
+              "quote": "Early Bird Rate: US$100 (for applications submitted by March 16, 2027)"
+            }
+          ]
+        },
+        {
+          "kind": "registration_deadline",
+          "label": "線上報名截止（美東時間 23:59，即臺灣時間 6 月 17 日 11:59）",
+          "date": "2027-06-16",
+          "time": null,
+          "original": "11:59 p.m. Eastern Time on June 16, 2027",
+          "basis": "quote",
+          "evidence": [
+            {
+              "url": "https://violin2.ntdtv.com/violin-competition/faq/",
+              "quote": "The online application form, application videos, and all required materials must be submitted by 11:59 p.m. Eastern Time on June 16, 2027."
+            }
+          ]
+        },
+        {
+          "kind": "submission_deadline",
+          "label": "報名影片與資料繳交截止（美東時間 23:59，即臺灣時間 6 月 17 日 11:59）",
+          "date": "2027-06-16",
+          "time": null,
+          "original": "11:59 p.m. Eastern Time on June 16, 2027",
+          "basis": "quote",
+          "evidence": [
+            {
+              "url": "https://violin2.ntdtv.com/violin-competition/faq/",
+              "quote": "The online application form, application videos, and all required materials must be submitted by 11:59 p.m. Eastern Time on June 16, 2027."
+            }
+          ]
+        },
+        {
+          "kind": "shortlist_announcement",
+          "label": "以電子郵件通知報名者是否入選（最晚日期）",
+          "date": "2027-07-08",
+          "time": null,
+          "original": "no later than July 8, 2027",
+          "basis": "quote",
+          "evidence": [
+            {
+              "url": "https://violin.ntdtv.com",
+              "quote": "Applicants will be notified by email of their acceptance status no later than July 8, 2027."
+            }
+          ]
+        },
+        {
+          "kind": "final_event",
+          "label": "紐約現場比賽（2027 年 9 月）",
+          "date": null,
+          "time": null,
+          "original": "September 2027",
+          "basis": "quote",
+          "evidence": [
+            {
+              "url": "https://violin2.ntdtv.com/violin-competition/faq/",
+              "quote": "The competition is scheduled for September 2027. Additional schedule details will be announced."
+            }
+          ]
+        }
+      ],
+      "deliverables": [
+        {
+          "stage": "報名",
+          "what": "線上報名表（未滿 18 歲須法定監護人簽名）、12 個月內拍攝的彩色大頭照、政府核發且有照片的身分證件影本",
+          "how": "online"
+        },
+        {
+          "stage": "報名影片",
+          "what": "三段未剪輯的演奏影片（YouTube 連結），畫面須全程有計時器：Paganini 隨想曲一首、Bach 無伴奏奏鳴曲指定兩個樂章、指定協奏曲第一樂章",
+          "how": "online"
+        },
+        {
+          "stage": "初賽",
+          "what": "Paganini 隨想曲一首、Bach 組曲（Partita）一部、Beethoven 或 Brahms 奏鳴曲一首、浪漫派風格旋律性安可曲一首",
+          "how": "onsite"
+        },
+        {
+          "stage": "準決賽",
+          "what": "Mozart 第 3、4 或 5 號協奏曲、8 至 15 分鐘的浪漫派炫技曲、大賽委託創作曲（背譜）",
+          "how": "onsite"
+        },
+        {
+          "stage": "決賽",
+          "what": "與管弦樂團合奏一首完整協奏曲，曲目與報名影片所選相同",
+          "how": "onsite"
+        }
+      ],
+      "attendance": {
+        "value": "finalists",
+        "where": "美國紐約市",
+        "basis": "quote",
+        "evidence": [
+          {
+            "url": "https://violin2.ntdtv.com/violin-competition/faq/",
+            "quote": "Yes, earning an invitation to the live rounds in New York City is a significant artistic achievement."
+          },
+          {
+            "url": "https://violin2.ntdtv.com/violin-competition/faq/",
+            "quote": "Traveling and lodging expenses are the contestant’s responsibility."
+          },
+          {
+            "url": "https://violin2.ntdtv.com/violin-competition/faq/",
+            "quote": "Awards must be accepted in person. Absence from the Award Ceremony constitutes forfeiture of the award and prize."
+          }
+        ]
+      },
+      "fee": {
+        "value": "required",
+        "amount": "2027-03-16 以前報名 100 美元，之後至 2027-06-16 報名 150 美元，概不退費",
+        "basis": "quote",
+        "evidence": [
+          {
+            "url": "https://violin2.ntdtv.com/violin-competition/faq/",
+            "quote": "The non-refundable Early Bird fee is US$100 for applications submitted by March 16, 2027."
+          },
+          {
+            "url": "https://violin2.ntdtv.com/violin-competition/faq/",
+            "quote": "The Standard fee is US$150 for applications submitted by June 16, 2027. Applications cannot be processed without payment."
+          }
+        ]
+      },
+      "prizes": {
+        "text": "金獎 1 名 10,000 美元、銀獎 1 名 6,000 美元、銅獎 1 名 3,000 美元、委託創作曲最佳演繹獎 1 名 3,000 美元。須親自出席頒獎典禮領獎，否則視為放棄；非美國公民或永久居民的獎金須預扣 30% 稅款，居住國與美國有租稅協定者可能例外。",
+        "basis": "quote",
+        "evidence": [
+          {
+            "url": "https://violin.ntdtv.com",
+            "quote": "Gold Award, 1 winner, US$10,000"
+          },
+          {
+            "url": "https://violin.ntdtv.com",
+            "quote": "Silver Award, 1 winner, US$6,000"
+          },
+          {
+            "url": "https://violin.ntdtv.com",
+            "quote": "Bronze Award, 1 winner, US$3,000"
+          },
+          {
+            "url": "https://violin.ntdtv.com",
+            "quote": "Best Rendition Award of the Commissioned Composition, 1 winner, US$3,000"
+          },
+          {
+            "url": "https://violin2.ntdtv.com/violin-competition/faq/",
+            "quote": "Absence from the Award Ceremony constitutes forfeiture of the award and prize."
+          },
+          {
+            "url": "https://violin2.ntdtv.com/violin-competition/faq/",
+            "quote": "he or she must complete a W-8 form and the cash prize is subject to a 30% tax withholding requirement."
+          },
+          {
+            "url": "https://violin2.ntdtv.com/violin-competition/faq/",
+            "quote": "an exception to the withholding tax may apply if the U.S. has a tax treaty with that country."
+          }
+        ]
+      },
+      "ai_policy": {
+        "value": "unknown",
+        "basis": "unread",
+        "evidence": []
+      },
+      "links": {
+        "official": "https://violin.ntdtv.com",
+        "rules": [
+          {
+            "title": "比賽規則（英文）",
+            "url": "https://violin2.ntdtv.com/violin-competition/competition/"
+          },
+          {
+            "title": "常見問題（英文）",
+            "url": "https://violin2.ntdtv.com/violin-competition/faq/"
+          }
+        ],
+        "registration": "https://reg.ntd.com/en/?for=violin"
+      },
+      "found_via": [
+        {
+          "name": "大同高中 學生競賽活動",
+          "url": "https://www.ttsh.tp.edu.tw/news/%e3%80%8a2027%e6%96%b0%e5%94%90%e4%ba%ba%e5%9c%8b%e9%9a%9b%e5%b0%8f%e6%8f%90%e7%90%b4%e5%a4%a7%e8%b3%bd%e3%80%8b/"
+        }
+      ],
+      "verification": {
+        "last_verified": "2026-12-31",
+        "method": "dual",
+        "unread": [
+          "Competition 頁（Schedule、Rules and Regulations）",
+          "Repertoire 頁",
+          "線上報名表"
+        ],
+        "note": null,
+        "readers": [
+          "claude-opus-5-6",
+          "claude-opus-5-6"
+        ]
+      },
+      "first_seen": "2026-12-31",
+      "updated": "2026-12-31",
+      "level": "verified",
+      "url": "https://yuanaruru.com/tw-hs-contests/contests/2027-ntd-violin/",
+      "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2027-ntd-violin.md"
     },
     {
       "schema": 1,
@@ -132112,7 +132837,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [
           "當年度報名簡章",
@@ -132368,7 +133093,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [
           "授權書",
@@ -132594,7 +133319,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [
           "數位課程研發基地網頁（挑戰相關資料）",
@@ -132939,7 +133664,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [],
         "note": null,
@@ -133437,7 +134162,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [
           "新北教技字第1152498061號（決賽日期調整）",
@@ -133695,7 +134420,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [
           "行動Go_AI組報名表成果報告書.odt",
@@ -133928,7 +134653,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [
           "活動官網「比賽說明」頁（2027創新廣告金句組）"
@@ -134251,7 +134976,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [
           "章程中文版",
@@ -134554,7 +135279,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [],
         "note": null,
@@ -134714,7 +135439,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [
           "競賽簡章（本則學校公告僅含摘要資訊，未附簡章連結）"
@@ -134955,7 +135680,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [
           "活動海報上的報名 QR code"
@@ -135159,7 +135884,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [
           "報名表、參賽作品資料表、參考作品資料表等表件"
@@ -135179,16 +135904,16 @@
     {
       "schema": 1,
       "id": "2027-real-beat-dance",
-      "title": "無毒世代・舞所不在｜REAL BEAT舞蹈競賽",
+      "title": "無毒世代·舞所不在｜REAL BEAT 舞蹈競賽",
       "edition": "2027",
-      "summary": "國小至大專學生 2 至 9 人組隊，以街舞或流行舞蹈編演反毒主題作品。",
+      "summary": "國小至大專在學學生 2 至 9 人組隊，創作並演出融入反毒精神的街舞或流行舞蹈。",
       "organizers": [
         {
           "name": "社團法人台灣無毒世界協會",
           "role": "主辦"
         },
         {
-          "name": "樹德科技大學 表演藝術系",
+          "name": "樹德科技大學表演藝術系",
           "role": "協辦"
         }
       ],
@@ -135201,7 +135926,6 @@
           "國中",
           "高中",
           "高職",
-          "五專",
           "大專"
         ],
         "division": "mixed",
@@ -135215,24 +135939,28 @@
         "basis": "quote",
         "evidence": [
           {
-            "url": "https://www.nknush.kh.edu.tw/wp-content/uploads/sites/129/2026/11/無毒世代·舞所不在-｜REAL-BEAT-舞蹈競賽-活動簡章-1.pdf",
-            "quote": "參賽資格：現就讀國內公私立國民小學、國民中學、高中職、大專院校之在學學生（含應屆畢業生），不分學制、不分年級，統一為單一組別競賽。"
+            "url": "https://cdn.bountyhunter.co/file-presign/fbc9cae2-e871-4f92-9390-81e574242bad.pdf?dl=%E2%98%85%E7%84%A1%E6%AF%92%E4%B8%96%E4%BB%A3%E8%88%9E%E6%89%80%E4%B8%8D%E5%9C%A8_REAL_BEAT%E6%98%A5%E9%9D%92%E8%88%9E%E8%B9%88%E6%AF%94%E8%B3%BD%E7%B0%A1%E7%AB%A01030.pdf",
+            "quote": "現就讀國內公私立國民小學、國民中學、高中職、大專院校之在學學生（含應屆畢業生），不分學制、不分年級，統一為單一組別競賽。"
           },
           {
-            "url": "https://bhuntr.com/tw/competitions/i8fhq5xk70y8ujbwur",
-            "quote": "全場資格・身分國小、國中、高中、高職、大學、五專、二專、二技、四技"
+            "url": "https://www.nknush.kh.edu.tw/wp-content/uploads/sites/129/2026/11/無毒世代·舞所不在-｜REAL-BEAT-舞蹈競賽-活動簡章-1.pdf",
+            "quote": "現就讀國內公私立國民小學、國民中學、高中職、大專院校之在學學生（含應屆畢業生），不分學制、不分年級，統一為單一組別競賽。"
+          },
+          {
+            "url": "https://cdn.bountyhunter.co/file-presign/fbc9cae2-e871-4f92-9390-81e574242bad.pdf?dl=%E2%98%85%E7%84%A1%E6%AF%92%E4%B8%96%E4%BB%A3%E8%88%9E%E6%89%80%E4%B8%8D%E5%9C%A8_REAL_BEAT%E6%98%A5%E9%9D%92%E8%88%9E%E8%B9%88%E6%AF%94%E8%B3%BD%E7%B0%A1%E7%AB%A01030.pdf",
+            "quote": "每隊人數 2 至 9 人；可跨校、跨年級組隊，每人限報名一隊，不得重複報名。"
           },
           {
             "url": "https://www.nknush.kh.edu.tw/wp-content/uploads/sites/129/2026/11/無毒世代·舞所不在-｜REAL-BEAT-舞蹈競賽-活動簡章-1.pdf",
             "quote": "每隊人數 2 至 9 人；可跨校、跨年級組隊，每人限報名一隊，不得重複報名。"
           },
           {
-            "url": "https://www.nknush.kh.edu.tw/wp-content/uploads/sites/129/2026/11/無毒世代·舞所不在-｜REAL-BEAT-舞蹈競賽-活動簡章-1.pdf",
+            "url": "https://cdn.bountyhunter.co/file-presign/fbc9cae2-e871-4f92-9390-81e574242bad.pdf?dl=%E2%98%85%E7%84%A1%E6%AF%92%E4%B8%96%E4%BB%A3%E8%88%9E%E6%89%80%E4%B8%8D%E5%9C%A8_REAL_BEAT%E6%98%A5%E9%9D%92%E8%88%9E%E8%B9%88%E6%AF%94%E8%B3%BD%E7%B0%A1%E7%AB%A01030.pdf",
             "quote": "隊名限 15 字以內；指導老師或教練為選填。"
           },
           {
             "url": "https://www.nknush.kh.edu.tw/wp-content/uploads/sites/129/2026/11/無毒世代·舞所不在-｜REAL-BEAT-舞蹈競賽-活動簡章-1.pdf",
-            "quote": "或掃描下方QR code填寫資料完成報名。"
+            "quote": "隊名限 15 字以內；指導老師或教練為選填。"
           }
         ]
       },
@@ -135241,17 +135969,21 @@
           "kind": "registration_deadline",
           "label": "報名截止",
           "date": "2027-01-17",
-          "time": "23:59",
+          "time": null,
           "original": "116 年01 月17 日",
           "basis": "quote",
           "evidence": [
+            {
+              "url": "https://cdn.bountyhunter.co/file-presign/fbc9cae2-e871-4f92-9390-81e574242bad.pdf?dl=%E2%98%85%E7%84%A1%E6%AF%92%E4%B8%96%E4%BB%A3%E8%88%9E%E6%89%80%E4%B8%8D%E5%9C%A8_REAL_BEAT%E6%98%A5%E9%9D%92%E8%88%9E%E8%B9%88%E6%AF%94%E8%B3%BD%E7%B0%A1%E7%AB%A01030.pdf",
+              "quote": "活動公告日起至【116 年01 月17 日】止（逾期恕不受理）"
+            },
             {
               "url": "https://www.nknush.kh.edu.tw/wp-content/uploads/sites/129/2026/11/無毒世代·舞所不在-｜REAL-BEAT-舞蹈競賽-活動簡章-1.pdf",
               "quote": "活動公告日起至【116 年01 月17 日】止（逾期恕不受理）"
             },
             {
-              "url": "https://bhuntr.com/tw/competitions/i8fhq5xk70y8ujbwur",
-              "quote": "2027-01-17 23:59:00 UTC+08:00"
+              "url": "https://www.nknush.kh.edu.tw/wp-content/uploads/sites/129/2026/11/高市無毒世代·舞所不在-｜REAL-BEAT-舞蹈競賽活動來文-1.pdf",
+              "quote": "報名及初審影片上傳期限至116年1月17日止"
             }
           ]
         },
@@ -135259,17 +135991,21 @@
           "kind": "submission_deadline",
           "label": "初審影片上傳截止",
           "date": "2027-01-17",
-          "time": "23:59",
+          "time": null,
           "original": "116 年01 月17 日",
           "basis": "quote",
           "evidence": [
+            {
+              "url": "https://cdn.bountyhunter.co/file-presign/fbc9cae2-e871-4f92-9390-81e574242bad.pdf?dl=%E2%98%85%E7%84%A1%E6%AF%92%E4%B8%96%E4%BB%A3%E8%88%9E%E6%89%80%E4%B8%8D%E5%9C%A8_REAL_BEAT%E6%98%A5%E9%9D%92%E8%88%9E%E8%B9%88%E6%AF%94%E8%B3%BD%E7%B0%A1%E7%AB%A01030.pdf",
+              "quote": "活動公告日起至【116 年01 月17 日】止（逾期恕不受理）"
+            },
             {
               "url": "https://www.nknush.kh.edu.tw/wp-content/uploads/sites/129/2026/11/無毒世代·舞所不在-｜REAL-BEAT-舞蹈競賽-活動簡章-1.pdf",
               "quote": "活動公告日起至【116 年01 月17 日】止（逾期恕不受理）"
             },
             {
-              "url": "https://bhuntr.com/tw/competitions/i8fhq5xk70y8ujbwur",
-              "quote": "2027-01-17 23:59:00 UTC+08:00"
+              "url": "https://www.nknush.kh.edu.tw/wp-content/uploads/sites/129/2026/11/高市無毒世代·舞所不在-｜REAL-BEAT-舞蹈競賽活動來文-1.pdf",
+              "quote": "報名及初審影片上傳期限至116年1月17日止"
             }
           ]
         },
@@ -135282,6 +136018,10 @@
           "basis": "quote",
           "evidence": [
             {
+              "url": "https://cdn.bountyhunter.co/file-presign/fbc9cae2-e871-4f92-9390-81e574242bad.pdf?dl=%E2%98%85%E7%84%A1%E6%AF%92%E4%B8%96%E4%BB%A3%E8%88%9E%E6%89%80%E4%B8%8D%E5%9C%A8_REAL_BEAT%E6%98%A5%E9%9D%92%E8%88%9E%E8%B9%88%E6%AF%94%E8%B3%BD%E7%B0%A1%E7%AB%A01030.pdf",
+              "quote": "【116 年02 月01 日】於主辦單位官方粉絲專頁公告晉級 20 隊"
+            },
+            {
               "url": "https://www.nknush.kh.edu.tw/wp-content/uploads/sites/129/2026/11/無毒世代·舞所不在-｜REAL-BEAT-舞蹈競賽-活動簡章-1.pdf",
               "quote": "【116 年02 月01 日】於主辦單位官方粉絲專頁公告晉級 20 隊"
             }
@@ -135289,12 +136029,16 @@
         },
         {
           "kind": "final_event",
-          "label": "現場決賽（晉級隊伍須於 14:00 市集開幕前完成報到與彩排）",
+          "label": "現場決賽舞蹈競賽（參賽隊伍需於 14:00 開幕前完成報到與彩排）",
           "date": "2027-02-27",
           "time": "16:00",
-          "original": "116 年02 月27 日（星期六）",
+          "original": "116 年02 月27 日（星期六）16:00–18:00",
           "basis": "quote",
           "evidence": [
+            {
+              "url": "https://cdn.bountyhunter.co/file-presign/fbc9cae2-e871-4f92-9390-81e574242bad.pdf?dl=%E2%98%85%E7%84%A1%E6%AF%92%E4%B8%96%E4%BB%A3%E8%88%9E%E6%89%80%E4%B8%8D%E5%9C%A8_REAL_BEAT%E6%98%A5%E9%9D%92%E8%88%9E%E8%B9%88%E6%AF%94%E8%B3%BD%E7%B0%A1%E7%AB%A01030.pdf",
+              "quote": "【116 年02 月27 日（星期六）】14:00 市集活動開幕典禮 16:00–18:00 舞蹈競賽 、18:30 頒獎（參賽隊伍需於開幕前完成報到與彩排）"
+            },
             {
               "url": "https://www.nknush.kh.edu.tw/wp-content/uploads/sites/129/2026/11/無毒世代·舞所不在-｜REAL-BEAT-舞蹈競賽-活動簡章-1.pdf",
               "quote": "【116 年02 月27 日（星期六）】14:00 市集活動開幕典禮 16:00–18:00 舞蹈競賽 、18:30 頒獎（參賽隊伍需於開幕前完成報到與彩排）"
@@ -135306,9 +136050,13 @@
           "label": "頒獎",
           "date": "2027-02-27",
           "time": "18:30",
-          "original": "116 年02 月27 日（星期六）",
+          "original": "116 年02 月27 日（星期六）18:30",
           "basis": "quote",
           "evidence": [
+            {
+              "url": "https://cdn.bountyhunter.co/file-presign/fbc9cae2-e871-4f92-9390-81e574242bad.pdf?dl=%E2%98%85%E7%84%A1%E6%AF%92%E4%B8%96%E4%BB%A3%E8%88%9E%E6%89%80%E4%B8%8D%E5%9C%A8_REAL_BEAT%E6%98%A5%E9%9D%92%E8%88%9E%E8%B9%88%E6%AF%94%E8%B3%BD%E7%B0%A1%E7%AB%A01030.pdf",
+              "quote": "【116 年02 月27 日（星期六）】14:00 市集活動開幕典禮 16:00–18:00 舞蹈競賽 、18:30 頒獎（參賽隊伍需於開幕前完成報到與彩排）"
+            },
             {
               "url": "https://www.nknush.kh.edu.tw/wp-content/uploads/sites/129/2026/11/無毒世代·舞所不在-｜REAL-BEAT-舞蹈競賽-活動簡章-1.pdf",
               "quote": "【116 年02 月27 日（星期六）】14:00 市集活動開幕典禮 16:00–18:00 舞蹈競賽 、18:30 頒獎（參賽隊伍需於開幕前完成報到與彩排）"
@@ -135318,70 +136066,106 @@
       ],
       "deliverables": [
         {
-          "stage": "報名",
-          "what": "線上報名表；未滿 18 歲者另繳家長（法定代理人）同意書",
-          "how": "online"
-        },
-        {
           "stage": "初審",
-          "what": "60～90 秒舞蹈影片：橫式、1080p 以上，固定機位一鏡到底、全員全身入鏡，不得剪接、特效或濾鏡，至少出現一次反毒口號",
+          "what": "舞蹈影片：橫式、1080p 以上，固定機位一鏡到底、全員全身入鏡，不得剪接、特效或濾鏡，至少出現一次反毒口號；連同相關表格寄至報名成功通知信所載信箱",
           "how": "online"
         },
         {
           "stage": "決賽前（晉級隊伍）",
-          "what": "比賽音樂 MP3 音檔與曲目資料",
+          "what": "比賽音樂 MP3 音檔，寄至大會信箱",
           "how": "online"
         },
         {
           "stage": "決賽（晉級隊伍）",
-          "what": "3 至 4 分鐘圓形舞台舞蹈演出，自備存有比賽曲目的 USB，並攜帶學生證正本等在學證明",
+          "what": "在圓形舞台演出 3 至 4 分鐘",
           "how": "onsite"
         }
       ],
       "attendance": {
         "value": "finalists",
-        "where": "漢神巨蛋購物廣場圓形舞台（高雄市左營區）",
+        "where": "漢神巨蛋購物廣場圓形舞台（高雄市左營區博愛二路777 號）",
         "basis": "quote",
         "evidence": [
           {
-            "url": "https://www.nknush.kh.edu.tw/wp-content/uploads/sites/129/2026/11/無毒世代·舞所不在-｜REAL-BEAT-舞蹈競賽-活動簡章-1.pdf",
-            "quote": "評分標準進行評選，依總分高低排序，取前20 隊晉級決賽"
-          },
-          {
-            "url": "https://www.nknush.kh.edu.tw/wp-content/uploads/sites/129/2026/11/無毒世代·舞所不在-｜REAL-BEAT-舞蹈競賽-活動簡章-1.pdf",
-            "quote": "報到檢錄：於賽程表指定時間報到，逾時視同棄權"
+            "url": "https://cdn.bountyhunter.co/file-presign/fbc9cae2-e871-4f92-9390-81e574242bad.pdf?dl=%E2%98%85%E7%84%A1%E6%AF%92%E4%B8%96%E4%BB%A3%E8%88%9E%E6%89%80%E4%B8%8D%E5%9C%A8_REAL_BEAT%E6%98%A5%E9%9D%92%E8%88%9E%E8%B9%88%E6%AF%94%E8%B3%BD%E7%B0%A1%E7%AB%A01030.pdf",
+            "quote": "漢神巨蛋購物廣場圓形舞台"
           },
           {
             "url": "https://www.nknush.kh.edu.tw/wp-content/uploads/sites/129/2026/11/無毒世代·舞所不在-｜REAL-BEAT-舞蹈競賽-活動簡章-1.pdf",
             "quote": "漢神巨蛋購物廣場圓形舞台"
           },
           {
+            "url": "https://cdn.bountyhunter.co/file-presign/fbc9cae2-e871-4f92-9390-81e574242bad.pdf?dl=%E2%98%85%E7%84%A1%E6%AF%92%E4%B8%96%E4%BB%A3%E8%88%9E%E6%89%80%E4%B8%8D%E5%9C%A8_REAL_BEAT%E6%98%A5%E9%9D%92%E8%88%9E%E8%B9%88%E6%AF%94%E8%B3%BD%E7%B0%A1%E7%AB%A01030.pdf",
+            "quote": "漢神巨蛋購物廣場（高雄市左營區博愛二路777 號）"
+          },
+          {
             "url": "https://www.nknush.kh.edu.tw/wp-content/uploads/sites/129/2026/11/無毒世代·舞所不在-｜REAL-BEAT-舞蹈競賽-活動簡章-1.pdf",
             "quote": "漢神巨蛋購物廣場（高雄市左營區博愛二路777 號）"
+          },
+          {
+            "url": "https://cdn.bountyhunter.co/file-presign/fbc9cae2-e871-4f92-9390-81e574242bad.pdf?dl=%E2%98%85%E7%84%A1%E6%AF%92%E4%B8%96%E4%BB%A3%E8%88%9E%E6%89%80%E4%B8%8D%E5%9C%A8_REAL_BEAT%E6%98%A5%E9%9D%92%E8%88%9E%E8%B9%88%E6%AF%94%E8%B3%BD%E7%B0%A1%E7%AB%A01030.pdf",
+            "quote": "【116 年02 月27 日（星期六）】14:00 市集活動開幕典禮 16:00–18:00 舞蹈競賽 、18:30 頒獎（參賽隊伍需於開幕前完成報到與彩排）"
+          },
+          {
+            "url": "https://www.nknush.kh.edu.tw/wp-content/uploads/sites/129/2026/11/無毒世代·舞所不在-｜REAL-BEAT-舞蹈競賽-活動簡章-1.pdf",
+            "quote": "【116 年02 月27 日（星期六）】14:00 市集活動開幕典禮 16:00–18:00 舞蹈競賽 、18:30 頒獎（參賽隊伍需於開幕前完成報到與彩排）"
           }
         ]
       },
       "fee": {
-        "value": "unknown",
-        "amount": "每隊保證金 100 元；決賽當日可憑報名編號領取面額 100 元的市集園遊券（未晉級隊伍亦可），不退現金",
-        "basis": "unread",
-        "evidence": []
-      },
-      "prizes": {
-        "text": "冠軍 1 隊 10,000 元、亞軍 1 隊 8,000 元、季軍 1 隊 6,000 元、佳作 3 隊各 2,000 元，總獎金 30,000 元，獲獎隊伍另頒團體獎狀。決賽實際到場隊數不足 12 隊時，獎項名額及獎金由主辦單位公告調整。",
+        "value": "required",
+        "amount": "每隊保證金 100 元，報名截止後不退費；完成報名及繳費的隊伍可於決賽當日領取面額 100 元的市集園遊券",
         "basis": "quote",
         "evidence": [
           {
+            "url": "https://cdn.bountyhunter.co/file-presign/fbc9cae2-e871-4f92-9390-81e574242bad.pdf?dl=%E2%98%85%E7%84%A1%E6%AF%92%E4%B8%96%E4%BB%A3%E8%88%9E%E6%89%80%E4%B8%8D%E5%9C%A8_REAL_BEAT%E6%98%A5%E9%9D%92%E8%88%9E%E8%B9%88%E6%AF%94%E8%B3%BD%E7%B0%A1%E7%AB%A01030.pdf",
+            "quote": "保證金：每隊新臺幣 100 元整。"
+          },
+          {
+            "url": "https://www.nknush.kh.edu.tw/wp-content/uploads/sites/129/2026/11/無毒世代·舞所不在-｜REAL-BEAT-舞蹈競賽-活動簡章-1.pdf",
+            "quote": "保證金：每隊新臺幣 100 元整。"
+          },
+          {
+            "url": "https://cdn.bountyhunter.co/file-presign/fbc9cae2-e871-4f92-9390-81e574242bad.pdf?dl=%E2%98%85%E7%84%A1%E6%AF%92%E4%B8%96%E4%BB%A3%E8%88%9E%E6%89%80%E4%B8%8D%E5%9C%A8_REAL_BEAT%E6%98%A5%E9%9D%92%E8%88%9E%E8%B9%88%E6%AF%94%E8%B3%BD%E7%B0%A1%E7%AB%A01030.pdf",
+            "quote": "完成報名及繳費之隊伍，可憑報名編號於決賽當日至服務台領取面額 100 元之市集園遊券"
+          },
+          {
+            "url": "https://www.nknush.kh.edu.tw/wp-content/uploads/sites/129/2026/11/無毒世代·舞所不在-｜REAL-BEAT-舞蹈競賽-活動簡章-1.pdf",
+            "quote": "完成報名及繳費之隊伍，可憑報名編號於決賽當日至服務台領取面額 100 元之市集園遊券"
+          },
+          {
+            "url": "https://cdn.bountyhunter.co/file-presign/fbc9cae2-e871-4f92-9390-81e574242bad.pdf?dl=%E2%98%85%E7%84%A1%E6%AF%92%E4%B8%96%E4%BB%A3%E8%88%9E%E6%89%80%E4%B8%8D%E5%9C%A8_REAL_BEAT%E6%98%A5%E9%9D%92%E8%88%9E%E8%B9%88%E6%AF%94%E8%B3%BD%E7%B0%A1%E7%AB%A01030.pdf",
+            "quote": "保證金於報名截止後不因任何原因退費（已折抵為園遊券）。"
+          },
+          {
+            "url": "https://www.nknush.kh.edu.tw/wp-content/uploads/sites/129/2026/11/無毒世代·舞所不在-｜REAL-BEAT-舞蹈競賽-活動簡章-1.pdf",
+            "quote": "保證金於報名截止後不因任何原因退費（已折抵為園遊券）。"
+          }
+        ]
+      },
+      "prizes": {
+        "text": "冠軍 1 隊 10,000 元、亞軍 1 隊 8,000 元、季軍 1 隊 6,000 元、佳作 3 隊各 2,000 元，獎勵內容為獎金及團體獎狀；總獎金 30,000 元。決賽實際到場不足 12 隊時，獎項名額及獎金由主辦單位公告調整。",
+        "basis": "quote",
+        "evidence": [
+          {
+            "url": "https://cdn.bountyhunter.co/file-presign/fbc9cae2-e871-4f92-9390-81e574242bad.pdf?dl=%E2%98%85%E7%84%A1%E6%AF%92%E4%B8%96%E4%BB%A3%E8%88%9E%E6%89%80%E4%B8%8D%E5%9C%A8_REAL_BEAT%E6%98%A5%E9%9D%92%E8%88%9E%E8%B9%88%E6%AF%94%E8%B3%BD%E7%B0%A1%E7%AB%A01030.pdf",
+            "quote": "冠軍 1 隊 新臺幣 10,000 元 獎金、團體獎狀 亞軍 1 隊 新臺幣 8,000 元 季軍 1 隊 新臺幣 6,000 元 佳作 3 隊 新臺幣 2,000 元"
+          },
+          {
             "url": "https://www.nknush.kh.edu.tw/wp-content/uploads/sites/129/2026/11/無毒世代·舞所不在-｜REAL-BEAT-舞蹈競賽-活動簡章-1.pdf",
             "quote": "冠軍 1 隊 新臺幣 10,000 元 獎金、團體獎狀 亞軍 1 隊 新臺幣 8,000 元 季軍 1 隊 新臺幣 6,000 元 佳作 3 隊 新臺幣 2,000 元"
+          },
+          {
+            "url": "https://cdn.bountyhunter.co/file-presign/fbc9cae2-e871-4f92-9390-81e574242bad.pdf?dl=%E2%98%85%E7%84%A1%E6%AF%92%E4%B8%96%E4%BB%A3%E8%88%9E%E6%89%80%E4%B8%8D%E5%9C%A8_REAL_BEAT%E6%98%A5%E9%9D%92%E8%88%9E%E8%B9%88%E6%AF%94%E8%B3%BD%E7%B0%A1%E7%AB%A01030.pdf",
+            "quote": "共計 6 隊獲獎，總獎金新臺幣 30,000 元，由主辦單位支付。"
           },
           {
             "url": "https://www.nknush.kh.edu.tw/wp-content/uploads/sites/129/2026/11/無毒世代·舞所不在-｜REAL-BEAT-舞蹈競賽-活動簡章-1.pdf",
             "quote": "共計 6 隊獲獎，總獎金新臺幣 30,000 元，由主辦單位支付。"
           },
           {
-            "url": "https://bhuntr.com/tw/competitions/i8fhq5xk70y8ujbwur",
-            "quote": "總獎金新臺幣30,000元，冠軍獎金10,000元，獲獎隊伍另頒團體獎狀。"
+            "url": "https://cdn.bountyhunter.co/file-presign/fbc9cae2-e871-4f92-9390-81e574242bad.pdf?dl=%E2%98%85%E7%84%A1%E6%AF%92%E4%B8%96%E4%BB%A3%E8%88%9E%E6%89%80%E4%B8%8D%E5%9C%A8_REAL_BEAT%E6%98%A5%E9%9D%92%E8%88%9E%E8%B9%88%E6%AF%94%E8%B3%BD%E7%B0%A1%E7%AB%A01030.pdf",
+            "quote": "決賽實際到場隊數不足 12 隊時，獎項名額及獎金由主辦單位公告調整。"
           },
           {
             "url": "https://www.nknush.kh.edu.tw/wp-content/uploads/sites/129/2026/11/無毒世代·舞所不在-｜REAL-BEAT-舞蹈競賽-活動簡章-1.pdf",
@@ -135400,24 +136184,28 @@
         ]
       },
       "links": {
-        "official": "https://bhuntr.com/tw/competitions/i8fhq5xk70y8ujbwur",
+        "official": null,
         "rules": [
           {
-            "title": "活動簡章",
+            "title": "活動簡章（高師大附中公告附件）",
             "url": "https://www.nknush.kh.edu.tw/wp-content/uploads/sites/129/2026/11/無毒世代·舞所不在-｜REAL-BEAT-舞蹈競賽-活動簡章-1.pdf"
           },
           {
-            "title": "活動簡章（檔名標示 1030 的版本）",
+            "title": "活動簡章（bountyhunter.co）",
             "url": "https://cdn.bountyhunter.co/file-presign/fbc9cae2-e871-4f92-9390-81e574242bad.pdf?dl=%E2%98%85%E7%84%A1%E6%AF%92%E4%B8%96%E4%BB%A3%E8%88%9E%E6%89%80%E4%B8%8D%E5%9C%A8_REAL_BEAT%E6%98%A5%E9%9D%92%E8%88%9E%E8%B9%88%E6%AF%94%E8%B3%BD%E7%B0%A1%E7%AB%A01030.pdf"
           },
           {
-            "title": "個人資料同意書、參賽資料確認表與授權同意書",
+            "title": "個資同意書、參賽資料確認表與授權同意書",
             "url": "https://cdn.bountyhunter.co/file-presign/f88fb3da-bdd7-4d49-8d65-59e74e693d03.pdf?dl=2027%E8%88%9E%E8%B9%88%E7%AB%B6%E8%B3%BD_%E5%A0%B1%E5%90%8D%E9%A0%88%E7%9F%A5%E8%88%87%E6%8E%88%E6%AC%8A%E8%B3%87%E6%96%99.pdf"
           }
         ],
         "registration": "https://forms.gle/yZAR7an1XTEw3CsZA"
       },
       "found_via": [
+        {
+          "name": "cdn.bountyhunter.co",
+          "url": "https://cdn.bountyhunter.co/file-presign/fbc9cae2-e871-4f92-9390-81e574242bad.pdf?dl=%E2%98%85%E7%84%A1%E6%AF%92%E4%B8%96%E4%BB%A3%E8%88%9E%E6%89%80%E4%B8%8D%E5%9C%A8_REAL_BEAT%E6%98%A5%E9%9D%92%E8%88%9E%E8%B9%88%E6%AF%94%E8%B3%BD%E7%B0%A1%E7%AB%A01030.pdf"
+        },
         {
           "name": "cdn.bountyhunter.co",
           "url": "https://cdn.bountyhunter.co/file-presign/f88fb3da-bdd7-4d49-8d65-59e74e693d03.pdf?dl=2027%E8%88%9E%E8%B9%88%E7%AB%B6%E8%B3%BD_%E5%A0%B1%E5%90%8D%E9%A0%88%E7%9F%A5%E8%88%87%E6%8E%88%E6%AC%8A%E8%B3%87%E6%96%99.pdf"
@@ -135435,23 +136223,23 @@
           "url": "https://bhuntr.com/tw/competitions/i8fhq5xk70y8ujbwur"
         }
       ],
-      "conflict": "初審影片長度，高師大附中公告所附的活動簡章為 60～90 秒，檔名標示 1030 的活動簡章與獎金獵人活動頁為 3 至 4 分鐘。現場決賽日期，兩份活動簡章與主辦單位來文為 2027 年 2 月 27 日，獎金獵人活動頁的「活動時程」為 2 月 1 日，同頁「活動簡介」為 2 月 27 日；兩份活動簡章與獎金獵人活動頁的報名表單網址也不同。",
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [
+          "Google 線上報名表",
           "家長（法定代理人）同意書",
-          "獎金獵人活動頁連結的 Google 雲端硬碟完整簡章",
-          "報名成功通知信所附相關表格"
+          "報名成功通知信及其相關表格"
         ],
-        "note": "兩次讀取不一致，未列出：費用：deposit 對 required",
+        "note": null,
         "readers": [
           "claude-opus-5-6",
           "claude-opus-5-6"
         ]
       },
       "first_seen": "2026-11-24",
-      "updated": "2026-12-23",
+      "updated": "2026-12-31",
+      "conflict": "初審影片長度，bountyhunter.co 提供的活動簡章寫 3 至 4 分鐘，高師大附中公告所附的活動簡章寫 60~90 秒。備取隊伍，前者寫另取 2 隊，後者寫其餘符合資格的隊伍依成績排序列為備取。",
       "level": "verified",
       "url": "https://yuanaruru.com/tw-hs-contests/contests/2027-real-beat-dance/",
       "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2027-real-beat-dance.md"
@@ -135715,7 +136503,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [
           "公益早鳥活動專頁",
@@ -136241,7 +137029,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [],
         "note": null,
@@ -136494,7 +137282,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [],
         "note": null,
@@ -136916,7 +137704,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [
           "中學生網站常見問題／如何投稿"
@@ -137127,7 +137915,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [],
         "note": null,
@@ -137489,7 +138277,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [
           "競賽組初賽、決賽說明頁",
@@ -137789,7 +138577,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [
           "宣傳海報（海報.jpg）",
@@ -138046,7 +138834,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [
           "應用日語系網頁「看圖說故事比賽」的「第一階段報名」頁面"
@@ -138336,7 +139124,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [
           "2027 世界機關王大賽 世界賽暨臺灣賽簡章"
@@ -138623,7 +139411,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [
           "附件五：漢寶德教授墨寶掃描檔"
@@ -138983,7 +139771,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [],
         "note": null,
@@ -139224,7 +140012,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [
           "線上報名表"
@@ -139911,7 +140699,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [],
         "note": null,
@@ -140179,7 +140967,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [],
         "note": "兩次讀取不一致，未列出：AI 規定：restricted 對 allowed",
@@ -140422,7 +141210,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [
           "決賽報名表"
@@ -140629,7 +141417,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [],
         "note": null,
@@ -140950,7 +141738,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [
           "海報所列「GIS競賽簡章」（僅有 QR code）"
@@ -141300,7 +142088,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "disputed",
         "unread": [],
         "note": "兩次讀取的關鍵事實不一致：參賽對象：['高中', '高職'] 對 ['高中']",
@@ -141515,7 +142303,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [
           "2027 年各競賽項目的詳細規則"
@@ -141820,7 +142608,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [],
         "note": null,
@@ -142108,7 +142896,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [
           "權利通知書"
@@ -142358,7 +143146,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "disputed",
         "unread": [
           "紙本報名表（dreamcar2027-registration-form.pdf）"
@@ -142654,7 +143442,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [
           "2027 酷酷比活動海報"
@@ -142870,7 +143658,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [],
         "note": "兩次讀取不一致，未列出：AI 規定：not_mentioned 對 banned",
@@ -143151,7 +143939,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [],
         "note": null,
@@ -143386,7 +144174,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [
           "獎狀及參賽證書樣式圖"
@@ -143616,7 +144404,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [
           "2027台積電短篇小說新人賞報名表.pdf",
@@ -143790,7 +144578,7 @@
       "id": "2027-tyc-science-fair",
       "title": "桃園市第67屆中小學科學展覽會",
       "edition": "第 67 屆",
-      "summary": "桃園市國小四年級至高中職、五專前三年學生，個人或組隊完成數理、工程等科學研究，提交研究作品參展。",
+      "summary": "桃園市國小四年級以上至高中職、五專前三年學生，就數學、自然科學、工程或社會科學做研究，以作品說明書與海報參展。",
       "organizers": [
         {
           "name": "桃園市政府教育局",
@@ -143834,15 +144622,7 @@
           },
           {
             "url": "https://www.sssh.tyc.edu.tw/view-doc/8/桃市第67屆中小學科展-實施計畫.pdf",
-            "quote": "國民小學四、五、六年級且未滿十五歲之學生"
-          },
-          {
-            "url": "https://www.sssh.tyc.edu.tw/view-doc/8/桃市第67屆中小學科展-實施計畫.pdf",
-            "quote": "國民中學且未滿十八歲之學生"
-          },
-          {
-            "url": "https://www.sssh.tyc.edu.tw/view-doc/8/桃市第67屆中小學科展-實施計畫.pdf",
-            "quote": "每件作品參展者國小組不得超過6 名、國中組不得超過3 名、高中組不得超過3 名。"
+            "quote": "國小組不得超過6 名、國中組不得超過3 名、高中組不得超過3 名。"
           },
           {
             "url": "https://www.sssh.tyc.edu.tw/view-doc/8/桃市第67屆中小學科展-實施計畫.pdf",
@@ -143850,14 +144630,14 @@
           },
           {
             "url": "https://www.sssh.tyc.edu.tw/view-doc/8/桃市第67屆中小學科展-實施計畫.pdf",
-            "quote": "參展作品之指導教師至少一位為第一作者同校教師或實驗教育教學者擔任。"
+            "quote": "參展作品之指導教師應以1 至2 名為限"
           }
         ]
       },
       "dates": [
         {
           "kind": "other",
-          "label": "研究對象涉及人類之作品由學校函報檢核截止",
+          "label": "研究對象涉及人類的作品，學校函報教育局檢核截止",
           "date": "2026-09-18",
           "time": null,
           "original": "115 年9 月18 日前",
@@ -143871,7 +144651,7 @@
         },
         {
           "kind": "registration_deadline",
-          "label": "國小組、國中組初賽線上報名及表件上傳截止",
+          "label": "國小組、國中組初賽線上報名及上傳資料截止",
           "date": "2027-02-26",
           "time": null,
           "original": "116 年2 月26 日(星期五)",
@@ -143879,13 +144659,13 @@
           "evidence": [
             {
               "url": "https://www.sssh.tyc.edu.tw/view-doc/8/桃市第67屆中小學科展-實施計畫.pdf",
-              "quote": "時間：116 年2 月11 日(星期四)至116 年2 月26 日(星期五)。"
+              "quote": "時間：116 年2 月11 日(星期四)至116 年2 月26 日(星期五)。逾時系統關閉，不再受理收件。"
             }
           ]
         },
         {
           "kind": "other",
-          "label": "國小組、國中組初賽報名補件截止",
+          "label": "國小組、國中組初賽補件截止",
           "date": "2027-03-04",
           "time": "17:00",
           "original": "116 年3 月4 日(星期四)下午5時前",
@@ -143893,13 +144673,13 @@
           "evidence": [
             {
               "url": "https://www.sssh.tyc.edu.tw/view-doc/8/桃市第67屆中小學科展-實施計畫.pdf",
-              "quote": "經檢核須補件之作品，需於116 年3 月4 日(星期四)下午5時前完成補件"
+              "quote": "需於116 年3 月4 日(星期四)下午5時前完成補件，逾期未完成補件者，視同未完成報名。"
             }
           ]
         },
         {
           "kind": "registration_deadline",
-          "label": "高中組決賽線上報名截止（校內科展須於此日前辦畢）",
+          "label": "高中組決賽線上報名截止（校內科展須在此日前辦畢）",
           "date": "2027-03-11",
           "time": null,
           "original": "116 年3 月11 日(星期四)前",
@@ -143931,7 +144711,7 @@
         },
         {
           "kind": "other",
-          "label": "國小組、國中組入選決賽作品之送展清冊線上填報截止",
+          "label": "國小組、國中組入選決賽作品的送展清冊填報截止",
           "date": "2027-03-23",
           "time": null,
           "original": "3 月23 日(星期二)",
@@ -143958,20 +144738,16 @@
           ]
         },
         {
-          "kind": "registration_deadline",
-          "label": "無學籍之高級中等教育階段實驗教育學生及外國僑民學校學生紙本報名送件截止",
+          "kind": "submission_deadline",
+          "label": "無學籍的高中階段非學校型態實驗教育學生及外國僑民學校學生紙本報名送件截止",
           "date": "2027-03-25",
           "time": "16:00",
-          "original": "116 年3 月25 日(星期四)下午4 時",
+          "original": "116 年3 月25 日(星期四)下午4 時截止",
           "basis": "quote",
           "evidence": [
             {
               "url": "https://www.sssh.tyc.edu.tw/view-doc/8/桃市第67屆中小學科展-實施計畫.pdf",
               "quote": "送件截止日期：116 年3 月25 日(星期四)下午4 時截止。"
-            },
-            {
-              "url": "https://www.sssh.tyc.edu.tw/view-doc/8/桃市第67屆中小學科展-實施計畫.pdf",
-              "quote": "高級中等教育階段非學校型態實驗教育學生無學籍者及外國僑民學校學生"
             }
           ]
         },
@@ -143991,7 +144767,7 @@
         },
         {
           "kind": "other",
-          "label": "決賽作品說明板領取（亦可於佈展當日到場領取）",
+          "label": "決賽作品說明板領取",
           "date": "2027-04-02",
           "time": null,
           "original": "116 年4 月2 日(星期五)",
@@ -144005,7 +144781,7 @@
         },
         {
           "kind": "other",
-          "label": "決賽海報張貼與佈展（08:30 至 16:00）",
+          "label": "決賽海報張貼與佈展",
           "date": "2027-04-14",
           "time": "08:30",
           "original": "116 年4 月14 日(星期三) 08:30～16:00",
@@ -144033,7 +144809,7 @@
         },
         {
           "kind": "other",
-          "label": "決賽作品領回（08:30 至 16:00）",
+          "label": "決賽作品領回",
           "date": "2027-04-21",
           "time": "08:30",
           "original": "116 年4 月21 日(星期三) 08：30~16：00",
@@ -144063,38 +144839,28 @@
       "deliverables": [
         {
           "stage": "研究開始前",
-          "what": "科展作品提報表，完成安全規則自我檢核後由學校留存",
+          "what": "科展作品提報表（含安全規則自我檢核），由學校留存備查",
           "how": "unknown"
         },
         {
-          "stage": "初賽報名（國小組、國中組）",
-          "what": "作品說明書（Word 與 PDF 檔，內文 30 頁內、10 MB 內）、300 字內摘要、作品送展表、著作權授權同意書、個人資料使用同意書、安全審查自我檢覈表",
+          "stage": "初賽（國小組、國中組）",
+          "what": "作品說明書、300 字以內摘要、作品送展表、著作權授權與個人資料使用同意書、安全審查自我檢覈表",
           "how": "online"
         },
         {
-          "stage": "決賽報名（高中組，由學校填報）",
-          "what": "作品件數統計表與作品送展清冊",
+          "stage": "決賽報名（各組）",
+          "what": "30 頁以內作品說明書（Word 與 PDF，10 MB 以內）、300 字以內摘要、作品送展表、著作權授權與個人資料使用同意書、安全審查自我檢覈表、安全規則檢核切結書",
           "how": "online"
         },
         {
-          "stage": "決賽表件上傳（各組）",
-          "what": "作品說明書（Word 與 PDF 檔，內文 30 頁內、10 MB 內）、300 字內摘要、作品送展清冊、作品送展表、著作權授權同意書、個人資料使用同意書、安全審查自我檢覈表、安全規則檢核切結書",
-          "how": "online"
-        },
-        {
-          "stage": "決賽佈展",
-          "what": "張貼於承辦學校所提供ㄇ型說明板的平面輸出海報（標題 90×20 公分、左右各 30×120 公分、中間 60×120 公分）",
-          "how": "onsite"
-        },
-        {
-          "stage": "決賽評審",
-          "what": "作者到場說明作品並回答評審提問，攜帶裝訂成冊的研究日誌或實驗觀察原始紀錄本",
+          "stage": "決賽",
+          "what": "張貼於作品說明板的海報、成冊的研究日誌或實驗原始紀錄本，作者到場說明並回答評審提問",
           "how": "onsite"
         }
       ],
       "attendance": {
         "value": "finalists",
-        "where": "桃園市立武陵高級中等學校（高中組在活動中心，國中、國小組在體育館）",
+        "where": "桃園市立武陵高級中等學校：活動中心（高中組）、體育館（國中組、國小組）",
         "basis": "quote",
         "evidence": [
           {
@@ -144122,7 +144888,7 @@
         ]
       },
       "prizes": {
-        "text": "每組每科取第一名、第二名、第三名及佳作若干件，作者各得獎狀；第一名每件另發 6,000 元、第二名 3,500 元、第三名 1,800 元等值禮券。學校團體獎分國小、國中、高級中等學校組，各取積分最高三校頒發獎盃。",
+        "text": "每組每科取第一名、第二名、第三名及佳作若干件，作者各得獎狀一張；每件作品另頒等值禮券：第一名 6,000 元、第二名 3,500 元、第三名 1,800 元。指導教師另有獎狀，前三名每件作品頒 4,000 元、2,500 元、1,200 元等值禮券。學校團體獎分國小、國中、高級中等學校組，各取積分最高的三所頒發獎盃。",
         "basis": "quote",
         "evidence": [
           {
@@ -144147,6 +144913,18 @@
           },
           {
             "url": "https://www.sssh.tyc.edu.tw/view-doc/8/桃市第67屆中小學科展-實施計畫.pdf",
+            "quote": "第一名作品之指導教師分別記功1 次及核發獎狀乙張，每件作品頒發4000 元等值禮券。"
+          },
+          {
+            "url": "https://www.sssh.tyc.edu.tw/view-doc/8/桃市第67屆中小學科展-實施計畫.pdf",
+            "quote": "第二名作品之指導教師分別嘉獎2 次及核發獎狀乙張，每件作品頒發2500 元等值禮券。"
+          },
+          {
+            "url": "https://www.sssh.tyc.edu.tw/view-doc/8/桃市第67屆中小學科展-實施計畫.pdf",
+            "quote": "第三名作品之指導教師分別嘉獎1 次及核發獎狀乙張，每件作品頒發1200 元等值禮券。"
+          },
+          {
+            "url": "https://www.sssh.tyc.edu.tw/view-doc/8/桃市第67屆中小學科展-實施計畫.pdf",
             "quote": "分國小、國中、高級中等學校組，每組取積分最高之學校三所，分列第一、二、三名，頒發獎盃以資獎勵。"
           }
         ]
@@ -144164,7 +144942,7 @@
         "official": "https://science.tyc.edu.tw/",
         "rules": [
           {
-            "title": "桃園市第67屆中小學科學展覽會實施計畫（PDF）",
+            "title": "桃園市第67屆中小學科學展覽會實施計畫",
             "url": "https://www.sssh.tyc.edu.tw/view-doc/8/桃市第67屆中小學科展-實施計畫.pdf"
           }
         ],
@@ -144193,11 +144971,11 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [
-          "中華民國中小學科學展覽會實施要點（含評審項目及標準）",
-          "線上報名及收件系統操作流程說明"
+          "中華民國中小學科學展覽會實施要點",
+          "全國科展補充規定事項"
         ],
         "note": null,
         "readers": [
@@ -144206,7 +144984,7 @@
         ]
       },
       "first_seen": "2026-12-17",
-      "updated": "2026-12-30",
+      "updated": "2026-12-31",
       "level": "verified",
       "url": "https://yuanaruru.com/tw-hs-contests/contests/2027-tyc-science-fair/",
       "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2027-tyc-science-fair.md"
@@ -144453,7 +145231,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [],
         "note": null,
@@ -144718,7 +145496,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [
           "報名簡章（Google Drive 檔案無存取權限）",
@@ -144835,7 +145613,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [],
         "note": null,
@@ -145103,7 +145881,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [
           "UKMT-IMC 團體報名表",
@@ -145243,7 +146021,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [],
         "note": null,
@@ -145541,7 +146319,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [
           "附件一報名表單"
@@ -145754,7 +146532,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [],
         "note": null,
@@ -146428,7 +147206,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [
           "教育部青年發展署青年壯遊體驗學習獎補助要點",
@@ -146666,7 +147444,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [
           "海報.pdf",
@@ -146801,7 +147579,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [
           "115學年度高級中等以下學校金融基礎教育融入教學－金融基礎教育互動遊戲甄選實施計畫（附件 1150008466_1.odt）"
@@ -147181,9 +147959,9 @@
     {
       "schema": 1,
       "id": "2027-yjs-creative-painting",
-      "title": "2027裕珍馨創意繪畫比賽",
+      "title": "2027 裕珍馨創意繪畫比賽",
       "edition": "2027",
-      "summary": "國小學生到 65 歲以上長者分七組，各依畫紙上印製的圖形展開聯想，畫一幅主題不限的作品。",
+      "summary": "參賽者依畫紙上印製的圖形展開聯想，主題不限，每人交一幅繪畫作品。",
       "organizers": [
         {
           "name": "財團法人裕珍馨文化基金會",
@@ -147215,7 +147993,6 @@
           "國中",
           "高中",
           "高職",
-          "五專",
           "大專",
           "社會人士"
         ],
@@ -147226,7 +148003,7 @@
         "nomination": "none",
         "team_min": 1,
         "team_max": 1,
-        "teacher": "none",
+        "teacher": "unknown",
         "basis": "quote",
         "evidence": [
           {
@@ -147242,15 +148019,15 @@
             "quote": "每位參賽者限參加 1 幅作品，且不得共同創作。"
           },
           {
-            "url": "https://bhuntr.com/tw/competitions/unlw3vgk5b7vy0a9wh",
-            "quote": "全場資格・身分國小、國中、高中、高職、大學、五專、二專、二技、四技、碩士（一般生）、碩士（在職生）、博士（一般生）、博士（在職生）、社會人士、銀髮"
+            "url": "https://www.yjs.com.tw/Foundation/Detail/675",
+            "quote": "請完整填寫報名資料，逾期不受理。"
           }
         ]
       },
       "dates": [
         {
           "kind": "other",
-          "label": "營業點開始發放畫稿",
+          "label": "畫稿開始索取",
           "date": "2026-12-24",
           "time": null,
           "original": "2026 年 12 月 24 日起",
@@ -147258,25 +148035,35 @@
           "evidence": [
             {
               "url": "https://www.yjs.com.tw/Foundation/Detail/675",
-              "quote": "門市索取：2026 年 12 月 24 日起可至裕珍馨營業點索取畫稿，數量有限，發完為止。"
+              "quote": "2026 年 12 月 24 日起可至裕珍馨營業點索取畫稿，數量有限，發完為止。"
+            }
+          ]
+        },
+        {
+          "kind": "other",
+          "label": "開始收件",
+          "date": "2027-02-15",
+          "time": null,
+          "original": "2027 年 2 月 15 日",
+          "basis": "quote",
+          "evidence": [
+            {
+              "url": "https://www.yjs.com.tw/Foundation/Detail/675",
+              "quote": "2027 年 2 月 15 日至 3 月 31 日（含）止。"
             }
           ]
         },
         {
           "kind": "submission_deadline",
-          "label": "作品收件截止（郵寄以郵戳為憑，親送以營業點營業時間為準）",
+          "label": "徵件截止（郵寄以郵戳為憑，親送以營業點營業時間為準）",
           "date": "2027-03-31",
           "time": null,
-          "original": "2027 年 2 月 15 日至 3 月 31 日（含）止",
+          "original": "2027 年 3 月 31 日（含）",
           "basis": "quote",
           "evidence": [
             {
               "url": "https://www.yjs.com.tw/Foundation/Detail/675",
-              "quote": "2027 年 2 月 15 日至 3 月 31 日（含）止。參賽作品可親送裕珍馨營業點或郵寄；親送以營業點營業時間為準，郵寄以 2027 年 3 月 31 日（含）郵戳為憑，逾期恕不受理。"
-            },
-            {
-              "url": "https://drive.google.com/file/d/1Exdg3C6znN3hr2zjjkdqe58CkLxziWfE/view",
-              "quote": "一、徵件期間：2027年2月15日至3月31日(含)止。"
+              "quote": "親送以營業點營業時間為準，郵寄以 2027 年 3 月 31 日（含）郵戳為憑，逾期恕不受理。"
             }
           ]
         },
@@ -147291,16 +148078,12 @@
             {
               "url": "https://www.yjs.com.tw/Foundation/Detail/675",
               "quote": "得獎名單將於 2027 年 5 月 3 日 公布於裕珍馨官方網站"
-            },
-            {
-              "url": "https://drive.google.com/file/d/1Exdg3C6znN3hr2zjjkdqe58CkLxziWfE/view",
-              "quote": "得獎名單將於2027年5月3日公布於裕珍馨官方網站"
             }
           ]
         },
         {
           "kind": "other",
-          "label": "得獎作品展覽開始（預計展至 7 月 18 日）",
+          "label": "得獎作品展覽開始（預計，至 7 月 18 日）",
           "date": "2027-06-05",
           "time": null,
           "original": "2027 年 6 月 5 日至 7 月 18 日",
@@ -147330,7 +148113,7 @@
       "deliverables": [
         {
           "stage": "徵件",
-          "what": "用裕珍馨畫稿（八開約 26 × 38 公分，或以 A3 雙面列印）完成的原作 1 幅，並填妥背面的參賽者資料；材料不限，不收立體剪貼與數位作品；郵寄或親送裕珍馨營業點",
+          "what": "八開（約 26 × 38 公分）或 A3 畫稿一幅，背面填妥報名資料，郵寄或親送裕珍馨營業點；材料不限，不收立體剪貼與數位作品",
           "how": "mail"
         }
       ],
@@ -147340,10 +148123,10 @@
         "basis": "absent",
         "evidence": [
           {
-            "url": "https://drive.google.com/file/d/1Exdg3C6znN3hr2zjjkdqe58CkLxziWfE/view"
+            "url": "https://www.yjs.com.tw/Foundation/Detail/675"
           },
           {
-            "url": "https://www.yjs.com.tw/Foundation/Detail/675"
+            "url": "https://drive.google.com/file/d/1Exdg3C6znN3hr2zjjkdqe58CkLxziWfE/view"
           }
         ]
       },
@@ -147353,15 +148136,15 @@
         "basis": "absent",
         "evidence": [
           {
-            "url": "https://drive.google.com/file/d/1Exdg3C6znN3hr2zjjkdqe58CkLxziWfE/view"
+            "url": "https://www.yjs.com.tw/Foundation/Detail/675"
           },
           {
-            "url": "https://www.yjs.com.tw/Foundation/Detail/675"
+            "url": "https://drive.google.com/file/d/1Exdg3C6znN3hr2zjjkdqe58CkLxziWfE/view"
           }
         ]
       },
       "prizes": {
-        "text": "每組金牌獎 1 名 5,000 元、銀牌獎 2 名各 3,000 元、銅牌獎 3 名各 1,000 元、佳作 5 名，皆附獎狀與裕珍馨禮盒。作品未達水準或件數不足時，獎項得從缺。",
+        "text": "每組金牌獎 1 名獎金 5,000 元、銀牌獎 2 名各 3,000 元、銅牌獎 3 名各 1,000 元、佳作 5 名；各獎項皆附獎狀與裕珍馨禮盒。收件數量不足或作品未達水準時，獎項得從缺。",
         "basis": "quote",
         "evidence": [
           {
@@ -147369,8 +148152,20 @@
             "quote": "各組設金牌獎 1 名（獎金 5,000 元）、銀牌獎 2 名（每名 3,000 元）、銅牌獎 3 名（每名 1,000 元）及佳作 5 名"
           },
           {
-            "url": "https://bhuntr.com/tw/competitions/unlw3vgk5b7vy0a9wh",
-            "quote": "佳作(每組5名，共35名)：獎狀乙只、裕珍馨禮盒乙盒。"
+            "url": "https://www.yjs.com.tw/Foundation/Detail/675",
+            "quote": "佳作\n5 名\n獎狀乙只、裕珍馨禮盒乙盒"
+          },
+          {
+            "url": "https://www.yjs.com.tw/Foundation/Detail/675",
+            "quote": "獎金 NT$5,000、獎狀乙只、裕珍馨禮盒乙盒"
+          },
+          {
+            "url": "https://www.yjs.com.tw/Foundation/Detail/675",
+            "quote": "獎金 NT$3,000、獎狀乙只、裕珍馨禮盒乙盒"
+          },
+          {
+            "url": "https://www.yjs.com.tw/Foundation/Detail/675",
+            "quote": "獎金 NT$1,000、獎狀乙只、裕珍馨禮盒乙盒"
           },
           {
             "url": "https://www.yjs.com.tw/Foundation/Detail/675",
@@ -147379,26 +148174,30 @@
         ]
       },
       "ai_policy": {
-        "value": "restricted",
-        "basis": "quote",
-        "evidence": [
-          {
-            "url": "https://www.yjs.com.tw/Foundation/Detail/675",
-            "quote": "不接受立體剪貼作品、數位作品；不得使用生成式 AI 直接產製參賽作品。"
-          }
-        ]
+        "value": "unknown",
+        "basis": "unread",
+        "evidence": []
       },
       "links": {
         "official": "https://www.yjs.com.tw/Foundation/Detail/675",
         "rules": [
           {
-            "title": "活動簡章、報名資料表與畫稿（PDF）",
+            "title": "活動簡章與畫稿（PDF）",
             "url": "https://drive.google.com/file/d/1Exdg3C6znN3hr2zjjkdqe58CkLxziWfE/view"
+          },
+          {
+            "title": "活動海報",
+            "url": "https://cdn.bountyhunter.co/file-presign/7bdaad5b-cf05-436b-b719-de2ef235d430.jpg?dl=2027-%E8%A3%95%E7%8F%8D%E9%A6%A8%E5%89%B5%E6%84%8F%E7%B9%AA%E7%95%AB%E6%AF%94%E8%B3%BD%E6%B5%B7%E5%A0%B1.jpg"
           }
         ],
         "registration": null
       },
+      "conflict": "作品尺寸：活動網頁與活動簡章載明八開圖畫紙或以 A3 印製，活動海報只寫 8 開圖畫紙，並載明尺寸不符將喪失參賽資格。",
       "found_via": [
+        {
+          "name": "www.yjs.com.tw",
+          "url": "https://www.yjs.com.tw/Foundation/Detail/675"
+        },
         {
           "name": "drive.google.com",
           "url": "https://drive.google.com/file/d/1Exdg3C6znN3hr2zjjkdqe58CkLxziWfE/view"
@@ -147417,18 +148216,17 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [],
-        "note": null,
+        "note": "兩次讀取不一致，未列出：AI 規定：restricted 對 banned",
         "readers": [
           "claude-opus-5-6",
           "claude-opus-5-6"
         ]
       },
       "first_seen": "2026-11-24",
-      "updated": "2026-12-30",
-      "conflict": "作品尺寸的規定不一：活動簡章 PDF 與官網活動頁允許八開圖畫紙或以 A3 印製，獎金獵人刊登的簡章限定八開，活動海報寫「8開圖畫紙(B4)」且尺寸不符將喪失參賽資格。",
+      "updated": "2026-12-31",
       "level": "verified",
       "url": "https://yuanaruru.com/tw-hs-contests/contests/2027-yjs-creative-painting/",
       "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2027-yjs-creative-painting.md"
@@ -147438,7 +148236,7 @@
       "id": "2027-yt-3mintalk4science",
       "title": "2027 遠哲盃三分鐘英語科學創新挑戰賽",
       "edition": "2027",
-      "summary": "國中與高中職學生個人或 2 至 3 人組隊，以英文三分鐘短講發表自身的科學探究研究成果。",
+      "summary": "國中、高中職與專科 1 至 3 年級學生個人或至多 3 人組隊，用英文介紹自己的科學探究成果。",
       "organizers": [
         {
           "name": "財團法人遠哲科學教育基金會",
@@ -147459,15 +148257,11 @@
         {
           "name": "台灣大學寫作教學中心",
           "role": "協辦"
-        },
-        {
-          "name": "中央研究院天文及天文物理研究所",
-          "role": "協辦"
         }
       ],
       "categories": [
-        "外語",
-        "自然科學"
+        "自然科學",
+        "外語"
       ],
       "eligibility": {
         "levels": [
@@ -147504,14 +148298,28 @@
           },
           {
             "url": "https://www.ytlee.org.tw/activity/2681",
-            "quote": "一律採網路報名，請將報名資料(請見說明）與作品(規格請見說明），將參賽聲明與著作授權同意書與作品上傳並填妥表單，經審核通過後方完成報名，審核通過會收到完成審核通知。"
+            "quote": "本人為本團隊報名代表人，確認已取得全體參賽成員之同意，並經授權代表團隊辦理本次競賽報名及相關事項。"
           }
         ]
       },
       "dates": [
         {
           "kind": "registration_deadline",
-          "label": "報名暨初賽徵件截止",
+          "label": "報名截止",
+          "date": "2027-01-31",
+          "time": "11:00",
+          "original": "2027年1月31日 上午11:00止",
+          "basis": "quote",
+          "evidence": [
+            {
+              "url": "https://www.ytlee.org.tw/activity/2681",
+              "quote": "報名暨初賽徵件：2027年1月1日 - 2027年1月31日 上午11:00止（以報名上傳時間為準）"
+            }
+          ]
+        },
+        {
+          "kind": "submission_deadline",
+          "label": "初賽作品上傳截止",
           "date": "2027-01-31",
           "time": "11:00",
           "original": "2027年1月31日 上午11:00止",
@@ -147525,7 +148333,7 @@
         },
         {
           "kind": "shortlist_announcement",
-          "label": "初賽結果通知、決賽隊伍公告",
+          "label": "初賽結果通知暨決賽隊伍公告",
           "date": "2027-02-25",
           "time": null,
           "original": "2027年2月25日",
@@ -147533,31 +148341,31 @@
           "evidence": [
             {
               "url": "https://www.ytlee.org.tw/activity/2681",
+              "quote": "初賽結果通知 : 2027年2月25日"
+            },
+            {
+              "url": "https://www.ytlee.org.tw/activity/2681",
               "quote": "決賽隊伍公告日：2027年2月25日。"
             }
           ]
         },
         {
-          "kind": "other",
-          "label": "決賽隊伍繳交決賽第一階段資料截止",
+          "kind": "submission_deadline",
+          "label": "決賽隊伍第一階段資料繳交截止",
           "date": "2027-03-05",
           "time": null,
-          "original": "3/5前",
+          "original": "2027 年 3 月 5 日前",
           "basis": "quote",
           "evidence": [
             {
               "url": "https://www.ytlee.org.tw/activity/2681",
-              "quote": "3/5前繳交決賽第一階段資料"
-            },
-            {
-              "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/42/pta_227701_1999153_70725.pdf",
-              "quote": "決賽第一階段資料繳交：2027 年3 月5 日前"
+              "quote": "決賽隊伍資料繳交：2027 年 3 月 5 日前"
             }
           ]
         },
         {
           "kind": "other",
-          "label": "非表列偏遠學校或低收入、中低收入戶學生申請決賽差旅補助截止（由指導老師來信）",
+          "label": "決賽差旅補助來信申請截止（非表列偏遠學校但需協助者、低收入或中低收入戶學生）",
           "date": "2027-03-30",
           "time": null,
           "original": "2027/3/30 前",
@@ -147565,7 +148373,7 @@
           "evidence": [
             {
               "url": "https://www.ytlee.org.tw/activity/2681",
-              "quote": "若學校雖非列表上偏遠學校但確實需要協助，或參賽者低收入或中低收入戶學生，請指導老師於 2027/3/30 前來信說明申請"
+              "quote": "請指導老師於 2027/3/30 前來信說明申請"
             }
           ]
         },
@@ -147586,24 +148394,24 @@
       ],
       "deliverables": [
         {
-          "stage": "初賽（報名時上傳）",
-          "what": "1 頁 A4 英文研究摘要、3 頁 PPT 簡報、30 秒至 1 分鐘英文研究主題介紹影片，及參賽聲明與著作授權同意書",
+          "stage": "初賽",
+          "what": "1 頁 A4 英文研究摘要、3 頁 PPT 簡報（中英文皆可）、30 秒至 1 分鐘英文介紹影片 1 支（全員露臉），以及參賽聲明與著作授權同意書；作品不可透露校名",
           "how": "online"
         },
         {
-          "stage": "決賽（入選隊伍）",
-          "what": "海報一份，另計海報競賽評分",
+          "stage": "決賽前（入選隊伍）",
+          "what": "決賽第一階段資料與海報 1 份，海報另行評分",
           "how": "unknown"
         },
         {
-          "stage": "決賽（入選隊伍）",
+          "stage": "決賽",
           "what": "3 分鐘英語短講與 2 分鐘英文問答，團體組每位隊員皆須發表",
           "how": "onsite"
         }
       ],
       "attendance": {
         "value": "finalists",
-        "where": "臺灣大學天文數學館國際會議廳",
+        "where": "臺灣大學天文數學館國際會議廳（暫定）",
         "basis": "quote",
         "evidence": [
           {
@@ -147612,7 +148420,11 @@
           },
           {
             "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/42/pta_227701_1999153_70725.pdf",
-            "quote": "決賽、海報展暨頒獎典禮：2027 年4 月24 日（六），臺灣大學天文數學館國際會議廳"
+            "quote": "2027 年4 月24 日（六）／臺灣大學天文數學館國際會議廳"
+          },
+          {
+            "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/42/pta_227700_2364948_70725.pdf",
+            "quote": "大學天文數學館國際會議廳 暫定）"
           }
         ]
       },
@@ -147623,12 +148435,12 @@
         "evidence": [
           {
             "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/42/pta_227700_2364948_70725.pdf",
-            "quote": "本活動由教育部指導，免費報名"
+            "quote": "本活動由教育部指\n導，免費報名"
           }
         ]
       },
       "prizes": {
-        "text": "高中職組、國中組各頒金、銀、銅獎各 1 隊：金獎 24,000 元（團體）／15,000 元（個人），銀獎 18,000／12,000 元，銅獎 12,000／8,000 元，皆附獎牌、證書。另有創意獎 9,000／6,000 元、永續獎 6,000／2,000 元、最佳海報獎 3,000 元，得獎隊伍皆頒獎狀；指導老師另有獎金。決賽未得獎隊伍每人佳作獎狀，初賽名次前 25% 每人入選獎狀。",
+        "text": "高中職組與國中組各頒：金獎團體 24,000 元、個人 15,000 元，銀獎團體 18,000 元、個人 12,000 元，銅獎團體 12,000 元、個人 8,000 元，皆附獎牌與證書。另有創意獎團體 9,000 元、個人 6,000 元，永續獎團體 6,000 元、個人 2,000 元，最佳海報獎 3,000 元。決賽未得獎隊伍每人佳作獎狀，初賽前 25% 每人入選獎狀。得獎隊伍的指導老師另有 1,000 至 5,000 元獎金。",
         "basis": "quote",
         "evidence": [
           {
@@ -147649,10 +148461,6 @@
           },
           {
             "url": "https://www.ytlee.org.tw/activity/2681",
-            "quote": "其他獎項：得獎隊伍皆頒發獎金與獎狀。"
-          },
-          {
-            "url": "https://www.ytlee.org.tw/activity/2681",
             "quote": "創意獎│獎金9000元（團體）、6000元（個人）隊伍指導老師│獎金2,000元。"
           },
           {
@@ -147661,7 +148469,7 @@
           },
           {
             "url": "https://www.ytlee.org.tw/activity/2681",
-            "quote": "最佳海報獎 (高中職/國中組，團體／個人組各1隊)，獎金3,000元。"
+            "quote": "最佳海報獎 (高中職/國中組，團體／個人組各1隊)，獎金3,000元。隊伍指導老師│獎金1,000元。"
           },
           {
             "url": "https://www.ytlee.org.tw/activity/2681",
@@ -147674,21 +148482,42 @@
         ]
       },
       "ai_policy": {
-        "value": "unknown",
-        "basis": "unread",
-        "evidence": []
+        "value": "restricted",
+        "basis": "quote",
+        "evidence": [
+          {
+            "url": "https://www.ytlee.org.tw/activity/2681",
+            "quote": "但 AI 僅得視為「輔助工具」，不得取代參賽者本身之思考與判斷。"
+          },
+          {
+            "url": "https://www.ytlee.org.tw/activity/2681",
+            "quote": "若參賽作品在準備過程或內容撰寫中曾使用 AI 工具，應於作品報告或說明文件中適度揭露其使用方式與範圍，以維持公開透明。"
+          },
+          {
+            "url": "https://www.ytlee.org.tw/activity/2681/statement",
+            "quote": "如AI虛構研究數據、代替參賽者完成整份研究、代替參賽者回答競賽問題，或冒充參賽者已完成實際研究等，均屬禁止行為。"
+          }
+        ]
       },
       "links": {
         "official": "https://www.ytlee.org.tw/activity/2681",
         "rules": [
           {
-            "title": "2027 遠哲盃三分鐘英語科學創新挑戰賽報名簡章（PDF）",
+            "title": "2027 3MT4S 報名簡章（20261230 更新版）",
+            "url": "https://www.ytlee.org.tw/activity/2681/download_file?file_id=85181"
+          },
+          {
+            "title": "報名簡章（115 年 10 月隨公文發送版）",
             "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/42/pta_227701_1999153_70725.pdf"
           }
         ],
         "registration": "https://www.ytlee.org.tw/activity/2681/statement"
       },
       "found_via": [
+        {
+          "name": "www.ytlee.org.tw",
+          "url": "https://www.ytlee.org.tw/activity/2681/statement"
+        },
         {
           "name": "www.chsh.chc.edu.tw",
           "url": "https://www.chsh.chc.edu.tw/var/file/9/1009/attach/42/pta_227701_1999153_70725.pdf"
@@ -147707,21 +148536,23 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [
+          "2027 3MT4S 報名簡章(20261230更新版).pdf",
           "參賽聲明與著作授權同意書(含附件).docx",
+          "2026年度決賽手冊(for 參考用).pdf",
           "競賽海報.jpg"
         ],
-        "note": "兩次讀取不一致，未列出：AI 規定：restricted 對 allowed",
+        "note": null,
         "readers": [
-          "claude-opus-5-5",
-          "claude-opus-5-5"
+          "claude-opus-5-6",
+          "claude-opus-5-6"
         ]
       },
       "first_seen": "2026-11-20",
-      "updated": "2026-12-18",
-      "conflict": "活動頁面寫初賽結果通知與決賽隊伍公告日為 2027 年 2 月 25 日，報名簡章 PDF 寫 2027 年 2 月 20 日。報名暨初賽徵件截止時間，活動頁面與簡章「活動總覽」寫上午 11:00，簡章「活動日程」寫 23:00。",
+      "updated": "2026-12-31",
+      "conflict": "初賽結果通知日，活動頁面寫 2027 年 2 月 25 日，隨公文發送的報名簡章寫 2 月 20 日。報名截止時間，活動頁面與公文寫 1 月 31 日上午 11:00，該簡章的活動總覽也寫上午 11:00，活動日程一節則寫 23:00。",
       "level": "verified",
       "url": "https://yuanaruru.com/tw-hs-contests/contests/2027-yt-3mintalk4science/",
       "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2027-yt-3mintalk4science.md"
@@ -147933,7 +148764,7 @@
         }
       ],
       "verification": {
-        "last_verified": "2026-12-30",
+        "last_verified": "2026-12-31",
         "method": "dual",
         "unread": [],
         "note": null,
@@ -147947,6 +148778,218 @@
       "level": "verified",
       "url": "https://yuanaruru.com/tw-hs-contests/contests/2027-zhongyuan-cup-calligraphy/",
       "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2027-zhongyuan-cup-calligraphy.md"
+    },
+    {
+      "schema": 1,
+      "id": "2027-zushiye-cup-talent",
+      "title": "第十三屆祖師爺盃才藝達人競賽",
+      "edition": "第十三屆",
+      "summary": "有興趣、有才藝者報名登台，以任何形式的才藝表演角逐名次。",
+      "organizers": [
+        {
+          "name": "明華園戲劇家族",
+          "role": "主辦"
+        },
+        {
+          "name": "屏東縣潮州鎮公所",
+          "role": "指導"
+        },
+        {
+          "name": "昌黎戲劇團",
+          "role": "協辦"
+        },
+        {
+          "name": "東寧戲劇團",
+          "role": "協辦"
+        },
+        {
+          "name": "陽福景國際文創行銷",
+          "role": "協辦"
+        },
+        {
+          "name": "井揚舞台企業社",
+          "role": "協辦"
+        },
+        {
+          "name": "陽福景藝術工作室",
+          "role": "協辦"
+        },
+        {
+          "name": "吉藝文化工作室",
+          "role": "協辦"
+        }
+      ],
+      "categories": [
+        "表演藝術"
+      ],
+      "eligibility": {
+        "levels": [
+          "國小",
+          "國中",
+          "高中",
+          "高職",
+          "五專",
+          "大專",
+          "社會人士"
+        ],
+        "division": "mixed",
+        "regions": [
+          "全國"
+        ],
+        "nomination": "none",
+        "team_min": null,
+        "team_max": null,
+        "teacher": "unknown",
+        "basis": "quote",
+        "evidence": [
+          {
+            "url": "https://www.ccsh.ptc.edu.tw/images/file/data19459/bbf47371db617cebd79f5ccf2d8b807d.pdf",
+            "quote": "六、參賽資格：有興趣、有才藝的各方英雄好漢、舞林好手，皆\n歡迎報名參加。"
+          },
+          {
+            "url": "https://www.ccsh.ptc.edu.tw/images/file/data19459/bbf47371db617cebd79f5ccf2d8b807d.pdf",
+            "quote": "請至明華園黃字戲劇團臉書粉絲專頁"
+          }
+        ]
+      },
+      "dates": [
+        {
+          "kind": "registration_deadline",
+          "label": "報名截止（限 12 組，先報名者優先入選）",
+          "date": "2027-01-30",
+          "time": "24:00",
+          "original": "2027年1月30日24時",
+          "basis": "quote",
+          "evidence": [
+            {
+              "url": "https://www.ccsh.ptc.edu.tw/images/file/data19459/bbf47371db617cebd79f5ccf2d8b807d.pdf",
+              "quote": "八、報名日期：自即日起至2027年1月30日24時"
+            },
+            {
+              "url": "https://www.ccsh.ptc.edu.tw/images/file/data19459/bbf47371db617cebd79f5ccf2d8b807d.pdf",
+              "quote": "12\n組，以優先報名者入選）"
+            }
+          ]
+        },
+        {
+          "kind": "final_event",
+          "label": "現場比賽",
+          "date": "2027-01-31",
+          "time": "19:00",
+          "original": "2027年1月31日（星期日）下午7時",
+          "basis": "quote",
+          "evidence": [
+            {
+              "url": "https://www.ccsh.ptc.edu.tw/images/file/data19459/bbf47371db617cebd79f5ccf2d8b807d.pdf",
+              "quote": "四、活動時間：2027年1月31日（星期日）下午7時"
+            }
+          ]
+        }
+      ],
+      "deliverables": [
+        {
+          "stage": "現場比賽",
+          "what": "五分鐘為限的才藝表演，五分鐘響鈴一聲，七分鐘響鈴三聲",
+          "how": "onsite"
+        }
+      ],
+      "attendance": {
+        "value": "all",
+        "where": "潮州鎮尊王宮廣場表演舞台（屏東縣潮州鎮光春路143號）",
+        "basis": "quote",
+        "evidence": [
+          {
+            "url": "https://www.ccsh.ptc.edu.tw/images/file/data19459/bbf47371db617cebd79f5ccf2d8b807d.pdf",
+            "quote": "五、活動地點：潮州鎮尊王宮廣場表演舞台。"
+          },
+          {
+            "url": "https://www.ccsh.ptc.edu.tw/images/file/data19459/bbf47371db617cebd79f5ccf2d8b807d.pdf",
+            "quote": "(地址：920屏東縣潮州鎮光春路143號)"
+          }
+        ]
+      },
+      "fee": {
+        "value": "none",
+        "amount": null,
+        "basis": "quote",
+        "evidence": [
+          {
+            "url": "https://www.ccsh.ptc.edu.tw/images/file/data19459/bbf47371db617cebd79f5ccf2d8b807d.pdf",
+            "quote": "免費報名"
+          }
+        ]
+      },
+      "prizes": {
+        "text": "第一名 15,000 元、第二名 10,000 元、第三名 6,000 元、最佳主題獎 5,000 元、傳統戲曲獎 5,000 元。",
+        "basis": "quote",
+        "evidence": [
+          {
+            "url": "https://www.ccsh.ptc.edu.tw/images/file/data19459/bbf47371db617cebd79f5ccf2d8b807d.pdf",
+            "quote": "第一名：新臺幣壹萬伍仟元整。"
+          },
+          {
+            "url": "https://www.ccsh.ptc.edu.tw/images/file/data19459/bbf47371db617cebd79f5ccf2d8b807d.pdf",
+            "quote": "第二名：新臺幣壹萬元整。"
+          },
+          {
+            "url": "https://www.ccsh.ptc.edu.tw/images/file/data19459/bbf47371db617cebd79f5ccf2d8b807d.pdf",
+            "quote": "第三名：新臺幣陸仟元整。"
+          },
+          {
+            "url": "https://www.ccsh.ptc.edu.tw/images/file/data19459/bbf47371db617cebd79f5ccf2d8b807d.pdf",
+            "quote": "最佳主題獎：新臺幣伍仟元整。"
+          },
+          {
+            "url": "https://www.ccsh.ptc.edu.tw/images/file/data19459/bbf47371db617cebd79f5ccf2d8b807d.pdf",
+            "quote": "傳統戲曲獎：新臺幣伍仟元整。"
+          }
+        ]
+      },
+      "ai_policy": {
+        "value": "not_mentioned",
+        "basis": "absent",
+        "evidence": [
+          {
+            "url": "https://www.ccsh.ptc.edu.tw/images/file/data19459/bbf47371db617cebd79f5ccf2d8b807d.pdf"
+          },
+          {
+            "url": "https://www.ccsh.ptc.edu.tw/data.php?id=19459&tpl=6"
+          }
+        ]
+      },
+      "links": {
+        "official": null,
+        "rules": [
+          {
+            "title": "明華園第十三屆祖師爺盃才藝達人競賽函",
+            "url": "https://www.ccsh.ptc.edu.tw/images/file/data19459/bbf47371db617cebd79f5ccf2d8b807d.pdf"
+          }
+        ],
+        "registration": "https://www.facebook.com/MHYHuangTroupe"
+      },
+      "found_via": [
+        {
+          "name": "潮州高中 學生課外活動",
+          "url": "https://www.ccsh.ptc.edu.tw/data.php?id=19459&tpl=6"
+        }
+      ],
+      "verification": {
+        "last_verified": "2026-12-31",
+        "method": "dual",
+        "unread": [
+          "明華園黃字戲劇團臉書粉絲專頁"
+        ],
+        "note": null,
+        "readers": [
+          "claude-opus-5-6",
+          "claude-opus-5-6"
+        ]
+      },
+      "first_seen": "2026-12-31",
+      "updated": "2026-12-31",
+      "level": "verified",
+      "url": "https://yuanaruru.com/tw-hs-contests/contests/2027-zushiye-cup-talent/",
+      "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2027-zushiye-cup-talent.md"
     }
   ]
 }

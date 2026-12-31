@@ -3,7 +3,7 @@ title: "2027年第21屆台灣智慧型機器人大賽"
 description: "學生至多 3 人組隊，製作機器人參加競速、相撲或創意競賽。"
 appliesTo: "第 21 屆 這一屆"
 caveat: "日期與時間都是臺灣時間。"
-lastVerified: 2026-12-30
+lastVerified: 2026-12-31
 kind: "contest"
 deadline: "2027-02-22"
 sources:
