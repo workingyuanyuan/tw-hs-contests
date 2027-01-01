@@ -5,7 +5,7 @@
       "name": "taiwan_contest_finder",
       "front_man": "contest_guide",
       "hocon": "./taiwan_contest_finder.network.json",
-      "description": "用一句話問臺灣高中職學生現在能報名的比賽。Ask in Chinese or English.",
+      "description": "找臺灣高中職學生現在能報名的比賽。Find contests that high school students in Taiwan can enter.",
       "tags": [
         "agentified-website"
       ],

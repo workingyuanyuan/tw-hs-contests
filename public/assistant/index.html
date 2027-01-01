@@ -15,47 +15,46 @@
   <body>
     <header class="top"><a href="../">高中職競賽目錄</a></header>
     <main>
-      <h1>找比賽</h1>
-      <p class="answer">臺灣高中職學生現在可以報名的比賽，用條件搜尋，或用一句話問助理。</p>
-      <p class="answer-en" lang="en">Contests that high school students in Taiwan can enter now. Search by condition, or ask the assistant in English or Chinese.</p>
-
-      <div class="columns">
-        <section aria-labelledby="search-heading">
-          <h2 id="search-heading">條件搜尋</h2>
-          <form id="search">
-            <label class="wide" for="f-keyword">關鍵字 <input id="f-keyword" type="search" maxlength="60" autocomplete="off"></label>
-            <label for="f-category">類別 <select id="f-category"><option value="">不限</option></select></label>
-            <label for="f-level">對象 <select id="f-level"><option value="">不限</option></select></label>
-            <label for="f-region">縣市 <select id="f-region"><option value="">不限</option></select></label>
-            <label for="f-dueBy">最晚截止日 <input id="f-dueBy" type="date"></label>
-            <button class="wide" type="submit">搜尋</button>
-          </form>
-          <div id="notice" hidden>
-            <h3 id="notice-title" tabindex="-1">轉發文字</h3>
-            <pre id="notice-text"></pre>
-            <button id="copy" type="button">複製</button>
-            <span id="copied" role="status"></span>
+      <section class="finder" aria-labelledby="title">
+        <h1 id="title">找比賽</h1>
+        <form id="search">
+          <div class="bar">
+            <input id="f-keyword" type="search" maxlength="60" autocomplete="off" aria-label="關鍵字" placeholder="名稱、主題或主辦單位">
+            <button type="submit">搜尋</button>
           </div>
-          <p id="count" role="status">讀取比賽資料中</p>
-          <ol id="results"></ol>
-        </section>
+          <select id="f-category" aria-label="類別"><option value="">所有類別</option></select>
+          <select id="f-level" aria-label="對象"><option value="">所有對象</option></select>
+          <select id="f-region" aria-label="縣市"><option value="">所有縣市</option></select>
+          <label for="f-dueBy">截止日到 <input id="f-dueBy" type="date"></label>
+        </form>
+        <div id="notice" hidden>
+          <h2 id="notice-title" tabindex="-1">轉給學生</h2>
+          <pre id="notice-text"></pre>
+          <button id="copy" type="button">複製</button>
+          <span id="copied" role="status"></span>
+        </div>
+        <p id="count" role="status"></p>
+        <ol id="results"></ol>
+        <button id="more" type="button" hidden>更多比賽</button>
+      </section>
 
-        <section id="assistant" class="assistant" aria-labelledby="assistant-heading">
-          <h2 id="assistant-heading">問助理</h2>
-          <p>例如「高職生這個月底前還能報名哪些資訊比賽？」</p>
-          <p class="assistant-note">你的訊息和助理查到的比賽資料，會傳給你在設定裡選的 AI 服務，費用由你的金鑰支付。請不要輸入學生個資。</p>
-          <p id="assistant-status" role="status">助理載入中。如果一直停在這裡，表示沒有載入成功，條件搜尋仍可使用。</p>
-          <div id="agent-app">
-            <div data-ns-slot="header"></div>
-            <div class="assistant-panels">
-              <div data-ns-slot="chat"></div>
-              <div data-ns-slot="agents"></div>
-            </div>
-            <div data-ns-slot="settings"></div>
+      <section id="assistant" class="assistant" aria-labelledby="assistant-heading">
+        <h2 id="assistant-heading">用一句話找</h2>
+        <p id="assistant-status" role="status"></p>
+        <div id="agent-app">
+          <div data-ns-slot="header"></div>
+          <div class="assistant-panels">
+            <div data-ns-slot="chat"></div>
+            <div data-ns-slot="agents"></div>
           </div>
-        </section>
-      </div>
+          <div id="examples">
+            <button type="button">高職生這個月底前能報名的資訊比賽</button>
+            <button type="button">雲林縣學生能參加的影音比賽，列在頁面上</button>
+            <button type="button" lang="en">Which design contests can a team of three enter?</button>
+          </div>
+          <div data-ns-slot="settings"></div>
+        </div>
+      </section>
     </main>
-    <footer>日期皆為臺灣時間。報名資格與截止時間以主辦單位的簡章為準。</footer>
   </body>
 </html>

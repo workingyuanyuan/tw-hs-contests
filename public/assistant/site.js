@@ -10,9 +10,9 @@
  */
 export class AssistantMount {
   /**
-   * The first chat message once the visitor has a key: what the assistant can do here.
+   * The first chat message.
    */
-  static GREETING = "告訴我學生的年級、興趣和哪一天以前要交，我幫你找還能報名的比賽，也能寫好轉發給學生的文字。You can also ask in English.";
+  static GREETING = "想找什麼比賽？";
 
   /**
    * The confirmation dialog's words for each irreversible action. Name each button after
@@ -41,17 +41,12 @@ export class AssistantMount {
       booted.engine.onActionConfirm = AssistantMount.review;
       AssistantMount.defaultConsent = booted.engine.onConsent;
       booted.engine.onConsent = AssistantMount.consent;
-      const needsKey = AssistantMount.needsKey(booted.engine);
-      status.textContent = needsKey
-        ? "助理要用你自己的 AI 金鑰才能回答，請在下方 AI model settings 填入。條件搜尋不用金鑰。"
-        : "助理已連上這個頁面。";
-      if (!needsKey) {
-        AssistantMount.greet();
-      }
+      AssistantMount.greet();
+      AssistantMount.label(AssistantMount.needsKey(booted.engine));
       return booted.engine;
     } catch (error) {
       // The page must keep working without the assistant.
-      status.textContent = "助理沒有載入成功，條件搜尋仍可使用。";
+      status.textContent = "暫時無法對話，仍可用搜尋找比賽。";
       console.error("Assistant startup failed", error);
       return null;
     }
@@ -79,6 +74,60 @@ export class AssistantMount {
     if (first) {
       first.textContent = AssistantMount.GREETING;
     }
+  }
+
+  /**
+   * Put this page's words on the runtime's fixed labels, and its example questions in the
+   * chat input. The settings stay closed until the visitor opens them or sends a message.
+   *
+   * :param needsKey: True when the visitor has not connected an AI provider yet.
+   */
+  static label(needsKey) {
+    const text = (selector, words) => {
+      const element = document.querySelector(`#agent-app ${selector}`);
+      if (element) element.textContent = words;
+    };
+    text("#ns-send", "送出");
+    text("#ns-newchat", "重新開始");
+    text("#ns-apply", "開始使用");
+    text("#ns-profile-hint", "");
+    text(".ns-settings > summary", needsKey ? "連接 AI 帳號" : "AI 帳號");
+    text(".ns-key-help strong", "取得金鑰");
+    text("label:has(#ns-key) > span", "貼上金鑰");
+    document.querySelector("#ns-key").placeholder = "";
+    text("#ns-connect-otari", "用 Otari 登入（美國）");
+    text("#ns-connect-otari-eu", "用 Otari 登入（歐洲）");
+    text("#ns-connect-openrouter", "用 OpenRouter 登入");
+    text(".ns-settings-advanced > summary", "其他設定");
+    for (const note of document.querySelectorAll("#agent-app .ns-key-providers small")) {
+      note.textContent = note.textContent === "Free tier" ? "有免費額度" : "可能要付費";
+    }
+    document.querySelector("#agent-app").classList.toggle("needs-key", needsKey);
+    document.querySelector("#agent-app .ns-settings").open = false;
+    const input = document.querySelector("#ns-input");
+    // The runtime writes its own idle placeholder back after each turn.
+    const idle = () => {
+      if (input.placeholder === "Type a request…") input.placeholder = "年級、興趣、截止日都可以說";
+    };
+    idle();
+    new MutationObserver(idle).observe(input, { attributes: true, attributeFilter: ["placeholder"] });
+    input.setAttribute("aria-label", "想找的比賽");
+    // The runtime repeats its setup instructions in the chat and under the settings.
+    const setup = document.querySelector("#agent-app .ns-llmbadge.error")?.title;
+    if (setup) {
+      const shorten = () => {
+        for (const element of document.querySelectorAll("#ns-msgs .ns-msg, #ns-profile-hint")) {
+          if (element.textContent.includes(setup)) element.textContent = "先在下面連接 AI 帳號，就能開始問。";
+        }
+      };
+      new MutationObserver(shorten).observe(document.querySelector("#agent-app"), { childList: true, subtree: true, characterData: true });
+    }
+    document.querySelector("#examples").addEventListener("click", (event) => {
+      const example = event.target.closest("button");
+      if (!example) return;
+      input.value = example.textContent;
+      input.focus();
+    });
   }
 
   /**

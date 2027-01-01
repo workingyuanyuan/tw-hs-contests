@@ -11,6 +11,7 @@ class ContestPage {
     this.inputs = Object.fromEntries(FIELDS.map((name) => [name, document.querySelector(`#f-${name}`)]));
     this.count = document.querySelector("#count");
     this.list = document.querySelector("#results");
+    this.more = document.querySelector("#more");
     this.notice = document.querySelector("#notice");
     this.noticeTitle = document.querySelector("#notice-title");
     this.noticeText = document.querySelector("#notice-text");
@@ -22,6 +23,10 @@ class ContestPage {
       event.preventDefault();
       void this.searchFromForm();
     });
+    for (const name of ["category", "level", "region", "dueBy"]) {
+      this.inputs[name].addEventListener("change", () => void this.searchFromForm());
+    }
+    this.more.addEventListener("click", () => void this.showMore());
     document.querySelector("#copy").addEventListener("click", () => void this.copy());
   }
 
@@ -30,11 +35,22 @@ class ContestPage {
     const result = (await ContestData.load()).find({ ...filters, limit: PAGE_SIZE });
     if (!result.ok) return result;
     for (const name of FIELDS) this.inputs[name].value = filters[name] ?? "";
-    this.count.textContent = result.total > PAGE_SIZE
-      ? `${result.total} 項比賽，先列最早截止的 ${PAGE_SIZE} 項`
-      : `${result.total} 項比賽`;
-    this.list.replaceChildren(...result.contests.map((c) => this.row(c)));
+    this.filters = filters;
+    this.count.textContent = result.total ? `${result.total} 項還能報名` : "沒有符合的比賽";
+    this.render(result);
     return { ok: true, total: result.total, shown: result.contests.map(({ id, title, deadline }) => ({ id, title, deadline })) };
+  }
+
+  render({ total, contests }) {
+    this.list.replaceChildren(...contests.map((c) => this.row(c)));
+    this.more.hidden = contests.length >= total;
+  }
+
+  /** Lengthen the list, and move focus to the first contest it adds. */
+  async showMore() {
+    const before = this.list.children.length;
+    this.render((await ContestData.load()).find({ ...this.filters, limit: before + PAGE_SIZE }));
+    this.list.children[before]?.querySelector("a")?.focus();
   }
 
   row(c) {
@@ -49,8 +65,8 @@ class ContestPage {
     summary.textContent = c.summary;
     const button = document.createElement("button");
     button.type = "button";
-    button.textContent = "轉發文字";
-    button.setAttribute("aria-label", `${c.title}：轉發文字`);
+    button.textContent = "轉給學生";
+    button.setAttribute("aria-label", `轉給學生：${c.title}`);
     button.addEventListener("click", async () => {
       await this.showNotice({ id: c.id });
       this.noticeTitle.focus();

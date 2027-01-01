@@ -11,41 +11,51 @@ a { color: var(--red); text-underline-offset: 0.2em; }
 .top { padding: 14px 24px; border-bottom: 3px double var(--ink); font: 900 1.15rem var(--serif); letter-spacing: 0.08em; }
 .top a { color: inherit; text-decoration: none; }
 .top a::before { content: ""; display: inline-block; width: 0.55em; height: 0.55em; margin-right: 0.55em; background: #b3261e; }
-main { max-width: 1240px; margin: 0 auto; padding: 32px 24px; }
-h1, h2, h3 { font-family: var(--serif); font-weight: 900; line-height: 1.35; margin: 0 0 12px; }
+main { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 56px; max-width: 1240px; margin: 0 auto; padding: 36px 24px 64px; }
+h1, h2 { margin: 0; font-family: var(--serif); font-weight: 900; line-height: 1.35; }
 h1 { font-size: 2.2rem; }
 h2 { font-size: 1.35rem; }
-h3 { font-size: 1.05rem; }
-.answer { margin: 0; font-size: 1.1rem; }
-.answer-en { margin: 2px 0 0; color: var(--soft); }
-.columns { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 48px; margin-top: 28px; padding-top: 24px; border-top: 1px solid var(--ink); }
-form { display: grid; grid-template-columns: 1fr 1fr; gap: 12px 20px; }
-form label { font-size: 0.9rem; color: var(--soft); }
-.wide { grid-column: 1 / -1; }
-form input, form select { display: block; width: 100%; min-height: 44px; padding: 6px 2px; border: 0; border-bottom: 1px solid var(--ink); border-radius: 0; background: transparent; color: var(--ink); font: inherit; }
-#search button, #copy { min-height: 44px; padding: 8px 20px; border: 0; background: var(--red); color: #fff; font: 700 1rem var(--sans); cursor: pointer; }
+button { font: 1rem var(--sans); cursor: pointer; }
 :focus-visible { outline: 2px solid var(--red); outline-offset: 2px; }
-#count { margin: 24px 0 8px; font-weight: 700; }
+#search { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 20px; margin-top: 20px; }
+.bar { display: flex; grid-column: 1 / -1; }
+#search input, #search select { width: 100%; min-height: 48px; padding: 6px 2px; border: 0; border-bottom: 1px solid var(--ink); border-radius: 0; background: transparent; color: var(--ink); font: inherit; }
+#search label { display: flex; align-items: center; gap: 12px; border-bottom: 1px solid var(--ink); white-space: nowrap; }
+#search label input { border: 0; }
+.bar button, #copy { min-height: 48px; padding: 8px 24px; border: 0; background: var(--red); color: #fff; font-weight: 700; white-space: nowrap; }
+#count { margin: 32px 0 12px; font: 900 1.2rem var(--serif); }
 #results { margin: 0; padding: 0; list-style: none; }
-#results li { padding: 12px 0; border-top: 1px solid var(--line); }
-#results .due { display: block; color: var(--red); font-size: 0.9rem; font-variant-numeric: tabular-nums; }
-#results a { color: var(--ink); font-weight: 700; }
-#results p { margin: 2px 0 0; color: var(--soft); font-size: 0.95rem; }
-#results button { min-height: 32px; padding: 0; border: 0; background: none; color: var(--red); font: 0.9rem var(--sans); text-decoration: underline; text-underline-offset: 0.2em; cursor: pointer; }
-#notice { margin-top: 24px; padding: 16px 0; border-block: 1px solid var(--ink); }
-#notice pre { margin: 0 0 12px; white-space: pre-wrap; overflow-wrap: anywhere; font: inherit; }
+#results li { padding: 16px 0; border-top: 1px solid var(--line); }
+#results .due { display: block; color: var(--red); font-variant-numeric: tabular-nums; }
+#results a { color: var(--ink); font-weight: 700; font-size: 1.08rem; text-decoration: none; }
+#results a:hover { text-decoration: underline; }
+#results p { margin: 2px 0 0; }
+#results button, #more { min-height: 44px; padding: 0; border: 0; background: none; color: var(--red); text-decoration: underline; text-underline-offset: 0.2em; }
+#notice { margin-top: 28px; padding: 20px 0; border-block: 1px solid var(--ink); }
+#notice pre { margin: 8px 0 16px; white-space: pre-wrap; overflow-wrap: anywhere; font: inherit; }
 #copied { margin-left: 12px; }
-.assistant { margin-top: 0; }
-.assistant p { margin: 0 0 8px; }
-.assistant-note, #assistant-status { color: var(--soft); font-size: 0.9rem; }
+.assistant { position: sticky; top: 0; align-self: start; max-height: 100vh; margin-top: 0; padding-block: 8px 24px; overflow-y: auto; }
+#assistant-status { margin: 8px 0 0; }
 #agent-app {
   --ns-font: var(--sans); --ns-bg: #fffdf8; --ns-fg: var(--ink); --ns-primary: var(--red); --ns-accent: var(--red);
   --ns-border: var(--line); --ns-panelbg: #fffdf8; --ns-msgbg: var(--tint); --ns-muted: var(--soft);
 }
+/* Before the runtime has mounted there is nothing to ask. */
+#agent-app:not(.ns-composed-app) { display: none; }
 .assistant .assistant-panels { grid-template-columns: minmax(0, 1fr); }
-#agent-app.ns-composed-app [data-ns-slot="chat"] { height: 560px; }
-footer { max-width: 1240px; margin: 0 auto; padding: 16px 24px 40px; color: var(--soft); font-size: 0.9rem; }
+#agent-app.ns-composed-app [data-ns-slot="chat"] { height: 340px; }
+#agent-app [data-ns-slot="chat"] > .ns-chat { min-height: 0; }
+#agent-app .ns-msg, #agent-app .ns-input { font-size: 16px; }
+/* The runtime's technical panels and its notes on how keys work. */
+#agent-app [data-ns-slot="header"], #agent-app [data-ns-slot="agents"], #agent-app .ns-action-status,
+#agent-app .ns-key-help p, #agent-app .ns-key-help > a, #agent-app .ns-or, #agent-app.needs-key #ns-in-use,
+#agent-app.needs-key label:has(#ns-profile), #agent-app .ns-hint:not(#ns-profile-hint):not(#ns-router-hint), #agent-app #ns-profile-hint:empty { display: none; }
+#examples { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0; }
+#examples button { min-height: 44px; padding: 6px 14px; border: 1px solid var(--line); background: none; color: var(--ink); text-align: left; }
+#examples button:hover { border-color: var(--ink); }
+#agent-app .ns-settings > summary { min-height: 44px; font-size: 1rem; line-height: 44px; }
 @media (max-width: 860px) {
-  main { padding: 24px 16px; }
-  .columns { grid-template-columns: minmax(0, 1fr); gap: 32px; }
+  main { grid-template-columns: minmax(0, 1fr); gap: 48px; padding: 28px 16px 48px; }
+  .assistant { position: static; max-height: none; overflow: visible; }
+  #search label, #f-region { grid-column: 1 / -1; }
 }
