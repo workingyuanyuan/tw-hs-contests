@@ -3,7 +3,7 @@ title: "2026 全國新零售競賽"
 description: "高中職學生 1 至 6 人組隊，經營一個電商平台網站，並為推廣的產品或服務做行銷企劃與社群行銷。"
 appliesTo: "2026 這一屆"
 caveat: "報名已於 2026-12-25 截止。"
-lastVerified: 2026-12-31
+lastVerified: 2027-01-01
 kind: "contest"
 deadline: "2026-12-25"
 sources:

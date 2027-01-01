@@ -3,7 +3,7 @@ title: "2027年潮州鎮鎮長盃書法比賽"
 description: "設籍屏東縣或就讀縣內學校者，個人依組別書寫題庫中的在地詩文，以書法作品參賽。"
 appliesTo: "2027 這一屆"
 caveat: "高中職學生與大專生或社會人士同組評比。"
-lastVerified: 2026-12-31
+lastVerified: 2027-01-01
 kind: "contest"
 deadline: "2027-02-26"
 sources:

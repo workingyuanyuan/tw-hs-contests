@@ -1,0 +1,379 @@
+{
+  "schema": 1,
+  "id": "2027-home-economics-project-creative",
+  "title": "全國高級中等學校專業群科116年專題實作及創意競賽家政群複賽",
+  "edition": "116 年",
+  "summary": "高級中等學校專業群科學生經校內初賽由學校推派，1 至 5 人以家政群專題或創意作品參賽，繳交作品說明書。",
+  "organizers": [
+    {
+      "name": "教育部國民及學前教育署",
+      "role": "主辦"
+    },
+    {
+      "name": "家政群科中心（國立嘉義高級家事職業學校）",
+      "role": "承辦"
+    }
+  ],
+  "categories": [
+    "技藝與技能",
+    "設計"
+  ],
+  "eligibility": {
+    "levels": [
+      "高中",
+      "高職"
+    ],
+    "division": "hs_only",
+    "regions": [
+      "全國"
+    ],
+    "nomination": "school",
+    "team_min": 1,
+    "team_max": 5,
+    "teacher": "required",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.mlaivs.mlc.edu.tw/ischool/news/attached/27545/116%E5%B9%B4%E5%B0%88%E9%A1%8C%E5%AF%A6%E4%BD%9C%E5%8F%8A%E5%89%B5%E6%84%8F%E7%AB%B6%E8%B3%BD%E5%AE%B6%E6%94%BF%E7%BE%A4%E8%A4%87%E8%B3%BD%E5%AF%A6%E6%96%BD%E8%A8%88%E7%95%AB.pdf",
+        "quote": "一、全國高級中等學校專業群科及綜合高中學程-專門學程在學學生（含非學校型態實驗教育取得學籍者）。"
+      },
+      {
+        "url": "https://www.mlaivs.mlc.edu.tw/ischool/news/attached/27545/116%E5%B9%B4%E5%B0%88%E9%A1%8C%E5%AF%A6%E4%BD%9C%E5%8F%8A%E5%89%B5%E6%84%8F%E7%AB%B6%E8%B3%BD%E5%AE%B6%E6%94%BF%E7%BE%A4%E8%A4%87%E8%B3%BD%E5%AF%A6%E6%96%BD%E8%A8%88%E7%95%AB.pdf",
+        "quote": "一、複賽參賽隊伍係為各校事先自行辦理校內初賽後之優良作品，依本會規定之件數(見第四點)推派參與「專題組」及「創意組」複賽"
+      },
+      {
+        "url": "https://www.mlaivs.mlc.edu.tw/ischool/news/attached/27545/116%E5%B9%B4%E5%B0%88%E9%A1%8C%E5%AF%A6%E4%BD%9C%E5%8F%8A%E5%89%B5%E6%84%8F%E7%AB%B6%E8%B3%BD%E5%AE%B6%E6%94%BF%E7%BE%A4%E8%A4%87%E8%B3%BD%E5%AF%A6%E6%96%BD%E8%A8%88%E7%95%AB.pdf",
+        "quote": "每件參賽作品以2 至5 位參賽學生為限。"
+      },
+      {
+        "url": "https://www.mlaivs.mlc.edu.tw/ischool/news/attached/27545/116%E5%B9%B4%E5%B0%88%E9%A1%8C%E5%AF%A6%E4%BD%9C%E5%8F%8A%E5%89%B5%E6%84%8F%E7%AB%B6%E8%B3%BD%E5%AE%B6%E6%94%BF%E7%BE%A4%E8%A4%87%E8%B3%BD%E5%AF%A6%E6%96%BD%E8%A8%88%E7%95%AB.pdf",
+        "quote": "參賽學生以高二以上為限；如有跨群學生共同參賽，該參賽作品須有超過三分之一學生隸屬於家政群，始能報名本群。"
+      },
+      {
+        "url": "https://www.mlaivs.mlc.edu.tw/ischool/news/attached/27545/116%E5%B9%B4%E5%B0%88%E9%A1%8C%E5%AF%A6%E4%BD%9C%E5%8F%8A%E5%89%B5%E6%84%8F%E7%AB%B6%E8%B3%BD%E5%AE%B6%E6%94%BF%E7%BE%A4%E8%A4%87%E8%B3%BD%E5%AF%A6%E6%96%BD%E8%A8%88%E7%95%AB.pdf",
+        "quote": "1.每件參賽作品以1 至3 位參賽學生為上限。在學學生皆可參賽；報名群別不受就讀科別限制。"
+      },
+      {
+        "url": "https://www.mlaivs.mlc.edu.tw/ischool/news/attached/27545/116%E5%B9%B4%E5%B0%88%E9%A1%8C%E5%AF%A6%E4%BD%9C%E5%8F%8A%E5%89%B5%E6%84%8F%E7%AB%B6%E8%B3%BD%E5%AE%B6%E6%94%BF%E7%BE%A4%E8%A4%87%E8%B3%BD%E5%AF%A6%E6%96%BD%E8%A8%88%E7%95%AB.pdf",
+        "quote": "五、參賽作品之組員及指導教師皆須屬於同一學校，指導教師最多2 名且須為該校編制內或代理教師。"
+      },
+      {
+        "url": "https://www.mlaivs.mlc.edu.tw/ischool/news/attached/27545/116%E5%B9%B4%E5%B0%88%E9%A1%8C%E5%AF%A6%E4%BD%9C%E5%8F%8A%E5%89%B5%E6%84%8F%E7%AB%B6%E8%B3%BD%E5%AE%B6%E6%94%BF%E7%BE%A4%E8%A4%87%E8%B3%BD%E5%AF%A6%E6%96%BD%E8%A8%88%E7%95%AB.pdf",
+        "quote": "自我檢核表需有參賽學生及指導老師親筆簽名"
+      }
+    ]
+  },
+  "dates": [
+    {
+      "kind": "other",
+      "label": "專題競賽說明會（限指導老師參加）",
+      "date": "2027-01-18",
+      "time": null,
+      "original": "116 年1 月18 日(一)",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.mlaivs.mlc.edu.tw/ischool/news/attached/27545/116%E5%B9%B4%E5%B0%88%E9%A1%8C%E5%AF%A6%E4%BD%9C%E5%8F%8A%E5%89%B5%E6%84%8F%E7%AB%B6%E8%B3%BD%E5%AE%B6%E6%94%BF%E7%BE%A4%E8%A4%87%E8%B3%BD%E5%AF%A6%E6%96%BD%E8%A8%88%E7%95%AB.pdf",
+          "quote": "116 年1 月18 日(一) 實體說明會；限指導老師參加。"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "格式線上說明會報名截止",
+      "date": "2027-01-22",
+      "time": null,
+      "original": "116 年1 月22 日前",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.mlaivs.mlc.edu.tw/ischool/news/attached/27545/116%E5%B9%B4%E5%B0%88%E9%A1%8C%E5%AF%A6%E4%BD%9C%E5%8F%8A%E5%89%B5%E6%84%8F%E7%AB%B6%E8%B3%BD%E5%AE%B6%E6%94%BF%E7%BE%A4%E8%A4%87%E8%B3%BD%E5%AF%A6%E6%96%BD%E8%A8%88%E7%95%AB.pdf",
+          "quote": "每組參賽團隊以2 個帳號登入會議為限，並請於116 年1 月22 日前完成線上報名。"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "格式線上說明會",
+      "date": "2027-01-29",
+      "time": "10:00",
+      "original": "116 年1 月29 日（星期五）上午10 時",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.mlaivs.mlc.edu.tw/ischool/news/attached/27545/116%E5%B9%B4%E5%B0%88%E9%A1%8C%E5%AF%A6%E4%BD%9C%E5%8F%8A%E5%89%B5%E6%84%8F%E7%AB%B6%E8%B3%BD%E5%AE%B6%E6%94%BF%E7%BE%A4%E8%A4%87%E8%B3%BD%E5%AF%A6%E6%96%BD%E8%A8%88%E7%95%AB.pdf",
+          "quote": "格式線上說明會預定於116 年1 月29 日（星期五）上午10 時辦理，開放家政群複賽參賽師生報名參加。"
+        }
+      ]
+    },
+    {
+      "kind": "registration_deadline",
+      "label": "網路線上報名截止",
+      "date": "2027-02-17",
+      "time": null,
+      "original": "116 年2 月17 日(星期三)",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.mlaivs.mlc.edu.tw/ischool/news/attached/27545/116%E5%B9%B4%E5%B0%88%E9%A1%8C%E5%AF%A6%E4%BD%9C%E5%8F%8A%E5%89%B5%E6%84%8F%E7%AB%B6%E8%B3%BD%E5%AE%B6%E6%94%BF%E7%BE%A4%E8%A4%87%E8%B3%BD%E5%AF%A6%E6%96%BD%E8%A8%88%E7%95%AB.pdf",
+          "quote": "一、報名時間：116 年1 月20 日(星期三)起至116 年2 月17 日(星期三)。"
+        }
+      ]
+    },
+    {
+      "kind": "submission_deadline",
+      "label": "書面資料寄出（郵戳為憑）與電子檔雲端上傳截止",
+      "date": "2027-02-17",
+      "time": null,
+      "original": "116 年2 月17 日(星期三)",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.mlaivs.mlc.edu.tw/ischool/news/attached/27545/116%E5%B9%B4%E5%B0%88%E9%A1%8C%E5%AF%A6%E4%BD%9C%E5%8F%8A%E5%89%B5%E6%84%8F%E7%AB%B6%E8%B3%BD%E5%AE%B6%E6%94%BF%E7%BE%A4%E8%A4%87%E8%B3%BD%E5%AF%A6%E6%96%BD%E8%A8%88%E7%95%AB.pdf",
+          "quote": "(一)繳交時間：116 年1 月20 日(星期三)起至116 年2 月17 日(星期三)止，以郵戳為憑，逾期者不受理（最晚寄出郵戳須為116 年2 月17 日）。"
+        },
+        {
+          "url": "https://www.mlaivs.mlc.edu.tw/ischool/news/attached/27545/116%E5%B9%B4%E5%B0%88%E9%A1%8C%E5%AF%A6%E4%BD%9C%E5%8F%8A%E5%89%B5%E6%84%8F%E7%AB%B6%E8%B3%BD%E5%AE%B6%E6%94%BF%E7%BE%A4%E8%A4%87%E8%B3%BD%E5%AF%A6%E6%96%BD%E8%A8%88%E7%95%AB.pdf",
+          "quote": "(一)繳交時間：116 年1 月20 日(星期三)起至116 年2 月17 日(星期三)止，資料上傳家政群科雲端硬碟為憑。"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "公告報名不合格與補件名單",
+      "date": "2027-02-24",
+      "time": null,
+      "original": "116 年2 月24 日(星期三)",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.mlaivs.mlc.edu.tw/ischool/news/attached/27545/116%E5%B9%B4%E5%B0%88%E9%A1%8C%E5%AF%A6%E4%BD%9C%E5%8F%8A%E5%89%B5%E6%84%8F%E7%AB%B6%E8%B3%BD%E5%AE%B6%E6%94%BF%E7%BE%A4%E8%A4%87%E8%B3%BD%E5%AF%A6%E6%96%BD%E8%A8%88%E7%95%AB.pdf",
+          "quote": "二、公告報名不合格與補件名單日期：116 年2 月24 日(星期三)。"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "報名資料補件及報名不合格資格申訴截止（郵戳為憑）",
+      "date": "2027-02-26",
+      "time": null,
+      "original": "116年2 月26 日(星期五)",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.mlaivs.mlc.edu.tw/ischool/news/attached/27545/116%E5%B9%B4%E5%B0%88%E9%A1%8C%E5%AF%A6%E4%BD%9C%E5%8F%8A%E5%89%B5%E6%84%8F%E7%AB%B6%E8%B3%BD%E5%AE%B6%E6%94%BF%E7%BE%A4%E8%A4%87%E8%B3%BD%E5%AF%A6%E6%96%BD%E8%A8%88%E7%95%AB.pdf",
+          "quote": "三、報名資料補件及報名不合格資格申訴時間：116 年2 月24 日(星期三)起至116年2 月26 日(星期五)止(郵戳為憑)。"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "書面評審",
+      "date": "2027-03-12",
+      "time": null,
+      "original": "116 年3 月12 日（星期五）",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.mlaivs.mlc.edu.tw/ischool/news/attached/27545/116%E5%B9%B4%E5%B0%88%E9%A1%8C%E5%AF%A6%E4%BD%9C%E5%8F%8A%E5%89%B5%E6%84%8F%E7%AB%B6%E8%B3%BD%E5%AE%B6%E6%94%BF%E7%BE%A4%E8%A4%87%E8%B3%BD%E5%AF%A6%E6%96%BD%E8%A8%88%E7%95%AB.pdf",
+          "quote": "四、正式審查時間：116 年3 月12 日（星期五）。"
+        }
+      ]
+    },
+    {
+      "kind": "result_announcement",
+      "label": "公告優勝及佳作名單",
+      "date": "2027-03-13",
+      "time": null,
+      "original": "116 年3 月13 日（星期六）",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.mlaivs.mlc.edu.tw/ischool/news/attached/27545/116%E5%B9%B4%E5%B0%88%E9%A1%8C%E5%AF%A6%E4%BD%9C%E5%8F%8A%E5%89%B5%E6%84%8F%E7%AB%B6%E8%B3%BD%E5%AE%B6%E6%94%BF%E7%BE%A4%E8%A4%87%E8%B3%BD%E5%AF%A6%E6%96%BD%E8%A8%88%E7%95%AB.pdf",
+          "quote": "六、公告得獎名單：116 年3 月13 日（星期六）於群科中心網站公告優勝及佳作之名單。"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "競賽結果申訴截止",
+      "date": "2027-03-17",
+      "time": "17:00",
+      "original": "3 月17 日(三)下午5 點止",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.mlaivs.mlc.edu.tw/ischool/news/attached/27545/116%E5%B9%B4%E5%B0%88%E9%A1%8C%E5%AF%A6%E4%BD%9C%E5%8F%8A%E5%89%B5%E6%84%8F%E7%AB%B6%E8%B3%BD%E5%AE%B6%E6%94%BF%E7%BE%A4%E8%A4%87%E8%B3%BD%E5%AF%A6%E6%96%BD%E8%A8%88%E7%95%AB.pdf",
+          "quote": "116 年3 月15 日(一)起 至3 月17 日(三)下午5 點止"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "優勝隊伍至決賽個資系統填寫資料截止",
+      "date": "2027-03-26",
+      "time": "17:00",
+      "original": "3 月26 日(五)17 點止",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.mlaivs.mlc.edu.tw/ischool/news/attached/27545/116%E5%B9%B4%E5%B0%88%E9%A1%8C%E5%AF%A6%E4%BD%9C%E5%8F%8A%E5%89%B5%E6%84%8F%E7%AB%B6%E8%B3%BD%E5%AE%B6%E6%94%BF%E7%BE%A4%E8%A4%87%E8%B3%BD%E5%AF%A6%E6%96%BD%E8%A8%88%E7%95%AB.pdf",
+          "quote": "116年3月22日(一)上午9點起 至3 月26 日(五)17 點止 承辦單位通知參賽師生至決賽個資系統填寫資料。"
+        },
+        {
+          "url": "https://www.mlaivs.mlc.edu.tw/ischool/news/attached/27545/116%E5%B9%B4%E5%B0%88%E9%A1%8C%E5%AF%A6%E4%BD%9C%E5%8F%8A%E5%89%B5%E6%84%8F%E7%AB%B6%E8%B3%BD%E5%AE%B6%E6%94%BF%E7%BE%A4%E8%A4%87%E8%B3%BD%E5%AF%A6%E6%96%BD%E8%A8%88%E7%95%AB.pdf",
+          "quote": "四、各組優勝作品推薦參加全國高級中等學校專業群科116 年專題實作及創意競賽決賽。"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "獎狀及證明書寄交各校期限",
+      "date": "2027-04-29",
+      "time": null,
+      "original": "116年4月29日(四) 前",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.mlaivs.mlc.edu.tw/ischool/news/attached/27545/116%E5%B9%B4%E5%B0%88%E9%A1%8C%E5%AF%A6%E4%BD%9C%E5%8F%8A%E5%89%B5%E6%84%8F%E7%AB%B6%E8%B3%BD%E5%AE%B6%E6%94%BF%E7%BE%A4%E8%A4%87%E8%B3%BD%E5%AF%A6%E6%96%BD%E8%A8%88%E7%95%AB.pdf",
+          "quote": "116年4月29日(四) 前 參賽隊伍之獎狀、指導證明書及入選證明書將寄交各校實習處。"
+        }
+      ]
+    }
+  ],
+  "deliverables": [
+    {
+      "stage": "網路報名",
+      "what": "線上報名資料（須先完成再寄出書面資料）",
+      "how": "online"
+    },
+    {
+      "stage": "書面資料",
+      "what": "報名表及聲明書核章正本 1 份、膠裝作品說明書 3 份（專題組內文 25 頁、附錄 30 頁以內；創意組內文 15 頁、附錄 20 頁以內）、作品簡介 1 份（專題組含課程對應表）、檢核表 1 份；作品曾參加或正參加其他競賽者另附參賽歷程異同表 3 份",
+      "how": "mail"
+    },
+    {
+      "stage": "電子檔上傳",
+      "what": "報名表 Word 檔，報名表及聲明書、作品說明書、作品簡介、心得報告 PDF 檔，3 至 6 分鐘作品介紹影音（WMV 或 MP4，不列入評審）；作品曾參加或正參加其他競賽者另附參賽歷程異同表與該作品說明書",
+      "how": "online"
+    }
+  ],
+  "attendance": {
+    "value": "none",
+    "where": null,
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.mlaivs.mlc.edu.tw/ischool/news/attached/27545/116%E5%B9%B4%E5%B0%88%E9%A1%8C%E5%AF%A6%E4%BD%9C%E5%8F%8A%E5%89%B5%E6%84%8F%E7%AB%B6%E8%B3%BD%E5%AE%B6%E6%94%BF%E7%BE%A4%E8%A4%87%E8%B3%BD%E5%AF%A6%E6%96%BD%E8%A8%88%E7%95%AB.pdf",
+        "quote": "五、競賽地點：國立嘉義高級家事職業學校（採書面評審，參賽人員不需出席）。"
+      },
+      {
+        "url": "https://www.mlaivs.mlc.edu.tw/ischool/news/attached/27545/116%E5%B9%B4%E5%B0%88%E9%A1%8C%E5%AF%A6%E4%BD%9C%E5%8F%8A%E5%89%B5%E6%84%8F%E7%AB%B6%E8%B3%BD%E5%AE%B6%E6%94%BF%E7%BE%A4%E8%A4%87%E8%B3%BD%E5%AF%A6%E6%96%BD%E8%A8%88%E7%95%AB.pdf",
+        "quote": "實質審查由競賽評審委員會採書面資料評審，參賽人員無需出席。"
+      }
+    ]
+  },
+  "fee": {
+    "value": "none",
+    "amount": null,
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://www.mlaivs.mlc.edu.tw/ischool/news/attached/27545/116%E5%B9%B4%E5%B0%88%E9%A1%8C%E5%AF%A6%E4%BD%9C%E5%8F%8A%E5%89%B5%E6%84%8F%E7%AB%B6%E8%B3%BD%E5%AE%B6%E6%94%BF%E7%BE%A4%E8%A4%87%E8%B3%BD%E5%AF%A6%E6%96%BD%E8%A8%88%E7%95%AB.pdf"
+      },
+      {
+        "url": "https://www.mlaivs.mlc.edu.tw/ischool/public/news_view/show.php?nid=27545"
+      }
+    ]
+  },
+  "prizes": {
+    "text": "專題組優勝 12 件、佳作若干件；創意組優勝 5 至 12 件（依複賽收件數）、佳作若干件，佳作得從缺。優勝及佳作的指導老師與學生每人獎狀 1 張，優勝作品推薦參加全國決賽。未獲優勝及佳作者頒發入選證明書及指導證明書，遭取消參賽資格或「不予評分」者除外。獲複賽優勝並取得決賽入選證明的跨群作品，於決賽報到當天頒發獎勵金 2,000 元。",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.mlaivs.mlc.edu.tw/ischool/news/attached/27545/116%E5%B9%B4%E5%B0%88%E9%A1%8C%E5%AF%A6%E4%BD%9C%E5%8F%8A%E5%89%B5%E6%84%8F%E7%AB%B6%E8%B3%BD%E5%AE%B6%E6%94%BF%E7%BE%A4%E8%A4%87%E8%B3%BD%E5%AF%A6%E6%96%BD%E8%A8%88%E7%95%AB.pdf",
+        "quote": "(一)專題組：優勝12 件及佳作若干件。"
+      },
+      {
+        "url": "https://www.mlaivs.mlc.edu.tw/ischool/news/attached/27545/116%E5%B9%B4%E5%B0%88%E9%A1%8C%E5%AF%A6%E4%BD%9C%E5%8F%8A%E5%89%B5%E6%84%8F%E7%AB%B6%E8%B3%BD%E5%AE%B6%E6%94%BF%E7%BE%A4%E8%A4%87%E8%B3%BD%E5%AF%A6%E6%96%BD%E8%A8%88%E7%95%AB.pdf",
+        "quote": "(二)創意組：如下表，優勝最少5 件，最多以12 件為限(依本競賽「創意組」複賽收件數表)，及佳作若干件。"
+      },
+      {
+        "url": "https://www.mlaivs.mlc.edu.tw/ischool/news/attached/27545/116%E5%B9%B4%E5%B0%88%E9%A1%8C%E5%AF%A6%E4%BD%9C%E5%8F%8A%E5%89%B5%E6%84%8F%E7%AB%B6%E8%B3%BD%E5%AE%B6%E6%94%BF%E7%BE%A4%E8%A4%87%E8%B3%BD%E5%AF%A6%E6%96%BD%E8%A8%88%E7%95%AB.pdf",
+        "quote": "如評審後未達標準，佳作獎項得從缺。"
+      },
+      {
+        "url": "https://www.mlaivs.mlc.edu.tw/ischool/news/attached/27545/116%E5%B9%B4%E5%B0%88%E9%A1%8C%E5%AF%A6%E4%BD%9C%E5%8F%8A%E5%89%B5%E6%84%8F%E7%AB%B6%E8%B3%BD%E5%AE%B6%E6%94%BF%E7%BE%A4%E8%A4%87%E8%B3%BD%E5%AF%A6%E6%96%BD%E8%A8%88%E7%95%AB.pdf",
+        "quote": "(一)優勝作品：頒發參賽教師、學生每人獎狀乙張。"
+      },
+      {
+        "url": "https://www.mlaivs.mlc.edu.tw/ischool/news/attached/27545/116%E5%B9%B4%E5%B0%88%E9%A1%8C%E5%AF%A6%E4%BD%9C%E5%8F%8A%E5%89%B5%E6%84%8F%E7%AB%B6%E8%B3%BD%E5%AE%B6%E6%94%BF%E7%BE%A4%E8%A4%87%E8%B3%BD%E5%AF%A6%E6%96%BD%E8%A8%88%E7%95%AB.pdf",
+        "quote": "(二)佳作作品：頒發參賽教師、學生每人獎狀乙張。"
+      },
+      {
+        "url": "https://www.mlaivs.mlc.edu.tw/ischool/news/attached/27545/116%E5%B9%B4%E5%B0%88%E9%A1%8C%E5%AF%A6%E4%BD%9C%E5%8F%8A%E5%89%B5%E6%84%8F%E7%AB%B6%E8%B3%BD%E5%AE%B6%E6%94%BF%E7%BE%A4%E8%A4%87%E8%B3%BD%E5%AF%A6%E6%96%BD%E8%A8%88%E7%95%AB.pdf",
+        "quote": "四、各組優勝作品推薦參加全國高級中等學校專業群科116 年專題實作及創意競賽決賽。"
+      },
+      {
+        "url": "https://www.mlaivs.mlc.edu.tw/ischool/news/attached/27545/116%E5%B9%B4%E5%B0%88%E9%A1%8C%E5%AF%A6%E4%BD%9C%E5%8F%8A%E5%89%B5%E6%84%8F%E7%AB%B6%E8%B3%BD%E5%AE%B6%E6%94%BF%E7%BE%A4%E8%A4%87%E8%B3%BD%E5%AF%A6%E6%96%BD%E8%A8%88%E7%95%AB.pdf",
+        "quote": "(三)未入圍優勝及佳作者頒發指導證明書及入選證明書；複賽作品於報名收件審查時遭取消參賽資格，或於格式審查結果為「不予評分」者，則不予核發複賽入選證明書及指導證明書。"
+      },
+      {
+        "url": "https://www.mlaivs.mlc.edu.tw/ischool/news/attached/27545/116%E5%B9%B4%E5%B0%88%E9%A1%8C%E5%AF%A6%E4%BD%9C%E5%8F%8A%E5%89%B5%E6%84%8F%E7%AB%B6%E8%B3%BD%E5%AE%B6%E6%94%BF%E7%BE%A4%E8%A4%87%E8%B3%BD%E5%AF%A6%E6%96%BD%E8%A8%88%E7%95%AB.pdf",
+        "quote": "獲得複賽優勝之跨群作品，取得決賽入選證明之跨群作品，由全國高級中等學校專業群科116 年專題實作及創意競賽委員會頒發新臺幣2,000 元獎勵金(決賽報到當天頒發)。"
+      }
+    ]
+  },
+  "ai_policy": {
+    "value": "restricted",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.mlaivs.mlc.edu.tw/ischool/news/attached/27545/116%E5%B9%B4%E5%B0%88%E9%A1%8C%E5%AF%A6%E4%BD%9C%E5%8F%8A%E5%89%B5%E6%84%8F%E7%AB%B6%E8%B3%BD%E5%AE%B6%E6%94%BF%E7%BE%A4%E8%A4%87%E8%B3%BD%E5%AF%A6%E6%96%BD%E8%A8%88%E7%95%AB.pdf",
+        "quote": "七、參賽者得使用人工智慧或生成式人工智慧（AI 科技）做為協作工具或創作之合作夥伴，將其做為創作過程的輔助工具之一，但不可用於直接生成最終的設計成果。"
+      },
+      {
+        "url": "https://www.mlaivs.mlc.edu.tw/ischool/news/attached/27545/116%E5%B9%B4%E5%B0%88%E9%A1%8C%E5%AF%A6%E4%BD%9C%E5%8F%8A%E5%89%B5%E6%84%8F%E7%AB%B6%E8%B3%BD%E5%AE%B6%E6%94%BF%E7%BE%A4%E8%A4%87%E8%B3%BD%E5%AF%A6%E6%96%BD%E8%A8%88%E7%95%AB.pdf",
+        "quote": "參賽者應誠實揭露相關資訊於作品說明書中，描述有運用AI 輔助設計產生文字、圖像、影音、動畫及特效…等，標註使用之AI 科技軟體、使用範圍(含引述資料來源)及運用過程或步驟"
+      }
+    ]
+  },
+  "links": {
+    "official": null,
+    "rules": [
+      {
+        "title": "家政群複賽實施計畫（PDF）",
+        "url": "https://www.mlaivs.mlc.edu.tw/ischool/news/attached/27545/116%E5%B9%B4%E5%B0%88%E9%A1%8C%E5%AF%A6%E4%BD%9C%E5%8F%8A%E5%89%B5%E6%84%8F%E7%AB%B6%E8%B3%BD%E5%AE%B6%E6%94%BF%E7%BE%A4%E8%A4%87%E8%B3%BD%E5%AF%A6%E6%96%BD%E8%A8%88%E7%95%AB.pdf"
+      },
+      {
+        "title": "家政群複賽實施計畫（DOC）",
+        "url": "https://www.mlaivs.mlc.edu.tw/ischool/news/attached/27545/116%E5%B9%B4%E5%B0%88%E9%A1%8C%E5%AF%A6%E4%BD%9C%E5%8F%8A%E5%89%B5%E6%84%8F%E7%AB%B6%E8%B3%BD%E5%AE%B6%E6%94%BF%E7%BE%A4%E8%A4%87%E8%B3%BD%E5%AF%A6%E6%96%BD%E8%A8%88%E7%95%AB.doc"
+      }
+    ],
+    "registration": "https://vtedu.k12ea.gov.tw/nss/s/HECS/index"
+  },
+  "found_via": [
+    {
+      "name": "苗栗農工 處室公告",
+      "url": "https://www.mlaivs.mlc.edu.tw/ischool/public/news_view/show.php?nid=27545"
+    }
+  ],
+  "verification": {
+    "last_verified": "2027-01-01",
+    "method": "dual",
+    "unread": [
+      "全國高級中等學校專業群科116 年專題實作及創意競賽實施計畫",
+      "作品規格及安全審查表"
+    ],
+    "note": null,
+    "readers": [
+      "claude-opus-5-6",
+      "claude-opus-5-6"
+    ]
+  },
+  "first_seen": "2027-01-01",
+  "updated": "2027-01-01",
+  "level": "verified",
+  "url": "https://yuanaruru.com/tw-hs-contests/contests/2027-home-economics-project-creative/",
+  "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2027-home-economics-project-creative.md"
+}

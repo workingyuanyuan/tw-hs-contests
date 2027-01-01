@@ -3,7 +3,7 @@
   "id": "2026-fuso-ai-music",
   "title": "FU音計畫 AI音樂創作募集",
   "edition": "2026",
-  "summary": "不限年齡的民眾以 AI 音樂工具創作一首歌，靈感可取自工作日常、運輸文化或 FUSO 車款。",
+  "summary": "個人參賽者不限年齡，以 AI 工具創作歌曲投稿，題材可取自 FUSO 貨車與百工百業。",
   "organizers": [
     {
       "name": "台灣扶桑商車股份有限公司",
@@ -11,7 +11,7 @@
     },
     {
       "name": "立方體數位管理顧問股份有限公司",
-      "role": "承辦"
+      "role": "協辦"
     }
   ],
   "categories": [
@@ -35,7 +35,7 @@
     "nomination": "none",
     "team_min": 1,
     "team_max": 1,
-    "teacher": "unknown",
+    "teacher": "none",
     "basis": "quote",
     "evidence": [
       {
@@ -44,18 +44,18 @@
       },
       {
         "url": "https://fusoaicampaign.com.tw/",
-        "quote": "每位參賽者限投稿一件作品，並應提供長度介於 60秒 至 180 秒之完整音樂檔案；參賽者須以本人真實身分及聯絡資料報名，不得冒用、借用或偽造他人資料。"
+        "quote": "每位參賽者限投稿一件作品，並應提供長度介於 60秒 至 180 秒之完整音樂檔案；參賽者須以本人真實身分及聯絡資料報名"
       },
       {
         "url": "https://fusoaicampaign.com.tw/",
-        "quote": "投稿作品須為參賽者本人使用 AI 音樂工具參與創作之完整音樂作品，得自行演唱或使用 AI 生成演唱，不限音樂曲風及呈現方式。"
+        "quote": "進入本活動網站，完整填寫報名資料，包括姓名、聯絡電話、電子郵件及主辦單位要求之其他必要資料。"
       }
     ]
   },
   "dates": [
     {
       "kind": "submission_deadline",
-      "label": "作品募集截止",
+      "label": "作品投稿截止",
       "date": "2026-12-31",
       "time": "23:59",
       "original": "115年12月31日（四）23:59",
@@ -63,21 +63,7 @@
       "evidence": [
         {
           "url": "https://fusoaicampaign.com.tw/",
-          "quote": "1. 作品募集期間：民國115年12月1日（二）10:00 起至115年12月31日（四）23:59止(GMT+8)。"
-        }
-      ]
-    },
-    {
-      "kind": "other",
-      "label": "公開投票開始",
-      "date": "2026-12-14",
-      "time": "10:00",
-      "original": "115年12月14日（一）10:00",
-      "basis": "quote",
-      "evidence": [
-        {
-          "url": "https://fusoaicampaign.com.tw/",
-          "quote": "2. 公開投票期間：民國115年12月14日（一）10:00起至116年01月12日（二）23:59止(GMT+8)。"
+          "quote": "作品募集期間：民國115年12月1日（二）10:00 起至115年12月31日（四）23:59止(GMT+8)。"
         }
       ]
     },
@@ -91,13 +77,13 @@
       "evidence": [
         {
           "url": "https://fusoaicampaign.com.tw/",
-          "quote": "2. 公開投票期間：民國115年12月14日（一）10:00起至116年01月12日（二）23:59止(GMT+8)。"
+          "quote": "公開投票期間：民國115年12月14日（一）10:00起至116年01月12日（二）23:59止(GMT+8)。"
         }
       ]
     },
     {
       "kind": "result_announcement",
-      "label": "FUSO Hot 人氣獎公告",
+      "label": "FUSO Hot 人氣獎得獎名單公告",
       "date": "2027-01-14",
       "time": null,
       "original": "116年1月14日（四）",
@@ -105,13 +91,13 @@
       "evidence": [
         {
           "url": "https://fusoaicampaign.com.tw/",
-          "quote": "（1）116年1月14日（四）：FUSO Hot 人氣獎。"
+          "quote": "116年1月14日（四）：FUSO Hot 人氣獎。"
         }
       ]
     },
     {
       "kind": "result_announcement",
-      "label": "FUSO Gold 歌詞創作獎公告",
+      "label": "FUSO Gold 歌詞創作獎得獎名單公告",
       "date": "2027-01-15",
       "time": null,
       "original": "116年1月15日（五）",
@@ -119,13 +105,13 @@
       "evidence": [
         {
           "url": "https://fusoaicampaign.com.tw/",
-          "quote": "（2）116年1月15日（五）：FUSO Gold歌詞創作獎。"
+          "quote": "116年1月15日（五）：FUSO Gold歌詞創作獎。"
         }
       ]
     },
     {
       "kind": "result_announcement",
-      "label": "FUSO STAR 出道即有獎公告",
+      "label": "FUSO STAR 出道即有獎得獎名單公告",
       "date": "2027-01-19",
       "time": null,
       "original": "116年1月19日（二）",
@@ -133,7 +119,7 @@
       "evidence": [
         {
           "url": "https://fusoaicampaign.com.tw/",
-          "quote": "（3）116年1月19日（二）：FUSO STAR 出道即有獎。"
+          "quote": "116年1月19日（二）：FUSO STAR 出道即有獎。"
         }
       ]
     },
@@ -147,7 +133,7 @@
       "evidence": [
         {
           "url": "https://fusoaicampaign.com.tw/",
-          "quote": "（4）116年1月21日（四）：FUSO 英雄之聲獎第4名及第5名。"
+          "quote": "116年1月21日（四）：FUSO 英雄之聲獎第4名及第5名。"
         }
       ]
     },
@@ -161,7 +147,7 @@
       "evidence": [
         {
           "url": "https://fusoaicampaign.com.tw/",
-          "quote": "（5）116年1月22日（五）：FUSO 英雄之聲獎第1名至第3名。"
+          "quote": "116年1月22日（五）：FUSO 英雄之聲獎第1名至第3名。"
         }
       ]
     }
@@ -169,12 +155,22 @@
   "deliverables": [
     {
       "stage": "投稿",
-      "what": "60 至 180 秒的完整 AI 音樂作品（MP3 或 MP4，小於 10MB）、歌曲名稱、含「FUSO」及「英雄」的完整歌詞、歌曲封面圖片；外語作品註明語言及國家",
+      "what": "60 至 180 秒的完整音樂檔，MP3 或 MP4，小於 10MB，每人限一件",
       "how": "online"
     },
     {
-      "stage": "投稿（選填加分）",
-      "what": "AI 創作紀錄：AI 工具名稱、生成過程截圖、文字指令（Prompt）等",
+      "stage": "投稿",
+      "what": "歌曲名稱與完整歌詞，歌詞須包含「FUSO」及「英雄」；使用中文以外的語言時註明語言及國家",
+      "how": "online"
+    },
+    {
+      "stage": "投稿",
+      "what": "歌曲封面圖片，可用主辦單位的預設圖片或自行上傳",
+      "how": "online"
+    },
+    {
+      "stage": "投稿",
+      "what": "AI 創作紀錄（選填，評選加分參考）：AI 工具名稱、生成過程截圖、文字指令等",
       "how": "online"
     }
   ],
@@ -205,32 +201,56 @@
     ]
   },
   "prizes": {
-    "text": "FUSO 英雄之聲獎 5 名：第 1 名 iPhone Duo 256GB、第 2 名 iPhone 18 Pro 256GB、第 3 名 PlayStation 5 Pro、第 4 名 AirPods Max 2、第 5 名 Nintendo Switch 2；FUSO Hot 人氣獎 3 名，各 Apple Watch S12 GPS；FUSO Gold 歌詞創作獎 1 名，Apple iPad 11 吋 A16 Wi-Fi 128GB；FUSO STAR 出道即有獎自審核通過的投稿者抽出 5 名，各 AirPods Pro 3。每件作品以一項獎項為限。",
+    "text": "FUSO 英雄之聲獎 5 名：第 1 名 iPhone Duo 256GB、第 2 名 iPhone 18 Pro 256GB、第 3 名 PlayStation 5 Pro、第 4 名 AirPods Max 2、第 5 名 Nintendo Switch 2。FUSO Hot 人氣獎 3 名：各得 Apple Watch S12 GPS。FUSO Gold 歌詞創作獎 1 名：Apple iPad 11 吋 A16 Wi-Fi 128GB。FUSO STAR 出道即有獎（審核通過者抽獎）5 名：各得 AirPods Pro 3。每件作品以獲得一項獎項為限。",
     "basis": "quote",
     "evidence": [
       {
         "url": "https://fusoaicampaign.com.tw/",
-        "quote": "（1）第1名：iPhone Duo 256GB乙台。"
+        "quote": "第1名：iPhone Duo 256GB乙台。"
       },
       {
         "url": "https://fusoaicampaign.com.tw/",
-        "quote": "（5）第5名：Nintendo Switch 2乙台。"
+        "quote": "第2名：iPhone 18 Pro 256GB乙台。"
       },
       {
         "url": "https://fusoaicampaign.com.tw/",
-        "quote": "（1）Apple Watch S12 GPS每人各乙支。"
+        "quote": "第3名：PlayStation 5 Pro乙台。"
       },
       {
         "url": "https://fusoaicampaign.com.tw/",
-        "quote": "（1）Apple iPad 11 吋 A16 Wi-Fi 128GB乙台。"
+        "quote": "第4名：AirPods Max 2乙台。"
       },
       {
         "url": "https://fusoaicampaign.com.tw/",
-        "quote": "每位符合資格之參賽者限有一次抽獎機會，主辦單位將自符合資格之參賽者中隨機抽出 5 名得獎者，並依本活動辦法公告得獎名單。"
+        "quote": "第5名：Nintendo Switch 2乙台。"
       },
       {
         "url": "https://fusoaicampaign.com.tw/",
-        "quote": "5. 每件作品以獲得一項獎項為限。"
+        "quote": "FUSO Hot 人氣獎，共3名："
+      },
+      {
+        "url": "https://fusoaicampaign.com.tw/",
+        "quote": "Apple Watch S12 GPS每人各乙支。"
+      },
+      {
+        "url": "https://fusoaicampaign.com.tw/",
+        "quote": "FUSO Gold 歌詞創作獎：共1名。"
+      },
+      {
+        "url": "https://fusoaicampaign.com.tw/",
+        "quote": "Apple iPad 11 吋 A16 Wi-Fi 128GB乙台。"
+      },
+      {
+        "url": "https://fusoaicampaign.com.tw/",
+        "quote": "FUSO STAR出道即有獎：共5名"
+      },
+      {
+        "url": "https://fusoaicampaign.com.tw/",
+        "quote": "AirPods Pro 3 乙組，每人各 1 組"
+      },
+      {
+        "url": "https://fusoaicampaign.com.tw/",
+        "quote": "每件作品以獲得一項獎項為限。"
       }
     ]
   },
@@ -240,7 +260,11 @@
     "evidence": [
       {
         "url": "https://fusoaicampaign.com.tw/",
-        "quote": "投稿作品須為參賽者本人使用 AI 音樂工具參與創作之完整音樂作品，得自行演唱或使用 AI 生成演唱，不限音樂曲風及呈現方式。"
+        "quote": "參賽者須保證投稿作品為本人使用 AI 工具參與創作"
+      },
+      {
+        "url": "https://fusoaicampaign.com.tw/",
+        "quote": "不限 AI 工具與創作方式，運用 AI 將你的想法化為 60 至 180 秒的音樂作品。"
       }
     ]
   },
@@ -260,16 +284,15 @@
     }
   ],
   "verification": {
-    "last_verified": "2026-12-31",
-    "method": "dual",
+    "last_verified": "2027-01-01",
+    "method": "single",
     "unread": [],
     "note": null,
     "readers": [
-      "claude-opus-5-5",
-      "claude-opus-5-5"
+      "claude-opus-5-6"
     ]
   },
   "first_seen": "2026-12-09",
-  "updated": "2026-12-21",
-  "conflict": "活動網站「注意事項」第一條寫得獎名單預計於 116 年 1 月 15 日、1 月 19 日公告於 Facebook 粉絲專頁，第十一條則列 116 年 1 月 14 日至 1 月 22 日分五日公告於活動網站及粉絲專頁。"
+  "updated": "2027-01-01",
+  "conflict": "活動網站注意事項第一章寫得獎公告期間為 116 年 1 月 15 日及 1 月 19 日，第十一章則寫 1 月 14 日、15 日、19 日、21 日及 22 日依獎項分別公告。活動網站投票專區寫每日限投一票，注意事項第七章寫每一帳號於投票期間內就每件作品限投一票。"
 }

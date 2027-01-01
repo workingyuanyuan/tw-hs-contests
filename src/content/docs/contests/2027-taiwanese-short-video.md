@@ -3,7 +3,7 @@ title: "2026–2027 全國學生臺語短影音創作徵集"
 description: "在學學生個人或團隊以「咱的臺灣，咱的故事」為題，創作30–90秒臺語短影音。"
 appliesTo: "2026–2027 這一屆"
 caveat: "高中職學生與大專生或社會人士同組評比。"
-lastVerified: 2026-12-31
+lastVerified: 2027-01-01
 kind: "contest"
 deadline: "2027-03-10"
 sources:

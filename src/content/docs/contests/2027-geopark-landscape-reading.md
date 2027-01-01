@@ -3,7 +3,7 @@ title: "第七屆臺灣地質公園學會讀景比賽"
 description: "高中職學生以個人名義選一張臺灣地景照片，自訂主題撰寫解讀與詮釋地景的短文。"
 appliesTo: "第七屆 這一屆"
 caveat: "日期與時間都是臺灣時間。"
-lastVerified: 2026-12-31
+lastVerified: 2027-01-01
 kind: "contest"
 deadline: "2027-01-22"
 sources:

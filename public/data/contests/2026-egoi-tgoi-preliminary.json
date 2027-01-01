@@ -3,7 +3,7 @@
   "id": "2026-egoi-tgoi-preliminary",
   "title": "2027年歐洲女子資訊奧林匹亞競賽(EGOI)初選",
   "edition": "2027",
-  "summary": "高中以下女學生個人參加程式設計測驗，爭取進入 EGOI 國家代表隊的選訓營。",
+  "summary": "高級中等以下學校的女學生以 C++ 參加程式設計測驗，爭取進入歐洲女子資訊奧林匹亞競賽選訓營。",
   "organizers": [
     {
       "name": "國立臺灣師範大學資訊工程學系",
@@ -43,23 +43,23 @@
         "quote": "本次初選放寬報名條件，凡對資訊競賽有興趣且符合EGOI參賽資格之學生，均歡迎報名參加；惟報名人數超過考場容量時，將優先安排具備APCS實作題二級分以上成績證明者。"
       },
       {
-        "url": "https://tpmso.k12ea.gov.tw/toi/wp-content/uploads/2026/11/TGOI初選報名說明_1151120.pdf",
-        "quote": "年級：國小組1~6、國中組7~9、高中組10~12"
+        "url": "https://dlsh.tc.edu.tw/p/406-1068-654106,r2145.php",
+        "quote": "學生應由就讀學校於各學科選訓計畫規定期間內，向承辦大學或機構報名。"
       },
       {
         "url": "https://tpmso.k12ea.gov.tw/toi/index.php/2026/11/24/9818/",
         "quote": "初選錄取以25名為原則，高一(含9年級以下)、高二、高三各年級最多先取前四名，其餘名額再依總成績擇優錄取。"
       },
       {
-        "url": "https://dlsh.tc.edu.tw/p/406-1068-654106,r2145.php",
-        "quote": "學生應由就讀學校於各學科選訓計畫規定期間內，向承辦大學或機構報名。"
+        "url": "https://tpmso.k12ea.gov.tw/toi/wp-content/uploads/2026/11/TGOI初選報名說明_1151120.pdf",
+        "quote": "年級：國小組1~6、國中組7~9、高中組10~12"
       }
     ]
   },
   "dates": [
     {
       "kind": "other",
-      "label": "臺南女中校內報名截止",
+      "label": "國立臺南女子高級中學校內報名截止",
       "date": "2026-12-11",
       "time": null,
       "original": "12月11日",
@@ -73,7 +73,7 @@
     },
     {
       "kind": "other",
-      "label": "新竹女中校內團體報名截止",
+      "label": "國立新竹女子高級中學校內團體報名截止",
       "date": "2026-12-18",
       "time": "16:00",
       "original": "12/18(週五)下午16時",
@@ -87,7 +87,21 @@
     },
     {
       "kind": "other",
-      "label": "北一女中校內報名截止",
+      "label": "報名狀態查詢截止",
+      "date": "2026-12-23",
+      "time": null,
+      "original": "12月23日",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://tpmso.k12ea.gov.tw/toi/index.php/2026/11/24/9818/",
+          "quote": "查詢時間自12月16日至12月23日止"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "臺北市立第一女子高級中學校內報名截止",
       "date": "2026-12-27",
       "time": null,
       "original": "2026年12月27日（日）",
@@ -95,7 +109,7 @@
       "evidence": [
         {
           "url": "https://www.fg.tp.edu.tw/news/%e3%80%90%e7%ab%b6%e8%b3%bd%e8%a8%8a%e6%81%af%e3%80%912027%e5%b9%b4%e6%ad%90%e6%b4%b2%e5%a5%b3%e5%ad%90%e8%b3%87%e8%a8%8a%e5%a5%a7%e6%9e%97%e5%8c%b9%e4%ba%9e%e7%ab%b6%e8%b3%bd%e9%81%b8%e8%a8%93/",
-          "quote": "校內報名截止時間：2026年12月27日（日）止，請有意報名的同學務必於期限內填寫校內報名表單"
+          "quote": "校內報名截止時間：2026年12月27日（日）止"
         }
       ]
     },
@@ -127,6 +141,10 @@
         },
         {
           "url": "https://tpmso.k12ea.gov.tw/toi/index.php/2026/11/24/9818/",
+          "quote": "報到時間 13:15~13:45"
+        },
+        {
+          "url": "https://tpmso.k12ea.gov.tw/toi/index.php/2026/11/24/9818/",
           "quote": "上機實測 14:00~17:00"
         }
       ]
@@ -134,13 +152,13 @@
   ],
   "deliverables": [
     {
-      "stage": "報名",
-      "what": "由學校或縣市主管機關承辦人以電子郵件寄出學生報名表、簽章後的報名表掃描檔，以及 APCS 成績證明或資訊學科能力競賽全國決賽參與證明",
+      "stage": "報名（由學校或縣市主管機關的聯絡人辦理）",
+      "what": "以電子郵件寄送學生報名表及其簽章掃描檔，以及 APCS 成績證明或資訊學科能力競賽全國決賽參與證明",
       "how": "online"
     },
     {
       "stage": "初選",
-      "what": "3 小時上機測驗，限用 C++",
+      "what": "3 小時上機程式設計測驗，程式語言限 C++",
       "how": "onsite"
     }
   ],
@@ -179,7 +197,7 @@
     ]
   },
   "prizes": {
-    "text": "初選錄取以 25 名為原則，錄取者參與後續培訓，選拔出的選手代表我國參加 EGOI；學生會收到成績證明。",
+    "text": "初選錄取以 25 名為原則，參與後續培訓，選拔優秀選手代表我國參加 EGOI；寄發成績證明給學生。",
     "basis": "quote",
     "evidence": [
       {
@@ -288,21 +306,21 @@
     }
   ],
   "verification": {
-    "last_verified": "2026-12-31",
+    "last_verified": "2027-01-01",
     "method": "single",
     "unread": [
       "歐洲女子資訊奧林匹亞競賽國家代表隊遴選作業要點",
-      "聯絡人註冊表",
-      "學生報名表"
+      "聯絡人註冊表.xlsx",
+      "學生報名表.xlsx"
     ],
     "note": null,
     "readers": [
       "claude-opus-5-6"
     ]
   },
+  "conflict": "初選報名簡章的標題與前言寫報名延長至 12 月 30 日止，並放寬報名條件；同一簡章的「報名期間」與國立臺灣師範大學 115 年 11 月 27 日函仍寫至 2026 年 12 月 23 日止，且須具備 APCS 實作題二級分或資訊學科能力競賽全國決賽參賽資格。",
   "first_seen": "2026-11-30",
-  "updated": "2026-12-31",
-  "conflict": "初選報名簡章開頭依 12 月 21 日選訓會決議，把報名延長至 12 月 30 日並放寬報名條件；同一簡章的「報名期間」與臺師大 11 月 27 日的函仍寫到 12 月 23 日，也仍要求 APCS 實作題二級分以上或曾參加資訊學科能力競賽全國決賽。",
+  "updated": "2027-01-01",
   "level": "checked",
   "url": "https://yuanaruru.com/tw-hs-contests/contests/2026-egoi-tgoi-preliminary/",
   "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2026-egoi-tgoi-preliminary.md"

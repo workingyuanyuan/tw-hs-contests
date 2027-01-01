@@ -1,0 +1,360 @@
+{
+  "schema": 1,
+  "id": "2027-saylingwen-essay",
+  "title": "116年中小學作文比賽",
+  "edition": "116 年",
+  "summary": "國小三年級以上到高中職的在籍學生經學校遴選報名，依各組題目寫作並繳交散文。",
+  "organizers": [
+    {
+      "name": "教育部國民及學前教育署",
+      "role": "指導"
+    },
+    {
+      "name": "財團法人溫世仁文教基金會",
+      "role": "主辦"
+    },
+    {
+      "name": "各直轄市政府教育局及各縣市政府",
+      "role": "協辦"
+    },
+    {
+      "name": "臺北市大安區建安國民小學",
+      "role": "承辦"
+    },
+    {
+      "name": "新竹縣立仁愛國民中學",
+      "role": "承辦"
+    },
+    {
+      "name": "臺中市潭子區僑忠國民小學",
+      "role": "承辦"
+    },
+    {
+      "name": "嘉義市西區興嘉國民小學",
+      "role": "承辦"
+    },
+    {
+      "name": "高雄市立左營國民中學",
+      "role": "承辦"
+    },
+    {
+      "name": "宜蘭縣宜蘭市光復國民小學",
+      "role": "承辦"
+    },
+    {
+      "name": "花蓮縣花蓮市明廉國民小學",
+      "role": "承辦"
+    },
+    {
+      "name": "臺東縣臺東市光明國民小學",
+      "role": "承辦"
+    },
+    {
+      "name": "澎湖縣馬公市文光國民小學",
+      "role": "承辦"
+    },
+    {
+      "name": "金門縣金城鎮中正國民小學",
+      "role": "承辦"
+    },
+    {
+      "name": "連江縣立中正國民中小學",
+      "role": "承辦"
+    }
+  ],
+  "categories": [
+    "語文與寫作"
+  ],
+  "eligibility": {
+    "levels": [
+      "國小",
+      "國中",
+      "高中",
+      "高職"
+    ],
+    "division": "separate",
+    "regions": [
+      "全國"
+    ],
+    "nomination": "school",
+    "team_min": 1,
+    "team_max": 1,
+    "teacher": "optional",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/29161/%E5%AF%A6%E6%96%BD%E8%A8%88%E7%95%AB.pdf",
+        "quote": "(一)資格：就讀公私立高中職與國中、國小之在籍學生(不含國小一、二年級學\n生，亦不含補校學生、進修學校學生、五專前三年學生)。"
+      },
+      {
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/29161/%E5%AF%A6%E6%96%BD%E8%A8%88%E7%95%AB.pdf",
+        "quote": "4.高中職組(十、十一、十二年級學生)。"
+      },
+      {
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/29161/%E5%AF%A6%E6%96%BD%E8%A8%88%E7%95%AB.pdf",
+        "quote": "由各參賽學校自訂辦法辦理校內初賽，遴選優秀學生作品參加地區複賽。"
+      },
+      {
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/29161/%E5%AF%A6%E6%96%BD%E8%A8%88%E7%95%AB.pdf",
+        "quote": "以各參賽學校為單位進行線上報名(恕不受理個人報名)。"
+      },
+      {
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/29161/%E5%AF%A6%E6%96%BD%E8%A8%88%E7%95%AB.pdf",
+        "quote": "八、指導教師限填1 人，名單既經填列，成績公布後，不得更改。"
+      }
+    ]
+  },
+  "dates": [
+    {
+      "kind": "other",
+      "label": "各校辦理校內初賽截止",
+      "date": "2027-02-28",
+      "time": null,
+      "original": "116.2.28(五)前",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/29161/%E5%AF%A6%E6%96%BD%E8%A8%88%E7%95%AB.pdf",
+          "quote": "各校自行辦理初賽 \n116.2.28(五)前"
+        }
+      ]
+    },
+    {
+      "kind": "registration_deadline",
+      "label": "複賽報名截止（由學校線上報名並上傳用印後的報名資料清冊）",
+      "date": "2027-03-24",
+      "time": null,
+      "original": "116 年3 月24 日(星期三)",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/29161/%E5%AF%A6%E6%96%BD%E8%A8%88%E7%95%AB.pdf",
+          "quote": "自116 年3 月2 日(星期二)起至116 年3 月24 日(星期三)\n止，以各參賽學校為單位進行線上報名(恕不受理個人報名)。"
+        }
+      ]
+    },
+    {
+      "kind": "submission_deadline",
+      "label": "複賽作品掃描上傳截止",
+      "date": "2027-03-24",
+      "time": null,
+      "original": "116 年3 月24 日(星期三)",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/29161/%E5%AF%A6%E6%96%BD%E8%A8%88%E7%95%AB.pdf",
+          "quote": "參賽學校須將網站系統自動產生之報名資料清冊用印後於116 年3 月24\n日(星期三)前掃描上傳，收到完成複賽報名通知Email 信件才算完成報名\n手續，逾期恕不受理。"
+        }
+      ]
+    },
+    {
+      "kind": "shortlist_announcement",
+      "label": "公布決賽入圍名單",
+      "date": "2027-04-12",
+      "time": null,
+      "original": "116.4.12(一)",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/29161/%E5%AF%A6%E6%96%BD%E8%A8%88%E7%95%AB.pdf",
+          "quote": "※公布116 年決賽入圍名單 \n116.4.12(一)"
+        }
+      ]
+    },
+    {
+      "kind": "registration_deadline",
+      "label": "入圍決賽者決賽報名截止（由學校線上報名並上傳用印後的報名資料清冊）",
+      "date": "2027-05-05",
+      "time": null,
+      "original": "116 年5 月5 日(星期三)",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/29161/%E5%AF%A6%E6%96%BD%E8%A8%88%E7%95%AB.pdf",
+          "quote": "2.決賽報名日期：自116 年4 月14 日(星期三)起至116 年5 月5 日(星期三)\n止"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "開放學校列印決賽參賽證",
+      "date": "2027-05-24",
+      "time": null,
+      "original": "116.5.24(一)",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/29161/%E5%AF%A6%E6%96%BD%E8%A8%88%E7%95%AB.pdf",
+          "quote": "※開放印製116 年決賽參賽證 \n116.5.24(一)"
+        }
+      ]
+    },
+    {
+      "kind": "final_event",
+      "label": "決賽現場寫作（10:10 前報到，10:30 至 12:00 寫作）",
+      "date": "2027-05-29",
+      "time": "10:30",
+      "original": "116 年5 月29 日(星期六)",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/29161/%E5%AF%A6%E6%96%BD%E8%A8%88%E7%95%AB.pdf",
+          "quote": "116 年5 月29 日 \n(星期六) \n10：10 前 \n10：30 - 12：00 \n(90 分鐘)"
+        }
+      ]
+    },
+    {
+      "kind": "result_announcement",
+      "label": "公布決賽獲獎名單",
+      "date": "2027-06-11",
+      "time": null,
+      "original": "116.6.11(五)",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/29161/%E5%AF%A6%E6%96%BD%E8%A8%88%E7%95%AB.pdf",
+          "quote": "※公布決賽獲獎名單 \n116.6.11(五)"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "頒獎典禮",
+      "date": "2027-07-10",
+      "time": null,
+      "original": "116 年7 月10 日(星期六)",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/29161/%E5%AF%A6%E6%96%BD%E8%A8%88%E7%95%AB.pdf",
+          "quote": "(一)頒獎典禮：訂於116 年7 月10 日(星期六)上午舉辦頒獎典禮"
+        }
+      ]
+    }
+  ],
+  "deliverables": [
+    {
+      "stage": "複賽",
+      "what": "親筆直書於活動網站參賽稿紙的散文掃描檔，題目依組別指定（高中職組「科技始於人性」，約 1,500 字；國中組「規矩」，約 1,200 字），不得打字或影印",
+      "how": "online"
+    },
+    {
+      "stage": "決賽（入圍者）",
+      "what": "題目當場公布，90 分鐘內親筆寫在主辦單位提供的稿紙上，不得攜帶字典或工具書",
+      "how": "onsite"
+    }
+  ],
+  "attendance": {
+    "value": "finalists",
+    "where": "依學校所在縣市分 11 區，到各區承辦學校應試（例如北1 區在臺北市大安區建安國民小學、南2 區在高雄市立左營國民中學）",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/29161/%E5%AF%A6%E6%96%BD%E8%A8%88%E7%95%AB.pdf",
+        "quote": "4.決賽採現場親筆寫作方式辦理。"
+      },
+      {
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/29161/%E5%AF%A6%E6%96%BD%E8%A8%88%E7%95%AB.pdf",
+        "quote": "取得決賽資格的高中職組學生依各參賽學校所在縣市(如上述\n分區)，至該區的決賽地點學校參與寫作比賽。"
+      }
+    ]
+  },
+  "fee": {
+    "value": "none",
+    "amount": null,
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/29161/%E5%AF%A6%E6%96%BD%E8%A8%88%E7%95%AB.pdf"
+      },
+      {
+        "url": "https://www.tngs.tn.edu.tw/wp-content/uploads/sites/54/2026/12/財團法人溫世仁文教基金會「116年中小學作文比賽」實施計畫.pdf"
+      }
+    ]
+  },
+  "prizes": {
+    "text": "高中職組個人獎：特優 5 名各 12,000 元、優等 8 名各 7,000 元、甲等 15 名各 3,000 元、佳作 15 名各 1,500 元、入選若干名無獎金，皆附獎狀；國小、國中各組獎金相同，名額另訂。名額得依參賽人數及作品水準調整。團體獎：高中職組積分前 3 名學校各得獎勵金 10 萬元及獎座。",
+    "basis": "quote",
+    "evidence": [
+      {
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/29161/%E5%AF%A6%E6%96%BD%E8%A8%88%E7%95%AB.pdf",
+        "quote": "特優 \n6 \n7 \n8 \n5 \n12,000 元"
+      },
+      {
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/29161/%E5%AF%A6%E6%96%BD%E8%A8%88%E7%95%AB.pdf",
+        "quote": "優等 \n10 \n15 \n15 \n8 \n7,000 元"
+      },
+      {
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/29161/%E5%AF%A6%E6%96%BD%E8%A8%88%E7%95%AB.pdf",
+        "quote": "甲等 \n20 \n25 \n25 \n15 \n3,000 元"
+      },
+      {
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/29161/%E5%AF%A6%E6%96%BD%E8%A8%88%E7%95%AB.pdf",
+        "quote": "佳作 \n20 \n25 \n25 \n15 \n1,500 元"
+      },
+      {
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/29161/%E5%AF%A6%E6%96%BD%E8%A8%88%E7%95%AB.pdf",
+        "quote": "入選 \n若干名 \n若干名 \n若干名 \n若干名 \n無"
+      },
+      {
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/29161/%E5%AF%A6%E6%96%BD%E8%A8%88%E7%95%AB.pdf",
+        "quote": "※以上名額得依參賽人數及作品水準進行調整。"
+      },
+      {
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/29161/%E5%AF%A6%E6%96%BD%E8%A8%88%E7%95%AB.pdf",
+        "quote": "頒給上述合計積分較高之前3 名學校，各得獎勵金新臺幣10 萬元"
+      }
+    ]
+  },
+  "ai_policy": {
+    "value": "not_mentioned",
+    "basis": "absent",
+    "evidence": [
+      {
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/29161/%E5%AF%A6%E6%96%BD%E8%A8%88%E7%95%AB.pdf"
+      },
+      {
+        "url": "https://www.tngs.tn.edu.tw/wp-content/uploads/sites/54/2026/12/財團法人溫世仁文教基金會「116年中小學作文比賽」實施計畫.pdf"
+      }
+    ]
+  },
+  "links": {
+    "official": "https://write.saylingwen.org",
+    "rules": [
+      {
+        "title": "116年中小學作文比賽實施計畫（PDF）",
+        "url": "https://www.mlsh.mlc.edu.tw/ischool/news/attached/29161/%E5%AF%A6%E6%96%BD%E8%A8%88%E7%95%AB.pdf"
+      }
+    ],
+    "registration": "https://write.saylingwen.org"
+  },
+  "found_via": [
+    {
+      "name": "苗栗高中 學生校外營隊、活動、比賽",
+      "url": "https://www.mlsh.mlc.edu.tw/ischool/public/news_view/show.php?nid=29161"
+    },
+    {
+      "name": "高師大附中 校外競賽與活動",
+      "url": "https://www.nknush.kh.edu.tw/announcement/25362/%e6%ba%ab%e4%b8%96%e4%bb%81%e6%96%87%e6%95%99%e5%9f%ba%e9%87%91%e6%9c%83%e3%80%8c116%e5%b9%b4%e4%b8%ad%e5%b0%8f%e5%ad%b8%e4%bd%9c%e6%96%87%e6%af%94%e8%b3%bd%e3%80%8d%e5%af%a6%e6%96%bd%e8%a8%88/"
+    },
+    {
+      "name": "臺南女中 學生競賽",
+      "url": "https://www.tngs.tn.edu.tw/2026/12/31/%e8%b2%a1%e5%9c%98%e6%b3%95%e4%ba%ba%e6%ba%ab%e4%b8%96%e4%bb%81%e6%96%87%e6%95%99%e5%9f%ba%e9%87%91%e6%9c%83%e3%80%8c116%e5%b9%b4%e4%b8%ad%e5%b0%8f%e5%ad%b8%e4%bd%9c%e6%96%87%e6%af%94%e8%b3%bd/"
+    }
+  ],
+  "verification": {
+    "last_verified": "2027-01-01",
+    "method": "dual",
+    "unread": [
+      "活動網站的作品掃描格式說明",
+      "活動網站的參賽稿紙"
+    ],
+    "note": null,
+    "readers": [
+      "claude-opus-5-6",
+      "claude-opus-5-6"
+    ]
+  },
+  "first_seen": "2027-01-01",
+  "updated": "2027-01-01"
+}

@@ -3,7 +3,7 @@ title: "第二屆揚雄畫嘉盃學生繪畫比賽"
 description: "國小五、六年級、國中與竹崎高中學生個人以「諸羅風情」為主題，繪製描繪嘉義景點與人文的原創畫作。"
 appliesTo: "第二屆 這一屆"
 caveat: "報名已於 2026-12-24 截止。"
-lastVerified: 2026-12-31
+lastVerified: 2027-01-01
 kind: "contest"
 deadline: "2026-12-24"
 sources:

@@ -3,7 +3,7 @@ title: "無毒世代·舞所不在｜REAL BEAT 舞蹈競賽"
 description: "國小至大專在學學生 2 至 9 人組隊，創作並演出融入反毒精神的街舞或流行舞蹈。"
 appliesTo: "2027 這一屆"
 caveat: "高中職學生與大專生或社會人士同組評比。初審影片長度，bountyhunter.co 提供的活動簡章寫 3 至 4 分鐘，高師大附中公告所附的活動簡章寫 60~90 秒。備取隊伍，前者寫另取 2 隊，後者寫其餘符合資格的隊伍依成績排序列為備取。"
-lastVerified: 2026-12-31
+lastVerified: 2027-01-01
 kind: "contest"
 deadline: "2027-01-17"
 sources:

@@ -3,7 +3,7 @@ title: "2027新唐人國際小提琴大賽"
 description: "1998-09-17 至 2011-09-16 出生的各國小提琴手以演奏影片報名，入選者到紐約現場比賽。"
 appliesTo: "2027 這一屆"
 caveat: "高中職學生與大專生或社會人士同組評比。"
-lastVerified: 2026-12-31
+lastVerified: 2027-01-01
 kind: "contest"
 deadline: "2027-06-16"
 sources:

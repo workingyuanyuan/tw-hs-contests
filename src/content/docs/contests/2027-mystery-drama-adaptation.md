@@ -3,7 +3,7 @@ title: "第一屆《推理》短劇改編獎"
 description: "個人或團隊選一篇《推理》雜誌復刊後刊載的原創小說，取得授權後改編成短劇影片。"
 appliesTo: "第一屆 這一屆"
 caveat: "高中職學生與大專生或社會人士同組評比。"
-lastVerified: 2026-12-31
+lastVerified: 2027-01-01
 kind: "contest"
 deadline: "2027-02-28"
 sources:

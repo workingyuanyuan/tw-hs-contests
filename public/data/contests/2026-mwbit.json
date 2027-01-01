@@ -1,13 +1,21 @@
 {
   "schema": 1,
   "id": "2026-mwbit",
-  "title": "數學無國界大賽",
+  "title": "2026-2027賽季數學無國界大賽",
   "edition": "2026-2027 賽季",
-  "summary": "1 至 12 年級學生個人參加兩輪英文數學測驗，依成績或配額晉級在保加利亞舉行的夏季總決賽。",
+  "summary": "1 至 12 年級學生個人參加全英文數學測驗，兩輪積分賽取金、銀、銅獎，並可爭取總決賽資格。",
   "organizers": [
     {
-      "name": "中華數學協會",
+      "name": "保加利亞數學無國界組委會",
       "role": "主辦"
+    },
+    {
+      "name": "中華數學協會",
+      "role": "承辦"
+    },
+    {
+      "name": "數學俱樂部",
+      "role": "承辦"
     }
   ],
   "categories": [
@@ -32,7 +40,7 @@
     "evidence": [
       {
         "url": "https://www.csghs.tp.edu.tw/wp-content/uploads/doc/zs8112/【2026-27 MWB 數學無國界第二輪競賽】.pdf",
-        "quote": "考試對象：1至12 年級（按照出生年報考，可跳級參賽）。"
+        "quote": "五、考試對象：1至12 年級（按照出生年報考，可跳級參賽）。"
       },
       {
         "url": "https://www.csghs.tp.edu.tw/wp-content/uploads/doc/zs8112/【2026-27 MWB 數學無國界第二輪競賽】.pdf",
@@ -41,69 +49,63 @@
       {
         "url": "https://www.csghs.tp.edu.tw/wp-content/uploads/doc/zs8112/【2026-27 MWB 數學無國界第二輪競賽】.pdf",
         "quote": "九、學生個人報名方式"
+      },
+      {
+        "url": "https://www.hccvs.hc.edu.tw/ischool/news/attached/26934/2026-2027%E8%B3%BD%E5%AD%A3%E6%95%B8%E5%AD%B8%E7%84%A1%E5%9C%8B%E7%95%8C%E5%A4%A7%E8%B3%BD%E5%87%BD.pdf",
+        "quote": "正本：全國各級學校"
       }
     ]
   },
   "dates": [
     {
       "kind": "registration_deadline",
-      "label": "第一輪競賽學校自辦考場報名截止",
+      "label": "第一輪競賽報名截止（學校自辦考場同日前提供名單與費用）",
       "date": "2026-10-19",
       "time": null,
-      "original": "於2026/10/19 前",
+      "original": "10/19(一)",
       "basis": "quote",
       "evidence": [
         {
-          "url": "https://www.csghs.tp.edu.tw/wp-content/uploads/doc/zs8112/【2026-27 MWB 數學無國界第二輪競賽】.pdf",
+          "url": "https://www.nknush.kh.edu.tw/wp-content/uploads/sites/129/2026/10/來文附件_6100201A00_ATTCH1.pdf",
+          "quote": "一、報名時間：即日起至10/19(一)報名截止。"
+        },
+        {
+          "url": "https://www.nknush.kh.edu.tw/wp-content/uploads/sites/129/2026/10/來文附件_6100201A00_ATTCH1.pdf",
           "quote": "於2026/10/19 前 \n學校提供參賽名單資料與費用給協會"
         }
       ]
     },
     {
       "kind": "other",
-      "label": "第一輪競賽學校自辦考場考試期間最後一日（10 月 28 日至 31 日擇一日）",
-      "date": "2026-10-31",
-      "time": null,
-      "original": "10/28~10/31 選擇一天",
-      "basis": "quote",
-      "evidence": [
-        {
-          "url": "https://www.csghs.tp.edu.tw/wp-content/uploads/doc/zs8112/【2026-27 MWB 數學無國界第二輪競賽】.pdf",
-          "quote": "10/28~10/31 選擇一天"
-        }
-      ]
-    },
-    {
-      "kind": "other",
-      "label": "第一輪競賽",
+      "label": "第一輪競賽考試（14:00～15:00）",
       "date": "2026-11-01",
       "time": "14:00",
-      "original": "2026/11/01 (日) 14:00 ~ 15:00",
+      "original": "2026 年11 月1 日(星期日) 14:00 ~ 15:00",
       "basis": "quote",
       "evidence": [
         {
-          "url": "https://www.csghs.tp.edu.tw/wp-content/uploads/doc/zs8112/【2026-27 MWB 數學無國界第二輪競賽】.pdf",
-          "quote": "MWB第一輪競賽 2026/11/01 (日) 14:00 ~ 15:00"
+          "url": "https://www.nknush.kh.edu.tw/wp-content/uploads/sites/129/2026/10/來文附件_6100201A00_ATTCH1.pdf",
+          "quote": "二、考試日期：2026 年11 月1 日(星期日) 14:00 ~ 15:00。"
         }
       ]
     },
     {
       "kind": "result_announcement",
-      "label": "第一輪競賽學校自辦考場成績公告（大約日期）",
+      "label": "第一輪競賽成績公告（學校自辦考場，日期為約略）",
       "date": "2026-11-16",
       "time": null,
       "original": "大約11/16",
       "basis": "quote",
       "evidence": [
         {
-          "url": "https://www.csghs.tp.edu.tw/wp-content/uploads/doc/zs8112/【2026-27 MWB 數學無國界第二輪競賽】.pdf",
+          "url": "https://www.nknush.kh.edu.tw/wp-content/uploads/sites/129/2026/10/來文附件_6100201A00_ATTCH1.pdf",
           "quote": "大約11/16 \n成績於網站公告"
         }
       ]
     },
     {
       "kind": "registration_deadline",
-      "label": "第二輪競賽個人報名截止",
+      "label": "第二輪競賽報名截止（學校自辦考場同日前提供名單與費用）",
       "date": "2027-02-02",
       "time": null,
       "original": "2/2(二)",
@@ -111,18 +113,8 @@
       "evidence": [
         {
           "url": "https://www.csghs.tp.edu.tw/wp-content/uploads/doc/zs8112/【2026-27 MWB 數學無國界第二輪競賽】.pdf",
-          "quote": "報名時間：即日起至2/2(二)報名截止。"
-        }
-      ]
-    },
-    {
-      "kind": "registration_deadline",
-      "label": "第二輪競賽學校自辦考場報名截止",
-      "date": "2027-02-02",
-      "time": null,
-      "original": "於2/2 前",
-      "basis": "quote",
-      "evidence": [
+          "quote": "一、報名時間：即日起至2/2(二)報名截止。"
+        },
         {
           "url": "https://www.csghs.tp.edu.tw/wp-content/uploads/doc/zs8112/【2026-27 MWB 數學無國界第二輪競賽】.pdf",
           "quote": "於2/2 前 \n學校提供參賽名單資料與費用給協會"
@@ -145,7 +137,7 @@
     },
     {
       "kind": "other",
-      "label": "第二輪競賽學校自辦考場考試期間最後一日（2 月 17 日至 20 日擇一日）",
+      "label": "第二輪競賽學校自辦考場考試期間最後一日（2/17～2/20 擇一日）",
       "date": "2027-02-20",
       "time": null,
       "original": "2/17~2/20 選擇一天",
@@ -153,13 +145,13 @@
       "evidence": [
         {
           "url": "https://www.csghs.tp.edu.tw/wp-content/uploads/doc/zs8112/【2026-27 MWB 數學無國界第二輪競賽】.pdf",
-          "quote": "2/17~2/20 選擇一天"
+          "quote": "2/17~2/20 選擇一天 \n在學校舉行考試（擇一日舉辦）"
         }
       ]
     },
     {
       "kind": "other",
-      "label": "第二輪競賽線上考試",
+      "label": "第二輪競賽線上考試（09:30～10:30）",
       "date": "2027-02-21",
       "time": "09:30",
       "original": "2027 年2 月21 日(星期日) 9:30 ~ 10:30",
@@ -167,13 +159,13 @@
       "evidence": [
         {
           "url": "https://www.csghs.tp.edu.tw/wp-content/uploads/doc/zs8112/【2026-27 MWB 數學無國界第二輪競賽】.pdf",
-          "quote": "考試日期：2027 年2 月21 日(星期日) 9:30 ~ 10:30。"
+          "quote": "二、考試日期：2027 年2 月21 日(星期日) 9:30 ~ 10:30。"
         }
       ]
     },
     {
       "kind": "result_announcement",
-      "label": "第二輪競賽學校自辦考場成績公告（大約日期）",
+      "label": "第二輪競賽成績公告（學校自辦考場，日期為約略）",
       "date": "2027-03-10",
       "time": null,
       "original": "大約3/10",
@@ -186,22 +178,8 @@
       ]
     },
     {
-      "kind": "other",
-      "label": "第二輪競賽學校自辦考場證書與獎牌提供（大約日期）",
-      "date": "2027-04-13",
-      "time": null,
-      "original": "大約4/13",
-      "basis": "quote",
-      "evidence": [
-        {
-          "url": "https://www.csghs.tp.edu.tw/wp-content/uploads/doc/zs8112/【2026-27 MWB 數學無國界第二輪競賽】.pdf",
-          "quote": "大約4/13 \n提供證書與獎牌"
-        }
-      ]
-    },
-    {
       "kind": "final_event",
-      "label": "夏季總決賽首日（至 7 月 6 日）",
+      "label": "夏季總決賽開始（至 7 月 6 日，保加利亞）",
       "date": "2027-07-02",
       "time": null,
       "original": "2027/07/02 (五) ~ 2027/07/06 (二)",
@@ -216,38 +194,30 @@
   ],
   "deliverables": [
     {
-      "stage": "第二輪競賽（個人報名）",
-      "what": "60 分鐘作答 20 題填充題，滿分 40 分，可攜帶紙本英文字典或一張 A4 單字表",
+      "stage": "第一輪競賽",
+      "what": "60 分鐘、20 題填充題的英文試卷，1 至 6 年級組附中文翻譯；實體考場應試，非考區縣市、東部及離島地區可線上應試",
+      "how": "onsite"
+    },
+    {
+      "stage": "第二輪競賽",
+      "what": "60 分鐘、20 題填充題的全英文試卷，可攜帶紙本英文字典或一張 A4 單字表；同校 10 人以上可申請在校自辦考場",
       "how": "online"
     },
     {
-      "stage": "第二輪競賽（學校自辦考場）",
-      "what": "在學校以紙本試卷及答題卷應考，由學校將答題檔案交給協會",
+      "stage": "夏季總決賽",
+      "what": "在兩輪積分賽贏得至少一枚獎牌者，到保加利亞內賽伯爾參賽",
       "how": "onsite"
     }
   ],
   "attendance": {
-    "value": "finalists",
-    "where": "夏季總決賽：保加利亞內賽伯爾",
-    "basis": "quote",
-    "evidence": [
-      {
-        "url": "https://www.csghs.tp.edu.tw/wp-content/uploads/doc/zs8112/【2026-27 MWB 數學無國界第二輪競賽】.pdf",
-        "quote": "夏季總決賽於7月在保加利亞－內 \n賽伯爾舉行。"
-      },
-      {
-        "url": "https://www.csghs.tp.edu.tw/wp-content/uploads/doc/zs8112/【2026-27 MWB 數學無國界第二輪競賽】.pdf",
-        "quote": "所\n有在前兩輪積分賽贏得至少一枚獎牌的參賽者都可進入決賽。"
-      },
-      {
-        "url": "https://www.csghs.tp.edu.tw/wp-content/uploads/doc/zs8112/【2026-27 MWB 數學無國界第二輪競賽】.pdf",
-        "quote": "本次僅開設線上考區。"
-      }
-    ]
+    "value": "unknown",
+    "where": "夏季總決賽在保加利亞內賽伯爾；第二輪競賽為線上考區；第一輪競賽設台北、新竹、台中、高雄實體考場及線上考場",
+    "basis": "unread",
+    "evidence": []
   },
   "fee": {
     "value": "required",
-    "amount": "第二輪競賽個人報名 1,000 元（另有其他方案及優惠）；學校自辦考場每位考生 900 元",
+    "amount": "每輪個人報名 1000 元（其他方案及優惠見報名表單）；學校自辦考場每位考生 900 元；報名後不退費",
     "basis": "quote",
     "evidence": [
       {
@@ -256,12 +226,20 @@
       },
       {
         "url": "https://www.csghs.tp.edu.tw/wp-content/uploads/doc/zs8112/【2026-27 MWB 數學無國界第二輪競賽】.pdf",
-        "quote": "參賽費用：學校自辦考場參賽費用為一位考生900 元"
+        "quote": "學校自辦考場參賽費用為一位考生900 元"
+      },
+      {
+        "url": "https://www.csghs.tp.edu.tw/wp-content/uploads/doc/zs8112/【2026-27 MWB 數學無國界第二輪競賽】.pdf",
+        "quote": "**報名無退費機制，請確定參加再報名**"
+      },
+      {
+        "url": "https://www.nknush.kh.edu.tw/wp-content/uploads/sites/129/2026/10/來文附件_6100201A00_ATTCH1.pdf",
+        "quote": "1000元（其他方案及優惠請參考報名表單）"
       }
     ]
   },
   "prizes": {
-    "text": "金獎 5%、銀獎 10%、銅獎 15%，頒獎牌及證書；其他參與者獲參與證書。答對率 50% 或銅獎以上者另獲合格證書。",
+    "text": "金獎 5%、銀獎 10%、銅獎 15%，頒獎牌與對應獎項證書；其他參與者獲參與證書。答對率 50% 或銅獎以上者另獲合格證書。兩輪積分賽贏得至少一枚獎牌者可進入總決賽。",
     "basis": "quote",
     "evidence": [
       {
@@ -271,6 +249,10 @@
       {
         "url": "https://www.csghs.tp.edu.tw/wp-content/uploads/doc/zs8112/【2026-27 MWB 數學無國界第二輪競賽】.pdf",
         "quote": "若答對率為 50%或銅獎以上者，將額外獲得本會授權頒發之「合格證書」。"
+      },
+      {
+        "url": "https://www.csghs.tp.edu.tw/wp-content/uploads/doc/zs8112/【2026-27 MWB 數學無國界第二輪競賽】.pdf",
+        "quote": "有在前兩輪積分賽贏得至少一枚獎牌的參賽者都可進入決賽。"
       }
     ]
   },
@@ -279,10 +261,10 @@
     "basis": "absent",
     "evidence": [
       {
-        "url": "https://www.csghs.tp.edu.tw/news/%e8%bd%89%e7%9f%a5%e4%b8%ad%e8%8f%af%e6%95%b8%e5%ad%b8%e5%8d%94%e6%9c%83%ef%bc%8c%e3%80%8c2026-2027%e8%b3%bd%e5%ad%a3%e6%95%b8%e5%ad%b8%e7%84%a1%e5%9c%8b%e7%95%8c%e5%a4%a7%e8%b3%bd/"
+        "url": "https://www.csghs.tp.edu.tw/wp-content/uploads/doc/zs8112/【2026-27 MWB 數學無國界第二輪競賽】.pdf"
       },
       {
-        "url": "https://www.csghs.tp.edu.tw/wp-content/uploads/doc/zs8112/【2026-27 MWB 數學無國界第二輪競賽】.pdf"
+        "url": "https://www.nknush.kh.edu.tw/wp-content/uploads/sites/129/2026/10/來文附件_6100201A00_ATTCH1.pdf"
       }
     ]
   },
@@ -290,36 +272,44 @@
     "official": null,
     "rules": [
       {
-        "title": "2026-27 MWB 數學無國界第二輪競賽簡章",
-        "url": "https://www.csghs.tp.edu.tw/wp-content/uploads/doc/zs8112/【2026-27 MWB 數學無國界第二輪競賽】.pdf"
+        "title": "第二輪競賽簡章（PDF）",
+        "url": "https://www.hccvs.hc.edu.tw/ischool/news/attached/26934/%E6%95%B8%E5%AD%B8%E7%84%A1%E5%9C%8B%E7%95%8C.pdf"
+      },
+      {
+        "title": "第一輪競賽簡章（PDF）",
+        "url": "https://www.nknush.kh.edu.tw/wp-content/uploads/sites/129/2026/10/來文附件_6100201A00_ATTCH1.pdf"
       }
     ],
     "registration": "https://forms.gle/iqTp4YxScoPiZxm36"
   },
   "found_via": [
     {
+      "name": "forms.gle",
+      "url": "https://forms.gle/iqTp4YxScoPiZxm36"
+    },
+    {
       "name": "中山女高 最新消息",
       "url": "https://www.csghs.tp.edu.tw/news/%e8%bd%89%e7%9f%a5%e4%b8%ad%e8%8f%af%e6%95%b8%e5%ad%b8%e5%8d%94%e6%9c%83%ef%bc%8c%e3%80%8c2026-2027%e8%b3%bd%e5%ad%a3%e6%95%b8%e5%ad%b8%e7%84%a1%e5%9c%8b%e7%95%8c%e5%a4%a7%e8%b3%bd/"
     }
   ],
   "verification": {
-    "last_verified": "2026-12-31",
+    "last_verified": "2027-01-01",
     "method": "dual",
     "unread": [
-      "線上報名表單",
+      "學校自辦考場報名表格（附件 Excel 檔）",
+      "線上報名表單（其他方案及優惠）",
       "參考樣題",
-      "考試知識點",
-      "學校自辦考場報名表格範例（Excel 檔）"
+      "考試知識點"
     ],
-    "note": null,
+    "note": "兩次讀取不一致，未列出：到場：finalists 對 all",
     "readers": [
       "claude-opus-5-6",
       "claude-opus-5-6"
     ]
   },
   "first_seen": "2026-11-24",
-  "updated": "2026-12-29",
-  "conflict": "簡章對第二輪競賽學校自辦考場繳交學生答題檔案的期限，英文寫 2 月 20 日前（Before Feb.20），中文寫 2 月 22 日前。",
+  "updated": "2027-01-01",
+  "conflict": "第二輪競賽的考試時間，第一輪競賽簡章與賽季海報寫 10:00～11:00，第二輪競賽簡章、協會來函與第二輪海報寫 09:30～10:30。學校自辦考場繳交第二輪答題檔案的期限，第二輪競賽簡章的英文寫 2 月 20 日前，中文寫 2/22 前。",
   "level": "verified",
   "url": "https://yuanaruru.com/tw-hs-contests/contests/2026-mwbit/",
   "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2026-mwbit.md"

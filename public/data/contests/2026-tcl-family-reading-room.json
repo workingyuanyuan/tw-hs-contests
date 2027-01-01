@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "id": "2026-tcl-family-reading-room",
-  "title": "2026「家家有個小書房」",
+  "title": "家家有個小書房",
   "edition": "2026",
-  "summary": "臺中市立圖書館家庭借閱證讀者以「讀家光景」為主題，繳交與推薦書籍的合照及分享文字。",
+  "summary": "持臺中市立圖書館家庭借閱證的讀者，以「讀家光景」為題，繳交與愛書的合照及推薦文字。",
   "organizers": [
     {
       "name": "臺中市立圖書館",
@@ -11,8 +11,8 @@
     }
   ],
   "categories": [
-    "影音",
-    "語文與寫作"
+    "語文與寫作",
+    "影音"
   ],
   "eligibility": {
     "levels": [
@@ -55,25 +55,21 @@
   "dates": [
     {
       "kind": "submission_deadline",
-      "label": "線上報名並上傳作品截止",
+      "label": "線上報名及作品上傳截止",
       "date": "2026-12-31",
       "time": null,
-      "original": "115年12月31日",
+      "original": "115年11月1日至115年12月31日止",
       "basis": "quote",
       "evidence": [
         {
           "url": "https://www.library.taichung.gov.tw/theme/content/index?Parser=1,51,137",
           "quote": "五、徵件期間：115年11月1日至115年12月31日止(逾期不受理)。"
-        },
-        {
-          "url": "https://www.library.taichung.gov.tw/theme/latestevent/Details?Parser=9,51,136,,,,1956",
-          "quote": "活動期間：2026 年 11 月 1 日（日）至 12 月 31 日（四）"
         }
       ]
     },
     {
       "kind": "result_announcement",
-      "label": "評選結果公布",
+      "label": "評選結果公布（預計 116 年 1 月底前）",
       "date": null,
       "time": null,
       "original": "116年1月底前",
@@ -89,16 +85,11 @@
   "deliverables": [
     {
       "stage": "投稿",
-      "what": "與最喜歡或最想推薦的一本書的合照，畫面須同時有人與書，照片檔案 1MB 以上、10MB 以下",
+      "what": "人與書同時入鏡的合照（檔案 1MB 以上、10MB 以下），附至少 100 字的分享說明",
       "how": "online"
     },
     {
-      "stage": "投稿",
-      "what": "至少 100 字的分享說明，例如推薦這本書或喜歡它的理由",
-      "how": "online"
-    },
-    {
-      "stage": "獲選優選或佳作後",
+      "stage": "獲選優選、佳作後",
       "what": "填寫並回傳專屬利用授權同意書",
       "how": "unknown"
     }
@@ -110,9 +101,6 @@
     "evidence": [
       {
         "url": "https://www.library.taichung.gov.tw/theme/content/index?Parser=1,51,137"
-      },
-      {
-        "url": "https://www.library.taichung.gov.tw/theme/latestevent/Details?Parser=9,51,136,,,,1956"
       }
     ]
   },
@@ -123,14 +111,11 @@
     "evidence": [
       {
         "url": "https://www.library.taichung.gov.tw/theme/content/index?Parser=1,51,137"
-      },
-      {
-        "url": "https://www.library.taichung.gov.tw/theme/latestevent/Details?Parser=9,51,136,,,,1956"
       }
     ]
   },
   "prizes": {
-    "text": "整體優選 3 名，各 5,000 元電子禮券；整體佳作 5 名，各 2,000 元；照片佳作、文案佳作各 10 名，每名 1,000 元。投稿符合參賽主題資格者可獲參加獎 100 元電子禮券 1 份。作品未達評審認定標準者，獎項得從缺。",
+    "text": "整體優選 3 名各 5,000 元、整體佳作 5 名各 2,000 元、照片佳作 10 名各 1,000 元、文案佳作 10 名各 1,000 元，皆為電子禮券；作品未達評審認定標準者，獎項得從缺。投稿符合參賽主題資格者可得參加獎 100 元電子禮券 1 份，僅發放 1 次。",
     "basis": "quote",
     "evidence": [
       {
@@ -151,11 +136,15 @@
       },
       {
         "url": "https://www.library.taichung.gov.tw/theme/content/index?Parser=1,51,137",
+        "quote": "作品未達評審認定標準者，獎項得從缺。"
+      },
+      {
+        "url": "https://www.library.taichung.gov.tw/theme/content/index?Parser=1,51,137",
         "quote": "凡投稿符合參賽主題資格，可獲得參加獎100元電子禮券1份。"
       },
       {
         "url": "https://www.library.taichung.gov.tw/theme/content/index?Parser=1,51,137",
-        "quote": "作品未達評審認定標準者，獎項得從缺。"
+        "quote": "可重複投稿，作品認定最後投稿件，惟參加獎僅發放1次。"
       }
     ]
   },
@@ -165,9 +154,6 @@
     "evidence": [
       {
         "url": "https://www.library.taichung.gov.tw/theme/content/index?Parser=1,51,137"
-      },
-      {
-        "url": "https://www.library.taichung.gov.tw/theme/latestevent/Details?Parser=9,51,136,,,,1956"
       }
     ]
   },
@@ -215,22 +201,20 @@
     }
   ],
   "verification": {
-    "last_verified": "2026-12-31",
-    "method": "dual",
+    "last_verified": "2027-01-01",
+    "method": "single",
     "unread": [
       "線上報名表單",
       "專屬利用授權同意書"
     ],
     "note": null,
     "readers": [
-      "claude-opus-5-6",
       "claude-opus-5-6"
     ]
   },
   "first_seen": "2026-12-15",
-  "updated": "2026-12-31",
-  "conflict": "報名表單的連結不一致：活動簡章給 https://forms.gle/NGzZkjBAE1tSDeaU9 ，2026-10-30 的最新消息給 https://forms.gle/KTkF3wg2cVij6dqi9 ，活動海報的 QR code 則是 https://forms.gle/6Jg42wjK5MTEobuN8 。",
-  "level": "verified",
+  "updated": "2027-01-01",
+  "level": "checked",
   "url": "https://yuanaruru.com/tw-hs-contests/contests/2026-tcl-family-reading-room/",
   "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2026-tcl-family-reading-room.md"
 }

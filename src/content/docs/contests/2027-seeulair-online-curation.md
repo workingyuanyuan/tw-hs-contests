@@ -3,7 +3,7 @@ title: "美好域見2027「線上策展大賞」"
 description: "不限身分的創作者自選主題，策劃並佈置一座線上 3D 展間，每四個月評選一次。"
 appliesTo: "2027 這一屆"
 caveat: "高中職學生與大專生或社會人士同組評比。"
-lastVerified: 2026-12-31
+lastVerified: 2027-01-01
 kind: "contest"
 deadline: "2027-04-25"
 sources:

@@ -3,7 +3,7 @@ title: "世界前瞻設計獎（World Front Design Award，WFDA）"
 description: "不限年齡、身分與國籍的創作者，提出建築、產品、傳達、影像等領域的設計或藝術作品，參加國際評選。"
 appliesTo: "2026 Winter Season 這一屆"
 caveat: "報名已於 2026-12-30 23:59 截止。"
-lastVerified: 2026-12-31
+lastVerified: 2027-01-01
 kind: "contest"
 deadline: "2026-12-30"
 sources:

@@ -3,12 +3,8 @@
   "id": "2027-bamboo-craft-design",
   "title": "第一屆116年度竹藝美學設計競賽",
   "edition": "第一屆（116 年度）",
-  "summary": "個人或 2 人共同以竹材設計製作茶杯墊、茶盤、茶則等茶席器具。",
+  "summary": "個人或 2 人共同創作者以竹材設計製作茶席用的茶器具，提交原創竹藝作品參賽。",
   "organizers": [
-    {
-      "name": "南投縣政府文化局",
-      "role": "指導"
-    },
     {
       "name": "財團法人南投縣鄉讚文化藝術基金會",
       "role": "主辦"
@@ -16,6 +12,10 @@
     {
       "name": "南投縣竹藝學會",
       "role": "承辦"
+    },
+    {
+      "name": "南投縣政府文化局",
+      "role": "指導"
     }
   ],
   "categories": [
@@ -57,17 +57,13 @@
       "kind": "registration_deadline",
       "label": "線上報名及初審資料繳交截止",
       "date": "2027-03-31",
-      "time": "23:59",
+      "time": "24:00",
       "original": "116 年 3 月 31 日 24:00 止",
       "basis": "quote",
       "evidence": [
         {
           "url": "https://www.culture.ntpc.gov.tw/xceventsnews/cont?xsmsid=0g295700334178642420&sid=0Q316785169024490900",
           "quote": "報名截止：116 年 3 月 31 日 24:00 止，逾時不予受理。"
-        },
-        {
-          "url": "https://bhuntr.com/tw/competitions/0vz1p4qsm1y90t099r",
-          "quote": "2027-03-31 23:59:00 UTC+08:00"
         }
       ]
     },
@@ -115,7 +111,7 @@
     },
     {
       "kind": "result_announcement",
-      "label": "決審得獎名單公布（最晚日期）",
+      "label": "決審得獎名單公布（9 月 4 日前）",
       "date": "2027-09-04",
       "time": null,
       "original": "116 年 9 月 4 日前",
@@ -129,7 +125,7 @@
     },
     {
       "kind": "other",
-      "label": "頒獎暨作品展覽（預計）",
+      "label": "頒獎暨作品展覽（預計 9 月）",
       "date": null,
       "time": null,
       "original": "116 年 9 月（預計）",
@@ -138,6 +134,20 @@
         {
           "url": "https://www.culture.ntpc.gov.tw/xceventsnews/cont?xsmsid=0g295700334178642420&sid=0Q316785169024490900",
           "quote": "116 年 9 月（預計）：頒獎暨作品展覽"
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "label": "參展作品退件（預計 10 月）",
+      "date": null,
+      "time": null,
+      "original": "116 年 10 月（預計）",
+      "basis": "quote",
+      "evidence": [
+        {
+          "url": "https://www.culture.ntpc.gov.tw/xceventsnews/cont?xsmsid=0g295700334178642420&sid=0Q316785169024490900",
+          "quote": "116 年 10 月（預計）：參展作品退件"
         }
       ]
     }
@@ -149,8 +159,8 @@
       "how": "online"
     },
     {
-      "stage": "複審（入圍者）",
-      "what": "實體作品，竹材占比 65% 以上，三年內未公開發表；茶杯墊等單一小型器具原則以 4 件為一組",
+      "stage": "複審（初審入圍者）",
+      "what": "實體作品：竹材占比 65% 以上、三年內未公開發表的原創作品；茶杯墊等單一小型器具原則以 4 件為一組",
       "how": "unknown"
     }
   ],
@@ -172,7 +182,7 @@
     ]
   },
   "prizes": {
-    "text": "金獎 1 名：獎金 10 萬元；優選 2 名：獎金各 5 萬元；兩者皆附獎座、獎狀及典藏專輯。佳作 10 名：獎金各 5,000 元，附獎狀及典藏專輯。作品未符評審標準時，得從缺或不足額錄取。",
+    "text": "金獎 1 名：獎金 10 萬元、獎座 1 只、獎狀 1 份、典藏專輯。優選 2 名：各獎金 5 萬元、獎座 1 只、獎狀 1 份、典藏專輯。佳作 10 名：各獎金 5,000 元、獎狀 1 份、典藏專輯。作品未符評審標準時，得從缺或不足額錄取。",
     "basis": "quote",
     "evidence": [
       {
@@ -218,7 +228,7 @@
     }
   ],
   "verification": {
-    "last_verified": "2026-12-31",
+    "last_verified": "2027-01-01",
     "method": "dual",
     "unread": [
       "競賽簡章",
@@ -231,7 +241,7 @@
     ]
   },
   "first_seen": "2026-12-29",
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "level": "verified",
   "url": "https://yuanaruru.com/tw-hs-contests/contests/2027-bamboo-craft-design/",
   "markdown": "https://yuanaruru.com/tw-hs-contests/contests/2027-bamboo-craft-design.md"

@@ -3,7 +3,7 @@
   "id": "2027-ntpc-documentary-award",
   "title": "新北市紀錄片獎（含齊柏林環境紀錄獎）",
   "edition": "2027",
-  "summary": "導演或製片提出尚未完成的紀錄片企畫，題目自訂；以臺灣環境議題為主體者可同時報名齊柏林環境紀錄獎。",
+  "summary": "紀錄片導演或製片以個人名義，為尚未完成的紀錄片提出拍攝企畫，獲選後完成影片。",
   "organizers": [
     {
       "name": "新北市政府新聞局",
@@ -33,7 +33,7 @@
       "全國"
     ],
     "nomination": "none",
-    "team_min": null,
+    "team_min": 1,
     "team_max": null,
     "teacher": "unknown",
     "basis": "quote",
@@ -63,13 +63,13 @@
       "evidence": [
         {
           "url": "https://bhuntr.com/tw/competitions/9don4sczjsx0ksgut6",
-          "quote": "報名系統開放\n2027‑01‑01"
+          "quote": "報名系統開放\n2027‑01‑01\n線上報名"
         }
       ]
     },
     {
-      "kind": "registration_deadline",
-      "label": "報名與提案資料收件截止（郵寄 DVD 以郵戳為憑）",
+      "kind": "submission_deadline",
+      "label": "線上報名與提案資料徵件截止（郵寄 DVD 以郵戳為憑）",
       "date": "2027-03-02",
       "time": "23:59",
       "original": "2027‑03‑02 23:59",
@@ -91,13 +91,13 @@
       "evidence": [
         {
           "url": "https://bhuntr.com/tw/competitions/9don4sczjsx0ksgut6",
-          "quote": "初審入圍公告\n2027‑03‑31 中午 12:00"
+          "quote": "初審入圍公告\n2027‑03‑31 中午 12:00\n官網及臉書粉專公告，個別通知"
         }
       ]
     },
     {
       "kind": "other",
-      "label": "公開提案會（複審）首日，至 4 月 17 日止，現場公布優選名單",
+      "label": "公開提案會（複審）第一天，至 4 月 17 日止",
       "date": "2027-04-15",
       "time": null,
       "original": "2027‑04‑15、04‑16、04‑17",
@@ -111,7 +111,7 @@
     },
     {
       "kind": "submission_deadline",
-      "label": "優選影片成片繳交截止",
+      "label": "複審優選影片成片繳交截止",
       "date": "2027-09-13",
       "time": "23:59",
       "original": "2027‑09‑13 23:59",
@@ -140,18 +140,13 @@
   ],
   "deliverables": [
     {
-      "stage": "報名",
-      "what": "線上報名表、第 1 序位報名人簽署的同意書；未成年人另交法定代理人同意書",
+      "stage": "報名（初審）",
+      "what": "線上報名表與第 1 序位報名人簽署的同意書；提案企畫書（創作緣起、logline、主題、故事概要、拍攝對象與場景、進度表、預算、調查資料圖片、團隊介紹、過往作品說明）",
       "how": "online"
     },
     {
-      "stage": "報名",
-      "what": "提案企畫書：創作緣起、logline、主題、故事概要、拍攝對象與場景、進度表、預算、調查資料圖片、團隊介紹、過往作品說明",
-      "how": "online"
-    },
-    {
-      "stage": "報名",
-      "what": "3 分鐘以內片花（中英字幕）與 3 分鐘以內導演作品精華，可用雲端連結或郵寄 DVD",
+      "stage": "報名（初審）",
+      "what": "3 分鐘以內片花（中英字幕）與 3 分鐘以內導演作品精華，附雲端連結或郵寄 DVD",
       "how": "online"
     },
     {
@@ -161,7 +156,7 @@
     },
     {
       "stage": "決審（複審優選影片）",
-      "what": "15–30 分鐘成片，附中英文字幕，HD 以上",
+      "what": "15–30 分鐘成片，中英文字幕，HD 以上",
       "how": "unknown"
     }
   ],
@@ -172,7 +167,11 @@
     "evidence": [
       {
         "url": "https://bhuntr.com/tw/competitions/9don4sczjsx0ksgut6",
-        "quote": "公開提案會（複審）\n2027‑04‑15、04‑16、04‑17\n提案 7 分鐘、問答 8 分鐘；現場公布優選名單"
+        "quote": "至多 24 件新北紀錄片、至多 6 件齊柏林環境紀錄獎入提案會"
+      },
+      {
+        "url": "https://bhuntr.com/tw/competitions/9don4sczjsx0ksgut6",
+        "quote": "提案 7 分鐘、問答 8 分鐘；現場公布優選名單"
       },
       {
         "url": "https://bhuntr.com/tw/competitions/9don4sczjsx0ksgut6",
@@ -187,28 +186,16 @@
     "evidence": []
   },
   "prizes": {
-    "text": "複審優選影片：拍攝基金 35 萬元（分 20 萬、15 萬元兩期）與優選證書。決審第 1 名獎金 10 萬元、第 2 名 8 萬元、第 3 名 6 萬元，各附獎座與獎狀；評審團特別獎 3 萬元與獎狀。各獎項未達水準得從缺。",
+    "text": "複審優選影片：拍攝基金 35 萬元（分兩期 20 萬、15 萬）與優選證書。決審：第 1 名 10 萬元、第 2 名 8 萬元、第 3 名 6 萬元，皆附獎座、獎狀；評審團特別獎 3 萬元、獎狀。各階段獎項未達水準得從缺。",
     "basis": "quote",
     "evidence": [
       {
         "url": "https://bhuntr.com/tw/competitions/9don4sczjsx0ksgut6",
-        "quote": "複審優選影片\n拍攝基金新臺幣 35 萬元（分兩期：20 萬、15 萬）；優選證書；可同時獲兩項獎資格"
+        "quote": "拍攝基金新臺幣 35 萬元（分兩期：20 萬、15 萬）；優選證書；可同時獲兩項獎資格"
       },
       {
         "url": "https://bhuntr.com/tw/competitions/9don4sczjsx0ksgut6",
-        "quote": "決審第 1 名\n獎金 10 萬元、獎座、獎狀"
-      },
-      {
-        "url": "https://bhuntr.com/tw/competitions/9don4sczjsx0ksgut6",
-        "quote": "決審第 2 名\n獎金 8 萬元、獎座、獎狀"
-      },
-      {
-        "url": "https://bhuntr.com/tw/competitions/9don4sczjsx0ksgut6",
-        "quote": "決審第 3 名\n獎金 6 萬元、獎座、獎狀"
-      },
-      {
-        "url": "https://bhuntr.com/tw/competitions/9don4sczjsx0ksgut6",
-        "quote": "評審團特別獎\n獎金 3 萬元、獎狀"
+        "quote": "決審第 1 名\n獎金 10 萬元、獎座、獎狀\n決審第 2 名\n獎金 8 萬元、獎座、獎狀\n決審第 3 名\n獎金 6 萬元、獎座、獎狀\n評審團特別獎\n獎金 3 萬元、獎狀"
       },
       {
         "url": "https://bhuntr.com/tw/competitions/9don4sczjsx0ksgut6",
@@ -228,17 +215,22 @@
   },
   "found_via": [
     {
+      "name": "www.doc.ntpc.gov.tw",
+      "url": "http://www.doc.ntpc.gov.tw"
+    },
+    {
       "name": "獎金獵人 競賽平台",
       "url": "https://bhuntr.com/tw/competitions/9don4sczjsx0ksgut6"
     }
   ],
   "verification": {
-    "last_verified": "2026-12-25",
+    "last_verified": "2027-01-01",
     "method": "dual",
     "unread": [
       "新北市紀錄片獎官方網站的徵件辦法",
-      "報名表",
-      "同意書"
+      "線上報名表",
+      "報名人同意書",
+      "法定代理人同意書"
     ],
     "note": null,
     "readers": [
@@ -247,5 +239,5 @@
     ]
   },
   "first_seen": "2026-12-25",
-  "updated": "2026-12-25"
+  "updated": "2027-01-01"
 }
