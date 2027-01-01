@@ -16,8 +16,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "pipeline"))
 from validate import entry_deadline, one_school  # noqa: E402
 
 
-def rec(*dates):
-    return {"dates": [{"kind": k, "date": d, "time": None, "label": label} for k, d, label in dates]}
+def rec(*dates, title=""):
+    return {"title": title, "dates": [{"kind": k, "date": d, "time": None, "label": label} for k, d, label in dates]}
 
 
 REG, SUB, OTHER = "registration_deadline", "submission_deadline", "other"
@@ -53,6 +53,12 @@ CASES = [
     (rec((SUB, "2026-09-30", "報名截止，參賽作品寄達大業國中輔導室（以郵戳日期為憑）")), ("2026-09-30", "")),
     # later rounds still do not count
     (rec((REG, "2026-12-01", "報名截止"), (REG, "2027-01-10", "決賽報名截止")), ("2026-12-01", "")),
+    # a contest that is itself a 複賽: its 複賽 registration is the new entrant's, whatever else has a deadline
+    # (2027-agri-food-project-creative-semifinal, second reading of 2027-01-01)
+    (rec((REG, "2026-12-10", "未取得學籍之非學校型態實驗教育學生初賽報名截止"), (REG, "2027-02-17", "複賽線上報名截止"),
+         (REG, "2027-03-26", "複賽入圍隊伍決賽報名截止"), title="農業群、食品群116年專題實作及創意競賽複賽"), ("2027-02-17", "")),
+    (rec((REG, "2026-12-10", "初賽報名截止"), (REG, "2027-02-17", "複賽線上報名截止"), title="115 年創意競賽"),
+     ("2026-12-10", "")),
     (rec((OTHER, "2027-01-08", "國立斗六高中學生校內報名截止")), None),
 ]
 

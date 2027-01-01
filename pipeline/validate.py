@@ -36,6 +36,9 @@ LATER_ROUND = re.compile(r"決賽|複賽|複審|入圍|晉級|決選|補件")
 # (「高中組校內科展辦畢及決賽線上報名截止」): for a contest entered through the school, that is its deadline.
 SCHOOL_ROUND_END = re.compile(r"校內[^，。；]*?(辦畢|辦理完畢|完成)")
 QUALIFIED = re.compile(r"入圍|晉級")
+# A contest that is itself a 複賽, its first round held in each school (「化工群116年專題實作及創意競賽複賽」):
+# its 「複賽線上報名截止」 is the deadline of a new entrant.
+OWN_SEMIFINAL = re.compile(r"複賽[」』）)]?$")
 # A deadline one school sets for its own students when it forwards another organizer's contest
 # (「國立斗六高中學生校內報名截止」): not the contest's, for no other school's students. It neither opens
 # nor closes the contest, and it is no supported deadline (KEY_FACTS). A label that addresses every school
@@ -94,8 +97,8 @@ def entry_deadline(rec, today: str = TODAY, now: str = NOW):
     """The deadline a new entrant must meet, as (date, time or ""); None when the documents give no deadline
     of the organizer's. contest_state says whether the contest is still open.
 
-    Deadlines for entrants already through a round (LATER_ROUND, but for SCHOOL_ROUND_END) and one
-    school's own deadline (ONE_SCHOOL) do not count; the registration for a final that senior high enters
+    Deadlines for entrants already through a round (LATER_ROUND, but for SCHOOL_ROUND_END and the 複賽
+    of a contest that is a 複賽, OWN_SEMIFINAL) and one school's own deadline (ONE_SCHOOL) do not count; the registration for a final that senior high enters
     directly does (straight_to_final). Registration deadlines count; without any,
     submission deadlines do; deadlines of a division of other levels only (OTHER_LEVELS) count after
     both. When the labels leave out every deadline (「決賽網路報名截止」 as the only one, its first round held in
@@ -107,6 +110,10 @@ def entry_deadline(rec, today: str = TODAY, now: str = NOW):
     open while one stage is), else the last one: then the contest is closed. Pages, archive,
     re-check and the comparison of two readings use this date."""
     direct = straight_to_final(rec)
+    semifinal = bool(OWN_SEMIFINAL.search((rec.get("title") or "").strip()))
+
+    def binds_new(label):
+        return counts(label.replace("複賽", "") if semifinal else label)
 
     def dated(binds):
         for senior_high in (True, False):
@@ -116,11 +123,11 @@ def entry_deadline(rec, today: str = TODAY, now: str = NOW):
                                    and for_senior_high(d["label"]) == senior_high):
                     return found
         return []
-    found = dated(lambda d: counts(d["label"])
+    found = dated(lambda d: binds_new(d["label"])
                   or direct and d["kind"] == "registration_deadline" and final_entry(d["label"]))
     if not found:
         found = dated(lambda d: not QUALIFIED.search(d["label"])) or dated(lambda d: True)
-        undecided = any(d["kind"] in DEADLINES and not d["date"] and counts(d["label"]) for d in rec["dates"])
+        undecided = any(d["kind"] in DEADLINES and not d["date"] and binds_new(d["label"]) for d in rec["dates"])
         if undecided and found and not passed(found[-1], today, now):
             return None
     if not found:
