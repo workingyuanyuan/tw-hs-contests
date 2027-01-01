@@ -34,6 +34,8 @@ Not decided by the owner; change them when the work calls for it.
 
 - The skin draws no text with CSS `content` but the brackets of a footnote mark and the glyph of its back link. Overrides: `MarkdownContent`, `ThemeSelect`, `SiteTitle` (the header links the three sidebar groups, 依截止月份, 依類別 and 封存) and `Footer`.
 
+- `public/assistant/`: a page of its own that searches the catalogue, by form or by asking an assistant on the visitor's AI key. Read its `README.md` before changing it.
+
 ## Records
 
 - `data/schema/contest.schema.json` defines a record. Field descriptions are in the schema; read it before writing a record.

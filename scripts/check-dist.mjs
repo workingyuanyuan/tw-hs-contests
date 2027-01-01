@@ -320,6 +320,8 @@ async function main() {
 	const moved = readMoved();
 	const expectedHtml = new Set([...pages, ...moved].map((p) => fileOf(p.id)));
 	for (const file of htmlFiles) {
+		// public/assistant/ is a page of its own, outside the content collection (its README.md).
+		if (file.startsWith('assistant/')) continue;
 		if (file !== '404.html' && !expectedHtml.has(file)) fail(file, 'HTML page without a content entry');
 	}
 

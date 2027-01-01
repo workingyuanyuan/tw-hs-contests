@@ -1,0 +1,11 @@
+{
+  "networks": [
+    {
+      "name": "taiwan_contest_finder"
+    }
+  ],
+  "actions": {
+    "version": 1,
+    "module": "./bridge-actions.js"
+  }
+}

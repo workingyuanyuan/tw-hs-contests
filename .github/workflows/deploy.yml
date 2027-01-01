@@ -87,6 +87,8 @@ jobs:
       - uses: actions/upload-pages-artifact@v5
         with:
           path: dist
+          # assistant/.well-known/ holds the files other agent sites look for.
+          include-hidden-files: true
 
   deploy:
     needs: build

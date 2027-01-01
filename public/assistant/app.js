@@ -1,0 +1,98 @@
+// The page's own search and notice. The assistant calls the same functions as the form.
+import { ContestData } from "./contest-data.js";
+import { CATEGORIES, LEVELS, REGIONS } from "./contest-tools.js";
+
+const PAGE_SIZE = 20;
+const FIELDS = ["keyword", "category", "level", "region", "dueBy"];
+
+class ContestPage {
+  constructor() {
+    this.form = document.querySelector("#search");
+    this.inputs = Object.fromEntries(FIELDS.map((name) => [name, document.querySelector(`#f-${name}`)]));
+    this.count = document.querySelector("#count");
+    this.list = document.querySelector("#results");
+    this.notice = document.querySelector("#notice");
+    this.noticeTitle = document.querySelector("#notice-title");
+    this.noticeText = document.querySelector("#notice-text");
+    this.copied = document.querySelector("#copied");
+    for (const [name, values] of [["category", CATEGORIES], ["level", LEVELS], ["region", REGIONS]]) {
+      this.inputs[name].append(...values.map((value) => new Option(value, value)));
+    }
+    this.form.addEventListener("submit", (event) => {
+      event.preventDefault();
+      void this.searchFromForm();
+    });
+    document.querySelector("#copy").addEventListener("click", () => void this.copy());
+  }
+
+  /** Show matching contests on the page and put the same conditions in the form. */
+  async show(filters) {
+    const result = (await ContestData.load()).find({ ...filters, limit: PAGE_SIZE });
+    if (!result.ok) return result;
+    for (const name of FIELDS) this.inputs[name].value = filters[name] ?? "";
+    this.count.textContent = result.total > PAGE_SIZE
+      ? `${result.total} 項比賽，先列最早截止的 ${PAGE_SIZE} 項`
+      : `${result.total} 項比賽`;
+    this.list.replaceChildren(...result.contests.map((c) => this.row(c)));
+    return { ok: true, total: result.total, shown: result.contests.map(({ id, title, deadline }) => ({ id, title, deadline })) };
+  }
+
+  row(c) {
+    const item = document.createElement("li");
+    const date = document.createElement("span");
+    date.className = "due";
+    date.textContent = c.deadlineTime ? `${c.deadline} ${c.deadlineTime}` : c.deadline;
+    const link = document.createElement("a");
+    link.href = c.url;
+    link.textContent = c.title;
+    const summary = document.createElement("p");
+    summary.textContent = c.summary;
+    const button = document.createElement("button");
+    button.type = "button";
+    button.textContent = "轉發文字";
+    button.setAttribute("aria-label", `${c.title}：轉發文字`);
+    button.addEventListener("click", async () => {
+      await this.showNotice({ id: c.id });
+      this.noticeTitle.focus();
+    });
+    item.append(date, link, summary, button);
+    return item;
+  }
+
+  /** Show the notice for one contest, ready to copy. */
+  async showNotice({ id }) {
+    const message = (await ContestData.load()).studentMessage({ id });
+    if (!message.ok) return message;
+    this.noticeText.textContent = message.text;
+    this.copied.textContent = "";
+    this.notice.hidden = false;
+    return message;
+  }
+
+  async searchFromForm() {
+    try {
+      const filters = Object.fromEntries(FIELDS.map((name) => [name, this.inputs[name].value.trim()]));
+      const result = await this.show(filters);
+      if (!result.ok) this.count.textContent = result.reason;
+    } catch (error) {
+      console.error(error);
+      this.count.textContent = "比賽資料讀取失敗，請重新整理。";
+    }
+  }
+
+  async copy() {
+    try {
+      await navigator.clipboard.writeText(this.noticeText.textContent);
+      this.copied.textContent = "已複製";
+    } catch {
+      this.copied.textContent = "無法複製，請選取文字。";
+    }
+  }
+}
+
+export class App {
+  static page = new ContestPage();
+}
+
+// In the browser, start with every open contest.
+if (typeof window !== "undefined") void App.page.searchFromForm();

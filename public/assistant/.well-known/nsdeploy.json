@@ -1,0 +1,18 @@
+{
+  "protocol": "nsdeploy-link/v1",
+  "exports": [
+    {
+      "network": "taiwan_contest_finder",
+      "front_man": "contest_guide",
+      "aliases": [
+        "taiwan_contest_finder",
+        "contest_guide"
+      ],
+      "url": "taiwan_contest_finder"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}

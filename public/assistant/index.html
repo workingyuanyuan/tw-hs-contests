@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-TW">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>找比賽｜高中職競賽目錄</title>
+    <meta name="description" content="用條件或一句話，找臺灣高中職學生現在可以報名的比賽。">
+    <link rel="canonical" href="https://yuanaruru.com/tw-hs-contests/assistant/">
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="assistant.css">
+    <link rel="stylesheet" href="page.css">
+    <script type="module" src="app.js"></script>
+    <script type="module" src="site.js"></script>
+  </head>
+  <body>
+    <header class="top"><a href="../">高中職競賽目錄</a></header>
+    <main>
+      <h1>找比賽</h1>
+      <p class="answer">臺灣高中職學生現在可以報名的比賽，用條件搜尋，或用一句話問助理。</p>
+      <p class="answer-en" lang="en">Contests that high school students in Taiwan can enter now. Search by condition, or ask the assistant in English or Chinese.</p>
+
+      <div class="columns">
+        <section aria-labelledby="search-heading">
+          <h2 id="search-heading">條件搜尋</h2>
+          <form id="search">
+            <label class="wide" for="f-keyword">關鍵字 <input id="f-keyword" type="search" maxlength="60" autocomplete="off"></label>
+            <label for="f-category">類別 <select id="f-category"><option value="">不限</option></select></label>
+            <label for="f-level">對象 <select id="f-level"><option value="">不限</option></select></label>
+            <label for="f-region">縣市 <select id="f-region"><option value="">不限</option></select></label>
+            <label for="f-dueBy">最晚截止日 <input id="f-dueBy" type="date"></label>
+            <button class="wide" type="submit">搜尋</button>
+          </form>
+          <div id="notice" hidden>
+            <h3 id="notice-title" tabindex="-1">轉發文字</h3>
+            <pre id="notice-text"></pre>
+            <button id="copy" type="button">複製</button>
+            <span id="copied" role="status"></span>
+          </div>
+          <p id="count" role="status">讀取比賽資料中</p>
+          <ol id="results"></ol>
+        </section>
+
+        <section id="assistant" class="assistant" aria-labelledby="assistant-heading">
+          <h2 id="assistant-heading">問助理</h2>
+          <p>例如「高職生這個月底前還能報名哪些資訊比賽？」</p>
+          <p class="assistant-note">你的訊息和助理查到的比賽資料，會傳給你在設定裡選的 AI 服務，費用由你的金鑰支付。請不要輸入學生個資。</p>
+          <p id="assistant-status" role="status">助理載入中。如果一直停在這裡，表示沒有載入成功，條件搜尋仍可使用。</p>
+          <div id="agent-app">
+            <div data-ns-slot="header"></div>
+            <div class="assistant-panels">
+              <div data-ns-slot="chat"></div>
+              <div data-ns-slot="agents"></div>
+            </div>
+            <div data-ns-slot="settings"></div>
+          </div>
+        </section>
+      </div>
+    </main>
+    <footer>日期皆為臺灣時間。報名資格與截止時間以主辦單位的簡章為準。</footer>
+  </body>
+</html>

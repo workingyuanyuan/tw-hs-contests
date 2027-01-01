@@ -1,0 +1,79 @@
+{
+  "brand": "高中職競賽目錄 助理",
+  "networks": [
+    {
+      "name": "taiwan_contest_finder",
+      "front_man": "contest_guide",
+      "hocon": "./taiwan_contest_finder.network.json",
+      "description": "用一句話問臺灣高中職學生現在能報名的比賽。Ask in Chinese or English.",
+      "tags": [
+        "agentified-website"
+      ],
+      "sample_queries": [
+        "有哪些資訊類的比賽，高職學生在這個月底前還能報名？",
+        "找雲林縣學生可以參加的影音比賽，列在頁面上",
+        "Which design contests can a vocational high school team still enter? Does the first one allow AI tools?",
+        "幫我寫一段最快截止那項美術比賽的轉發文字，我要給學生",
+        "幫我直接報名最近截止的比賽"
+      ]
+    }
+  ],
+  "llm_router": {
+    "base_url": "https://api.otari.ai/api/v1",
+    "mock": false,
+    "byok_router": "https://api.otari.ai/api/v1"
+  },
+  "allowed_peers": [],
+  "peer_policy": {
+    "mode": "closed",
+    "deny_origins": [],
+    "note": "Local agents and page-local actions only."
+  },
+  "agent_mcp": {
+    "protocol": "nsdeploy-agent-mcp/v1",
+    "network": "taiwan_contest_finder",
+    "front_man": "contest_guide",
+    "available": false,
+    "reason": "This is a static bundle; a public MCP facade requires an application host."
+  },
+  "theme": {
+    "primary": "#8c1d17"
+  },
+  "linking": {
+    "protocol": "nsdeploy-link/v1",
+    "exports": [
+      {
+        "network": "taiwan_contest_finder",
+        "front_man": "contest_guide",
+        "aliases": [
+          "taiwan_contest_finder",
+          "contest_guide"
+        ],
+        "url": "taiwan_contest_finder"
+      }
+    ],
+    "imports": [],
+    "link_updates": {
+      "mode": "browser-local"
+    }
+  },
+  "deployment": {
+    "mode": "static",
+    "self_contained_runtime": true,
+    "browser_mock": false,
+    "direct_byok": true,
+    "direct_mcp_requires_cors": true,
+    "public_mcp_facade": false
+  },
+  "actions": {
+    "version": 1,
+    "module": "./site-actions.js",
+    "bridge": "./bridge/action-bridge.html",
+    "agentTools": [
+      "find_contests",
+      "get_contest",
+      "show_contests",
+      "show_student_notice"
+    ]
+  }
+}
