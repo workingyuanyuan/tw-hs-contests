@@ -22,7 +22,7 @@ export const READS = [
   },
   {
     name: "get_contest",
-    description: "Read one contest's record: state (open, closed, cancelled), every date, who may enter, team size, school nomination, what to hand in, fee and the rule on using AI, with sentences quoted from the organizer. A value of unknown or not_mentioned means the organizer's documents do not say it. Call it before answering about one contest, with an id from website_find_contests.",
+    description: "Read one contest's record: state (open, closed, cancelled), every date, who may enter, team size, school nomination, what to hand in, fee and the rule on using AI, with sentences quoted from the organizer. Each thing to hand in names its stage: give a date for it only when the label of a date names that stage, and never the registration deadline for a later stage. A value of unknown or not_mentioned means the organizer's documents do not say it. Call it before answering about one contest, with an id from website_find_contests.",
     inputSchema: {
       type: "object", additionalProperties: false, required: ["id"],
       properties: { id: { type: "string", maxLength: 120, description: "Contest id from website_find_contests." } },

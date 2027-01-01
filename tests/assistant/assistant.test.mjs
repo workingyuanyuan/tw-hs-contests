@@ -99,6 +99,18 @@ test('every open contest gives details under the 64 KB limit and a clean notice'
 		assert.ok(m.ok && m.text.includes(c.deadline) && !/undefined|null|NaN/.test(m.text), c.id);
 	}
 });
+test('a notice never puts a later stage under the first deadline', () => {
+	let multi = 0;
+	for (const c of tools.rows.filter((r) => tools.state(r) === 'open')) {
+		const { text } = tools.studentMessage({ id: c.id });
+		const stages = new Set(c.deliverables.map((x) => x.stage));
+		if (stages.size < 2) continue;
+		multi += 1;
+		for (const x of c.deliverables) assert.ok(text.includes(`・${x.stage}：${x.what}`), `${c.id}: ${x.stage}`);
+		assert.ok(!/^要交：/m.test(text), c.id);
+	}
+	assert.ok(multi > 0);
+});
 test('bad input is refused', () => {
 	assert.equal(tools.find({ dueBy: '1/12' }).field, 'dueBy');
 	assert.equal(tools.find({ dueBy: '2027-13-40' }).field, 'dueBy');

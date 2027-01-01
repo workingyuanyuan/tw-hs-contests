@@ -106,6 +106,13 @@ export class ContestTools {
     };
   }
 
+  /** What to hand in, one line each. With more than one stage each line names its own, because a later stage is not due by the deadline above it. */
+  toHandIn(deliverables) {
+    const stages = new Set(deliverables.map((x) => x.stage));
+    if (stages.size < 2) return deliverables.map((x) => `要交：${x.what}`);
+    return ["各階段要交：", ...deliverables.map((x) => `・${x.stage}：${x.what}`)];
+  }
+
   /** A notice a teacher can pass on to students. It is text only; nothing is sent. */
   studentMessage({ id }) {
     const c = this.byId.get(id);
@@ -121,7 +128,7 @@ export class ContestTools {
         `截止：${withWeekday(c.deadline)}${c.deadlineTime ? ` ${c.deadlineTime}` : ""}`,
         `對象：${levels.join("、")}${regions.includes("全國") ? "" : `（${regions.join("、")}）`}${team ? `，${team}` : ""}`,
         ...(nomination === "school" ? ["須由學校推薦或統一報名"] : []),
-        ...c.deliverables.map((x) => `要交：${x.what}`),
+        ...this.toHandIn(c.deliverables),
         `說明：${c.url}`,
         "報名前請再看一次主辦單位的簡章。",
       ].join("\n"),
