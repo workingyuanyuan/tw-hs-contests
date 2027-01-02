@@ -18,14 +18,14 @@ const read = (path, base = SITE) => readFileSync(new URL(path, base), 'utf8');
 
 globalThis.document = StubDocument.fromHtml(read('index.html'), `${BASE}/`);
 globalThis.Option = StubOption;
-const { ContestTools, taiwanNow, REGIONS, LEVELS, CATEGORIES } = await import(new URL('contest-tools.js', SITE));
+const { ContestTools, periodEnd, taiwanNow, REGIONS, LEVELS, CATEGORIES } = await import(new URL('contest-tools.js', SITE));
 const { ContestData } = await import(new URL('contest-data.js', SITE));
 const { registerActions } = await import(new URL('site-actions.js', SITE));
 const bridge = await import(new URL('bridge/bridge-actions.js', SITE));
 const { AssistantMount } = await import(new URL('site.js', SITE));
 const { ActionRegistry } = await import(new URL('runtime/actions.js', SITE));
 const { AgentNetwork, validateNetwork } = await import(new URL('runtime/kernel.js', SITE));
-const { buildToolTable, dispatchToolCall, runAgent } = await import(new URL('runtime/runner.js', SITE));
+const { buildToolTable, dispatchToolCall, runAgent, OUT_OF_TIME } = await import(new URL('runtime/runner.js', SITE));
 const { TraceBus } = await import(new URL('runtime/trace.js', SITE));
 
 // What /index.json gives, read from the pages it is built from.
@@ -111,6 +111,37 @@ test('a notice never puts a later stage under the first deadline', () => {
 	}
 	assert.ok(multi > 0);
 });
+test('a named period ends on the right day', () => {
+	// 2027-01-02 is a Saturday, 2027-01-03 a Sunday.
+	assert.deepEqual(['today', 'this_week', 'this_month', 'next_month'].map((p) => periodEnd(p, '2027-01-02')), ['2027-01-02', '2027-01-03', '2027-01-31', '2027-02-28']);
+	assert.equal(periodEnd('this_week', '2027-01-03'), '2027-01-03');
+	assert.equal(periodEnd('next_month', '2026-12-31'), '2027-01-31');
+	assert.equal(tools.find({ dueWithin: 'this_month' }).total, tools.find({ dueBy: periodEnd('this_month', day) }).total);
+});
+test('a team size leaves out only contests whose record excludes it', () => {
+	const all = tools.find({ category: '設計', limit: 600 }).contests;
+	const three = tools.find({ category: '設計', teamSize: 3, limit: 600 }).contests;
+	const fits = (c) => (c.teamMin ?? 1) <= 3 && 3 <= (c.teamMax ?? Infinity);
+	assert.ok(three.length < all.length);
+	assert.deepEqual(three.map((c) => c.id), all.filter(fits).map((c) => c.id));
+});
+test('each example question on the page needs one look-up', async () => {
+	// The look-ups the examples ask for, and the facts an answer needs, all in one result.
+	const { call } = await setup();
+	const facts = ['title', 'deadline', 'levels', 'regions', 'teamMin', 'teamMax', 'aiPolicy', 'url'];
+	for (const [name, args] of [
+		['find_contests', { category: '資訊與 AI', level: '高職', dueWithin: 'this_month' }],
+		['show_contests', { category: '影音', region: '雲林縣' }],
+		['find_contests', { category: '設計', teamSize: 3 }],
+	]) {
+		const { result } = await call(name, args);
+		assert.ok(result.contests.length > 0 && result.contests.length <= 5, name);
+		for (const c of result.contests) for (const f of facts) assert.ok(f in c, `${name}: ${f}`);
+	}
+	await call('show_contests', { dueWithin: 'this_month' });
+	assert.equal(document.getElementById('f-dueBy').value, periodEnd('this_month', day));
+});
+test('the page knows the runtime\'s time-out message', () => assert.ok(OUT_OF_TIME.includes(AssistantMount.LATE)));
 test('bad input is refused', () => {
 	assert.equal(tools.find({ dueBy: '1/12' }).field, 'dueBy');
 	assert.equal(tools.find({ dueBy: '2027-13-40' }).field, 'dueBy');

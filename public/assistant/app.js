@@ -3,6 +3,8 @@ import { ContestData } from "./contest-data.js";
 import { CATEGORIES, LEVELS, REGIONS } from "./contest-tools.js";
 
 const PAGE_SIZE = 20;
+// What the assistant gets back of a list it put on the page.
+const ANSWER_SIZE = 5;
 const FIELDS = ["keyword", "category", "level", "region", "dueBy"];
 
 class ContestPage {
@@ -34,11 +36,11 @@ class ContestPage {
   async show(filters) {
     const result = (await ContestData.load()).find({ ...filters, limit: PAGE_SIZE });
     if (!result.ok) return result;
-    for (const name of FIELDS) this.inputs[name].value = filters[name] ?? "";
-    this.filters = filters;
+    this.filters = { ...filters, dueBy: result.dueBy ?? "" };
+    for (const name of FIELDS) this.inputs[name].value = this.filters[name] ?? "";
     this.count.textContent = result.total ? `${result.total} 項還能報名` : "沒有符合的比賽";
     this.render(result);
-    return { ok: true, total: result.total, shown: result.contests.map(({ id, title, deadline }) => ({ id, title, deadline })) };
+    return { ...result, contests: result.contests.slice(0, ANSWER_SIZE) };
   }
 
   render({ total, contests }) {

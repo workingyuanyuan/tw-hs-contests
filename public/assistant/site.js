@@ -15,6 +15,11 @@ export class AssistantMount {
   static GREETING = "想找什麼比賽？";
 
   /**
+   * What the runtime's message says when its 90 seconds are up (OUT_OF_TIME in runtime/runner.js).
+   */
+  static LATE = "did not finish within the 90 seconds";
+
+  /**
    * The confirmation dialog's words for each irreversible action. Name each button after
    * what it does, so that "Cancel" never has two meanings. With no irreversible action,
    * leave this empty.
@@ -122,6 +127,13 @@ export class AssistantMount {
       };
       new MutationObserver(shorten).observe(document.querySelector("#agent-app"), { childList: true, subtree: true, characterData: true });
     }
+    // The runtime's message when its 90 seconds are up, in this page's language.
+    const late = () => {
+      for (const element of document.querySelectorAll("#ns-msgs .ns-msg")) {
+        if (element.textContent.includes(AssistantMount.LATE)) element.textContent = "這次沒能在 90 秒內答完。請再送一次，或在「AI 帳號」換一個快一點的模型。";
+      }
+    };
+    new MutationObserver(late).observe(document.querySelector("#ns-msgs"), { childList: true, subtree: true, characterData: true });
     document.querySelector("#examples").addEventListener("click", (event) => {
       const example = event.target.closest("button");
       if (!example) return;

@@ -8,7 +8,7 @@ class SiteActions {
     for (const read of READS) actions.register({ ...read, effect: "read" });
     actions.register({
       name: "show_contests",
-      description: "Put matching open contests in the list on this page and the same conditions in its search form. Call it only when the visitor asks to see them on the page or to change the list. It answers no question: use website_find_contests for that. Returns how many matched and the ids shown.",
+      description: "Put matching open contests in the list on this page and the same conditions in its search form. Call it only when the visitor asks to see them on the page or to change the list. Returns the same facts as website_find_contests, so do not call that one too.",
       effect: "write",
       inputSchema: { type: "object", additionalProperties: false, properties: FILTERS },
       execute: (args) => App.page.show(args),

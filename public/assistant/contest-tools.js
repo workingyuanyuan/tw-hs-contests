@@ -33,6 +33,19 @@ export function withWeekday(date) {
   return `${date}（${day}）`;
 }
 
+/** The last day of a period that the visitor named, so that no one has to work it out. */
+export const PERIODS = ["today", "this_week", "this_month", "next_month"];
+export function periodEnd(period, date) {
+  const [year, month, day] = date.split("-").map(Number);
+  const end = {
+    today: () => Date.UTC(year, month - 1, day),
+    this_week: () => Date.UTC(year, month - 1, day + (7 - new Date(`${date}T00:00:00Z`).getUTCDay()) % 7),
+    this_month: () => Date.UTC(year, month, 0),
+    next_month: () => Date.UTC(year, month + 1, 0),
+  }[period]();
+  return new Date(end).toISOString().slice(0, 10);
+}
+
 const sameScript = (text) => text.replaceAll("台", "臺");
 
 export class ContestTools {
@@ -59,15 +72,18 @@ export class ContestTools {
   }
 
   /** Contests a new entrant can still register for, by deadline. */
-  find({ keyword = "", category = "", level = "", region = "", dueBy = "", limit = 10 } = {}) {
+  find({ keyword = "", category = "", level = "", region = "", dueBy = "", dueWithin = "", teamSize = 0, limit = 5 } = {}) {
     if (dueBy && (!DAY.test(dueBy) || Number.isNaN(Date.parse(dueBy)))) return { ok: false, field: "dueBy", reason: "截止日要寫成 YYYY-MM-DD。" };
     const now = this.now();
+    dueBy ||= dueWithin && periodEnd(dueWithin, now.date);
     const words = sameScript(keyword).toLowerCase().split(/\s+/).filter(Boolean);
     const local = (r) => REGIONS.some((county) => r.startsWith(county));
     const hits = this.rows
       .filter((c) => this.state(c, now) === "open" && (!dueBy || c.deadline <= dueBy))
       .filter((c) => !category || c.categories.includes(category))
       .filter((c) => !level || c.eligibility.levels.includes(level))
+      // A contest whose documents give no team size stays in the list, with null.
+      .filter(({ eligibility: { team_min: min, team_max: max } }) => !teamSize || ((min ?? 1) <= teamSize && teamSize <= (max ?? Infinity)))
       .filter((c) => !region || c.eligibility.regions.map(sameScript)
         // An area that is no county ("第二區") stays in the list; its own words are shown.
         .some((r) => r === "全國" || r.startsWith(region) || !local(r)))
@@ -77,10 +93,11 @@ export class ContestTools {
       })
       .sort((a, b) => a.deadline.localeCompare(b.deadline) || a.id.localeCompare(b.id));
     return {
-      ok: true, now, dataUpdated: this.generated, total: hits.length,
+      ok: true, now, dataUpdated: this.generated, dueBy: dueBy || undefined, total: hits.length,
       contests: hits.slice(0, limit).map((c) => ({
         id: c.id, title: c.title, deadline: withWeekday(c.deadline), deadlineTime: c.deadlineTime,
         closesToday: c.deadline === now.date, levels: c.eligibility.levels, regions: c.eligibility.regions,
+        teamMin: c.eligibility.team_min, teamMax: c.eligibility.team_max, aiPolicy: c.ai_policy.value,
         needsSchoolNomination: c.eligibility.nomination === "school", summary: c.summary, url: c.url,
       })),
     };
